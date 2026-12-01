@@ -1137,14 +1137,14 @@
       ]
     },
     "estado": "verificada",
-    "notas": "RD 203/2021 no esta en fuentes/leyes; verificador debe comprobar su vigencia y contenido (en el momento del examen vigente).",
+    "notas": "RD 203/2021 no esta en fuentes/leyes; verificador debe comprobar su vigencia y contenido (en el momento del examen vigente). [2026-12-01] El índice de la norma ahora resuelve el artículo citado (títulos «Art N» / en letras): revisar contra el texto enlazado",
     "verificacion": {
-      "fecha": "2026-11-30",
+      "fecha": "2026-12-01",
       "resultado": "verificada",
-      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
-      "texto_comprobado": "rd203-2021 art. 1; ley39-2015; ley40-2015",
+      "motivo": "RD 203/2021 art. 1.1 desarrolla Leyes 39/2015 y 40/2015 en lo referido a actuación y funcionamiento electrónico, por lo que ambas opciones son normas que lo regulan: c) correcta. Vigente a fecha del examen.",
+      "texto_comprobado": "rd203-2021 art. 1.1 (20210331); ley39-2015 y ley40-2015 (20151002)",
       "nivel": "normal",
-      "huella": "de855aeeb4e714dd"
+      "huella": "3b9a419e69daad28"
     },
     "explicacion": "El RD 203/2021 desarrolla las Leyes 39/2015 y 40/2015 en lo relativo al funcionamiento electrónico del sector público (art. 1.1); por tanto ambas opciones son correctas."
   },
@@ -1986,10 +1986,12 @@
     ],
     "temas": {
       "dipucadiz_aux_44": [],
-      "dipucadiz_admin": []
+      "dipucadiz_admin": [
+        "E16"
+      ]
     },
     "estado": "verificada",
-    "notas": "Reserva activada por el tribunal en sustitucion de la pregunta 34 (anulada).",
+    "notas": "Reserva activada por el tribunal en sustitucion de la pregunta 34 (anulada). [2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)",
     "verificacion": {
       "fecha": "2026-12-01",
       "resultado": "verificada",

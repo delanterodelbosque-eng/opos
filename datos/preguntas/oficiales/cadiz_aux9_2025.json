@@ -308,6 +308,9 @@
     "temas": {
       "dipucadiz_aux_44": [
         "C02"
+      ],
+      "dipucadiz_admin": [
+        "C04"
       ]
     },
     "estado": "verificada",
@@ -319,7 +322,8 @@
       "nivel": "normal",
       "huella": "4f5e18090566b621"
     },
-    "explicacion": "Art. 55.2 Ley 40/2015: Organización Central (Ministerios y servicios comunes), Territorial y AGE en el exterior."
+    "explicacion": "Art. 55.2 Ley 40/2015: Organización Central (Ministerios y servicios comunes), Territorial y AGE en el exterior.",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "OF-CADIZ-AUX9-2025-E1-008",
@@ -886,6 +890,9 @@
       "dipucadiz_aux_44": [
         "C08",
         "E04"
+      ],
+      "dipucadiz_admin": [
+        "E05"
       ]
     },
     "estado": "verificada",
@@ -897,7 +904,8 @@
       "nivel": "normal",
       "huella": "e46b5c48e63b532a"
     },
-    "explicacion": "Art. 53.1.c: derecho a NO presentar documentos originales; la opción b lo invierte."
+    "explicacion": "Art. 53.1.c: derecho a NO presentar documentos originales; la opción b lo invierte.",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "OF-CADIZ-AUX9-2025-E1-020",
@@ -980,6 +988,9 @@
       "dipucadiz_aux_44": [
         "C08",
         "E04"
+      ],
+      "dipucadiz_admin": [
+        "E05"
       ]
     },
     "estado": "verificada",
@@ -991,7 +1002,8 @@
       "nivel": "normal",
       "huella": "b031d0a04a4a2e77"
     },
-    "explicacion": "Art. 53.1.e: fase anterior a la audiencia; deberán ser tenidos en cuenta."
+    "explicacion": "Art. 53.1.e: fase anterior a la audiencia; deberán ser tenidos en cuenta.",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "OF-CADIZ-AUX9-2025-E1-022",
@@ -2094,10 +2106,13 @@
     "temas": {
       "dipucadiz_admin": [
         "E23"
+      ],
+      "dipucadiz_aux_44": [
+        "E09"
       ]
     },
     "estado": "verificada",
-    "notas": "Alegación desestimada; clave ratificada.",
+    "notas": "Alegación desestimada; clave ratificada. [2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)",
     "verificacion": {
       "fecha": "2026-11-30",
       "resultado": "verificada",
@@ -2332,6 +2347,9 @@
     "temas": {
       "dipucadiz_admin": [
         "E22"
+      ],
+      "dipucadiz_aux_44": [
+        "E09"
       ]
     },
     "estado": "verificada",
@@ -2343,7 +2361,8 @@
       "nivel": "normal",
       "huella": "f037af16741c6f3e"
     },
-    "explicacion": "Art. 191.1: recaudación de derechos y pago de obligaciones el 31 de diciembre del año natural correspondiente."
+    "explicacion": "Art. 191.1: recaudación de derechos y pago de obligaciones el 31 de diciembre del año natural correspondiente.",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "OF-CADIZ-AUX9-2025-E1-050",
@@ -3243,10 +3262,13 @@
     "temas": {
       "dipucadiz_aux_44": [
         "E11"
+      ],
+      "dipucadiz_admin": [
+        "E07"
       ]
     },
     "estado": "verificada",
-    "notas": "RD 203/2021 (reglamento de actuación y funcionamiento del sector público por medios electrónicos) no está en fuentes/leyes: verificar con /fuente-local.",
+    "notas": "RD 203/2021 (reglamento de actuación y funcionamiento del sector público por medios electrónicos) no está en fuentes/leyes: verificar con /fuente-local. [2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)",
     "verificacion": {
       "fecha": "2026-11-30",
       "resultado": "verificada",
@@ -4310,6 +4332,10 @@
     "temas": {
       "dipucadiz_aux_44": [
         "E04"
+      ],
+      "dipucadiz_admin": [
+        "E07",
+        "E08"
       ]
     },
     "estado": "verificada",
@@ -4321,7 +4347,8 @@
       "nivel": "normal",
       "huella": "56eca45c350cbfce"
     },
-    "explicacion": "Art. 96.1: interés público; de oficio o a solicitud del interesado."
+    "explicacion": "Art. 96.1: interés público; de oficio o a solicitud del interesado.",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "OF-CADIZ-AUX9-2025-E1-092",

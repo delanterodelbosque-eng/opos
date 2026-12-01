@@ -30,7 +30,9 @@
       }
     ],
     "temas": {
-      "dipucadiz_aux_44": [],
+      "dipucadiz_aux_44": [
+        "E05"
+      ],
       "dipucadiz_admin": [
         "E10"
       ]
@@ -44,7 +46,8 @@
       "nivel": "normal",
       "huella": "fe4aa21747c17b8e"
     },
-    "explicacion": "Art. 100.3 LPAC: si hace falta entrar en el domicilio del afectado o en otros lugares que requieran autorización de su titular, la Administración debe obtener su consentimiento o, en su defecto, autorización judicial. La d) es errónea por el «única y exclusivamente»."
+    "explicacion": "Art. 100.3 LPAC: si hace falta entrar en el domicilio del afectado o en otros lugares que requieran autorización de su titular, la Administración debe obtener su consentimiento o, en su defecto, autorización judicial. La d) es errónea por el «única y exclusivamente».",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "OF-SANFER-AUX-2023-E1-002",
@@ -410,7 +413,9 @@
       "dipucadiz_aux_44": [
         "E01"
       ],
-      "dipucadiz_admin": []
+      "dipucadiz_admin": [
+        "E16"
+      ]
     },
     "estado": "verificada",
     "verificacion": {
@@ -421,7 +426,8 @@
       "nivel": "normal",
       "huella": "829fa9f552ab1e67"
     },
-    "explicacion": "Art. 24.b TREBEP: las retribuciones complementarias atienden a la especial dificultad técnica, responsabilidad, dedicación, incompatibilidad o condiciones en que se desarrolla el trabajo en determinados puestos; es la función del complemento específico. El nivel corresponde al complemento de destino y el rendimiento, a la productividad."
+    "explicacion": "Art. 24.b TREBEP: las retribuciones complementarias atienden a la especial dificultad técnica, responsabilidad, dedicación, incompatibilidad o condiciones en que se desarrolla el trabajo en determinados puestos; es la función del complemento específico. El nivel corresponde al complemento de destino y el rendimiento, a la productividad.",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "OF-SANFER-AUX-2023-E1-010",
@@ -1280,7 +1286,9 @@
       "dipucadiz_aux_44": [
         "E08"
       ],
-      "dipucadiz_admin": []
+      "dipucadiz_admin": [
+        "E14"
+      ]
     },
     "estado": "verificada",
     "verificacion": {
@@ -1291,7 +1299,8 @@
       "nivel": "normal",
       "huella": "0fe4e61ae34f317c"
     },
-    "explicacion": "Art. 29.4 LCSP: los contratos de suministros y de servicios de prestación sucesiva tienen un plazo máximo de duración de cinco años, incluidas las posibles prórrogas."
+    "explicacion": "Art. 29.4 LCSP: los contratos de suministros y de servicios de prestación sucesiva tienen un plazo máximo de duración de cinco años, incluidas las posibles prórrogas.",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "OF-SANFER-AUX-2023-E1-028",

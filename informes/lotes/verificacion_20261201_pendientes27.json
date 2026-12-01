@@ -1,0 +1,367 @@
+[
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-022",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 121.1.a LBRL: el Título X se aplica a los municipios con población superior a 250.000 habitantes. Plantilla provisional; la nota del archivo indica que la resolución de reclamaciones no modificó respuestas.",
+   "texto_comprobado": "lbrl art. 121.1 (versión 20031217)"
+  },
+  "explicacion": "Art. 121.1.a LBRL: el Título X se aplica a los municipios con población superior a 250.000 habitantes.",
+  "explicacion_opciones": {
+   "a": "Las capitales de provincia solo entran si superan 175.000 habitantes o si lo decide la Asamblea Legislativa (art. 121.1.b y c).",
+   "b": "El umbral general es 250.000 habitantes, no 50.000 (art. 121.1.a).",
+   "c": "No solo las capitales autonómicas: también las que superan 250.000 habitantes, y otros supuestos del art. 121.1."
+  }
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-023",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 126.2 LBRL: el número de miembros de la Junta de Gobierno Local, además del Alcalde, no podrá exceder de un tercio del número legal de miembros del Pleno. Plantilla provisional; la nota del archivo indica que la resolución de reclamaciones no modificó respuestas.",
+   "texto_comprobado": "lbrl art. 126.2 (versión 20130523)"
+  },
+  "explicacion": "Art. 126.2 LBRL: el número de miembros de la Junta de Gobierno Local, además del Alcalde, no podrá exceder de un tercio del número legal de miembros del Pleno.",
+  "explicacion_opciones": {
+   "b": "Es un tercio, no la mitad (art. 126.2).",
+   "c": "Es un tercio, no dos tercios (art. 126.2).",
+   "d": "Es un tercio, no un cuarto (art. 126.2)."
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-027",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 35.2 LPRL: de 50 a 100 trabajadores, 2 Delegados de Prevención.",
+   "texto_comprobado": "lprl art. 35.2 (versión 19951110)"
+  },
+  "explicacion": "Art. 35.2 LPRL: de 50 a 100 trabajadores, 2 Delegados de Prevención.",
+  "explicacion_opciones": {
+   "b": "3 Delegados corresponden a 101-500 trabajadores (art. 35.2).",
+   "c": "Con 1 Delegado solo se cuenta en empresas de 31 a 49 trabajadores (art. 35.2, párrafo final)."
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-009",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 35.2 LPRL: de 2.001 a 3.000 trabajadores, 6 Delegados de Prevención.",
+   "texto_comprobado": "lprl art. 35.2 (versión 19951110)"
+  },
+  "explicacion": "Art. 35.2 LPRL: de 2.001 a 3.000 trabajadores, 6 Delegados de Prevención.",
+  "explicacion_opciones": {
+   "a": "7 Delegados corresponden a 3.001-4.000 trabajadores (art. 35.2).",
+   "c": "5 Delegados corresponden a 1.001-2.000 trabajadores (art. 35.2).",
+   "d": "4 Delegados corresponden a 501-1.000 trabajadores (art. 35.2)."
+  }
+ },
+ {
+  "id": "OF-SAS-AUX-2025-E1-015",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 35.2 LPRL: de 2.001 a 3.000 trabajadores, 6 Delegados de Prevención.",
+   "texto_comprobado": "lprl art. 35.2 (versión 19951110)"
+  },
+  "explicacion": "Art. 35.2 LPRL: de 2.001 a 3.000 trabajadores, 6 Delegados de Prevención.",
+  "explicacion_opciones": {
+   "a": "7 Delegados corresponden a 3.001-4.000 trabajadores (art. 35.2).",
+   "c": "5 Delegados corresponden a 1.001-2.000 trabajadores (art. 35.2).",
+   "d": "4 Delegados corresponden a 501-1.000 trabajadores (art. 35.2)."
+  }
+ },
+ {
+  "id": "OF-SAS-AUX-2025-E1-039",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 9.6 Ley 40/2015: la delegación es revocable en cualquier momento por el órgano que la haya conferido.",
+   "texto_comprobado": "ley40-2015 art. 9.6 (versión 20151002)"
+  },
+  "explicacion": "Art. 9.6 Ley 40/2015: la delegación es revocable en cualquier momento por el órgano que la haya conferido.",
+  "explicacion_opciones": {
+   "a": "Sí es revocable (art. 9.6).",
+   "b": "No se exige visto bueno del órgano superior (art. 9.6).",
+   "d": "La revoca el órgano que la confirió, no el superior (art. 9.6)."
+  }
+ },
+ {
+  "id": "OF-UCA-ADMPI-2021-E1-033",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "Art. 56.1.c TREBEP exige 16 años (descarta b y c), pero que ESO baste (frente a Bachillerato, opción a) depende de la titulación fijada en las bases/convenio de la categoría de Conserjería, que no consta en las fuentes. Solo con el TREBEP no se resuelve de forma inequívoca; revisar con las bases de la UCA.",
+   "texto_comprobado": "trebep art. 56.1 (versión 20151031)"
+  }
+ },
+ {
+  "id": "OF-UCA-ADMPI-2021-E1-034",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 59.1 TREBEP: cupo no inferior al siete por ciento de las vacantes para personas con discapacidad.",
+   "texto_comprobado": "trebep art. 59.1 (versión 20151031)"
+  },
+  "explicacion": "Art. 59.1 TREBEP: cupo no inferior al siete por ciento de las vacantes para personas con discapacidad.",
+  "explicacion_opciones": {
+   "a": "El mínimo es el 7 %, no el 9 % (art. 59.1).",
+   "b": "El mínimo es el 7 %, no el 5 % (art. 59.1).",
+   "d": "El 2 % es el objetivo de efectivos totales, no el cupo de la oferta (art. 59.1)."
+  }
+ },
+ {
+  "id": "OF-UCA-ADMPI-2021-E1-035",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 61.6 TREBEP: los sistemas selectivos de funcionarios de carrera son oposición y concurso-oposición.",
+   "texto_comprobado": "trebep art. 61.6 (versión 20151031)"
+  },
+  "explicacion": "Art. 61.6 TREBEP: los sistemas selectivos de funcionarios de carrera son oposición y concurso-oposición.",
+  "explicacion_opciones": {
+   "a": "El concurso solo se aplica excepcionalmente por ley; la libre designación no es sistema selectivo (art. 61.6).",
+   "b": "La libre designación no es sistema selectivo (art. 61.6).",
+   "d": "La libre designación no es sistema selectivo y falta la oposición (art. 61.6)."
+  }
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-049",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 63.e TREBEP: la pena principal o accesoria de inhabilitación absoluta o especial para cargo público que tuviere carácter firme.",
+   "texto_comprobado": "trebep art. 63 (versión 20151031)"
+  },
+  "explicacion": "Art. 63.e TREBEP: la pena principal o accesoria de inhabilitación absoluta o especial para cargo público que tuviere carácter firme.",
+  "explicacion_opciones": {
+   "a": "La muerte no figura en el listado del art. 63.",
+   "b": "Debe ser firme; no basta con que sea provisional (art. 63.e).",
+   "c": "El ingreso en prisión no figura en el art. 63."
+  }
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-050",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 59.1 TREBEP: cupo no inferior al 7 %, hasta alcanzar el 2 % de los efectivos totales, y al menos el 2 % de las plazas para discapacidad intelectual.",
+   "texto_comprobado": "trebep art. 59.1 (versión 20151031)"
+  },
+  "explicacion": "Art. 59.1 TREBEP: cupo no inferior al 7 %, hasta alcanzar el 2 % de los efectivos totales, y al menos el 2 % de las plazas para discapacidad intelectual.",
+  "explicacion_opciones": {
+   "a": "El cupo es del 7 %, no del 10 % (art. 59.1).",
+   "b": "El cupo es del 7 % y el objetivo del 2 %, no 33 % y 15 % (art. 59.1).",
+   "c": "El objetivo progresivo es el 2 % de los efectivos y el 2 % de plazas para discapacidad intelectual, no 10 % ni la mitad (art. 59.1)."
+  }
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-051",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 60.2 TREBEP: no pueden formar parte de los órganos de selección el personal de elección o de designación política, los funcionarios interinos y el personal eventual.",
+   "texto_comprobado": "trebep art. 60.2 (versión 20151031)"
+  },
+  "explicacion": "Art. 60.2 TREBEP: no pueden formar parte de los órganos de selección el personal de elección o de designación política, los funcionarios interinos y el personal eventual.",
+  "explicacion_opciones": {
+   "a": "El personal laboral no está excluido (art. 60.2); lo está el eventual.",
+   "c": "Se excluye al personal de elección o designación política en general y al eventual, no al laboral (art. 60.2).",
+   "d": "El personal estatutario no figura en la exclusión; sí el eventual (art. 60.2)."
+  }
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-052",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 55.1 TREBEP: todos los ciudadanos tienen derecho al acceso al empleo público según los principios de igualdad, mérito y capacidad.",
+   "texto_comprobado": "trebep art. 55.1 (versión 20151031)"
+  },
+  "explicacion": "Art. 55.1 TREBEP: todos los ciudadanos tienen derecho al acceso al empleo público según los principios de igualdad, mérito y capacidad.",
+  "explicacion_opciones": {
+   "a": "No se limita a ciudadanos españoles ni habla de igualdad de género (art. 55.1).",
+   "c": "El principio constitucional es igualdad, no igualdad de género (art. 55.1).",
+   "d": "Todos los ciudadanos tienen el derecho (art. 55.1)."
+  }
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-053",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 73.2 TREBEP: las Administraciones podrán asignar funciones distintas si son adecuadas a la clasificación, grado o categoría, cuando las necesidades del servicio lo justifiquen y sin merma retributiva.",
+   "texto_comprobado": "trebep art. 73.2 (versión 20151031)"
+  },
+  "explicacion": "Art. 73.2 TREBEP: las Administraciones podrán asignar funciones distintas si son adecuadas a la clasificación, grado o categoría, cuando las necesidades del servicio lo justifiquen y sin merma retributiva.",
+  "explicacion_opciones": {
+   "b": "El art. 73.2 permite la asignación sin exigir el consentimiento del interesado.",
+   "c": "No prevé indemnización: se mantiene la retribución sin merma (art. 73.2).",
+   "d": "Exige que las necesidades del servicio lo justifiquen (art. 73.2)."
+  }
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-056",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 70.1 TREBEP: la ejecución de la oferta de empleo público debe desarrollarse en el plazo improrrogable de tres años.",
+   "texto_comprobado": "trebep art. 70.1 (versión 20151031)"
+  },
+  "explicacion": "Art. 70.1 TREBEP: la ejecución de la oferta de empleo público debe desarrollarse en el plazo improrrogable de tres años.",
+  "explicacion_opciones": {
+   "a": "El plazo es de tres años, no uno (art. 70.1).",
+   "b": "Sí hay plazo: tres años improrrogables (art. 70.1).",
+   "c": "El plazo lo fija el TREBEP: tres años (art. 70.1)."
+  }
+ },
+ {
+  "id": "OF-UCA-AUX-2024-E1-023",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 8.1 Ley 40/2015: delegación, encomiendas de gestión, delegación de firma y suplencia no alteran la titularidad de la competencia.",
+   "texto_comprobado": "ley40-2015 art. 8.1 (versión 20151002)"
+  },
+  "explicacion": "Art. 8.1 Ley 40/2015: delegación, encomiendas de gestión, delegación de firma y suplencia no alteran la titularidad de la competencia.",
+  "explicacion_opciones": {
+   "a": "Incluye la avocación en lugar de la suplencia (art. 8.1).",
+   "b": "Esas figuras no alteran la titularidad de la competencia (art. 8.1) y falta la delegación de competencias.",
+   "d": "Ninguna de ellas altera la titularidad de la competencia (art. 8.1)."
+  }
+ },
+ {
+  "id": "OF-UCA-AUX-2024-E1-024",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 10.1, párrafo 2, Ley 40/2015: con delegación en órganos no dependientes jerárquicamente, solo el órgano delegante puede avocar.",
+   "texto_comprobado": "ley40-2015 art. 10.1 (versión 20151002)"
+  },
+  "explicacion": "Art. 10.1, párrafo 2, Ley 40/2015: con delegación en órganos no dependientes jerárquicamente, solo el órgano delegante puede avocar.",
+  "explicacion_opciones": {
+   "b": "El supuesto legal es de órganos no dependientes jerárquicamente (art. 10.1).",
+   "c": "Solo puede avocar el delegante, no cualquier superior (art. 10.1).",
+   "d": "Sí puede avocarse, pero solo por el delegante (art. 10.1)."
+  }
+ },
+ {
+  "id": "OF-UCA-AUX-2024-E1-025",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 13.1 Ley 40/2015: suplencia en vacante, ausencia o enfermedad, y cuando se haya declarado abstención o recusación.",
+   "texto_comprobado": "ley40-2015 art. 13.1 (versión 20151002)"
+  },
+  "explicacion": "Art. 13.1 Ley 40/2015: suplencia en vacante, ausencia o enfermedad, y cuando se haya declarado abstención o recusación.",
+  "explicacion_opciones": {
+   "a": "Añade «otros casos previstos en la norma», que el art. 13.1 no recoge.",
+   "b": "También procede en abstención o recusación (art. 13.1).",
+   "c": "También procede en vacante, ausencia o enfermedad (art. 13.1)."
+  }
+ },
+ {
+  "id": "OF-UCA-AUX-2024-E1-051",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 57.5 TREBEP: solo por ley (Cortes o asambleas autonómicas) podrá eximirse del requisito de nacionalidad por razones de interés general para funcionarios.",
+   "texto_comprobado": "trebep art. 57.5 (versión 20151031)"
+  },
+  "explicacion": "Art. 57.5 TREBEP: solo por ley (Cortes o asambleas autonómicas) podrá eximirse del requisito de nacionalidad por razones de interés general para funcionarios.",
+  "explicacion_opciones": {
+   "b": "El motivo es el interés general, no el individual (art. 57.5).",
+   "c": "La Constitución no lo prohíbe; el art. 57.5 prevé la excepción por ley.",
+   "d": "El TREBEP lo permite por ley (art. 57.5)."
+  }
+ },
+ {
+  "id": "OF-UCA-AUX-2024-E1-052",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 60.1 TREBEP: los órganos de selección serán colegiados.",
+   "texto_comprobado": "trebep art. 60.1 (versión 20151031)"
+  },
+  "explicacion": "Art. 60.1 TREBEP: los órganos de selección serán colegiados.",
+  "explicacion_opciones": {
+   "a": "Son colegiados (art. 60.1).",
+   "b": "Son colegiados (art. 60.1).",
+   "d": "Son colegiados (art. 60.1)."
+  }
+ },
+ {
+  "id": "OF-UCA-AUX-2024-E1-053",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 61.6 TREBEP: el sistema de concurso solo podrá aplicarse, con carácter excepcional, en virtud de ley.",
+   "texto_comprobado": "trebep art. 61.6 (versión 20151031)"
+  },
+  "explicacion": "Art. 61.6 TREBEP: el sistema de concurso solo podrá aplicarse, con carácter excepcional, en virtud de ley.",
+  "explicacion_opciones": {
+   "a": "Es excepcional, no supletorio (art. 61.6).",
+   "b": "Es excepcional, no preceptivo (art. 61.6).",
+   "d": "Es excepcional, no complementario (art. 61.6)."
+  }
+ },
+ {
+  "id": "OF-UCA-AUX-2024-E1-054",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 67.3 TREBEP: la jubilación forzosa se declara de oficio al cumplir los sesenta y cinco años (sin perjuicio del art. 67.4 sobre el Régimen General, que la pregunta no cita).",
+   "texto_comprobado": "trebep art. 67.3 (versión 20151031)"
+  },
+  "explicacion": "Art. 67.3 TREBEP: la jubilación forzosa se declara de oficio al cumplir los sesenta y cinco años (sin perjuicio del art. 67.4 sobre el Régimen General, que la pregunta no cita).",
+  "explicacion_opciones": {
+   "b": "El art. 67.3 fija 65 años, no 67.",
+   "c": "Se declara de oficio, no a instancia de parte (art. 67.3).",
+   "d": "Se declara de oficio y a los 65 años (art. 67.3)."
+  }
+ },
+ {
+  "id": "OF-UCA-AUX-2024-E1-055",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 75.2 TREBEP: cuerpos y escalas se crean, modifican y suprimen por ley de las Cortes Generales o de las asambleas legislativas autonómicas.",
+   "texto_comprobado": "trebep art. 75.2 (versión 20151031)"
+  },
+  "explicacion": "Art. 75.2 TREBEP: cuerpos y escalas se crean, modifican y suprimen por ley de las Cortes Generales o de las asambleas legislativas autonómicas.",
+  "explicacion_opciones": {
+   "a": "Se requiere ley, no reglamento (art. 75.2).",
+   "b": "Se requiere ley, no resolución administrativa (art. 75.2).",
+   "d": "Se requiere ley, no Real Decreto (art. 75.2)."
+  }
+ },
+ {
+  "id": "OF-UCA-AUX-2024-E1-056",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 76 TREBEP: los cuerpos y escalas se clasifican en grupos de acuerdo con la titulación exigida para el acceso.",
+   "texto_comprobado": "trebep art. 76 (versión 20151031)"
+  },
+  "explicacion": "Art. 76 TREBEP: los cuerpos y escalas se clasifican en grupos de acuerdo con la titulación exigida para el acceso.",
+  "explicacion_opciones": {
+   "a": "El criterio es la titulación, no el tipo de pruebas (art. 76).",
+   "b": "El criterio es la titulación (art. 76).",
+   "d": "El criterio es la titulación, no la categoría (art. 76)."
+  }
+ },
+ {
+  "id": "OF-UCA-AUX-2024-E2-004",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 47 bis.2 TREBEP: el teletrabajo será voluntario y reversible salvo supuestos excepcionales debidamente justificados.",
+   "texto_comprobado": "trebep art. 47 bis.2 (versión 20200930)"
+  },
+  "explicacion": "Art. 47 bis.2 TREBEP: el teletrabajo será voluntario y reversible salvo supuestos excepcionales debidamente justificados.",
+  "explicacion_opciones": {
+   "a": "Es compatible con la modalidad presencial (art. 47 bis.2).",
+   "c": "Tiene los mismos deberes y derechos (art. 47 bis.3).",
+   "d": "La Administración proporciona y mantiene los medios tecnológicos (art. 47 bis.4)."
+  }
+ },
+ {
+  "id": "OF-UCA-AUX-2024-E2-005",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "Con el art. 48.a vigente (versión 20261125, BOE-A-2026-24700) la respuesta es cinco días hábiles (cónyuge), pero el archivo local es posterior al examen (2024) y no hay redacción histórica en fuentes ni accesible desde el BOE consolidado. Si en 2024 el permiso distinguía misma localidad (tres días hábiles) y distinta localidad (cinco), la clave podría variar al estar el hospital en Cádiz. Hay que comprobar la redacción vigente en 2024.",
+   "texto_comprobado": "trebep art. 48.a (versión 20261125)"
+  }
+ },
+ {
+  "id": "OF-UCA-AUX-2024-E2-006",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 64.2 TREBEP: no podrá aceptarse la renuncia cuando el funcionario esté sujeto a expediente disciplinario.",
+   "texto_comprobado": "trebep art. 64.2 (versión 20151031)"
+  },
+  "explicacion": "Art. 64.2 TREBEP: no podrá aceptarse la renuncia cuando el funcionario esté sujeto a expediente disciplinario.",
+  "explicacion_opciones": {
+   "a": "La renuncia voluntaria por escrito es la forma válida (art. 64.1).",
+   "b": "El art. 64 no fija plazo de presentación.",
+   "c": "La renuncia la presenta el funcionario, no el director (art. 64.1)."
+  }
+ }
+]

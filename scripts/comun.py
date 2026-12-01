@@ -188,11 +188,37 @@ def parsear_articulo(token: str) -> tuple[int, int] | None:
     return int(m.group(1)), _SUFIJOS.index((m.group(2) or "").lower())
 
 
-def clave_articulo_desde_titulo(titulo: str) -> tuple[int, int] | None:
-    m = re.match(r"^\s*Art(?:ículo|iculo|\.)\s*(\d+)\s*(bis|ter|quater|quinquies|sexies)?\b", titulo, re.I)
-    if not m:
+_NUMEROS = {"un": 1, "uno": 1, "una": 1, "primero": 1, "único": 1, "unico": 1, "dos": 2, "tres": 3, "cuatro": 4,
+            "cinco": 5, "seis": 6, "siete": 7, "ocho": 8, "nueve": 9, "diez": 10, "once": 11, "doce": 12, "trece": 13,
+            "catorce": 14, "quince": 15, "dieciséis": 16, "dieciseis": 16, "diecisiete": 17, "dieciocho": 18,
+            "diecinueve": 19, "veinte": 20, "veintiuno": 21, "veintiún": 21, "veintidós": 22, "veintidos": 22,
+            "veintitrés": 23, "veintitres": 23, "veinticuatro": 24, "veinticinco": 25, "veintiséis": 26,
+            "veintiseis": 26, "veintisiete": 27, "veintiocho": 28, "veintinueve": 29, "treinta": 30, "cuarenta": 40,
+            "cincuenta": 50, "sesenta": 60, "setenta": 70, "ochenta": 80, "noventa": 90, "cien": 100, "ciento": 100,
+            "doscientos": 200, "trescientos": 300, "cuatrocientos": 400, "quinientos": 500, "seiscientos": 600,
+            "setecientos": 700, "ochocientos": 800, "novecientos": 900}
+
+
+def numero_en_letras(texto: str) -> int | None:
+    """'doscientos siete' -> 207 (la LOREG y otras normas numeran así sus artículos)."""
+    palabras = [p for p in texto.lower().replace("-", " ").split() if p != "y"]
+    if not palabras or any(p not in _NUMEROS for p in palabras):
         return None
-    return int(m.group(1)), _SUFIJOS.index((m.group(2) or "").lower())
+    return sum(_NUMEROS[p] for p in palabras)
+
+
+def clave_articulo_desde_titulo(titulo: str) -> tuple[int, int] | None:
+    # «Artículo 13», «Art. 13», «Art 13» (TRRL), «Artículo 13 bis»
+    m = re.match(r"^\s*Art(?:ículo|iculo|\.)?\s*(\d+)\s*(bis|ter|quater|quinquies|sexies)?\b", titulo, re.I)
+    if m:
+        return int(m.group(1)), _SUFIJOS.index((m.group(2) or "").lower())
+    # «Artículo doscientos siete», «Artículo cuarenta y dos bis» (LOREG)
+    m = re.match(r"^\s*Art(?:ículo|iculo)\s+([a-záéíóúñ ]+?)(?:\s+(bis|ter|quater|quinquies|sexies))?\s*\.?\s*$", titulo, re.I)
+    if m:
+        n = numero_en_letras(m.group(1))
+        if n:
+            return n, _SUFIJOS.index((m.group(2) or "").lower())
+    return None
 
 
 def titulo_disposicion(token: str) -> str | None:

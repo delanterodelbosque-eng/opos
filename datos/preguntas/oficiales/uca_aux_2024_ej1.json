@@ -1076,14 +1076,34 @@
     "referencias": [
       {
         "norma": "ley40-2015",
-        "articulo": "8"
+        "articulo": "8",
+        "version_boe": "20151002"
       }
     ],
     "temas": {
-      "dipucadiz_aux_44": [],
-      "dipucadiz_admin": []
+      "dipucadiz_aux_44": [
+        "C03"
+      ],
+      "dipucadiz_admin": [
+        "C04"
+      ]
     },
-    "estado": "pendiente"
+    "estado": "verificada",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 8.1 Ley 40/2015: delegación, encomiendas de gestión, delegación de firma y suplencia no alteran la titularidad de la competencia.",
+      "texto_comprobado": "ley40-2015 art. 8.1 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "e53aed48a87f6313"
+    },
+    "explicacion": "Art. 8.1 Ley 40/2015: delegación, encomiendas de gestión, delegación de firma y suplencia no alteran la titularidad de la competencia.",
+    "explicacion_opciones": {
+      "a": "Incluye la avocación en lugar de la suplencia (art. 8.1).",
+      "b": "Esas figuras no alteran la titularidad de la competencia (art. 8.1) y falta la delegación de competencias.",
+      "d": "Ninguna de ellas altera la titularidad de la competencia (art. 8.1)."
+    }
   },
   {
     "id": "OF-UCA-AUX-2024-E1-024",
@@ -1111,14 +1131,34 @@
     "referencias": [
       {
         "norma": "ley40-2015",
-        "articulo": "10"
+        "articulo": "10",
+        "version_boe": "20151002"
       }
     ],
     "temas": {
-      "dipucadiz_aux_44": [],
-      "dipucadiz_admin": []
+      "dipucadiz_aux_44": [
+        "C03"
+      ],
+      "dipucadiz_admin": [
+        "C04"
+      ]
     },
-    "estado": "pendiente"
+    "estado": "verificada",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 10.1, párrafo 2, Ley 40/2015: con delegación en órganos no dependientes jerárquicamente, solo el órgano delegante puede avocar.",
+      "texto_comprobado": "ley40-2015 art. 10.1 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "c64aa0005c4f56be"
+    },
+    "explicacion": "Art. 10.1, párrafo 2, Ley 40/2015: con delegación en órganos no dependientes jerárquicamente, solo el órgano delegante puede avocar.",
+    "explicacion_opciones": {
+      "b": "El supuesto legal es de órganos no dependientes jerárquicamente (art. 10.1).",
+      "c": "Solo puede avocar el delegante, no cualquier superior (art. 10.1).",
+      "d": "Sí puede avocarse, pero solo por el delegante (art. 10.1)."
+    }
   },
   {
     "id": "OF-UCA-AUX-2024-E1-025",
@@ -1146,14 +1186,34 @@
     "referencias": [
       {
         "norma": "ley40-2015",
-        "articulo": "13"
+        "articulo": "13",
+        "version_boe": "20151002"
       }
     ],
     "temas": {
-      "dipucadiz_aux_44": [],
-      "dipucadiz_admin": []
+      "dipucadiz_aux_44": [
+        "C03"
+      ],
+      "dipucadiz_admin": [
+        "C04"
+      ]
     },
-    "estado": "pendiente"
+    "estado": "verificada",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 13.1 Ley 40/2015: suplencia en vacante, ausencia o enfermedad, y cuando se haya declarado abstención o recusación.",
+      "texto_comprobado": "ley40-2015 art. 13.1 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "bcdfb0bf6f1ee3d6"
+    },
+    "explicacion": "Art. 13.1 Ley 40/2015: suplencia en vacante, ausencia o enfermedad, y cuando se haya declarado abstención o recusación.",
+    "explicacion_opciones": {
+      "a": "Añade «otros casos previstos en la norma», que el art. 13.1 no recoge.",
+      "b": "También procede en abstención o recusación (art. 13.1).",
+      "c": "También procede en vacante, ausencia o enfermedad (art. 13.1)."
+    }
   },
   {
     "id": "OF-UCA-AUX-2024-E1-026",
@@ -1285,7 +1345,9 @@
       "dipucadiz_aux_44": [
         "E11"
       ],
-      "dipucadiz_admin": []
+      "dipucadiz_admin": [
+        "E05"
+      ]
     },
     "estado": "verificada",
     "verificacion": {
@@ -1296,7 +1358,8 @@
       "nivel": "normal",
       "huella": "a6a60e124a05e20a"
     },
-    "explicacion": "Art. 38.1 Ley 40/2015: la sede electrónica es una dirección electrónica cuya titularidad corresponde a una Administración Pública, o a uno o varios organismos públicos o entidades de Derecho público. Las tres opciones son ciertas."
+    "explicacion": "Art. 38.1 Ley 40/2015: la sede electrónica es una dirección electrónica cuya titularidad corresponde a una Administración Pública, o a uno o varios organismos públicos o entidades de Derecho público. Las tres opciones son ciertas.",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "OF-UCA-AUX-2024-E1-029",
@@ -2317,7 +2380,9 @@
       "dipucadiz_aux_44": [
         "E01"
       ],
-      "dipucadiz_admin": []
+      "dipucadiz_admin": [
+        "E16"
+      ]
     },
     "estado": "verificada",
     "verificacion": {
@@ -2328,7 +2393,8 @@
       "nivel": "normal",
       "huella": "e0d26c122736884e"
     },
-    "explicacion": "Art. 22.2 TREBEP: las retribuciones básicas comprenden los componentes de sueldo y trienios de las pagas extraordinarias."
+    "explicacion": "Art. 22.2 TREBEP: las retribuciones básicas comprenden los componentes de sueldo y trienios de las pagas extraordinarias.",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "OF-UCA-AUX-2024-E1-050",
@@ -2365,7 +2431,9 @@
       "dipucadiz_aux_44": [
         "E02"
       ],
-      "dipucadiz_admin": []
+      "dipucadiz_admin": [
+        "E16"
+      ]
     },
     "estado": "verificada",
     "verificacion": {
@@ -2376,7 +2444,8 @@
       "nivel": "normal",
       "huella": "379b8f2f21af678b"
     },
-    "explicacion": "Art. 46.2 TREBEP: los convocantes de la reunión son responsables de su normal desarrollo, y la reunión no debe perjudicar la prestación de los servicios."
+    "explicacion": "Art. 46.2 TREBEP: los convocantes de la reunión son responsables de su normal desarrollo, y la reunión no debe perjudicar la prestación de los servicios.",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "OF-UCA-AUX-2024-E1-051",
@@ -2405,14 +2474,32 @@
       {
         "norma": "trebep",
         "articulo": "57",
-        "apartado": "5"
+        "apartado": "5",
+        "version_boe": "20151031"
       }
     ],
     "temas": {
       "dipucadiz_aux_44": [],
-      "dipucadiz_admin": []
+      "dipucadiz_admin": [
+        "E16"
+      ]
     },
-    "estado": "pendiente"
+    "estado": "verificada",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 57.5 TREBEP: solo por ley (Cortes o asambleas autonómicas) podrá eximirse del requisito de nacionalidad por razones de interés general para funcionarios.",
+      "texto_comprobado": "trebep art. 57.5 (versión 20151031)",
+      "nivel": "normal",
+      "huella": "04b23fc5e6dec04f"
+    },
+    "explicacion": "Art. 57.5 TREBEP: solo por ley (Cortes o asambleas autonómicas) podrá eximirse del requisito de nacionalidad por razones de interés general para funcionarios.",
+    "explicacion_opciones": {
+      "b": "El motivo es el interés general, no el individual (art. 57.5).",
+      "c": "La Constitución no lo prohíbe; el art. 57.5 prevé la excepción por ley.",
+      "d": "El TREBEP lo permite por ley (art. 57.5)."
+    }
   },
   {
     "id": "OF-UCA-AUX-2024-E1-052",
@@ -2441,14 +2528,32 @@
       {
         "norma": "trebep",
         "articulo": "60",
-        "apartado": "1"
+        "apartado": "1",
+        "version_boe": "20151031"
       }
     ],
     "temas": {
       "dipucadiz_aux_44": [],
-      "dipucadiz_admin": []
+      "dipucadiz_admin": [
+        "E16"
+      ]
     },
-    "estado": "pendiente"
+    "estado": "verificada",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 60.1 TREBEP: los órganos de selección serán colegiados.",
+      "texto_comprobado": "trebep art. 60.1 (versión 20151031)",
+      "nivel": "normal",
+      "huella": "8a956fad19a500d2"
+    },
+    "explicacion": "Art. 60.1 TREBEP: los órganos de selección serán colegiados.",
+    "explicacion_opciones": {
+      "a": "Son colegiados (art. 60.1).",
+      "b": "Son colegiados (art. 60.1).",
+      "d": "Son colegiados (art. 60.1)."
+    }
   },
   {
     "id": "OF-UCA-AUX-2024-E1-053",
@@ -2477,14 +2582,32 @@
       {
         "norma": "trebep",
         "articulo": "61",
-        "apartado": "6"
+        "apartado": "6",
+        "version_boe": "20151031"
       }
     ],
     "temas": {
       "dipucadiz_aux_44": [],
-      "dipucadiz_admin": []
+      "dipucadiz_admin": [
+        "E16"
+      ]
     },
-    "estado": "pendiente"
+    "estado": "verificada",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 61.6 TREBEP: el sistema de concurso solo podrá aplicarse, con carácter excepcional, en virtud de ley.",
+      "texto_comprobado": "trebep art. 61.6 (versión 20151031)",
+      "nivel": "normal",
+      "huella": "76794770f05717cc"
+    },
+    "explicacion": "Art. 61.6 TREBEP: el sistema de concurso solo podrá aplicarse, con carácter excepcional, en virtud de ley.",
+    "explicacion_opciones": {
+      "a": "Es excepcional, no supletorio (art. 61.6).",
+      "b": "Es excepcional, no preceptivo (art. 61.6).",
+      "d": "Es excepcional, no complementario (art. 61.6)."
+    }
   },
   {
     "id": "OF-UCA-AUX-2024-E1-054",
@@ -2513,14 +2636,34 @@
       {
         "norma": "trebep",
         "articulo": "67",
-        "apartado": "3"
+        "apartado": "3",
+        "version_boe": "20151031"
       }
     ],
     "temas": {
-      "dipucadiz_aux_44": [],
-      "dipucadiz_admin": []
+      "dipucadiz_aux_44": [
+        "E02"
+      ],
+      "dipucadiz_admin": [
+        "E17"
+      ]
     },
-    "estado": "pendiente"
+    "estado": "verificada",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 67.3 TREBEP: la jubilación forzosa se declara de oficio al cumplir los sesenta y cinco años (sin perjuicio del art. 67.4 sobre el Régimen General, que la pregunta no cita).",
+      "texto_comprobado": "trebep art. 67.3 (versión 20151031)",
+      "nivel": "normal",
+      "huella": "03679f0010a0574c"
+    },
+    "explicacion": "Art. 67.3 TREBEP: la jubilación forzosa se declara de oficio al cumplir los sesenta y cinco años (sin perjuicio del art. 67.4 sobre el Régimen General, que la pregunta no cita).",
+    "explicacion_opciones": {
+      "b": "El art. 67.3 fija 65 años, no 67.",
+      "c": "Se declara de oficio, no a instancia de parte (art. 67.3).",
+      "d": "Se declara de oficio y a los 65 años (art. 67.3)."
+    }
   },
   {
     "id": "OF-UCA-AUX-2024-E1-055",
@@ -2549,14 +2692,32 @@
       {
         "norma": "trebep",
         "articulo": "75",
-        "apartado": "2"
+        "apartado": "2",
+        "version_boe": "20151031"
       }
     ],
     "temas": {
       "dipucadiz_aux_44": [],
-      "dipucadiz_admin": []
+      "dipucadiz_admin": [
+        "E18"
+      ]
     },
-    "estado": "pendiente"
+    "estado": "verificada",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 75.2 TREBEP: cuerpos y escalas se crean, modifican y suprimen por ley de las Cortes Generales o de las asambleas legislativas autonómicas.",
+      "texto_comprobado": "trebep art. 75.2 (versión 20151031)",
+      "nivel": "normal",
+      "huella": "f4c7ee7678061e7e"
+    },
+    "explicacion": "Art. 75.2 TREBEP: cuerpos y escalas se crean, modifican y suprimen por ley de las Cortes Generales o de las asambleas legislativas autonómicas.",
+    "explicacion_opciones": {
+      "a": "Se requiere ley, no reglamento (art. 75.2).",
+      "b": "Se requiere ley, no resolución administrativa (art. 75.2).",
+      "d": "Se requiere ley, no Real Decreto (art. 75.2)."
+    }
   },
   {
     "id": "OF-UCA-AUX-2024-E1-056",
@@ -2584,14 +2745,34 @@
     "referencias": [
       {
         "norma": "trebep",
-        "articulo": "76"
+        "articulo": "76",
+        "version_boe": "20151031"
       }
     ],
     "temas": {
-      "dipucadiz_aux_44": [],
-      "dipucadiz_admin": []
+      "dipucadiz_aux_44": [
+        "E01"
+      ],
+      "dipucadiz_admin": [
+        "E18"
+      ]
     },
-    "estado": "pendiente"
+    "estado": "verificada",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 76 TREBEP: los cuerpos y escalas se clasifican en grupos de acuerdo con la titulación exigida para el acceso.",
+      "texto_comprobado": "trebep art. 76 (versión 20151031)",
+      "nivel": "normal",
+      "huella": "990dc2d3002ae66d"
+    },
+    "explicacion": "Art. 76 TREBEP: los cuerpos y escalas se clasifican en grupos de acuerdo con la titulación exigida para el acceso.",
+    "explicacion_opciones": {
+      "a": "El criterio es la titulación, no el tipo de pruebas (art. 76).",
+      "b": "El criterio es la titulación (art. 76).",
+      "d": "El criterio es la titulación, no la categoría (art. 76)."
+    }
   },
   {
     "id": "OF-UCA-AUX-2024-E1-057",

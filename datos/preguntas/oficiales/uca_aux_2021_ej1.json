@@ -1240,7 +1240,9 @@
       "dipucadiz_aux_44": [
         "E11"
       ],
-      "dipucadiz_admin": []
+      "dipucadiz_admin": [
+        "E05"
+      ]
     },
     "estado": "verificada",
     "verificacion": {
@@ -1251,7 +1253,8 @@
       "nivel": "normal",
       "huella": "845beffe9e85738e"
     },
-    "explicacion": "Ley 40/2015 art. 38.3: cada Administración Pública determinará las condiciones e instrumentos de creación de sus sedes electrónicas."
+    "explicacion": "Ley 40/2015 art. 38.3: cada Administración Pública determinará las condiciones e instrumentos de creación de sus sedes electrónicas.",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "OF-UCA-AUX-2021-E1-027",
@@ -1287,7 +1290,9 @@
       "dipucadiz_aux_44": [
         "E11"
       ],
-      "dipucadiz_admin": []
+      "dipucadiz_admin": [
+        "E05"
+      ]
     },
     "estado": "verificada",
     "verificacion": {
@@ -1298,7 +1303,8 @@
       "nivel": "normal",
       "huella": "fe7a9e77f5ec5306"
     },
-    "explicacion": "Ley 40/2015 art. 38.1: la sede electrónica es aquella dirección electrónica, disponible para los ciudadanos a través de redes de telecomunicaciones, cuya titularidad corresponde a una Administración Pública o a organismos públicos o entidades de Derecho Público en el ejercicio de sus competencias."
+    "explicacion": "Ley 40/2015 art. 38.1: la sede electrónica es aquella dirección electrónica, disponible para los ciudadanos a través de redes de telecomunicaciones, cuya titularidad corresponde a una Administración Pública o a organismos públicos o entidades de Derecho Público en el ejercicio de sus competencias.",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "OF-UCA-AUX-2021-E1-028",
@@ -2351,15 +2357,34 @@
     "referencias": [
       {
         "norma": "trebep",
-        "articulo": "63"
+        "articulo": "63",
+        "version_boe": "20151031"
       }
     ],
     "temas": {
-      "dipucadiz_aux_44": [],
-      "dipucadiz_admin": []
+      "dipucadiz_aux_44": [
+        "E02"
+      ],
+      "dipucadiz_admin": [
+        "E17"
+      ]
     },
-    "estado": "pendiente",
-    "notas": "TREBEP comprobado contra fuentes/leyes/trebep (versión 2026): el contenido del artículo citado y la respuesta oficial siguen vigentes."
+    "estado": "verificada",
+    "notas": "TREBEP comprobado contra fuentes/leyes/trebep (versión 2026): el contenido del artículo citado y la respuesta oficial siguen vigentes. [2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 63.e TREBEP: la pena principal o accesoria de inhabilitación absoluta o especial para cargo público que tuviere carácter firme.",
+      "texto_comprobado": "trebep art. 63 (versión 20151031)",
+      "nivel": "normal",
+      "huella": "5db4e4f505eb8a7c"
+    },
+    "explicacion": "Art. 63.e TREBEP: la pena principal o accesoria de inhabilitación absoluta o especial para cargo público que tuviere carácter firme.",
+    "explicacion_opciones": {
+      "a": "La muerte no figura en el listado del art. 63.",
+      "b": "Debe ser firme; no basta con que sea provisional (art. 63.e).",
+      "c": "El ingreso en prisión no figura en el art. 63."
+    }
   },
   {
     "id": "OF-UCA-AUX-2021-E1-050",
@@ -2387,15 +2412,32 @@
     "referencias": [
       {
         "norma": "trebep",
-        "articulo": "59"
+        "articulo": "59",
+        "version_boe": "20151031"
       }
     ],
     "temas": {
       "dipucadiz_aux_44": [],
-      "dipucadiz_admin": []
+      "dipucadiz_admin": [
+        "E16"
+      ]
     },
-    "estado": "pendiente",
-    "notas": "TREBEP comprobado contra fuentes/leyes/trebep (versión 2026): el contenido del artículo citado y la respuesta oficial siguen vigentes."
+    "estado": "verificada",
+    "notas": "TREBEP comprobado contra fuentes/leyes/trebep (versión 2026): el contenido del artículo citado y la respuesta oficial siguen vigentes. [2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 59.1 TREBEP: cupo no inferior al 7 %, hasta alcanzar el 2 % de los efectivos totales, y al menos el 2 % de las plazas para discapacidad intelectual.",
+      "texto_comprobado": "trebep art. 59.1 (versión 20151031)",
+      "nivel": "normal",
+      "huella": "9caa0ea7ad896ecb"
+    },
+    "explicacion": "Art. 59.1 TREBEP: cupo no inferior al 7 %, hasta alcanzar el 2 % de los efectivos totales, y al menos el 2 % de las plazas para discapacidad intelectual.",
+    "explicacion_opciones": {
+      "a": "El cupo es del 7 %, no del 10 % (art. 59.1).",
+      "b": "El cupo es del 7 % y el objetivo del 2 %, no 33 % y 15 % (art. 59.1).",
+      "c": "El objetivo progresivo es el 2 % de los efectivos y el 2 % de plazas para discapacidad intelectual, no 10 % ni la mitad (art. 59.1)."
+    }
   },
   {
     "id": "OF-UCA-AUX-2021-E1-051",
@@ -2423,15 +2465,32 @@
     "referencias": [
       {
         "norma": "trebep",
-        "articulo": "60"
+        "articulo": "60",
+        "version_boe": "20151031"
       }
     ],
     "temas": {
       "dipucadiz_aux_44": [],
-      "dipucadiz_admin": []
+      "dipucadiz_admin": [
+        "E16"
+      ]
     },
-    "estado": "pendiente",
-    "notas": "TREBEP comprobado contra fuentes/leyes/trebep (versión 2026): el contenido del artículo citado y la respuesta oficial siguen vigentes."
+    "estado": "verificada",
+    "notas": "TREBEP comprobado contra fuentes/leyes/trebep (versión 2026): el contenido del artículo citado y la respuesta oficial siguen vigentes. [2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 60.2 TREBEP: no pueden formar parte de los órganos de selección el personal de elección o de designación política, los funcionarios interinos y el personal eventual.",
+      "texto_comprobado": "trebep art. 60.2 (versión 20151031)",
+      "nivel": "normal",
+      "huella": "b505489a8a3ce45d"
+    },
+    "explicacion": "Art. 60.2 TREBEP: no pueden formar parte de los órganos de selección el personal de elección o de designación política, los funcionarios interinos y el personal eventual.",
+    "explicacion_opciones": {
+      "a": "El personal laboral no está excluido (art. 60.2); lo está el eventual.",
+      "c": "Se excluye al personal de elección o designación política en general y al eventual, no al laboral (art. 60.2).",
+      "d": "El personal estatutario no figura en la exclusión; sí el eventual (art. 60.2)."
+    }
   },
   {
     "id": "OF-UCA-AUX-2021-E1-052",
@@ -2459,15 +2518,32 @@
     "referencias": [
       {
         "norma": "trebep",
-        "articulo": "55"
+        "articulo": "55",
+        "version_boe": "20151031"
       }
     ],
     "temas": {
       "dipucadiz_aux_44": [],
-      "dipucadiz_admin": []
+      "dipucadiz_admin": [
+        "E16"
+      ]
     },
-    "estado": "pendiente",
-    "notas": "TREBEP comprobado contra fuentes/leyes/trebep (versión 2026): el contenido del artículo citado y la respuesta oficial siguen vigentes."
+    "estado": "verificada",
+    "notas": "TREBEP comprobado contra fuentes/leyes/trebep (versión 2026): el contenido del artículo citado y la respuesta oficial siguen vigentes. [2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 55.1 TREBEP: todos los ciudadanos tienen derecho al acceso al empleo público según los principios de igualdad, mérito y capacidad.",
+      "texto_comprobado": "trebep art. 55.1 (versión 20151031)",
+      "nivel": "normal",
+      "huella": "d00b5f0333db0008"
+    },
+    "explicacion": "Art. 55.1 TREBEP: todos los ciudadanos tienen derecho al acceso al empleo público según los principios de igualdad, mérito y capacidad.",
+    "explicacion_opciones": {
+      "a": "No se limita a ciudadanos españoles ni habla de igualdad de género (art. 55.1).",
+      "c": "El principio constitucional es igualdad, no igualdad de género (art. 55.1).",
+      "d": "Todos los ciudadanos tienen el derecho (art. 55.1)."
+    }
   },
   {
     "id": "OF-UCA-AUX-2021-E1-053",
@@ -2495,15 +2571,32 @@
     "referencias": [
       {
         "norma": "trebep",
-        "articulo": "73"
+        "articulo": "73",
+        "version_boe": "20151031"
       }
     ],
     "temas": {
       "dipucadiz_aux_44": [],
-      "dipucadiz_admin": []
+      "dipucadiz_admin": [
+        "E18"
+      ]
     },
-    "estado": "pendiente",
-    "notas": "TREBEP comprobado contra fuentes/leyes/trebep (versión 2026): el contenido del artículo citado y la respuesta oficial siguen vigentes."
+    "estado": "verificada",
+    "notas": "TREBEP comprobado contra fuentes/leyes/trebep (versión 2026): el contenido del artículo citado y la respuesta oficial siguen vigentes. [2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 73.2 TREBEP: las Administraciones podrán asignar funciones distintas si son adecuadas a la clasificación, grado o categoría, cuando las necesidades del servicio lo justifiquen y sin merma retributiva.",
+      "texto_comprobado": "trebep art. 73.2 (versión 20151031)",
+      "nivel": "normal",
+      "huella": "de78928362045fdf"
+    },
+    "explicacion": "Art. 73.2 TREBEP: las Administraciones podrán asignar funciones distintas si son adecuadas a la clasificación, grado o categoría, cuando las necesidades del servicio lo justifiquen y sin merma retributiva.",
+    "explicacion_opciones": {
+      "b": "El art. 73.2 permite la asignación sin exigir el consentimiento del interesado.",
+      "c": "No prevé indemnización: se mantiene la retribución sin merma (art. 73.2).",
+      "d": "Exige que las necesidades del servicio lo justifiquen (art. 73.2)."
+    }
   },
   {
     "id": "OF-UCA-AUX-2021-E1-054",
@@ -2627,15 +2720,32 @@
     "referencias": [
       {
         "norma": "trebep",
-        "articulo": "70"
+        "articulo": "70",
+        "version_boe": "20151031"
       }
     ],
     "temas": {
       "dipucadiz_aux_44": [],
-      "dipucadiz_admin": []
+      "dipucadiz_admin": [
+        "E18"
+      ]
     },
-    "estado": "pendiente",
-    "notas": "TREBEP comprobado contra fuentes/leyes/trebep (versión 2026): el contenido del artículo citado y la respuesta oficial siguen vigentes."
+    "estado": "verificada",
+    "notas": "TREBEP comprobado contra fuentes/leyes/trebep (versión 2026): el contenido del artículo citado y la respuesta oficial siguen vigentes. [2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 70.1 TREBEP: la ejecución de la oferta de empleo público debe desarrollarse en el plazo improrrogable de tres años.",
+      "texto_comprobado": "trebep art. 70.1 (versión 20151031)",
+      "nivel": "normal",
+      "huella": "77ed7557282ccaf0"
+    },
+    "explicacion": "Art. 70.1 TREBEP: la ejecución de la oferta de empleo público debe desarrollarse en el plazo improrrogable de tres años.",
+    "explicacion_opciones": {
+      "a": "El plazo es de tres años, no uno (art. 70.1).",
+      "b": "Sí hay plazo: tres años improrrogables (art. 70.1).",
+      "c": "El plazo lo fija el TREBEP: tres años (art. 70.1)."
+    }
   },
   {
     "id": "OF-UCA-AUX-2021-E1-057",

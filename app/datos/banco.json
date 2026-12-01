@@ -1,7 +1,7 @@
 {
-  "generado": "2026-12-01T09:42:00",
-  "version": "64524b6b52",
-  "total": 1405,
+  "generado": "2026-12-01T11:27:58",
+  "version": "22e77e08d2",
+  "total": 1429,
   "preguntas": [
     {
       "id": "OF-ALGEC-AUX-2026-E1-004",
@@ -696,6 +696,98 @@
       },
       "bloques": [
         "lbrl:a22"
+      ]
+    },
+    {
+      "id": "OF-ALGEC-AUX-2026-E1-022",
+      "origen": "oficial",
+      "enunciado": "Según el Título X de la Ley de Bases del Régimen Local (LBRL), el régimen de organización de los municipios de gran población se aplica, entre otros supuestos:",
+      "opciones": {
+        "a": "A todos los municipios capitales de provincia, cualquiera que sea su población.",
+        "b": "A los municipios cuya población supere los 50.000 habitantes, en todo caso.",
+        "c": "Únicamente a los municipios capitales autonómicos, con independencia de otros supuestos.",
+        "d": "A los municipios cuya población supere los 250.000 habitantes."
+      },
+      "correcta": "d",
+      "explicacion": "Art. 121.1.a LBRL: el Título X se aplica a los municipios con población superior a 250.000 habitantes.",
+      "explicacion_opciones": {
+        "a": "Las capitales de provincia solo entran si superan 175.000 habitantes o si lo decide la Asamblea Legislativa (art. 121.1.b y c).",
+        "b": "El umbral general es 250.000 habitantes, no 50.000 (art. 121.1.a).",
+        "c": "No solo las capitales autonómicas: también las que superan 250.000 habitantes, y otros supuestos del art. 121.1."
+      },
+      "referencias": [
+        {
+          "norma": "lbrl",
+          "articulo": "121",
+          "apartado": "1",
+          "version_boe": "20031217"
+        }
+      ],
+      "temas": {
+        "dipucadiz_aux_44": [
+          "C07"
+        ],
+        "dipucadiz_admin": [
+          "C08"
+        ]
+      },
+      "fuente": {
+        "organismo": "Ayuntamiento de Algeciras",
+        "plaza": "Auxiliar Administrativo (12 plazas)",
+        "anio": 2026,
+        "ejercicio": 1,
+        "reserva": false,
+        "nombre": null,
+        "tipo": null
+      },
+      "bloques": [
+        "lbrl:a121"
+      ]
+    },
+    {
+      "id": "OF-ALGEC-AUX-2026-E1-023",
+      "origen": "oficial",
+      "enunciado": "De acuerdo con el Título X de la Ley de Bases del Régimen Local (LBRL), en los municipios de gran población, el número de miembros de la Junta de Gobierno Local (además del Alcalde) no podrá exceder de:",
+      "opciones": {
+        "a": "Un tercio del número legal de miembros del Pleno.",
+        "b": "La mitad del número legal de miembros del Pleno.",
+        "c": "Dos tercios del número legal de miembros del Pleno.",
+        "d": "Un cuarto del número legal de miembros del Pleno."
+      },
+      "correcta": "a",
+      "explicacion": "Art. 126.2 LBRL: el número de miembros de la Junta de Gobierno Local, además del Alcalde, no podrá exceder de un tercio del número legal de miembros del Pleno.",
+      "explicacion_opciones": {
+        "b": "Es un tercio, no la mitad (art. 126.2).",
+        "c": "Es un tercio, no dos tercios (art. 126.2).",
+        "d": "Es un tercio, no un cuarto (art. 126.2)."
+      },
+      "referencias": [
+        {
+          "norma": "lbrl",
+          "articulo": "126",
+          "apartado": "2",
+          "version_boe": "20130523"
+        }
+      ],
+      "temas": {
+        "dipucadiz_aux_44": [
+          "C07"
+        ],
+        "dipucadiz_admin": [
+          "C08"
+        ]
+      },
+      "fuente": {
+        "organismo": "Ayuntamiento de Algeciras",
+        "plaza": "Auxiliar Administrativo (12 plazas)",
+        "anio": 2026,
+        "ejercicio": 1,
+        "reserva": false,
+        "nombre": null,
+        "tipo": null
+      },
+      "bloques": [
+        "lbrl:a126"
       ]
     },
     {
@@ -3762,6 +3854,9 @@
       "temas": {
         "dipucadiz_aux_44": [
           "C02"
+        ],
+        "dipucadiz_admin": [
+          "C03"
         ]
       },
       "fuente": {
@@ -3800,6 +3895,9 @@
       "temas": {
         "dipucadiz_aux_44": [
           "C02"
+        ],
+        "dipucadiz_admin": [
+          "C03"
         ]
       },
       "fuente": {
@@ -4121,6 +4219,10 @@
       "temas": {
         "dipucadiz_aux_44": [
           "E04"
+        ],
+        "dipucadiz_admin": [
+          "E07",
+          "E08"
         ]
       },
       "fuente": {
@@ -4844,6 +4946,9 @@
       "temas": {
         "dipucadiz_aux_44": [
           "E06"
+        ],
+        "dipucadiz_admin": [
+          "E21"
         ]
       },
       "fuente": {
@@ -4881,6 +4986,9 @@
       "temas": {
         "dipucadiz_aux_44": [
           "E06"
+        ],
+        "dipucadiz_admin": [
+          "E21"
         ]
       },
       "fuente": {
@@ -5160,6 +5268,9 @@
       "temas": {
         "dipucadiz_aux_44": [
           "C02"
+        ],
+        "dipucadiz_admin": [
+          "C03"
         ]
       },
       "fuente": {
@@ -5438,6 +5549,9 @@
       "temas": {
         "dipucadiz_admin": [
           "E14"
+        ],
+        "dipucadiz_aux_44": [
+          "E08"
         ]
       },
       "fuente": {
@@ -6426,6 +6540,9 @@
       "temas": {
         "dipucadiz_aux_44": [
           "E01"
+        ],
+        "dipucadiz_admin": [
+          "E16"
         ]
       },
       "fuente": {
@@ -6463,6 +6580,9 @@
       "temas": {
         "dipucadiz_aux_44": [
           "E02"
+        ],
+        "dipucadiz_admin": [
+          "E16"
         ]
       },
       "fuente": {
@@ -7056,7 +7176,11 @@
           "version_boe": "20131230"
         }
       ],
-      "temas": {},
+      "temas": {
+        "dipucadiz_admin": [
+          "C08"
+        ]
+      },
       "fuente": {
         "organismo": "Ayuntamiento de Cádiz",
         "plaza": "Administrativo/a C1 (16 plazas, OEP 2023-2024-2025)",
@@ -7090,7 +7214,11 @@
           "version_boe": "20131230"
         }
       ],
-      "temas": {},
+      "temas": {
+        "dipucadiz_admin": [
+          "C08"
+        ]
+      },
       "fuente": {
         "organismo": "Ayuntamiento de Cádiz",
         "plaza": "Administrativo/a C1 (16 plazas, OEP 2023-2024-2025)",
@@ -7123,7 +7251,11 @@
           "version_boe": "20131230"
         }
       ],
-      "temas": {},
+      "temas": {
+        "dipucadiz_admin": [
+          "C08"
+        ]
+      },
       "fuente": {
         "organismo": "Ayuntamiento de Cádiz",
         "plaza": "Administrativo/a C1 (16 plazas, OEP 2023-2024-2025)",
@@ -7370,7 +7502,11 @@
           "version_boe": "19550715"
         }
       ],
-      "temas": {},
+      "temas": {
+        "dipucadiz_admin": [
+          "E24"
+        ]
+      },
       "fuente": {
         "organismo": "Ayuntamiento de Cádiz",
         "plaza": "Administrativo/a C1 (16 plazas, OEP 2023-2024-2025)",
@@ -7381,6 +7517,7 @@
         "tipo": null
       },
       "bloques": [
+        "rscl:aunico",
         "rscl:a1",
         "rscl:a23"
       ]
@@ -7488,7 +7625,11 @@
           "version_boe": "20091223"
         }
       ],
-      "temas": {},
+      "temas": {
+        "dipucadiz_admin": [
+          "C08"
+        ]
+      },
       "fuente": {
         "organismo": "Ayuntamiento de Cádiz",
         "plaza": "Administrativo/a C1 (16 plazas, OEP 2023-2024-2025)",
@@ -7665,6 +7806,9 @@
       "temas": {
         "dipucadiz_admin": [
           "E23"
+        ],
+        "dipucadiz_aux_44": [
+          "E09"
         ]
       },
       "fuente": {
@@ -8153,6 +8297,9 @@
       "temas": {
         "dipucadiz_admin": [
           "E14"
+        ],
+        "dipucadiz_aux_44": [
+          "E08"
         ]
       },
       "fuente": {
@@ -9730,7 +9877,9 @@
         "dipucadiz_admin": [
           "E10"
         ],
-        "dipucadiz_aux_44": []
+        "dipucadiz_aux_44": [
+          "E05"
+        ]
       },
       "fuente": {
         "organismo": "Diputación de Cádiz",
@@ -9820,7 +9969,9 @@
         "dipucadiz_admin": [
           "E28"
         ],
-        "dipucadiz_aux_44": []
+        "dipucadiz_aux_44": [
+          "E12"
+        ]
       },
       "fuente": {
         "organismo": "Diputación de Cádiz",
@@ -10276,7 +10427,9 @@
         "dipucadiz_admin": [
           "E10"
         ],
-        "dipucadiz_aux_44": []
+        "dipucadiz_aux_44": [
+          "E05"
+        ]
       },
       "fuente": {
         "organismo": "Diputación de Cádiz",
@@ -12323,7 +12476,9 @@
         }
       ],
       "temas": {
-        "dipucadiz_admin": [],
+        "dipucadiz_admin": [
+          "E16"
+        ],
         "dipucadiz_aux_44": [
           "E02"
         ]
@@ -13561,7 +13716,8 @@
         {
           "norma": "loreg",
           "articulo": "207",
-          "apartado": "2"
+          "apartado": "2",
+          "version_boe": "19990422"
         }
       ],
       "temas": {
@@ -13581,7 +13737,9 @@
         "nombre": null,
         "tipo": null
       },
-      "bloques": []
+      "bloques": [
+        "loreg:adoscientossiete"
+      ]
     },
     {
       "id": "OF-DIPU-AUX-2026-E1-A-036",
@@ -15591,6 +15749,9 @@
       "temas": {
         "dipucadiz_aux_44": [
           "C02"
+        ],
+        "dipucadiz_admin": [
+          "C04"
         ]
       },
       "fuente": {
@@ -16070,6 +16231,9 @@
         "dipucadiz_aux_44": [
           "C08",
           "E04"
+        ],
+        "dipucadiz_admin": [
+          "E05"
         ]
       },
       "fuente": {
@@ -16148,6 +16312,9 @@
         "dipucadiz_aux_44": [
           "C08",
           "E04"
+        ],
+        "dipucadiz_admin": [
+          "E05"
         ]
       },
       "fuente": {
@@ -16993,6 +17160,9 @@
       "temas": {
         "dipucadiz_admin": [
           "E23"
+        ],
+        "dipucadiz_aux_44": [
+          "E09"
         ]
       },
       "fuente": {
@@ -17190,6 +17360,9 @@
       "temas": {
         "dipucadiz_admin": [
           "E22"
+        ],
+        "dipucadiz_aux_44": [
+          "E09"
         ]
       },
       "fuente": {
@@ -17611,6 +17784,9 @@
       "temas": {
         "dipucadiz_aux_44": [
           "E11"
+        ],
+        "dipucadiz_admin": [
+          "E07"
         ]
       },
       "fuente": {
@@ -18459,6 +18635,10 @@
       "temas": {
         "dipucadiz_aux_44": [
           "E04"
+        ],
+        "dipucadiz_admin": [
+          "E07",
+          "E08"
         ]
       },
       "fuente": {
@@ -19710,6 +19890,57 @@
       ]
     },
     {
+      "id": "OF-SAS-ADM-2025-E1-009",
+      "origen": "oficial",
+      "enunciado": "Según la Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales, una empresa que tenga entre 2.001 y 3.000 trabajadores contará con:",
+      "opciones": {
+        "a": "7 Delegados de Prevención.",
+        "b": "6 Delegados de Prevención.",
+        "c": "5 Delegados de Prevención.",
+        "d": "4 Delegados de Prevención."
+      },
+      "correcta": "b",
+      "explicacion": "Art. 35.2 LPRL: de 2.001 a 3.000 trabajadores, 6 Delegados de Prevención.",
+      "explicacion_opciones": {
+        "a": "7 Delegados corresponden a 3.001-4.000 trabajadores (art. 35.2).",
+        "c": "5 Delegados corresponden a 1.001-2.000 trabajadores (art. 35.2).",
+        "d": "4 Delegados corresponden a 501-1.000 trabajadores (art. 35.2)."
+      },
+      "referencias": [
+        {
+          "norma": "lprl",
+          "articulo": "35",
+          "apartado": "2",
+          "version_boe": "19951110"
+        }
+      ],
+      "temas": {
+        "dipucadiz_aux_44": [],
+        "dipucadiz_admin": [
+          "C11"
+        ]
+      },
+      "fuente": {
+        "organismo": "Servicio Andaluz de Salud",
+        "plaza": "Administrativo/a (C1)",
+        "anio": 2025,
+        "ejercicio": 1,
+        "reserva": false,
+        "nombre": null,
+        "tipo": null
+      },
+      "bloques": [
+        "lprl:a35"
+      ],
+      "tambien_en": [
+        {
+          "organismo": "Servicio Andaluz de Salud",
+          "anio": 2025,
+          "id": "OF-SAS-AUX-2025-E1-015"
+        }
+      ]
+    },
+    {
       "id": "OF-SAS-ADM-2025-E1-011",
       "origen": "oficial",
       "enunciado": "Según la Ley 12/2007, de 26 de noviembre, para la promoción de la igualdad de género en Andalucía, el objeto de esta es:",
@@ -19985,7 +20216,10 @@
         "dipucadiz_aux_44": [
           "E04"
         ],
-        "dipucadiz_admin": []
+        "dipucadiz_admin": [
+          "E07",
+          "E08"
+        ]
       },
       "fuente": {
         "organismo": "Servicio Andaluz de Salud",
@@ -20873,6 +21107,52 @@
       },
       "bloques": [
         "ley39-2015:a76"
+      ]
+    },
+    {
+      "id": "OF-SAS-AUX-2025-E1-039",
+      "origen": "oficial",
+      "enunciado": "Según la Ley 40/2015, la delegación de competencias será revocable:",
+      "opciones": {
+        "a": "Nunca.",
+        "b": "En cualquier momento por el órgano que la haya conferido, pero con el visto bueno del órgano superior.",
+        "c": "En cualquier momento por el órgano que la haya conferido.",
+        "d": "En cualquier momento por el órgano superior al que la haya conferido."
+      },
+      "correcta": "c",
+      "explicacion": "Art. 9.6 Ley 40/2015: la delegación es revocable en cualquier momento por el órgano que la haya conferido.",
+      "explicacion_opciones": {
+        "a": "Sí es revocable (art. 9.6).",
+        "b": "No se exige visto bueno del órgano superior (art. 9.6).",
+        "d": "La revoca el órgano que la confirió, no el superior (art. 9.6)."
+      },
+      "referencias": [
+        {
+          "norma": "ley40-2015",
+          "articulo": "9",
+          "apartado": "6",
+          "version_boe": "20151002"
+        }
+      ],
+      "temas": {
+        "dipucadiz_aux_44": [
+          "C03"
+        ],
+        "dipucadiz_admin": [
+          "C04"
+        ]
+      },
+      "fuente": {
+        "organismo": "Servicio Andaluz de Salud",
+        "plaza": "Auxiliar Administrativo/a",
+        "anio": 2025,
+        "ejercicio": 1,
+        "reserva": false,
+        "nombre": null,
+        "tipo": null
+      },
+      "bloques": [
+        "ley40-2015:a9"
       ]
     },
     {
@@ -24157,6 +24437,9 @@
       "temas": {
         "dipucadiz_admin": [
           "E18"
+        ],
+        "dipucadiz_aux_44": [
+          "E01"
         ]
       },
       "fuente": {
@@ -24239,6 +24522,9 @@
       "temas": {
         "dipucadiz_admin": [
           "E18"
+        ],
+        "dipucadiz_aux_44": [
+          "E01"
         ]
       },
       "fuente": {
@@ -24556,6 +24842,9 @@
       "temas": {
         "dipucadiz_aux_44": [
           "E02"
+        ],
+        "dipucadiz_admin": [
+          "E16"
         ]
       },
       "fuente": {
@@ -25044,6 +25333,9 @@
       "temas": {
         "dipucadiz_admin": [
           "E28"
+        ],
+        "dipucadiz_aux_44": [
+          "E12"
         ]
       },
       "fuente": {
@@ -25483,6 +25775,9 @@
       "temas": {
         "dipucadiz_admin": [
           "C10"
+        ],
+        "dipucadiz_aux_44": [
+          "E09"
         ]
       },
       "fuente": {
@@ -26706,6 +27001,9 @@
       "temas": {
         "dipucadiz_aux_44": [
           "E06"
+        ],
+        "dipucadiz_admin": [
+          "E21"
         ]
       },
       "fuente": {
@@ -27502,6 +27800,9 @@
       "temas": {
         "dipucadiz_admin": [
           "E10"
+        ],
+        "dipucadiz_aux_44": [
+          "E05"
         ]
       },
       "fuente": {
@@ -27748,6 +28049,9 @@
       "temas": {
         "dipucadiz_admin": [
           "E10"
+        ],
+        "dipucadiz_aux_44": [
+          "E05"
         ]
       },
       "fuente": {
@@ -27785,6 +28089,9 @@
       "temas": {
         "dipucadiz_admin": [
           "E10"
+        ],
+        "dipucadiz_aux_44": [
+          "E05"
         ]
       },
       "fuente": {
@@ -29109,6 +29416,9 @@
       "temas": {
         "dipucadiz_admin": [
           "E10"
+        ],
+        "dipucadiz_aux_44": [
+          "E05"
         ]
       },
       "fuente": {
@@ -29146,6 +29456,9 @@
       "temas": {
         "dipucadiz_admin": [
           "E10"
+        ],
+        "dipucadiz_aux_44": [
+          "E05"
         ]
       },
       "fuente": {
@@ -29183,6 +29496,9 @@
       "temas": {
         "dipucadiz_admin": [
           "E10"
+        ],
+        "dipucadiz_aux_44": [
+          "E05"
         ]
       },
       "fuente": {
@@ -29220,6 +29536,9 @@
       "temas": {
         "dipucadiz_admin": [
           "E10"
+        ],
+        "dipucadiz_aux_44": [
+          "E05"
         ]
       },
       "fuente": {
@@ -29257,6 +29576,9 @@
       "temas": {
         "dipucadiz_admin": [
           "E10"
+        ],
+        "dipucadiz_aux_44": [
+          "E05"
         ]
       },
       "fuente": {
@@ -29738,6 +30060,9 @@
       "temas": {
         "dipucadiz_aux_44": [
           "E06"
+        ],
+        "dipucadiz_admin": [
+          "E21"
         ]
       },
       "fuente": {
@@ -30018,6 +30343,9 @@
       "temas": {
         "dipucadiz_aux_44": [
           "E08"
+        ],
+        "dipucadiz_admin": [
+          "E14"
         ]
       },
       "fuente": {
@@ -31209,6 +31537,141 @@
       ]
     },
     {
+      "id": "OF-UCA-AUX-2024-E1-023",
+      "origen": "oficial",
+      "enunciado": "Según el artículo 8 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público:",
+      "opciones": {
+        "a": "La delegación de competencias, las encomiendas de gestión, la delegación de firma y la avocación no suponen alteración de la titularidad de la competencia, aunque sí de los elementos determinantes de su ejercicio que en cada caso se prevén.",
+        "b": "Las encomiendas de gestión, la delegación de firma y la suplencia suponen alteración de la titularidad de la competencia, así como de los elementos determinantes de su ejercicio que en cada caso se prevén.",
+        "c": "La delegación de competencias, las encomiendas de gestión, la delegación de firma y la suplencia no suponen alteración de la titularidad de la competencia, aunque sí de los elementos determinantes de su ejercicio que en cada caso se prevén.",
+        "d": "Las encomiendas de gestión, la delegación de firma y la avocación suponen alteración de la titularidad de la competencia, así como de los elementos determinantes de su ejercicio que en cada caso se prevén."
+      },
+      "correcta": "c",
+      "explicacion": "Art. 8.1 Ley 40/2015: delegación, encomiendas de gestión, delegación de firma y suplencia no alteran la titularidad de la competencia.",
+      "explicacion_opciones": {
+        "a": "Incluye la avocación en lugar de la suplencia (art. 8.1).",
+        "b": "Esas figuras no alteran la titularidad de la competencia (art. 8.1) y falta la delegación de competencias.",
+        "d": "Ninguna de ellas altera la titularidad de la competencia (art. 8.1)."
+      },
+      "referencias": [
+        {
+          "norma": "ley40-2015",
+          "articulo": "8",
+          "version_boe": "20151002"
+        }
+      ],
+      "temas": {
+        "dipucadiz_aux_44": [
+          "C03"
+        ],
+        "dipucadiz_admin": [
+          "C04"
+        ]
+      },
+      "fuente": {
+        "organismo": "Universidad de Cádiz",
+        "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+        "anio": 2024,
+        "ejercicio": 1,
+        "reserva": false,
+        "nombre": null,
+        "tipo": null
+      },
+      "bloques": [
+        "ley40-2015:a8"
+      ]
+    },
+    {
+      "id": "OF-UCA-AUX-2024-E1-024",
+      "origen": "oficial",
+      "enunciado": "En el artículo 10 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público se establece en relación a la avocación:",
+      "opciones": {
+        "a": "En los supuestos de delegación de competencias en órganos no dependientes jerárquicamente, el conocimiento de un asunto podrá ser avocado únicamente por el órgano delegante.",
+        "b": "En los supuestos de delegación de competencias en órganos dependientes jerárquicamente, el conocimiento de un asunto podrá ser avocado únicamente por el órgano delegante.",
+        "c": "En los supuestos de delegación de competencias en órganos no dependientes jerárquicamente, el conocimiento de un asunto podrá ser avocado por cualquier órgano superior.",
+        "d": "En los supuestos de delegación de competencias en órganos no dependientes jerárquicamente, el conocimiento de un asunto no podrá ser avocado en ningún caso."
+      },
+      "correcta": "a",
+      "explicacion": "Art. 10.1, párrafo 2, Ley 40/2015: con delegación en órganos no dependientes jerárquicamente, solo el órgano delegante puede avocar.",
+      "explicacion_opciones": {
+        "b": "El supuesto legal es de órganos no dependientes jerárquicamente (art. 10.1).",
+        "c": "Solo puede avocar el delegante, no cualquier superior (art. 10.1).",
+        "d": "Sí puede avocarse, pero solo por el delegante (art. 10.1)."
+      },
+      "referencias": [
+        {
+          "norma": "ley40-2015",
+          "articulo": "10",
+          "version_boe": "20151002"
+        }
+      ],
+      "temas": {
+        "dipucadiz_aux_44": [
+          "C03"
+        ],
+        "dipucadiz_admin": [
+          "C04"
+        ]
+      },
+      "fuente": {
+        "organismo": "Universidad de Cádiz",
+        "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+        "anio": 2024,
+        "ejercicio": 1,
+        "reserva": false,
+        "nombre": null,
+        "tipo": null
+      },
+      "bloques": [
+        "ley40-2015:a10"
+      ]
+    },
+    {
+      "id": "OF-UCA-AUX-2024-E1-025",
+      "origen": "oficial",
+      "enunciado": "Según el artículo 13 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, en la forma que disponga cada Administración Pública, los titulares de los órganos administrativos podrán ser suplidos temporalmente en los supuestos de:",
+      "opciones": {
+        "a": "Vacante, ausencia o enfermedad, así como en los casos en que haya sido declarada su abstención o recusación, y otros casos previstos en la norma.",
+        "b": "Vacante, ausencia o enfermedad, exclusivamente.",
+        "c": "Sólo en los casos en los que haya sido declarada su abstención o recusación.",
+        "d": "Vacante, ausencia o enfermedad, así como en los casos en que haya sido declarada su abstención o recusación."
+      },
+      "correcta": "d",
+      "explicacion": "Art. 13.1 Ley 40/2015: suplencia en vacante, ausencia o enfermedad, y cuando se haya declarado abstención o recusación.",
+      "explicacion_opciones": {
+        "a": "Añade «otros casos previstos en la norma», que el art. 13.1 no recoge.",
+        "b": "También procede en abstención o recusación (art. 13.1).",
+        "c": "También procede en vacante, ausencia o enfermedad (art. 13.1)."
+      },
+      "referencias": [
+        {
+          "norma": "ley40-2015",
+          "articulo": "13",
+          "version_boe": "20151002"
+        }
+      ],
+      "temas": {
+        "dipucadiz_aux_44": [
+          "C03"
+        ],
+        "dipucadiz_admin": [
+          "C04"
+        ]
+      },
+      "fuente": {
+        "organismo": "Universidad de Cádiz",
+        "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+        "anio": 2024,
+        "ejercicio": 1,
+        "reserva": false,
+        "nombre": null,
+        "tipo": null
+      },
+      "bloques": [
+        "ley40-2015:a13"
+      ]
+    },
+    {
       "id": "OF-UCA-AUX-2024-E1-026",
       "origen": "oficial",
       "enunciado": "En relación al artículo 17 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, para la válida constitución del órgano, a efectos de la celebración de sesiones, deliberaciones y toma de acuerdos se requerirá:",
@@ -31309,7 +31772,9 @@
         "dipucadiz_aux_44": [
           "E11"
         ],
-        "dipucadiz_admin": []
+        "dipucadiz_admin": [
+          "E05"
+        ]
       },
       "fuente": {
         "organismo": "Universidad de Cádiz",
@@ -32152,7 +32617,9 @@
         "dipucadiz_aux_44": [
           "E01"
         ],
-        "dipucadiz_admin": []
+        "dipucadiz_admin": [
+          "E16"
+        ]
       },
       "fuente": {
         "organismo": "Universidad de Cádiz",
@@ -32191,7 +32658,9 @@
         "dipucadiz_aux_44": [
           "E02"
         ],
-        "dipucadiz_admin": []
+        "dipucadiz_admin": [
+          "E16"
+        ]
       },
       "fuente": {
         "organismo": "Universidad de Cádiz",
@@ -32204,6 +32673,273 @@
       },
       "bloques": [
         "trebep:a46"
+      ]
+    },
+    {
+      "id": "OF-UCA-AUX-2024-E1-051",
+      "origen": "oficial",
+      "enunciado": "¿Podrá eximirse el requisito de la nacionalidad en el acceso al empleo público según lo establecido en el art. 57.5 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público?",
+      "opciones": {
+        "a": "Sí, por razones de interés general.",
+        "b": "Sí, por razones de interés individual.",
+        "c": "No, la Constitución Española lo prohíbe.",
+        "d": "No, el TREBEP lo prohíbe."
+      },
+      "correcta": "a",
+      "explicacion": "Art. 57.5 TREBEP: solo por ley (Cortes o asambleas autonómicas) podrá eximirse del requisito de nacionalidad por razones de interés general para funcionarios.",
+      "explicacion_opciones": {
+        "b": "El motivo es el interés general, no el individual (art. 57.5).",
+        "c": "La Constitución no lo prohíbe; el art. 57.5 prevé la excepción por ley.",
+        "d": "El TREBEP lo permite por ley (art. 57.5)."
+      },
+      "referencias": [
+        {
+          "norma": "trebep",
+          "articulo": "57",
+          "apartado": "5",
+          "version_boe": "20151031"
+        }
+      ],
+      "temas": {
+        "dipucadiz_aux_44": [],
+        "dipucadiz_admin": [
+          "E16"
+        ]
+      },
+      "fuente": {
+        "organismo": "Universidad de Cádiz",
+        "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+        "anio": 2024,
+        "ejercicio": 1,
+        "reserva": false,
+        "nombre": null,
+        "tipo": null
+      },
+      "bloques": [
+        "trebep:a57"
+      ]
+    },
+    {
+      "id": "OF-UCA-AUX-2024-E1-052",
+      "origen": "oficial",
+      "enunciado": "Según el art. 60.1 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, ¿cómo serán los órganos de selección?",
+      "opciones": {
+        "a": "Consolidados.",
+        "b": "Solidarios.",
+        "c": "Colegiados.",
+        "d": "Mancomunados."
+      },
+      "correcta": "c",
+      "explicacion": "Art. 60.1 TREBEP: los órganos de selección serán colegiados.",
+      "explicacion_opciones": {
+        "a": "Son colegiados (art. 60.1).",
+        "b": "Son colegiados (art. 60.1).",
+        "d": "Son colegiados (art. 60.1)."
+      },
+      "referencias": [
+        {
+          "norma": "trebep",
+          "articulo": "60",
+          "apartado": "1",
+          "version_boe": "20151031"
+        }
+      ],
+      "temas": {
+        "dipucadiz_aux_44": [],
+        "dipucadiz_admin": [
+          "E16"
+        ]
+      },
+      "fuente": {
+        "organismo": "Universidad de Cádiz",
+        "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+        "anio": 2024,
+        "ejercicio": 1,
+        "reserva": false,
+        "nombre": null,
+        "tipo": null
+      },
+      "bloques": [
+        "trebep:a60"
+      ]
+    },
+    {
+      "id": "OF-UCA-AUX-2024-E1-053",
+      "origen": "oficial",
+      "enunciado": "Según el art. 61.6 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, ¿qué carácter tendrá la aplicación el sistema de concurso cuando se trate de seleccionar a los funcionarios de carrera?",
+      "opciones": {
+        "a": "Supletorio.",
+        "b": "Preceptivo.",
+        "c": "Excepcional.",
+        "d": "Complementario."
+      },
+      "correcta": "c",
+      "explicacion": "Art. 61.6 TREBEP: el sistema de concurso solo podrá aplicarse, con carácter excepcional, en virtud de ley.",
+      "explicacion_opciones": {
+        "a": "Es excepcional, no supletorio (art. 61.6).",
+        "b": "Es excepcional, no preceptivo (art. 61.6).",
+        "d": "Es excepcional, no complementario (art. 61.6)."
+      },
+      "referencias": [
+        {
+          "norma": "trebep",
+          "articulo": "61",
+          "apartado": "6",
+          "version_boe": "20151031"
+        }
+      ],
+      "temas": {
+        "dipucadiz_aux_44": [],
+        "dipucadiz_admin": [
+          "E16"
+        ]
+      },
+      "fuente": {
+        "organismo": "Universidad de Cádiz",
+        "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+        "anio": 2024,
+        "ejercicio": 1,
+        "reserva": false,
+        "nombre": null,
+        "tipo": null
+      },
+      "bloques": [
+        "trebep:a61"
+      ]
+    },
+    {
+      "id": "OF-UCA-AUX-2024-E1-054",
+      "origen": "oficial",
+      "enunciado": "¿Qué notas características definen la jubilación forzosa según el art. 67.3 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público?",
+      "opciones": {
+        "a": "Se declarará de oficio al cumplir el funcionario los sesenta y cinco años de edad.",
+        "b": "Se declarará de oficio al cumplir el funcionario los sesenta y siete años de edad.",
+        "c": "Se declarará a instancia de parte al cumplir el funcionario los sesenta y cinco años de edad.",
+        "d": "Se declarará a instancia de parte al cumplir el funcionario los sesenta y siete años de edad."
+      },
+      "correcta": "a",
+      "explicacion": "Art. 67.3 TREBEP: la jubilación forzosa se declara de oficio al cumplir los sesenta y cinco años (sin perjuicio del art. 67.4 sobre el Régimen General, que la pregunta no cita).",
+      "explicacion_opciones": {
+        "b": "El art. 67.3 fija 65 años, no 67.",
+        "c": "Se declara de oficio, no a instancia de parte (art. 67.3).",
+        "d": "Se declara de oficio y a los 65 años (art. 67.3)."
+      },
+      "referencias": [
+        {
+          "norma": "trebep",
+          "articulo": "67",
+          "apartado": "3",
+          "version_boe": "20151031"
+        }
+      ],
+      "temas": {
+        "dipucadiz_aux_44": [
+          "E02"
+        ],
+        "dipucadiz_admin": [
+          "E17"
+        ]
+      },
+      "fuente": {
+        "organismo": "Universidad de Cádiz",
+        "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+        "anio": 2024,
+        "ejercicio": 1,
+        "reserva": false,
+        "nombre": null,
+        "tipo": null
+      },
+      "bloques": [
+        "trebep:a67"
+      ]
+    },
+    {
+      "id": "OF-UCA-AUX-2024-E1-055",
+      "origen": "oficial",
+      "enunciado": "¿Cómo se crean, modifican y suprimen los cuerpos y escalas de funcionarios según el art. 75.2 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público?",
+      "opciones": {
+        "a": "Reglamentariamente.",
+        "b": "Por resolución del órgano superior competente.",
+        "c": "Por ley de las Cortes Generales o de las asambleas legislativas de las comunidades autónomas.",
+        "d": "Por Real Decreto."
+      },
+      "correcta": "c",
+      "explicacion": "Art. 75.2 TREBEP: cuerpos y escalas se crean, modifican y suprimen por ley de las Cortes Generales o de las asambleas legislativas autonómicas.",
+      "explicacion_opciones": {
+        "a": "Se requiere ley, no reglamento (art. 75.2).",
+        "b": "Se requiere ley, no resolución administrativa (art. 75.2).",
+        "d": "Se requiere ley, no Real Decreto (art. 75.2)."
+      },
+      "referencias": [
+        {
+          "norma": "trebep",
+          "articulo": "75",
+          "apartado": "2",
+          "version_boe": "20151031"
+        }
+      ],
+      "temas": {
+        "dipucadiz_aux_44": [],
+        "dipucadiz_admin": [
+          "E18"
+        ]
+      },
+      "fuente": {
+        "organismo": "Universidad de Cádiz",
+        "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+        "anio": 2024,
+        "ejercicio": 1,
+        "reserva": false,
+        "nombre": null,
+        "tipo": null
+      },
+      "bloques": [
+        "trebep:a75"
+      ]
+    },
+    {
+      "id": "OF-UCA-AUX-2024-E1-056",
+      "origen": "oficial",
+      "enunciado": "El art. 76 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público establece que los cuerpos y escalas se clasifican en grupos, de acuerdo con…:",
+      "opciones": {
+        "a": "El tipo de pruebas a superar para el acceso a los mismos.",
+        "b": "La fecha de nacimiento de quienes acceden a los mismos.",
+        "c": "La titulación exigida para el acceso a los mismos.",
+        "d": "La categoría exigida para el acceso a los mismos."
+      },
+      "correcta": "c",
+      "explicacion": "Art. 76 TREBEP: los cuerpos y escalas se clasifican en grupos de acuerdo con la titulación exigida para el acceso.",
+      "explicacion_opciones": {
+        "a": "El criterio es la titulación, no el tipo de pruebas (art. 76).",
+        "b": "El criterio es la titulación (art. 76).",
+        "d": "El criterio es la titulación, no la categoría (art. 76)."
+      },
+      "referencias": [
+        {
+          "norma": "trebep",
+          "articulo": "76",
+          "version_boe": "20151031"
+        }
+      ],
+      "temas": {
+        "dipucadiz_aux_44": [
+          "E01"
+        ],
+        "dipucadiz_admin": [
+          "E18"
+        ]
+      },
+      "fuente": {
+        "organismo": "Universidad de Cádiz",
+        "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+        "anio": 2024,
+        "ejercicio": 1,
+        "reserva": false,
+        "nombre": null,
+        "tipo": null
+      },
+      "bloques": [
+        "trebep:a76"
       ]
     },
     {
@@ -32443,6 +33179,94 @@
       },
       "bloques": [
         "ley39-2015:a124"
+      ]
+    },
+    {
+      "id": "OF-UCA-AUX-2024-E2-004",
+      "origen": "oficial",
+      "enunciado": "El Sr. Sánchez se plantea solicitar la prestación de su servicio como profesor titular universitario mediante teletrabajo. Según lo establecido en el Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, ¿qué debe tener en cuenta si decide solicitarlo? (Art. 47 bis del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público)",
+      "opciones": {
+        "a": "Que la prestación del servicio mediante teletrabajo habrá de ser expresamente autorizada y no será compatible con la modalidad presencial.",
+        "b": "Que, en todo caso, tendrá carácter voluntario y reversible salvo en supuestos excepcionales debidamente justificados.",
+        "c": "Que el personal que preste sus servicios mediante teletrabajo no tendrá los mismos deberes y derechos que el resto del personal que preste sus servicios en modalidad presencial.",
+        "d": "Que el personal que preste sus servicios mediante teletrabajo será el encargado de proporcionarse los medios tecnológicos necesarios para su actividad."
+      },
+      "correcta": "b",
+      "explicacion": "Art. 47 bis.2 TREBEP: el teletrabajo será voluntario y reversible salvo supuestos excepcionales debidamente justificados.",
+      "explicacion_opciones": {
+        "a": "Es compatible con la modalidad presencial (art. 47 bis.2).",
+        "c": "Tiene los mismos deberes y derechos (art. 47 bis.3).",
+        "d": "La Administración proporciona y mantiene los medios tecnológicos (art. 47 bis.4)."
+      },
+      "referencias": [
+        {
+          "norma": "trebep",
+          "articulo": "47bis",
+          "version_boe": "20200930"
+        }
+      ],
+      "temas": {
+        "dipucadiz_aux_44": [],
+        "dipucadiz_admin": [
+          "E16"
+        ]
+      },
+      "fuente": {
+        "organismo": "Universidad de Cádiz",
+        "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+        "anio": 2024,
+        "ejercicio": 2,
+        "reserva": false,
+        "nombre": null,
+        "tipo": null
+      },
+      "bloques": [
+        "trebep:a4-2"
+      ]
+    },
+    {
+      "id": "OF-UCA-AUX-2024-E2-006",
+      "origen": "oficial",
+      "enunciado": "Tras una fuerte discusión con el director de su Departamento, al Sr. Sánchez se le abre expediente disciplinario y éste, ocho días después, presenta la renuncia a su condición de funcionario para empezar una nueva etapa en su vida laboral. La Universidad de Cádiz no acepta su renuncia, ¿por qué? (Art. 64 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público)",
+      "opciones": {
+        "a": "Por manifestar su renuncia voluntaria por escrito.",
+        "b": "Por haber superado el plazo legalmente establecido para su presentación.",
+        "c": "Porque es el director del Departamento quien tiene que solicitar la renuncia al profesor Sánchez.",
+        "d": "Porque la renuncia voluntaria no puede ser aceptada cuando el funcionario está sujeto a expediente disciplinario."
+      },
+      "correcta": "d",
+      "explicacion": "Art. 64.2 TREBEP: no podrá aceptarse la renuncia cuando el funcionario esté sujeto a expediente disciplinario.",
+      "explicacion_opciones": {
+        "a": "La renuncia voluntaria por escrito es la forma válida (art. 64.1).",
+        "b": "El art. 64 no fija plazo de presentación.",
+        "c": "La renuncia la presenta el funcionario, no el director (art. 64.1)."
+      },
+      "referencias": [
+        {
+          "norma": "trebep",
+          "articulo": "64",
+          "version_boe": "20151031"
+        }
+      ],
+      "temas": {
+        "dipucadiz_aux_44": [
+          "E02"
+        ],
+        "dipucadiz_admin": [
+          "E17"
+        ]
+      },
+      "fuente": {
+        "organismo": "Universidad de Cádiz",
+        "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+        "anio": 2024,
+        "ejercicio": 2,
+        "reserva": false,
+        "nombre": null,
+        "tipo": null
+      },
+      "bloques": [
+        "trebep:a64"
       ]
     },
     {
@@ -33146,7 +33970,9 @@
         "nombre": null,
         "tipo": null
       },
-      "bloques": []
+      "bloques": [
+        "trrl:art25"
+      ]
     },
     {
       "id": "OF-DIPU-AUX21-2023-E1-A-011",
@@ -33211,7 +34037,10 @@
         "dipucadiz_aux_44": [
           "C02"
         ],
-        "dipucadiz_admin": []
+        "dipucadiz_admin": [
+          "C01",
+          "C03"
+        ]
       },
       "fuente": {
         "organismo": "Diputación de Cádiz",
@@ -33495,7 +34324,9 @@
         "dipucadiz_aux_44": [
           "E03"
         ],
-        "dipucadiz_admin": []
+        "dipucadiz_admin": [
+          "E06"
+        ]
       },
       "fuente": {
         "organismo": "Diputación de Cádiz",
@@ -34333,7 +35164,9 @@
         "dipucadiz_aux_44": [
           "E02"
         ],
-        "dipucadiz_admin": []
+        "dipucadiz_admin": [
+          "E16"
+        ]
       },
       "fuente": {
         "organismo": "Diputación de Cádiz",
@@ -34512,7 +35345,9 @@
         "nombre": null,
         "tipo": null
       },
-      "bloques": []
+      "bloques": [
+        "trrl:art52"
+      ]
     },
     {
       "id": "OF-DIPU-AUX21-2023-E1-A-R006",
@@ -35496,7 +36331,8 @@
         {
           "norma": "loreg",
           "articulo": "197",
-          "apartado": "2"
+          "apartado": "2",
+          "version_boe": "20250714"
         }
       ],
       "temas": {
@@ -35516,7 +36352,9 @@
         "nombre": null,
         "tipo": null
       },
-      "bloques": []
+      "bloques": [
+        "loreg:acientonoventaysiete"
+      ]
     },
     {
       "id": "OF-JEREZ-ADM-2023-E1-025",
@@ -35702,7 +36540,9 @@
       ],
       "temas": {
         "dipucadiz_aux_44": [],
-        "dipucadiz_admin": []
+        "dipucadiz_admin": [
+          "C08"
+        ]
       },
       "fuente": {
         "organismo": "Ayuntamiento de Jerez de la Frontera",
@@ -36497,6 +37337,9 @@
       "temas": {
         "dipucadiz_aux_44": [
           "E08"
+        ],
+        "dipucadiz_admin": [
+          "E14"
         ]
       },
       "fuente": {
@@ -36848,7 +37691,8 @@
         {
           "norma": "rd500-1990",
           "articulo": "30",
-          "apartado": "1"
+          "apartado": "1",
+          "version_boe": "19900427"
         }
       ],
       "temas": {
@@ -36868,7 +37712,9 @@
         "nombre": null,
         "tipo": null
       },
-      "bloques": []
+      "bloques": [
+        "rd500-1990:art30"
+      ]
     },
     {
       "id": "OF-JEREZ-ADM-2023-E1-068",
@@ -36884,7 +37730,8 @@
       "referencias": [
         {
           "norma": "rd500-1990",
-          "articulo": "52"
+          "articulo": "52",
+          "version_boe": "19900427"
         }
       ],
       "temas": {
@@ -36904,7 +37751,9 @@
         "nombre": null,
         "tipo": null
       },
-      "bloques": []
+      "bloques": [
+        "rd500-1990:art52"
+      ]
     },
     {
       "id": "OF-JEREZ-ADM-2023-E1-069",
@@ -37052,6 +37901,9 @@
       "temas": {
         "dipucadiz_admin": [
           "E18"
+        ],
+        "dipucadiz_aux_44": [
+          "E01"
         ]
       },
       "fuente": {
@@ -38338,7 +39190,8 @@
       "referencias": [
         {
           "norma": "rd500-1990",
-          "articulo": "52"
+          "articulo": "52",
+          "version_boe": "19900427"
         }
       ],
       "temas": {
@@ -38362,7 +39215,9 @@
         "id": "JEREZ-ADM-2023-E2-CASO",
         "texto": "Lola ha aprobado las oposiciones en para la plaza de administrativo-a (C1) del Ayuntamiento de Jerez de la Frontera. Una vez que ha tomado posesión de su plaza en un Servicio Municipal de este Ayuntamiento, es invitada a desayunar con sus compañeros y compañeras. Su jefa inmediata le encomienda el seguimiento de las siguientes tareas: 1. Dª Teresa, presentó el 15 de enero de 2023 en la oficina atención a la ciudadanía del Ayuntamiento de Jerez de la Frontera una solicitud de información pública. El Ayuntamiento de Jerez de la Frontera, el 10 de febrero, remite, por correo certificado, al domicilio indicado en su solicitud, la resolución concediendo el acceso a la información requerida y adjuntando la documentación. El Servicio de Correos realiza sendos intentos de notificación, el 12 de febrero a las 14:30 horas, resultando infructuoso, y el 14 de febrero a las 16:00 horas, haciéndose cargo de la notificación D. Anacleto, padre de Dª Teresa. 2. Por otra parte en el Ayto. de Jerez de la Fra. ha adjudicado un contrato de servicios a la empresa GESTIONA S.L., por procedimiento abierto, tramitación ordinaria. Los importes son los siguientes: Presupuesto base de licitación (IVA excluido): 400.000 € Presupuesto base de licitación (IVA incluido): 484.000 € Valor estimado: 400.000 € Importe de adjudicación (IVA incluido): 450.000€. 3. D. Ismael, presentó, el 14 de febrero de 2023, en la Oficina de Atención a la Ciudadanía una reclamación patrimonial, porque iba paseando por la Calle Larga y debido al mal estado del acerado, tuvo una caída que le produjo la rotura del tobillo. En relación a este supuesto se plantean las siguientes cuestiones:"
       },
-      "bloques": []
+      "bloques": [
+        "rd500-1990:art52"
+      ]
     },
     {
       "id": "OF-JEREZ-ADM-2023-E2-024",
@@ -40011,6 +40866,47 @@
       ]
     },
     {
+      "id": "OF-JEREZ-AUX-2023-E1-027",
+      "origen": "oficial",
+      "enunciado": "En una empresa con 100 trabajadores habrá:",
+      "opciones": {
+        "a": "2 Delegados de Prevención",
+        "b": "3 Delegados de Prevención",
+        "c": "1 Delegado de Prevención."
+      },
+      "correcta": "a",
+      "explicacion": "Art. 35.2 LPRL: de 50 a 100 trabajadores, 2 Delegados de Prevención.",
+      "explicacion_opciones": {
+        "b": "3 Delegados corresponden a 101-500 trabajadores (art. 35.2).",
+        "c": "Con 1 Delegado solo se cuenta en empresas de 31 a 49 trabajadores (art. 35.2, párrafo final)."
+      },
+      "referencias": [
+        {
+          "norma": "lprl",
+          "articulo": "35",
+          "version_boe": "19951110"
+        }
+      ],
+      "temas": {
+        "dipucadiz_aux_44": [],
+        "dipucadiz_admin": [
+          "C11"
+        ]
+      },
+      "fuente": {
+        "organismo": "Ayuntamiento de Jerez",
+        "plaza": "Auxiliar Administrativo (OEP 2020)",
+        "anio": 2023,
+        "ejercicio": 1,
+        "reserva": false,
+        "nombre": null,
+        "tipo": null
+      },
+      "bloques": [
+        "lprl:a35"
+      ]
+    },
+    {
       "id": "OF-JEREZ-AUX-2023-E1-028",
       "origen": "oficial",
       "enunciado": "Según el artículo 105 de la Constitución Española, el acceso de los ciudadanos a los archivos y registros será regulado por:",
@@ -40603,7 +41499,9 @@
         "dipucadiz_aux_44": [
           "E01"
         ],
-        "dipucadiz_admin": []
+        "dipucadiz_admin": [
+          "E16"
+        ]
       },
       "fuente": {
         "organismo": "Ayuntamiento de Jerez",
@@ -40757,7 +41655,9 @@
         }
       ],
       "temas": {
-        "dipucadiz_aux_44": [],
+        "dipucadiz_aux_44": [
+          "E09"
+        ],
         "dipucadiz_admin": [
           "C10"
         ]
@@ -40995,7 +41895,9 @@
         "dipucadiz_aux_44": [
           "E03"
         ],
-        "dipucadiz_admin": []
+        "dipucadiz_admin": [
+          "E06"
+        ]
       },
       "fuente": {
         "organismo": "Ayuntamiento de Jerez",
@@ -41148,7 +42050,9 @@
         }
       ],
       "temas": {
-        "dipucadiz_aux_44": [],
+        "dipucadiz_aux_44": [
+          "E05"
+        ],
         "dipucadiz_admin": [
           "E10"
         ]
@@ -41432,7 +42336,9 @@
         "dipucadiz_aux_44": [
           "E01"
         ],
-        "dipucadiz_admin": []
+        "dipucadiz_admin": [
+          "E16"
+        ]
       },
       "fuente": {
         "organismo": "Ayuntamiento de San Fernando",
@@ -42090,7 +42996,9 @@
         "dipucadiz_aux_44": [
           "E08"
         ],
-        "dipucadiz_admin": []
+        "dipucadiz_admin": [
+          "E14"
+        ]
       },
       "fuente": {
         "organismo": "Ayuntamiento de San Fernando",
@@ -43996,7 +44904,9 @@
         "dipucadiz_aux_44": [
           "E08"
         ],
-        "dipucadiz_admin": []
+        "dipucadiz_admin": [
+          "E14"
+        ]
       },
       "fuente": {
         "organismo": "Universidad de Cádiz",
@@ -47986,6 +48896,7 @@
         "tipo": null
       },
       "bloques": [
+        "rd203-2021:au",
         "rd203-2021:a1",
         "ley39-2015:a1",
         "ley40-2015:a1"
@@ -48559,7 +49470,9 @@
       ],
       "temas": {
         "dipucadiz_aux_44": [],
-        "dipucadiz_admin": []
+        "dipucadiz_admin": [
+          "E16"
+        ]
       },
       "fuente": {
         "organismo": "Ayuntamiento de Jerez",
@@ -48808,7 +49721,9 @@
         "dipucadiz_aux_44": [
           "E11"
         ],
-        "dipucadiz_admin": []
+        "dipucadiz_admin": [
+          "E05"
+        ]
       },
       "fuente": {
         "organismo": "Universidad de Cádiz",
@@ -48846,7 +49761,9 @@
         "dipucadiz_aux_44": [
           "E11"
         ],
-        "dipucadiz_admin": []
+        "dipucadiz_admin": [
+          "E01"
+        ]
       },
       "fuente": {
         "organismo": "Universidad de Cádiz",
@@ -49647,7 +50564,9 @@
         "dipucadiz_aux_44": [
           "E01"
         ],
-        "dipucadiz_admin": []
+        "dipucadiz_admin": [
+          "E16"
+        ]
       },
       "fuente": {
         "organismo": "Universidad de Cádiz",
@@ -49685,7 +50604,9 @@
         "dipucadiz_aux_44": [
           "E01"
         ],
-        "dipucadiz_admin": []
+        "dipucadiz_admin": [
+          "E16"
+        ]
       },
       "fuente": {
         "organismo": "Universidad de Cádiz",
@@ -49762,7 +50683,9 @@
         "dipucadiz_aux_44": [
           "E02"
         ],
-        "dipucadiz_admin": []
+        "dipucadiz_admin": [
+          "E16"
+        ]
       },
       "fuente": {
         "organismo": "Universidad de Cádiz",
@@ -49775,6 +50698,92 @@
       },
       "bloques": [
         "trebep:a39"
+      ]
+    },
+    {
+      "id": "OF-UCA-ADMPI-2021-E1-034",
+      "origen": "oficial",
+      "enunciado": "Según el texto refundido de la Ley del Estatuto Básico del Empleado Público, en las ofertas del empleo público se reservará un cupo para personas con discapacidad NO inferior al",
+      "opciones": {
+        "a": "9%",
+        "b": "5%",
+        "c": "7%",
+        "d": "2%"
+      },
+      "correcta": "c",
+      "explicacion": "Art. 59.1 TREBEP: cupo no inferior al siete por ciento de las vacantes para personas con discapacidad.",
+      "explicacion_opciones": {
+        "a": "El mínimo es el 7 %, no el 9 % (art. 59.1).",
+        "b": "El mínimo es el 7 %, no el 5 % (art. 59.1).",
+        "d": "El 2 % es el objetivo de efectivos totales, no el cupo de la oferta (art. 59.1)."
+      },
+      "referencias": [
+        {
+          "norma": "trebep",
+          "articulo": "59",
+          "version_boe": "20151031"
+        }
+      ],
+      "temas": {
+        "dipucadiz_aux_44": [],
+        "dipucadiz_admin": [
+          "E16"
+        ]
+      },
+      "fuente": {
+        "organismo": "Universidad de Cádiz",
+        "plaza": "Administrativo promoción interna (UCA/REC175GER/2020, C1)",
+        "anio": 2021,
+        "ejercicio": 1,
+        "reserva": false,
+        "nombre": null,
+        "tipo": null
+      },
+      "bloques": [
+        "trebep:a59"
+      ]
+    },
+    {
+      "id": "OF-UCA-ADMPI-2021-E1-035",
+      "origen": "oficial",
+      "enunciado": "Según el texto refundido de la Ley del Estatuto Básico del Empleado Público, los sistemas selectivos de funcionarios de carrera serán",
+      "opciones": {
+        "a": "Concurso y libre designación.",
+        "b": "Oposición y libre designación.",
+        "c": "Oposición y concurso-oposición.",
+        "d": "Concurso-oposición y libre designación."
+      },
+      "correcta": "c",
+      "explicacion": "Art. 61.6 TREBEP: los sistemas selectivos de funcionarios de carrera son oposición y concurso-oposición.",
+      "explicacion_opciones": {
+        "a": "El concurso solo se aplica excepcionalmente por ley; la libre designación no es sistema selectivo (art. 61.6).",
+        "b": "La libre designación no es sistema selectivo (art. 61.6).",
+        "d": "La libre designación no es sistema selectivo y falta la oposición (art. 61.6)."
+      },
+      "referencias": [
+        {
+          "norma": "trebep",
+          "articulo": "61",
+          "version_boe": "20151031"
+        }
+      ],
+      "temas": {
+        "dipucadiz_aux_44": [],
+        "dipucadiz_admin": [
+          "E16"
+        ]
+      },
+      "fuente": {
+        "organismo": "Universidad de Cádiz",
+        "plaza": "Administrativo promoción interna (UCA/REC175GER/2020, C1)",
+        "anio": 2021,
+        "ejercicio": 1,
+        "reserva": false,
+        "nombre": null,
+        "tipo": null
+      },
+      "bloques": [
+        "trebep:a61"
       ]
     },
     {
@@ -50683,7 +51692,9 @@
         "dipucadiz_aux_44": [
           "E11"
         ],
-        "dipucadiz_admin": []
+        "dipucadiz_admin": [
+          "E05"
+        ]
       },
       "fuente": {
         "organismo": "Universidad de Cádiz",
@@ -50721,7 +51732,9 @@
         "dipucadiz_aux_44": [
           "E11"
         ],
-        "dipucadiz_admin": []
+        "dipucadiz_admin": [
+          "E05"
+        ]
       },
       "fuente": {
         "organismo": "Universidad de Cádiz",
@@ -51493,6 +52506,223 @@
       ]
     },
     {
+      "id": "OF-UCA-AUX-2021-E1-049",
+      "origen": "oficial",
+      "enunciado": "Es causa de pérdida de la condición de funcionario de carrera, que establece el R. D. 5/2015 de 30 de octubre (artículo 63):",
+      "opciones": {
+        "a": "La pérdida de la vida.",
+        "b": "La pena principal o accesoria de inhabilitación absoluta o especial para cargo público que tuviere carácter firme o provisional.",
+        "c": "El ingreso en prisión.",
+        "d": "La pena principal o accesoria de inhabilitación absoluta o especial para cargo público que tuviere carácter firme."
+      },
+      "correcta": "d",
+      "explicacion": "Art. 63.e TREBEP: la pena principal o accesoria de inhabilitación absoluta o especial para cargo público que tuviere carácter firme.",
+      "explicacion_opciones": {
+        "a": "La muerte no figura en el listado del art. 63.",
+        "b": "Debe ser firme; no basta con que sea provisional (art. 63.e).",
+        "c": "El ingreso en prisión no figura en el art. 63."
+      },
+      "referencias": [
+        {
+          "norma": "trebep",
+          "articulo": "63",
+          "version_boe": "20151031"
+        }
+      ],
+      "temas": {
+        "dipucadiz_aux_44": [
+          "E02"
+        ],
+        "dipucadiz_admin": [
+          "E17"
+        ]
+      },
+      "fuente": {
+        "organismo": "Universidad de Cádiz",
+        "plaza": "Auxiliar Administrativo turno libre (UCA/REC34GER/2021, C2)",
+        "anio": 2021,
+        "ejercicio": 1,
+        "reserva": false,
+        "nombre": null,
+        "tipo": null
+      },
+      "bloques": [
+        "trebep:a63"
+      ]
+    },
+    {
+      "id": "OF-UCA-AUX-2021-E1-050",
+      "origen": "oficial",
+      "enunciado": "En la oferta pública de empleo, y en referencia a las personas con discapacidad, el Real Decreto Legislativo 5/2015, de 30 de octubre (artículo 59), establece que:",
+      "opciones": {
+        "a": "Se reservará un cupo no inferior al diez por ciento de las vacantes para ser cubiertas entre personas con discapacidad, de modo que progresivamente se alcance el dos por ciento de los efectivos totales en cada Administración Pública, de manera que, al menos, el dos por ciento de las plazas ofertadas lo sea para ser cubiertas por personas que acrediten discapacidad intelectual, (del treinta y tres por ciento) y el resto de las plazas ofertadas lo sea para personas que acrediten cualquier otro tipo de discapacidad.",
+        "b": "Se reservará un cupo no inferior al treinta y tres por ciento de las vacantes para ser cubiertas entre personas con discapacidad, de modo que progresivamente se alcance el quince por ciento de los efectivos totales en cada Administración Pública, de manera que, al menos, el dos por ciento de las plazas ofertadas lo sea para ser cubiertas por personas que acrediten discapacidad intelectual y el resto de las plazas ofertadas lo sea para personas que acrediten cualquier otro tipo de discapacidad",
+        "c": "Se reservará un cupo no inferior al siete por ciento de las vacantes para ser cubiertas entre personas con discapacidad, siempre que superen los procesos selectivos y acrediten su discapacidad y la compatibilidad con el desempeño de las tareas, de modo que progresivamente se alcance el diez por ciento de los efectivos totales en cada Administración Pública. La reserva del mínimo del siete por ciento se realizará de manera que, al menos, la mitad de las plazas ofertadas lo sea para ser cubiertas por personas que acrediten discapacidad intelectual y el resto de las plazas ofertadas lo sea para personas que acrediten cualquier otro tipo de discapacidad.",
+        "d": "Se reservará un cupo no inferior al siete por ciento de las vacantes para ser cubiertas entre personas con discapacidad, siempre que superen los procesos selectivos y acrediten su discapacidad y la compatibilidad con el desempeño de las tareas, de modo que progresivamente se alcance el dos por ciento de los efectivos totales en cada Administración Pública. La reserva del mínimo del siete por ciento se realizará de manera que, al menos, el dos por ciento de las plazas ofertadas lo sea para ser cubiertas por personas que acrediten discapacidad intelectual y el resto de las plazas ofertadas lo sea para personas que acrediten cualquier otro tipo de discapacidad."
+      },
+      "correcta": "d",
+      "explicacion": "Art. 59.1 TREBEP: cupo no inferior al 7 %, hasta alcanzar el 2 % de los efectivos totales, y al menos el 2 % de las plazas para discapacidad intelectual.",
+      "explicacion_opciones": {
+        "a": "El cupo es del 7 %, no del 10 % (art. 59.1).",
+        "b": "El cupo es del 7 % y el objetivo del 2 %, no 33 % y 15 % (art. 59.1).",
+        "c": "El objetivo progresivo es el 2 % de los efectivos y el 2 % de plazas para discapacidad intelectual, no 10 % ni la mitad (art. 59.1)."
+      },
+      "referencias": [
+        {
+          "norma": "trebep",
+          "articulo": "59",
+          "version_boe": "20151031"
+        }
+      ],
+      "temas": {
+        "dipucadiz_aux_44": [],
+        "dipucadiz_admin": [
+          "E16"
+        ]
+      },
+      "fuente": {
+        "organismo": "Universidad de Cádiz",
+        "plaza": "Auxiliar Administrativo turno libre (UCA/REC34GER/2021, C2)",
+        "anio": 2021,
+        "ejercicio": 1,
+        "reserva": false,
+        "nombre": null,
+        "tipo": null
+      },
+      "bloques": [
+        "trebep:a59"
+      ]
+    },
+    {
+      "id": "OF-UCA-AUX-2021-E1-051",
+      "origen": "oficial",
+      "enunciado": "Según el Real Decreto Legislativo 5/2015 (artículo 60), de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, no podrán formar parte de los órganos de selección:",
+      "opciones": {
+        "a": "El personal de elección o de designación política, los funcionarios interinos y el personal laboral.",
+        "b": "El personal de elección o de designación política, los funcionarios interinos y el personal eventual.",
+        "c": "El personal de elección de una administración distinta a la que convoca, los funcionarios interinos y el personal laboral.",
+        "d": "El personal de libre elección o de designación política, los funcionarios interinos y el personal estatutario de los Servicios de Salud."
+      },
+      "correcta": "b",
+      "explicacion": "Art. 60.2 TREBEP: no pueden formar parte de los órganos de selección el personal de elección o de designación política, los funcionarios interinos y el personal eventual.",
+      "explicacion_opciones": {
+        "a": "El personal laboral no está excluido (art. 60.2); lo está el eventual.",
+        "c": "Se excluye al personal de elección o designación política en general y al eventual, no al laboral (art. 60.2).",
+        "d": "El personal estatutario no figura en la exclusión; sí el eventual (art. 60.2)."
+      },
+      "referencias": [
+        {
+          "norma": "trebep",
+          "articulo": "60",
+          "version_boe": "20151031"
+        }
+      ],
+      "temas": {
+        "dipucadiz_aux_44": [],
+        "dipucadiz_admin": [
+          "E16"
+        ]
+      },
+      "fuente": {
+        "organismo": "Universidad de Cádiz",
+        "plaza": "Auxiliar Administrativo turno libre (UCA/REC34GER/2021, C2)",
+        "anio": 2021,
+        "ejercicio": 1,
+        "reserva": false,
+        "nombre": null,
+        "tipo": null
+      },
+      "bloques": [
+        "trebep:a60"
+      ]
+    },
+    {
+      "id": "OF-UCA-AUX-2021-E1-052",
+      "origen": "oficial",
+      "enunciado": "En el artículo 55, principios rectores, del Título IV del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público se establece que:",
+      "opciones": {
+        "a": "Todos los ciudadanos españoles tienen derecho al acceso al empleo público, de acuerdo con los principios constitucionales de igualdad de género, mérito y capacidad, y de acuerdo con lo previsto en el presente Estatuto y en el resto del ordenamiento jurídico.",
+        "b": "Todos los ciudadanos tienen derecho al acceso al empleo público de acuerdo con los principios constitucionales de igualdad, mérito y capacidad, y de acuerdo con lo previsto en el presente Estatuto y en el resto del ordenamiento jurídico.",
+        "c": "Todos los ciudadanos tienen derecho al acceso al empleo público de acuerdo con los principios constitucionales de igualdad de género, mérito y capacidad, y de acuerdo con lo previsto en el presente Estatuto y en el resto del ordenamiento jurídico.",
+        "d": "No todos los ciudadanos tienen igual derecho al acceso al empleo público, ya que el acceso está regulado en cada convocatoria, de acuerdo con lo previsto en el presente Estatuto y en el resto del ordenamiento jurídico"
+      },
+      "correcta": "b",
+      "explicacion": "Art. 55.1 TREBEP: todos los ciudadanos tienen derecho al acceso al empleo público según los principios de igualdad, mérito y capacidad.",
+      "explicacion_opciones": {
+        "a": "No se limita a ciudadanos españoles ni habla de igualdad de género (art. 55.1).",
+        "c": "El principio constitucional es igualdad, no igualdad de género (art. 55.1).",
+        "d": "Todos los ciudadanos tienen el derecho (art. 55.1)."
+      },
+      "referencias": [
+        {
+          "norma": "trebep",
+          "articulo": "55",
+          "version_boe": "20151031"
+        }
+      ],
+      "temas": {
+        "dipucadiz_aux_44": [],
+        "dipucadiz_admin": [
+          "E16"
+        ]
+      },
+      "fuente": {
+        "organismo": "Universidad de Cádiz",
+        "plaza": "Auxiliar Administrativo turno libre (UCA/REC34GER/2021, C2)",
+        "anio": 2021,
+        "ejercicio": 1,
+        "reserva": false,
+        "nombre": null,
+        "tipo": null
+      },
+      "bloques": [
+        "trebep:a55"
+      ]
+    },
+    {
+      "id": "OF-UCA-AUX-2021-E1-053",
+      "origen": "oficial",
+      "enunciado": "Conforme a lo estipulado en el artículo 73 del Real Decreto Legislativo 5/2015, de 30 de octubre:",
+      "opciones": {
+        "a": "Las Administraciones Públicas podrán asignar a su personal funciones, tareas o responsabilidades distintas a las correspondientes al puesto de trabajo que desempeñen siempre que resulten adecuadas a su clasificación, grado o categoría, cuando las necesidades del servicio lo justifiquen sin merma en las retribuciones",
+        "b": "Las Administraciones Públicas no podrán asignar a su personal funciones, tareas o responsabilidades distintas a las correspondientes al puesto de trabajo, que el personal asignado disponga de las que desempeñen siempre que resulten adecuadas a su clasificación, grado o categoría, cuando las necesidades del servicio lo justifiquen, sin el consentimiento del interesado y sin merma en las retribuciones.",
+        "c": "Las Administraciones Públicas que asignen a su personal funciones, tareas o responsabilidades distintas a las correspondientes al puesto de trabajo que desempeñen siempre que resulten adecuadas a su clasificación, grado o categoría, cuando las necesidades del servicio lo justifiquen, deberán indemnizar al interesado en la medida de las nuevas responsabilidades.",
+        "d": "Las Administraciones Públicas podrán asignar a su personal funciones, tareas o responsabilidades distintas a las correspondientes al puesto de trabajo que desempeñen siempre que resulten adecuadas a su clasificación, grado o categoría, sin que las necesidades del servicio lo justifiquen y sin merma en las retribuciones"
+      },
+      "correcta": "a",
+      "explicacion": "Art. 73.2 TREBEP: las Administraciones podrán asignar funciones distintas si son adecuadas a la clasificación, grado o categoría, cuando las necesidades del servicio lo justifiquen y sin merma retributiva.",
+      "explicacion_opciones": {
+        "b": "El art. 73.2 permite la asignación sin exigir el consentimiento del interesado.",
+        "c": "No prevé indemnización: se mantiene la retribución sin merma (art. 73.2).",
+        "d": "Exige que las necesidades del servicio lo justifiquen (art. 73.2)."
+      },
+      "referencias": [
+        {
+          "norma": "trebep",
+          "articulo": "73",
+          "version_boe": "20151031"
+        }
+      ],
+      "temas": {
+        "dipucadiz_aux_44": [],
+        "dipucadiz_admin": [
+          "E18"
+        ]
+      },
+      "fuente": {
+        "organismo": "Universidad de Cádiz",
+        "plaza": "Auxiliar Administrativo turno libre (UCA/REC34GER/2021, C2)",
+        "anio": 2021,
+        "ejercicio": 1,
+        "reserva": false,
+        "nombre": null,
+        "tipo": null
+      },
+      "bloques": [
+        "trebep:a73"
+      ]
+    },
+    {
       "id": "OF-UCA-AUX-2021-E1-054",
       "origen": "oficial",
       "enunciado": "En el artículo 79 del Real Decreto Legislativo 5/2015, de 30 de octubre, se establece que las leyes de Función Pública que se dicten en desarrollo del presente Estatuto establecerán el plazo mínimo de ocupación de los puestos obtenidos por concurso para poder participar en otros concursos de provisión de puestos de trabajo.",
@@ -51566,6 +52796,49 @@
       },
       "bloques": [
         "trebep:a81"
+      ]
+    },
+    {
+      "id": "OF-UCA-AUX-2021-E1-056",
+      "origen": "oficial",
+      "enunciado": "La ejecución de la oferta de empleo público (según el artículo 70 de Real Decreto Legislativo 5/2015, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público):",
+      "opciones": {
+        "a": "Debe desarrollarse en el plazo improrrogable de 1 año.",
+        "b": "No tiene plazo de desarrollo.",
+        "c": "Cada AAPP establecerá su plazo.",
+        "d": "Debe desarrollarse en el plazo improrrogable de 3 años."
+      },
+      "correcta": "d",
+      "explicacion": "Art. 70.1 TREBEP: la ejecución de la oferta de empleo público debe desarrollarse en el plazo improrrogable de tres años.",
+      "explicacion_opciones": {
+        "a": "El plazo es de tres años, no uno (art. 70.1).",
+        "b": "Sí hay plazo: tres años improrrogables (art. 70.1).",
+        "c": "El plazo lo fija el TREBEP: tres años (art. 70.1)."
+      },
+      "referencias": [
+        {
+          "norma": "trebep",
+          "articulo": "70",
+          "version_boe": "20151031"
+        }
+      ],
+      "temas": {
+        "dipucadiz_aux_44": [],
+        "dipucadiz_admin": [
+          "E18"
+        ]
+      },
+      "fuente": {
+        "organismo": "Universidad de Cádiz",
+        "plaza": "Auxiliar Administrativo turno libre (UCA/REC34GER/2021, C2)",
+        "anio": 2021,
+        "ejercicio": 1,
+        "reserva": false,
+        "nombre": null,
+        "tipo": null
+      },
+      "bloques": [
+        "trebep:a70"
       ]
     },
     {
@@ -54686,6 +55959,9 @@
       "temas": {
         "dipucadiz_admin": [
           "E19"
+        ],
+        "dipucadiz_aux_44": [
+          "E01"
         ]
       },
       "dificultad": 1,
@@ -54728,6 +56004,9 @@
       "temas": {
         "dipucadiz_admin": [
           "E19"
+        ],
+        "dipucadiz_aux_44": [
+          "E01"
         ]
       },
       "dificultad": 1,
@@ -54764,6 +56043,9 @@
       "temas": {
         "dipucadiz_admin": [
           "E19"
+        ],
+        "dipucadiz_aux_44": [
+          "E01"
         ]
       },
       "dificultad": 1,
@@ -54799,6 +56081,9 @@
       "temas": {
         "dipucadiz_admin": [
           "E19"
+        ],
+        "dipucadiz_aux_44": [
+          "E01"
         ]
       },
       "dificultad": 2,
@@ -54834,6 +56119,9 @@
       "temas": {
         "dipucadiz_admin": [
           "E19"
+        ],
+        "dipucadiz_aux_44": [
+          "E01"
         ]
       },
       "dificultad": 1,
@@ -54869,6 +56157,9 @@
       "temas": {
         "dipucadiz_admin": [
           "E19"
+        ],
+        "dipucadiz_aux_44": [
+          "E01"
         ]
       },
       "dificultad": 1,
@@ -54904,6 +56195,9 @@
       "temas": {
         "dipucadiz_admin": [
           "E19"
+        ],
+        "dipucadiz_aux_44": [
+          "E01"
         ]
       },
       "dificultad": 3,
@@ -54939,6 +56233,9 @@
       "temas": {
         "dipucadiz_admin": [
           "E19"
+        ],
+        "dipucadiz_aux_44": [
+          "E01"
         ]
       },
       "dificultad": 1,
@@ -55014,6 +56311,9 @@
       "temas": {
         "dipucadiz_admin": [
           "E19"
+        ],
+        "dipucadiz_aux_44": [
+          "E01"
         ]
       },
       "dificultad": 1,
@@ -55269,6 +56569,9 @@
       "temas": {
         "dipucadiz_admin": [
           "E19"
+        ],
+        "dipucadiz_aux_44": [
+          "E07"
         ]
       },
       "dificultad": 1,
@@ -55304,6 +56607,9 @@
       "temas": {
         "dipucadiz_admin": [
           "E19"
+        ],
+        "dipucadiz_aux_44": [
+          "E07"
         ]
       },
       "dificultad": 2,
@@ -55345,6 +56651,9 @@
       "temas": {
         "dipucadiz_admin": [
           "E19"
+        ],
+        "dipucadiz_aux_44": [
+          "E07"
         ]
       },
       "dificultad": 2,
@@ -57099,6 +58408,9 @@
       "temas": {
         "dipucadiz_admin": [
           "E28"
+        ],
+        "dipucadiz_aux_44": [
+          "E12"
         ]
       },
       "dificultad": 1,

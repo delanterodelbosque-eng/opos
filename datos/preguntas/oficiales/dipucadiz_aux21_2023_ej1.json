@@ -523,7 +523,7 @@
       ]
     },
     "estado": "verificada",
-    "notas": "Alegaciones desestimadas (fuera de temario; el tribunal lo situa en el tema 6 'La Provincia'). La clave b) remite al TRRL art. 25.1; la CE art. 141 tambien define la provincia.",
+    "notas": "Alegaciones desestimadas (fuera de temario; el tribunal lo situa en el tema 6 'La Provincia'). La clave b) remite al TRRL art. 25.1; la CE art. 141 tambien define la provincia. [2026-12-01] El índice de la norma ahora resuelve el artículo citado (títulos «Art N» / en letras): revisar contra el texto enlazado",
     "alegaciones": [
       {
         "resolucion": "Edicto del Órgano de Selección, sesión 5/12/2023",
@@ -531,12 +531,12 @@
       }
     ],
     "verificacion": {
-      "fecha": "2026-11-30",
+      "fecha": "2026-12-01",
       "resultado": "verificada",
-      "motivo": "Clave oficial confirmada con el texto vigente: trrl art. 25.1 (versión 19860422)",
+      "motivo": "TRRL art. 25.1 dice literalmente que el territorio se divide en cincuenta provincias. CE art. 25 regula otra materia; LBRL y ROF no lo dicen así. Única b).",
       "texto_comprobado": "trrl art. 25.1 (versión 19860422)",
       "nivel": "normal",
-      "huella": "27d8184059f93234"
+      "huella": "c9a74f5cedfb0e97"
     },
     "explicacion": "Art. 25.1 TRRL (RDLeg 781/1986): «El Territorio de la Nación española se divide en cincuenta provincias». La CE no lo dice en su art. 25 (que regula derechos), ni lo recogen el ROF ni la LBRL en estos términos."
   },
@@ -630,7 +630,10 @@
       "dipucadiz_aux_44": [
         "C02"
       ],
-      "dipucadiz_admin": []
+      "dipucadiz_admin": [
+        "C01",
+        "C03"
+      ]
     },
     "estado": "verificada",
     "verificacion": {
@@ -641,7 +644,8 @@
       "nivel": "normal",
       "huella": "de417ddc30f80764"
     },
-    "explicacion": "Art. 116.1 CE: una ley orgánica regulará los estados de alarma, de excepción y de sitio."
+    "explicacion": "Art. 116.1 CE: una ley orgánica regulará los estados de alarma, de excepción y de sitio.",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "OF-DIPU-AUX21-2023-E1-A-013",
@@ -1131,10 +1135,12 @@
       "dipucadiz_aux_44": [
         "E03"
       ],
-      "dipucadiz_admin": []
+      "dipucadiz_admin": [
+        "E06"
+      ]
     },
     "estado": "verificada",
-    "notas": "Alegaciones desestimadas (la ley permite pedir de nuevo el documento si no se puede recabar, art. 28.3 in fine; el tribunal sostiene que c) sigue siendo la unica correcta).",
+    "notas": "Alegaciones desestimadas (la ley permite pedir de nuevo el documento si no se puede recabar, art. 28.3 in fine; el tribunal sostiene que c) sigue siendo la unica correcta). [2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)",
     "alegaciones": [
       {
         "resolucion": "Edicto del Órgano de Selección, sesión 5/12/2023",
@@ -2582,7 +2588,9 @@
       "dipucadiz_aux_44": [
         "E02"
       ],
-      "dipucadiz_admin": []
+      "dipucadiz_admin": [
+        "E16"
+      ]
     },
     "estado": "verificada",
     "verificacion": {
@@ -2593,7 +2601,8 @@
       "nivel": "normal",
       "huella": "f61b582d4e2a7e9d"
     },
-    "explicacion": "Art. 33.1 TREBEP: la negociación colectiva se somete a los principios de legalidad, cobertura presupuestaria, obligatoriedad, buena fe negocial, publicidad y transparencia."
+    "explicacion": "Art. 33.1 TREBEP: la negociación colectiva se somete a los principios de legalidad, cobertura presupuestaria, obligatoriedad, buena fe negocial, publicidad y transparencia.",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "OF-DIPU-AUX21-2023-E1-A-R001",
@@ -2797,7 +2806,7 @@
       ]
     },
     "estado": "verificada",
-    "notas": "Alegaciones desestimadas (art. 52.2 TRRL: no son validos los acuerdos no reflejados en el libro de actas). La plantilla definitiva solo publica las reservas 1 a 3; las reservas 4 a 10 usan la clave provisional (ratificada al resolver alegaciones).",
+    "notas": "Alegaciones desestimadas (art. 52.2 TRRL: no son validos los acuerdos no reflejados en el libro de actas). La plantilla definitiva solo publica las reservas 1 a 3; las reservas 4 a 10 usan la clave provisional (ratificada al resolver alegaciones). [2026-12-01] El índice de la norma ahora resuelve el artículo citado (títulos «Art N» / en letras): revisar contra el texto enlazado",
     "alegaciones": [
       {
         "resolucion": "Edicto del Órgano de Selección, sesión 5/12/2023",
@@ -2805,12 +2814,12 @@
       }
     ],
     "verificacion": {
-      "fecha": "2026-11-30",
+      "fecha": "2026-12-01",
       "resultado": "verificada",
-      "motivo": "Clave oficial confirmada con el texto vigente: trrl art. 52.2 (versión 19860422)",
+      "motivo": "TRRL art. 52.2: no serán válidos los acuerdos no reflejados en el libro de actas. b) única; c) y a) no figuran en la ley; d) es contrario al art. 52. Reserva con clave provisional ratificada, coherente con la ley.",
       "texto_comprobado": "trrl art. 52.2 (versión 19860422)",
       "nivel": "normal",
-      "huella": "fd112f88c64ffeed"
+      "huella": "39870f592a619d06"
     },
     "explicacion": "Art. 52.2 TRRL: no son válidos los acuerdos no reflejados en el correspondiente libro de actas."
   },

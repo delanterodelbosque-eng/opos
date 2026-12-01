@@ -362,9 +362,26 @@
     ],
     "temas": {
       "dipucadiz_aux_44": [],
-      "dipucadiz_admin": []
+      "dipucadiz_admin": [
+        "C11"
+      ]
     },
-    "estado": "pendiente"
+    "estado": "verificada",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 35.2 LPRL: de 2.001 a 3.000 trabajadores, 6 Delegados de Prevención.",
+      "texto_comprobado": "lprl art. 35.2 (versión 19951110)",
+      "nivel": "normal",
+      "huella": "28444bc5c4b02037"
+    },
+    "explicacion": "Art. 35.2 LPRL: de 2.001 a 3.000 trabajadores, 6 Delegados de Prevención.",
+    "explicacion_opciones": {
+      "a": "7 Delegados corresponden a 3.001-4.000 trabajadores (art. 35.2).",
+      "c": "5 Delegados corresponden a 1.001-2.000 trabajadores (art. 35.2).",
+      "d": "4 Delegados corresponden a 501-1.000 trabajadores (art. 35.2)."
+    }
   },
   {
     "id": "OF-SAS-ADM-2025-E1-010",
@@ -1027,7 +1044,10 @@
       "dipucadiz_aux_44": [
         "E04"
       ],
-      "dipucadiz_admin": []
+      "dipucadiz_admin": [
+        "E07",
+        "E08"
+      ]
     },
     "estado": "verificada",
     "verificacion": {
@@ -1038,7 +1058,8 @@
       "nivel": "normal",
       "huella": "0b41b918584639bd"
     },
-    "explicacion": "Art. 96.3 LPAC: la Administración puede desestimar la solicitud de tramitación simplificada en el plazo de cinco días desde su presentación."
+    "explicacion": "Art. 96.3 LPAC: la Administración puede desestimar la solicitud de tramitación simplificada en el plazo de cinco días desde su presentación.",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "OF-SAS-ADM-2025-E1-027",

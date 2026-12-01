@@ -1106,7 +1106,8 @@
     "referencias": [
       {
         "norma": "rd500-1990",
-        "articulo": "52"
+        "articulo": "52",
+        "version_boe": "19900427"
       }
     ],
     "temas": {
@@ -1122,14 +1123,14 @@
       "id": "JEREZ-ADM-2023-E2-CASO",
       "texto": "Lola ha aprobado las oposiciones en para la plaza de administrativo-a (C1) del Ayuntamiento de Jerez de la Frontera. Una vez que ha tomado posesión de su plaza en un Servicio Municipal de este Ayuntamiento, es invitada a desayunar con sus compañeros y compañeras. Su jefa inmediata le encomienda el seguimiento de las siguientes tareas: 1. Dª Teresa, presentó el 15 de enero de 2023 en la oficina atención a la ciudadanía del Ayuntamiento de Jerez de la Frontera una solicitud de información pública. El Ayuntamiento de Jerez de la Frontera, el 10 de febrero, remite, por correo certificado, al domicilio indicado en su solicitud, la resolución concediendo el acceso a la información requerida y adjuntando la documentación. El Servicio de Correos realiza sendos intentos de notificación, el 12 de febrero a las 14:30 horas, resultando infructuoso, y el 14 de febrero a las 16:00 horas, haciéndose cargo de la notificación D. Anacleto, padre de Dª Teresa. 2. Por otra parte en el Ayto. de Jerez de la Fra. ha adjudicado un contrato de servicios a la empresa GESTIONA S.L., por procedimiento abierto, tramitación ordinaria. Los importes son los siguientes: Presupuesto base de licitación (IVA excluido): 400.000 € Presupuesto base de licitación (IVA incluido): 484.000 € Valor estimado: 400.000 € Importe de adjudicación (IVA incluido): 450.000€. 3. D. Ismael, presentó, el 14 de febrero de 2023, en la Oficina de Atención a la Ciudadanía una reclamación patrimonial, porque iba paseando por la Calle Larga y debido al mal estado del acerado, tuvo una caída que le produjo la rotura del tobillo. En relación a este supuesto se plantean las siguientes cuestiones:"
     },
-    "notas": "El enunciado atribuye las fases del gasto al TRLRHL; las cuatro fases estan en el art. 52 del RD 500/1990 (la retencion de credito no es fase de gestion). Clave oficial b).",
+    "notas": "El enunciado atribuye las fases del gasto al TRLRHL; las cuatro fases estan en el art. 52 del RD 500/1990 (la retencion de credito no es fase de gestion). Clave oficial b). [2026-12-01] El índice de la norma ahora resuelve el artículo citado (títulos «Art N» / en letras): revisar contra el texto enlazado",
     "verificacion": {
-      "fecha": "2026-11-30",
+      "fecha": "2026-12-01",
       "resultado": "verificada",
-      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
-      "texto_comprobado": "rd500-1990 art. 52",
+      "motivo": "Las fases son las cuatro del RD 500/1990 art. 52, que coinciden con TRLRHL art. 184.1 (el enunciado cita el TRLRHL: respuesta idéntica con ambas normas). a) añade retención de crédito, que no es fase; c) incompleta. b) única.",
+      "texto_comprobado": "rd500-1990 art. 52 (19900427); trlrhl art. 184.1 (20040309)",
       "nivel": "normal",
-      "huella": "b46c4c5eb7b32376"
+      "huella": "4f88e59c1aa7a7fc"
     },
     "explicacion": "Art. 52 RD 500/1990: las fases son autorización, disposición o compromiso, reconocimiento de la obligación y ordenación del pago. La retención de crédito no es una fase de gestión."
   },

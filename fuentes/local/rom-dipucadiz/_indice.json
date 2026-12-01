@@ -1,0 +1,867 @@
+{
+  "clave": "rom-dipucadiz",
+  "nombre": "Reglamento Orgánico de la Diputación Provincial de Cádiz",
+  "tipo": "local",
+  "url": "https://www.dipucadiz.es/export/sites/default/secretaria_general/.galerias-de-ficheros/legislacion/Reglamento-organico-DPCA-2023.pdf",
+  "autoridad": "Diputación de Cádiz / BOP de Cádiz",
+  "fecha_actualizacion": "20230411",
+  "descargado": "2026-12-01T11:21:58",
+  "bloques": [
+    {
+      "id": "pr",
+      "titulo": "Preámbulo y disposiciones iniciales",
+      "archivo": "pr.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "4bed3e660317fe94"
+    },
+    {
+      "id": "daprimer",
+      "titulo": "DISPOSICIÓN ADICIONAL PRIMER A 45",
+      "archivo": "daprimer.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "e4955394460a8ab4"
+    },
+    {
+      "id": "a1",
+      "titulo": "Artículo 1. El régimen organizativo y el funcionamiento de los órganos necesarios y.",
+      "archivo": "a1.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "ed86610b231939e3"
+    },
+    {
+      "id": "a2",
+      "titulo": "Artículo 2. Para la regulación de las materias de que trata este Reglamento, la prelación de.",
+      "archivo": "a2.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "0cf5444c9892924a"
+    },
+    {
+      "id": "a3",
+      "titulo": "Artículo 3. En la Diputación Provincial de Cádiz existen órganos necesarios y órganos.",
+      "archivo": "a3.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "98176985be4a1fd0"
+    },
+    {
+      "id": "a4",
+      "titulo": "Artículo 4. La determinación del número de miembros de las Corporaciones Locales, el.",
+      "archivo": "a4.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "0a9ee01685ea8902"
+    },
+    {
+      "id": "a5",
+      "titulo": "Artículo 5. El Diputado que resultare proclamado electo, deberá presentar la credencial ante la.",
+      "archivo": "a5.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "a4aa626945e51eb1"
+    },
+    {
+      "id": "a6",
+      "titulo": "Artículo 6. Quien ostente la condición de miembro de la Corporación quedará, no obstante,.",
+      "archivo": "a6.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "53047883991b9226"
+    },
+    {
+      "id": "a7",
+      "titulo": "Artículo 7. El Diputado perderá su condición de tal por las siguientes causas:.",
+      "archivo": "a7.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "59db1f38e381260b"
+    },
+    {
+      "id": "a8",
+      "titulo": "Artículo 8.",
+      "archivo": "a8.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "54817811e8a63b11"
+    },
+    {
+      "id": "a9",
+      "titulo": "Artículo 9.",
+      "archivo": "a9.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "865ac81b985ba79d"
+    },
+    {
+      "id": "a10",
+      "titulo": "Artículo 10. Los miembros de la Corporación que tengan dedicación parcial o exclusiva, serán.",
+      "archivo": "a10.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "8640bd19859ba409"
+    },
+    {
+      "id": "a11",
+      "titulo": "Artículo 11. Los miembros de la Diputación que no tengan dedicación parcial o exclusiva en.",
+      "archivo": "a11.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "203c46794cd8fd4e"
+    },
+    {
+      "id": "a12",
+      "titulo": "Artículo 12. Todos los Diputados Provinciales y sus familiares serán beneficiarios de un seguro.",
+      "archivo": "a12.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "f2c6c20595d1c2ba"
+    },
+    {
+      "id": "a13",
+      "titulo": "Artículo 13. bis. 4.",
+      "archivo": "a13.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "e1d17ad1cdea58c0"
+    },
+    {
+      "id": "a14",
+      "titulo": "Artículo 14. Son obligaciones de los miembros de esta Diputación:.",
+      "archivo": "a14.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "4fc33744cc6e283d"
+    },
+    {
+      "id": "a15",
+      "titulo": "Artículo 15.",
+      "archivo": "a15.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "caa37aef5f0a7281"
+    },
+    {
+      "id": "a16",
+      "titulo": "Artículo 16.",
+      "archivo": "a16.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "3ac37640e41987e0"
+    },
+    {
+      "id": "a17",
+      "titulo": "Artículo 17.",
+      "archivo": "a17.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "f4ebc8eee0cf443c"
+    },
+    {
+      "id": "a18",
+      "titulo": "Artículo 18.",
+      "archivo": "a18.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "07f19702dc764d26"
+    },
+    {
+      "id": "a19",
+      "titulo": "Artículo 19. bis. 12.",
+      "archivo": "a19.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "3e517be6a882e508"
+    },
+    {
+      "id": "a20",
+      "titulo": "Artículo 20. 1:“Los miembros de las Corporaciones Locales que no se integren en el grupo político que constituya la.",
+      "archivo": "a20.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "d9b13c5e1b0ac455"
+    },
+    {
+      "id": "a21",
+      "titulo": "Artículo 21. Los Grupos Políticos Provinciales se constituirán mediante escrito dirigido a la.",
+      "archivo": "a21.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "4b4a77ce2f6036ed"
+    },
+    {
+      "id": "a22",
+      "titulo": "Artículo 22.",
+      "archivo": "a22.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "049314e3f244c008"
+    },
+    {
+      "id": "a23",
+      "titulo": "Artículo 23. 16.",
+      "archivo": "a23.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "e7d1b8fe1e6ac704"
+    },
+    {
+      "id": "a24",
+      "titulo": "Artículo 24.",
+      "archivo": "a24.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "9f5b5edead5dfdef"
+    },
+    {
+      "id": "a25",
+      "titulo": "Artículo 25. 19.",
+      "archivo": "a25.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "866125957b3b0928"
+    },
+    {
+      "id": "a26",
+      "titulo": "Artículo 26. 20.",
+      "archivo": "a26.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "b7001691b91e8135"
+    },
+    {
+      "id": "a27",
+      "titulo": "Artículo 27.",
+      "archivo": "a27.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "62645ac34113c9a5"
+    },
+    {
+      "id": "a28",
+      "titulo": "Artículo 28.",
+      "archivo": "a28.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "4f5c96c4dcffe5d6"
+    },
+    {
+      "id": "a29",
+      "titulo": "Artículo 29.",
+      "archivo": "a29.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "303c1c032ac5ce61"
+    },
+    {
+      "id": "a30",
+      "titulo": "Artículo 30.",
+      "archivo": "a30.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "d56a602753143fa5"
+    },
+    {
+      "id": "a31",
+      "titulo": "Artículo 31. 21.",
+      "archivo": "a31.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "6070e10e400e1bc6"
+    },
+    {
+      "id": "a32",
+      "titulo": "Artículo 32.",
+      "archivo": "a32.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "4ed7290fe24c54ee"
+    },
+    {
+      "id": "a33",
+      "titulo": "Artículo 33.",
+      "archivo": "a33.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "d4be73fd8474ea48"
+    },
+    {
+      "id": "a34",
+      "titulo": "Artículo 34.",
+      "archivo": "a34.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "596ddf235ce7b62a"
+    },
+    {
+      "id": "a35",
+      "titulo": "Artículo 35.",
+      "archivo": "a35.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "a064635260b640a7"
+    },
+    {
+      "id": "a36",
+      "titulo": "Artículo 36.",
+      "archivo": "a36.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "de3ce6dc06ce9559"
+    },
+    {
+      "id": "a37",
+      "titulo": "Artículo 37.",
+      "archivo": "a37.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "849071f31c9dab55"
+    },
+    {
+      "id": "a38",
+      "titulo": "Artículo 38.",
+      "archivo": "a38.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "fe4662ce33b012b6"
+    },
+    {
+      "id": "a39",
+      "titulo": "Artículo 39.",
+      "archivo": "a39.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "4a753876db6d8364"
+    },
+    {
+      "id": "a40",
+      "titulo": "Artículo 40.",
+      "archivo": "a40.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "2f5731e0163060af"
+    },
+    {
+      "id": "a41",
+      "titulo": "Artículo 41.",
+      "archivo": "a41.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "a0daa15de80f2bcd"
+    },
+    {
+      "id": "a42",
+      "titulo": "Artículo 42.",
+      "archivo": "a42.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "7538a3932f323180"
+    },
+    {
+      "id": "a43",
+      "titulo": "Artículo 43.",
+      "archivo": "a43.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "dbedc8f131391a2c"
+    },
+    {
+      "id": "a56",
+      "titulo": "Artículo 56.",
+      "archivo": "a56.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "18637098685131cd"
+    },
+    {
+      "id": "a44",
+      "titulo": "Artículo 44.",
+      "archivo": "a44.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "dce25f576505b751"
+    },
+    {
+      "id": "a45",
+      "titulo": "Artículo 45.",
+      "archivo": "a45.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "013a4f1887defff7"
+    },
+    {
+      "id": "a46",
+      "titulo": "Artículo 46.",
+      "archivo": "a46.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "1b1d210b0643bff1"
+    },
+    {
+      "id": "a47",
+      "titulo": "Artículo 47. El Pleno de la Diputación está integrado por todos los diputados y es presidido por.",
+      "archivo": "a47.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "bc412ec4628cd8fa"
+    },
+    {
+      "id": "a48",
+      "titulo": "Artículo 48.",
+      "archivo": "a48.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "4add02ad7916477e"
+    },
+    {
+      "id": "a119",
+      "titulo": "Artículo 119.",
+      "archivo": "a119.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "1e8d0c6c6d3aa290"
+    },
+    {
+      "id": "a49",
+      "titulo": "Artículo 49.",
+      "archivo": "a49.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "c2057b5b438e05f8"
+    },
+    {
+      "id": "a50",
+      "titulo": "Artículo 50.",
+      "archivo": "a50.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "841bfbbf91d728c1"
+    },
+    {
+      "id": "a51",
+      "titulo": "Artículo 51.",
+      "archivo": "a51.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "56b93f095535ed4b"
+    },
+    {
+      "id": "a52",
+      "titulo": "Artículo 52.",
+      "archivo": "a52.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "c31d8e6a081680e0"
+    },
+    {
+      "id": "a53",
+      "titulo": "Artículo 53.",
+      "archivo": "a53.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "a64934625468d9e8"
+    },
+    {
+      "id": "a54",
+      "titulo": "Artículo 54.",
+      "archivo": "a54.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "100a27a5f491d1a2"
+    },
+    {
+      "id": "a55",
+      "titulo": "Artículo 55.",
+      "archivo": "a55.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "3188d081ed71d247"
+    },
+    {
+      "id": "a57",
+      "titulo": "Artículo 57.",
+      "archivo": "a57.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "bfb9ee10eb8785c7"
+    },
+    {
+      "id": "a58",
+      "titulo": "Artículo 58.",
+      "archivo": "a58.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "d4cd8ad463b9b161"
+    },
+    {
+      "id": "a59",
+      "titulo": "Artículo 59.",
+      "archivo": "a59.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "3a809a1ba56ecaf4"
+    },
+    {
+      "id": "a60",
+      "titulo": "Artículo 60.",
+      "archivo": "a60.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "470a360c979d640e"
+    },
+    {
+      "id": "a61",
+      "titulo": "Artículo 61.",
+      "archivo": "a61.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "bdd78352599c9dd2"
+    },
+    {
+      "id": "a62",
+      "titulo": "Artículo 62.",
+      "archivo": "a62.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "e99c98f43720de24"
+    },
+    {
+      "id": "a63",
+      "titulo": "Artículo 63.",
+      "archivo": "a63.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "bef1bdd96be9d13e"
+    },
+    {
+      "id": "a64",
+      "titulo": "Artículo 64.",
+      "archivo": "a64.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "2520f6873a7e26ba"
+    },
+    {
+      "id": "a65",
+      "titulo": "Artículo 65.",
+      "archivo": "a65.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "17d7710f0eb72af0"
+    },
+    {
+      "id": "a66",
+      "titulo": "Artículo 66.",
+      "archivo": "a66.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "f8259148aa4bb662"
+    },
+    {
+      "id": "a67",
+      "titulo": "Artículo 67.",
+      "archivo": "a67.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "8faee8e452e8bec0"
+    },
+    {
+      "id": "a68",
+      "titulo": "Artículo 68.",
+      "archivo": "a68.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "605e47ed95c446b4"
+    },
+    {
+      "id": "a69",
+      "titulo": "Artículo 69.",
+      "archivo": "a69.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "3d6881f00bdb063c"
+    },
+    {
+      "id": "a70",
+      "titulo": "Artículo 70.",
+      "archivo": "a70.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "8d737d6be1cffe6c"
+    },
+    {
+      "id": "a71",
+      "titulo": "Artículo 71.",
+      "archivo": "a71.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "1507e3d2b3af2a88"
+    },
+    {
+      "id": "a72",
+      "titulo": "Artículo 72.",
+      "archivo": "a72.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "42c890cc2f16396e"
+    },
+    {
+      "id": "a73",
+      "titulo": "Artículo 73.",
+      "archivo": "a73.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "c2a98f9f1455e6dd"
+    },
+    {
+      "id": "a74",
+      "titulo": "Artículo 74.",
+      "archivo": "a74.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "01c461ea917f235a"
+    },
+    {
+      "id": "a75",
+      "titulo": "Artículo 75.",
+      "archivo": "a75.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "ba86325fe5957ad3"
+    },
+    {
+      "id": "a76",
+      "titulo": "Artículo 76.",
+      "archivo": "a76.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "d7d9155f43f32d8e"
+    },
+    {
+      "id": "a77",
+      "titulo": "Artículo 77.",
+      "archivo": "a77.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "390777da9908f473"
+    },
+    {
+      "id": "a78",
+      "titulo": "Artículo 78.",
+      "archivo": "a78.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "71d72d05f809a7bf"
+    },
+    {
+      "id": "a79",
+      "titulo": "Artículo 79.",
+      "archivo": "a79.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "554c1134bfa46bdf"
+    },
+    {
+      "id": "a80",
+      "titulo": "Artículo 80. 31.",
+      "archivo": "a80.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "7015bda03464f089"
+    },
+    {
+      "id": "a81",
+      "titulo": "Artículo 81.",
+      "archivo": "a81.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "a22ff9f2528916d2"
+    },
+    {
+      "id": "a82",
+      "titulo": "Artículo 82.",
+      "archivo": "a82.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "8b1c7b08a749c7a8"
+    },
+    {
+      "id": "a83",
+      "titulo": "Artículo 83.",
+      "archivo": "a83.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "4fe5d942a5ec248b"
+    },
+    {
+      "id": "a84",
+      "titulo": "Artículo 84.",
+      "archivo": "a84.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "ef65eb38ac6bb1d1"
+    },
+    {
+      "id": "a85",
+      "titulo": "Artículo 85.",
+      "archivo": "a85.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "5252178784c8d4db"
+    },
+    {
+      "id": "a86",
+      "titulo": "Artículo 86.",
+      "archivo": "a86.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "ad23538f05e3a337"
+    },
+    {
+      "id": "a87",
+      "titulo": "Artículo 87.",
+      "archivo": "a87.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "93853cc3bcdbe953"
+    },
+    {
+      "id": "a88",
+      "titulo": "Artículo 88.",
+      "archivo": "a88.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "741a5e8bf2364dc5"
+    },
+    {
+      "id": "a89",
+      "titulo": "Artículo 89.",
+      "archivo": "a89.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "702b33a753059535"
+    },
+    {
+      "id": "a90",
+      "titulo": "Artículo 90.",
+      "archivo": "a90.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "d8de7602fc86b5dc"
+    },
+    {
+      "id": "a91",
+      "titulo": "Artículo 91.",
+      "archivo": "a91.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "abecfd851319ccd7"
+    },
+    {
+      "id": "a92",
+      "titulo": "Artículo 92.",
+      "archivo": "a92.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "044b9f390d0b5f3f"
+    },
+    {
+      "id": "a93",
+      "titulo": "Artículo 93.",
+      "archivo": "a93.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "94b15f8612b82072"
+    },
+    {
+      "id": "a94",
+      "titulo": "Artículo 94. El Secretario General irá dando lectura a los epígrafes de los asuntos incluidos en.",
+      "archivo": "a94.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "49c0763c73d8cd32"
+    },
+    {
+      "id": "a95",
+      "titulo": "Artículo 95.",
+      "archivo": "a95.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "6aaaa387566e50af"
+    },
+    {
+      "id": "a96",
+      "titulo": "Artículo 96.",
+      "archivo": "a96.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "157fc0e7a9ce8584"
+    },
+    {
+      "id": "a97",
+      "titulo": "Artículo 97.",
+      "archivo": "a97.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "452f236e9109391f"
+    },
+    {
+      "id": "a98",
+      "titulo": "Artículo 98.",
+      "archivo": "a98.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "26fc1ca44d17395e"
+    },
+    {
+      "id": "a99",
+      "titulo": "Artículo 99.",
+      "archivo": "a99.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "0828168507f8a19c"
+    },
+    {
+      "id": "da1",
+      "titulo": "Disposición Adicional 1 del presente reglamento.36",
+      "archivo": "da1.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "ae8fd517dcda1cc1"
+    },
+    {
+      "id": "a132",
+      "titulo": "Artículo 132.",
+      "archivo": "a132.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "103cdd2172de6672"
+    },
+    {
+      "id": "a133",
+      "titulo": "Artículo 133. 37.",
+      "archivo": "a133.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "af4172a34bca4ec1"
+    },
+    {
+      "id": "a136",
+      "titulo": "Artículo 136.",
+      "archivo": "a136.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "ae0e3b816477c029"
+    },
+    {
+      "id": "dtprimer",
+      "titulo": "DISPOSICIÓN TRANSITORIA PRIMERA. En tanto no estén habilitados los medios",
+      "archivo": "dtprimer.md",
+      "fecha_version": "20230411",
+      "fecha_actualizacion": "20230411",
+      "hash": "ce2fe4a94371949a"
+    }
+  ]
+}

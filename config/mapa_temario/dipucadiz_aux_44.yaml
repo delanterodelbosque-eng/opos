@@ -1,126 +1,251 @@
-# Mapa tema -> normas y artículos para dipucadiz_aux_44.
-# ESTADO: BORRADOR. Lo propuso Claude a partir de los títulos de los temas; el usuario debe revisarlo
-# tema a tema contra el Anexo I antes de generar preguntas (cambiar estado a "revisado").
-# Formato de artículos: "13", "13-33", "21bis". "da1" = disposición adicional 1ª, "dt" transitoria, "df" final.
-estado: borrador
+# Mapa tema -> normas y artículos PROPUESTO para dipucadiz_aux_44 (Auxiliar Administrativo C2, 44 plazas).
+# ESTADO: PROPUESTO (2026-12-01). No sustituye a config/mapa_temario/dipucadiz_aux_44.yaml hasta que una persona
+# lo revise junto con informes/mapa_dudas_dipucadiz_aux_44.md.
+# Criterios: (1) el artículo corresponde al título del tema, o los tribunales lo preguntan de forma reiterada en
+# ese tema y encaja razonablemente; (2) nada de leyes enteras: capítulos o rangos coherentes con el epígrafe;
+# (3) un artículo en dos temas solo si ambos títulos lo justifican; (4) nivel C2: menos profundo que el C1.
+# Evidencia usada: informes/mapa_evidencias.json y, sobre todo, los dos exámenes oficiales de Auxiliar de la
+# Diputación (21 plazas 2023 y 2026), que encajan casi por completo en los 24 temas.
+# Títulos: ya son los literales del Anexo I (fuentes/local/bases/dipucadiz_aux_44_bases.txt); revisado contra ellos el 2026-12-01.
+# Formato: "13", "13-33", "21bis", "da1", "preambulo". En trrl los artículos se citan por id de bloque
+# ("art25") porque su índice titula "Art 25" y el rango numérico no se expande (ver informe).
+estado: propuesto
 convocatoria: dipucadiz_aux_44
 
 temas:
   C01:
-    estado: borrador
+    estado: propuesto
     normas:
-      - {norma: ce, articulos: ["1-9", "10-55", "166-169"], nota: "Título preliminar, Título I, reforma constitucional (estructura)"}
+      - {norma: ce, articulos: ["1-9", "10-55", "116", "166-169"], nota: "Título preliminar (principios), Título I (derechos y deberes, garantías 53-54, suspensión 55), art. 116 (estados de alarma, excepción y sitio: suspensión) y reforma (estructura)"}
+    # Cambios: + ce 116 (suspensión de derechos; también en C02). Hueco lbrl 70 no encaja (es participación: C08/E07).
+
   C02:
-    estado: borrador
+    estado: propuesto
     normas:
-      - {norma: ce, articulos: ["56-65", "66-96", "97-107", "108-116", "117-127"]}
-      - {norma: ley50-1997, articulos: ["1-6"], nota: "Gobierno: composición y funciones"}
-      - {norma: ley40-2015, articulos: ["54-80"], nota: "Organización de la Administración General del Estado"}
+      - {norma: ce, articulos: ["56-65", "66-96", "97-107", "108-116", "117-127"], nota: "Títulos II a VI: Corona, Cortes, Gobierno y Administración, relaciones Gobierno-Cortes, Poder Judicial"}
+      - {norma: ley50-1997, articulos: ["1-6"], nota: "Gobierno: composición, organización y funciones"}
+      - {norma: ley40-2015, articulos: ["54-80"], nota: "Administración General del Estado: organización, ministerios, órganos territoriales"}
+    # Cambios: sin cambios. Huecos ley39 13 y 124 no encajan (están en C08 y E06).
+
   C03:
-    estado: borrador
+    estado: propuesto
     normas:
-      - {norma: ce, articulos: ["103-106", "137-158"]}
-      - {norma: ley40-2015, articulos: ["1-3", "81-84"], nota: "Ámbito, principios, sector público institucional (clases)"}
-      - {norma: lbrl, articulos: ["1-3"]}
+      - {norma: ce, articulos: ["103-106", "137-158"], nota: "Principios de la Administración (103-106) y organización territorial del Estado: local y autonómica"}
+      - {norma: ley40-2015, articulos: ["1-3", "5-14"], nota: "Objeto, ámbito subjetivo y principios; órganos administrativos y competencia (delegación, avocación, encomienda, delegación de firma, suplencia)"}
+      - {norma: ley40-2015, articulos: ["81-84"], nota: "Sector público institucional: tipología de entes"}
+      - {norma: lbrl, articulos: ["1-3"], nota: "Entidades locales: tipología"}
+    # Cambios: + ley40 5-14 (órganos y competencia; 7 preguntas clasificadas aquí, art. 12 dos veces). Huecos eaa preámbulo (a C04) y ley39 13 (C08) no encajan.
+
   C04:
-    estado: borrador
+    estado: propuesto
     normas:
-      - {norma: eaa, articulos: ["1-11", "42-88", "89-98"], nota: "Título preliminar, competencias, organización territorial. Revisar estructura completa (títulos)"}
+      - {norma: eaa, articulos: ["preambulo", "1-11"], nota: "Estructura y disposiciones generales: preámbulo y Título preliminar"}
+      - {norma: eaa, articulos: ["42-88"], nota: "Título II: competencias (clasificación y materias)"}
+    # Cambios: + eaa preámbulo (preguntado en el examen Dip. aux 2026); − eaa 89-98 (organización territorial: pasa a C05, C06 y C07). Hueco eaa 248 (reforma, 1 pregunta) no entra.
+
   C05:
-    estado: borrador
+    estado: propuesto
     normas:
-      - {norma: ce, articulos: ["137", "140-142"]}
-      - {norma: lbrl, articulos: ["1-10"]}
-      - {norma: laula, articulos: ["1-9"]}
+      - {norma: ce, articulos: ["137", "140-142"], nota: "Principios constitucionales: autonomía, municipio, provincia, haciendas locales"}
+      - {norma: lbrl, articulos: ["1-10"], nota: "Título I LBRL: disposiciones generales, potestades y clases de competencias"}
+      - {norma: laula, articulos: ["1-8"], nota: "Título preliminar y principios de la LAULA (autonomía, autoorganización, cláusula general)"}
+      - {norma: eaa, articulos: ["89-98"], nota: "Regulación estatutaria de la organización territorial de Andalucía"}
+    # Cambios: + eaa 89-98; − laula 9 (competencias municipales: queda en C07). Hueco lbrl preámbulo (1 pregunta) no entra.
+
   C06:
-    estado: borrador
+    estado: propuesto
     normas:
-      - {norma: lbrl, articulos: ["31-41"]}
-      - {norma: loreg, articulos: ["202-209"], nota: "Elección de diputados provinciales y Presidente"}
-      - {norma: laula, articulos: ["11-15"], nota: "Competencias provinciales en Andalucía. Revisar"}
+      - {norma: ce, articulos: ["141"], nota: "La provincia en la Constitución"}
+      - {norma: trrl, articulos: ["art25"], nota: "División en cincuenta provincias (preguntado en Dip. aux 2023)"}
+      - {norma: lbrl, articulos: ["31-41"], nota: "Título III LBRL: organización y competencias de la provincia"}
+      - {norma: rof, articulos: ["55-73"], nota: "Organización de la provincia: sesión constitutiva, Presidente, Vicepresidentes, Pleno, Junta de Gobierno"}
+      - {norma: rof, articulos: ["119-127"], nota: "Órganos complementarios: diputados delegados, comisiones informativas, Comisión Especial de Cuentas"}
+      - {norma: loreg, articulos: ["202-209"], nota: "Elección de diputados provinciales y del Presidente"}
+      - {norma: laula, articulos: ["11-15"], nota: "Competencias provinciales en Andalucía (asistencia a municipios y materiales)"}
+      - {norma: eaa, articulos: ["96"], nota: "La provincia en el Estatuto"}
+      - {norma: rom-dipucadiz, articulos: ["1-3", "36-62"], nota: "Reglamento Orgánico de la Diputación: órganos necesarios (Presidente, Vicepresidentes, Pleno, Junta de Gobierno) y complementarios"}
+    # Cambios: + rom-dipucadiz 1-3, 36-62 (Título II del ROM propio). + ce 141, trrl 25, rof 55-73 (art. 57 y 70 preguntados), rof 119-127, eaa 96.
+
   C07:
-    estado: borrador
+    estado: propuesto
     normas:
-      - {norma: lbrl, articulos: ["11-30"]}
+      - {norma: lbrl, articulos: ["11-30"], nota: "Título II LBRL: territorio, población, organización, competencias y regímenes especiales"}
+      - {norma: lbrl, articulos: ["121-127"], nota: "Municipios de gran población: ámbito y órganos necesarios (ver duda 6)"}
       - {norma: laula, articulos: ["9-10"], nota: "Competencias municipales propias en Andalucía"}
+      - {norma: eaa, articulos: ["91-92"], nota: "El municipio y sus competencias propias en el Estatuto"}
+    # Cambios: + lbrl 121-127, eaa 91-92. Huecos que no encajan: lbrl 84-86 y 78 (servicios/estatuto de miembros: sin tema), rof 80/82 (están en E07), rom-cadiz 3 (reglamento de otro ente).
+
   C08:
-    estado: borrador
+    estado: propuesto
     normas:
-      - {norma: ley39-2015, articulos: ["13", "53"], nota: "Derechos de las personas y del interesado"}
+      - {norma: ce, articulos: ["105"], nota: "Audiencia, acceso a archivos y registros: derechos ante la Administración"}
       - {norma: ley39-2015, articulos: ["3-4"], nota: "Capacidad de obrar y concepto de interesado"}
+      - {norma: ley39-2015, articulos: ["13", "18", "53"], nota: "Derechos de las personas, colaboración de las personas, derechos del interesado"}
       - {norma: lbrl, articulos: ["18", "69-72"], nota: "Derechos de los vecinos e información y participación ciudadana"}
+    # Cambios: + ce 105, ley39 18 (preguntado en Dip. aux 2026). Huecos ce 18 (C01), ley39 5/7 (E11) y 14 (E11) no se duplican aquí.
+
   C09:
-    estado: borrador
+    estado: propuesto
     normas:
-      - {norma: lprl, articulos: ["1-5", "14-29"]}
+      - {norma: lprl, articulos: ["1-5"], nota: "Objeto, ámbito, definiciones (art. 4) y objetivos de la política preventiva"}
+      - {norma: lprl, articulos: ["14-29"], nota: "Derechos y obligaciones: derecho a la protección (14), principios de la acción preventiva (15) y desarrollo"}
+    # Cambios: sin cambios. Huecos lprl 35 y 32bis (delegados de prevención, recursos preventivos) no encajan en el título.
+
   C10:
-    estado: borrador
+    estado: propuesto
     normas:
-      - {norma: lo3-2007, articulos: ["1-15", "45-46", "51", "64"]}
-      - {norma: ley12-2007-and, articulos: ["1-10"]}
-      - {norma: plan-igualdad-dipucadiz, articulos: [], nota: "Documento local en fuentes/local/"}
+      - {norma: lo3-2007, articulos: ["1-15"], nota: "Objeto, principio de igualdad y tutela contra la discriminación, criterios generales de las políticas"}
+      - {norma: lo3-2007, articulos: ["45-46", "51", "64"], nota: "Planes de igualdad: empresas, criterios de las Administraciones y plan de la AGE"}
+      - {norma: ley12-2007-and, articulos: ["1-10"], nota: "Ley andaluza: definiciones, principios, transversalidad y Plan Estratégico"}
+      - {norma: ley12-2007-and, articulos: ["32"], nota: "Planes de igualdad en el empleo de la Administración pública"}
+      - {norma: trebep, articulos: ["da7"], nota: "Planes de igualdad en las Administraciones públicas (preguntado en Dip. aux 2026)"}
+      - {norma: plan-igualdad-dipucadiz, articulos: [], nota: "Plan Estratégico de Igualdad de la Diputación (documento local completo)"}
+    # Cambios: + trebep da7, ley12-2007-and 32. Huecos ley13-2007-and y lo1-2004 (violencia de género) fuera: duda 5. lo3-2007 23 (1 pregunta) no entra.
+
   E01:
-    estado: borrador
+    estado: propuesto
     normas:
-      - {norma: trebep, articulos: ["8-13", "21-30"]}
+      - {norma: trebep, articulos: ["8-13"], nota: "Clases de personal y personal directivo"}
+      - {norma: trebep, articulos: ["21-30"], nota: "Derechos retributivos"}
+      - {norma: trebep, articulos: ["76"], nota: "Grupos de clasificación profesional del personal funcionario"}
+      - {norma: lbrl, articulos: ["89-92bis", "104", "104bis"], nota: "Clases de personal de las entidades locales (funcionarios, habilitados nacionales, laborales, eventuales), sin desarrollo reglamentario"}
+    # Cambios: + trebep 76, lbrl 89-92bis, 104-104bis. Huecos trebep 53, 55-61 y 70 (acceso, código de conducta) no encajan en «Clases. Retribuciones»: 52-54 van a E02; acceso fuera (duda 2).
+
   E02:
-    estado: borrador
+    estado: propuesto
     normas:
-      - {norma: trebep, articulos: ["14-15", "31-46", "85-92", "93-98"]}
+      - {norma: trebep, articulos: ["14-15"], nota: "Derechos individuales y derechos individuales ejercidos colectivamente"}
+      - {norma: trebep, articulos: ["31-46"], nota: "Derechos colectivos: negociación, representación, participación, reunión"}
+      - {norma: trebep, articulos: ["52-54"], nota: "Deberes y código de conducta (base de la responsabilidad disciplinaria)"}
+      - {norma: trebep, articulos: ["62-68"], nota: "Adquisición y pérdida de la condición de funcionario"}
+      - {norma: trebep, articulos: ["85-92"], nota: "Situaciones administrativas"}
+      - {norma: trebep, articulos: ["93-98"], nota: "Régimen disciplinario"}
+    # Cambios: + trebep 52-54 (arts. 52 y 53 preguntados 5 veces), 62-68 (art. 63 tres veces). Huecos trebep 20, 47bis, 48 (carrera, teletrabajo, permisos) y lo1-2004 24 no encajan.
+
   E03:
-    estado: borrador
+    estado: propuesto
     normas:
-      - {norma: ley39-2015, articulos: ["1-2", "16", "28", "29-33"]}
+      - {norma: ley39-2015, articulos: ["1-2"], nota: "Objeto y ámbito del procedimiento común"}
+      - {norma: ley39-2015, articulos: ["16", "28"], nota: "Registros y presentación de documentos; documentos aportados por los interesados"}
+      - {norma: ley39-2015, articulos: ["29-33"], nota: "Términos y plazos: días y horas hábiles, cómputo, ampliación, urgencia"}
+    # Cambios: sin cambios. Hueco ley39 68 (subsanación) ya está en E04.
+
   E04:
-    estado: borrador
+    estado: propuesto
     normas:
-      - {norma: ley39-2015, articulos: ["21-25", "53", "54-69", "70-74", "75-83", "84-95", "96"], nota: "21-25: obligación de resolver y silencio administrativo"}
+      - {norma: ley39-2015, articulos: ["21-25"], nota: "Obligación de resolver, plazos y silencio administrativo"}
+      - {norma: ley39-2015, articulos: ["53-96"], nota: "Título IV caps. I-VI: derechos del interesado, iniciación, ordenación, instrucción, finalización y tramitación simplificada"}
+      - {norma: rd203-2021, articulos: ["51"], nota: "Expediente administrativo electrónico (ordenación)"}
+    # Cambios: + rd203 51; los rangos 53, 54-69, 70-74, 75-83, 84-95, 96 se unen en 53-96 (mismo contenido). Huecos ley39 30 (E03), trebep 70 y ley40 32 no encajan. Abstención/recusación: duda 4.
+
   E05:
-    estado: borrador
+    estado: propuesto
     normas:
-      - {norma: ley39-2015, articulos: ["34-52"]}
+      - {norma: ley39-2015, articulos: ["34-52"], nota: "Requisitos, motivación y forma; eficacia, notificación y publicación; nulidad y anulabilidad"}
+      - {norma: ley39-2015, articulos: ["97-105"], nota: "Ejecución de los actos: ejecutoriedad y ejecución forzosa (eficacia del acto; ver duda 3)"}
+      - {norma: rd203-2021, articulos: ["41-45"], nota: "Práctica de las notificaciones electrónicas"}
+    # Cambios: + ley39 97-105 (12 preguntas fuera de tema, art. 100 cinco veces), rd203 41-45 (art. 42 preguntado).
+
   E06:
-    estado: borrador
+    estado: propuesto
     normas:
-      - {norma: ley39-2015, articulos: ["106-111", "112-126"]}
-      - {norma: ljca, articulos: ["1-2", "8", "25-26", "45-46"], nota: "Objeto, competencia de juzgados, actividad impugnable, plazos. Revisar alcance"}
-      - {norma: lbrl, articulos: ["52"], nota: "Actos que ponen fin a la vía administrativa en entidades locales"}
+      - {norma: ley39-2015, articulos: ["106-126"], nota: "Revisión de oficio y recursos administrativos"}
+      - {norma: lbrl, articulos: ["52"], nota: "Actos que ponen fin a la vía administrativa en las entidades locales"}
+      - {norma: ljca, articulos: ["1-5", "8"], nota: "Ámbito del orden contencioso y competencia de los juzgados"}
+      - {norma: ljca, articulos: ["19", "25-30"], nota: "Legitimación y actividad administrativa impugnable"}
+      - {norma: ljca, articulos: ["45-46"], nota: "Interposición y plazos del recurso"}
+    # Cambios: + ljca 3-5, 19, 27-30 (arts. 19, 28 preguntados); ljca 1-2 se amplía a 1-5. Hueco ljca 34 (acumulación, 1 pregunta) no entra.
+
   E07:
-    estado: borrador
+    estado: propuesto
     normas:
-      - {norma: lbrl, articulos: ["46-47"]}
-      - {norma: rof, articulos: ["77-110", "204-206"], nota: "Sesiones del Pleno, actas, certificaciones"}
-      - {norma: ley40-2015, articulos: ["15-18"], nota: "Órganos colegiados: régimen general"}
+      - {norma: lbrl, articulos: ["46-47"], nota: "Régimen de sesiones y mayorías"}
+      - {norma: trrl, articulos: ["art46", "art47", "art48", "art49", "art50", "art51", "art52"], nota: "Sesiones, convocatoria, actas y libro de actas (art. 52 preguntado en Dip. aux 2023)"}
+      - {norma: rof, articulos: ["77-110"], nota: "Funcionamiento del Pleno: convocatoria, orden del día, debates, votaciones, actas"}
+      - {norma: rof, articulos: ["112-113", "134-139"], nota: "Funcionamiento de la Junta de Gobierno y de los órganos complementarios"}
+      - {norma: rof, articulos: ["198-206"], nota: "Libros de actas y de resoluciones; certificaciones"}
+      - {norma: rd128-2018, articulos: ["3"], nota: "Función de secretaría: orden del día, actas y certificaciones (6 preguntas en este tema)"}
+      - {norma: ley40-2015, articulos: ["15-18"], nota: "Órganos colegiados: régimen general, secretario, convocatorias y sesiones, actas"}
+      - {norma: rom-dipucadiz, articulos: ["63-139"], nota: "ROM de la Diputación, Título III: funcionamiento del Pleno, Junta de Gobierno, comisiones; documentación y actas"}
+    # Cambios: + rom-dipucadiz 63-139 (resuelve la duda 8: el ROM aplicable es el de la Diputación, no el de Cádiz capital). + trrl 46-52, rof 112-113, 134-139, 198-203, rd128 3. Huecos rom-cadiz 1/31/32/36/38/90 (reglamento del Ayto. de Cádiz) no aplican a la Diputación: duda 8. lbrl 21 ya en C07.
+
   E08:
-    estado: borrador
+    estado: propuesto
     normas:
-      - {norma: lcsp, articulos: ["12-18", "115-118", "131-159"], nota: "Tipos de contrato, contrato menor, adjudicación y procedimientos"}
-      - {norma: lcsp, articulos: ["da2", "da3"], nota: "Competencias y normas específicas en entidades locales"}
+      - {norma: lcsp, articulos: ["1-3"], nota: "Objeto, principios y ámbito subjetivo (las entidades locales como Administración)"}
+      - {norma: lcsp, articulos: ["12-27"], nota: "Tipos de contrato, contratos administrativos y privados, régimen y jurisdicción"}
+      - {norma: lcsp, articulos: ["28-29"], nota: "Necesidad del contrato y duración"}
+      - {norma: lcsp, articulos: ["61-63"], nota: "Órgano de contratación, responsable del contrato y perfil de contratante"}
+      - {norma: lcsp, articulos: ["65-76"], nota: "Selección del contratista: aptitud, prohibiciones de contratar y solvencia"}
+      - {norma: lcsp, articulos: ["99-102"], nota: "Objeto, presupuesto base, valor estimado y precio"}
+      - {norma: lcsp, articulos: ["115-120"], nota: "Expediente de contratación, contrato menor y tramitación urgente y de emergencia"}
+      - {norma: lcsp, articulos: ["131-171"], nota: "Adjudicación: normas generales, abierto, abierto simplificado, restringido y negociado"}
+      - {norma: lcsp, articulos: ["188-191"], nota: "Efectos y prerrogativas de la Administración en los contratos administrativos (ver duda 7)"}
+      - {norma: lcsp, articulos: ["da2", "da3", "da12"], nota: "Competencias y normas específicas en entidades locales; cómputo de plazos"}
+    # Cambios: + lcsp 1-3, 19-27, 28-29, 61-63, 65-76, 99-102, 119-120, 160-171, 188-191, da12; − nada (12-18, 115-118 y 131-159 quedan dentro de rangos mayores). Fuera: ejecución 192-217 (duda 7), da9.
+
   E09:
-    estado: borrador
+    estado: propuesto
     normas:
-      - {norma: trlrhl, articulos: ["2", "15-19", "162-171", "183-189", "213-223"]}
+      - {norma: ce, articulos: ["133", "142"], nota: "Potestad tributaria y suficiencia de las haciendas locales"}
+      - {norma: lbrl, articulos: ["105-106"], nota: "Haciendas locales: suficiencia y potestad tributaria"}
+      - {norma: trlrhl, articulos: ["2-5"], nota: "Clasificación de ingresos e ingresos de derecho privado"}
+      - {norma: trlrhl, articulos: ["15-21", "28", "41"], nota: "Ordenanzas fiscales; tasas (hecho imponible, no sujeción), contribuciones especiales, precios públicos"}
+      - {norma: trlrhl, articulos: ["56-60", "131-132"], nota: "Recursos de los municipios (impuestos obligatorios y potestativos) y de las provincias"}
+      - {norma: trlrhl, articulos: ["162-193"], nota: "Presupuesto y gasto: contenido, aprobación, modificaciones, ejecución y liquidación"}
+      - {norma: trlrhl, articulos: ["213-223"], nota: "Control y fiscalización"}
+    # Cambios: + ce 133/142, lbrl 105-106, trlrhl 3-5, 20-21, 28, 41, 56-60, 131-132, 172-182, 190-193. Huecos trlrhl 6, 14, 75, lbrl 22/123 y orden EHA 6 (1-2 preguntas, detalle) no entran.
+
   E10:
-    estado: borrador
+    estado: propuesto
     normas:
-      - {norma: lbrl, articulos: ["79-83"]}
-      - {norma: rbel, articulos: ["1-8"]}
-      - {norma: ley7-1999-and, articulos: ["1-7bis"]}
+      - {norma: lbrl, articulos: ["79-83"], nota: "Bienes: concepto, clases, régimen"}
+      - {norma: rbel, articulos: ["1-8"], nota: "Concepto y clasificación de bienes (supletorio)"}
+      - {norma: ley7-1999-and, articulos: ["1-7ter"], nota: "Clasificación, dominio público y alteración de la calificación"}
+      - {norma: ley7-1999-and, articulos: ["26-41"], nota: "Cesión gratuita; utilización del dominio público y de los bienes patrimoniales"}
+      - {norma: rbel-and, articulos: ["1-11"], nota: "Reglamento andaluz de bienes (Decreto 18/2006): régimen, clasificación, dominio público, patrimoniales y alteración de la calificación"}
+    # Cambios: + ley7-1999-and 7ter, 26-41 (arts. 28, 29, 30, 32, 37 preguntados). Hueco rbel 109 (la ley andaluza 26-27 regula lo mismo) y ley7-1999-and 42 (comunales, no en el título) no entran.
+
   E11:
-    estado: borrador
+    estado: propuesto
     normas:
-      - {norma: ley39-2015, articulos: ["3-12", "14"]}
+      - {norma: ley39-2015, articulos: ["3-12"], nota: "Interesado, representación, pluralidad, nuevos interesados, identificación y firma, asistencia"}
+      - {norma: ley39-2015, articulos: ["14"], nota: "Derecho y obligación de relacionarse electrónicamente"}
+      - {norma: ley40-2015, articulos: ["38-45"], nota: "Sede electrónica, portal, identificación de las Administraciones, actuación automatizada y firma"}
+      - {norma: rd203-2021, articulos: ["1-4", "26-30", "32"], nota: "Reglamento de medios electrónicos: principios, canales de asistencia, identificación y firma de interesados, representación"}
+    # Cambios: + ley40 38-45 (arts. 38 y 41 preguntados 11 veces), rd203 1-4, 26-30, 32. Huecos ley39 41 (E05), ley39 13 (C08), ley40 46 (E12) van a su tema.
+
   E12:
-    estado: borrador
+    estado: propuesto
     normas:
-      - {norma: ley39-2015, articulos: ["17", "26-27"], nota: "Archivo de documentos, documentos y copias"}
-      - {norma: ley7-2011-and, articulos: ["1-13"], nota: "Revisar: alcance según el Anexo I"}
+      - {norma: ley39-2015, articulos: ["17", "26-27"], nota: "Archivo de documentos; documentos y copias"}
+      - {norma: ley40-2015, articulos: ["46"], nota: "Archivo electrónico de documentos"}
+      - {norma: ley7-2011-and, articulos: ["1-13"], nota: "Disposiciones generales y definiciones (art. 2, preguntado 3 veces en Dip. aux 2026); documentos de titularidad pública"}
+      - {norma: ley7-2011-and, articulos: ["33-35", "38", "40", "49"], nota: "Concepto y clases de archivo, archivos de oficina, clasificación, archivos de las entidades locales"}
+      - {norma: ley7-2011-and, articulos: ["53-55", "61-63"], nota: "Gestión documental (proceso de archivo) y acceso a los documentos"}
+      - {norma: ley19-2013, articulos: ["12-14"], nota: "«Normas de acceso a los archivos» (Anexo I): derecho de acceso a la información pública y sus límites"}
+    # Cambios: + ley40 46, ley7-2011-and 33-35, 38, 40, 49, 53-55, 61-63.
+
   E13:
-    estado: borrador
+    estado: propuesto
     normas:
-      - {norma: rgpd, articulos: ["4-6", "12-22", "24-28"]}
-      - {norma: lopdgdd, articulos: ["1-10", "11-18", "28-33", "79-97"]}
+      - {norma: rgpd, articulos: ["1-11"], nota: "Objeto, ámbito, definiciones, principios y categorías especiales de datos"}
+      - {norma: rgpd, articulos: ["12-22"], nota: "Derechos del interesado"}
+      - {norma: rgpd, articulos: ["24-28"], nota: "Responsable, corresponsables y encargado"}
+      - {norma: lopdgdd, articulos: ["1-18"], nota: "Disposiciones generales, principios y derechos"}
+      - {norma: lopdgdd, articulos: ["19-27"], nota: "«Disposiciones aplicables a tratamientos concretos» (Anexo I): Título IV"}
+      - {norma: lopdgdd, articulos: ["28-33"], nota: "Responsable y encargado del tratamiento"}
+      - {norma: lopdgdd, articulos: ["79-97"], nota: "Garantía de los derechos digitales"}
+    # Cambios: + rgpd 1-3 y 7-11 (art. 9 preguntado). Huecos lopdgdd 22 (videovigilancia), 44 (AEPD) y da7 no encajan en el título.
+
   E14:
-    estado: borrador
-    normas: []
-    nota: "Sin norma. Fuentes: manuales oficiales de Microsoft Office / LibreOffice en fuentes/local/ofimatica/ y exámenes oficiales."
+    estado: propuesto
+    normas:
+      - {norma: ofimatica-libreoffice-writer, articulos: [], nota: "Procesador de textos (los exámenes de la Diputación preguntan LibreOffice)"}
+      - {norma: ofimatica-libreoffice-calc, articulos: [], nota: "Hoja de cálculo: libros, hojas, celdas, funciones"}
+      - {norma: ofimatica-libreoffice-impress, articulos: [], nota: "Otras aplicaciones ofimáticas (presentaciones)"}
+      - {norma: ofimatica-correo-internet, articulos: [], nota: "Redes, Internet y correo electrónico"}
+      - {norma: informatica-basica, articulos: [], nota: "Conceptos básicos de informática y redes"}
+      - {norma: ofimatica-word, articulos: [], nota: "Microsoft Word: se mantiene, como en el C1, hasta saber qué paquete usa el tribunal (duda 9)"}
+      - {norma: ofimatica-excel, articulos: [], nota: "Microsoft Excel: ídem (duda 9)"}
+    # Cambios: + LibreOffice Writer/Calc/Impress, correo e internet, informática básica (antes sin normas). Word/Excel se mantienen hasta confirmar el paquete (duda 9).

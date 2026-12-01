@@ -177,7 +177,9 @@
       }
     ],
     "temas": {
-      "dipucadiz_admin": [],
+      "dipucadiz_admin": [
+        "E16"
+      ],
       "dipucadiz_aux_44": [
         "E02"
       ]
@@ -196,7 +198,8 @@
       "a": "Los comites de empresa representan al personal laboral, no a los funcionarios (art. 39.1).",
       "c": "Los consejos de administracion no son organos de representacion de funcionarios.",
       "d": "Los tribunales de seleccion no representan a los funcionarios."
-    }
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "OF-DIPU-AUX-2026-E1-A-005",
@@ -1852,7 +1855,8 @@
       {
         "norma": "loreg",
         "articulo": "207",
-        "apartado": "2"
+        "apartado": "2",
+        "version_boe": "19990422"
       }
     ],
     "temas": {
@@ -1864,14 +1868,14 @@
       ]
     },
     "estado": "verificada",
-    "notas": "Alegacion desestimada: 'mas votos' equivale a mayoria simple (art. 207.2 LOREG).",
+    "notas": "Alegacion desestimada: 'mas votos' equivale a mayoria simple (art. 207.2 LOREG). [2026-12-01] El índice de la norma ahora resuelve el artículo citado (títulos «Art N» / en letras): revisar contra el texto enlazado",
     "verificacion": {
-      "fecha": "2026-11-30",
+      "fecha": "2026-12-01",
       "resultado": "verificada",
-      "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
-      "texto_comprobado": "loreg art. 207.2 (version 19990422)",
+      "motivo": "LOREG art. 207.2: mayoría absoluta en primera votación y simple en la segunda. c) (segunda votación, más votos) es la única correcta; las demás no están en la ley.",
+      "texto_comprobado": "loreg art. 207.2 (versión 19990422)",
       "nivel": "normal",
-      "huella": "0a391d2aa1a49a16"
+      "huella": "1e80b758d486ec8d"
     },
     "explicacion": "Art. 207.2 LOREG: para elegir al Presidente de la Diputacion, el candidato necesita mayoria absoluta en la primera votacion y simple en la segunda.",
     "explicacion_opciones": {

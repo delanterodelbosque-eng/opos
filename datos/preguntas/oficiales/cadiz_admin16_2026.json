@@ -319,6 +319,9 @@
     "temas": {
       "dipucadiz_aux_44": [
         "C02"
+      ],
+      "dipucadiz_admin": [
+        "C03"
       ]
     },
     "estado": "verificada",
@@ -330,7 +333,8 @@
       "nivel": "normal",
       "huella": "496d938ce74c84f5"
     },
-    "explicacion": "Art. 113.2 CE: la moción de censura debe ser propuesta al menos por la décima parte de los Diputados."
+    "explicacion": "Art. 113.2 CE: la moción de censura debe ser propuesta al menos por la décima parte de los Diputados.",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "OF-CADIZ-ADM-2026-E1-008",
@@ -365,6 +369,9 @@
     "temas": {
       "dipucadiz_aux_44": [
         "C02"
+      ],
+      "dipucadiz_admin": [
+        "C03"
       ]
     },
     "estado": "verificada",
@@ -376,7 +383,8 @@
       "nivel": "normal",
       "huella": "50648e5ef10c1024"
     },
-    "explicacion": "Art. 113.3 CE: la moción no podrá votarse hasta que transcurran cinco días desde su presentación; en los dos primeros se pueden presentar alternativas."
+    "explicacion": "Art. 113.3 CE: la moción no podrá votarse hasta que transcurran cinco días desde su presentación; en los dos primeros se pueden presentar alternativas.",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "OF-CADIZ-ADM-2026-E1-009",
@@ -915,6 +923,10 @@
     "temas": {
       "dipucadiz_aux_44": [
         "E04"
+      ],
+      "dipucadiz_admin": [
+        "E07",
+        "E08"
       ]
     },
     "estado": "verificada",
@@ -926,7 +938,8 @@
       "nivel": "normal",
       "huella": "2720883a6eee19ef"
     },
-    "explicacion": "Art. 96.6 Ley 39/2015: el procedimiento simplificado se resuelve en treinta días a contar desde el siguiente a la notificación del acuerdo de tramitación simplificada."
+    "explicacion": "Art. 96.6 Ley 39/2015: el procedimiento simplificado se resuelve en treinta días a contar desde el siguiente a la notificación del acuerdo de tramitación simplificada.",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "OF-CADIZ-ADM-2026-E1-020",
@@ -1882,6 +1895,9 @@
     "temas": {
       "dipucadiz_aux_44": [
         "E06"
+      ],
+      "dipucadiz_admin": [
+        "E21"
       ]
     },
     "estado": "verificada",
@@ -1893,7 +1909,8 @@
       "nivel": "normal",
       "huella": "8b8d839067653d36"
     },
-    "explicacion": "Art. 2.b LJCA: conoce de los contratos administrativos y de la preparación y adjudicación de los demás contratos sujetos a la legislación de contratación pública. En la c, el art. 2.c habla de Corporaciones de Derecho público, no privado."
+    "explicacion": "Art. 2.b LJCA: conoce de los contratos administrativos y de la preparación y adjudicación de los demás contratos sujetos a la legislación de contratación pública. En la c, el art. 2.c habla de Corporaciones de Derecho público, no privado.",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "OF-CADIZ-ADM-2026-E1-040",
@@ -1927,6 +1944,9 @@
     "temas": {
       "dipucadiz_aux_44": [
         "E06"
+      ],
+      "dipucadiz_admin": [
+        "E21"
       ]
     },
     "estado": "verificada",
@@ -1938,7 +1958,8 @@
       "nivel": "normal",
       "huella": "57c42ce1b6ea4329"
     },
-    "explicacion": "Art. 25.1 LJCA: es admisible el recurso contra disposiciones de carácter general y contra actos que pongan fin a la vía administrativa."
+    "explicacion": "Art. 25.1 LJCA: es admisible el recurso contra disposiciones de carácter general y contra actos que pongan fin a la vía administrativa.",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "OF-CADIZ-ADM-2026-E1-041",
@@ -2262,6 +2283,9 @@
     "temas": {
       "dipucadiz_aux_44": [
         "C02"
+      ],
+      "dipucadiz_admin": [
+        "C03"
       ]
     },
     "estado": "verificada",
@@ -2273,7 +2297,8 @@
       "nivel": "normal",
       "huella": "9fac8c0d99fbfce2"
     },
-    "explicacion": "Art. 110.1 CE: las Cámaras y sus Comisiones pueden reclamar la presencia de los miembros del Gobierno. En a es 'solidariamente' (108); en b es 'a través de los Presidentes' (109); en d el tiempo mínimo es semanal (111)."
+    "explicacion": "Art. 110.1 CE: las Cámaras y sus Comisiones pueden reclamar la presencia de los miembros del Gobierno. En a es 'solidariamente' (108); en b es 'a través de los Presidentes' (109); en d el tiempo mínimo es semanal (111).",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "OF-CADIZ-ADM-2026-E1-048",
@@ -2628,6 +2653,9 @@
     "temas": {
       "dipucadiz_admin": [
         "E14"
+      ],
+      "dipucadiz_aux_44": [
+        "E08"
       ]
     },
     "estado": "verificada",
@@ -2639,7 +2667,8 @@
       "nivel": "normal",
       "huella": "a583a0a1c702381c"
     },
-    "explicacion": "Art. 3.1.a LCSP: integran el sector público la AGE, las Administraciones de las CCAA, Ceuta y Melilla y las entidades locales. Las demás opciones alteran el texto (consorcios con personalidad jurídica, autoridades administrativas independientes)."
+    "explicacion": "Art. 3.1.a LCSP: integran el sector público la AGE, las Administraciones de las CCAA, Ceuta y Melilla y las entidades locales. Las demás opciones alteran el texto (consorcios con personalidad jurídica, autoridades administrativas independientes).",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "OF-CADIZ-ADM-2026-E1-056",
@@ -3836,6 +3865,9 @@
     "temas": {
       "dipucadiz_aux_44": [
         "E01"
+      ],
+      "dipucadiz_admin": [
+        "E16"
       ]
     },
     "estado": "verificada",
@@ -3847,7 +3879,8 @@
       "nivel": "normal",
       "huella": "206b8bcbb0f9e1d6"
     },
-    "explicacion": "Art. 24 TREBEP: los servicios ordinarios dentro de la jornada normal no son factor de retribuciones complementarias (sí los extraordinarios fuera de ella)."
+    "explicacion": "Art. 24 TREBEP: los servicios ordinarios dentro de la jornada normal no son factor de retribuciones complementarias (sí los extraordinarios fuera de ella).",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "OF-CADIZ-ADM-2026-E1-082",
@@ -3881,6 +3914,9 @@
     "temas": {
       "dipucadiz_aux_44": [
         "E02"
+      ],
+      "dipucadiz_admin": [
+        "E16"
       ]
     },
     "estado": "verificada",
@@ -3892,7 +3928,8 @@
       "nivel": "normal",
       "huella": "63f88ce8e109c19a"
     },
-    "explicacion": "Art. 39.1 TREBEP: Delegados de Personal y Juntas de Personal son los órganos específicos de representación; el art. 40 regula sus funciones."
+    "explicacion": "Art. 39.1 TREBEP: Delegados de Personal y Juntas de Personal son los órganos específicos de representación; el art. 40 regula sus funciones.",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "OF-CADIZ-ADM-2026-E1-083",
@@ -4674,7 +4711,11 @@
         "version_boe": "20131230"
       }
     ],
-    "temas": {},
+    "temas": {
+      "dipucadiz_admin": [
+        "C08"
+      ]
+    },
     "estado": "verificada",
     "verificacion": {
       "fecha": "2026-11-30",
@@ -4684,7 +4725,8 @@
       "nivel": "normal",
       "huella": "842f0ec0457775e9"
     },
-    "explicacion": "Art. 86.1 LBRL: el Pleno aprueba el expediente que determina la forma concreta de gestión del servicio."
+    "explicacion": "Art. 86.1 LBRL: el Pleno aprueba el expediente que determina la forma concreta de gestión del servicio.",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "OF-CADIZ-ADM-2026-E1-100",
@@ -4716,7 +4758,11 @@
         "version_boe": "20131230"
       }
     ],
-    "temas": {},
+    "temas": {
+      "dipucadiz_admin": [
+        "C08"
+      ]
+    },
     "estado": "verificada",
     "verificacion": {
       "fecha": "2026-11-30",
@@ -4726,7 +4772,8 @@
       "nivel": "normal",
       "huella": "64492d19ac4275a8"
     },
-    "explicacion": "Art. 86.2 LBRL: reserva en favor de las entidades locales de abastecimiento y depuración de aguas, residuos y transporte público de viajeros."
+    "explicacion": "Art. 86.2 LBRL: reserva en favor de las entidades locales de abastecimiento y depuración de aguas, residuos y transporte público de viajeros.",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "OF-CADIZ-ADM-2026-E1-101",
@@ -4757,7 +4804,11 @@
         "version_boe": "20131230"
       }
     ],
-    "temas": {},
+    "temas": {
+      "dipucadiz_admin": [
+        "C08"
+      ]
+    },
     "estado": "verificada",
     "verificacion": {
       "fecha": "2026-11-30",
@@ -4767,7 +4818,8 @@
       "nivel": "normal",
       "huella": "24b573a4821e6927"
     },
-    "explicacion": "Art. 85.2.A LBRL: gestión directa por la propia entidad, organismo autónomo local, EPE local o sociedad mercantil local de capital público."
+    "explicacion": "Art. 85.2.A LBRL: gestión directa por la propia entidad, organismo autónomo local, EPE local o sociedad mercantil local de capital público.",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "OF-CADIZ-ADM-2026-E1-102",
@@ -5048,16 +5100,20 @@
         "version_boe": "19550715"
       }
     ],
-    "temas": {},
+    "temas": {
+      "dipucadiz_admin": [
+        "E24"
+      ]
+    },
     "estado": "verificada",
-    "notas": "Reglamento de Servicios de las Corporaciones Locales (Decreto 17/06/1955) no esta en fuentes/leyes: sin comprobar contra texto vigente.",
+    "notas": "Reglamento de Servicios de las Corporaciones Locales (Decreto 17/06/1955) no esta en fuentes/leyes: sin comprobar contra texto vigente. [2026-12-01] Tema asignado por el mapa propuesto (dic. 2026) [2026-12-01] El índice de la norma ahora resuelve el artículo citado (títulos «Art N» / en letras): revisar contra el texto enlazado",
     "verificacion": {
       "fecha": "2026-12-01",
       "resultado": "verificada",
-      "motivo": "El RSCL se estructura en Título I «Intervención administrativa en la actividad privada» (art. 1, que habla de «función de policía»), Título II «Acción de fomento» y Título III «Servicios de las Corporaciones locales», como resume su preámbulo. Solo la opción b recoge esa tríada; las demás no tienen apoyo.",
-      "texto_comprobado": "rscl preámbulo, títulos I-III, art. 1 (versión 19550715)",
-      "nivel": "experto",
-      "huella": "6a7a3b509b17acff"
+      "motivo": "Resuelta de forma independiente: el preámbulo del RSCL ordena la intervención en la actividad privada (policía, art. 1), la función de fomento (Título II, art. 23) y los servicios (Título III). Solo b) recoge la tríada; a, c y d no son formas de acción del RSCL. Plantilla definitiva.",
+      "texto_comprobado": "rscl preámbulo, art. 1 y art. 23 (versión 19550715)",
+      "nivel": "normal",
+      "huella": "a0c07a2eec7ea76e"
     },
     "explicacion": "El Reglamento de Servicios de las Corporaciones Locales (Decreto de 17 de junio de 1955) ordena la acción local en tres títulos: intervención en la actividad privada o policía (art. 1, «función de policía»), acción de fomento (Título II) y servicios (Título III). Por eso la respuesta correcta es policía, fomento y servicio público.",
     "explicacion_opciones": {
@@ -5196,7 +5252,11 @@
         "version_boe": "20091223"
       }
     ],
-    "temas": {},
+    "temas": {
+      "dipucadiz_admin": [
+        "C08"
+      ]
+    },
     "estado": "verificada",
     "verificacion": {
       "fecha": "2026-11-30",
@@ -5206,7 +5266,8 @@
       "nivel": "normal",
       "huella": "e604f89124e032f8"
     },
-    "explicacion": "Art. 84.2 LBRL: igualdad de trato, necesidad y proporcionalidad con el objetivo que se persigue."
+    "explicacion": "Art. 84.2 LBRL: igualdad de trato, necesidad y proporcionalidad con el objetivo que se persigue.",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "OF-CADIZ-ADM-2026-E1-111",
@@ -5415,6 +5476,9 @@
     "temas": {
       "dipucadiz_admin": [
         "E23"
+      ],
+      "dipucadiz_aux_44": [
+        "E09"
       ]
     },
     "estado": "verificada",
@@ -5426,7 +5490,8 @@
       "nivel": "normal",
       "huella": "ad45db78d65ce96c"
     },
-    "explicacion": "Art. 59.1 TRLRHL: los ayuntamientos exigirán IBI, IAE e IVTM; el ICIO es potestativo (59.2)."
+    "explicacion": "Art. 59.1 TRLRHL: los ayuntamientos exigirán IBI, IAE e IVTM; el ICIO es potestativo (59.2).",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "OF-CADIZ-ADM-2026-E1-116",
@@ -5988,10 +6053,13 @@
     "temas": {
       "dipucadiz_admin": [
         "E14"
+      ],
+      "dipucadiz_aux_44": [
+        "E08"
       ]
     },
     "estado": "verificada",
-    "notas": "Pregunta de reserva activada como ordinaria y evaluable por la anulacion de 50, 75, 85 y 113 (plantilla definitiva).",
+    "notas": "Pregunta de reserva activada como ordinaria y evaluable por la anulacion de 50, 75, 85 y 113 (plantilla definitiva). [2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)",
     "verificacion": {
       "fecha": "2026-11-30",
       "resultado": "verificada",

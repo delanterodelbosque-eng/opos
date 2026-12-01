@@ -300,3 +300,24 @@ leyes:
     url: https://www.incibe.es/sites/default/files/contenidos/guias/doc/guia_glosario_ciberseguridad_metad.pdf
     actualizable: false
     temas: [E14, E27]
+
+  - clave: rom-dipucadiz
+    tipo: local
+    nombre: Reglamento Orgánico de la Diputación Provincial de Cádiz
+    boe_id: null
+    autoridad: Diputación de Cádiz / BOP de Cádiz
+    # Aprobado definitivamente por el Pleno el 20/12/1999 (BOP Cádiz 15, de 20/01/2000). Texto con modificaciones publicado por la
+    # Diputación (Secretaría General), versión 2023: mod. pleno 20/06/2001 (BOP 178, 2/8/2001), 25/09/2019 (BOP 225, 25/11/2019),
+    # 17/11/2021 (BOP 221, 19/11/2021 y BOP 9, 14/01/2022) y 25/01/2023 (BOP 66, 11/04/2023). Importado el 01/12/2026.
+    url: https://www.dipucadiz.es/export/sites/default/secretaria_general/.galerias-de-ficheros/legislacion/Reglamento-organico-DPCA-2023.pdf
+    temas: [C06, C07, E07, E13, E20]
+
+  - clave: rbel-and
+    tipo: local
+    nombre: Decreto 18/2006, de 24 de enero, Reglamento de Bienes de las Entidades Locales de Andalucía
+    boe_id: null
+    autoridad: Junta de Andalucía (BOJA núm. 31, de 15/02/2006)
+    # Texto original del BOJA (no consolidado). Comprobar si hay modificaciones posteriores antes de dar por vigente.
+    url: https://www.juntadeandalucia.es/boja/2006/31/d1.pdf
+    actualizable: false
+    temas: [E10, E15]

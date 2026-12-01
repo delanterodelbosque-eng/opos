@@ -1,0 +1,74 @@
+[
+ {
+  "id": "OF-CADIZ-ADM-2026-E1-107",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Resuelta de forma independiente: el preámbulo del RSCL ordena la intervención en la actividad privada (policía, art. 1), la función de fomento (Título II, art. 23) y los servicios (Título III). Solo b) recoge la tríada; a, c y d no son formas de acción del RSCL. Plantilla definitiva.",
+   "texto_comprobado": "rscl preámbulo, art. 1 y art. 23 (versión 19550715)"
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX21-2023-E1-A-010",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "TRRL art. 25.1 dice literalmente que el territorio se divide en cincuenta provincias. CE art. 25 regula otra materia; LBRL y ROF no lo dicen así. Única b).",
+   "texto_comprobado": "trrl art. 25.1 (versión 19860422)"
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX21-2023-E1-A-R004",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "TRRL art. 52.2: no serán válidos los acuerdos no reflejados en el libro de actas. b) única; c) y a) no figuran en la ley; d) es contrario al art. 52. Reserva con clave provisional ratificada, coherente con la ley.",
+   "texto_comprobado": "trrl art. 52.2 (versión 19860422)"
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX-2026-E1-A-035",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "LOREG art. 207.2: mayoría absoluta en primera votación y simple en la segunda. c) (segunda votación, más votos) es la única correcta; las demás no están en la ley.",
+   "texto_comprobado": "loreg art. 207.2 (versión 19990422)"
+  }
+ },
+ {
+  "id": "OF-JEREZ-ADMINT-2021-E1-024",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "RD 203/2021 art. 1.1 desarrolla Leyes 39/2015 y 40/2015 en lo referido a actuación y funcionamiento electrónico, por lo que ambas opciones son normas que lo regulan: c) correcta. Vigente a fecha del examen.",
+   "texto_comprobado": "rd203-2021 art. 1.1 (20210331); ley39-2015 y ley40-2015 (20151002)"
+  }
+ },
+ {
+  "id": "OF-JEREZ-ADM-2023-E1-024",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "LOREG art. 197.2: ningún concejal puede firmar durante su mandato más de una moción de censura. b) correcta. El art. 197 tiene versión 20250714 (STC 134/2025 afecta a 1.a y 1.e, no al apartado 2).",
+   "texto_comprobado": "loreg art. 197.2 (versión 20250714)"
+  }
+ },
+ {
+  "id": "OF-JEREZ-ADM-2023-E1-067",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "RD 500/1990 art. 30.1: créditos disponibles, retenidos pendientes de utilización y no disponibles. a) literal; b y c incluyen categorías ajenas.",
+   "texto_comprobado": "rd500-1990 art. 30.1 (versión 19900427)"
+  }
+ },
+ {
+  "id": "OF-JEREZ-ADM-2023-E1-068",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "RD 500/1990 art. 52: autorización, disposición o compromiso, reconocimiento y liquidación de la obligación y ordenación del pago. a) las recoge todas (omite 'del gasto', irrelevante); b) y c) son incompletas o incluyen la retención. Única.",
+   "texto_comprobado": "rd500-1990 art. 52 (versión 19900427)"
+  }
+ },
+ {
+  "id": "OF-JEREZ-ADM-2023-E2-023",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Las fases son las cuatro del RD 500/1990 art. 52, que coinciden con TRLRHL art. 184.1 (el enunciado cita el TRLRHL: respuesta idéntica con ambas normas). a) añade retención de crédito, que no es fase; c) incompleta. b) única.",
+   "texto_comprobado": "rd500-1990 art. 52 (19900427); trlrhl art. 184.1 (20040309)"
+  }
+ }
+]

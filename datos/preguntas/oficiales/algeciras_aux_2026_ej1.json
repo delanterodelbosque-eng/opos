@@ -1077,11 +1077,29 @@
       }
     ],
     "temas": {
-      "dipucadiz_aux_44": [],
-      "dipucadiz_admin": []
+      "dipucadiz_aux_44": [
+        "C07"
+      ],
+      "dipucadiz_admin": [
+        "C08"
+      ]
     },
-    "estado": "pendiente",
-    "notas": "Plantilla PROVISIONAL (anuncio 11/03/2026); no consta definitiva. La resolución de reclamaciones de 07/05/2026 no modifica respuestas. Modelos 2 y 3 contienen las mismas preguntas y opciones reordenadas; solo se extrae el modelo 1."
+    "estado": "verificada",
+    "notas": "Plantilla PROVISIONAL (anuncio 11/03/2026); no consta definitiva. La resolución de reclamaciones de 07/05/2026 no modifica respuestas. Modelos 2 y 3 contienen las mismas preguntas y opciones reordenadas; solo se extrae el modelo 1. [2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 121.1.a LBRL: el Título X se aplica a los municipios con población superior a 250.000 habitantes. Plantilla provisional; la nota del archivo indica que la resolución de reclamaciones no modificó respuestas.",
+      "texto_comprobado": "lbrl art. 121.1 (versión 20031217)",
+      "nivel": "normal",
+      "huella": "48adfd67b76dc6e5"
+    },
+    "explicacion": "Art. 121.1.a LBRL: el Título X se aplica a los municipios con población superior a 250.000 habitantes.",
+    "explicacion_opciones": {
+      "a": "Las capitales de provincia solo entran si superan 175.000 habitantes o si lo decide la Asamblea Legislativa (art. 121.1.b y c).",
+      "b": "El umbral general es 250.000 habitantes, no 50.000 (art. 121.1.a).",
+      "c": "No solo las capitales autonómicas: también las que superan 250.000 habitantes, y otros supuestos del art. 121.1."
+    }
   },
   {
     "id": "OF-ALGEC-AUX-2026-E1-023",
@@ -1115,11 +1133,29 @@
       }
     ],
     "temas": {
-      "dipucadiz_aux_44": [],
-      "dipucadiz_admin": []
+      "dipucadiz_aux_44": [
+        "C07"
+      ],
+      "dipucadiz_admin": [
+        "C08"
+      ]
     },
-    "estado": "pendiente",
-    "notas": "Plantilla PROVISIONAL (anuncio 11/03/2026); no consta definitiva. La resolución de reclamaciones de 07/05/2026 no modifica respuestas. Modelos 2 y 3 contienen las mismas preguntas y opciones reordenadas; solo se extrae el modelo 1."
+    "estado": "verificada",
+    "notas": "Plantilla PROVISIONAL (anuncio 11/03/2026); no consta definitiva. La resolución de reclamaciones de 07/05/2026 no modifica respuestas. Modelos 2 y 3 contienen las mismas preguntas y opciones reordenadas; solo se extrae el modelo 1. [2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 126.2 LBRL: el número de miembros de la Junta de Gobierno Local, además del Alcalde, no podrá exceder de un tercio del número legal de miembros del Pleno. Plantilla provisional; la nota del archivo indica que la resolución de reclamaciones no modificó respuestas.",
+      "texto_comprobado": "lbrl art. 126.2 (versión 20130523)",
+      "nivel": "normal",
+      "huella": "3af03b3a2d202014"
+    },
+    "explicacion": "Art. 126.2 LBRL: el número de miembros de la Junta de Gobierno Local, además del Alcalde, no podrá exceder de un tercio del número legal de miembros del Pleno.",
+    "explicacion_opciones": {
+      "b": "Es un tercio, no la mitad (art. 126.2).",
+      "c": "Es un tercio, no dos tercios (art. 126.2).",
+      "d": "Es un tercio, no un cuarto (art. 126.2)."
+    }
   },
   {
     "id": "OF-ALGEC-AUX-2026-E1-024",

@@ -1227,7 +1227,7 @@
       "b": "3 Delegados de Prevención",
       "c": "1 Delegado de Prevención."
     },
-    "estado": "pendiente",
+    "estado": "verificada",
     "correcta": "a",
     "referencias": [
       {
@@ -1238,7 +1238,23 @@
     ],
     "temas": {
       "dipucadiz_aux_44": [],
-      "dipucadiz_admin": []
+      "dipucadiz_admin": [
+        "C11"
+      ]
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 35.2 LPRL: de 50 a 100 trabajadores, 2 Delegados de Prevención.",
+      "texto_comprobado": "lprl art. 35.2 (versión 19951110)",
+      "nivel": "normal",
+      "huella": "869efc7b1c8f390b"
+    },
+    "explicacion": "Art. 35.2 LPRL: de 50 a 100 trabajadores, 2 Delegados de Prevención.",
+    "explicacion_opciones": {
+      "b": "3 Delegados corresponden a 101-500 trabajadores (art. 35.2).",
+      "c": "Con 1 Delegado solo se cuenta en empresas de 31 a 49 trabajadores (art. 35.2, párrafo final)."
     }
   },
   {
@@ -2205,7 +2221,9 @@
       "dipucadiz_aux_44": [
         "E01"
       ],
-      "dipucadiz_admin": []
+      "dipucadiz_admin": [
+        "E16"
+      ]
     },
     "verificacion": {
       "fecha": "2026-11-30",
@@ -2215,7 +2233,8 @@
       "nivel": "normal",
       "huella": "2911f1b979517493"
     },
-    "explicacion": "Art. 22.2 TREBEP: las retribuciones básicas comprenden el sueldo y los trienios (más las pagas extraordinarias). El complemento específico y el de destino son retribuciones complementarias (art. 24)."
+    "explicacion": "Art. 22.2 TREBEP: las retribuciones básicas comprenden el sueldo y los trienios (más las pagas extraordinarias). El complemento específico y el de destino son retribuciones complementarias (art. 24).",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "OF-JEREZ-AUX-2023-E1-048",
@@ -2403,12 +2422,14 @@
       }
     ],
     "temas": {
-      "dipucadiz_aux_44": [],
+      "dipucadiz_aux_44": [
+        "E09"
+      ],
       "dipucadiz_admin": [
         "C10"
       ]
     },
-    "notas": "La Ley General Tributaria (art. 4) no esta en fuentes/leyes; se referencia CE art. 133.1 como apoyo. El verificador debe contrastar con la LGT.",
+    "notas": "La Ley General Tributaria (art. 4) no esta en fuentes/leyes; se referencia CE art. 133.1 como apoyo. El verificador debe contrastar con la LGT. [2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)",
     "verificacion": {
       "fecha": "2026-11-30",
       "resultado": "verificada",
@@ -2819,7 +2840,9 @@
       "dipucadiz_aux_44": [
         "E03"
       ],
-      "dipucadiz_admin": []
+      "dipucadiz_admin": [
+        "E06"
+      ]
     },
     "alegaciones": [
       {
@@ -2835,7 +2858,8 @@
       "nivel": "normal",
       "huella": "1f636894ce598e02"
     },
-    "explicacion": "Art. 28.2 LPAC: no cabe oponerse a aportar documentos cuando se exige en el marco del ejercicio de potestades sancionadoras o de inspección; en los demás casos el interesado no tiene que aportar documentos elaborados por cualquier Administración o ya en poder de la actuante."
+    "explicacion": "Art. 28.2 LPAC: no cabe oponerse a aportar documentos cuando se exige en el marco del ejercicio de potestades sancionadoras o de inspección; en los demás casos el interesado no tiene que aportar documentos elaborados por cualquier Administración o ya en poder de la actuante.",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "OF-JEREZ-AUX-2023-E1-061",

@@ -40,6 +40,9 @@
     "temas": {
       "dipucadiz_admin": [
         "E19"
+      ],
+      "dipucadiz_aux_44": [
+        "E01"
       ]
     },
     "estado": "verificada",
@@ -50,7 +53,8 @@
       "texto_comprobado": "92 bis.2 (versión 20260603) y rd128-2018 art. 17.1 (20180317)",
       "nivel": "normal",
       "huella": "d2a70b6914025522"
-    }
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "GEN-dipucadiz_admin-E19-002",
@@ -93,6 +97,9 @@
     "temas": {
       "dipucadiz_admin": [
         "E19"
+      ],
+      "dipucadiz_aux_44": [
+        "E01"
       ]
     },
     "estado": "verificada",
@@ -103,7 +110,8 @@
       "texto_comprobado": "lbrl 92 bis.3 (20260603); rd128-2018 art. 17.2-4 (20180317)",
       "nivel": "normal",
       "huella": "a38f791acdf04b04"
-    }
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "GEN-dipucadiz_admin-E19-003",
@@ -140,6 +148,9 @@
     "temas": {
       "dipucadiz_admin": [
         "E19"
+      ],
+      "dipucadiz_aux_44": [
+        "E01"
       ]
     },
     "estado": "verificada",
@@ -150,7 +161,8 @@
       "texto_comprobado": "lbrl 92 bis.6 párr. 2 (20260603, redacción RDL 13/2026)",
       "nivel": "normal",
       "huella": "cd2340edf1c7e236"
-    }
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "GEN-dipucadiz_admin-E19-004",
@@ -187,6 +199,9 @@
     "temas": {
       "dipucadiz_admin": [
         "E19"
+      ],
+      "dipucadiz_aux_44": [
+        "E01"
       ]
     },
     "estado": "verificada",
@@ -197,7 +212,8 @@
       "texto_comprobado": "lbrl 92 bis.6 párr. 4 (20260603, redacción RDL 13/2026)",
       "nivel": "normal",
       "huella": "a06b156559474955"
-    }
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "GEN-dipucadiz_admin-E19-005",
@@ -234,6 +250,9 @@
     "temas": {
       "dipucadiz_admin": [
         "E19"
+      ],
+      "dipucadiz_aux_44": [
+        "E01"
       ]
     },
     "estado": "verificada",
@@ -244,7 +263,8 @@
       "texto_comprobado": "lbrl 92 bis.6 párr. 3 (20260603, redacción RDL 13/2026)",
       "nivel": "normal",
       "huella": "f283c360ea39fbf9"
-    }
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "GEN-dipucadiz_admin-E19-006",
@@ -281,6 +301,9 @@
     "temas": {
       "dipucadiz_admin": [
         "E19"
+      ],
+      "dipucadiz_aux_44": [
+        "E01"
       ]
     },
     "estado": "verificada",
@@ -291,7 +314,8 @@
       "texto_comprobado": "lbrl 92 bis.8 (20260603)",
       "nivel": "normal",
       "huella": "de40b1a026c92754"
-    }
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "GEN-dipucadiz_admin-E19-007",
@@ -328,6 +352,9 @@
     "temas": {
       "dipucadiz_admin": [
         "E19"
+      ],
+      "dipucadiz_aux_44": [
+        "E01"
       ]
     },
     "estado": "verificada",
@@ -338,7 +365,8 @@
       "texto_comprobado": "lbrl 92 bis.10.c (20260603)",
       "nivel": "normal",
       "huella": "ded7a2d7c397cf81"
-    }
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "GEN-dipucadiz_admin-E19-008",
@@ -375,6 +403,9 @@
     "temas": {
       "dipucadiz_admin": [
         "E19"
+      ],
+      "dipucadiz_aux_44": [
+        "E01"
       ]
     },
     "estado": "verificada",
@@ -385,7 +416,8 @@
       "texto_comprobado": "lbrl 92 bis.7 (20260603)",
       "nivel": "normal",
       "huella": "a1c1becc59c075f9"
-    }
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "GEN-dipucadiz_admin-E19-009",
@@ -474,6 +506,9 @@
     "temas": {
       "dipucadiz_admin": [
         "E19"
+      ],
+      "dipucadiz_aux_44": [
+        "E01"
       ]
     },
     "estado": "verificada",
@@ -484,7 +519,8 @@
       "texto_comprobado": "rd128-2018 art. 2.1.c (20180317); lbrl 92 bis.2.c",
       "nivel": "normal",
       "huella": "6ce26ef6f3479ceb"
-    }
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "GEN-dipucadiz_admin-E19-011",
@@ -812,6 +848,9 @@
     "temas": {
       "dipucadiz_admin": [
         "E19"
+      ],
+      "dipucadiz_aux_44": [
+        "E07"
       ]
     },
     "estado": "verificada",
@@ -822,7 +861,8 @@
       "texto_comprobado": "rd128-2018 art. 3.2.l (20180317)",
       "nivel": "normal",
       "huella": "4dfc3053c7e06464"
-    }
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "GEN-dipucadiz_admin-E19-018",
@@ -859,6 +899,9 @@
     "temas": {
       "dipucadiz_admin": [
         "E19"
+      ],
+      "dipucadiz_aux_44": [
+        "E07"
       ]
     },
     "estado": "verificada",
@@ -869,7 +912,8 @@
       "texto_comprobado": "rd128-2018 art. 3.2.i (20180317)",
       "nivel": "normal",
       "huella": "0299dcc3db772ec6"
-    }
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "GEN-dipucadiz_admin-E19-019",
@@ -912,6 +956,9 @@
     "temas": {
       "dipucadiz_admin": [
         "E19"
+      ],
+      "dipucadiz_aux_44": [
+        "E07"
       ]
     },
     "estado": "verificada",
@@ -922,7 +969,8 @@
       "texto_comprobado": "rd128-2018 art. 3.2.e,f,k y 5.1.b.4º (20180317)",
       "nivel": "normal",
       "huella": "bf2d6b98d161ec03"
-    }
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "GEN-dipucadiz_admin-E19-020",

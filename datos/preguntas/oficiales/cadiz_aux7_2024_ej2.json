@@ -632,6 +632,9 @@
     "temas": {
       "dipucadiz_admin": [
         "E23"
+      ],
+      "dipucadiz_aux_44": [
+        "E09"
       ]
     },
     "estado": "verificada",
@@ -643,7 +646,8 @@
       "nivel": "normal",
       "huella": "ad45db78d65ce96c"
     },
-    "explicacion": "Respuesta correcta: b). Según el artículo 59.1 del texto refundido de la Ley Reguladora de las Haciendas Locales, los ayuntamientos exigen el IBI, el IAE y el Impuesto sobre Vehículos de Tracción Mecánica."
+    "explicacion": "Respuesta correcta: b). Según el artículo 59.1 del texto refundido de la Ley Reguladora de las Haciendas Locales, los ayuntamientos exigen el IBI, el IAE y el Impuesto sobre Vehículos de Tracción Mecánica.",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "OF-CADIZ-AUX7-2024-E2-014",
@@ -2377,6 +2381,9 @@
     "temas": {
       "dipucadiz_admin": [
         "E10"
+      ],
+      "dipucadiz_aux_44": [
+        "E05"
       ]
     },
     "estado": "verificada",
@@ -2388,7 +2395,8 @@
       "nivel": "normal",
       "huella": "22420eb973a95a22"
     },
-    "explicacion": "Respuesta correcta: d). Según el artículo 100.1 de la Ley 39/2015, son medios de ejecución forzosa el apremio sobre el patrimonio, la ejecución subsidiaria, la multa coercitiva y la compulsión sobre las personas."
+    "explicacion": "Respuesta correcta: d). Según el artículo 100.1 de la Ley 39/2015, son medios de ejecución forzosa el apremio sobre el patrimonio, la ejecución subsidiaria, la multa coercitiva y la compulsión sobre las personas.",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "OF-CADIZ-AUX7-2024-E2-051",
@@ -2423,10 +2431,13 @@
     "temas": {
       "dipucadiz_admin": [
         "E10"
+      ],
+      "dipucadiz_aux_44": [
+        "E05"
       ]
     },
     "estado": "verificada",
-    "notas": "Impugnada (1 alegación/es), desestimada por el tribunal (Acta nº 8, 19/12/2024).",
+    "notas": "Impugnada (1 alegación/es), desestimada por el tribunal (Acta nº 8, 19/12/2024). [2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)",
     "alegaciones": [
       {
         "n": 1,
@@ -2476,10 +2487,13 @@
     "temas": {
       "dipucadiz_admin": [
         "E10"
+      ],
+      "dipucadiz_aux_44": [
+        "E05"
       ]
     },
     "estado": "verificada",
-    "notas": "Impugnada (1 alegación/es), desestimada por el tribunal (Acta nº 8, 19/12/2024).",
+    "notas": "Impugnada (1 alegación/es), desestimada por el tribunal (Acta nº 8, 19/12/2024). [2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)",
     "alegaciones": [
       {
         "n": 1,
@@ -2529,6 +2543,9 @@
     "temas": {
       "dipucadiz_admin": [
         "E10"
+      ],
+      "dipucadiz_aux_44": [
+        "E05"
       ]
     },
     "estado": "verificada",
@@ -2540,7 +2557,8 @@
       "nivel": "normal",
       "huella": "98eec3a184167124"
     },
-    "explicacion": "Respuesta correcta: d). Según el artículo 100.1 de la Ley 39/2015, la ejecución forzosa se efectúa respetando siempre el principio de proporcionalidad."
+    "explicacion": "Respuesta correcta: d). Según el artículo 100.1 de la Ley 39/2015, la ejecución forzosa se efectúa respetando siempre el principio de proporcionalidad.",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "OF-CADIZ-AUX7-2024-E2-054",
@@ -2575,6 +2593,9 @@
     "temas": {
       "dipucadiz_admin": [
         "E10"
+      ],
+      "dipucadiz_aux_44": [
+        "E05"
       ]
     },
     "estado": "verificada",
@@ -2586,7 +2607,8 @@
       "nivel": "normal",
       "huella": "5a08bc71dd7bb0dd"
     },
-    "explicacion": "Respuesta correcta: c). Según el artículo 103.1 de la Ley 39/2015, las multas coercitivas pueden reiterarse por lapsos de tiempo suficientes para cumplir lo ordenado."
+    "explicacion": "Respuesta correcta: c). Según el artículo 103.1 de la Ley 39/2015, las multas coercitivas pueden reiterarse por lapsos de tiempo suficientes para cumplir lo ordenado.",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "OF-CADIZ-AUX7-2024-E2-055",
@@ -3340,6 +3362,9 @@
     "temas": {
       "dipucadiz_aux_44": [
         "E06"
+      ],
+      "dipucadiz_admin": [
+        "E21"
       ]
     },
     "estado": "verificada",
@@ -3351,7 +3376,8 @@
       "nivel": "normal",
       "huella": "18526216779e0403"
     },
-    "explicacion": "Respuesta correcta: a). Según el artículo 25.2 de la Ley 29/1998, también es admisible el recurso contencioso-administrativo contra la inactividad de la Administración."
+    "explicacion": "Respuesta correcta: a). Según el artículo 25.2 de la Ley 29/1998, también es admisible el recurso contencioso-administrativo contra la inactividad de la Administración.",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "OF-CADIZ-AUX7-2024-E2-070",
@@ -3729,6 +3755,9 @@
     "temas": {
       "dipucadiz_aux_44": [
         "E08"
+      ],
+      "dipucadiz_admin": [
+        "E14"
       ]
     },
     "estado": "verificada",
@@ -3740,7 +3769,8 @@
       "nivel": "normal",
       "huella": "b00f62b4abcbd24c"
     },
-    "explicacion": "Respuesta correcta: a). El artículo 35.1.a de la Ley 9/2017 exige siempre la identificación de las partes, sin excepción para los contratos menores. Por eso a) es la incorrecta."
+    "explicacion": "Respuesta correcta: a). El artículo 35.1.a de la Ley 9/2017 exige siempre la identificación de las partes, sin excepción para los contratos menores. Por eso a) es la incorrecta.",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "OF-CADIZ-AUX7-2024-E2-078",

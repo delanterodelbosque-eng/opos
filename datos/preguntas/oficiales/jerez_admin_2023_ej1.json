@@ -1122,7 +1122,8 @@
       {
         "norma": "loreg",
         "articulo": "197",
-        "apartado": "2"
+        "apartado": "2",
+        "version_boe": "20250714"
       }
     ],
     "temas": {
@@ -1135,14 +1136,15 @@
     },
     "estado": "verificada",
     "verificacion": {
-      "fecha": "2026-11-30",
+      "fecha": "2026-12-01",
       "resultado": "verificada",
-      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
-      "texto_comprobado": "loreg art. 197.2 (20250714)",
+      "motivo": "LOREG art. 197.2: ningún concejal puede firmar durante su mandato más de una moción de censura. b) correcta. El art. 197 tiene versión 20250714 (STC 134/2025 afecta a 1.a y 1.e, no al apartado 2).",
+      "texto_comprobado": "loreg art. 197.2 (versión 20250714)",
       "nivel": "normal",
-      "huella": "57bc3e4495e202eb"
+      "huella": "81d08dd9643b2f22"
     },
-    "explicacion": "Art. 197.2 LOREG: ningún concejal puede firmar durante su mandato más de una moción de censura."
+    "explicacion": "Art. 197.2 LOREG: ningún concejal puede firmar durante su mandato más de una moción de censura.",
+    "notas": "[2026-12-01] El índice de la norma ahora resuelve el artículo citado (títulos «Art N» / en letras): revisar contra el texto enlazado"
   },
   {
     "id": "OF-JEREZ-ADM-2023-E1-025",
@@ -1407,7 +1409,9 @@
     ],
     "temas": {
       "dipucadiz_aux_44": [],
-      "dipucadiz_admin": []
+      "dipucadiz_admin": [
+        "C08"
+      ]
     },
     "estado": "verificada",
     "verificacion": {
@@ -1422,7 +1426,8 @@
     "explicacion_opciones": {
       "a": "La Junta de Gobierno no tiene esta competencia; es del Pleno (art. 85 bis.1.a).",
       "c": "El Presidente (Alcalde) no es el competente; lo es el Pleno (art. 85 bis.1.a)."
-    }
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "OF-JEREZ-ADM-2023-E1-031",
@@ -2683,10 +2688,13 @@
     "temas": {
       "dipucadiz_aux_44": [
         "E08"
+      ],
+      "dipucadiz_admin": [
+        "E14"
       ]
     },
     "estado": "verificada",
-    "notas": "Contratos menores: el art. 29.8 LCSP (v. 20221224) dice 'no podran tener una duracion superior a un ano ni ser objeto de prorroga'; la clave c) sigue siendo correcta.",
+    "notas": "Contratos menores: el art. 29.8 LCSP (v. 20221224) dice 'no podran tener una duracion superior a un ano ni ser objeto de prorroga'; la clave c) sigue siendo correcta. [2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)",
     "verificacion": {
       "fecha": "2026-11-30",
       "resultado": "verificada",
@@ -3174,7 +3182,8 @@
       {
         "norma": "rd500-1990",
         "articulo": "30",
-        "apartado": "1"
+        "apartado": "1",
+        "version_boe": "19900427"
       }
     ],
     "temas": {
@@ -3187,14 +3196,15 @@
     },
     "estado": "verificada",
     "verificacion": {
-      "fecha": "2026-11-30",
+      "fecha": "2026-12-01",
       "resultado": "verificada",
-      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
-      "texto_comprobado": "rd500-1990 art. 30.1",
+      "motivo": "RD 500/1990 art. 30.1: créditos disponibles, retenidos pendientes de utilización y no disponibles. a) literal; b y c incluyen categorías ajenas.",
+      "texto_comprobado": "rd500-1990 art. 30.1 (versión 19900427)",
       "nivel": "normal",
-      "huella": "0ebcdb59a0f0c5a3"
+      "huella": "1d663d34f2dff237"
     },
-    "explicacion": "Art. 30.1 RD 500/1990: los créditos pueden estar disponibles, retenidos pendientes de utilización o no disponibles."
+    "explicacion": "Art. 30.1 RD 500/1990: los créditos pueden estar disponibles, retenidos pendientes de utilización o no disponibles.",
+    "notas": "[2026-12-01] El índice de la norma ahora resuelve el artículo citado (títulos «Art N» / en letras): revisar contra el texto enlazado"
   },
   {
     "id": "OF-JEREZ-ADM-2023-E1-068",
@@ -3220,7 +3230,8 @@
     "referencias": [
       {
         "norma": "rd500-1990",
-        "articulo": "52"
+        "articulo": "52",
+        "version_boe": "19900427"
       }
     ],
     "temas": {
@@ -3237,14 +3248,14 @@
         "resultado": "desestimada"
       }
     ],
-    "notas": "Alegacion desestimada. El tribunal admite que la opcion a) no reproduce literalmente el art. 52 RD 500/1990 (omite 'del gasto'), pero la considera correcta. Clave a).",
+    "notas": "Alegacion desestimada. El tribunal admite que la opcion a) no reproduce literalmente el art. 52 RD 500/1990 (omite 'del gasto'), pero la considera correcta. Clave a). [2026-12-01] El índice de la norma ahora resuelve el artículo citado (títulos «Art N» / en letras): revisar contra el texto enlazado",
     "verificacion": {
-      "fecha": "2026-11-30",
+      "fecha": "2026-12-01",
       "resultado": "verificada",
-      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
-      "texto_comprobado": "rd500-1990 art. 52",
+      "motivo": "RD 500/1990 art. 52: autorización, disposición o compromiso, reconocimiento y liquidación de la obligación y ordenación del pago. a) las recoge todas (omite 'del gasto', irrelevante); b) y c) son incompletas o incluyen la retención. Única.",
+      "texto_comprobado": "rd500-1990 art. 52 (versión 19900427)",
       "nivel": "normal",
-      "huella": "3df591657ae528e0"
+      "huella": "6ee09b69339e6c69"
     },
     "explicacion": "Art. 52 RD 500/1990: fases de gestión del gasto: autorización, disposición o compromiso, reconocimiento y liquidación de la obligación, y ordenación del pago."
   },
@@ -3435,6 +3446,9 @@
     "temas": {
       "dipucadiz_admin": [
         "E18"
+      ],
+      "dipucadiz_aux_44": [
+        "E01"
       ]
     },
     "estado": "verificada",
@@ -3446,7 +3460,8 @@
       "nivel": "normal",
       "huella": "11be66f5c219aabb"
     },
-    "explicacion": "Art. 90.1 LBRL: las plantillas deben responder a los principios de racionalidad, economía y eficiencia."
+    "explicacion": "Art. 90.1 LBRL: las plantillas deben responder a los principios de racionalidad, economía y eficiencia.",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "OF-JEREZ-ADM-2023-E1-073",

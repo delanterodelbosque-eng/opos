@@ -147,3 +147,12 @@ def test_hook_bloquear_lectura(proy):
     assert r.returncode == 2
     r = _hook(proy, "hook_bloquear_lectura.py", {"tool_input": {"command": "python3 scripts/consultar_articulo.py ce 1"}}, "datos/")
     assert r.returncode == 0
+
+
+def test_titulos_de_articulo_abreviados_y_en_letras(proy):
+    c = proy.mod("comun")
+    assert c.clave_articulo_desde_titulo("Art 52") == (52, 0)  # TRRL
+    assert c.clave_articulo_desde_titulo("Artículo doscientos siete") == (207, 0)  # LOREG
+    assert c.clave_articulo_desde_titulo("Artículo cuarenta y dos bis") == (42, 1)
+    assert c.clave_articulo_desde_titulo("Artículo 13 bis.") == (13, 1)
+    assert c.clave_articulo_desde_titulo("Artículo sin número") is None

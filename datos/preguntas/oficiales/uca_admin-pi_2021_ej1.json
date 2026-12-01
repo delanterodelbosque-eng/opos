@@ -278,7 +278,9 @@
       "dipucadiz_aux_44": [
         "E11"
       ],
-      "dipucadiz_admin": []
+      "dipucadiz_admin": [
+        "E05"
+      ]
     },
     "estado": "verificada",
     "verificacion": {
@@ -289,7 +291,8 @@
       "nivel": "normal",
       "huella": "c512c3ae600281a6"
     },
-    "explicacion": "Ley 40/2015 art. 39: se entiende por portal de internet el punto de acceso electrónico cuya titularidad corresponda a una Administración Pública, organismo público o entidad de Derecho Público."
+    "explicacion": "Ley 40/2015 art. 39: se entiende por portal de internet el punto de acceso electrónico cuya titularidad corresponda a una Administración Pública, organismo público o entidad de Derecho Público.",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "OF-UCA-ADMPI-2021-E1-008",
@@ -325,7 +328,9 @@
       "dipucadiz_aux_44": [
         "E11"
       ],
-      "dipucadiz_admin": []
+      "dipucadiz_admin": [
+        "E01"
+      ]
     },
     "estado": "verificada",
     "verificacion": {
@@ -336,7 +341,8 @@
       "nivel": "normal",
       "huella": "6dd2ad6f14043a25"
     },
-    "explicacion": "Ley 40/2015 art. 41.1: actuación administrativa automatizada es la realizada íntegramente por medios electrónicos en un procedimiento, sin intervención directa de un empleado público."
+    "explicacion": "Ley 40/2015 art. 41.1: actuación administrativa automatizada es la realizada íntegramente por medios electrónicos en un procedimiento, sin intervención directa de un empleado público.",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "OF-UCA-ADMPI-2021-E1-009",
@@ -1355,7 +1361,9 @@
       "dipucadiz_aux_44": [
         "E01"
       ],
-      "dipucadiz_admin": []
+      "dipucadiz_admin": [
+        "E16"
+      ]
     },
     "estado": "verificada",
     "verificacion": {
@@ -1366,7 +1374,8 @@
       "nivel": "normal",
       "huella": "3a1ffae269c7f094"
     },
-    "explicacion": "TREBEP art. 22.1: las retribuciones de los funcionarios de carrera se clasifican en básicas y complementarias."
+    "explicacion": "TREBEP art. 22.1: las retribuciones de los funcionarios de carrera se clasifican en básicas y complementarias.",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "OF-UCA-ADMPI-2021-E1-030",
@@ -1402,7 +1411,9 @@
       "dipucadiz_aux_44": [
         "E01"
       ],
-      "dipucadiz_admin": []
+      "dipucadiz_admin": [
+        "E16"
+      ]
     },
     "estado": "verificada",
     "verificacion": {
@@ -1413,7 +1424,8 @@
       "nivel": "normal",
       "huella": "3e73eb56ded6addc"
     },
-    "explicacion": "TREBEP art. 27: las retribuciones del personal laboral se determinan de acuerdo con la legislación laboral, el convenio colectivo aplicable y el contrato de trabajo; las tres opciones son correctas."
+    "explicacion": "TREBEP art. 27: las retribuciones del personal laboral se determinan de acuerdo con la legislación laboral, el convenio colectivo aplicable y el contrato de trabajo; las tres opciones son correctas.",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "OF-UCA-ADMPI-2021-E1-031",
@@ -1498,7 +1510,9 @@
       "dipucadiz_aux_44": [
         "E02"
       ],
-      "dipucadiz_admin": []
+      "dipucadiz_admin": [
+        "E16"
+      ]
     },
     "estado": "verificada",
     "verificacion": {
@@ -1509,7 +1523,8 @@
       "nivel": "normal",
       "huella": "4fe538cb0db7b5a6"
     },
-    "explicacion": "TREBEP art. 39.1: los órganos específicos de representación de los funcionarios son los Delegados de Personal y las Juntas de Personal."
+    "explicacion": "TREBEP art. 39.1: los órganos específicos de representación de los funcionarios son los Delegados de Personal y las Juntas de Personal.",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "OF-UCA-ADMPI-2021-E1-033",
@@ -1542,9 +1557,19 @@
     ],
     "temas": {
       "dipucadiz_aux_44": [],
-      "dipucadiz_admin": []
+      "dipucadiz_admin": [
+        "E16"
+      ]
     },
-    "estado": "pendiente"
+    "estado": "revisar",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Art. 56.1.c TREBEP exige 16 años (descarta b y c), pero que ESO baste (frente a Bachillerato, opción a) depende de la titulación fijada en las bases/convenio de la categoría de Conserjería, que no consta en las fuentes. Solo con el TREBEP no se resuelve de forma inequívoca; revisar con las bases de la UCA.",
+      "texto_comprobado": "trebep art. 56.1 (versión 20151031)",
+      "nivel": "normal"
+    }
   },
   {
     "id": "OF-UCA-ADMPI-2021-E1-034",
@@ -1572,14 +1597,32 @@
     "referencias": [
       {
         "norma": "trebep",
-        "articulo": "59"
+        "articulo": "59",
+        "version_boe": "20151031"
       }
     ],
     "temas": {
       "dipucadiz_aux_44": [],
-      "dipucadiz_admin": []
+      "dipucadiz_admin": [
+        "E16"
+      ]
     },
-    "estado": "pendiente"
+    "estado": "verificada",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 59.1 TREBEP: cupo no inferior al siete por ciento de las vacantes para personas con discapacidad.",
+      "texto_comprobado": "trebep art. 59.1 (versión 20151031)",
+      "nivel": "normal",
+      "huella": "b2510c2afbe7e56b"
+    },
+    "explicacion": "Art. 59.1 TREBEP: cupo no inferior al siete por ciento de las vacantes para personas con discapacidad.",
+    "explicacion_opciones": {
+      "a": "El mínimo es el 7 %, no el 9 % (art. 59.1).",
+      "b": "El mínimo es el 7 %, no el 5 % (art. 59.1).",
+      "d": "El 2 % es el objetivo de efectivos totales, no el cupo de la oferta (art. 59.1)."
+    }
   },
   {
     "id": "OF-UCA-ADMPI-2021-E1-035",
@@ -1607,14 +1650,32 @@
     "referencias": [
       {
         "norma": "trebep",
-        "articulo": "61"
+        "articulo": "61",
+        "version_boe": "20151031"
       }
     ],
     "temas": {
       "dipucadiz_aux_44": [],
-      "dipucadiz_admin": []
+      "dipucadiz_admin": [
+        "E16"
+      ]
     },
-    "estado": "pendiente"
+    "estado": "verificada",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 61.6 TREBEP: los sistemas selectivos de funcionarios de carrera son oposición y concurso-oposición.",
+      "texto_comprobado": "trebep art. 61.6 (versión 20151031)",
+      "nivel": "normal",
+      "huella": "43dfc562bcbc7c2e"
+    },
+    "explicacion": "Art. 61.6 TREBEP: los sistemas selectivos de funcionarios de carrera son oposición y concurso-oposición.",
+    "explicacion_opciones": {
+      "a": "El concurso solo se aplica excepcionalmente por ley; la libre designación no es sistema selectivo (art. 61.6).",
+      "b": "La libre designación no es sistema selectivo (art. 61.6).",
+      "d": "La libre designación no es sistema selectivo y falta la oposición (art. 61.6)."
+    }
   },
   {
     "id": "OF-UCA-ADMPI-2021-E1-036",

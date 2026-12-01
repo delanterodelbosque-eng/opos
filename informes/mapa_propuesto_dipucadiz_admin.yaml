@@ -1,0 +1,333 @@
+# PROPUESTA de mapa tema -> normas y artículos para dipucadiz_admin (Administrativo C1).
+# Generada el 2026-12-01 a partir del texto literal del Anexo I (config/convocatorias/dipucadiz_admin.yaml),
+# los índices de fuentes/leyes y fuentes/local, y las evidencias de informes/mapa_evidencias.json.
+# NO sustituye a config/mapa_temario/dipucadiz_admin.yaml: una persona debe revisarla (ver
+# informes/mapa_dudas_dipucadiz_admin.md). Lo marcado «duda Dn» está incluido según la recomendación de esa duda.
+# Formato de artículos: "13", "13-33", "21bis", "da1" (disp. adicional), "dt" transitoria, "df" final.
+# En cada tema, la última línea de comentario resume los cambios respecto al mapa actual (+ añadido, − quitado).
+estado: propuesto
+convocatoria: dipucadiz_admin
+
+temas:
+  C01:
+    estado: propuesto
+    normas:
+      - {norma: ce, articulos: ["1-9", "10-55", "116", "166-169"], nota: "Título preliminar (principios), Título I (derechos, deberes, garantías del cap. IV y suspensión del cap. V), art. 116 (estados de alarma, excepción y sitio, al que remite el art. 55) y Título X como parte de la estructura"}
+    # Cambios: + ce 116. (ce 135 y lbrl 70, clasificados aquí, no encajan: van a C10 y E13/E20)
+
+  C02:
+    estado: propuesto
+    normas:
+      - {norma: ce, articulos: ["56-65", "66-96"], nota: "Título II (La Corona) y Título III (Las Cortes Generales: cámaras, elaboración de leyes, tratados)"}
+    # Cambios: ninguno.
+
+  C03:
+    estado: propuesto
+    normas:
+      - {norma: ce, articulos: ["97-107", "108-116", "117-127"], nota: "Título IV (Gobierno y Administración), Título V (relaciones Gobierno-Cortes: confianza, censura, estados excepcionales) y Título VI (Poder Judicial)"}
+      - {norma: ley50-1997, articulos: ["1-6"], nota: "Composición, organización y funciones del Gobierno (Título I, cap. I)"}
+    # Cambios: + ce 108-116. (ley39-2015 13 y 124, clasificados aquí, no encajan: son de E05 y E09)
+
+  C04:
+    estado: propuesto
+    normas:
+      - {norma: ce, articulos: ["103-106", "137-158"], nota: "Principios de la Administración y organización territorial del Estado (Estado, CCAA y entes locales)"}
+      - {norma: ley40-2015, articulos: ["1-3", "5-14", "54-56", "81-84"], nota: "Sector público y principios; órganos y competencia (delegación, avocación, encomienda, delegación de firma, suplencia); estructura de la AGE; sector público institucional (tipología de entes)"}
+      - {norma: lbrl, articulos: ["1-3"], nota: "Entidades locales como Administración Pública: tipología de entes locales"}
+      - {norma: eaa, articulos: ["133-139"], nota: "La Administración de la Junta de Andalucía (Administración autonómica)"}
+    # Cambios: + ley40-2015 5-14, 54-56; + eaa 133-139. (eaa preámbulo y ley39-2015 13, clasificados aquí, no encajan)
+
+  C05:
+    estado: propuesto
+    normas:
+      - {norma: eaa, articulos: ["1-11", "42-88", "248-250"], nota: "Título preliminar (disposiciones generales), Título II (competencias) y Título X (reforma), como en C01 para la CE"}
+    # Cambios: + eaa 248-250.
+
+  C06:
+    estado: propuesto
+    normas:
+      - {norma: ce, articulos: ["137", "140-142"], nota: "Principios constitucionales: autonomía local, municipio, provincia, suficiencia financiera"}
+      - {norma: lbrl, articulos: ["1-10"], nota: "Título I: disposiciones generales del régimen local (regulación básica)"}
+      - {norma: laula, articulos: ["1-5"], nota: "Carácter y objeto de la LAULA, organización territorial, autonomía y autoorganización (regulación andaluza)"}
+      - {norma: eaa, articulos: ["60", "89-98"], nota: "Competencia autonómica en régimen local y Título III del Estatuto (organización territorial)"}
+    # Cambios: − laula 6-9 (competencias: pasan a C08); + eaa 60, 89-98. (lbrl preámbulo, 1 pregunta, no se añade)
+
+  C07:
+    estado: propuesto
+    normas:
+      - {norma: ce, articulos: ["141"], nota: "La provincia en la Constitución"}
+      - {norma: lbrl, articulos: ["31-38"], nota: "Título III: concepto, organización (órganos necesarios y complementarios, personal directivo) y competencias (duda D4)"}
+      - {norma: rof, articulos: ["55-73"], nota: "Organización necesaria de la Provincia: sesión constitutiva, Presidente, Vicepresidentes, Pleno y Junta de Gobierno"}
+      - {norma: loreg, articulos: ["202-209"], nota: "Elección de Diputados provinciales y del Presidente (Título V)"}
+      - {norma: laula, articulos: ["11-15"], nota: "Competencias de asistencia y materiales de la provincia en Andalucía (duda D4)"}
+      - {norma: eaa, articulos: ["96"], nota: "La provincia en el Estatuto"}
+    # Cambios: − lbrl 39-41 (regímenes insulares y forales); + ce 141; + rof 55-73; + eaa 96.
+
+  C08:
+    estado: propuesto
+    normas:
+      - {norma: lbrl, articulos: ["11-30", "121-132"], nota: "Título II (municipio: territorio, población, organización, competencias, regímenes especiales) y Título X caps. I-II (organización de los municipios de gran población)"}
+      - {norma: lbrl, articulos: ["84-87"], nota: "Servicios públicos locales e intervención, como forma de ejercer las competencias (duda D3)"}
+      - {norma: rof, articulos: ["35-54"], nota: "Organización necesaria del municipio (Título II, cap. I)"}
+      - {norma: laula, articulos: ["6-10"], nota: "Competencias locales y municipales en Andalucía"}
+      - {norma: eaa, articulos: ["91-93"], nota: "El municipio y sus competencias en el Estatuto"}
+    # Cambios: + lbrl 84-87, 121-132; + rof 35-54; + eaa 91-93; laula 9-10 → 6-10. (rof 80, 82 van a E13; rom-cadiz 3 ver duda D1; lbrl 78 va a E11)
+
+  C09:
+    estado: propuesto
+    normas:
+      - {norma: lbrl, articulos: ["3", "24bis", "42-45"], nota: "Entidades locales no territoriales, entes de ámbito inferior al municipio, comarcas, áreas metropolitanas y mancomunidades"}
+      - {norma: laula, articulos: ["60-82", "112-132"], nota: "Cooperación territorial (mancomunidades y consorcios) y entidades descentralizadas: entidades vecinales y entidades locales autónomas"}
+      - {norma: eaa, articulos: ["94", "97"], nota: "Agrupaciones de municipios y comarcas en el Estatuto"}
+      - {norma: rof, articulos: ["140", "142-145"], nota: "Mancomunidades y entidades de ámbito inferior al municipio"}
+    # Cambios: + lbrl 24bis; laula 58-130 → 60-82 y 112-132 (− coordinación 58-59, convenios y régimen económico 83-88, demarcación municipal 89-111); + eaa 94, 97; + rof 140, 142-145.
+
+  C10:
+    estado: propuesto
+    normas:
+      - {norma: ce, articulos: ["31", "133", "135", "142"], nota: "Hacienda local en la Constitución: principios tributarios, potestad tributaria, estabilidad presupuestaria, suficiencia financiera"}
+      - {norma: lbrl, articulos: ["105-116ter"], nota: "Título VIII LBRL: régimen jurídico de las Haciendas locales"}
+      - {norma: trlrhl, articulos: ["1-2", "6"], nota: "Ámbito, enumeración de recursos y principios de la tributación local"}
+    # Cambios: + ce 31, 135; + lbrl 105-116ter; + trlrhl 6. (trlrhl 3, clasificado aquí 2 veces, se deja en E23: es la definición de un recurso concreto)
+
+  C11:
+    estado: propuesto
+    normas:
+      - {norma: lprl, articulos: ["1-4", "14-29"], nota: "Objeto y definiciones (art. 4); derecho a la protección (art. 14), principios de la acción preventiva (art. 15) y resto del cap. III"}
+      - {norma: lprl, articulos: ["30-40"], nota: "Servicios de prevención, recursos preventivos y delegados de prevención (duda D6)"}
+    # Cambios: − lprl 5 (política preventiva); + lprl 30-40.
+
+  C12:
+    estado: propuesto
+    normas:
+      - {norma: lo3-2007, articulos: ["1-15", "45-46", "51", "64"], nota: "Conceptos y tipos de discriminación, principio de igualdad, planes de igualdad, criterios de actuación de las AAPP"}
+      - {norma: ley12-2007-and, articulos: ["1-10"], nota: "Definiciones, principios y transversalidad de género en Andalucía"}
+      - {norma: trebep, articulos: ["da7"], nota: "Obligación de las AAPP de elaborar planes de igualdad"}
+      - {norma: lo1-2004, articulos: ["1"], nota: "Violencia de género como manifestación de relaciones desiguales (duda D5)"}
+      - {norma: ley13-2007-and, articulos: ["1-4"], nota: "Concepto de víctima y tipos de violencia de género en Andalucía (duda D5)"}
+      - {norma: plan-igualdad-dipucadiz, articulos: [], nota: "Documento completo (fuentes/local/): el epígrafe pide una «breve referencia»"}
+    # Cambios: + trebep da7; + lo1-2004 1; + ley13-2007-and 1-4. (lo3-2007 23 y ley13-2007-and 26-27 no encajan: son políticas sectoriales y derechos de las víctimas)
+
+  E01:
+    estado: propuesto
+    normas:
+      - {norma: ley39-2015, articulos: ["3-12"], nota: "Título I: interesado, representación, pluralidad, nuevos interesados, identificación, firma y asistencia"}
+      - {norma: ley40-2015, articulos: ["40-45"], nota: "Identificación y firma de las Administraciones: sello, actuación automatizada, firma del personal"}
+      - {norma: rd203-2021, articulos: ["4", "13", "15-36"], nota: "Desarrollo reglamentario: canales de asistencia, actuación automatizada, identificación, firma y representación"}
+    # Cambios: + ley40-2015 40-45; + rd203-2021 4, 13, 15-36. (ley39-2015 41 y 53 van a E03 y E05)
+
+  E02:
+    estado: propuesto
+    normas:
+      - {norma: ley39-2015, articulos: ["34-36"], nota: "Producción, contenido, motivación y forma del acto"}
+    # Cambios: ninguno.
+
+  E03:
+    estado: propuesto
+    normas:
+      - {norma: ley39-2015, articulos: ["37-46", "da3"], nota: "Eficacia, notificación (contenido, plazo, práctica, infructuosa), publicación y anuncio en el BOE"}
+      - {norma: rd203-2021, articulos: ["41-45"], nota: "Comunicaciones y notificaciones electrónicas"}
+    # Cambios: + ley39-2015 da3; + rd203-2021 41-45.
+
+  E04:
+    estado: propuesto
+    normas:
+      - {norma: ley39-2015, articulos: ["47-52", "106-111"], nota: "Nulidad, anulabilidad, conservación, revisión de oficio, lesividad, revocación y rectificación de errores"}
+    # Cambios: ninguno.
+
+  E05:
+    estado: propuesto
+    normas:
+      - {norma: ley39-2015, articulos: ["1-2", "13-14", "53", "da1"], nota: "Objeto y ámbito, derechos de las personas y del interesado, obligación de relacionarse electrónicamente, especialidades por razón de materia"}
+      - {norma: ley40-2015, articulos: ["38-39"], nota: "Sede electrónica y portal de internet: el canal de la relación electrónica"}
+      - {norma: rd203-2021, articulos: ["1-3", "5-12"], nota: "Objeto, principios, obligación de relacionarse electrónicamente, portales y sedes"}
+    # Cambios: + ley39-2015 53, da1; + ley40-2015 38-39; + rd203-2021 1-3, 5-12. (ley40-2015 41 y 46 van a E01 y E25; ce 105 a E25)
+
+  E06:
+    estado: propuesto
+    normas:
+      - {norma: ley39-2015, articulos: ["16", "23", "28", "29-33", "54-69", "da4"], nota: "Iniciación, subsanación y mejora, registros y oficinas de asistencia, documentos aportados, términos y plazos (ampliación, urgencia)"}
+      - {norma: rd203-2021, articulos: ["14", "37-40"], nota: "Subsanación de la presentación presencial y registro electrónico"}
+    # Cambios: + ley39-2015 23, 28, da4; + rd203-2021 14, 37-40. (ley39-2015 48 va a E04; trebep 70 a E18)
+
+  E07:
+    estado: propuesto
+    normas:
+      - {norma: ley39-2015, articulos: ["70-83", "96"], nota: "Ordenación (expediente, impulso, trámites) e instrucción (alegaciones, prueba, informes, audiencia, información pública); tramitación simplificada"}
+      - {norma: rd203-2021, articulos: ["51-52"], nota: "Expediente administrativo electrónico"}
+    # Cambios: + ley39-2015 96; + rd203-2021 51-52.
+
+  E08:
+    estado: propuesto
+    normas:
+      - {norma: ley39-2015, articulos: ["21-25", "84-96"], nota: "Obligación de resolver, silencio, terminación, resolución, convencional, desistimiento, renuncia, caducidad y tramitación simplificada (plazo de 30 días)"}
+    # Cambios: + ley39-2015 96. (ley40-2015 32 va a E11)
+
+  E09:
+    estado: propuesto
+    normas:
+      - {norma: ley39-2015, articulos: ["112-126"], nota: "Recursos administrativos: principios, actos recurribles, tramitación, alzada, reposición y revisión"}
+    # Cambios: ninguno. (ljca 46 va a E21)
+
+  E10:
+    estado: propuesto
+    normas:
+      - {norma: ley39-2015, articulos: ["97-105"], nota: "Ejecución: título, ejecutoriedad, ejecución forzosa y sus medios"}
+    # Cambios: ninguno.
+
+  E11:
+    estado: propuesto
+    normas:
+      - {norma: ley40-2015, articulos: ["32-37"], nota: "Principios de la responsabilidad patrimonial y de autoridades y personal"}
+      - {norma: ley39-2015, articulos: ["65", "67", "81", "91-92"], nota: "Especialidades del procedimiento de responsabilidad"}
+      - {norma: lbrl, articulos: ["54", "78"], nota: "Responsabilidad de las entidades locales y de los miembros de las corporaciones"}
+      - {norma: rof, articulos: ["223-225"], nota: "Responsabilidad de las entidades locales y de sus autoridades"}
+    # Cambios: + lbrl 54, 78; + rof 223-225. (lbrl 21, clasificado aquí, no encaja)
+
+  E12:
+    estado: propuesto
+    normas:
+      - {norma: ce, articulos: ["9", "103", "106"], nota: "Legalidad, sometimiento a la ley y al Derecho, control judicial"}
+      - {norma: ley40-2015, articulos: ["3", "25-31"], nota: "Principios generales y principios de la potestad sancionadora (legalidad, tipicidad, irretroactividad...)"}
+      - {norma: ley39-2015, articulos: ["35", "48"], nota: "Motivación de actos discrecionales y desviación de poder como causa de anulabilidad"}
+      - {norma: ljca, articulos: ["70"], nota: "Definición legal de la desviación de poder"}
+      - {norma: lbrl, articulos: ["4"], nota: "Potestades de las entidades locales"}
+    # Cambios: + ley40-2015 25-31; + ley39-2015 35, 48; + ljca 70. (ley39-2015 129 va a E20)
+
+  E13:
+    estado: propuesto
+    normas:
+      - {norma: lbrl, articulos: ["46-47", "70"], nota: "Régimen de sesiones, quórum, mayorías y publicidad de las sesiones"}
+      - {norma: rof, articulos: ["77-110", "112-113", "134-139", "196-206"], nota: "Funcionamiento del Pleno, de la Junta de Gobierno y de los órganos complementarios; libros de actas y certificaciones"}
+      - {norma: ley40-2015, articulos: ["15-18"], nota: "Régimen general de los órganos colegiados"}
+      - {norma: rd128-2018, articulos: ["3"], nota: "Fe pública del Secretario: actas y certificaciones"}
+    # Cambios: + lbrl 70; + rof 112-113, 134-139, 196-203; + rd128-2018 3. (rom-cadiz: duda D1)
+
+  E14:
+    estado: propuesto
+    normas:
+      - {norma: lcsp, articulos: ["1-11"], nota: "Objeto, principios (art. 1), ámbito y negocios excluidos"}
+      - {norma: lcsp, articulos: ["12-27"], nota: "Delimitación de tipos contractuales, regulación armonizada y régimen jurídico de contratos administrativos y privados"}
+      - {norma: lcsp, articulos: ["28-37"], nota: "Disposiciones generales: necesidad, duración, libertad de pactos, perfección y forma"}
+      - {norma: lcsp, articulos: ["da2", "da3"], nota: "Aplicación a las entidades locales"}
+    # Cambios: + lcsp 4-11, 19-27, 29-37. (lcsp 62-63, 118, da9: duda D7)
+
+  E15:
+    estado: propuesto
+    normas:
+      - {norma: lbrl, articulos: ["79-83"], nota: "Bienes de las entidades locales (legislación básica)"}
+      - {norma: laula, articulos: ["50-53"], nota: "Patrimonio local en la LAULA"}
+      - {norma: ley7-1999-and, articulos: ["1-7ter"], nota: "Clases de bienes y alteración de su calificación"}
+      - {norma: ley7-1999-and, articulos: ["16-27"], nota: "Enajenación y cesión (régimen de los bienes patrimoniales)"}
+      - {norma: ley7-1999-and, articulos: ["28-50"], nota: "Utilización del dominio público y de los patrimoniales; aprovechamiento de los comunales"}
+      - {norma: rbel, articulos: ["1-8", "74-110"], nota: "Clasificación y disfrute de los bienes; cesión gratuita (supletorio en Andalucía)"}
+    # Cambios: ley7-1999-and 1-7bis → 1-7ter; + ley7-1999-and 16-50; + laula 50-53; + rbel 74-110. (falta el Reglamento andaluz de bienes: duda D10)
+
+  E16:
+    estado: propuesto
+    normas:
+      - {norma: trebep, articulos: ["1-7", "8-13"], nota: "Objeto y ámbito; clases de personal y personal directivo"}
+      - {norma: trebep, articulos: ["14-51"], nota: "Derechos: individuales, carrera, promoción interna, evaluación del desempeño, retribuciones, negociación, jornada, permisos"}
+      - {norma: trebep, articulos: ["52-54", "55-62"], nota: "Deberes y código de conducta; acceso al empleo público (duda D2)"}
+      - {norma: lo1-2004, articulos: ["24-26"], nota: "Derechos de las funcionarias víctimas de violencia de género"}
+    # Cambios: + trebep 1-7, 21-62; + lo1-2004 24-26.
+
+  E17:
+    estado: propuesto
+    normas:
+      - {norma: trebep, articulos: ["78-84", "85-92", "93-98"], nota: "Provisión y movilidad, situaciones administrativas y régimen disciplinario"}
+      - {norma: trebep, articulos: ["63-68"], nota: "Pérdida de la condición de funcionario, renuncia, jubilación y rehabilitación (duda D2)"}
+    # Cambios: + trebep 63-68.
+
+  E18:
+    estado: propuesto
+    normas:
+      - {norma: lbrl, articulos: ["89-97", "100-104bis"], nota: "Título VII LBRL: clases de personal local, plantilla, RPT, selección, laborales y eventuales"}
+      - {norma: trrl, articulos: ["126-130"], nota: "Plantillas y relaciones de puestos de trabajo"}
+      - {norma: trebep, articulos: ["69-77"], nota: "Planificación de RRHH, oferta de empleo público, RPT y grupos de clasificación"}
+    # Cambios: lbrl 89-93 → 89-97; + lbrl 104bis; + trebep 69-77.
+
+  E19:
+    estado: propuesto
+    normas:
+      - {norma: lbrl, articulos: ["92bis"], nota: "Funcionarios con habilitación de carácter nacional"}
+      - {norma: rd128-2018, articulos: ["1-22"], nota: "Funciones reservadas, puestos, estructura de la escala, subescalas y categorías"}
+    # Cambios: rd128-2018 1-18 → 1-22 (el cap. I del Título II, estructura de la escala, llega al art. 22).
+
+  E20:
+    estado: propuesto
+    normas:
+      - {norma: lbrl, articulos: ["4", "20-22", "47", "49", "70", "123"], nota: "Potestad reglamentaria, reglamento orgánico, bandos del Alcalde, mayorías, procedimiento de aprobación de ordenanzas, publicación y Pleno en gran población"}
+      - {norma: ley39-2015, articulos: ["128-133"], nota: "Potestad reglamentaria, buena regulación, publicidad, planificación y participación"}
+      - {norma: rof, articulos: ["41"], nota: "Atribuciones del Alcalde, incluido dictar bandos"}
+    # Cambios: + lbrl 20, 47, 123; + ley39-2015 128-133; + rof 41. (ce 18 y rof 80, 82, clasificados aquí, no encajan)
+
+  E21:
+    estado: propuesto
+    normas:
+      - {norma: lbrl, articulos: ["52-53", "63-68"], nota: "Fin de la vía administrativa, revisión de actos locales e impugnación de actos y acuerdos"}
+      - {norma: ley40-2015, articulos: ["23-24"], nota: "Abstención y recusación"}
+      - {norma: rof, articulos: ["146-150", "163-185", "208-218"], nota: "Procedimiento en las entidades locales, tramitación de expedientes, ejecutividad, recursos, impugnación y revisión"}
+      - {norma: ljca, articulos: ["1-3", "8", "19-22", "25-30", "45-46"], nota: "Recurso contencioso contra actos locales: ámbito, juzgados, legitimación, actividad impugnable, interposición y plazos"}
+    # Cambios: + rof 146-150, 163-185, 208-218; + ljca 1-3, 8, 19-22, 25-30, 45-46. (ljca 34 y 58, una pregunta cada uno, no se añaden)
+
+  E22:
+    estado: propuesto
+    normas:
+      - {norma: trlrhl, articulos: ["162-171", "172-182", "183-193bis"], nota: "Contenido, elaboración y aprobación; créditos y modificaciones; ejecución y liquidación"}
+      - {norma: rd500-1990, articulos: ["2-23", "24-51", "52-105"], nota: "Desarrollo reglamentario: presupuesto general y bases de ejecución, créditos, fases del gasto y liquidación"}
+      - {norma: orden-eha3565-2008, articulos: ["1-10"], nota: "Estructura de los presupuestos (clasificaciones) necesaria para su elaboración"}
+    # Cambios: + trlrhl 172-182, 193bis; + rd500-1990 2-105; + orden-eha3565-2008 1-10. (lbrl 22 no se añade; trlrhl 213-223, control interno, no está en el epígrafe)
+
+  E23:
+    estado: propuesto
+    normas:
+      - {norma: trlrhl, articulos: ["2-55"], nota: "Título I: recursos de las haciendas locales (derecho privado, tributos, ordenanzas fiscales, tasas, contribuciones especiales, precios públicos, crédito)"}
+      - {norma: trlrhl, articulos: ["56-59", "60-110"], nota: "Recursos de los municipios e impuestos municipales (60-110: duda D8)"}
+      - {norma: trlrhl, articulos: ["131-134"], nota: "Recursos de las provincias, incluido el recargo provincial sobre el IAE"}
+      - {norma: lbrl, articulos: ["105-106"], nota: "Suficiencia financiera y potestad tributaria/reglamentaria de los entes locales"}
+    # Cambios: trlrhl 2, 15-19, 56-59 → 2-110 y 131-134; + lbrl 105-106. (lbrl 123 va a C08/E20)
+
+  E24:
+    estado: propuesto
+    normas:
+      - {norma: lgs, articulos: ["2-3", "8-9"], nota: "Concepto, ámbito, principios y requisitos"}
+      - {norma: lgs, articulos: ["22-43"], nota: "Procedimientos de concesión (concurrencia y directa), gestión y justificación, reintegro"}
+      - {norma: rscl, articulos: ["23"], nota: "Subvenciones de las corporaciones locales"}
+    # Cambios: + lgs 3, 8-9, 28-35; + rscl 23.
+
+  E25:
+    estado: propuesto
+    normas:
+      - {norma: ce, articulos: ["105"], nota: "Acceso a archivos y registros administrativos"}
+      - {norma: ley39-2015, articulos: ["17", "26-27"], nota: "Archivo de documentos, documento administrativo y copias"}
+      - {norma: ley40-2015, articulos: ["46"], nota: "Archivo electrónico de documentos"}
+      - {norma: rd203-2021, articulos: ["46", "53-55"], nota: "Documento electrónico, conservación, destrucción y archivo electrónico único"}
+      - {norma: ley7-2011-and, articulos: ["1-13", "26-27", "33-40", "49", "51", "53-55", "61-64"], nota: "Concepto y tipos de archivo, sistema archivístico, archivos de las entidades locales, gestión documental y acceso"}
+    # Cambios: + ce 105; + ley40-2015 46; + rd203-2021 46, 53-55; + ley7-2011-and 26-27, 33-40, 49, 51, 53-55, 61-64.
+
+  E26:
+    estado: propuesto
+    normas:
+      - {norma: rgpd, articulos: ["1-11", "12-23", "24-39"], nota: "Objeto, definiciones, principios (incl. categorías especiales), derechos, responsable, encargado, seguridad y delegado"}
+      - {norma: lopdgdd, articulos: ["1-10", "11-18", "19-27", "28-39", "79-97", "da7"], nota: "Regulación legal, principios, derechos, tratamientos concretos, responsable y encargado, derechos digitales; identificación en anuncios"}
+    # Cambios: rgpd 4-6 → 1-11, 12-22 → 12-23, 24-28 → 24-39; lopdgdd 28-33 → 28-39; + lopdgdd da7. (lopdgdd 44, sobre la AEPD, no encaja)
+
+  E27:
+    estado: propuesto
+    normas:
+      - {norma: ofimatica-word, articulos: [], nota: "Procesador de texto (Microsoft) (duda D9)"}
+      - {norma: ofimatica-excel, articulos: [], nota: "Hoja de cálculo: libros, hojas, celdas, funciones (Microsoft) (duda D9)"}
+      - {norma: ofimatica-libreoffice-writer, articulos: [], nota: "Procesador de texto (LibreOffice) (duda D9)"}
+      - {norma: ofimatica-libreoffice-calc, articulos: [], nota: "Hoja de cálculo (LibreOffice) (duda D9)"}
+      - {norma: ofimatica-libreoffice-impress, articulos: [], nota: "Otras aplicaciones ofimáticas: presentaciones (duda D9)"}
+      - {norma: ofimatica-correo-internet, articulos: [], nota: "Redes, internet y correo electrónico"}
+      - {norma: informatica-basica, articulos: [], nota: "Conceptos de redes, internet y seguridad (glosario INCIBE)"}
+    # Cambios: antes sin normas (solo nota); + las 7 fuentes locales de ofimática e informática.
+
+  E28:
+    estado: propuesto
+    normas:
+      - {norma: ley19-2013, articulos: ["1-11", "12-24", "25-26"], nota: "Objeto, ámbito, publicidad activa, derecho de acceso (límites, procedimiento, reclamación) y principios de buen gobierno"}
+      - {norma: ley1-2014-and, articulos: ["1-34"], nota: "Disposiciones generales, publicidad activa y derecho de acceso en Andalucía"}
+    # Cambios: + ley19-2013 23-26; ley1-2014-and 1-9 y 24-34 → 1-34.

@@ -173,15 +173,32 @@
     "referencias": [
       {
         "norma": "trebep",
-        "articulo": "47bis"
+        "articulo": "47bis",
+        "version_boe": "20200930"
       }
     ],
     "temas": {
       "dipucadiz_aux_44": [],
-      "dipucadiz_admin": []
+      "dipucadiz_admin": [
+        "E16"
+      ]
     },
-    "estado": "pendiente",
-    "notas": "Art. 47 bis TREBEP (bloque a4-2 en fuentes/leyes/trebep); redacción vigente coincide."
+    "estado": "verificada",
+    "notas": "Art. 47 bis TREBEP (bloque a4-2 en fuentes/leyes/trebep); redacción vigente coincide. [2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 47 bis.2 TREBEP: el teletrabajo será voluntario y reversible salvo supuestos excepcionales debidamente justificados.",
+      "texto_comprobado": "trebep art. 47 bis.2 (versión 20200930)",
+      "nivel": "normal",
+      "huella": "cef49632c213070c"
+    },
+    "explicacion": "Art. 47 bis.2 TREBEP: el teletrabajo será voluntario y reversible salvo supuestos excepcionales debidamente justificados.",
+    "explicacion_opciones": {
+      "a": "Es compatible con la modalidad presencial (art. 47 bis.2).",
+      "c": "Tiene los mismos deberes y derechos (art. 47 bis.3).",
+      "d": "La Administración proporciona y mantiene los medios tecnológicos (art. 47 bis.4)."
+    }
   },
   {
     "id": "OF-UCA-AUX-2024-E2-005",
@@ -214,10 +231,19 @@
     ],
     "temas": {
       "dipucadiz_aux_44": [],
-      "dipucadiz_admin": []
+      "dipucadiz_admin": [
+        "E16"
+      ]
     },
-    "estado": "pendiente",
-    "notas": "Art. 48.1.a TREBEP: la versión local es posterior (RDL 42/2026, de 24/11/2026). El apartado a) vigente sigue estableciendo cinco días hábiles para cónyuge. Verificador: confirmar la redacción vigente en la fecha de la convocatoria."
+    "estado": "revisar",
+    "notas": "Art. 48.1.a TREBEP: la versión local es posterior (RDL 42/2026, de 24/11/2026). El apartado a) vigente sigue estableciendo cinco días hábiles para cónyuge. Verificador: confirmar la redacción vigente en la fecha de la convocatoria. [2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Con el art. 48.a vigente (versión 20261125, BOE-A-2026-24700) la respuesta es cinco días hábiles (cónyuge), pero el archivo local es posterior al examen (2024) y no hay redacción histórica en fuentes ni accesible desde el BOE consolidado. Si en 2024 el permiso distinguía misma localidad (tres días hábiles) y distinta localidad (cinco), la clave podría variar al estar el hospital en Cádiz. Hay que comprobar la redacción vigente en 2024.",
+      "texto_comprobado": "trebep art. 48.a (versión 20261125)",
+      "nivel": "normal"
+    }
   },
   {
     "id": "OF-UCA-AUX-2024-E2-006",
@@ -245,14 +271,34 @@
     "referencias": [
       {
         "norma": "trebep",
-        "articulo": "64"
+        "articulo": "64",
+        "version_boe": "20151031"
       }
     ],
     "temas": {
-      "dipucadiz_aux_44": [],
-      "dipucadiz_admin": []
+      "dipucadiz_aux_44": [
+        "E02"
+      ],
+      "dipucadiz_admin": [
+        "E17"
+      ]
     },
-    "estado": "pendiente"
+    "estado": "verificada",
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 64.2 TREBEP: no podrá aceptarse la renuncia cuando el funcionario esté sujeto a expediente disciplinario.",
+      "texto_comprobado": "trebep art. 64.2 (versión 20151031)",
+      "nivel": "normal",
+      "huella": "5d38e0a0ffc74d34"
+    },
+    "explicacion": "Art. 64.2 TREBEP: no podrá aceptarse la renuncia cuando el funcionario esté sujeto a expediente disciplinario.",
+    "explicacion_opciones": {
+      "a": "La renuncia voluntaria por escrito es la forma válida (art. 64.1).",
+      "b": "El art. 64 no fija plazo de presentación.",
+      "c": "La renuncia la presenta el funcionario, no el director (art. 64.1)."
+    }
   },
   {
     "id": "OF-UCA-AUX-2024-E2-007",

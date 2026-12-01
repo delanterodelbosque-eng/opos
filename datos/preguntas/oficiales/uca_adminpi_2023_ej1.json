@@ -1106,10 +1106,12 @@
       "dipucadiz_aux_44": [
         "E08"
       ],
-      "dipucadiz_admin": []
+      "dipucadiz_admin": [
+        "E14"
+      ]
     },
     "estado": "verificada",
-    "notas": "El enunciado cita el art. 9 de la LCSP (errata del tribunal); la duración de los contratos menores está en el art. 29.8. Texto no alterado; verificador: comprobar.",
+    "notas": "El enunciado cita el art. 9 de la LCSP (errata del tribunal); la duración de los contratos menores está en el art. 29.8. Texto no alterado; verificador: comprobar. [2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)",
     "verificacion": {
       "fecha": "2026-12-01",
       "resultado": "verificada",

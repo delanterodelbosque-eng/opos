@@ -472,6 +472,9 @@
     "temas": {
       "dipucadiz_admin": [
         "E28"
+      ],
+      "dipucadiz_aux_44": [
+        "E12"
       ]
     },
     "dificultad": 1,
@@ -489,7 +492,8 @@
       "texto_comprobado": "ley19-2013 art. 14.1.i (20131210)",
       "nivel": "normal",
       "huella": "ced59d7deabc6083"
-    }
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "GEN-dipucadiz_admin-E28-011",

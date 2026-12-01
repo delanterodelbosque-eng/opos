@@ -89,7 +89,9 @@
       "dipucadiz_admin": [
         "E10"
       ],
-      "dipucadiz_aux_44": []
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
     },
     "estado": "verificada",
     "verificacion": {
@@ -105,7 +107,8 @@
       "a": "El criterio no es la rapidez sino el medio menos restrictivo de la libertad individual (art. 100.2).",
       "c": "La ley no prefiere el apremio patrimonial: se elige el menos restrictivo de la libertad individual (art. 100.2).",
       "d": "La autorización judicial solo se exige para entrar en domicilio (art. 100.3), no para elegir el medio."
-    }
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "OF-DIPU-ADM-2026-E1-A-003",
@@ -197,7 +200,9 @@
       "dipucadiz_admin": [
         "E28"
       ],
-      "dipucadiz_aux_44": []
+      "dipucadiz_aux_44": [
+        "E12"
+      ]
     },
     "estado": "verificada",
     "verificacion": {
@@ -213,7 +218,8 @@
       "a": "La eficiencia administrativa no figura entre los límites del art. 14.1.",
       "b": "La investigación científica no es límite; sí lo es la prevención, investigación y sanción de ilícitos (14.1.e).",
       "d": "La participación ciudadana no figura entre los límites del art. 14.1."
-    }
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "OF-DIPU-ADM-2026-E1-A-005",
@@ -886,7 +892,9 @@
       "dipucadiz_admin": [
         "E10"
       ],
-      "dipucadiz_aux_44": []
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
     },
     "estado": "verificada",
     "verificacion": {
@@ -902,7 +910,8 @@
       "a": "La multa coercitiva no es sanción ni extingue la obligación principal (art. 103).",
       "b": "Procede en tres supuestos (art. 103.1), no solo en actos personalísimos con compulsión directa.",
       "d": "Se impone en la forma y cuantía que determinen las leyes (art. 103.1), no libremente."
-    }
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
   },
   {
     "id": "OF-DIPU-ADM-2026-E1-A-018",
