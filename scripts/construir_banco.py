@@ -13,8 +13,9 @@ import re
 from collections import Counter, defaultdict
 from pathlib import Path
 
-from comun import (APP_DATOS, TARJETAS_DIR, bloques_de_referencia, cargar_json, cargar_preguntas, carpeta_norma,
-                   convocatorias, cortes_normativos, fecha_corte, guardar_json, leer_bloque, leyes_config)
+from comun import (APP_DATOS, DATOS, TARJETAS_DIR, bloques_de_referencia, cargar_json, cargar_preguntas, carpeta_norma,
+                   convocatorias, cortes_normativos, fecha_corte, guardar_json, leer_bloque, leyes_config,
+                   herencias, heredar_temas)
 from estrategia import estrategia
 
 CAMPOS = ("id", "origen", "enunciado", "opciones", "correcta", "explicacion", "explicacion_opciones",
@@ -140,6 +141,10 @@ def construir(salida: Path, particionar: bool | None = None) -> dict:
                 tarjetas.append(t)
 
     convs = convocatorias()
+    # Convocatorias «generales» (hereda_de): sus temas son los de la convocatoria madre
+    hijas = herencias()
+    for q in banco + banco_privado + tarjetas:
+        heredar_temas(q, hijas)
     por_tema = defaultdict(Counter)
     for q in banco + banco_privado:
         for c, ts in (q.get("temas") or {}).items():
@@ -156,6 +161,13 @@ def construir(salida: Path, particionar: bool | None = None) -> dict:
     ahora = dt.datetime.now().isoformat(timespec="seconds")
     guardar_json(salida / "banco.json", {"generado": ahora, "version": version, "total": len(banco), "preguntas": banco})
     guardar_json(salida / "tarjetas.json", {"generado": ahora, "total": len(tarjetas), "tarjetas": tarjetas})
+    # Esqueletos de tema para la prueba escrita (generar_esqueletos.py); las convocatorias hijas usan los de la madre
+    esqueletos = {}
+    for cid in convs:
+        ruta = DATOS / "esqueletos" / f"{hijas.get(cid, cid)}.json"
+        if ruta.exists():
+            esqueletos[cid] = cargar_json(ruta, {})
+    guardar_json(salida / "esqueletos.json", {"generado": ahora, "convocatorias": esqueletos})
     escribir_articulos(salida, articulos, ahora, particionar, {b for t in tarjetas for b in t.get("bloques", [])})
     from cambios_leyes import novedades
     guardar_json(salida / "convocatorias.json", {"generado": ahora, "convocatorias": convs, "novedades": novedades(120)[:30]})

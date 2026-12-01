@@ -1,6 +1,253 @@
 {
-  "generado": "2026-12-01T14:46:25",
+  "generado": "2026-12-01T15:24:28",
   "convocatorias": {
+    "c1_general_cadiz": {
+      "id": "c1_general_cadiz",
+      "hereda_de": "dipucadiz_admin",
+      "organismo": "Provincia de Cádiz · C1 general (sin convocatoria)",
+      "plaza": "Administrativo/a",
+      "grupo": "C1",
+      "plazas": null,
+      "estado": "modelo de estudio general; no hay convocatoria abierta (dic. 2026)",
+      "bases": {
+        "boletin": null,
+        "url": null
+      },
+      "verificado_contra_bases": true,
+      "normativa": {
+        "criterio": "vigente_hoy",
+        "cita_bases": null
+      },
+      "ejercicios": [
+        {
+          "id": 1,
+          "tipo": "test",
+          "preguntas": 100,
+          "reserva": 10,
+          "opciones": 4,
+          "minutos": 120,
+          "temas": "todos",
+          "puntuacion": {
+            "acierto": 0.1,
+            "error": -0.025,
+            "blanco": 0
+          },
+          "nota_minima": 5,
+          "escala": [
+            0,
+            10
+          ],
+          "estrategia": {
+            "valor_esperado": {
+              "descartando_0": 0.0062,
+              "descartando_1": 0.0167,
+              "descartando_2": 0.0375
+            },
+            "descartes_minimos": 0,
+            "recomendacion": "Contesta siempre: incluso al azar sumas de media."
+          }
+        },
+        {
+          "id": 2,
+          "tipo": "desarrollo",
+          "descripcion": "Desarrollo por escrito de dos temas elegidos entre cuatro sacados al azar, con lectura pública (Jerez 2022 y PI; en la Diputación, dos temas al azar, uno común y uno específico). Mínimo 5 en cada tema.",
+          "temas": "todos",
+          "minutos": 120,
+          "nota_minima": 5,
+          "escala": [
+            0,
+            10
+          ]
+        },
+        {
+          "id": 3,
+          "tipo": "practico",
+          "formato": "escrito",
+          "descripcion": "Resolución por escrito de uno o dos supuestos prácticos sobre el temario, sin textos legales salvo que las bases los permitan.",
+          "temas": "todos",
+          "minutos": 120,
+          "nota_minima": 5,
+          "escala": [
+            0,
+            10
+          ],
+          "estrategia": null
+        }
+      ],
+      "temas": {
+        "comunes": {
+          "C01": "La Constitución Española de 1978. Principios generales y estructura. Los derechos y deberes fundamentales: garantía y suspensión.",
+          "C02": "La Corona. Las Cortes Generales.",
+          "C03": "El Gobierno y la Administración. El Poder Judicial.",
+          "C04": "La Administración Pública en el ordenamiento jurídico español. Tipología de los entes públicos. Las Administraciones del Estado, Autonómica y Local.",
+          "C05": "El Estatuto de Autonomía para Andalucía: estructura y disposiciones generales. Competencias de la Comunidad Autónoma de Andalucía.",
+          "C06": "El Régimen Local Español: principios constitucionales y regulación jurídica.",
+          "C07": "La Provincia. Organización: órganos necesarios y complementarios de las Diputaciones Provinciales. Sistema de elección de los/as Diputados/as y del/la Presidente/a.",
+          "C08": "El Municipio. Organización Municipal. Competencias.",
+          "C09": "Otras entidades locales. Legislación básica y legislación autonómica andaluza. Entidades locales de ámbito inferior al municipio. Las comarcas. Las mancomunidades de municipios. Las áreas metropolitanas.",
+          "C10": "El Derecho Financiero: concepto y contenido. La Hacienda Local en la Constitución. El régimen jurídico de las Haciendas locales.",
+          "C11": "Ley Prevención de Riesgos Laborales. Definiciones. Derecho a la protección frente a los riesgos laborales. Principios de la acción preventiva.",
+          "C12": "Conceptualización básica. Discriminación y relaciones desiguales: concepto y tipos de discriminación. Igualdad de oportunidades: principios de igualdad. Planes de igualdad. Breve referencia al Plan Estratégico de Igualdad de Oportunidades entre mujeres y hombres de la Diputación Provincial de Cádiz."
+        },
+        "especificos": {
+          "E01": "El interesado: concepto, representación, pluralidad de interesados y nuevos interesados en el procedimiento. Identificación y firma. Sistema de identificación de los interesados y sistemas de firma admitidos por las Administraciones Públicas; el uso de medios de identificación y firma, asistencia en el uso de medios electrónicos a los interesados.",
+          "E02": "El acto administrativo. Concepto. Elementos. Clases. Requisitos: motivación y forma.",
+          "E03": "La eficacia de los actos administrativos: el principio de la autotutela declarativa. Condiciones. La notificación: contenido, plazo y práctica. La notificación defectuosa. La publicación.",
+          "E04": "La invalidez del acto administrativo. Supuestos de nulidad de pleno derecho y anulabilidad. El principio de conservación del acto administrativo. La revisión de oficio. La declaración de lesividad. La revocación de actos. La rectificación de errores materiales o de hecho.",
+          "E05": "Disposiciones generales sobre los procedimientos administrativos y normas reguladoras de los distintos procedimientos. Derechos de los/as administrados/as. Obligación de relacionarse electrónicamente.",
+          "E06": "La iniciación del procedimiento: clases, subsanación y mejora de solicitudes. Presentación de solicitudes, escritos y comunicaciones; registros administrativos. Términos y plazos: cómputo, ampliación y tramitación de urgencia.",
+          "E07": "Ordenación del procedimiento. Instrucción del procedimiento.",
+          "E08": "Terminación del procedimiento. La obligación de resolver. Contenido de la resolución expresa. La terminación convencional. La falta de resolución expresa: el régimen del silencio administrativo. El desistimiento y la renuncia. La caducidad.",
+          "E09": "Recursos administrativos: principios generales. Actos susceptibles de recurso administrativo. Reglas generales de tramitación de los recursos administrativos. Clases de recursos.",
+          "E10": "La coacción administrativa. El principio de autotutela ejecutiva. La ejecución forzosa de los actos administrativos: sus medios y principios de utilización.",
+          "E11": "La responsabilidad de la Administración Pública: caracteres. Los presupuestos de la responsabilidad. La acción de responsabilidad. Principios del procedimiento administrativo en materia de responsabilidad. La responsabilidad patrimonial de las autoridades y personal al servicio de las Administraciones Públicas.",
+          "E12": "Las potestades administrativas. El principio de legalidad y sus manifestaciones. La actividad administrativa discrecional y sus límites. Control de discrecionalidad: en especial, la desviación de poder.",
+          "E13": "Funcionamiento de los órganos colegiados locales. Convocatoria y orden del día. Actas y certificaciones de acuerdos.",
+          "E14": "Los contratos del sector público: régimen jurídico. Delimitación. Principios generales de la contratación del sector público. Aplicación de la ley de contratos del sector público a las entidades locales.",
+          "E15": "Los bienes de las Entidades Locales de Andalucía. Marco jurídico. Bienes de dominio público: clases y régimen de utilización. Bienes patrimoniales. Bienes comunales.",
+          "E16": "La función pública. Clases de personal al servicio de las Administraciones Públicas. Derechos de las personas empleadas públicas. Especial referencia a la carrera profesional y a la promoción interna. La evaluación del desempeño.",
+          "E17": "Provisión de puestos de trabajo y movilidad. Las situaciones administrativas del personal funcionario público. Régimen disciplinario.",
+          "E18": "El personal al servicio de los Entes Locales. Clases y régimen jurídico. Gestión de los recursos humanos: plantilla y relación de puestos de trabajo.",
+          "E19": "El personal funcionario de Administración Local con habilitación de carácter nacional: normativa reguladora. Subescalas y categorías. Funciones.",
+          "E20": "La potestad reglamentaria de las entidades locales. Reglamentos y ordenanzas. Procedimiento de elaboración. El reglamento orgánico. Los Bandos.",
+          "E21": "Singularidades del procedimiento administrativo en las entidades locales. La revisión y revocación de los actos de los entes locales. Tramitación de expedientes. Abstenciones y recusaciones. Recursos administrativos y jurisdiccionales contra los actos locales.",
+          "E22": "El Presupuesto General de las Entidades locales. Elaboración y aprobación: especial referencia a las Bases de ejecución del Presupuesto. La ejecución del presupuesto de gastos e ingresos: sus fases. La liquidación del Presupuesto.",
+          "E23": "Los recursos de las Haciendas Locales. Los tributos locales. La potestad reglamentaria de las Entidades Locales en materia tributaria.",
+          "E24": "Actividad subvencional de las Administraciones Públicas: tipos de subvenciones. Procedimientos de concesión y gestión de las subvenciones. Reintegro de subvenciones.",
+          "E25": "El archivo. Concepto. Tipos de archivos. Organización del archivo. Normas de acceso a los archivos. El proceso de archivo. El archivo de los documentos administrativos.",
+          "E26": "La protección de datos personales y garantía de los derechos digitales. Regulación legal. Principios de protección de datos. Derechos de las personas. Disposiciones aplicables a tratamientos concretos. Responsable y encargado del tratamiento. Garantía de los derechos digitales.",
+          "E27": "Sistemas ofimáticos. Procesadores de texto. Hojas de cálculo: principales funciones y utilidades. Libros, hojas y celdas. Otras aplicaciones ofimáticas. Redes de comunicaciones e internet. El correo electrónico: conceptos elementales y funcionamiento.",
+          "E28": "Principios generales de la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno. Ejercicio del derecho de acceso a la información pública y límites al derecho de acceso. Ley 1/2014, de 24 de junio, de transparencia pública de Andalucía."
+        }
+      },
+      "bloques": {
+        "constitucional": {
+          "nombre": "Constitución y poderes del Estado",
+          "icono": "⚖️",
+          "temas": [
+            "C01",
+            "C02",
+            "C03"
+          ]
+        },
+        "territorial": {
+          "nombre": "Administraciones y régimen local",
+          "icono": "🏛️",
+          "temas": [
+            "C04",
+            "C05",
+            "C06",
+            "C07",
+            "C08",
+            "C09"
+          ]
+        },
+        "ciudadania": {
+          "nombre": "Hacienda, prevención e igualdad",
+          "icono": "🤝",
+          "temas": [
+            "C10",
+            "C11",
+            "C12"
+          ]
+        },
+        "procedimiento": {
+          "nombre": "Procedimiento y acto administrativo",
+          "icono": "📜",
+          "temas": [
+            "E01",
+            "E02",
+            "E03",
+            "E04",
+            "E05",
+            "E06",
+            "E07",
+            "E08",
+            "E09",
+            "E10",
+            "E11",
+            "E12",
+            "E21"
+          ]
+        },
+        "gestion_local": {
+          "nombre": "Órganos, contratos, bienes y hacienda local",
+          "icono": "💶",
+          "temas": [
+            "E13",
+            "E14",
+            "E15",
+            "E20",
+            "E22",
+            "E23",
+            "E24"
+          ]
+        },
+        "empleo": {
+          "nombre": "Empleo público",
+          "icono": "👔",
+          "temas": [
+            "E16",
+            "E17",
+            "E18",
+            "E19"
+          ]
+        },
+        "documentacion": {
+          "nombre": "Archivo, datos, ofimática y transparencia",
+          "icono": "💻",
+          "temas": [
+            "E25",
+            "E26",
+            "E27",
+            "E28"
+          ]
+        }
+      },
+      "preguntas_por_tema": {
+        "C01": 79,
+        "C02": 37,
+        "C03": 35,
+        "C04": 59,
+        "C08": 60,
+        "E11": 22,
+        "C06": 25,
+        "C07": 53,
+        "C05": 48,
+        "E23": 41,
+        "C11": 21,
+        "E26": 44,
+        "C12": 40,
+        "E02": 30,
+        "E06": 83,
+        "E04": 36,
+        "E09": 55,
+        "E03": 49,
+        "E20": 26,
+        "E13": 63,
+        "E22": 40,
+        "E16": 90,
+        "E17": 50,
+        "E15": 55,
+        "E14": 40,
+        "E08": 49,
+        "E28": 42,
+        "E05": 39,
+        "E27": 16,
+        "E07": 35,
+        "C10": 15,
+        "E12": 19,
+        "E21": 21,
+        "E24": 19,
+        "E19": 21,
+        "E10": 32,
+        "E01": 37,
+        "E18": 28,
+        "C09": 23,
+        "E25": 44
+      },
+      "fecha_corte": null
+    },
     "chiclana_aux": {
       "id": "chiclana_aux",
       "organismo": "Ayuntamiento de Chiclana de la Frontera",

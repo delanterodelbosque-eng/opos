@@ -1,0 +1,49 @@
+# C1 general · provincia de Cádiz (Administrativo/a de Administración General, sin convocatoria abierta)
+# NO son las bases de ningún proceso: es un modelo para estudiar mientras no haya convocatoria, hecho con lo que
+# repiten las bases oficiales de la zona (informes/bases_c1_zona.md: Jerez 2019 y 2022, Cádiz capital 2023 y 2025,
+# Diputación 2024, Chiclana PI 2023).
+# - Temario: hereda el de la Diputación (40 temas, Anexo I literal), que contiene el núcleo común de Jerez y Cádiz.
+#   Hereda también su mapa de artículos y la clasificación de todas las preguntas (hereda_de).
+# - Ejercicios: el formato más frecuente en la zona. Cuando salga una convocatoria real (prioridad Chiclana),
+#   se da de alta con /nueva-convocatoria y se estudia con sus bases.
+id: c1_general_cadiz
+hereda_de: dipucadiz_admin
+organismo: "Provincia de Cádiz · C1 general (sin convocatoria)"
+plaza: Administrativo/a
+grupo: C1
+plazas: null
+estado: modelo de estudio general; no hay convocatoria abierta (dic. 2026)
+bases:
+  boletin: null
+  url: null
+verificado_contra_bases: true   # no hay bases propias: cada dato de abajo cita la base de la zona de la que sale
+normativa:
+  criterio: vigente_hoy
+  cita_bases: null
+
+ejercicios:
+  - id: 1
+    tipo: test
+    preguntas: 100      # Jerez 2022: 100 · Cádiz: 125 · Diputación: 50
+    reserva: 10
+    opciones: 4         # 4 en Jerez 2022, Cádiz y Diputación
+    minutos: 120        # ≈ 1 minuto por pregunta en todas
+    temas: todos
+    puntuacion: {acierto: 0.10, error: -0.025, blanco: 0}   # un error resta 1/4 de acierto (Jerez 2022, Cádiz 2025, Diputación)
+    nota_minima: 5
+    escala: [0, 10]
+  - id: 2
+    tipo: desarrollo
+    descripcion: Desarrollo por escrito de dos temas elegidos entre cuatro sacados al azar, con lectura pública (Jerez 2022 y PI; en la Diputación, dos temas al azar, uno común y uno específico). Mínimo 5 en cada tema.
+    temas: todos
+    minutos: 120
+    nota_minima: 5
+    escala: [0, 10]
+  - id: 3
+    tipo: practico
+    formato: escrito    # por escrito en Jerez 2022 y Diputación; en Cádiz puede ser test
+    descripcion: Resolución por escrito de uno o dos supuestos prácticos sobre el temario, sin textos legales salvo que las bases los permitan.
+    temas: todos
+    minutos: 120
+    nota_minima: 5
+    escala: [0, 10]

@@ -1,0 +1,3452 @@
+{
+  "C01": {
+    "titulo": "La Constitución Española de 1978. Principios generales, características y estructura. Los derechos y deberes fundamentales: garantía y suspensión.",
+    "epigrafes": [
+      "La Constitución Española de 1978",
+      "Principios generales, características y estructura",
+      "Los derechos y deberes fundamentales: garantía y suspensión"
+    ],
+    "normas": [
+      {
+        "norma": "ce",
+        "nombre": "Constitución Española de 1978",
+        "articulos": [
+          "1-9",
+          "10-55",
+          "116",
+          "166-169"
+        ],
+        "nota": "Título preliminar (principios), Título I (derechos y deberes, garantías 53-54, suspensión 55), art. 116 (estados de alarma, excepción y sitio: suspensión) y reforma (estructura)"
+      }
+    ],
+    "calientes": [
+      {
+        "norma": "ce",
+        "nombre": "Constitución Española de 1978",
+        "bloque": "a1",
+        "etiqueta": "art. 1",
+        "examenes": 5
+      },
+      {
+        "norma": "ce",
+        "nombre": "Constitución Española de 1978",
+        "bloque": "a9",
+        "etiqueta": "art. 9",
+        "examenes": 5
+      },
+      {
+        "norma": "ce",
+        "nombre": "Constitución Española de 1978",
+        "bloque": "a11",
+        "etiqueta": "art. 11",
+        "examenes": 4
+      },
+      {
+        "norma": "ce",
+        "nombre": "Constitución Española de 1978",
+        "bloque": "a14",
+        "etiqueta": "art. 14",
+        "examenes": 3
+      },
+      {
+        "norma": "ce",
+        "nombre": "Constitución Española de 1978",
+        "bloque": "a15",
+        "etiqueta": "art. 15",
+        "examenes": 3
+      },
+      {
+        "norma": "ce",
+        "nombre": "Constitución Española de 1978",
+        "bloque": "a17",
+        "etiqueta": "art. 17",
+        "examenes": 3
+      }
+    ],
+    "datos": [
+      {
+        "frase": "La detención preventiva no podrá durar más del tiempo estrictamente necesario para la realización de las averiguaciones tendentes al esclarecimiento de los hechos, y, en todo caso, en el plazo máximo de setenta y _____, el detenido deberá ser puesto en libertad o a disposición de la autoridad judicial.",
+        "respuesta": "dos horas",
+        "norma": "ce",
+        "nombre": "Constitución Española de 1978",
+        "articulo": "Artículo 17",
+        "examenes": 3
+      },
+      {
+        "frase": "El estado de alarma será declarado por el Gobierno mediante decreto acordado en Consejo de Ministros por un plazo máximo de _____, dando cuenta al Congreso de los Diputados, reunido inmediatamente al efecto y sin cuya autorización no podrá ser prorrogado dicho plazo.",
+        "respuesta": "quince días",
+        "norma": "ce",
+        "nombre": "Constitución Española de 1978",
+        "articulo": "Artículo 116",
+        "examenes": 2
+      },
+      {
+        "frase": "Cuando se propusiere la revisión total de la Constitución o una parcial que afecte al Título preliminar, al Capítulo segundo, Sección primera del Título I, o al Título II, se procederá a la aprobación del principio por mayoría de _____ de cada Cámara, y a la disolución inmediata de las Cortes.",
+        "respuesta": "dos tercios",
+        "norma": "ce",
+        "nombre": "Constitución Española de 1978",
+        "articulo": "Artículo 168",
+        "examenes": 2
+      },
+      {
+        "frase": "Los españoles son mayores de edad a los _____.",
+        "respuesta": "dieciocho años",
+        "norma": "ce",
+        "nombre": "Constitución Española de 1978",
+        "articulo": "Artículo 12",
+        "examenes": 1
+      },
+      {
+        "frase": "Los proyectos de reforma constitucional deberán ser aprobados por una mayoría de _____ de cada una de las Cámaras.",
+        "respuesta": "tres quintos",
+        "norma": "ce",
+        "nombre": "Constitución Española de 1978",
+        "articulo": "Artículo 167",
+        "examenes": 1
+      },
+      {
+        "frase": "De no lograrse la aprobación mediante el procedimiento del apartado anterior, y siempre que el texto hubiere obtenido el voto favorable de la _____ del Senado, el Congreso, por mayoría de dos tercios, podrá aprobar la reforma.",
+        "respuesta": "mayoría absoluta",
+        "norma": "ce",
+        "nombre": "Constitución Española de 1978",
+        "articulo": "Artículo 167",
+        "examenes": 1
+      },
+      {
+        "frase": "De no lograrse la aprobación mediante el procedimiento del apartado anterior, y siempre que el texto hubiere obtenido el voto favorable de la mayoría absoluta del Senado, el Congreso, por mayoría de _____, podrá aprobar la reforma.",
+        "respuesta": "dos tercios",
+        "norma": "ce",
+        "nombre": "Constitución Española de 1978",
+        "articulo": "Artículo 167",
+        "examenes": 1
+      }
+    ],
+    "mapa_estado": "propuesto"
+  },
+  "C02": {
+    "titulo": "La Corona. El Poder Legislativo. El Poder Ejecutivo. El Poder Judicial. El Gobierno y la Administración del Estado.",
+    "epigrafes": [
+      "La Corona",
+      "El Poder Legislativo",
+      "El Poder Ejecutivo",
+      "El Poder Judicial",
+      "El Gobierno y la Administración del Estado"
+    ],
+    "normas": [
+      {
+        "norma": "ce",
+        "nombre": "Constitución Española de 1978",
+        "articulos": [
+          "56-65",
+          "66-96",
+          "97-107",
+          "108-116",
+          "117-127"
+        ],
+        "nota": "Títulos II a VI: Corona, Cortes, Gobierno y Administración, relaciones Gobierno-Cortes, Poder Judicial"
+      },
+      {
+        "norma": "ley50-1997",
+        "nombre": "Ley 50/1997",
+        "articulos": [
+          "1-6"
+        ],
+        "nota": "Gobierno: composición, organización y funciones"
+      },
+      {
+        "norma": "ley40-2015",
+        "nombre": "Ley 40/2015",
+        "articulos": [
+          "54-80"
+        ],
+        "nota": "Administración General del Estado: organización, ministerios, órganos territoriales"
+      }
+    ],
+    "calientes": [
+      {
+        "norma": "ce",
+        "nombre": "Constitución Española de 1978",
+        "bloque": "a56",
+        "etiqueta": "art. 56",
+        "examenes": 4
+      },
+      {
+        "norma": "ce",
+        "nombre": "Constitución Española de 1978",
+        "bloque": "a62",
+        "etiqueta": "art. 62",
+        "examenes": 4
+      },
+      {
+        "norma": "ce",
+        "nombre": "Constitución Española de 1978",
+        "bloque": "a69",
+        "etiqueta": "art. 69",
+        "examenes": 4
+      },
+      {
+        "norma": "ce",
+        "nombre": "Constitución Española de 1978",
+        "bloque": "a81",
+        "etiqueta": "art. 81",
+        "examenes": 3
+      },
+      {
+        "norma": "ce",
+        "nombre": "Constitución Española de 1978",
+        "bloque": "a103",
+        "etiqueta": "art. 103",
+        "examenes": 3
+      },
+      {
+        "norma": "ce",
+        "nombre": "Constitución Española de 1978",
+        "bloque": "a113",
+        "etiqueta": "art. 113",
+        "examenes": 3
+      }
+    ],
+    "datos": [
+      {
+        "frase": "El mandato de los Senadores termina _____ después de su elección o el día de la disolución de la Cámara.",
+        "respuesta": "cuatro años",
+        "norma": "ce",
+        "nombre": "Constitución Española de 1978",
+        "articulo": "Artículo 69",
+        "examenes": 4
+      },
+      {
+        "frase": "La aprobación, modificación o derogación de las leyes orgánicas exigirá _____ del Congreso, en una votación final sobre el conjunto del proyecto.",
+        "respuesta": "mayoría absoluta",
+        "norma": "ce",
+        "nombre": "Constitución Española de 1978",
+        "articulo": "Artículo 81",
+        "examenes": 3
+      },
+      {
+        "frase": "El Congreso de los Diputados puede exigir la responsabilidad política del Gobierno mediante la adopción por _____ de la moción de censura.",
+        "respuesta": "mayoría absoluta",
+        "norma": "ce",
+        "nombre": "Constitución Española de 1978",
+        "articulo": "Artículo 113",
+        "examenes": 3
+      },
+      {
+        "frase": "El Consejo General del Poder Judicial estará integrado por el Presidente del Tribunal Supremo, que lo presidirá, y por veinte miembros nombrados por el Rey por un período de _____.",
+        "respuesta": "cinco años",
+        "norma": "ce",
+        "nombre": "Constitución Española de 1978",
+        "articulo": "Artículo 122",
+        "examenes": 3
+      },
+      {
+        "frase": "El mandato de los Diputados termina _____ después de su elección o el día de la disolución de la Cámara.",
+        "respuesta": "cuatro años",
+        "norma": "ce",
+        "nombre": "Constitución Española de 1978",
+        "articulo": "Artículo 68",
+        "examenes": 2
+      },
+      {
+        "frase": "Las elecciones tendrán lugar entre los _____ y sesenta días desde la terminación del mandato.",
+        "respuesta": "treinta días",
+        "norma": "ce",
+        "nombre": "Constitución Española de 1978",
+        "articulo": "Artículo 68",
+        "examenes": 2
+      },
+      {
+        "frase": "Las elecciones tendrán lugar entre los treinta días y _____ desde la terminación del mandato.",
+        "respuesta": "sesenta días",
+        "norma": "ce",
+        "nombre": "Constitución Española de 1978",
+        "articulo": "Artículo 68",
+        "examenes": 2
+      },
+      {
+        "frase": "El Congreso electo deberá ser convocado dentro de los _____ siguientes a la celebración de las elecciones.",
+        "respuesta": "veinticinco días",
+        "norma": "ce",
+        "nombre": "Constitución Española de 1978",
+        "articulo": "Artículo 68",
+        "examenes": 2
+      }
+    ],
+    "mapa_estado": "propuesto"
+  },
+  "C03": {
+    "titulo": "La Administración Pública en el ordenamiento jurídico español. Tipología de los entes públicos. Las Administraciones del Estado, Autonómica y Local.",
+    "epigrafes": [
+      "La Administración Pública en el ordenamiento jurídico español",
+      "Tipología de los entes públicos",
+      "Las Administraciones del Estado, Autonómica y Local"
+    ],
+    "normas": [
+      {
+        "norma": "ce",
+        "nombre": "Constitución Española de 1978",
+        "articulos": [
+          "103-106",
+          "137-158"
+        ],
+        "nota": "Principios de la Administración (103-106) y organización territorial del Estado: local y autonómica"
+      },
+      {
+        "norma": "ley40-2015",
+        "nombre": "Ley 40/2015",
+        "articulos": [
+          "1-3",
+          "5-14"
+        ],
+        "nota": "Objeto, ámbito subjetivo y principios; órganos administrativos y competencia (delegación, avocación, encomienda, delegación de firma, suplencia)"
+      },
+      {
+        "norma": "ley40-2015",
+        "nombre": "Ley 40/2015",
+        "articulos": [
+          "81-84"
+        ],
+        "nota": "Sector público institucional: tipología de entes"
+      },
+      {
+        "norma": "lbrl",
+        "nombre": "Ley 7/1985",
+        "articulos": [
+          "1-3"
+        ],
+        "nota": "Entidades locales: tipología"
+      }
+    ],
+    "calientes": [
+      {
+        "norma": "ley40-2015",
+        "nombre": "Ley 40/2015",
+        "bloque": "a3",
+        "etiqueta": "art. 3",
+        "examenes": 7
+      },
+      {
+        "norma": "ce",
+        "nombre": "Constitución Española de 1978",
+        "bloque": "a140",
+        "etiqueta": "art. 140",
+        "examenes": 6
+      },
+      {
+        "norma": "ce",
+        "nombre": "Constitución Española de 1978",
+        "bloque": "a147",
+        "etiqueta": "art. 147",
+        "examenes": 6
+      },
+      {
+        "norma": "ley40-2015",
+        "nombre": "Ley 40/2015",
+        "bloque": "a2",
+        "etiqueta": "art. 2",
+        "examenes": 5
+      },
+      {
+        "norma": "ce",
+        "nombre": "Constitución Española de 1978",
+        "bloque": "a103",
+        "etiqueta": "art. 103",
+        "examenes": 3
+      },
+      {
+        "norma": "ce",
+        "nombre": "Constitución Española de 1978",
+        "bloque": "a141",
+        "etiqueta": "art. 141",
+        "examenes": 3
+      }
+    ],
+    "datos": [
+      {
+        "frase": "Transcurridos _____, y mediante la reforma de sus Estatutos, las Comunidades Autónomas podrán ampliar sucesivamente sus competencias dentro del marco establecido en el artículo 149.",
+        "respuesta": "cinco años",
+        "norma": "ce",
+        "nombre": "Constitución Española de 1978",
+        "articulo": "Artículo 148",
+        "examenes": 2
+      },
+      {
+        "frase": "1.º El Gobierno convocará a todos los Diputados y Senadores elegidos en las circunscripciones comprendidas en el ámbito territorial que pretenda acceder al autogobierno, para que se constituyan en Asamblea, a los solos efectos de elaborar el correspondiente proyecto de Estatuto de autonomía, mediante el acuerdo de la _____ de sus miembros.",
+        "respuesta": "mayoría absoluta",
+        "norma": "ce",
+        "nombre": "Constitución Española de 1978",
+        "articulo": "Artículo 151",
+        "examenes": 1
+      },
+      {
+        "frase": "2.º Aprobado el proyecto de Estatuto por la Asamblea de Parlamentarios, se remitirá a la Comisión Constitucional del Congreso, la cual, dentro del plazo de _____, lo examinará con el concurso y asistencia de una delegación de la Asamblea proponente para determinar de común acuerdo su formulación definitiva.",
+        "respuesta": "dos meses",
+        "norma": "ce",
+        "nombre": "Constitución Española de 1978",
+        "articulo": "Artículo 151",
+        "examenes": 1
+      },
+      {
+        "frase": "Si una Comunidad Autónoma no cumpliere las obligaciones que la Constitución u otras leyes le impongan, o actuare de forma que atente gravemente al interés general de España, el Gobierno, previo requerimiento al Presidente de la Comunidad Autónoma y, en el caso de no ser atendido, con la aprobación por _____ del Senado, podrá adoptar las medidas necesarias para obligar a aquélla al cumplimiento forzoso de dichas obligaciones o para la protección del mencionado interés general.",
+        "respuesta": "mayoría absoluta",
+        "norma": "ce",
+        "nombre": "Constitución Española de 1978",
+        "articulo": "Artículo 155",
+        "examenes": 1
+      },
+      {
+        "frase": "Estos requisitos deberán ser cumplidos en el plazo de _____ desde el primer acuerdo adoptado al respecto por alguna de las Corporaciones locales interesadas.",
+        "respuesta": "seis meses",
+        "norma": "ce",
+        "nombre": "Constitución Española de 1978",
+        "articulo": "Artículo 143",
+        "examenes": 0
+      },
+      {
+        "frase": "La iniciativa, en caso de no prosperar, solamente podrá reiterarse pasados _____.",
+        "respuesta": "cinco años",
+        "norma": "ce",
+        "nombre": "Constitución Española de 1978",
+        "articulo": "Artículo 143",
+        "examenes": 0
+      },
+      {
+        "frase": "Corresponde a las Cortes Generales, por _____ de cada Cámara, la apreciación de esta necesidad.",
+        "respuesta": "mayoría absoluta",
+        "norma": "ce",
+        "nombre": "Constitución Española de 1978",
+        "articulo": "Artículo 150",
+        "examenes": 0
+      },
+      {
+        "frase": "El titular del máximo órgano de dirección de la entidad notificará, a través de la intervención general de la Administración correspondiente, la información necesaria para la inscripción definitiva en el Inventario de Entidades del Sector Público Estatal, Autonómico y Local, en los términos previstos reglamentariamente, de los actos relativos a su creación, transformación, fusión o extinción, en el plazo de _____ a contar desde que ocurra el acto inscribible.",
+        "respuesta": "treinta días hábiles",
+        "norma": "ley40-2015",
+        "nombre": "Ley 40/2015",
+        "articulo": "Artículo 83",
+        "examenes": 0
+      }
+    ],
+    "mapa_estado": "propuesto"
+  },
+  "C04": {
+    "titulo": "El Estatuto de Autonomía para Andalucía: estructura y disposiciones generales. Competencias de la Comunidad Autónoma de Andalucía.",
+    "epigrafes": [
+      "El Estatuto de Autonomía para Andalucía: estructura y disposiciones generales",
+      "Competencias de la Comunidad Autónoma de Andalucía"
+    ],
+    "normas": [
+      {
+        "norma": "eaa",
+        "nombre": "Estatuto de Autonomía para Andalucía (LO 2/2007)",
+        "articulos": [
+          "preambulo",
+          "1-11"
+        ],
+        "nota": "Estructura y disposiciones generales: preámbulo y Título preliminar"
+      },
+      {
+        "norma": "eaa",
+        "nombre": "Estatuto de Autonomía para Andalucía (LO 2/2007)",
+        "articulos": [
+          "42-88"
+        ],
+        "nota": "Título II: competencias (clasificación y materias)"
+      }
+    ],
+    "calientes": [
+      {
+        "norma": "eaa",
+        "nombre": "Estatuto de Autonomía para Andalucía (LO 2/2007)",
+        "bloque": "a42",
+        "etiqueta": "art. 42",
+        "examenes": 5
+      },
+      {
+        "norma": "eaa",
+        "nombre": "Estatuto de Autonomía para Andalucía (LO 2/2007)",
+        "bloque": "a60",
+        "etiqueta": "art. 60",
+        "examenes": 4
+      },
+      {
+        "norma": "eaa",
+        "nombre": "Estatuto de Autonomía para Andalucía (LO 2/2007)",
+        "bloque": "a53",
+        "etiqueta": "art. 53",
+        "examenes": 3
+      },
+      {
+        "norma": "eaa",
+        "nombre": "Estatuto de Autonomía para Andalucía (LO 2/2007)",
+        "bloque": "a1",
+        "etiqueta": "art. 1",
+        "examenes": 2
+      },
+      {
+        "norma": "eaa",
+        "nombre": "Estatuto de Autonomía para Andalucía (LO 2/2007)",
+        "bloque": "a44",
+        "etiqueta": "art. 44",
+        "examenes": 2
+      },
+      {
+        "norma": "eaa",
+        "nombre": "Estatuto de Autonomía para Andalucía (LO 2/2007)",
+        "bloque": "a55",
+        "etiqueta": "art. 55",
+        "examenes": 2
+      }
+    ],
+    "datos": [
+      {
+        "frase": "En los últimos _____, Andalucía ha vivido el proceso de cambio más intenso de nuestra historia y se ha acercado al ideal de Andalucía libre y solidaria por la que luchara incansablemente Blas Infante, a quien el Parlamento de Andalucía, en un acto de justicia histórica, reconoce como Padre de la Patria Andaluza en abril de 1983.",
+        "respuesta": "25 años",
+        "norma": "eaa",
+        "nombre": "Estatuto de Autonomía para Andalucía (LO 2/2007)",
+        "articulo": "",
+        "examenes": 1
+      },
+      {
+        "frase": "_____ más tarde, la Guerra Civil rompe el camino de la autonomía al imposibilitar la tramitación parlamentaria de un Estatuto ya en ciernes.",
+        "respuesta": "Tres años",
+        "norma": "eaa",
+        "nombre": "Estatuto de Autonomía para Andalucía (LO 2/2007)",
+        "articulo": "",
+        "examenes": 1
+      }
+    ],
+    "mapa_estado": "propuesto"
+  },
+  "C05": {
+    "titulo": "El Régimen Local Español. Principios constitucionales y regulación jurídica. Organización y competencias municipales.",
+    "epigrafes": [
+      "El Régimen Local Español",
+      "Principios constitucionales y regulación jurídica",
+      "Organización y competencias municipales"
+    ],
+    "normas": [
+      {
+        "norma": "ce",
+        "nombre": "Constitución Española de 1978",
+        "articulos": [
+          "137",
+          "140-142"
+        ],
+        "nota": "Principios constitucionales: autonomía, municipio, provincia, haciendas locales"
+      },
+      {
+        "norma": "lbrl",
+        "nombre": "Ley 7/1985",
+        "articulos": [
+          "1-10"
+        ],
+        "nota": "Título I LBRL: disposiciones generales, potestades y clases de competencias"
+      },
+      {
+        "norma": "laula",
+        "nombre": "Ley 5/2010",
+        "articulos": [
+          "1-8"
+        ],
+        "nota": "Título preliminar y principios de la LAULA (autonomía, autoorganización, cláusula general)"
+      },
+      {
+        "norma": "eaa",
+        "nombre": "Estatuto de Autonomía para Andalucía (LO 2/2007)",
+        "articulos": [
+          "89-98"
+        ],
+        "nota": "Regulación estatutaria de la organización territorial de Andalucía"
+      }
+    ],
+    "calientes": [
+      {
+        "norma": "ce",
+        "nombre": "Constitución Española de 1978",
+        "bloque": "a140",
+        "etiqueta": "art. 140",
+        "examenes": 6
+      },
+      {
+        "norma": "ce",
+        "nombre": "Constitución Española de 1978",
+        "bloque": "a141",
+        "etiqueta": "art. 141",
+        "examenes": 3
+      },
+      {
+        "norma": "lbrl",
+        "nombre": "Ley 7/1985",
+        "bloque": "a4",
+        "etiqueta": "art. 4",
+        "examenes": 3
+      },
+      {
+        "norma": "ce",
+        "nombre": "Constitución Española de 1978",
+        "bloque": "a137",
+        "etiqueta": "art. 137",
+        "examenes": 2
+      },
+      {
+        "norma": "ce",
+        "nombre": "Constitución Española de 1978",
+        "bloque": "a142",
+        "etiqueta": "art. 142",
+        "examenes": 2
+      },
+      {
+        "norma": "lbrl",
+        "nombre": "Ley 7/1985",
+        "bloque": "a1",
+        "etiqueta": "art. 1",
+        "examenes": 2
+      }
+    ],
+    "datos": [
+      {
+        "frase": "Por ley, aprobada por _____, se regulará la transferencia y delegación de competencias en los Ayuntamientos siempre con la necesaria suficiencia financiera para poder desarrollarla y de acuerdo con los principios de legalidad, responsabilidad, transparencia, coordinación y lealtad institucional, quedando en el ámbito de la Junta de Andalucía la planificación y control de las mismas.",
+        "respuesta": "mayoría absoluta",
+        "norma": "eaa",
+        "nombre": "Estatuto de Autonomía para Andalucía (LO 2/2007)",
+        "articulo": "Artículo 93",
+        "examenes": 0
+      },
+      {
+        "frase": "La apreciación del interés general y las fórmulas de coordinación se establecerán por una ley aprobada por _____ del Parlamento de Andalucía y en el marco de lo que disponga la legislación básica del Estado.",
+        "respuesta": "mayoría absoluta",
+        "norma": "eaa",
+        "nombre": "Estatuto de Autonomía para Andalucía (LO 2/2007)",
+        "articulo": "Artículo 96",
+        "examenes": 0
+      }
+    ],
+    "mapa_estado": "propuesto"
+  },
+  "C06": {
+    "titulo": "La Provincia. Organización: órganos necesarios y complementarios de las Diputaciones Provinciales. Sistema de elección de los/las Diputados/as y del/la Presidente/a.",
+    "epigrafes": [
+      "La Provincia",
+      "Organización: órganos necesarios y complementarios de las Diputaciones Provinciales",
+      "Sistema de elección de los/las Diputados/as y del/la Presidente/a"
+    ],
+    "normas": [
+      {
+        "norma": "ce",
+        "nombre": "Constitución Española de 1978",
+        "articulos": [
+          "141"
+        ],
+        "nota": "La provincia en la Constitución"
+      },
+      {
+        "norma": "trrl",
+        "nombre": "RDLeg 781/1986",
+        "articulos": [
+          "art25"
+        ],
+        "nota": "División en cincuenta provincias (preguntado en Dip. aux 2023)"
+      },
+      {
+        "norma": "lbrl",
+        "nombre": "Ley 7/1985",
+        "articulos": [
+          "31-41"
+        ],
+        "nota": "Título III LBRL: organización y competencias de la provincia"
+      },
+      {
+        "norma": "rof",
+        "nombre": "RD 2568/1986",
+        "articulos": [
+          "55-73"
+        ],
+        "nota": "Organización de la provincia: sesión constitutiva, Presidente, Vicepresidentes, Pleno, Junta de Gobierno"
+      },
+      {
+        "norma": "rof",
+        "nombre": "RD 2568/1986",
+        "articulos": [
+          "119-127"
+        ],
+        "nota": "Órganos complementarios: diputados delegados, comisiones informativas, Comisión Especial de Cuentas"
+      },
+      {
+        "norma": "loreg",
+        "nombre": "LO 5/1985",
+        "articulos": [
+          "202-209"
+        ],
+        "nota": "Elección de diputados provinciales y del Presidente"
+      },
+      {
+        "norma": "laula",
+        "nombre": "Ley 5/2010",
+        "articulos": [
+          "11-15"
+        ],
+        "nota": "Competencias provinciales en Andalucía (asistencia a municipios y materiales)"
+      },
+      {
+        "norma": "eaa",
+        "nombre": "Estatuto de Autonomía para Andalucía (LO 2/2007)",
+        "articulos": [
+          "96"
+        ],
+        "nota": "La provincia en el Estatuto"
+      },
+      {
+        "norma": "rom-dipucadiz",
+        "nombre": "Reglamento Orgánico de la Diputación Provincial de Cádiz",
+        "articulos": [
+          "1-3",
+          "36-62"
+        ],
+        "nota": "Reglamento Orgánico de la Diputación: órganos necesarios (Presidente, Vicepresidentes, Pleno, Junta de Gobierno) y complementarios"
+      }
+    ],
+    "calientes": [
+      {
+        "norma": "ce",
+        "nombre": "Constitución Española de 1978",
+        "bloque": "a141",
+        "etiqueta": "art. 141",
+        "examenes": 3
+      },
+      {
+        "norma": "lbrl",
+        "nombre": "Ley 7/1985",
+        "bloque": "a32",
+        "etiqueta": "art. 32",
+        "examenes": 2
+      },
+      {
+        "norma": "lbrl",
+        "nombre": "Ley 7/1985",
+        "bloque": "a36",
+        "etiqueta": "art. 36",
+        "examenes": 2
+      },
+      {
+        "norma": "trrl",
+        "nombre": "RDLeg 781/1986",
+        "bloque": "art25",
+        "etiqueta": "art. 25",
+        "examenes": 1
+      },
+      {
+        "norma": "lbrl",
+        "nombre": "Ley 7/1985",
+        "bloque": "a31",
+        "etiqueta": "art. 31",
+        "examenes": 1
+      },
+      {
+        "norma": "lbrl",
+        "nombre": "Ley 7/1985",
+        "bloque": "a33",
+        "etiqueta": "art. 33",
+        "examenes": 1
+      }
+    ],
+    "datos": [
+      {
+        "frase": "La sesión constitutiva de las Diputaciones Provinciales se celebrará en el quinto día posterior a la proclamación de los Diputados electos, a las _____, en la sede de dichas Corporaciones, previa entrega de las credenciales respectivas al Secretario de la Corporación.",
+        "respuesta": "doce horas",
+        "norma": "rof",
+        "nombre": "RD 2568/1986",
+        "articulo": "Artículo 57",
+        "examenes": 1
+      },
+      {
+        "frase": "Si en la hora y fecha señaladas para celebrar la sesión constitutiva de las Diputaciones Provinciales concurriese a la misma un número inferior a la mayoría absoluta de Diputados electos, estos se entenderán convocados automáticamente para celebrar la sesión constitutiva, _____ después, la que habrá de celebrarse en el mismo local y a la misma hora.",
+        "respuesta": "dos días",
+        "norma": "rof",
+        "nombre": "RD 2568/1986",
+        "articulo": "Artículo 57",
+        "examenes": 1
+      },
+      {
+        "frase": "Si en la hora y fecha señaladas para celebrar la sesión constitutiva de las Diputaciones Provinciales concurriese a la misma un número inferior a la _____ de Diputados electos, estos se entenderán convocados automáticamente para celebrar la sesión constitutiva, dos días después, la que habrá de celebrarse en el mismo local y a la misma hora.",
+        "respuesta": "mayoría absoluta",
+        "norma": "rof",
+        "nombre": "RD 2568/1986",
+        "articulo": "Artículo 57",
+        "examenes": 1
+      },
+      {
+        "frase": "La concesión, arrendamiento o cesión de uso de bienes por mas de _____, siempre que su cuantía exceda del 10 por 100 de los recursos ordinarios de su Presupuesto.",
+        "respuesta": "cinco años",
+        "norma": "rof",
+        "nombre": "RD 2568/1986",
+        "articulo": "Artículo 70",
+        "examenes": 1
+      },
+      {
+        "frase": "La contratación de obras, servicios y suministros cuya duración exceda de _____ o exijan créditos superiores a los consignados en el Presupuesto anual de la Corporación y la aprobación de los pliegos de condiciones generales a que deban sujetarse los contratos de la Corporación.",
+        "respuesta": "1 año",
+        "norma": "rof",
+        "nombre": "RD 2568/1986",
+        "articulo": "Artículo 70",
+        "examenes": 1
+      },
+      {
+        "frase": "Para la elección de Presidente el candidato debe obtener _____ en la primera votación y simple en la segunda.",
+        "respuesta": "mayoría absoluta",
+        "norma": "loreg",
+        "nombre": "LO 5/1985",
+        "articulo": "Artículo doscientos siete",
+        "examenes": 1
+      },
+      {
+        "frase": "El mandato de los miembros de la Diputación es de _____, contados a partir de la fecha de la elección.",
+        "respuesta": "cuatro años",
+        "norma": "rof",
+        "nombre": "RD 2568/1986",
+        "articulo": "Artículo 59",
+        "examenes": 0
+      },
+      {
+        "frase": "Una vez finalizado su mandato, los miembros de las Corporaciones cesantes continuarán sus funciones solamente para la administración ordinaria hasta la toma de posesión de sus sucesores, y en ningún caso podrán adoptar acuerdos para los que legalmente se requiera una _____.",
+        "respuesta": "mayoría cualificada",
+        "norma": "rof",
+        "nombre": "RD 2568/1986",
+        "articulo": "Artículo 59",
+        "examenes": 0
+      }
+    ],
+    "mapa_estado": "propuesto"
+  },
+  "C07": {
+    "titulo": "El Municipio. Organización Municipal. Competencias. Autonomía Municipal.",
+    "epigrafes": [
+      "El Municipio",
+      "Organización Municipal",
+      "Competencias",
+      "Autonomía Municipal"
+    ],
+    "normas": [
+      {
+        "norma": "lbrl",
+        "nombre": "Ley 7/1985",
+        "articulos": [
+          "11-30"
+        ],
+        "nota": "Título II LBRL: territorio, población, organización, competencias y regímenes especiales"
+      },
+      {
+        "norma": "lbrl",
+        "nombre": "Ley 7/1985",
+        "articulos": [
+          "121-127"
+        ],
+        "nota": "Municipios de gran población: ámbito y órganos necesarios (ver duda 6)"
+      },
+      {
+        "norma": "laula",
+        "nombre": "Ley 5/2010",
+        "articulos": [
+          "9-10"
+        ],
+        "nota": "Competencias municipales propias en Andalucía"
+      },
+      {
+        "norma": "eaa",
+        "nombre": "Estatuto de Autonomía para Andalucía (LO 2/2007)",
+        "articulos": [
+          "91-92"
+        ],
+        "nota": "El municipio y sus competencias propias en el Estatuto"
+      }
+    ],
+    "calientes": [
+      {
+        "norma": "lbrl",
+        "nombre": "Ley 7/1985",
+        "bloque": "a22",
+        "etiqueta": "art. 22",
+        "examenes": 8
+      },
+      {
+        "norma": "lbrl",
+        "nombre": "Ley 7/1985",
+        "bloque": "a20",
+        "etiqueta": "art. 20",
+        "examenes": 5
+      },
+      {
+        "norma": "lbrl",
+        "nombre": "Ley 7/1985",
+        "bloque": "a23",
+        "etiqueta": "art. 23",
+        "examenes": 5
+      },
+      {
+        "norma": "lbrl",
+        "nombre": "Ley 7/1985",
+        "bloque": "a11",
+        "etiqueta": "art. 11",
+        "examenes": 4
+      },
+      {
+        "norma": "lbrl",
+        "nombre": "Ley 7/1985",
+        "bloque": "a19",
+        "etiqueta": "art. 19",
+        "examenes": 3
+      },
+      {
+        "norma": "lbrl",
+        "nombre": "Ley 7/1985",
+        "bloque": "a21",
+        "etiqueta": "art. 21",
+        "examenes": 3
+      }
+    ],
+    "datos": [
+      {
+        "frase": "m) La concertación de las operaciones de crédito cuya cuantía acumulada, dentro de cada ejercicio económico, exceda del _____ de los recursos ordinarios del Presupuesto -salvo las de tesorería, que le corresponderán cuando el importe acumulado de las operaciones vivas en cada momento supere el 15 por ciento de los ingresos corrientes liquidados en el ejercicio anterior- todo ello de conformidad con lo dispuesto en la Ley Reguladora de las Haciendas Locales.",
+        "respuesta": "10 por ciento",
+        "norma": "lbrl",
+        "nombre": "Ley 7/1985",
+        "articulo": "Artículo 22",
+        "examenes": 8
+      },
+      {
+        "frase": "m) La concertación de las operaciones de crédito cuya cuantía acumulada, dentro de cada ejercicio económico, exceda del 10 por ciento de los recursos ordinarios del Presupuesto -salvo las de tesorería, que le corresponderán cuando el importe acumulado de las operaciones vivas en cada momento supere el _____ de los ingresos corrientes liquidados en el ejercicio anterior- todo ello de conformidad con lo dispuesto en la Ley Reguladora de las Haciendas Locales.",
+        "respuesta": "15 por ciento",
+        "norma": "lbrl",
+        "nombre": "Ley 7/1985",
+        "articulo": "Artículo 22",
+        "examenes": 8
+      },
+      {
+        "frase": "Corresponde al Alcalde nombrar y separar libremente a los miembros de la Junta de Gobierno Local, cuyo número no podrá exceder de _____ del número legal de miembros del Pleno, además del Alcalde.",
+        "respuesta": "un tercio",
+        "norma": "lbrl",
+        "nombre": "Ley 7/1985",
+        "articulo": "Artículo 126",
+        "examenes": 2
+      },
+      {
+        "frase": "La constitución en concejo abierto de los municipios a que se refiere el apartado b) del número anterior, requiere petición de la mayoría de los vecinos, decisión favorable por mayoría de _____ de los miembros del Ayuntamiento y aprobación por la Comunidad Autónoma.",
+        "respuesta": "dos tercios",
+        "norma": "lbrl",
+        "nombre": "Ley 7/1985",
+        "articulo": "Artículo 29",
+        "examenes": 1
+      },
+      {
+        "frase": "Cuando un municipio, de acuerdo con las cifras oficiales de población resultantes de la revisión del padrón municipal aprobadas por el Gobierno con referencia al 1 de enero del año anterior al del inicio de cada mandato de su ayuntamiento, alcance la población requerida para la aplicación del régimen previsto en este título, la nueva corporación dispondrá de un plazo máximo de _____ desde su constitución para adaptar su organización al contenido de las disposiciones de este Título.",
+        "respuesta": "seis meses",
+        "norma": "lbrl",
+        "nombre": "Ley 7/1985",
+        "articulo": "Artículo 121",
+        "examenes": 1
+      },
+      {
+        "frase": "El nuevo municipio resultante de la fusión no podrá segregarse hasta transcurridos _____ desde la adopción del convenio de fusión.",
+        "respuesta": "diez años",
+        "norma": "lbrl",
+        "nombre": "Ley 7/1985",
+        "articulo": "Artículo 13",
+        "examenes": 0
+      },
+      {
+        "frase": "Esta liquidación deberá llevarse a cabo durante los _____ siguientes desde la adopción del convenio de fusión, sin perjuicio de los posibles derechos que puedan corresponder a los acreedores.",
+        "respuesta": "cinco años",
+        "norma": "lbrl",
+        "nombre": "Ley 7/1985",
+        "articulo": "Artículo 13",
+        "examenes": 0
+      },
+      {
+        "frase": "La delegación deberá determinar el alcance, contenido, condiciones y duración de ésta, que no podrá ser inferior a _____, así como el control de eficiencia que se reserve la Administración delegante y los medios personales, materiales y económicos, que ésta asigne sin que pueda suponer un mayor gasto de las Administraciones Públicas.",
+        "respuesta": "cinco años",
+        "norma": "lbrl",
+        "nombre": "Ley 7/1985",
+        "articulo": "Artículo 27",
+        "examenes": 0
+      }
+    ],
+    "mapa_estado": "propuesto"
+  },
+  "C08": {
+    "titulo": "Los derechos de los ciudadanos ante la Administración Pública. Consideración especial del interesado. Colaboración y participación de los ciudadanos en la Administración.",
+    "epigrafes": [
+      "Los derechos de los ciudadanos ante la Administración Pública",
+      "Consideración especial del interesado",
+      "Colaboración y participación de los ciudadanos en la Administración"
+    ],
+    "normas": [
+      {
+        "norma": "ce",
+        "nombre": "Constitución Española de 1978",
+        "articulos": [
+          "105"
+        ],
+        "nota": "Audiencia, acceso a archivos y registros: derechos ante la Administración"
+      },
+      {
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "articulos": [
+          "3-4"
+        ],
+        "nota": "Capacidad de obrar y concepto de interesado"
+      },
+      {
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "articulos": [
+          "13",
+          "18",
+          "53"
+        ],
+        "nota": "Derechos de las personas, colaboración de las personas, derechos del interesado"
+      },
+      {
+        "norma": "lbrl",
+        "nombre": "Ley 7/1985",
+        "articulos": [
+          "18",
+          "69-72"
+        ],
+        "nota": "Derechos de los vecinos e información y participación ciudadana"
+      }
+    ],
+    "calientes": [
+      {
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "bloque": "a4",
+        "etiqueta": "art. 4",
+        "examenes": 10
+      },
+      {
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "bloque": "a13",
+        "etiqueta": "art. 13",
+        "examenes": 6
+      },
+      {
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "bloque": "a53",
+        "etiqueta": "art. 53",
+        "examenes": 3
+      },
+      {
+        "norma": "lbrl",
+        "nombre": "Ley 7/1985",
+        "bloque": "a70",
+        "etiqueta": "art. 70",
+        "examenes": 3
+      },
+      {
+        "norma": "ce",
+        "nombre": "Constitución Española de 1978",
+        "bloque": "a105",
+        "etiqueta": "art. 105",
+        "examenes": 2
+      },
+      {
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "bloque": "a3",
+        "etiqueta": "art. 3",
+        "examenes": 1
+      }
+    ],
+    "datos": [
+      {
+        "frase": "No obstante, podrán ser secretos el debate y votación de aquellos asuntos que puedan afectar al derecho fundamental de los ciudadanos a que se refiere el artículo 18.1 de la Constitución, cuando así se acuerde por _____.",
+        "respuesta": "mayoría absoluta",
+        "norma": "lbrl",
+        "nombre": "Ley 7/1985",
+        "articulo": "Artículo 70",
+        "examenes": 3
+      },
+      {
+        "frase": "Cuando una alteración de la ordenación urbanística, que no se efectúe en el marco de un ejercicio pleno de la potestad de ordenación, incremente la edificabilidad o la densidad o modifique los usos del suelo, deberá hacerse constar en el expediente la identidad de todos los propietarios o titulares de otros derechos reales sobre las fincas afectadas durante los _____ anteriores a su iniciación, según conste en el registro o instrumento utilizado a efectos de notificaciones a los interesados de conformidad con la legislación en la materia.",
+        "respuesta": "cinco años",
+        "norma": "lbrl",
+        "nombre": "Ley 7/1985",
+        "articulo": "Artículo 70 ter",
+        "examenes": 0
+      },
+      {
+        "frase": "De conformidad con la legislación del Estado y de la Comunidad Autónoma, cuando ésta tenga competencia estatutariamente atribuida para ello, los Alcaldes, previo acuerdo por _____ del Pleno y autorización del Gobierno de la Nación, podrán someter a consulta popular aquellos asuntos de la competencia propia municipal y de carácter local que sean de especial relevancia para los intereses de los vecinos, con excepción de los relativos a la Hacienda local.",
+        "respuesta": "mayoría absoluta",
+        "norma": "lbrl",
+        "nombre": "Ley 7/1985",
+        "articulo": "Artículo 71",
+        "examenes": 0
+      }
+    ],
+    "mapa_estado": "propuesto"
+  },
+  "C09": {
+    "titulo": "Ley Prevención de Riesgos Laborales. Definiciones. Derecho a la protección frente a los riesgos laborales. Principios de la acción preventiva.",
+    "epigrafes": [
+      "Ley Prevención de Riesgos Laborales",
+      "Definiciones",
+      "Derecho a la protección frente a los riesgos laborales",
+      "Principios de la acción preventiva"
+    ],
+    "normas": [
+      {
+        "norma": "lprl",
+        "nombre": "Ley 31/1995",
+        "articulos": [
+          "1-5"
+        ],
+        "nota": "Objeto, ámbito, definiciones (art. 4) y objetivos de la política preventiva"
+      },
+      {
+        "norma": "lprl",
+        "nombre": "Ley 31/1995",
+        "articulos": [
+          "14-29"
+        ],
+        "nota": "Derechos y obligaciones: derecho a la protección (14), principios de la acción preventiva (15) y desarrollo"
+      }
+    ],
+    "calientes": [
+      {
+        "norma": "lprl",
+        "nombre": "Ley 31/1995",
+        "bloque": "a4",
+        "etiqueta": "art. 4",
+        "examenes": 4
+      },
+      {
+        "norma": "lprl",
+        "nombre": "Ley 31/1995",
+        "bloque": "a14",
+        "etiqueta": "art. 14",
+        "examenes": 3
+      },
+      {
+        "norma": "lprl",
+        "nombre": "Ley 31/1995",
+        "bloque": "a3",
+        "etiqueta": "art. 3",
+        "examenes": 2
+      },
+      {
+        "norma": "lprl",
+        "nombre": "Ley 31/1995",
+        "bloque": "a29",
+        "etiqueta": "art. 29",
+        "examenes": 2
+      },
+      {
+        "norma": "lprl",
+        "nombre": "Ley 31/1995",
+        "bloque": "a2",
+        "etiqueta": "art. 2",
+        "examenes": 1
+      },
+      {
+        "norma": "lprl",
+        "nombre": "Ley 31/1995",
+        "bloque": "a15",
+        "etiqueta": "art. 15",
+        "examenes": 1
+      }
+    ],
+    "datos": [
+      {
+        "frase": "e) Relación de accidentes de trabajo y enfermedades profesionales que hayan causado al trabajador una incapacidad laboral superior a _____ de trabajo.",
+        "respuesta": "un día",
+        "norma": "lprl",
+        "nombre": "Ley 31/1995",
+        "articulo": "Artículo 23",
+        "examenes": 0
+      },
+      {
+        "frase": "Podrá, asimismo, declararse el pase de la trabajadora afectada a la situación de suspensión del contrato por riesgo durante la lactancia natural de hijos menores de _____ contemplada en el artículo 45.1.d) del Estatuto de los Trabajadores, si se dan las circunstancias previstas en el número 3 de este artículo.",
+        "respuesta": "nueve meses",
+        "norma": "lprl",
+        "nombre": "Ley 31/1995",
+        "articulo": "Artículo 26",
+        "examenes": 0
+      },
+      {
+        "frase": "Antes de la incorporación al trabajo de jóvenes menores de _____, y previamente a cualquier modificación importante de sus condiciones de trabajo, el empresario deberá efectuar una evaluación de los puestos de trabajo a desempeñar por los mismos, a fin de determinar la naturaleza, el grado y la duración de su exposición, en cualquier actividad susceptible de presentar un riesgo específico al respecto, a agentes, procesos o condiciones de trabajo que puedan poner en peligro la seguridad o la salud de estos trabajadores.",
+        "respuesta": "dieciocho años",
+        "norma": "lprl",
+        "nombre": "Ley 31/1995",
+        "articulo": "Artículo 27",
+        "examenes": 0
+      }
+    ],
+    "mapa_estado": "propuesto"
+  },
+  "C10": {
+    "titulo": "Conceptualización básica. Discriminación y relaciones desiguales: concepto y tipos de discriminación. Igualdad de oportunidades: principios de igualdad. Planes de igualdad. Breve referencia al Plan Estratégico de Igualdad de Oportunidades entre mujeres y hombres de la Diputación Provincial de Cádiz.",
+    "epigrafes": [
+      "Conceptualización básica",
+      "Discriminación y relaciones desiguales: concepto y tipos de discriminación",
+      "Igualdad de oportunidades: principios de igualdad",
+      "Planes de igualdad",
+      "Breve referencia al Plan Estratégico de Igualdad de Oportunidades entre mujeres y hombres de la Diputación Provincial de Cádiz"
+    ],
+    "normas": [
+      {
+        "norma": "lo3-2007",
+        "nombre": "LO 3/2007",
+        "articulos": [
+          "1-15"
+        ],
+        "nota": "Objeto, principio de igualdad y tutela contra la discriminación, criterios generales de las políticas"
+      },
+      {
+        "norma": "lo3-2007",
+        "nombre": "LO 3/2007",
+        "articulos": [
+          "45-46",
+          "51",
+          "64"
+        ],
+        "nota": "Planes de igualdad: empresas, criterios de las Administraciones y plan de la AGE"
+      },
+      {
+        "norma": "ley12-2007-and",
+        "nombre": "Ley 12/2007",
+        "articulos": [
+          "1-10"
+        ],
+        "nota": "Ley andaluza: definiciones, principios, transversalidad y Plan Estratégico"
+      },
+      {
+        "norma": "ley12-2007-and",
+        "nombre": "Ley 12/2007",
+        "articulos": [
+          "32"
+        ],
+        "nota": "Planes de igualdad en el empleo de la Administración pública"
+      },
+      {
+        "norma": "trebep",
+        "nombre": "RDLeg 5/2015",
+        "articulos": [
+          "da7"
+        ],
+        "nota": "Planes de igualdad en las Administraciones públicas (preguntado en Dip. aux 2026)"
+      },
+      {
+        "norma": "plan-igualdad-dipucadiz",
+        "nombre": "Plan Estratégico de Igualdad de Oportunidades entre mujeres y hombres de la Diputación de Cádiz",
+        "articulos": [],
+        "nota": "Plan Estratégico de Igualdad de la Diputación (documento local completo)"
+      }
+    ],
+    "calientes": [
+      {
+        "norma": "lo3-2007",
+        "nombre": "LO 3/2007",
+        "bloque": "a6",
+        "etiqueta": "art. 6",
+        "examenes": 9
+      },
+      {
+        "norma": "lo3-2007",
+        "nombre": "LO 3/2007",
+        "bloque": "a2",
+        "etiqueta": "art. 2",
+        "examenes": 2
+      },
+      {
+        "norma": "lo3-2007",
+        "nombre": "LO 3/2007",
+        "bloque": "a3",
+        "etiqueta": "art. 3",
+        "examenes": 2
+      },
+      {
+        "norma": "lo3-2007",
+        "nombre": "LO 3/2007",
+        "bloque": "a5",
+        "etiqueta": "art. 5",
+        "examenes": 2
+      },
+      {
+        "norma": "lo3-2007",
+        "nombre": "LO 3/2007",
+        "bloque": "a8",
+        "etiqueta": "art. 8",
+        "examenes": 2
+      },
+      {
+        "norma": "lo3-2007",
+        "nombre": "LO 3/2007",
+        "bloque": "a13",
+        "etiqueta": "art. 13",
+        "examenes": 2
+      }
+    ],
+    "datos": [
+      {
+        "frase": "En el plazo de _____ se creará un Registro de Planes de Igualdad, adscrito al departamento con competencias en materia de función pública, al que deberán remitir las distintas Administraciones públicas sus planes de igualdad, así como sus protocolos que permitan proteger a las víctimas de acoso sexual y por razón de sexo, para un mejor conocimiento, seguimiento y trasparencia de las medidas a adoptar por todas las Administraciones Públicas en esta materia.",
+        "respuesta": "3 meses",
+        "norma": "trebep",
+        "nombre": "RDLeg 5/2015",
+        "articulo": "Disposición adicional séptima",
+        "examenes": 1
+      },
+      {
+        "frase": "La Administración de la Junta de Andalucía, sus agencias y demás entidades instrumentales elaborarán cada _____ planes de igualdad en el empleo.",
+        "respuesta": "cuatro años",
+        "norma": "ley12-2007-and",
+        "nombre": "Ley 12/2007",
+        "articulo": "Artículo 32",
+        "examenes": 0
+      }
+    ],
+    "mapa_estado": "propuesto"
+  },
+  "E01": {
+    "titulo": "El personal al servicio de las Administraciones Públicas: los empleados públicos. Retribuciones del personal.",
+    "epigrafes": [
+      "El personal al servicio de las Administraciones Públicas: los empleados públicos",
+      "Retribuciones del personal"
+    ],
+    "normas": [
+      {
+        "norma": "trebep",
+        "nombre": "RDLeg 5/2015",
+        "articulos": [
+          "8-13"
+        ],
+        "nota": "Clases de personal y personal directivo"
+      },
+      {
+        "norma": "trebep",
+        "nombre": "RDLeg 5/2015",
+        "articulos": [
+          "21-30"
+        ],
+        "nota": "Derechos retributivos"
+      },
+      {
+        "norma": "trebep",
+        "nombre": "RDLeg 5/2015",
+        "articulos": [
+          "76"
+        ],
+        "nota": "Grupos de clasificación profesional del personal funcionario"
+      },
+      {
+        "norma": "lbrl",
+        "nombre": "Ley 7/1985",
+        "articulos": [
+          "89-92bis",
+          "104",
+          "104bis"
+        ],
+        "nota": "Clases de personal de las entidades locales (funcionarios, habilitados nacionales, laborales, eventuales), sin desarrollo reglamentario"
+      }
+    ],
+    "calientes": [
+      {
+        "norma": "trebep",
+        "nombre": "RDLeg 5/2015",
+        "bloque": "a8",
+        "etiqueta": "art. 8",
+        "examenes": 6
+      },
+      {
+        "norma": "trebep",
+        "nombre": "RDLeg 5/2015",
+        "bloque": "a10",
+        "etiqueta": "art. 10",
+        "examenes": 6
+      },
+      {
+        "norma": "trebep",
+        "nombre": "RDLeg 5/2015",
+        "bloque": "a12",
+        "etiqueta": "art. 12",
+        "examenes": 5
+      },
+      {
+        "norma": "trebep",
+        "nombre": "RDLeg 5/2015",
+        "bloque": "a22",
+        "etiqueta": "art. 22",
+        "examenes": 4
+      },
+      {
+        "norma": "trebep",
+        "nombre": "RDLeg 5/2015",
+        "bloque": "a9",
+        "etiqueta": "art. 9",
+        "examenes": 3
+      },
+      {
+        "norma": "trebep",
+        "nombre": "RDLeg 5/2015",
+        "bloque": "a11",
+        "etiqueta": "art. 11",
+        "examenes": 2
+      }
+    ],
+    "datos": [
+      {
+        "frase": "a) La existencia de plazas vacantes, cuando no sea posible su cobertura por funcionarios de carrera, por un máximo de _____, en los términos previstos en el apartado 4.",
+        "respuesta": "tres años",
+        "norma": "trebep",
+        "nombre": "RDLeg 5/2015",
+        "articulo": "Artículo 10",
+        "examenes": 6
+      },
+      {
+        "frase": "c) La ejecución de programas de carácter temporal, que no podrán tener una duración superior a tres años, ampliable hasta _____ más por las leyes de Función Pública que se dicten en desarrollo de este Estatuto.",
+        "respuesta": "doce meses",
+        "norma": "trebep",
+        "nombre": "RDLeg 5/2015",
+        "articulo": "Artículo 10",
+        "examenes": 6
+      },
+      {
+        "frase": "d) El exceso o acumulación de tareas por plazo máximo de _____, dentro de un periodo de dieciocho meses.",
+        "respuesta": "nueve meses",
+        "norma": "trebep",
+        "nombre": "RDLeg 5/2015",
+        "articulo": "Artículo 10",
+        "examenes": 6
+      },
+      {
+        "frase": "b) Los trienios, que consisten en una cantidad, que será igual para cada Subgrupo o Grupo de clasificación profesional, en el supuesto de que éste no tenga Subgrupo, por cada _____ de servicio.",
+        "respuesta": "tres años",
+        "norma": "trebep",
+        "nombre": "RDLeg 5/2015",
+        "articulo": "Artículo 23",
+        "examenes": 1
+      },
+      {
+        "frase": "g) Los Ayuntamientos de Municipios con población superior a 500.000 habitantes podrán incluir en sus plantillas puestos de trabajo de personal eventual por un número que no podrá exceder al _____ del número total de puestos de trabajo de la plantilla de las respectivas Entidades Locales, considerando, a estos efectos, los entes que tengan la consideración de Administración pública en el marco del Sistema Europeo de Cuentas.",
+        "respuesta": "0,7 por ciento",
+        "norma": "lbrl",
+        "nombre": "Ley 7/1985",
+        "articulo": "Artículo 104 bis",
+        "examenes": 1
+      },
+      {
+        "frase": "En el caso de los Consejos y Cabildos insulares, no podrá exceder de lo que resulte de aplicar el siguiente criterio: en las islas con más de 800.000 habitantes, se reduce en 2 respecto al número actual de miembros de cabildo, y, en las de menos de 800.000 habitantes, el _____ de los cargos electos en cada Cabildo o Consejo Insular.",
+        "respuesta": "60%",
+        "norma": "lbrl",
+        "nombre": "Ley 7/1985",
+        "articulo": "Artículo 104 bis",
+        "examenes": 1
+      },
+      {
+        "frase": "Los méritos generales, de preceptiva valoración, se determinarán por la Administración del Estado, y su puntuación alcanzará un mínimo del _____ del total posible conforme al baremo correspondiente.",
+        "respuesta": "80%",
+        "norma": "lbrl",
+        "nombre": "Ley 7/1985",
+        "articulo": "Artículo 92 bis",
+        "examenes": 0
+      },
+      {
+        "frase": "Los méritos correspondientes a las especialidades de la Comunidad Autónoma se fijarán por cada una de ellas y su puntuación podrá alcanzar hasta un _____ del total posible.",
+        "respuesta": "15%",
+        "norma": "lbrl",
+        "nombre": "Ley 7/1985",
+        "articulo": "Artículo 92 bis",
+        "examenes": 0
+      }
+    ],
+    "mapa_estado": "propuesto"
+  },
+  "E02": {
+    "titulo": "Los funcionarios públicos: situaciones administrativas. La responsabilidad y el procedimiento disciplinario. Derechos colectivos de los funcionarios.",
+    "epigrafes": [
+      "Los funcionarios públicos: situaciones administrativas",
+      "La responsabilidad y el procedimiento disciplinario",
+      "Derechos colectivos de los funcionarios"
+    ],
+    "normas": [
+      {
+        "norma": "trebep",
+        "nombre": "RDLeg 5/2015",
+        "articulos": [
+          "14-15"
+        ],
+        "nota": "Derechos individuales y derechos individuales ejercidos colectivamente"
+      },
+      {
+        "norma": "trebep",
+        "nombre": "RDLeg 5/2015",
+        "articulos": [
+          "31-46"
+        ],
+        "nota": "Derechos colectivos: negociación, representación, participación, reunión"
+      },
+      {
+        "norma": "trebep",
+        "nombre": "RDLeg 5/2015",
+        "articulos": [
+          "52-54"
+        ],
+        "nota": "Deberes y código de conducta (base de la responsabilidad disciplinaria)"
+      },
+      {
+        "norma": "trebep",
+        "nombre": "RDLeg 5/2015",
+        "articulos": [
+          "62-68"
+        ],
+        "nota": "Adquisición y pérdida de la condición de funcionario"
+      },
+      {
+        "norma": "trebep",
+        "nombre": "RDLeg 5/2015",
+        "articulos": [
+          "85-92"
+        ],
+        "nota": "Situaciones administrativas"
+      },
+      {
+        "norma": "trebep",
+        "nombre": "RDLeg 5/2015",
+        "articulos": [
+          "93-98"
+        ],
+        "nota": "Régimen disciplinario"
+      }
+    ],
+    "calientes": [
+      {
+        "norma": "trebep",
+        "nombre": "RDLeg 5/2015",
+        "bloque": "a89",
+        "etiqueta": "art. 89",
+        "examenes": 6
+      },
+      {
+        "norma": "trebep",
+        "nombre": "RDLeg 5/2015",
+        "bloque": "a97",
+        "etiqueta": "art. 97",
+        "examenes": 6
+      },
+      {
+        "norma": "trebep",
+        "nombre": "RDLeg 5/2015",
+        "bloque": "a14",
+        "etiqueta": "art. 14",
+        "examenes": 5
+      },
+      {
+        "norma": "trebep",
+        "nombre": "RDLeg 5/2015",
+        "bloque": "a15",
+        "etiqueta": "art. 15",
+        "examenes": 5
+      },
+      {
+        "norma": "trebep",
+        "nombre": "RDLeg 5/2015",
+        "bloque": "a87",
+        "etiqueta": "art. 87",
+        "examenes": 5
+      },
+      {
+        "norma": "trebep",
+        "nombre": "RDLeg 5/2015",
+        "bloque": "a94",
+        "etiqueta": "art. 94",
+        "examenes": 5
+      }
+    ],
+    "datos": [
+      {
+        "frase": "Los funcionarios de carrera podrán obtener la excedencia voluntaria por interés particular cuando hayan prestado servicios efectivos en cualquiera de las Administraciones Públicas durante un periodo mínimo de _____ inmediatamente anteriores.",
+        "respuesta": "cinco años",
+        "norma": "trebep",
+        "nombre": "RDLeg 5/2015",
+        "articulo": "Artículo 89",
+        "examenes": 6
+      },
+      {
+        "frase": "Los funcionarios de carrera tendrán derecho a un período de excedencia de duración no superior a _____ para atender al cuidado de cada hijo, tanto cuando lo sea por naturaleza como por adopción, o de cada menor sujeto a guarda con fines de adopción o acogimiento permanente, a contar desde la fecha de nacimiento o, en su caso, de la resolución judicial o administrativa.",
+        "respuesta": "tres años",
+        "norma": "trebep",
+        "nombre": "RDLeg 5/2015",
+        "articulo": "Artículo 89",
+        "examenes": 6
+      },
+      {
+        "frase": "El puesto de trabajo desempeñado se reservará, al menos, durante _____.",
+        "respuesta": "dos años",
+        "norma": "trebep",
+        "nombre": "RDLeg 5/2015",
+        "articulo": "Artículo 89",
+        "examenes": 6
+      },
+      {
+        "frase": "Las infracciones muy graves prescribirán a los _____, las graves a los dos años y las leves a los seis meses; las sanciones impuestas por faltas muy graves prescribirán a los tres años, las impuestas por faltas graves a los dos años y las impuestas por faltas leves al año.",
+        "respuesta": "tres años",
+        "norma": "trebep",
+        "nombre": "RDLeg 5/2015",
+        "articulo": "Artículo 97",
+        "examenes": 6
+      },
+      {
+        "frase": "Las infracciones muy graves prescribirán a los tres años, las graves a los _____ y las leves a los seis meses; las sanciones impuestas por faltas muy graves prescribirán a los tres años, las impuestas por faltas graves a los dos años y las impuestas por faltas leves al año.",
+        "respuesta": "dos años",
+        "norma": "trebep",
+        "nombre": "RDLeg 5/2015",
+        "articulo": "Artículo 97",
+        "examenes": 6
+      },
+      {
+        "frase": "Las infracciones muy graves prescribirán a los tres años, las graves a los dos años y las leves a los _____; las sanciones impuestas por faltas muy graves prescribirán a los tres años, las impuestas por faltas graves a los dos años y las impuestas por faltas leves al año.",
+        "respuesta": "seis meses",
+        "norma": "trebep",
+        "nombre": "RDLeg 5/2015",
+        "articulo": "Artículo 97",
+        "examenes": 6
+      },
+      {
+        "frase": "b) Cuando sean autorizados para realizar una misión por periodo determinado superior a _____ en organismos internacionales, gobiernos o entidades públicas extranjeras o en programas de cooperación internacional.",
+        "respuesta": "seis meses",
+        "norma": "trebep",
+        "nombre": "RDLeg 5/2015",
+        "articulo": "Artículo 87",
+        "examenes": 5
+      },
+      {
+        "frase": "El reglamento y sus modificaciones deberán ser aprobados por los votos favorables de, al menos, _____ de sus miembros.",
+        "respuesta": "dos tercios",
+        "norma": "trebep",
+        "nombre": "RDLeg 5/2015",
+        "articulo": "Artículo 39",
+        "examenes": 4
+      }
+    ],
+    "mapa_estado": "propuesto"
+  },
+  "E03": {
+    "titulo": "El Procedimiento Administrativo Común. El Registro General de entrada y salida de documentos. Días y horas hábiles. Cómputo de plazos. Requisitos en la presentación de documentos.",
+    "epigrafes": [
+      "El Procedimiento Administrativo Común",
+      "El Registro General de entrada y salida de documentos",
+      "Días y horas hábiles",
+      "Cómputo de plazos",
+      "Requisitos en la presentación de documentos"
+    ],
+    "normas": [
+      {
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "articulos": [
+          "1-2"
+        ],
+        "nota": "Objeto y ámbito del procedimiento común"
+      },
+      {
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "articulos": [
+          "16",
+          "28"
+        ],
+        "nota": "Registros y presentación de documentos; documentos aportados por los interesados"
+      },
+      {
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "articulos": [
+          "29-33"
+        ],
+        "nota": "Términos y plazos: días y horas hábiles, cómputo, ampliación, urgencia"
+      }
+    ],
+    "calientes": [
+      {
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "bloque": "a30",
+        "etiqueta": "art. 30",
+        "examenes": 10
+      },
+      {
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "bloque": "a16",
+        "etiqueta": "art. 16",
+        "examenes": 6
+      },
+      {
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "bloque": "a33",
+        "etiqueta": "art. 33",
+        "examenes": 5
+      },
+      {
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "bloque": "a31",
+        "etiqueta": "art. 31",
+        "examenes": 4
+      },
+      {
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "bloque": "a28",
+        "etiqueta": "art. 28",
+        "examenes": 3
+      },
+      {
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "bloque": "a1",
+        "etiqueta": "art. 1",
+        "examenes": 2
+      }
+    ],
+    "datos": [
+      {
+        "frase": "Son hábiles todas las horas del día que formen parte de _____ hábil.",
+        "respuesta": "un día",
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "articulo": "Artículo 30",
+        "examenes": 10
+      },
+      {
+        "frase": "b) A los efectos del cómputo de plazo fijado en días hábiles, y en lo que se refiere al cumplimiento de plazos por los interesados, la presentación en _____ inhábil se entenderá realizada en la primera hora del primer día hábil siguiente salvo que una norma permita expresamente la recepción en día inhábil.",
+        "respuesta": "un día",
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "articulo": "Artículo 31",
+        "examenes": 4
+      },
+      {
+        "frase": "Cuando se trate de informes preceptivos ya elaborados por un órgano administrativo distinto al que tramita el procedimiento, estos deberán ser remitidos en el plazo de _____ a contar desde su solicitud.",
+        "respuesta": "diez días",
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "articulo": "Artículo 28",
+        "examenes": 3
+      }
+    ],
+    "mapa_estado": "propuesto"
+  },
+  "E04": {
+    "titulo": "Fases del procedimiento administrativo: iniciación, ordenación, instrucción y finalización. Derechos de los ciudadanos en el procedimiento.",
+    "epigrafes": [
+      "Fases del procedimiento administrativo: iniciación, ordenación, instrucción y finalización",
+      "Derechos de los ciudadanos en el procedimiento"
+    ],
+    "normas": [
+      {
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "articulos": [
+          "21-25"
+        ],
+        "nota": "Obligación de resolver, plazos y silencio administrativo"
+      },
+      {
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "articulos": [
+          "53-96"
+        ],
+        "nota": "Título IV caps. I-VI: derechos del interesado, iniciación, ordenación, instrucción, finalización y tramitación simplificada"
+      },
+      {
+        "norma": "rd203-2021",
+        "nombre": "Real Decreto 203/2021",
+        "articulos": [
+          "51"
+        ],
+        "nota": "Expediente administrativo electrónico (ordenación)"
+      }
+    ],
+    "calientes": [
+      {
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "bloque": "a68",
+        "etiqueta": "art. 68",
+        "examenes": 11
+      },
+      {
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "bloque": "a24",
+        "etiqueta": "art. 24",
+        "examenes": 10
+      },
+      {
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "bloque": "a21",
+        "etiqueta": "art. 21",
+        "examenes": 7
+      },
+      {
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "bloque": "a56",
+        "etiqueta": "art. 56",
+        "examenes": 7
+      },
+      {
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "bloque": "a80",
+        "etiqueta": "art. 80",
+        "examenes": 7
+      },
+      {
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "bloque": "a57",
+        "etiqueta": "art. 57",
+        "examenes": 5
+      }
+    ],
+    "datos": [
+      {
+        "frase": "Si la solicitud de iniciación no reúne los requisitos que señala el artículo 66, y, en su caso, los que señala el artículo 67 u otros exigidos por la legislación específica aplicable, se requerirá al interesado para que, en un plazo de _____, subsane la falta o acompañe los documentos preceptivos, con indicación de que, si así no lo hiciera, se le tendrá por desistido de su petición, previa resolución que deberá ser dictada en los términos previstos en el artículo 21.",
+        "respuesta": "diez días",
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "articulo": "Artículo 68",
+        "examenes": 11
+      },
+      {
+        "frase": "Siempre que no se trate de procedimientos selectivos o de concurrencia competitiva, este plazo podrá ser ampliado prudencialmente, hasta _____, a petición del interesado o a iniciativa del órgano, cuando la aportación de los documentos requeridos presente dificultades especiales.",
+        "respuesta": "cinco días",
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "articulo": "Artículo 68",
+        "examenes": 11
+      },
+      {
+        "frase": "Este certificado se expedirá de oficio por el órgano competente para resolver en el plazo de _____ desde que expire el plazo máximo para resolver el procedimiento.",
+        "respuesta": "quince días",
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "articulo": "Artículo 24",
+        "examenes": 10
+      },
+      {
+        "frase": "Este plazo no podrá exceder de _____ salvo que una norma con rango de Ley establezca uno mayor o así venga previsto en el Derecho de la Unión Europea.",
+        "respuesta": "seis meses",
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "articulo": "Artículo 21",
+        "examenes": 7
+      },
+      {
+        "frase": "Cuando las normas reguladoras de los procedimientos no fijen el plazo máximo, éste será de _____.",
+        "respuesta": "tres meses",
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "articulo": "Artículo 21",
+        "examenes": 7
+      },
+      {
+        "frase": "Dicha mención se incluirá en la notificación o publicación del acuerdo de iniciación de oficio, o en la comunicación que se dirigirá al efecto al interesado dentro de los _____ siguientes a la recepción de la solicitud iniciadora del procedimiento en el registro electrónico de la Administración u Organismo competente para su tramitación.",
+        "respuesta": "diez días",
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "articulo": "Artículo 21",
+        "examenes": 7
+      },
+      {
+        "frase": "Las medidas provisionales deberán ser confirmadas, modificadas o levantadas en el acuerdo de iniciación del procedimiento, que deberá efectuarse dentro de los _____ siguientes a su adopción, el cual podrá ser objeto del recurso que proceda.",
+        "respuesta": "quince días",
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "articulo": "Artículo 56",
+        "examenes": 7
+      },
+      {
+        "frase": "Los informes serán emitidos a través de medios electrónicos y de acuerdo con los requisitos que señala el artículo 26 en el plazo de _____, salvo que una disposición o el cumplimiento del resto de los plazos del procedimiento permita o exija otro plazo mayor o menor.",
+        "respuesta": "diez días",
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "articulo": "Artículo 80",
+        "examenes": 7
+      }
+    ],
+    "mapa_estado": "propuesto"
+  },
+  "E05": {
+    "titulo": "El acto administrativo: concepto, clases y elementos. Su motivación y notificación. Eficacia y validez de los actos administrativos.",
+    "epigrafes": [
+      "El acto administrativo: concepto, clases y elementos",
+      "Su motivación y notificación",
+      "Eficacia y validez de los actos administrativos"
+    ],
+    "normas": [
+      {
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "articulos": [
+          "34-52"
+        ],
+        "nota": "Requisitos, motivación y forma; eficacia, notificación y publicación; nulidad y anulabilidad"
+      },
+      {
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "articulos": [
+          "97-105"
+        ],
+        "nota": "Ejecución de los actos: ejecutoriedad y ejecución forzosa (eficacia del acto; ver duda 3)"
+      },
+      {
+        "norma": "rd203-2021",
+        "nombre": "Real Decreto 203/2021",
+        "articulos": [
+          "41-45"
+        ],
+        "nota": "Práctica de las notificaciones electrónicas"
+      }
+    ],
+    "calientes": [
+      {
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "bloque": "a41",
+        "etiqueta": "art. 41",
+        "examenes": 12
+      },
+      {
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "bloque": "a43",
+        "etiqueta": "art. 43",
+        "examenes": 9
+      },
+      {
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "bloque": "a47",
+        "etiqueta": "art. 47",
+        "examenes": 7
+      },
+      {
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "bloque": "a35",
+        "etiqueta": "art. 35",
+        "examenes": 6
+      },
+      {
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "bloque": "a39",
+        "etiqueta": "art. 39",
+        "examenes": 6
+      },
+      {
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "bloque": "a40",
+        "etiqueta": "art. 40",
+        "examenes": 5
+      }
+    ],
+    "datos": [
+      {
+        "frase": "Cuando la notificación por medios electrónicos sea de carácter obligatorio, o haya sido expresamente elegida por el interesado, se entenderá rechazada cuando hayan transcurrido _____ desde la puesta a disposición de la notificación sin que se acceda a su contenido.",
+        "respuesta": "diez días naturales",
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "articulo": "Artículo 43",
+        "examenes": 9
+      },
+      {
+        "frase": "Toda notificación deberá ser cursada dentro del plazo de _____ a partir de la fecha en que el acto haya sido dictado, y deberá contener el texto íntegro de la resolución, con indicación de si pone fin o no a la vía administrativa, la expresión de los recursos que procedan, en su caso, en vía administrativa y judicial, el órgano ante el que hubieran de presentarse y el plazo para interponerlos, sin perjuicio de que los interesados puedan ejercitar, en su caso, cualquier otro que estimen procedente.",
+        "respuesta": "diez días",
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "articulo": "Artículo 40",
+        "examenes": 5
+      },
+      {
+        "frase": "Cuando la notificación se practique en el domicilio del interesado, de no hallarse presente éste en el momento de entregarse la notificación, podrá hacerse cargo de la misma cualquier persona mayor de _____ que se encuentre en el domicilio y haga constar su identidad.",
+        "respuesta": "catorce años",
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "articulo": "Artículo 42",
+        "examenes": 3
+      },
+      {
+        "frase": "Si nadie se hiciera cargo de la notificación, se hará constar esta circunstancia en el expediente, junto con el día y la hora en que se intentó la notificación, intento que se repetirá por una sola vez y en _____ distinta dentro de los tres días siguientes.",
+        "respuesta": "una hora",
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "articulo": "Artículo 42",
+        "examenes": 3
+      },
+      {
+        "frase": "Si nadie se hiciera cargo de la notificación, se hará constar esta circunstancia en el expediente, junto con el día y la hora en que se intentó la notificación, intento que se repetirá por una sola vez y en una hora distinta dentro de los _____ siguientes.",
+        "respuesta": "tres días",
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "articulo": "Artículo 42",
+        "examenes": 3
+      },
+      {
+        "frase": "En caso de que el primer intento de notificación se haya realizado antes de las _____, el segundo intento deberá realizarse después de las quince horas y viceversa, dejando en todo caso al menos un margen de diferencia de tres horas entre ambos intentos de notificación.",
+        "respuesta": "quince horas",
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "articulo": "Artículo 42",
+        "examenes": 3
+      },
+      {
+        "frase": "La persona o entidad que suceda al interesado en un procedimiento del que conozca su existencia debe comunicar, conforme a lo expuesto en los párrafos anteriores, la sucesión a la Administración Pública a la que corresponda la tramitación de aquel, en el plazo de _____, desde el día siguiente al de la efectividad de la sucesión o desde la inscripción de la defunción en el Registro Civil, en el caso de fallecimiento de persona física.",
+        "respuesta": "15 días hábiles",
+        "norma": "rd203-2021",
+        "nombre": "Real Decreto 203/2021",
+        "articulo": "Artículo 42",
+        "examenes": 1
+      },
+      {
+        "frase": "Con carácter previo al acceso al contenido de la notificación puesta a disposición del interesado en la Dirección Electrónica Habilitada única, este será informado de que de acuerdo con lo previsto en los artículos 41 y 43 de la Ley 39/2015, de 1 de octubre, dicho acceso al contenido, el rechazo expreso de la notificación o bien la presunción de rechazo por haber transcurrido el plazo de _____ desde la puesta a disposición de la notificación sin acceder al contenido de la misma, dará por efectuado el trámite de notificación y se continuará el procedimiento.",
+        "respuesta": "diez días naturales",
+        "norma": "rd203-2021",
+        "nombre": "Real Decreto 203/2021",
+        "articulo": "Artículo 44",
+        "examenes": 0
+      }
+    ],
+    "mapa_estado": "propuesto"
+  },
+  "E06": {
+    "titulo": "Los recursos administrativos. La revisión de oficio de los actos administrativos. El recurso contencioso-administrativo.",
+    "epigrafes": [
+      "Los recursos administrativos",
+      "La revisión de oficio de los actos administrativos",
+      "El recurso contencioso-administrativo"
+    ],
+    "normas": [
+      {
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "articulos": [
+          "106-126"
+        ],
+        "nota": "Revisión de oficio y recursos administrativos"
+      },
+      {
+        "norma": "lbrl",
+        "nombre": "Ley 7/1985",
+        "articulos": [
+          "52"
+        ],
+        "nota": "Actos que ponen fin a la vía administrativa en las entidades locales"
+      },
+      {
+        "norma": "ljca",
+        "nombre": "Ley 29/1998",
+        "articulos": [
+          "1-5",
+          "8"
+        ],
+        "nota": "Ámbito del orden contencioso y competencia de los juzgados"
+      },
+      {
+        "norma": "ljca",
+        "nombre": "Ley 29/1998",
+        "articulos": [
+          "19",
+          "25-30"
+        ],
+        "nota": "Legitimación y actividad administrativa impugnable"
+      },
+      {
+        "norma": "ljca",
+        "nombre": "Ley 29/1998",
+        "articulos": [
+          "45-46"
+        ],
+        "nota": "Interposición y plazos del recurso"
+      }
+    ],
+    "calientes": [
+      {
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "bloque": "a122",
+        "etiqueta": "art. 122",
+        "examenes": 10
+      },
+      {
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "bloque": "a112",
+        "etiqueta": "art. 112",
+        "examenes": 9
+      },
+      {
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "bloque": "a106",
+        "etiqueta": "art. 106",
+        "examenes": 6
+      },
+      {
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "bloque": "a123",
+        "etiqueta": "art. 123",
+        "examenes": 5
+      },
+      {
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "bloque": "a124",
+        "etiqueta": "art. 124",
+        "examenes": 5
+      },
+      {
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "bloque": "a114",
+        "etiqueta": "art. 114",
+        "examenes": 4
+      }
+    ],
+    "datos": [
+      {
+        "frase": "El plazo para la interposición del recurso de alzada será de _____, si el acto fuera expreso.",
+        "respuesta": "un mes",
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "articulo": "Artículo 122",
+        "examenes": 10
+      },
+      {
+        "frase": "El plazo máximo para dictar y notificar la resolución será de _____.",
+        "respuesta": "tres meses",
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "articulo": "Artículo 122",
+        "examenes": 10
+      },
+      {
+        "frase": "Cuando el procedimiento se hubiera iniciado de oficio, el transcurso del plazo de _____ desde su inicio sin dictarse resolución producirá la caducidad del mismo.",
+        "respuesta": "seis meses",
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "articulo": "Artículo 106",
+        "examenes": 6
+      },
+      {
+        "frase": "El plazo para la interposición del recurso de reposición será de _____, si el acto fuera expreso.",
+        "respuesta": "un mes",
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "articulo": "Artículo 124",
+        "examenes": 5
+      },
+      {
+        "frase": "La declaración de lesividad no podrá adoptarse una vez transcurridos _____ desde que se dictó el acto administrativo y exigirá la previa audiencia de cuantos aparezcan como interesados en el mismo, en los términos establecidos por el artículo 82.",
+        "respuesta": "cuatro años",
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "articulo": "Artículo 107",
+        "examenes": 3
+      },
+      {
+        "frase": "Transcurrido el plazo de _____ desde la iniciación del procedimiento sin que se hubiera declarado la lesividad, se producirá la caducidad del mismo.",
+        "respuesta": "seis meses",
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "articulo": "Artículo 107",
+        "examenes": 3
+      },
+      {
+        "frase": "La ejecución del acto impugnado se entenderá suspendida si transcurrido _____ desde que la solicitud de suspensión haya tenido entrada en el registro electrónico de la Administración u Organismo competente para decidir sobre la misma, el órgano a quien competa resolver el recurso no ha dictado y notificado resolución expresa al respecto.",
+        "respuesta": "un mes",
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "articulo": "Artículo 117",
+        "examenes": 3
+      },
+      {
+        "frase": "Si el recurso se hubiera interpuesto ante el órgano que dictó el acto impugnado, éste deberá remitirlo al competente en el plazo de _____, con su informe y con una copia completa y ordenada del expediente.",
+        "respuesta": "diez días",
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "articulo": "Artículo 121",
+        "examenes": 3
+      }
+    ],
+    "mapa_estado": "propuesto"
+  },
+  "E07": {
+    "titulo": "Funcionamiento de los órganos colegiados locales. Convocatoria y orden del día. Actas y certificaciones de acuerdos.",
+    "epigrafes": [
+      "Funcionamiento de los órganos colegiados locales",
+      "Convocatoria y orden del día",
+      "Actas y certificaciones de acuerdos"
+    ],
+    "normas": [
+      {
+        "norma": "lbrl",
+        "nombre": "Ley 7/1985",
+        "articulos": [
+          "46-47"
+        ],
+        "nota": "Régimen de sesiones y mayorías"
+      },
+      {
+        "norma": "trrl",
+        "nombre": "RDLeg 781/1986",
+        "articulos": [
+          "art46",
+          "art47",
+          "art48",
+          "art49",
+          "art50",
+          "art51",
+          "art52"
+        ],
+        "nota": "Sesiones, convocatoria, actas y libro de actas (art. 52 preguntado en Dip. aux 2023)"
+      },
+      {
+        "norma": "rof",
+        "nombre": "RD 2568/1986",
+        "articulos": [
+          "77-110"
+        ],
+        "nota": "Funcionamiento del Pleno: convocatoria, orden del día, debates, votaciones, actas"
+      },
+      {
+        "norma": "rof",
+        "nombre": "RD 2568/1986",
+        "articulos": [
+          "112-113",
+          "134-139"
+        ],
+        "nota": "Funcionamiento de la Junta de Gobierno y de los órganos complementarios"
+      },
+      {
+        "norma": "rof",
+        "nombre": "RD 2568/1986",
+        "articulos": [
+          "198-206"
+        ],
+        "nota": "Libros de actas y de resoluciones; certificaciones"
+      },
+      {
+        "norma": "rd128-2018",
+        "nombre": "Real Decreto 128/2018",
+        "articulos": [
+          "3"
+        ],
+        "nota": "Función de secretaría: orden del día, actas y certificaciones (6 preguntas en este tema)"
+      },
+      {
+        "norma": "ley40-2015",
+        "nombre": "Ley 40/2015",
+        "articulos": [
+          "15-18"
+        ],
+        "nota": "Órganos colegiados: régimen general, secretario, convocatorias y sesiones, actas"
+      },
+      {
+        "norma": "rom-dipucadiz",
+        "nombre": "Reglamento Orgánico de la Diputación Provincial de Cádiz",
+        "articulos": [
+          "63-139"
+        ],
+        "nota": "ROM de la Diputación, Título III: funcionamiento del Pleno, Junta de Gobierno, comisiones; documentación y actas"
+      }
+    ],
+    "calientes": [
+      {
+        "norma": "lbrl",
+        "nombre": "Ley 7/1985",
+        "bloque": "a46",
+        "etiqueta": "art. 46",
+        "examenes": 9
+      },
+      {
+        "norma": "lbrl",
+        "nombre": "Ley 7/1985",
+        "bloque": "a47",
+        "etiqueta": "art. 47",
+        "examenes": 7
+      },
+      {
+        "norma": "ley40-2015",
+        "nombre": "Ley 40/2015",
+        "bloque": "a17",
+        "etiqueta": "art. 17",
+        "examenes": 7
+      },
+      {
+        "norma": "rof",
+        "nombre": "RD 2568/1986",
+        "bloque": "art82",
+        "etiqueta": "art. 82",
+        "examenes": 4
+      },
+      {
+        "norma": "rd128-2018",
+        "nombre": "Real Decreto 128/2018",
+        "bloque": "a3",
+        "etiqueta": "art. 3",
+        "examenes": 2
+      },
+      {
+        "norma": "trrl",
+        "nombre": "RDLeg 781/1986",
+        "bloque": "art52",
+        "etiqueta": "art. 52",
+        "examenes": 1
+      }
+    ],
+    "datos": [
+      {
+        "frase": "a) El Pleno celebra sesión ordinaria como mínimo cada mes en los Ayuntamientos de municipios de más de 20.000 habitantes y en las Diputaciones Provinciales; cada _____ en los Ayuntamientos de los municipios de una población entre 5.001 habitantes y 20.000 habitantes; y cada tres en los municipios de hasta 5.000 habitantes.",
+        "respuesta": "dos meses",
+        "norma": "lbrl",
+        "nombre": "Ley 7/1985",
+        "articulo": "Artículo 46",
+        "examenes": 9
+      },
+      {
+        "frase": "En este último caso, la celebración del mismo no podrá demorarse por más de _____ desde que fuera solicitada, no pudiendo incorporarse el asunto al orden del día de un Pleno ordinario o de otro extraordinario con más asuntos si no lo autorizan expresamente los solicitantes de la convocatoria.",
+        "respuesta": "quince días hábiles",
+        "norma": "lbrl",
+        "nombre": "Ley 7/1985",
+        "articulo": "Artículo 46",
+        "examenes": 9
+      },
+      {
+        "frase": "Los acuerdos de las corporaciones locales se adoptan, como regla general, por _____ de los miembros presentes.",
+        "respuesta": "mayoría simple",
+        "norma": "lbrl",
+        "nombre": "Ley 7/1985",
+        "articulo": "Artículo 47",
+        "examenes": 7
+      },
+      {
+        "frase": "j) Concesión de bienes o servicios por más de _____, siempre que su cuantía exceda del 20 por ciento de los recursos ordinarios del presupuesto.",
+        "respuesta": "cinco años",
+        "norma": "lbrl",
+        "nombre": "Ley 7/1985",
+        "articulo": "Artículo 47",
+        "examenes": 7
+      },
+      {
+        "frase": "j) Concesión de bienes o servicios por más de cinco años, siempre que su cuantía exceda del _____ de los recursos ordinarios del presupuesto.",
+        "respuesta": "20 por ciento",
+        "norma": "lbrl",
+        "nombre": "Ley 7/1985",
+        "articulo": "Artículo 47",
+        "examenes": 7
+      },
+      {
+        "frase": "Son sesiones extraordinarias urgentes las convocadas por el Alcalde o Presidente cuando la urgencia del asunto o asuntos a tratar no permite convocar la sesión extraordinaria con la antelación mínima de _____ exigida por la Ley 7/1985, de 2 de abril.",
+        "respuesta": "dos días hábiles",
+        "norma": "rof",
+        "nombre": "RD 2568/1986",
+        "articulo": "Artículo 79",
+        "examenes": 1
+      },
+      {
+        "frase": "Entre la convocatoria y la celebración de la sesión no podrán transcurrir menos de _____, salvo en el caso de las sesiones extraordinarias urgentes.",
+        "respuesta": "dos días hábiles",
+        "norma": "rof",
+        "nombre": "RD 2568/1986",
+        "articulo": "Artículo 80",
+        "examenes": 1
+      },
+      {
+        "frase": "Salvo en casos de urgencia, no se tratarán más asuntos que los señalados en el orden del día de cada sesión, que formará el Presidente y se distribuirá a los miembros de la Corporación con antelación mínima de _____.",
+        "respuesta": "dos días hábiles",
+        "norma": "trrl",
+        "nombre": "RDLeg 781/1986",
+        "articulo": "Art 47",
+        "examenes": 0
+      }
+    ],
+    "mapa_estado": "propuesto"
+  },
+  "E08": {
+    "titulo": "Los contratos administrativos en la esfera local. Especial referencia a la selección del contratista.",
+    "epigrafes": [
+      "Los contratos administrativos en la esfera local",
+      "Especial referencia a la selección del contratista"
+    ],
+    "normas": [
+      {
+        "norma": "lcsp",
+        "nombre": "Ley 9/2017",
+        "articulos": [
+          "1-3"
+        ],
+        "nota": "Objeto, principios y ámbito subjetivo (las entidades locales como Administración)"
+      },
+      {
+        "norma": "lcsp",
+        "nombre": "Ley 9/2017",
+        "articulos": [
+          "12-27"
+        ],
+        "nota": "Tipos de contrato, contratos administrativos y privados, régimen y jurisdicción"
+      },
+      {
+        "norma": "lcsp",
+        "nombre": "Ley 9/2017",
+        "articulos": [
+          "28-29"
+        ],
+        "nota": "Necesidad del contrato y duración"
+      },
+      {
+        "norma": "lcsp",
+        "nombre": "Ley 9/2017",
+        "articulos": [
+          "61-63"
+        ],
+        "nota": "Órgano de contratación, responsable del contrato y perfil de contratante"
+      },
+      {
+        "norma": "lcsp",
+        "nombre": "Ley 9/2017",
+        "articulos": [
+          "65-76"
+        ],
+        "nota": "Selección del contratista: aptitud, prohibiciones de contratar y solvencia"
+      },
+      {
+        "norma": "lcsp",
+        "nombre": "Ley 9/2017",
+        "articulos": [
+          "99-102"
+        ],
+        "nota": "Objeto, presupuesto base, valor estimado y precio"
+      },
+      {
+        "norma": "lcsp",
+        "nombre": "Ley 9/2017",
+        "articulos": [
+          "115-120"
+        ],
+        "nota": "Expediente de contratación, contrato menor y tramitación urgente y de emergencia"
+      },
+      {
+        "norma": "lcsp",
+        "nombre": "Ley 9/2017",
+        "articulos": [
+          "131-171"
+        ],
+        "nota": "Adjudicación: normas generales, abierto, abierto simplificado, restringido y negociado"
+      },
+      {
+        "norma": "lcsp",
+        "nombre": "Ley 9/2017",
+        "articulos": [
+          "188-191"
+        ],
+        "nota": "Efectos y prerrogativas de la Administración en los contratos administrativos (ver duda 7)"
+      },
+      {
+        "norma": "lcsp",
+        "nombre": "Ley 9/2017",
+        "articulos": [
+          "da2",
+          "da3",
+          "da12"
+        ],
+        "nota": "Competencias y normas específicas en entidades locales; cómputo de plazos"
+      }
+    ],
+    "calientes": [
+      {
+        "norma": "lcsp",
+        "nombre": "Ley 9/2017",
+        "bloque": "a2-7",
+        "etiqueta": "art. 25",
+        "examenes": 5
+      },
+      {
+        "norma": "lcsp",
+        "nombre": "Ley 9/2017",
+        "bloque": "da-2",
+        "etiqueta": "Disposición adicional segunda",
+        "examenes": 5
+      },
+      {
+        "norma": "lcsp",
+        "nombre": "Ley 9/2017",
+        "bloque": "a1-8",
+        "etiqueta": "art. 16",
+        "examenes": 4
+      },
+      {
+        "norma": "lcsp",
+        "nombre": "Ley 9/2017",
+        "bloque": "a1-9",
+        "etiqueta": "art. 17",
+        "examenes": 3
+      },
+      {
+        "norma": "lcsp",
+        "nombre": "Ley 9/2017",
+        "bloque": "a2-11",
+        "etiqueta": "art. 29",
+        "examenes": 3
+      },
+      {
+        "norma": "lcsp",
+        "nombre": "Ley 9/2017",
+        "bloque": "a6-5",
+        "etiqueta": "art. 63",
+        "examenes": 3
+      }
+    ],
+    "datos": [
+      {
+        "frase": "La prórroga se acordará por el órgano de contratación y será obligatoria para el empresario, siempre que su preaviso se produzca al menos con _____ de antelación a la finalización del plazo de duración del contrato, salvo que en el pliego que rija el contrato se establezca uno mayor.",
+        "respuesta": "dos meses",
+        "norma": "lcsp",
+        "nombre": "Ley 9/2017",
+        "articulo": "Artículo 29",
+        "examenes": 3
+      },
+      {
+        "frase": "La prórroga del contrato establecida en este apartado no será obligatoria para el contratista en los casos en que en el contrato se dé la causa de resolución establecida en el artículo 198.6 por haberse demorado la Administración en el abono del precio más de _____.",
+        "respuesta": "seis meses",
+        "norma": "lcsp",
+        "nombre": "Ley 9/2017",
+        "articulo": "Artículo 29",
+        "examenes": 3
+      },
+      {
+        "frase": "Los contratos de suministros y de servicios de prestación sucesiva tendrán un plazo máximo de duración de _____, incluyendo las posibles prórrogas que en aplicación del apartado segundo de este artículo acuerde el órgano de contratación, respetando las condiciones y límites establecidos en las respectivas normas presupuestarias que sean aplicables al ente contratante.",
+        "respuesta": "cinco años",
+        "norma": "lcsp",
+        "nombre": "Ley 9/2017",
+        "articulo": "Artículo 29",
+        "examenes": 3
+      },
+      {
+        "frase": "Toda la información contenida en los perfiles de contratante se publicará en formatos abiertos y reutilizables, y permanecerá accesible al público durante un periodo de tiempo no inferior a _____, sin perjuicio de que se permita el acceso a expedientes anteriores ante solicitudes de información.",
+        "respuesta": "5 años",
+        "norma": "lcsp",
+        "nombre": "Ley 9/2017",
+        "articulo": "Artículo 63",
+        "examenes": 3
+      },
+      {
+        "frase": "El plazo para la presentación de proposiciones no podrá ser inferior a _____ a contar desde el siguiente a la publicación en el perfil de contratante del anuncio de licitación.",
+        "respuesta": "quince días",
+        "norma": "lcsp",
+        "nombre": "Ley 9/2017",
+        "articulo": "Artículo 159",
+        "examenes": 3
+      },
+      {
+        "frase": "En los contratos de obras el plazo será como mínimo de _____.",
+        "respuesta": "veinte días",
+        "norma": "lcsp",
+        "nombre": "Ley 9/2017",
+        "articulo": "Artículo 159",
+        "examenes": 3
+      },
+      {
+        "frase": "e) En los supuestos en que en el procedimiento se contemplen criterios de adjudicación cuya cuantificación dependa de un juicio de valor, la valoración de las proposiciones se hará por los servicios técnicos del órgano de contratación en un plazo no superior a _____, debiendo ser suscritas por el técnico o técnicos que realicen la valoración.",
+        "respuesta": "siete días",
+        "norma": "lcsp",
+        "nombre": "Ley 9/2017",
+        "articulo": "Artículo 159",
+        "examenes": 3
+      },
+      {
+        "frase": "4.º Requerir a la empresa que ha obtenido la mejor puntuación mediante comunicación electrónica para que constituya la garantía definitiva, así como para que aporte el compromiso al que se refiere el artículo 75.2 y la documentación justificativa de que dispone efectivamente de los medios que se hubiese comprometido a dedicar o adscribir a la ejecución del contrato conforme al artículo 76.2; y todo ello en el plazo de _____ a contar desde el envío de la comunicación.",
+        "respuesta": "siete días hábiles",
+        "norma": "lcsp",
+        "nombre": "Ley 9/2017",
+        "articulo": "Artículo 159",
+        "examenes": 3
+      }
+    ],
+    "mapa_estado": "propuesto"
+  },
+  "E09": {
+    "titulo": "Las haciendas locales. Clasificación de ingresos. Las ordenanzas fiscales: procedimiento de elaboración y aprobación. Régimen jurídico del gasto público local. Control y fiscalización del gasto.",
+    "epigrafes": [
+      "Las haciendas locales",
+      "Clasificación de ingresos",
+      "Las ordenanzas fiscales: procedimiento de elaboración y aprobación",
+      "Régimen jurídico del gasto público local",
+      "Control y fiscalización del gasto"
+    ],
+    "normas": [
+      {
+        "norma": "ce",
+        "nombre": "Constitución Española de 1978",
+        "articulos": [
+          "133",
+          "142"
+        ],
+        "nota": "Potestad tributaria y suficiencia de las haciendas locales"
+      },
+      {
+        "norma": "lbrl",
+        "nombre": "Ley 7/1985",
+        "articulos": [
+          "105-106"
+        ],
+        "nota": "Haciendas locales: suficiencia y potestad tributaria"
+      },
+      {
+        "norma": "trlrhl",
+        "nombre": "RDLeg 2/2004",
+        "articulos": [
+          "2-5"
+        ],
+        "nota": "Clasificación de ingresos e ingresos de derecho privado"
+      },
+      {
+        "norma": "trlrhl",
+        "nombre": "RDLeg 2/2004",
+        "articulos": [
+          "15-21",
+          "28",
+          "41"
+        ],
+        "nota": "Ordenanzas fiscales; tasas (hecho imponible, no sujeción), contribuciones especiales, precios públicos"
+      },
+      {
+        "norma": "trlrhl",
+        "nombre": "RDLeg 2/2004",
+        "articulos": [
+          "56-60",
+          "131-132"
+        ],
+        "nota": "Recursos de los municipios (impuestos obligatorios y potestativos) y de las provincias"
+      },
+      {
+        "norma": "trlrhl",
+        "nombre": "RDLeg 2/2004",
+        "articulos": [
+          "162-193"
+        ],
+        "nota": "Presupuesto y gasto: contenido, aprobación, modificaciones, ejecución y liquidación"
+      },
+      {
+        "norma": "trlrhl",
+        "nombre": "RDLeg 2/2004",
+        "articulos": [
+          "213-223"
+        ],
+        "nota": "Control y fiscalización"
+      }
+    ],
+    "calientes": [
+      {
+        "norma": "trlrhl",
+        "nombre": "RDLeg 2/2004",
+        "bloque": "a2",
+        "etiqueta": "art. 2",
+        "examenes": 8
+      },
+      {
+        "norma": "trlrhl",
+        "nombre": "RDLeg 2/2004",
+        "bloque": "a59",
+        "etiqueta": "art. 59",
+        "examenes": 6
+      },
+      {
+        "norma": "trlrhl",
+        "nombre": "RDLeg 2/2004",
+        "bloque": "a169",
+        "etiqueta": "art. 169",
+        "examenes": 6
+      },
+      {
+        "norma": "trlrhl",
+        "nombre": "RDLeg 2/2004",
+        "bloque": "a17",
+        "etiqueta": "art. 17",
+        "examenes": 5
+      },
+      {
+        "norma": "trlrhl",
+        "nombre": "RDLeg 2/2004",
+        "bloque": "a184",
+        "etiqueta": "art. 184",
+        "examenes": 5
+      },
+      {
+        "norma": "trlrhl",
+        "nombre": "RDLeg 2/2004",
+        "bloque": "a166",
+        "etiqueta": "art. 166",
+        "examenes": 4
+      }
+    ],
+    "datos": [
+      {
+        "frase": "Aprobado inicialmente el presupuesto general, se expondrá al público, previo anuncio en el boletín oficial de la provincia o, en su caso, de la comunidad autónoma uniprovincial, por _____, durante los cuales los interesados podrán examinarlos y presentar reclamaciones ante el Pleno.",
+        "respuesta": "15 días",
+        "norma": "trlrhl",
+        "nombre": "RDLeg 2/2004",
+        "articulo": "Artículo 169",
+        "examenes": 6
+      },
+      {
+        "frase": "El presupuesto se considerará definitivamente aprobado si durante el citado plazo no se hubiesen presentado reclamaciones; en caso contrario, el Pleno dispondrá de un plazo de _____ para resolverlas.",
+        "respuesta": "un mes",
+        "norma": "trlrhl",
+        "nombre": "RDLeg 2/2004",
+        "articulo": "Artículo 169",
+        "examenes": 6
+      },
+      {
+        "frase": "Los acuerdos provisionales adoptados por las corporaciones locales para el establecimiento, supresión y ordenación de tributos y para la fijación de los elementos necesarios en orden a la determinación de las respectivas cuotas tributarias, así como las aprobaciones y modificaciones de las correspondientes ordenanzas fiscales, se expondrán en el tablón de anuncios de la Entidad durante _____, como mínimo, dentro de los cuales los interesados podrán examinar el expediente y presentar las reclamaciones que estimen oportunas.",
+        "respuesta": "treinta días",
+        "norma": "trlrhl",
+        "nombre": "RDLeg 2/2004",
+        "articulo": "Artículo 17",
+        "examenes": 5
+      },
+      {
+        "frase": "a) Los planes y programas de inversión y financiación que, para un plazo de _____, podrán formular los municipios y demás entidades locales de ámbito supramunicipal.",
+        "respuesta": "cuatro años",
+        "norma": "trlrhl",
+        "nombre": "RDLeg 2/2004",
+        "articulo": "Artículo 166",
+        "examenes": 4
+      },
+      {
+        "frase": "b) Liquidación del presupuesto del ejercicio anterior y avance de la del corriente, referida, al menos, a _____ del ejercicio corriente.",
+        "respuesta": "seis meses",
+        "norma": "trlrhl",
+        "nombre": "RDLeg 2/2004",
+        "articulo": "Artículo 168",
+        "examenes": 4
+      },
+      {
+        "frase": "b) Los demás contratos y los de suministro, de consultoría, de asistencia técnica y científica, de prestación de servicios, de ejecución de obras de mantenimiento y de arrendamiento de equipos no habituales de las entidades locales, sometidos a las normas del Real Decreto Legislativo 2/2000, de 16 de junio, por el que se aprueba el texto refundido de la Ley de Contratos de las Administraciones Públicas, que no puedan ser estipulados o resulten antieconómicos por _____.",
+        "respuesta": "un año",
+        "norma": "trlrhl",
+        "nombre": "RDLeg 2/2004",
+        "articulo": "Artículo 174",
+        "examenes": 1
+      },
+      {
+        "frase": "Asimismo, en los casos incluidos en los párrafos a) y e), el gasto que se impute a cada uno de los ejercicios futuros autorizados no podrá exceder de la cantidad que resulte de aplicar al crédito correspondiente del año en que la operación se comprometió los siguientes porcentajes: en el ejercicio inmediato siguiente, el _____; en el segundo ejercicio, el 60 por ciento, y en el tercero y cuarto, el 50 por ciento.",
+        "respuesta": "70 por ciento",
+        "norma": "trlrhl",
+        "nombre": "RDLeg 2/2004",
+        "articulo": "Artículo 174",
+        "examenes": 1
+      },
+      {
+        "frase": "Asimismo, en los casos incluidos en los párrafos a) y e), el gasto que se impute a cada uno de los ejercicios futuros autorizados no podrá exceder de la cantidad que resulte de aplicar al crédito correspondiente del año en que la operación se comprometió los siguientes porcentajes: en el ejercicio inmediato siguiente, el 70 por ciento; en el segundo ejercicio, el _____, y en el tercero y cuarto, el 50 por ciento.",
+        "respuesta": "60 por ciento",
+        "norma": "trlrhl",
+        "nombre": "RDLeg 2/2004",
+        "articulo": "Artículo 174",
+        "examenes": 1
+      }
+    ],
+    "mapa_estado": "propuesto"
+  },
+  "E10": {
+    "titulo": "Los bienes de las entidades locales: concepto. Clases. Bienes de dominio público. Bienes patrimoniales.",
+    "epigrafes": [
+      "Los bienes de las entidades locales: concepto",
+      "Clases",
+      "Bienes de dominio público",
+      "Bienes patrimoniales"
+    ],
+    "normas": [
+      {
+        "norma": "lbrl",
+        "nombre": "Ley 7/1985",
+        "articulos": [
+          "79-83"
+        ],
+        "nota": "Bienes: concepto, clases, régimen"
+      },
+      {
+        "norma": "rbel",
+        "nombre": "RD 1372/1986",
+        "articulos": [
+          "1-8"
+        ],
+        "nota": "Concepto y clasificación de bienes (supletorio)"
+      },
+      {
+        "norma": "ley7-1999-and",
+        "nombre": "Ley 7/1999",
+        "articulos": [
+          "1-7ter"
+        ],
+        "nota": "Clasificación, dominio público y alteración de la calificación"
+      },
+      {
+        "norma": "ley7-1999-and",
+        "nombre": "Ley 7/1999",
+        "articulos": [
+          "26-41"
+        ],
+        "nota": "Cesión gratuita; utilización del dominio público y de los bienes patrimoniales"
+      },
+      {
+        "norma": "rbel-and",
+        "nombre": "Decreto 18/2006",
+        "articulos": [
+          "1-11"
+        ],
+        "nota": "Reglamento andaluz de bienes (Decreto 18/2006): régimen, clasificación, dominio público, patrimoniales y alteración de la calificación"
+      }
+    ],
+    "calientes": [
+      {
+        "norma": "lbrl",
+        "nombre": "Ley 7/1985",
+        "bloque": "a79",
+        "etiqueta": "art. 79",
+        "examenes": 2
+      },
+      {
+        "norma": "rbel",
+        "nombre": "RD 1372/1986",
+        "bloque": "art4",
+        "etiqueta": "art. 4",
+        "examenes": 2
+      },
+      {
+        "norma": "ley7-1999-and",
+        "nombre": "Ley 7/1999",
+        "bloque": "a3-2",
+        "etiqueta": "art. 30",
+        "examenes": 2
+      },
+      {
+        "norma": "lbrl",
+        "nombre": "Ley 7/1985",
+        "bloque": "a80",
+        "etiqueta": "art. 80",
+        "examenes": 1
+      },
+      {
+        "norma": "rbel",
+        "nombre": "RD 1372/1986",
+        "bloque": "art3",
+        "etiqueta": "art. 3",
+        "examenes": 1
+      },
+      {
+        "norma": "rbel",
+        "nombre": "RD 1372/1986",
+        "bloque": "art8",
+        "etiqueta": "art. 8",
+        "examenes": 1
+      }
+    ],
+    "datos": [
+      {
+        "frase": "El expediente deberá ser resuelto, previa información publica durante _____, por la Corporación local respectiva, mediante «acuerdo adoptado» con el voto favorable de la mayoría absoluta del número legal de miembros de la misma.",
+        "respuesta": "un mes",
+        "norma": "rbel",
+        "nombre": "RD 1372/1986",
+        "articulo": "Artículo 8",
+        "examenes": 1
+      },
+      {
+        "frase": "El expediente deberá ser resuelto, previa información publica durante un mes, por la Corporación local respectiva, mediante «acuerdo adoptado» con el voto favorable de la _____ del número legal de miembros de la misma.",
+        "respuesta": "mayoría absoluta",
+        "norma": "rbel",
+        "nombre": "RD 1372/1986",
+        "articulo": "Artículo 8",
+        "examenes": 1
+      },
+      {
+        "frase": "b) Adscripción de bienes patrimoniales por más de _____ a un uso o servicio público o comunal.",
+        "respuesta": "veinticinco años",
+        "norma": "rbel",
+        "nombre": "RD 1372/1986",
+        "articulo": "Artículo 8",
+        "examenes": 1
+      },
+      {
+        "frase": "b) Adscripción de bienes patrimoniales por más de _____ a un uso o servicio público o comunal.",
+        "respuesta": "veinticinco años",
+        "norma": "ley7-1999-and",
+        "nombre": "Ley 7/1999",
+        "articulo": "Artículo 5",
+        "examenes": 1
+      },
+      {
+        "frase": "a) Cuando la duración del arrendamiento o de la cesión fuera inferior a _____ o el precio de la licitación sea inferior a dos millones de pesetas al año.",
+        "respuesta": "cinco años",
+        "norma": "ley7-1999-and",
+        "nombre": "Ley 7/1999",
+        "articulo": "Artículo 37",
+        "examenes": 1
+      },
+      {
+        "frase": "b) En los supuestos en que las subastas o concursos no llegaren a adjudicarse por falta de licitadores, porque las proposiciones presentadas no se hayan declarado admisibles o, habiendo sido adjudicadas, el adjudicatario no cumpla las condiciones necesarias para llevar a cabo la formalización del contrato, siempre que no se modifiquen sus condiciones originales, salvo el precio, que podrá ser disminuido hasta un diez por ciento del de la licitación anterior, y que el procedimiento se culmine en el plazo de _____, computado a partir del acuerdo adoptado declarando tales circunstancias.",
+        "respuesta": "un año",
+        "norma": "ley7-1999-and",
+        "nombre": "Ley 7/1999",
+        "articulo": "Artículo 37",
+        "examenes": 1
+      },
+      {
+        "frase": "b) Adscripción de bienes patrimoniales por más de _____ a un uso o servicio públicos.",
+        "respuesta": "veinticinco años",
+        "norma": "lbrl",
+        "nombre": "Ley 7/1985",
+        "articulo": "Artículo 81",
+        "examenes": 0
+      },
+      {
+        "frase": "a) La de recuperar por sí mismas su posesión en cualquier momento cuando se trate de los de dominio público, y en el plazo de _____, los patrimoniales.",
+        "respuesta": "un año",
+        "norma": "lbrl",
+        "nombre": "Ley 7/1985",
+        "articulo": "Artículo 82",
+        "examenes": 0
+      }
+    ],
+    "mapa_estado": "propuesto"
+  },
+  "E11": {
+    "titulo": "El interesado: concepto, representación, pluralidad de interesados y nuevos interesados en el procedimiento. Identificación y firma. Sistema de identificación de los interesados y sistemas de firma admitidos por las Administraciones Públicas; el uso de medios de identificación y firma, asistencia en el uso de medios electrónicos a los interesados. Derechos de las personas en sus relaciones con las AA.PP., derecho y obligación de relacionarse electrónicamente.",
+    "epigrafes": [
+      "El interesado: concepto, representación, pluralidad de interesados y nuevos interesados en el procedimiento",
+      "Identificación y firma",
+      "Sistema de identificación de los interesados y sistemas de firma admitidos por las Administraciones Públicas; el uso de medios de identificación y firma, asistencia en el uso de medios electrónicos a los interesados",
+      "Derechos de las personas en sus relaciones con las AA.PP., derecho y obligación de relacionarse electrónicamente"
+    ],
+    "normas": [
+      {
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "articulos": [
+          "3-12"
+        ],
+        "nota": "Interesado, representación, pluralidad, nuevos interesados, identificación y firma, asistencia"
+      },
+      {
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "articulos": [
+          "14"
+        ],
+        "nota": "Derecho y obligación de relacionarse electrónicamente"
+      },
+      {
+        "norma": "ley40-2015",
+        "nombre": "Ley 40/2015",
+        "articulos": [
+          "38-45"
+        ],
+        "nota": "Sede electrónica, portal, identificación de las Administraciones, actuación automatizada y firma"
+      },
+      {
+        "norma": "rd203-2021",
+        "nombre": "Real Decreto 203/2021",
+        "articulos": [
+          "1-4",
+          "26-30",
+          "32"
+        ],
+        "nota": "Reglamento de medios electrónicos: principios, canales de asistencia, identificación y firma de interesados, representación"
+      }
+    ],
+    "calientes": [
+      {
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "bloque": "a14",
+        "etiqueta": "art. 14",
+        "examenes": 11
+      },
+      {
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "bloque": "a4",
+        "etiqueta": "art. 4",
+        "examenes": 10
+      },
+      {
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "bloque": "a5",
+        "etiqueta": "art. 5",
+        "examenes": 10
+      },
+      {
+        "norma": "ley40-2015",
+        "nombre": "Ley 40/2015",
+        "bloque": "a38",
+        "etiqueta": "art. 38",
+        "examenes": 5
+      },
+      {
+        "norma": "ley40-2015",
+        "nombre": "Ley 40/2015",
+        "bloque": "a41",
+        "etiqueta": "art. 41",
+        "examenes": 5
+      },
+      {
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "bloque": "a7",
+        "etiqueta": "art. 7",
+        "examenes": 3
+      }
+    ],
+    "datos": [
+      {
+        "frase": "La falta o insuficiente acreditación de la representación no impedirá que se tenga por realizado el acto de que se trate, siempre que se aporte aquélla o se subsane el defecto dentro del plazo de _____ que deberá conceder al efecto el órgano administrativo, o de un plazo superior cuando las circunstancias del caso así lo requieran.",
+        "respuesta": "diez días",
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "articulo": "Artículo 5",
+        "examenes": 10
+      },
+      {
+        "frase": "Los poderes inscritos en el registro tendrán una validez determinada máxima de _____ a contar desde la fecha de inscripción.",
+        "respuesta": "cinco años",
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "articulo": "Artículo 6",
+        "examenes": 2
+      },
+      {
+        "frase": "De forma previa a la eficacia jurídica del sistema, habrán de transcurrir _____ desde dicha comunicación, durante los cuales el órgano estatal competente por motivos de seguridad pública podrá acudir a la vía jurisdiccional, previo informe vinculante de la Secretaría de Estado de Seguridad, que deberá emitir en el plazo de diez días desde su solicitud.",
+        "respuesta": "dos meses",
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "articulo": "Artículo 9",
+        "examenes": 0
+      },
+      {
+        "frase": "De forma previa a la eficacia jurídica del sistema, habrán de transcurrir dos meses desde dicha comunicación, durante los cuales el órgano estatal competente por motivos de seguridad pública podrá acudir a la vía jurisdiccional, previo informe vinculante de la Secretaría de Estado de Seguridad, que deberá emitir en el plazo de _____ desde su solicitud.",
+        "respuesta": "diez días",
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "articulo": "Artículo 9",
+        "examenes": 0
+      },
+      {
+        "frase": "De forma previa a la eficacia jurídica del sistema, habrán de transcurrir _____ desde dicha comunicación, durante los cuales el órgano estatal competente por motivos de seguridad pública podrá acudir a la vía jurisdiccional, previo informe vinculante de la Secretaría de Estado de Seguridad, que deberá emitir en el plazo de diez días desde su solicitud.",
+        "respuesta": "dos meses",
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "articulo": "Artículo 10",
+        "examenes": 0
+      },
+      {
+        "frase": "De forma previa a la eficacia jurídica del sistema, habrán de transcurrir dos meses desde dicha comunicación, durante los cuales el órgano estatal competente por motivos de seguridad pública podrá acudir a la vía jurisdiccional, previo informe vinculante de la Secretaría de Estado de Seguridad, que deberá emitir en el plazo de _____ desde su solicitud.",
+        "respuesta": "diez días",
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "articulo": "Artículo 10",
+        "examenes": 0
+      }
+    ],
+    "mapa_estado": "propuesto"
+  },
+  "E12": {
+    "titulo": "El archivo. Concepto. Tipos de archivos. Organización del archivo. Normas de acceso a los archivos. El proceso de archivo. El archivo de los documentos administrativos.",
+    "epigrafes": [
+      "El archivo",
+      "Concepto",
+      "Tipos de archivos",
+      "Organización del archivo",
+      "Normas de acceso a los archivos",
+      "El proceso de archivo",
+      "El archivo de los documentos administrativos"
+    ],
+    "normas": [
+      {
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "articulos": [
+          "17",
+          "26-27"
+        ],
+        "nota": "Archivo de documentos; documentos y copias"
+      },
+      {
+        "norma": "ley40-2015",
+        "nombre": "Ley 40/2015",
+        "articulos": [
+          "46"
+        ],
+        "nota": "Archivo electrónico de documentos"
+      },
+      {
+        "norma": "ley7-2011-and",
+        "nombre": "Ley 7/2011",
+        "articulos": [
+          "1-13"
+        ],
+        "nota": "Disposiciones generales y definiciones (art. 2, preguntado 3 veces en Dip. aux 2026); documentos de titularidad pública"
+      },
+      {
+        "norma": "ley7-2011-and",
+        "nombre": "Ley 7/2011",
+        "articulos": [
+          "33-35",
+          "38",
+          "40",
+          "49"
+        ],
+        "nota": "Concepto y clases de archivo, archivos de oficina, clasificación, archivos de las entidades locales"
+      },
+      {
+        "norma": "ley7-2011-and",
+        "nombre": "Ley 7/2011",
+        "articulos": [
+          "53-55",
+          "61-63"
+        ],
+        "nota": "Gestión documental (proceso de archivo) y acceso a los documentos"
+      },
+      {
+        "norma": "ley19-2013",
+        "nombre": "Ley 19/2013",
+        "articulos": [
+          "12-14"
+        ],
+        "nota": "«Normas de acceso a los archivos» (Anexo I): derecho de acceso a la información pública y sus límites"
+      }
+    ],
+    "calientes": [
+      {
+        "norma": "ley40-2015",
+        "nombre": "Ley 40/2015",
+        "bloque": "a46",
+        "etiqueta": "art. 46",
+        "examenes": 4
+      },
+      {
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "bloque": "a17",
+        "etiqueta": "art. 17",
+        "examenes": 3
+      },
+      {
+        "norma": "ley19-2013",
+        "nombre": "Ley 19/2013",
+        "bloque": "a14",
+        "etiqueta": "art. 14",
+        "examenes": 2
+      },
+      {
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "bloque": "a26",
+        "etiqueta": "art. 26",
+        "examenes": 1
+      },
+      {
+        "norma": "ley7-2011-and",
+        "nombre": "Ley 7/2011",
+        "bloque": "a2",
+        "etiqueta": "art. 2",
+        "examenes": 1
+      },
+      {
+        "norma": "ley19-2013",
+        "nombre": "Ley 19/2013",
+        "bloque": "a12",
+        "etiqueta": "art. 12",
+        "examenes": 1
+      }
+    ],
+    "datos": [
+      {
+        "frase": "La solicitud se dirigirá al órgano que emitió el documento original, debiendo expedirse, salvo las excepciones derivadas de la aplicación de la Ley 19/2013, de 9 de diciembre, en el plazo de _____ a contar desde la recepción de la solicitud en el registro electrónico de la Administración u Organismo competente.",
+        "respuesta": "quince días",
+        "norma": "ley39-2015",
+        "nombre": "Ley 39/2015",
+        "articulo": "Artículo 27",
+        "examenes": 0
+      },
+      {
+        "frase": "Sin perjuicio de lo dispuesto por la legislación específica, podrán ser consultados cuando hayan transcurrido _____ desde la muerte de los afectados, si la fecha se conoce, o, de lo contrario, a los cincuenta años desde la fecha de los documentos.",
+        "respuesta": "veinticinco años",
+        "norma": "ley7-2011-and",
+        "nombre": "Ley 7/2011",
+        "articulo": "Artículo 62",
+        "examenes": 0
+      },
+      {
+        "frase": "Sin perjuicio de lo dispuesto por la legislación específica, podrán ser consultados cuando hayan transcurrido veinticinco años desde la muerte de los afectados, si la fecha se conoce, o, de lo contrario, a los _____ desde la fecha de los documentos.",
+        "respuesta": "cincuenta años",
+        "norma": "ley7-2011-and",
+        "nombre": "Ley 7/2011",
+        "articulo": "Artículo 62",
+        "examenes": 0
+      }
+    ],
+    "mapa_estado": "propuesto"
+  },
+  "E13": {
+    "titulo": "La protección de datos personales y garantía de los derechos digitales. Regulación legal. Principios de protección de datos. Derechos de las personas. Disposiciones aplicables a tratamientos concretos. Responsable y encargado del tratamiento. Garantía de los derechos digitales.",
+    "epigrafes": [
+      "La protección de datos personales y garantía de los derechos digitales",
+      "Regulación legal",
+      "Principios de protección de datos",
+      "Derechos de las personas",
+      "Disposiciones aplicables a tratamientos concretos",
+      "Responsable y encargado del tratamiento",
+      "Garantía de los derechos digitales"
+    ],
+    "normas": [
+      {
+        "norma": "rgpd",
+        "nombre": "Reglamento (UE) 2016/679",
+        "articulos": [
+          "1-11"
+        ],
+        "nota": "Objeto, ámbito, definiciones, principios y categorías especiales de datos"
+      },
+      {
+        "norma": "rgpd",
+        "nombre": "Reglamento (UE) 2016/679",
+        "articulos": [
+          "12-22"
+        ],
+        "nota": "Derechos del interesado"
+      },
+      {
+        "norma": "rgpd",
+        "nombre": "Reglamento (UE) 2016/679",
+        "articulos": [
+          "24-28"
+        ],
+        "nota": "Responsable, corresponsables y encargado"
+      },
+      {
+        "norma": "lopdgdd",
+        "nombre": "LO 3/2018",
+        "articulos": [
+          "1-18"
+        ],
+        "nota": "Disposiciones generales, principios y derechos"
+      },
+      {
+        "norma": "lopdgdd",
+        "nombre": "LO 3/2018",
+        "articulos": [
+          "19-27"
+        ],
+        "nota": "«Disposiciones aplicables a tratamientos concretos» (Anexo I): Título IV"
+      },
+      {
+        "norma": "lopdgdd",
+        "nombre": "LO 3/2018",
+        "articulos": [
+          "28-33"
+        ],
+        "nota": "Responsable y encargado del tratamiento"
+      },
+      {
+        "norma": "lopdgdd",
+        "nombre": "LO 3/2018",
+        "articulos": [
+          "79-97"
+        ],
+        "nota": "Garantía de los derechos digitales"
+      }
+    ],
+    "calientes": [
+      {
+        "norma": "lopdgdd",
+        "nombre": "LO 3/2018",
+        "bloque": "a7",
+        "etiqueta": "art. 7",
+        "examenes": 4
+      },
+      {
+        "norma": "lopdgdd",
+        "nombre": "LO 3/2018",
+        "bloque": "a6",
+        "etiqueta": "art. 6",
+        "examenes": 3
+      },
+      {
+        "norma": "lopdgdd",
+        "nombre": "LO 3/2018",
+        "bloque": "a1-6",
+        "etiqueta": "art. 14",
+        "examenes": 3
+      },
+      {
+        "norma": "lopdgdd",
+        "nombre": "LO 3/2018",
+        "bloque": "a1",
+        "etiqueta": "art. 1",
+        "examenes": 2
+      },
+      {
+        "norma": "lopdgdd",
+        "nombre": "LO 3/2018",
+        "bloque": "a2",
+        "etiqueta": "art. 2",
+        "examenes": 2
+      },
+      {
+        "norma": "lopdgdd",
+        "nombre": "LO 3/2018",
+        "bloque": "a5",
+        "etiqueta": "art. 5",
+        "examenes": 2
+      }
+    ],
+    "datos": [
+      {
+        "frase": "El tratamiento de los datos personales de un menor de edad únicamente podrá fundarse en su consentimiento cuando sea mayor de _____.",
+        "respuesta": "catorce años",
+        "norma": "lopdgdd",
+        "nombre": "LO 3/2018",
+        "articulo": "Artículo 7",
+        "examenes": 4
+      },
+      {
+        "frase": "En cualquier caso, los titulares de la patria potestad podrán ejercitar en nombre y representación de los menores de _____ los derechos de acceso, rectificación, cancelación, oposición o cualesquiera otros que pudieran corresponderles en el contexto de la presente ley orgánica.",
+        "respuesta": "catorce años",
+        "norma": "lopdgdd",
+        "nombre": "LO 3/2018",
+        "articulo": "Artículo 12",
+        "examenes": 2
+      },
+      {
+        "frase": "A los efectos establecidos en el artículo 12.5 del Reglamento (UE) 2016/679 se podrá considerar repetitivo el ejercicio del derecho de acceso en más de una ocasión durante el plazo de _____, a menos que exista causa legítima para ello.",
+        "respuesta": "seis meses",
+        "norma": "lopdgdd",
+        "nombre": "LO 3/2018",
+        "articulo": "Artículo 13",
+        "examenes": 1
+      },
+      {
+        "frase": "Cuando se aplique el artículo 6, apartado 1, letra a), en relación con la oferta directa a niños de servicios de la sociedad de la información, el tratamiento de los datos personales de un niño se considerará lícito cuando tenga como mínimo _____.",
+        "respuesta": "16 años",
+        "norma": "rgpd",
+        "nombre": "Reglamento (UE) 2016/679",
+        "articulo": "Artículo 8",
+        "examenes": 0
+      },
+      {
+        "frase": "Los Estados miembros podrán establecer por ley una edad inferior a tales fines, siempre que esta no sea inferior a _____.",
+        "respuesta": "13 años",
+        "norma": "rgpd",
+        "nombre": "Reglamento (UE) 2016/679",
+        "articulo": "Artículo 8",
+        "examenes": 0
+      },
+      {
+        "frase": "El responsable del tratamiento facilitará al interesado información relativa a sus actuaciones sobre la base de una solicitud con arreglo a los artículos 15 a 22, y, en cualquier caso, en el plazo de _____ a partir de la recepción de la solicitud.",
+        "respuesta": "un mes",
+        "norma": "rgpd",
+        "nombre": "Reglamento (UE) 2016/679",
+        "articulo": "Artículo 12",
+        "examenes": 0
+      },
+      {
+        "frase": "Dicho plazo podrá prorrogarse otros _____ en caso necesario, teniendo en cuenta la complejidad y el número de solicitudes.",
+        "respuesta": "dos meses",
+        "norma": "rgpd",
+        "nombre": "Reglamento (UE) 2016/679",
+        "articulo": "Artículo 12",
+        "examenes": 0
+      },
+      {
+        "frase": "a) dentro de un plazo razonable, una vez obtenidos los datos personales, y a más tardar dentro de _____, habida cuenta de las circunstancias específicas en las que se traten dichos datos;",
+        "respuesta": "un mes",
+        "norma": "rgpd",
+        "nombre": "Reglamento (UE) 2016/679",
+        "articulo": "Artículo 14",
+        "examenes": 0
+      }
+    ],
+    "mapa_estado": "propuesto"
+  },
+  "E14": {
+    "titulo": "Sistemas ofimáticos. Procesadores de Texto. Hojas de cálculo: principales funciones y utilidades. Libros, hojas y celdas. Otras aplicaciones ofimáticas. Redes de comunicaciones e internet. El correo electrónico: conceptos elementales y funcionamiento.",
+    "epigrafes": [
+      "Sistemas ofimáticos",
+      "Procesadores de Texto",
+      "Hojas de cálculo: principales funciones y utilidades",
+      "Libros, hojas y celdas",
+      "Otras aplicaciones ofimáticas",
+      "Redes de comunicaciones e internet",
+      "El correo electrónico: conceptos elementales y funcionamiento"
+    ],
+    "normas": [
+      {
+        "norma": "ofimatica-libreoffice-writer",
+        "nombre": "LibreOffice Writer",
+        "articulos": [],
+        "nota": "Procesador de textos (los exámenes de la Diputación preguntan LibreOffice)"
+      },
+      {
+        "norma": "ofimatica-libreoffice-calc",
+        "nombre": "LibreOffice Calc",
+        "articulos": [],
+        "nota": "Hoja de cálculo: libros, hojas, celdas, funciones"
+      },
+      {
+        "norma": "ofimatica-libreoffice-impress",
+        "nombre": "LibreOffice Impress",
+        "articulos": [],
+        "nota": "Otras aplicaciones ofimáticas (presentaciones)"
+      },
+      {
+        "norma": "ofimatica-correo-internet",
+        "nombre": "Correo electrónico",
+        "articulos": [],
+        "nota": "Redes, Internet y correo electrónico"
+      },
+      {
+        "norma": "informatica-basica",
+        "nombre": "Informática básica",
+        "articulos": [],
+        "nota": "Conceptos básicos de informática y redes"
+      },
+      {
+        "norma": "ofimatica-word",
+        "nombre": "Microsoft Word (Microsoft 365)",
+        "articulos": [],
+        "nota": "Microsoft Word: se mantiene, como en el C1, hasta saber qué paquete usa el tribunal (duda 9)"
+      },
+      {
+        "norma": "ofimatica-excel",
+        "nombre": "Microsoft Excel (Microsoft 365)",
+        "articulos": [],
+        "nota": "Microsoft Excel: ídem (duda 9)"
+      }
+    ],
+    "calientes": [],
+    "datos": [],
+    "mapa_estado": "propuesto"
+  }
+}

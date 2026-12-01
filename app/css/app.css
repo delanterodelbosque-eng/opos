@@ -292,3 +292,42 @@ table.registro tr.mejor td { font-weight: 600; }
 .casilla.despejado, .casilla-leyenda.despejado { background: #3f9d5a; color: #fff; }
 .leyenda { display: flex; flex-wrap: wrap; gap: .4rem; }
 .casilla-leyenda { padding: .1rem .5rem; border-radius: 99px; font-size: .75rem; }
+
+/* Scriptorium (prueba escrita): pergamino, runas y sellos */
+.scriptorium h3 { margin-top: 0; }
+.pergamino { width: 100%; box-sizing: border-box; font: inherit; line-height: 1.5; padding: .7rem; border-radius: 10px;
+  border: 1px solid #c9b48a; background: #fbf5e6; color: #2b2216; }
+.pergamino.plan { background: #f4efe2; }
+pre.pergamino-escrito { white-space: pre-wrap; font: inherit; background: #fbf5e6; color: #2b2216; padding: .6rem; border-radius: 8px; }
+.reloj-arena { font-variant-numeric: tabular-nums; font-weight: 600; }
+.reloj-arena.urgente { color: #c0392b; }
+.mapa-runas { display: grid; grid-template-columns: repeat(auto-fill, minmax(4.4rem, 1fr)); gap: .4rem; margin-top: .5rem; }
+.runa { position: relative; display: flex; flex-direction: column; align-items: center; padding: .5rem .2rem; border-radius: 12px;
+  border: 1px solid #6b5a3a; cursor: pointer; font: inherit; color: #f3e9d2; background: #3b3326; }
+.runa small { font-size: .72rem; }
+.runa .vence { position: absolute; top: 2px; right: 4px; }
+.runa.nueva { background: #2c2a27; color: #b9b1a1; border-style: dashed; }
+.runa.apagada { background: #4a4a4a; }
+.runa.tenue { background: #6b5a3a; }
+.runa.viva { background: #8a6d2f; }
+.runa.ardiente { background: #b3541e; }
+.runa.maestra { background: linear-gradient(135deg, #d4a017, #f7e08a); color: #2b2216; }
+.runa-grande { display: flex; flex-direction: column; align-items: center; gap: .1rem; padding: .8rem; border-radius: 16px;
+  margin: .5rem auto; max-width: 12rem; background: #3b3326; color: #f3e9d2; }
+.runa-grande span { font-size: 2.2rem; }
+.runa-grande strong { font-size: 1.6rem; }
+.runa-grande.maestra, .runa-grande.oro { background: linear-gradient(135deg, #d4a017, #f7e08a); color: #2b2216; }
+.runa-grande.ardiente { background: linear-gradient(135deg, #b3541e, #f0a45c); color: #2b1606; }
+.runa-grande.plata { background: linear-gradient(135deg, #8e9aa6, #dfe6ec); color: #1d232b; }
+.runa-grande.viva, .runa-grande.bronce { background: linear-gradient(135deg, #8a5a2b, #d9a066); color: #2b2216; }
+.marca { display: flex; flex-wrap: wrap; align-items: baseline; gap: .4rem; width: 100%; text-align: left; padding: .45rem .6rem;
+  margin: .25rem 0; border-radius: 8px; border: 1px solid #ccc; background: transparent; color: inherit; font: inherit; cursor: pointer; }
+.marca small { flex-basis: 100%; opacity: .75; font-size: .78rem; }
+.marca.encendida { border-color: #d4a017; background: rgba(212, 160, 23, .15); }
+.marca.apagada { opacity: .8; }
+.lista-encargos { display: flex; flex-direction: column; gap: .4rem; }
+.encargo { display: flex; align-items: center; gap: .6rem; text-align: left; padding: .6rem; border-radius: 10px;
+  border: 1px solid #c9b48a; background: transparent; color: inherit; font: inherit; cursor: pointer; }
+.encargo .sello { font-size: 1.6rem; }
+.encargo-texto { flex: 1; }
+fieldset.rubrica { border: 1px solid #c9b48a; border-radius: 8px; margin: .4rem 0; display: flex; flex-direction: column; gap: .3rem; }

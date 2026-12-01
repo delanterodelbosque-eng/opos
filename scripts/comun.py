@@ -91,7 +91,7 @@ def claves_normas() -> set[str]:
     return {l["clave"] for l in leyes_config()}
 
 
-def convocatorias() -> dict[str, dict]:
+def _convocatorias_crudas() -> dict[str, dict]:
     res = {}
     for ruta in sorted((CONFIG / "convocatorias").glob("*.yaml")):
         if ruta.name.startswith("_"):
@@ -101,9 +101,42 @@ def convocatorias() -> dict[str, dict]:
     return res
 
 
+def convocatorias() -> dict[str, dict]:
+    """Fichas de convocatoria. Una convocatoria «general» (sin bases propias) puede declarar
+    `hereda_de: <id>`: toma de ella el temario, los bloques, el mapa de artículos y la clasificación
+    de las preguntas, salvo lo que defina ella misma."""
+    res = _convocatorias_crudas()
+    for cid, c in res.items():
+        padre = res.get(c.get("hereda_de") or "")
+        if padre:
+            for clave in ("temas", "bloques"):
+                if clave not in c and clave in padre:
+                    c[clave] = padre[clave]
+    return res
+
+
+def herencias() -> dict[str, str]:
+    """{convocatoria hija: convocatoria de la que hereda la clasificación}."""
+    return {cid: c["hereda_de"] for cid, c in _convocatorias_crudas().items() if c.get("hereda_de")}
+
+
+def heredar_temas(item: dict, hijas: dict[str, str] | None = None) -> dict:
+    """Copia en las convocatorias hijas los temas que el ítem tiene en la madre (sin pisar los propios)."""
+    temas = item.get("temas")
+    if not temas:
+        return item
+    for hija, madre in (herencias() if hijas is None else hijas).items():
+        if madre in temas and hija not in temas:
+            temas[hija] = list(temas[madre])
+    return item
+
+
 def mapa_temario(conv_id: str) -> dict | None:
     ruta = CONFIG / "mapa_temario" / f"{conv_id}.yaml"
-    return cargar_yaml(ruta) if ruta.exists() else None
+    if ruta.exists():
+        return cargar_yaml(ruta)
+    madre = herencias().get(conv_id)
+    return mapa_temario(madre) if madre else None
 
 
 def codigos_tema(conv: dict) -> set[str] | None:

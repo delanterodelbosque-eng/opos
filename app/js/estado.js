@@ -13,6 +13,7 @@ export function estadoInicial() {
     },
     intentos: [], fsrs: {}, xp: { total: 0, historial: [] }, misiones: { reclamadas: {} }, logros: {},
     simulacros: [], sesiones: [], liga: { amigos: {}, retos: {} }, reportes: [], campana: null,
+    escritos: { runas: {}, encargos: {} },
   };
 }
 

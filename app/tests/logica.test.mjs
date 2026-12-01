@@ -18,6 +18,7 @@ import { estadoInicial, exportar, importar, cargar, guardar, validarPrivado, car
 import { DIA } from "../js/util.js";
 import * as O from "../js/oposicion.js";
 import * as Mz from "../js/mazmorra.js";
+import * as W from "../js/escritos.js";
 
 const aqui = dirname(fileURLToPath(import.meta.url));
 const leer = (f) => JSON.parse(readFileSync(join(aqui, "..", "datos-demo", f), "utf8"));
@@ -309,4 +310,59 @@ test("Errores seguros: fallos sin «Dudo» en la última respuesta; mapa con nie
   assert.equal(M.niebla(5, 10).clase, "bruma");
   assert.equal(M.niebla(9, 10).clase, "despejado");
   assert.equal(M.niebla(3, 0).clase, "inexplorado");
+});
+
+test("Scriptorium: artículos citados, runas del tema con repaso espaciado", () => {
+  assert.deepEqual([...W.articulosCitados("art. 21, 47 y 48 de la Ley")].sort(), ["21", "47", "48"]);
+  assert.deepEqual([...W.articulosCitados("arts. 106-111")].length, 6);
+  assert.deepEqual([...W.articulosCitados("el artículo 21.3 y el Art. 52 bis")].sort(), ["21", "52"]);
+  assert.equal(W.articulosCitados("sin citas, plazo de 10 días").size, 0);
+  const esq = { titulo: "El acto administrativo. Eficacia. Notificación.", epigrafes: ["El acto administrativo", "Eficacia", "Notificación"],
+    calientes: [{ norma: "ley39-2015", nombre: "Ley 39/2015", bloque: "a40", etiqueta: "art. 40", examenes: 3 },
+      { norma: "ley39-2015", nombre: "Ley 39/2015", bloque: "a47", etiqueta: "art. 47", examenes: 2 }],
+    datos: [{ frase: "en el plazo de _____ días", respuesta: "diez", nombre: "Ley 39/2015", articulo: "art. 40" }] };
+  const r = W.evaluarRunas("Acto administrativo y su eficacia.\nNotificaciones (art. 40): plazo de 10 días.", esq);
+  assert.deepEqual(r.epigrafes.map((e) => e.ok), [true, true, true]);
+  assert.deepEqual(r.calientes.map((c) => c.ok), [true, false]);
+  assert.equal(r.datos[0].ok, true);                      // «diez» y «10» cuentan igual
+  assert.ok(Math.abs(r.cobertura - (0.5 + 0.3 * 0.5 + 0.2)) < 1e-9);
+  assert.equal(W.coberturaDe({ epigrafes: [{ ok: true }, { ok: false }] }), 0.5);   // sin otros grupos se renormaliza
+  const e = estadoInicial();
+  const t0 = Date.UTC(2026, 11, 1);
+  const g = W.registrarRunas(e, "cv", "E05", r, t0, 1000);
+  assert.equal(g.nivel.clase, "ardiente");
+  assert.equal(g.record, false);                          // la primera invocación no es récord
+  assert.ok(g.xp > 20 && e.escritos.runas.cv.E05.fsrs);
+  assert.deepEqual(g.agujeros, ["Ley 39/2015 art. 47"]);
+  const lista = W.temasRunas(e, "cv", { E05: esq, E06: esq }, t0 + 1000);
+  assert.equal(W.runaSugerida(lista).tema, "E06");       // la nunca escrita antes que la recién hecha
+  const luego = W.temasRunas(e, "cv", { E05: esq }, t0 + 400 * DIA);
+  assert.equal(luego[0].vencida, true);
+  assert.equal(W.nivelRuna(0.1).clase, "apagada");
+});
+
+test("Scriptorium: encargos escritos, rúbrica y calibración «Ojo de halcón»", () => {
+  const caso = { id: "C1", texto: "El ayuntamiento…" };
+  const q = (id, correcta, art) => ({ id, caso, enunciado: `¿${id}?`, correcta: "a", tipo: "pregunta", temas: { cv: ["E05"] },
+    opciones: { a: correcta, b: "otra", c: "otra", d: "otra" }, referencias: [{ norma: "ley39-2015", articulo: art }] });
+  const preguntas = [q("q1", "Recurso de reposición en un mes", "124"), q("q2", "Silencio administrativo estimatorio", "24"),
+    q("q3", "Notificación electrónica obligatoria", "41"), { id: "suelta", temas: { cv: ["E05"] } },
+    { ...q("x1", "a", "1"), caso: { id: "C2", texto: "corto" } }];
+  const casos = W.casosEscritos(preguntas, "cv");
+  assert.deepEqual(casos.map((c) => c.id), ["C1"]);          // C2 solo tiene una cuestión
+  const ev = W.evaluarEncargo(["Cabe recurso de reposición en el plazo de un mes (art. 124 Ley 39/2015).",
+    "Estimatorio por silencio administrativo.", ""], casos[0]);
+  assert.deepEqual(ev.cuestiones.map((c) => c.ok), [true, true, false]);
+  assert.deepEqual(ev.cuestiones.map((c) => c.articulos[0].ok), [true, false, false]);
+  assert.ok(Math.abs(ev.auto - (1 + 0.8 + 0) / 3) < 1e-9);
+  assert.equal(W.notaRubrica({ cuestiones: 2, norma: 1, conclusion: 1 }), 4 / 6);
+  const e = estadoInicial();
+  const r = W.registrarEncargo(e, "cv", "C1", { auto: ev.auto, propia: 4 / 6 }, 1);
+  assert.equal(r.ojoDeHalcon, true);
+  assert.equal(r.sello.clase, "plata");
+  W.registrarEncargo(e, "cv", "C1", { auto: 0.2, propia: 0.8 }, 2);
+  const cal = W.calibracion(e, "cv");
+  assert.equal(cal.n, 2);
+  assert.ok(cal.sesgo > 0.2);
+  assert.equal(W.mejorSello(e, "cv", "C1").clase, "plata");
 });

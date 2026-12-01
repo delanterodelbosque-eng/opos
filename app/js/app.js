@@ -56,7 +56,9 @@ async function cargarDatos() {
       if (!banco.preguntas?.length && carpeta === "datos") continue; // banco vacío: mejor la demo
       // privado.json solo existe en tu ordenador (lo genera /construir-banco con las importadas): nunca se publica
       const privado = carpeta === "datos" ? await cargarJSON(carpeta, "privado.json").catch(() => null) : null;
-      return { banco, tarjetas, convs, articulos, privado, carpeta, demo: carpeta === "datos-demo" };
+      // Esqueletos de tema para la prueba escrita (Scriptorium): opcionales
+      const esqueletos = await cargarJSON(carpeta, "esqueletos.json").catch(() => null);
+      return { banco, tarjetas, convs, articulos, privado, esqueletos, carpeta, demo: carpeta === "datos-demo" };
     } catch { /* probar la siguiente carpeta */ }
   }
   throw new Error("No hay datos. Ejecuta /construir-banco o python3 scripts/crear_demo.py");
@@ -65,7 +67,7 @@ async function cargarDatos() {
 const RUTAS = {
   inicio: V.inicio, estudiar: V.estudiar, ramas: V.ramasVista, misiones: V.misionesVista, liga: V.ligaVista,
   stats: V.statsVista, ajustes: V.ajustesVista, sesion: J.sesionVista, resultado: J.resultadoVista,
-  audio: audioVista, papel: papelVista, elegir: V.elegirVista, mazmorra: V.mazmorraVista, mapa: V.mapaVista,
+  audio: audioVista, papel: papelVista, elegir: V.elegirVista, mazmorra: V.mazmorraVista, mapa: V.mapaVista, scriptorium: V.scriptoriumVista, runas: V.runasVista, encargo: V.encargoVista,
 };
 
 function render() {
@@ -122,6 +124,7 @@ async function iniciar() {
     }
     ctx.novedades = d.convs.novedades || [];
     ctx.tarjetas = d.tarjetas.tarjetas;
+    ctx.esqueletos = d.esqueletos?.convocatorias || {};
     ctx.demo = d.demo;
     let privadas = cargarPrivado();
     if (d.privado) { try { privadas = validarPrivado(d.privado); } catch { /* privado.json vacío o dañado */ } }

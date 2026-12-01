@@ -153,3 +153,18 @@ def test_fuente_local_art_sin_espacio(proy):
     texto = "Art. 1. Objeto del reglamento.\nTexto uno.\nArt.120.\n1. El Pleno debatirá la moción.\nArt.121.\n1. El Presidente podrá plantear la cuestión.\n"
     ids = [b["id"] for b in fl.trocear(texto)]
     assert "a120" in ids and "a121" in ids
+
+
+def test_esqueletos_epigrafes_y_herencia(proy):
+    ge = proy.mod("generar_esqueletos")
+    assert ge.epigrafes("El acto administrativo: concepto. Clases. Elementos. La Ley 39/2015, de 1 de octubre.") == [
+        "El acto administrativo: concepto", "Clases", "Elementos", "La Ley 39/2015, de 1 de octubre"]
+    assert ge.etiqueta_articulo("Artículo 21. Obligación de resolver.") == "art. 21"
+    assert ge.etiqueta_articulo("Art 52") == "art. 52"
+    comun = proy.mod("comun")
+    item = {"temas": {"madre": ["E04"]}}
+    comun.heredar_temas(item, {"hija": "madre"})
+    assert item["temas"]["hija"] == ["E04"]
+    item = {"temas": {"madre": ["E04"], "hija": ["E05"]}}
+    comun.heredar_temas(item, {"hija": "madre"})
+    assert item["temas"]["hija"] == ["E05"]       # no pisa lo propio

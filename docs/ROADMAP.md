@@ -110,6 +110,9 @@ Orden: el que diga `/calidad` (los específicos valen doble en la Diputación). 
 - [ ] F9.3 🤖 Si hay **ofimática práctica**: banco de ejercicios con archivos de Word/Excel de partida, enunciado y solución comprobable (script que corrige el archivo)
 - [ ] F9.4 🤖 Si hay **ortografía**: modo de la app con palabras y reglas de la RAE (fuente local) y dictado por audio
 - [ ] F9.5 🤖 Si hay **psicotécnicos**: generador determinista (series, analogías, cálculo) en la app, sin modelos
+- [x] F9.6 🤖 **Scriptorium** (prueba escrita, MVP): «Runas del tema» (esqueleto de memoria contra Anexo I + artículos que más caen + datos del BOE, con FSRS) y «Encargos del Gremio» (supuesto por escrito, rúbrica antes del veredicto, calibración «Ojo de halcón»). Datos: `scripts/generar_esqueletos.py` → `/construir-banco`. Ideas: `informes/ideas_prueba_escrita.md`
+- [ ] F9.7 🤖 Scriptorium, siguiente paso: encargos de 3-6 cuestiones redactados para escribir (los supuestos oficiales tipo test traen 20+), y desarrollo de tema completo con lectura en voz alta cronometrada (Jerez lee en público)
+- [ ] F9.8 👤 Cuando salga una convocatoria C1 (prioridad Chiclana): darla de alta con `/nueva-convocatoria` en lugar de `c1_general_cadiz` (modelo de estudio que hereda de la Diputación)
 
 ## Fase 10 · Más convocatorias 🤖
 - [ ] F10.1 🤖 `/nueva-convocatoria chiclana_aux_<año>` en cuanto se publiquen las bases (aviso de la vigilancia)

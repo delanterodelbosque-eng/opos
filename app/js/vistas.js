@@ -12,6 +12,7 @@ import { DIA, inicioDia, hoyClave } from "./util.js";
 import { MODOS, TODAS, erroresSeguros } from "./sesion.js";
 import { GRUPOS, resumenGrupos, convocatoriasDeGrupo } from "./oposicion.js";
 import { progresoMazmorra, estadoJefe, registroMazmorras, PREGUNTAS_JEFE } from "./mazmorra.js";
+import * as W from "./escritos.js";
 
 // ---------- comunes
 export function cabecera(ctx) {
@@ -157,6 +158,7 @@ export function estudiar(ctx) {
         modo("🔁", "Repaso de falladas", "Lo último que fallaste", () => iniciarSesion(ctx, "falladas")),
         modo("🎯", "Errores seguros", `${erroresSeguros(ctx.estado).size} fallos que diste por buenos (sin marcar «Dudo»): los que más restan`, () => iniciarSesion(ctx, "seguros")),
         modo("🌫️", "Mapa con niebla", "Qué temas aún no has pisado", () => ctx.ir("#mapa")),
+        modo("📜", "Scriptorium", "Prueba escrita: runas del tema y encargos por escrito", () => ctx.ir("#scriptorium")),
         modo("🧩", "Tarjetas de huecos", "Plazos, órganos y mayorías del texto literal", () => iniciarSesion(ctx, "tarjetas")),
         modo("⚡", "Relámpago", "60 segundos, todo vale", () => iniciarSesion(ctx, "relampago")),
         ...ejercicios.map((e) => modo("📝", `Simulacro · ejercicio ${e.id}`, `${e.preguntas} preguntas · ${e.minutos} min · +${e.puntuacion?.acierto ?? "?"}/${e.puntuacion?.error ?? "?"}`,
@@ -574,3 +576,224 @@ function bancoPrivado(ctx) {
 }
 
 export { MODOS, temasDeConvocatoria, prioridades };
+
+// ---------- Scriptorium: la sala del escriba (prueba escrita)
+// Runas del tema = esqueleto de memoria · Encargos del Gremio = supuesto práctico por escrito
+function relojDeArena(minutos, alAcabar) {
+  const fin = Date.now() + minutos * 60000;
+  const el = h("span.reloj-arena", { role: "timer", "aria-label": "Tiempo restante" }, `⏳ ${minutos}:00`);
+  const id = setInterval(() => {
+    if (!el.isConnected && Date.now() - fin + minutos * 60000 > 2000) return clearInterval(id);
+    const resta = Math.max(0, fin - Date.now());
+    el.textContent = `⏳ ${Math.floor(resta / 60000)}:${String(Math.floor((resta % 60000) / 1000)).padStart(2, "0")}`;
+    el.classList.toggle("urgente", resta < 30000);
+    if (!resta) { clearInterval(id); if (el.isConnected) alAcabar?.(); }
+  }, 500);
+  return el;
+}
+
+const recortar = (t, n) => (t.length > n ? `${t.slice(0, n)}…` : t);
+
+export function scriptoriumVista(ctx) {
+  const esq = ctx.esqueletos?.[ctx.convId] || {};
+  const lista = W.temasRunas(ctx.estado, ctx.convId, esq);
+  const sugerida = W.runaSugerida(lista);
+  const casos = W.casosEscritos(ctx.datos.preguntas, ctx.convId);
+  const cal = W.calibracion(ctx.estado, ctx.convId);
+  const escritas = lista.filter((x) => !x.nunca).length;
+  return h("div.scriptorium",
+    h("h2", "📜 Scriptorium"),
+    h("p.nota", "La sala del escriba: aquí se entrena la prueba escrita. Nada de releer: escribes de memoria y después lo comparas con el texto oficial."),
+    h("div.tarjeta",
+      h("h3", "🔮 Runas del tema"),
+      h("p", "Escribe de memoria el esqueleto de un tema: sus apartados, los artículos que citarías y los datos clave (plazos, mayorías). Al sellarlo, cada runa que recordaste se enciende."),
+      lista.length === 0
+        ? h("p.aviso", "Aún no hay esqueletos para esta convocatoria (python3 scripts/generar_esqueletos.py y /construir-banco).")
+        : [
+          sugerida && h("button.boton.ancho", { onclick: () => ctx.ir(`#runas/${sugerida.tema}`) },
+            `${sugerida.vencida ? "⏰ Toca repasar" : sugerida.nunca ? "✨ Runa nueva" : "🕯️ La más débil"}: ${sugerida.tema} · ${recortar(sugerida.titulo, 60)}`),
+          h("p.nota", `${escritas} de ${lista.length} temas invocados alguna vez. Cada runa vuelve cuando empiezas a olvidarla (repaso espaciado).`),
+          h("div.mapa-runas", lista.map((x) => h("button.runa", {
+            class: x.nivel ? x.nivel.clase : "nueva", title: `${x.tema} · ${x.titulo}`,
+            "aria-label": `${x.tema}: ${x.nivel ? `${x.nivel.nombre}, ${pct(x.ultima)}` : "sin invocar"}${x.vencida ? ", toca repasar" : ""}`,
+            onclick: () => ctx.ir(`#runas/${x.tema}`),
+          }, h("strong", x.tema), h("small", x.nivel ? `${x.nivel.icono} ${pct(x.ultima)}` : "·"), x.vencida && h("small.vence", "⏰")))),
+        ]),
+    h("div.tarjeta",
+      h("h3", "🛡️ Encargos del Gremio"),
+      h("p", "Supuestos prácticos que resuelves por escrito, como en el examen: razona cada cuestión con su norma y artículo. Antes de ver la solución te puntúas tú; luego el Tribunal compara."),
+      cal.n > 0 && h("p.nota", `🦅 Ojo de halcón: ${cal.sesgo > 0.05 ? `te sobrevaloras ${pct(cal.sesgo)} de media` : cal.sesgo < -0.05 ? `te infravaloras ${pct(-cal.sesgo)} de media` : "te puntúas con precisión"} (${cal.n} encargo${cal.n === 1 ? "" : "s"}).`),
+      casos.length === 0 ? h("p.nota", "Todavía no hay supuestos prácticos verificados para esta convocatoria.")
+        : h("div.lista-encargos", casos.map((c) => {
+          const s = W.mejorSello(ctx.estado, ctx.convId, c.id);
+          return h("button.encargo", { onclick: () => ctx.ir(`#encargo/${encodeURIComponent(c.id)}`) },
+            h("span.sello", s ? s.icono : "📄"),
+            h("span.encargo-texto", h("strong", `Encargo · ${c.temas.join(", ")}`), h("br"), h("small", recortar(c.texto, 110))),
+            h("small.nota", `${c.cuestiones.length} cuestiones`));
+        }))));
+}
+
+export function runasVista(ctx, [tema] = []) {
+  const esq = ctx.esqueletos?.[ctx.convId]?.[tema];
+  if (!esq) return h("div.tarjeta", h("p", "Ese tema no tiene esqueleto."), h("button.boton", { onclick: () => ctx.ir("#scriptorium") }, "Volver al Scriptorium"));
+  const cont = h("div.scriptorium");
+  const inicio = Date.now();
+  let sellado = false;
+  const caja = h("textarea.pergamino", { rows: 12, "aria-label": "Tu esqueleto del tema",
+    placeholder: "Apartados del tema, una idea por línea…\nNormas y artículos que citarías (p. ej. «art. 21 Ley 39/2015»)…\nPlazos, órganos, mayorías…" });
+  const sellar = () => { if (!sellado) { sellado = true; revelar(W.evaluarRunas(caja.value, esq)); } };
+  const anteriores = ctx.estado.escritos?.runas?.[ctx.convId]?.[tema];
+  montar(cont,
+    h("div.fila-entre", h("h2", `🔮 Runa ${tema}`), relojDeArena(W.MINUTOS_RUNA, () => { if (!sellado) { toast("⏳ Se acabó la arena: se sella el pergamino"); sellar(); } })),
+    h("div.tarjeta", h("p.enunciado", esq.titulo),
+      h("p.nota", `Escribe de memoria, sin mirar nada. Te esperan ${esq.epigrafes.length} apartados, ${esq.calientes.length} artículos clave y ${esq.datos.length} datos duros.`),
+      anteriores && h("p.nota", `Tu mejor invocación: ${pct(anteriores.mejor)}.`),
+      caja,
+      h("div.acciones", h("button.boton", { onclick: sellar }, "🔏 Sellar el pergamino"),
+        h("button.boton.secundario", { onclick: () => ctx.ir("#scriptorium") }, "Salir"))));
+  setTimeout(() => caja.focus(), 50);
+
+  function marcaConmutable(item, icono, partes) {
+    const b = h("button.marca", { class: item.ok ? "encendida" : "apagada", "aria-pressed": String(item.ok) },
+      h("span.icono-marca", item.ok ? icono : "○"), ...partes);
+    return b;
+  }
+
+  function revelar(res) {
+    const marcador = h("div");
+    const pintarMarcador = () => {
+      const c = W.coberturaDe(res);
+      const n = W.nivelRuna(c);
+      montar(marcador, h("div.runa-grande", { class: n.clase }, h("span", n.icono), h("strong", pct(c)), h("small", n.nombre)), barra(c));
+    };
+    const fila = (item, etiqueta, detalle) => {
+      const b = marcaConmutable(item, "✨", [h("span", etiqueta), detalle && h("small", detalle)]);
+      b.addEventListener("click", () => {
+        item.ok = !item.ok;
+        b.className = `marca ${item.ok ? "encendida" : "apagada"}`;
+        b.setAttribute("aria-pressed", String(item.ok));
+        b.querySelector(".icono-marca").textContent = item.ok ? "✨" : "○";
+        pintarMarcador();
+      });
+      return b;
+    };
+    pintarMarcador();
+    montar(cont,
+      h("h2", `🔮 Runa ${tema} · sellada`),
+      marcador,
+      h("p.nota", "Las marcas las pone el corrector comparando palabras. Si lo pusiste con otras palabras, tócalo para encenderlo (y al revés). Sé honesto: la runa es para ti."),
+      h("div.tarjeta", h("h3", "📑 Apartados del tema (Anexo I)"), res.epigrafes.map((e) => fila(e, e.texto))),
+      res.calientes.length > 0 && h("div.tarjeta", h("h3", "🔥 Artículos que más caen"),
+        res.calientes.map((c) => fila(c, `${c.nombre}, ${c.etiqueta}`, `${c.examenes} examen${c.examenes === 1 ? "" : "es"} oficial${c.examenes === 1 ? "" : "es"}`))),
+      res.datos.length > 0 && h("div.tarjeta", h("h3", "🎯 Datos duros"),
+        res.datos.map((d) => fila(d, d.respuesta, `${recortar(d.frase.replace("_____", `[${d.respuesta}]`), 180)} · ${d.nombre}${d.articulo ? `, ${d.articulo}` : ""}`))),
+      esq.normas.length > 0 && h("details.tarjeta", h("summary", "📚 Normas y artículos del tema"),
+        esq.normas.map((n) => h("p", h("strong", n.nombre), ` · arts. ${n.articulos.join(", ") || "—"}`, n.nota && h("small", ` · ${n.nota}`)))),
+      h("div.tarjeta", h("h3", "Lo que escribiste"), h("pre.pergamino-escrito", caja.value.trim() || "(en blanco)")),
+      h("div.acciones", h("button.boton", { onclick: () => grabar(res) }, "📜 Grabar las runas")));
+  }
+
+  function grabar(res) {
+    const r = W.registrarRunas(ctx.estado, ctx.convId, tema, res, Date.now(), Date.now() - inicio);
+    ctx.guardar();
+    montar(cont,
+      h("div.tarjeta.centro",
+        h("div.runa-grande", { class: r.nivel.clase }, h("span", r.nivel.icono), h("strong", pct(r.cobertura)), h("small", r.nivel.nombre)),
+        h("p", `⭐ +${r.xp} XP`, r.record ? " · 🥇 ¡Tu mejor invocación de este tema!" : ""),
+        h("p.nota", "Esta runa volverá cuando empieces a olvidarla.")),
+      r.agujeros.length > 0 && h("div.tarjeta", h("h3", `🕳️ Agujeros (${r.agujeros.length})`),
+        h("p.nota", "Repásalos en el artículo, no en apuntes: es lo que hoy no salió."),
+        h("ul", r.agujeros.slice(0, 15).map((a) => h("li", a)))),
+      h("div.acciones",
+        h("button.boton", { onclick: () => iniciarSesion(ctx, "tema", { temas: [tema], titulo: `Tema ${tema} · test tras la runa` }) }, "Test de este tema"),
+        h("button.boton.secundario", { onclick: () => ctx.ir("#scriptorium") }, "Volver al Scriptorium")));
+    ctx.comprobarLogros?.();
+    cabecera(ctx);
+  }
+  return cont;
+}
+
+export function encargoVista(ctx, [idCodificado] = []) {
+  const id = decodeURIComponent(idCodificado || "");
+  const caso = W.casosEscritos(ctx.datos.preguntas, ctx.convId).find((c) => c.id === id);
+  if (!caso) return h("div.tarjeta", h("p", "No encuentro ese encargo."), h("button.boton", { onclick: () => ctx.ir("#scriptorium") }, "Volver al Scriptorium"));
+  const cont = h("div.scriptorium");
+  const inicio = Date.now();
+  const cajas = caso.cuestiones.map((q, i) => h("textarea.pergamino", { rows: 4, "aria-label": `Respuesta a la cuestión ${i + 1}`,
+    placeholder: "Cuestión → norma y artículo → aplicación al caso → conclusión (plazo, órgano, decisión)" }));
+  const plan = h("textarea.pergamino.plan", { rows: 3, "aria-label": "Plan de batalla",
+    placeholder: "Un minuto: ¿qué cuestiones jurídicas ves en el caso? (opcional, pero ayuda)" });
+  montar(cont,
+    h("div.fila-entre", h("h2", "🛡️ Encargo del Gremio"), relojDeArena(W.MINUTOS_ENCARGO, () => toast("⏳ Se acabó el tiempo: termina la frase y entrega"))),
+    h("div.tarjeta", h("h3", "📂 El caso"), h("p", caso.texto)),
+    h("div.tarjeta", h("h3", "🗺️ Plan de batalla"), plan),
+    caso.cuestiones.map((q, i) => h("div.tarjeta", h("p.enunciado", `${i + 1}. ${q.enunciado}`), cajas[i])),
+    h("div.acciones", h("button.boton", { onclick: juramento }, "📨 Entregar al Tribunal"),
+      h("button.boton.secundario", { onclick: () => ctx.ir("#scriptorium") }, "Salir")));
+
+  function juramento() {
+    const valores = {};
+    montar(cont,
+      h("h2", "⚖️ Juramento del escriba"),
+      h("p.nota", "Antes de ver la solución, puntúate con honestidad. Si tu nota se parece a la del Tribunal ganas el bonus «Ojo de halcón»."),
+      h("div.tarjeta", W.RUBRICA.map((c) => h("fieldset.rubrica", h("legend", c.nombre),
+        c.niveles.map((txt, n) => h("label", h("input", { type: "radio", name: c.id, value: String(n), onchange: () => { valores[c.id] = n; } }), ` ${n} · ${txt}`))))),
+      h("div.acciones", h("button.boton", { onclick: () => {
+        if (W.RUBRICA.some((c) => valores[c.id] == null)) return toast("Puntúa los tres criterios antes del veredicto", "aviso");
+        veredicto(W.notaRubrica(valores));
+      } }, "⚖️ Ver el veredicto")));
+    window.scrollTo(0, 0);
+  }
+
+  function veredicto(propia) {
+    const ev = W.evaluarEncargo(cajas.map((c) => c.value), caso);
+    const marcador = h("div");
+    const pintar = () => {
+      ev.auto = W.autoEncargo(ev.cuestiones);
+      const s = W.sello(ev.auto);
+      montar(marcador, h("div.runa-grande", { class: s.clase }, h("span", s.icono), h("strong", pct(ev.auto)), h("small", s.nombre)),
+        h("p.centro.nota", `Tu nota: ${pct(propia)} · Tribunal: ${pct(ev.auto)}`));
+    };
+    pintar();
+    montar(cont,
+      h("h2", "📜 Veredicto del Tribunal"),
+      marcador,
+      h("p.nota", "El Tribunal compara tu texto con la solución verificada. Si resolviste bien una cuestión con otras palabras, márcala tú."),
+      ev.cuestiones.map((c, i) => {
+        const b = h("button.marca", { class: c.ok ? "encendida" : "apagada", "aria-pressed": String(c.ok) },
+          h("span.icono-marca", c.ok ? "✅" : "○"), h("span.texto-marca", c.ok ? "Resuelta" : "No resuelta"));
+        b.addEventListener("click", () => {
+          c.ok = !c.ok;
+          b.className = `marca ${c.ok ? "encendida" : "apagada"}`;
+          b.setAttribute("aria-pressed", String(c.ok));
+          b.querySelector(".icono-marca").textContent = c.ok ? "✅" : "○";
+          b.querySelector(".texto-marca").textContent = c.ok ? "Resuelta" : "No resuelta";
+          pintar();
+        });
+        return h("div.tarjeta",
+          h("p.enunciado", `${i + 1}. ${c.enunciado}`),
+          h("p", h("strong", "Tu respuesta: "), cajas[i].value.trim() || "(en blanco)"),
+          h("p", h("strong", "Solución: "), c.correcta),
+          c.explicacion && h("p.nota", `✅ ${c.explicacion}`),
+          c.articulos.length > 0 && h("p.nota", "Artículos: ", c.articulos.map((a) => `${a.ok ? "✔️" : "✖️"} ${a.norma} art. ${a.articulo}`).join(" · ")),
+          b);
+      }),
+      h("div.acciones", h("button.boton", { onclick: () => {
+        const r = W.registrarEncargo(ctx.estado, ctx.convId, caso.id, { auto: ev.auto, propia }, Date.now(), Date.now() - inicio);
+        ctx.guardar();
+        montar(cont,
+          h("div.tarjeta.centro",
+            h("div.runa-grande", { class: r.sello.clase }, h("span", r.sello.icono), h("strong", pct(ev.auto)), h("small", r.sello.nombre)),
+            h("p", `⭐ +${r.xp} XP`),
+            h("p", r.ojoDeHalcon ? "🦅 ¡Ojo de halcón! Te puntuaste casi igual que el Tribunal."
+              : r.sesgo > 0 ? `Te diste ${pct(r.sesgo)} más de lo que sacaste: en el examen, desconfía de esa sensación.`
+                : `Te diste ${pct(-r.sesgo)} menos de lo que sacaste: sabes más de lo que crees.`)),
+          h("div.acciones", h("button.boton", { onclick: () => ctx.ir("#scriptorium") }, "Volver al Scriptorium")));
+        ctx.comprobarLogros?.();
+        cabecera(ctx);
+        window.scrollTo(0, 0);
+      } }, "📜 Grabar el encargo")));
+    window.scrollTo(0, 0);
+  }
+  return cont;
+}

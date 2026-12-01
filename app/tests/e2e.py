@@ -163,6 +163,23 @@ async def recorrido(t: Prueba):
     await t.ir("estudiar")
     t.comprobar("Errores seguros" in await t.texto(), "estudiar ofrece el modo de errores seguros")
 
+    # Scriptorium (prueba escrita): runa de un tema escrita de memoria y corregida contra su esqueleto
+    await t.ir("scriptorium")
+    t.comprobar("Runas del tema" in await t.texto(), "el Scriptorium abre")
+    runa = await t.pg.query_selector("button.runa")
+    if runa:   # la demo no trae esqueletos: solo se prueba con el banco real
+        await runa.click()
+        await t.pg.wait_for_timeout(300)
+        await t.pg.fill("textarea.pergamino", "Procedimiento administrativo: iniciación, ordenación e instrucción.\nart. 21 plazo de tres meses")
+        await t.pg.click("button.boton:has-text('Sellar el pergamino')")
+        await t.pg.wait_for_timeout(200)
+        t.comprobar("sellada" in await t.texto(), "al sellar se revelan las runas")
+        await t.foto("05d_runa_sellada")
+        await t.pg.click("button.boton:has-text('Grabar las runas')")
+        await t.pg.wait_for_timeout(200)
+        t.comprobar(await t.pg.evaluate("Object.keys(__ctx.estado.escritos?.runas?.[__ctx.convId] || {}).length") == 1,
+                    "la runa queda grabada con su repaso espaciado")
+
     await t.ir("inicio")
     simu = await t.pg.query_selector("button.accion:has-text('Simulacro')")
     t.comprobar(simu is not None, "inicio ofrece simulacro")
