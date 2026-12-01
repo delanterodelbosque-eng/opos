@@ -1,0 +1,23 @@
+# Publica app/ en GitHub Pages. Manual (Actions → deploy-app → Run workflow).
+# Requisitos: Settings → Pages → Source: GitHub Actions.
+# OJO: con repo privado en plan gratuito Pages no está disponible; y la URL de Pages es pública.
+# Nunca publica privado.json (tests de terceros): se borra antes de subir.
+name: deploy-app
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: "${{ steps.pages.outputs.page_url }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - run: rm -f app/datos/privado.json && rm -rf app/tests app/node_modules
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: app }
+      - id: pages
+        uses: actions/deploy-pages@v4

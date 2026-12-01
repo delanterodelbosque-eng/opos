@@ -1,0 +1,302 @@
+# Normas del temario. scripts/boe_leyes.py descarga las que tienen boe_id.
+# titulo_contiene: el script comprueba que el título oficial del BOE contiene este texto
+#   (protege contra un identificador equivocado). id_comprobado: true = identificador confirmado
+#   a mano; si es false, el script lo comprueba en la primera descarga y avisa si no coincide.
+
+leyes:
+  - clave: ce
+    nombre: Constitución Española de 1978
+    boe_id: BOE-A-1978-31229
+    titulo_contiene: "Constitución Española"
+    id_comprobado: false
+
+  - clave: eaa
+    nombre: Estatuto de Autonomía para Andalucía (LO 2/2007)
+    boe_id: BOE-A-2007-5825
+    titulo_contiene: "Estatuto de Autonomía para Andalucía"
+    id_comprobado: false
+
+  - clave: ley39-2015
+    nombre: Ley 39/2015, del Procedimiento Administrativo Común de las Administraciones Públicas
+    boe_id: BOE-A-2015-10565
+    titulo_contiene: "Procedimiento Administrativo Común"
+    id_comprobado: false
+
+  - clave: ley40-2015
+    nombre: Ley 40/2015, de Régimen Jurídico del Sector Público
+    boe_id: BOE-A-2015-10566
+    titulo_contiene: "Régimen Jurídico del Sector Público"
+    id_comprobado: false
+
+  - clave: ley50-1997
+    nombre: Ley 50/1997, del Gobierno
+    boe_id: BOE-A-1997-25336
+    titulo_contiene: "del Gobierno"
+    id_comprobado: false
+
+  - clave: lbrl
+    nombre: Ley 7/1985, Reguladora de las Bases del Régimen Local
+    boe_id: BOE-A-1985-5392
+    titulo_contiene: "Bases del Régimen Local"
+    id_comprobado: false
+
+  - clave: trrl
+    nombre: RDLeg 781/1986, texto refundido de disposiciones legales vigentes en materia de Régimen Local
+    boe_id: BOE-A-1986-9865
+    titulo_contiene: "Régimen Local"
+    id_comprobado: true
+
+  - clave: laula
+    nombre: Ley 5/2010, de Autonomía Local de Andalucía
+    boe_id: BOE-A-2010-11491
+    titulo_contiene: "autonomía local de Andalucía"
+    id_comprobado: true
+
+  - clave: loreg
+    nombre: LO 5/1985, del Régimen Electoral General
+    boe_id: BOE-A-1985-11672
+    titulo_contiene: "Régimen Electoral General"
+    id_comprobado: false
+
+  - clave: rof
+    nombre: RD 2568/1986, Reglamento de Organización, Funcionamiento y Régimen Jurídico de las Entidades Locales
+    boe_id: BOE-A-1986-33252
+    titulo_contiene: "Reglamento de Organización, Funcionamiento y Régimen Jurídico"
+    id_comprobado: false
+
+  - clave: trebep
+    nombre: RDLeg 5/2015, texto refundido del Estatuto Básico del Empleado Público
+    boe_id: BOE-A-2015-11719
+    titulo_contiene: "Estatuto Básico del Empleado Público"
+    id_comprobado: false
+
+  - clave: lcsp
+    nombre: Ley 9/2017, de Contratos del Sector Público
+    boe_id: BOE-A-2017-12902
+    titulo_contiene: "Contratos del Sector Público"
+    id_comprobado: false
+
+  - clave: trlrhl
+    nombre: RDLeg 2/2004, texto refundido de la Ley Reguladora de las Haciendas Locales
+    boe_id: BOE-A-2004-4214
+    titulo_contiene: "Haciendas Locales"
+    id_comprobado: false
+
+  - clave: rbel
+    nombre: RD 1372/1986, Reglamento de Bienes de las Entidades Locales
+    boe_id: BOE-A-1986-17958
+    titulo_contiene: "Reglamento de Bienes de las Entidades Locales"
+    id_comprobado: true
+
+  - clave: ley7-1999-and
+    nombre: Ley 7/1999, de Bienes de las Entidades Locales de Andalucía
+    boe_id: BOE-A-1999-21488
+    titulo_contiene: "Bienes de las Entidades Locales de Andalucía"
+    id_comprobado: true
+
+  - clave: ljca
+    nombre: Ley 29/1998, reguladora de la Jurisdicción Contencioso-administrativa
+    boe_id: BOE-A-1998-16718
+    titulo_contiene: "Jurisdicción Contencioso-administrativa"
+    id_comprobado: false
+
+  - clave: lprl
+    nombre: Ley 31/1995, de Prevención de Riesgos Laborales
+    boe_id: BOE-A-1995-24292
+    titulo_contiene: "Prevención de Riesgos Laborales"
+    id_comprobado: false
+
+  - clave: lo3-2007
+    nombre: LO 3/2007, para la igualdad efectiva de mujeres y hombres
+    boe_id: BOE-A-2007-6115
+    titulo_contiene: "igualdad efectiva de mujeres y hombres"
+    id_comprobado: false
+
+  - clave: ley12-2007-and
+    nombre: Ley 12/2007, para la promoción de la igualdad de género en Andalucía
+    boe_id: BOE-A-2008-2492
+    titulo_contiene: "igualdad de género en Andalucía"
+    id_comprobado: true
+
+  - clave: lopdgdd
+    nombre: LO 3/2018, de Protección de Datos Personales y garantía de los derechos digitales
+    boe_id: BOE-A-2018-16673
+    titulo_contiene: "Protección de Datos Personales"
+    id_comprobado: false
+
+  - clave: ley7-2011-and
+    nombre: Ley 7/2011, de Documentos, Archivos y Patrimonio Documental de Andalucía
+    boe_id: BOE-A-2011-18654
+    titulo_contiene: "Documentos, Archivos y Patrimonio Documental de Andalucía"
+    id_comprobado: true
+
+  # Normas que añade el temario de Administrativo C1 (dipucadiz_admin)
+  - clave: ley19-2013
+    nombre: Ley 19/2013, de transparencia, acceso a la información pública y buen gobierno
+    boe_id: BOE-A-2013-12887
+    titulo_contiene: "transparencia, acceso a la información pública y buen gobierno"
+    id_comprobado: false
+
+  - clave: ley1-2014-and
+    nombre: Ley 1/2014, de Transparencia Pública de Andalucía
+    boe_id: BOE-A-2014-7534
+    titulo_contiene: "Transparencia Pública de Andalucía"
+    id_comprobado: false
+
+  - clave: lgs
+    nombre: Ley 38/2003, General de Subvenciones
+    boe_id: BOE-A-2003-20977
+    titulo_contiene: "General de Subvenciones"
+    id_comprobado: false
+
+  - clave: rd500-1990
+    nombre: Real Decreto 500/1990, de presupuestos de las entidades locales
+    boe_id: BOE-A-1990-9664
+    titulo_contiene: "en materia de presupuestos"
+    id_comprobado: false
+
+  - clave: rd128-2018
+    nombre: Real Decreto 128/2018, régimen jurídico de los funcionarios de Administración Local con habilitación de carácter nacional
+    boe_id: BOE-A-2018-3760
+    titulo_contiene: "habilitación de carácter nacional"
+    id_comprobado: false
+
+  # Añadidas el 30/11/2026: normas que preguntan los tribunales de la provincia (Cádiz, Jerez,
+  # Diputación) dentro de temas del temario (administración electrónica, igualdad, presupuesto, servicios).
+  - clave: rd203-2021
+    nombre: Real Decreto 203/2021, Reglamento de actuación y funcionamiento del sector público por medios electrónicos
+    boe_id: BOE-A-2021-5032
+    titulo_contiene: "medios electrónicos"
+    id_comprobado: true
+
+  - clave: lo1-2004
+    nombre: LO 1/2004, de Medidas de Protección Integral contra la Violencia de Género
+    boe_id: BOE-A-2004-21760
+    titulo_contiene: "Violencia de Género"
+    id_comprobado: true
+
+  - clave: ley13-2007-and
+    nombre: Ley 13/2007 de Andalucía, de medidas de prevención y protección integral contra la violencia de género
+    boe_id: BOE-A-2008-2493
+    titulo_contiene: "violencia de género"
+    id_comprobado: true
+
+  - clave: orden-eha3565-2008
+    nombre: Orden EHA/3565/2008, estructura de los presupuestos de las entidades locales
+    boe_id: BOE-A-2008-19916
+    titulo_contiene: "estructura de los presupuestos"
+    id_comprobado: true
+
+  - clave: ical-normal
+    nombre: Orden HAP/1781/2013, Instrucción del modelo normal de contabilidad local
+    boe_id: BOE-A-2013-10268
+    titulo_contiene: "modelo normal de contabilidad"
+    id_comprobado: true
+
+  - clave: rscl
+    nombre: Decreto de 17 de junio de 1955, Reglamento de Servicios de las Corporaciones locales
+    boe_id: BOE-A-1955-10057
+    titulo_contiene: "Reglamento de Servicios"
+    id_comprobado: true
+
+  # ------------------------------------------------------------------------------------------------
+  # Fuentes sin texto consolidado en el BOE (tipo: local). Se importan con
+  #   python3 scripts/fuente_local.py importar <clave> [archivo] [--url URL]
+  # y quedan en fuentes/local/<clave>/ troceadas igual que una ley (artículos o apartados).
+  # autoridad: quién lo publica (solo valen documentos oficiales: boletines, sede electrónica, fabricante del programa).
+  - clave: rgpd
+    tipo: local
+    nombre: Reglamento (UE) 2016/679, General de Protección de Datos
+    boe_id: null
+    autoridad: Diario Oficial de la Unión Europea (EUR-Lex)
+    url: https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807   # texto DOUE publicado en el BOE (EUR-Lex bloquea descargas automáticas: responde 202 vacío)
+    temas: [E13]
+
+  - clave: plan-igualdad-dipucadiz
+    tipo: local
+    nombre: Plan Estratégico de Igualdad de Oportunidades entre mujeres y hombres de la Diputación de Cádiz
+    boe_id: null
+    autoridad: Diputación de Cádiz
+    # III Plan estratégico 2023-2028 (importado el 30/11/2026)
+    url: https://www.dipucadiz.es/export/sites/default/igualdad/.galerias-ficheros/Programas/PlanEstrategico/Plan-estrategico-para-la-igualdad-de-mujeres-y-hombres-en-la-provincia-de-Cadiz-2023-2028.pdf
+    temas: [C10]
+
+  # Ofimática (E14): no hay ley; la fuente de verdad es la documentación oficial del programa y versión que digan
+  # las bases (si no lo dicen, Microsoft 365 en español). Una entrada por programa; el investigador elige las páginas
+  # de ayuda oficiales (métodos abreviados, funciones, formato…) y las importa juntas en un .md con un '# título' por página.
+  - clave: ofimatica-word
+    tipo: local
+    nombre: Microsoft Word (Microsoft 365) · ayuda oficial
+    boe_id: null
+    autoridad: Microsoft (support.microsoft.com/es-es)
+    url: null   # TAREA investigador-web
+    actualizable: false
+    temas: [E14]
+  - clave: ofimatica-excel
+    tipo: local
+    nombre: Microsoft Excel (Microsoft 365) · ayuda oficial
+    boe_id: null
+    autoridad: Microsoft (support.microsoft.com/es-es)
+    url: null   # TAREA investigador-web
+    actualizable: false
+    temas: [E14]
+  - clave: ofimatica-correo-internet
+    tipo: local
+    nombre: Correo electrónico, Internet y redes · documentación oficial (Outlook / navegador)
+    boe_id: null
+    autoridad: Microsoft / INCIBE
+    url: null   # TAREA investigador-web
+    actualizable: false
+    temas: [E14]
+
+  - clave: ofimatica-libreoffice-writer
+    tipo: local
+    nombre: LibreOffice Writer · ayuda oficial (español)
+    boe_id: null
+    autoridad: The Document Foundation (help.libreoffice.org/latest/es)
+    url: null   # selección de páginas de ayuda unidas en un .md; importado desde archivo
+    actualizable: false
+    temas: [E14, E27]
+  - clave: ofimatica-libreoffice-calc
+    tipo: local
+    nombre: LibreOffice Calc · ayuda oficial (español)
+    boe_id: null
+    autoridad: The Document Foundation (help.libreoffice.org/latest/es)
+    url: null   # selección de páginas de ayuda unidas en un .md; importado desde archivo
+    actualizable: false
+    temas: [E14, E27]
+  - clave: ofimatica-libreoffice-impress
+    tipo: local
+    nombre: LibreOffice Impress · ayuda oficial (español)
+    boe_id: null
+    autoridad: The Document Foundation (help.libreoffice.org/latest/es)
+    url: null   # selección de páginas de ayuda unidas en un .md; importado desde archivo
+    actualizable: false
+    temas: [E14, E27]
+
+  - clave: rom-cadiz
+    tipo: local
+    nombre: Reglamento Orgánico Municipal del Ayuntamiento de Cádiz
+    boe_id: null
+    autoridad: Ayuntamiento de Cádiz / BOP de Cádiz
+    # Texto con modificaciones (BOP 99 de 2/5/1998; mod. BOP 243 de 23/12/2013 y BOP 111 de 12/6/2018), publicado por el Ayuntamiento
+    url: https://institucional.cadiz.es/sites/default/files/areamunicipal/documentos/Reglamento%20Org%C3%A1nico%20Municipal.pdf
+    temas: []
+
+  - clave: tue
+    tipo: local
+    nombre: Tratado de la Unión Europea (versión consolidada)
+    boe_id: null
+    autoridad: Diario Oficial de la Unión Europea (DOUE C 83, 30.3.2010; publicado en el BOE)
+    url: https://www.boe.es/buscar/doc.php?id=DOUE-Z-2010-70005   # versión consolidada tras Lisboa (EUR-Lex bloquea descargas automáticas)
+    temas: []
+
+  - clave: informatica-basica
+    tipo: local
+    nombre: Informática básica · documentación oficial (INCIBE / OSI)
+    boe_id: null
+    autoridad: INCIBE (Instituto Nacional de Ciberseguridad)
+    # Glosario de ciberseguridad, guía de aproximación para el empresario (2017, v1)
+    url: https://www.incibe.es/sites/default/files/contenidos/guias/doc/guia_glosario_ciberseguridad_metad.pdf
+    actualizable: false
+    temas: [E14, E27]

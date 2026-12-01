@@ -1,0 +1,28 @@
+# Ayuntamiento de Chiclana de la Frontera – Auxiliar Administrativo (C2)
+# Referencia: proceso de 13 plazas (bases BOP Cádiz núm. 110 de 13/06/2023, modificadas BOP núm. 162 de 25/08/2023).
+# La OEP 2025 incluye nuevas plazas pendientes de convocatoria: cuando salgan, crear chiclana_aux_<año>.yaml.
+id: chiclana_aux
+organismo: Ayuntamiento de Chiclana de la Frontera
+plaza: Auxiliar Administrativo/a
+grupo: C2
+estado: referencia (proceso 2023-2025); nueva convocatoria pendiente
+bases:
+  boletin: BOP de Cádiz núm. 110, de 13/06/2023
+  url: null   # TAREA investigador: localizar PDF de bases con el anexo de temario
+verificado_contra_bases: false
+
+normativa:
+  criterio: vigente_hoy           # VERIFICAR cuando salgan las bases nuevas
+  cita_bases: null
+ejercicios:
+  - id: 1
+    tipo: test
+    preguntas: 50
+    reserva: null      # VERIFICAR
+    opciones: 4        # VERIFICAR en el cuestionario oficial
+    minutos: 60
+    temas: todos
+    puntuacion: {acierto: null, error: null, blanco: 0}   # VERIFICAR en las bases
+    nota_minima: 5
+    escala: [0, 10]
+temas: pendiente   # 20 temas (comunes + específicos). TAREA investigador: copiar del anexo de las bases.

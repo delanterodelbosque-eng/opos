@@ -1,0 +1,162 @@
+[
+  {
+    "id": "GEN-dipucadiz_admin-C09-001",
+    "verificacion": {
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente: art. 42.2 LBRL exige informe favorable de las Diputaciones afectadas (d). El resto es falso.",
+      "texto_comprobado": "lbrl art. 42.2 (versión 19850403)"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C09-002",
+    "verificacion": {
+      "resultado": "verificada",
+      "motivo": "El art. 42.2 dice que la iniciativa podrá partir de los propios Municipios interesados (a). Las otras opciones son falsas o exclusivas.",
+      "texto_comprobado": "lbrl art. 42.2 (versión 19850403)"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C09-003",
+    "verificacion": {
+      "resultado": "verificada",
+      "motivo": "Cómputo correcto: 2/5 de 15 = 6 municipios opuestos y 52 % del censo (al menos la mitad): no podrá crearse (c). Los distractores son falsos con el art. 42.2.",
+      "texto_comprobado": "lbrl art. 42.2 (versión 19850403)"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C09-004",
+    "verificacion": {
+      "resultado": "verificada",
+      "motivo": "Los Consorcios no figuran en el art. 3 LBRL; las Áreas Metropolitanas, Mancomunidades y Comarcas están en el 3.2 (versión Ley 27/2013). Respuesta b única.",
+      "texto_comprobado": "lbrl art. 3.2 (versión 20131230)"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C09-005",
+    "verificacion": {
+      "resultado": "verificada",
+      "motivo": "Mancomunidades: art. 3.2.c, Entidad Local no territorial (art. 3.1 solo Municipio, Provincia e Isla). Clave d correcta y única.",
+      "texto_comprobado": "lbrl art. 3.1 y 3.2.c (versión 20131230)"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C09-006",
+    "verificacion": {
+      "resultado": "verificada",
+      "motivo": "Art. 3.2.a: comarcas instituidas por las CCAA conforme a la Ley y los Estatutos. Clave c correcta.",
+      "texto_comprobado": "lbrl art. 3.2.a (versión 20131230)"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C09-007",
+    "verificacion": {
+      "resultado": "verificada",
+      "motivo": "Art. 68 LAULA: acuerdo inicial adoptado por cada uno de los municipios interesados. Clave a correcta. Referencias de la explicación (69, 70, 72.2) comprobadas.",
+      "texto_comprobado": "laula art. 68 (versión 20100623)"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C09-008",
+    "verificacion": {
+      "resultado": "verificada",
+      "motivo": "Art. 43.1: ley autonómica, previa audiencia del Estado y de Ayuntamientos y Diputaciones afectados. Clave b correcta.",
+      "texto_comprobado": "lbrl art. 43.1 (versión 19850403)"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C09-009",
+    "verificacion": {
+      "resultado": "verificada",
+      "motivo": "Art. 43.2: municipios de grandes aglomeraciones urbanas con vinculaciones económicas y sociales. Clave d correcta; distractores corresponden a mancomunidades (44.1) y entidades inferiores (45.1).",
+      "texto_comprobado": "lbrl art. 43.2 (versión 19850403)"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C09-010",
+    "verificacion": {
+      "resultado": "verificada",
+      "motivo": "Los tres contenidos están literalmente en el art. 43.3; 'todas las anteriores' (d) es correcta y única; un solo comodín.",
+      "texto_comprobado": "lbrl art. 43.3 (versión 19850403)"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C09-011",
+    "verificacion": {
+      "resultado": "verificada",
+      "motivo": "Art. 44.2 párr. 2: órganos de gobierno representativos de los ayuntamientos mancomunados. Clave c; d es falsa porque los Estatutos regulan los órganos.",
+      "texto_comprobado": "lbrl art. 44.2 (versión 20031217)"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C09-012",
+    "verificacion": {
+      "resultado": "verificada",
+      "motivo": "Art. 44.3.a: elaboración por los concejales de todos los municipios promotores constituidos en asamblea. Clave b correcta.",
+      "texto_comprobado": "lbrl art. 44.3.a (versión 20031217)"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C09-013",
+    "verificacion": {
+      "resultado": "verificada",
+      "motivo": "Art. 70 LAULA: información pública mínimo un mes e informe de diputaciones en dos meses (a). El mes del art. 80.2 es de consorcios, como dice la explicación.",
+      "texto_comprobado": "laula art. 70 (versión 20100623); art. 80.2 contrastado"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C09-014",
+    "verificacion": {
+      "resultado": "verificada",
+      "motivo": "Art. 45.2.a: iniciativa indistintamente de la población interesada o del Ayuntamiento (b). 'Ninguna' (d) es falsa. El apartado 2.b (no básico por STC 214/1989) no se pregunta.",
+      "texto_comprobado": "lbrl art. 45.2.a (versión 19900111)"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C09-015",
+    "verificacion": {
+      "resultado": "verificada",
+      "motivo": "Art. 45.2.c: disposición de bienes, operaciones de crédito y expropiación forzosa deben ser ratificados por el Ayuntamiento. Clave a. Precepto básico (la STC 214/1989 solo afecta al 2.b, párrafos 1 y 2).",
+      "texto_comprobado": "lbrl art. 45.2.c (versión 19900111)"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C09-016",
+    "verificacion": {
+      "resultado": "verificada",
+      "motivo": "Art. 127.2.c LAULA: 2.001 a 5.000 vecinos, seis vocales; 3.200 está en ese tramo. Clave c correcta.",
+      "texto_comprobado": "laula art. 127.2 (versión 20100623)"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C09-017",
+    "verificacion": {
+      "resultado": "verificada",
+      "motivo": "Art. 126.4: no es aplicable ni moción de censura ni cuestión de confianza (b). Art. 126.1 elección directa; d falsa. Sin doble negación problemática: la negación es literal de la ley.",
+      "texto_comprobado": "laula art. 126.1 y 126.4 (versión 20100623)"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C09-018",
+    "verificacion": {
+      "resultado": "verificada",
+      "motivo": "Art. 123.1.c: alumbrado público (c). Licencias solo de obras menores; policía local y planeamiento general no figuran. Clave única.",
+      "texto_comprobado": "laula art. 123.1 (versión 20100623)"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C09-019",
+    "verificacion": {
+      "resultado": "verificada",
+      "motivo": "Art. 67.1: presencia de miembros electos de todos los municipios sin mayoría absoluta de ninguno (d). El 67.2 refuta b. Clave correcta.",
+      "texto_comprobado": "laula art. 67.1 y 67.2 (versión 20100623)"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C09-020",
+    "verificacion": {
+      "resultado": "verificada",
+      "motivo": "Art. 66.8: periodo mínimo de permanencia 'nunca superior a cuatro años' (b). La opción c no está en la ley (no fija mínimo de dos años), por lo que es falsa; clave única.",
+      "texto_comprobado": "laula art. 66.8 (versión 20100623)"
+    }
+  }
+]

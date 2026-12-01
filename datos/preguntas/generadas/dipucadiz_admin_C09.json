@@ -1,0 +1,990 @@
+[
+  {
+    "id": "GEN-dipucadiz_admin-C09-001",
+    "origen": "generada",
+    "enunciado": "Conforme a la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, cuando una comarca deba agrupar a Municipios de más de una Provincia será necesario:",
+    "opciones": {
+      "a": "El informe favorable de la Administración General del Estado.",
+      "b": "La aprobación de los Plenos de todas las Diputaciones afectadas.",
+      "c": "El informe, no vinculante, de las Diputaciones Provinciales afectadas.",
+      "d": "El informe favorable de las Diputaciones Provinciales afectadas."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 42.2 LBRL dispone que, cuando la comarca deba agrupar a Municipios de más de una Provincia, «será necesario el informe favorable de las Diputaciones Provinciales a cuyo ámbito territorial pertenezcan tales Municipios».",
+    "explicacion_opciones": {
+      "a": "El art. 42.2 LBRL exige el informe favorable de las Diputaciones Provinciales, no de la Administración General del Estado.",
+      "b": "La ley no exige la aprobación de los Plenos provinciales, sino su informe favorable (art. 42.2 LBRL).",
+      "c": "El informe ha de ser favorable, no un simple informe no vinculante (art. 42.2 LBRL)."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "42",
+        "apartado": "2",
+        "version_boe": "19850403"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C09"
+      ],
+      "dipucadiz_aux_44": []
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente: art. 42.2 LBRL exige informe favorable de las Diputaciones afectadas (d). El resto es falso.",
+      "texto_comprobado": "lbrl art. 42.2 (versión 19850403)",
+      "nivel": "normal",
+      "huella": "592829a59d79a893"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C09-002",
+    "origen": "generada",
+    "enunciado": "Según el artículo 42.2 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, la iniciativa para la creación de una comarca:",
+    "opciones": {
+      "a": "Podrá partir de los propios Municipios interesados.",
+      "b": "Corresponde en exclusiva a la Comunidad Autónoma.",
+      "c": "Corresponde exclusivamente a las Diputaciones Provinciales.",
+      "d": "Debe partir de las dos quintas partes de los Municipios afectados."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 42.2 LBRL establece que «la iniciativa para la creación de una comarca podrá partir de los propios Municipios interesados».",
+    "explicacion_opciones": {
+      "b": "No es exclusiva de la Comunidad Autónoma: la iniciativa puede partir de los propios Municipios interesados (art. 42.2 LBRL).",
+      "c": "La ley no atribuye la iniciativa en exclusiva a las Diputaciones; dice que puede partir de los Municipios interesados (art. 42.2 LBRL).",
+      "d": "Las dos quintas partes son la proporción de Municipios cuya oposición expresa impide crear la comarca, no un requisito de la iniciativa (art. 42.2 LBRL)."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "42",
+        "apartado": "2",
+        "version_boe": "19850403"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C09"
+      ],
+      "dipucadiz_aux_44": []
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "El art. 42.2 dice que la iniciativa podrá partir de los propios Municipios interesados (a). Las otras opciones son falsas o exclusivas.",
+      "texto_comprobado": "lbrl art. 42.2 (versión 19850403)",
+      "nivel": "normal",
+      "huella": "1d3b97b1bc7bdb8e"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C09-003",
+    "origen": "generada",
+    "enunciado": "Una Comunidad Autónoma tramita la creación de una comarca que debe agrupar a 15 Municipios de una misma Provincia. Se oponen expresamente 6 de ellos, que representan el 52 % del censo electoral del territorio. De acuerdo con la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local:",
+    "opciones": {
+      "a": "La comarca podrá crearse, porque no se opone la mayoría absoluta de los Municipios.",
+      "b": "La comarca podrá crearse si la ley autonómica se aprueba por mayoría absoluta.",
+      "c": "No podrá crearse la comarca.",
+      "d": "La comarca solo podrá crearse con el informe favorable de la Diputación Provincial."
+    },
+    "correcta": "c",
+    "explicacion": "Según el art. 42.2 LBRL, no podrá crearse la comarca si se oponen expresamente las dos quintas partes de los Municipios que debieran agruparse en ella, siempre que representen al menos la mitad del censo electoral del territorio. Cómputo: 2/5 de 15 = 6 Municipios, y el 52 % supera la mitad del censo; se cumplen ambas condiciones.",
+    "explicacion_opciones": {
+      "a": "La ley no exige la oposición de la mayoría absoluta: basta la de las dos quintas partes (6 de 15) que representen al menos la mitad del censo (art. 42.2 LBRL).",
+      "b": "Cumplidos los dos requisitos de oposición, «no podrá crearse la comarca»; la ley no prevé que una mayoría reforzada lo supere (art. 42.2 LBRL).",
+      "d": "El informe favorable de las Diputaciones solo se exige cuando la comarca agrupa Municipios de más de una Provincia, y no salva la oposición prevista en el art. 42.2 LBRL."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "42",
+        "apartado": "2",
+        "version_boe": "19850403"
+      }
+    ],
+    "dificultad": 3,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C09"
+      ],
+      "dipucadiz_aux_44": []
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Cómputo correcto: 2/5 de 15 = 6 municipios opuestos y 52 % del censo (al menos la mitad): no podrá crearse (c). Los distractores son falsos con el art. 42.2.",
+      "texto_comprobado": "lbrl art. 42.2 (versión 19850403)",
+      "nivel": "normal",
+      "huella": "c663b6ddd04cddde"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C09-004",
+    "origen": "generada",
+    "enunciado": "De acuerdo con el artículo 3 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, ¿cuál de las siguientes NO aparece entre las entidades que gozan de la condición de Entidad Local?",
+    "opciones": {
+      "a": "Las Áreas Metropolitanas.",
+      "b": "Los Consorcios.",
+      "c": "Las Mancomunidades de Municipios.",
+      "d": "Las Comarcas instituidas por las Comunidades Autónomas."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 3 LBRL enumera como Entidades Locales territoriales el Municipio, la Provincia y la Isla (apartado 1) y atribuye además esa condición a las Comarcas u otras entidades que agrupen varios Municipios, a las Áreas Metropolitanas y a las Mancomunidades de Municipios (apartado 2). Los Consorcios no figuran en esa relación.",
+    "explicacion_opciones": {
+      "a": "Las Áreas Metropolitanas gozan de la condición de Entidades Locales (art. 3.2.b LBRL).",
+      "c": "Las Mancomunidades de Municipios gozan de la condición de Entidades Locales (art. 3.2.c LBRL).",
+      "d": "Las Comarcas instituidas por las Comunidades Autónomas gozan de la condición de Entidades Locales (art. 3.2.a LBRL)."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "3",
+        "apartado": "2",
+        "version_boe": "20131230"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C09",
+        "C06"
+      ],
+      "dipucadiz_aux_44": [
+        "C03",
+        "C05"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Los Consorcios no figuran en el art. 3 LBRL; las Áreas Metropolitanas, Mancomunidades y Comarcas están en el 3.2 (versión Ley 27/2013). Respuesta b única.",
+      "texto_comprobado": "lbrl art. 3.2 (versión 20131230)",
+      "nivel": "normal",
+      "huella": "8ee51e0d35a58d7b"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C09-005",
+    "origen": "generada",
+    "enunciado": "De conformidad con la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, las Mancomunidades de Municipios:",
+    "opciones": {
+      "a": "Son Entidades Locales territoriales, junto con el Municipio y la Provincia.",
+      "b": "Carecen de la condición de Entidad Local.",
+      "c": "Son Entidades Locales territoriales solo en los archipiélagos balear y canario.",
+      "d": "Gozan de la condición de Entidad Local, aunque no figuran entre las territoriales."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 3.1 LBRL solo considera Entidades Locales territoriales al Municipio, la Provincia y la Isla en los archipiélagos balear y canario; el art. 3.2.c) añade que «gozan, asimismo, de la condición de Entidades Locales» las Mancomunidades de Municipios.",
+    "explicacion_opciones": {
+      "a": "Las Entidades Locales territoriales son el Municipio, la Provincia y la Isla (art. 3.1 LBRL); la Mancomunidad está en el apartado 2.",
+      "b": "Las Mancomunidades sí gozan de la condición de Entidad Local (art. 3.2.c LBRL).",
+      "c": "La referencia a los archipiélagos corresponde a la Isla, no a las Mancomunidades (art. 3.1.c LBRL)."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "3",
+        "apartado": "1",
+        "version_boe": "20131230"
+      },
+      {
+        "norma": "lbrl",
+        "articulo": "3",
+        "apartado": "2",
+        "version_boe": "20131230"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C09",
+        "C06"
+      ],
+      "dipucadiz_aux_44": [
+        "C03",
+        "C05"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Mancomunidades: art. 3.2.c, Entidad Local no territorial (art. 3.1 solo Municipio, Provincia e Isla). Clave d correcta y única.",
+      "texto_comprobado": "lbrl art. 3.1 y 3.2.c (versión 20131230)",
+      "nivel": "normal",
+      "huella": "db402f1b2eb56bd1"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C09-006",
+    "origen": "generada",
+    "enunciado": "Según el artículo 3.2 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, las Comarcas u otras entidades que agrupen varios Municipios gozan de la condición de Entidades Locales cuando hayan sido instituidas por:",
+    "opciones": {
+      "a": "El Estado, mediante ley orgánica.",
+      "b": "Las Diputaciones Provinciales, previo acuerdo de los Municipios.",
+      "c": "Las Comunidades Autónomas, conforme a esta Ley y a sus Estatutos.",
+      "d": "Los propios Municipios, mediante convenio de cooperación."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 3.2.a) LBRL se refiere a «las Comarcas u otras entidades que agrupen varios Municipios, instituidas por las Comunidades Autónomas de conformidad con esta Ley y los correspondientes Estatutos de Autonomía».",
+    "explicacion_opciones": {
+      "a": "No las instituye el Estado sino las Comunidades Autónomas (art. 3.2.a LBRL).",
+      "b": "Las Diputaciones no instituyen comarcas; lo hacen las Comunidades Autónomas (art. 3.2.a LBRL).",
+      "d": "Los Municipios pueden tener la iniciativa, pero quien instituye la comarca es la Comunidad Autónoma (arts. 3.2.a y 42 LBRL)."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "3",
+        "apartado": "2",
+        "version_boe": "20131230"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C09",
+        "C06"
+      ],
+      "dipucadiz_aux_44": [
+        "C03",
+        "C05"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 3.2.a: comarcas instituidas por las CCAA conforme a la Ley y los Estatutos. Clave c correcta.",
+      "texto_comprobado": "lbrl art. 3.2.a (versión 20131230)",
+      "nivel": "normal",
+      "huella": "f618cbeeb3a0f6e0"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C09-007",
+    "origen": "generada",
+    "enunciado": "Según la Ley 5/2010, de 11 de junio, de Autonomía Local de Andalucía, el acuerdo inicial para la constitución de una mancomunidad debe ser adoptado:",
+    "opciones": {
+      "a": "Por cada uno de los municipios interesados.",
+      "b": "Por la asamblea de concejales de los municipios promotores.",
+      "c": "Por la diputación provincial, a propuesta de los municipios.",
+      "d": "Por la consejería competente sobre régimen local."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 68 LAULA dispone que el acuerdo inicial para la constitución de una mancomunidad «deberá ser adoptado por cada uno de los municipios interesados», con el voto favorable de la mayoría absoluta del número legal de miembros de cada pleno.",
+    "explicacion_opciones": {
+      "b": "La asamblea de concejales redacta y aprueba inicialmente el proyecto de estatutos (art. 69 LAULA), pero el acuerdo inicial de constitución lo adopta cada municipio (art. 68).",
+      "c": "La diputación solo informa el proyecto de estatutos (art. 70 LAULA); el acuerdo inicial corresponde a cada municipio (art. 68).",
+      "d": "La consejería recibe los estatutos ya aprobados (art. 72.2 LAULA); no adopta el acuerdo inicial, que corresponde a cada municipio (art. 68)."
+    },
+    "referencias": [
+      {
+        "norma": "laula",
+        "articulo": "68",
+        "version_boe": "20100623"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C09"
+      ],
+      "dipucadiz_aux_44": []
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 68 LAULA: acuerdo inicial adoptado por cada uno de los municipios interesados. Clave a correcta. Referencias de la explicación (69, 70, 72.2) comprobadas.",
+      "texto_comprobado": "laula art. 68 (versión 20100623)",
+      "nivel": "normal",
+      "huella": "56f6a44bd97ffcc4"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C09-008",
+    "origen": "generada",
+    "enunciado": "De acuerdo con la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, las áreas metropolitanas se crean, modifican y suprimen:",
+    "opciones": {
+      "a": "Por decreto del Consejo de Gobierno autonómico, previo informe de las Diputaciones afectadas.",
+      "b": "Por ley de la Comunidad Autónoma, previa audiencia del Estado y de los Ayuntamientos y Diputaciones afectados.",
+      "c": "Por ley de las Cortes Generales, a propuesta de la Comunidad Autónoma.",
+      "d": "Por acuerdo de los Plenos de los Ayuntamientos afectados, por mayoría absoluta."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 43.1 LBRL establece que las Comunidades Autónomas, previa audiencia de la Administración del Estado y de los Ayuntamientos y Diputaciones afectados, podrán crear, modificar y suprimir, mediante Ley, áreas metropolitanas.",
+    "explicacion_opciones": {
+      "a": "Se requiere una ley autonómica, no un decreto, y la audiencia alcanza también al Estado y a los Ayuntamientos (art. 43.1 LBRL).",
+      "c": "La ley es de la Comunidad Autónoma, no de las Cortes Generales (art. 43.1 LBRL).",
+      "d": "Los Ayuntamientos solo son oídos; la creación corresponde a la Comunidad Autónoma mediante ley (art. 43.1 LBRL)."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "43",
+        "apartado": "1",
+        "version_boe": "19850403"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C09"
+      ],
+      "dipucadiz_aux_44": []
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 43.1: ley autonómica, previa audiencia del Estado y de Ayuntamientos y Diputaciones afectados. Clave b correcta.",
+      "texto_comprobado": "lbrl art. 43.1 (versión 19850403)",
+      "nivel": "normal",
+      "huella": "2ce9aa7fa446b205"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C09-009",
+    "origen": "generada",
+    "enunciado": "Según el artículo 43.2 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, las áreas metropolitanas son entidades locales integradas por:",
+    "opciones": {
+      "a": "Las Provincias limítrofes que compartan servicios supramunicipales y requieran una planificación conjunta del territorio.",
+      "b": "Los Municipios que se asocian voluntariamente para ejecutar en común obras y servicios determinados.",
+      "c": "Los núcleos de población separados de un mismo Municipio con intereses peculiares.",
+      "d": "Los Municipios de grandes aglomeraciones urbanas con vinculaciones económicas y sociales entre sus núcleos."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 43.2 LBRL define las áreas metropolitanas como entidades locales integradas por los Municipios de grandes aglomeraciones urbanas entre cuyos núcleos de población existan vinculaciones económicas y sociales que hagan necesaria la planificación conjunta y la coordinación de determinados servicios y obras.",
+    "explicacion_opciones": {
+      "a": "Las áreas metropolitanas están integradas por Municipios, no por Provincias (art. 43.2 LBRL).",
+      "b": "La asociación voluntaria para obras y servicios determinados define a las mancomunidades (art. 44.1 LBRL), no a las áreas metropolitanas.",
+      "c": "Los núcleos de población separados dan lugar a las entidades de ámbito territorial inferior al Municipio (art. 45.1 LBRL)."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "43",
+        "apartado": "2",
+        "version_boe": "19850403"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C09"
+      ],
+      "dipucadiz_aux_44": []
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 43.2: municipios de grandes aglomeraciones urbanas con vinculaciones económicas y sociales. Clave d correcta; distractores corresponden a mancomunidades (44.1) y entidades inferiores (45.1).",
+      "texto_comprobado": "lbrl art. 43.2 (versión 19850403)",
+      "nivel": "normal",
+      "huella": "8d622af919eb5cb6"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C09-010",
+    "origen": "generada",
+    "enunciado": "Según el artículo 43.3 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, la legislación de la Comunidad Autónoma determinará, respecto de las áreas metropolitanas:",
+    "opciones": {
+      "a": "Los órganos de gobierno y administración, en los que estarán representados todos los Municipios integrados.",
+      "b": "El régimen económico y de funcionamiento, que garantizará una justa distribución de las cargas entre los Municipios.",
+      "c": "Los servicios y obras de prestación o realización metropolitana y el procedimiento para su ejecución.",
+      "d": "Todas las anteriores son correctas."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 43.3 LBRL encomienda a la legislación autonómica determinar los órganos de gobierno y administración (con representación de todos los Municipios integrados), el régimen económico y de funcionamiento (con participación de todos en la toma de decisiones y justa distribución de cargas) y los servicios y obras metropolitanos y su procedimiento de ejecución. Las tres opciones recogen contenidos del precepto.",
+    "explicacion_opciones": {
+      "a": "Es correcta, pero incompleta: el art. 43.3 LBRL también incluye el régimen económico y los servicios y obras metropolitanos.",
+      "b": "Es correcta, pero incompleta: el art. 43.3 LBRL también incluye los órganos de gobierno y los servicios y obras metropolitanos.",
+      "c": "Es correcta, pero incompleta: el art. 43.3 LBRL también incluye los órganos de gobierno y el régimen económico y de funcionamiento."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "43",
+        "apartado": "3",
+        "version_boe": "19850403"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C09"
+      ],
+      "dipucadiz_aux_44": []
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Los tres contenidos están literalmente en el art. 43.3; 'todas las anteriores' (d) es correcta y única; un solo comodín.",
+      "texto_comprobado": "lbrl art. 43.3 (versión 19850403)",
+      "nivel": "normal",
+      "huella": "78f3263064a3aa0d"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C09-011",
+    "origen": "generada",
+    "enunciado": "De acuerdo con la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, los órganos de gobierno de las mancomunidades:",
+    "opciones": {
+      "a": "Se eligen directamente por los vecinos de los municipios mancomunados.",
+      "b": "Son designados por la Diputación Provincial correspondiente.",
+      "c": "Serán, en todo caso, representativos de los ayuntamientos mancomunados.",
+      "d": "Se regulan por la legislación autonómica, sin intervención de los Estatutos."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 44.2 LBRL dispone que «en todo caso, los órganos de gobierno serán representativos de los ayuntamientos mancomunados».",
+    "explicacion_opciones": {
+      "a": "La ley no prevé elección directa por los vecinos: los órganos son representativos de los ayuntamientos mancomunados (art. 44.2 LBRL).",
+      "b": "La Diputación no designa los órganos de gobierno de la mancomunidad; solo informa el proyecto de estatutos (art. 44.3.b LBRL).",
+      "d": "Los Estatutos sí han de regular los órganos de gobierno de la mancomunidad (art. 44.2 LBRL)."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "44",
+        "apartado": "2",
+        "version_boe": "20031217"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C09"
+      ],
+      "dipucadiz_aux_44": []
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 44.2 párr. 2: órganos de gobierno representativos de los ayuntamientos mancomunados. Clave c; d es falsa porque los Estatutos regulan los órganos.",
+      "texto_comprobado": "lbrl art. 44.2 (versión 20031217)",
+      "nivel": "normal",
+      "huella": "6d77a7dda03cc511"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C09-012",
+    "origen": "generada",
+    "enunciado": "Conforme a la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, en el procedimiento de aprobación de los estatutos de una mancomunidad, la elaboración de estos corresponde:",
+    "opciones": {
+      "a": "A la Diputación o Diputaciones provinciales interesadas.",
+      "b": "A los concejales de la totalidad de los municipios promotores, constituidos en asamblea.",
+      "c": "A los Alcaldes de los municipios promotores, constituidos en comisión especial de estatutos.",
+      "d": "Al Pleno del Ayuntamiento del municipio con mayor población."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 44.3.a) LBRL establece que «la elaboración corresponderá a los concejales de la totalidad de los municipios promotores de la mancomunidad, constituidos en asamblea».",
+    "explicacion_opciones": {
+      "a": "La Diputación o Diputaciones interesadas emiten informe sobre el proyecto de estatutos, pero no lo elaboran (art. 44.3.b LBRL).",
+      "c": "La elaboración no se atribuye a los Alcaldes, sino a los concejales de todos los municipios promotores en asamblea (art. 44.3.a LBRL).",
+      "d": "Los Plenos de todos los ayuntamientos aprueban los estatutos (art. 44.3.c LBRL); la elaboración corresponde a la asamblea de concejales."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "44",
+        "apartado": "3",
+        "version_boe": "20031217"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C09"
+      ],
+      "dipucadiz_aux_44": []
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 44.3.a: elaboración por los concejales de todos los municipios promotores constituidos en asamblea. Clave b correcta.",
+      "texto_comprobado": "lbrl art. 44.3.a (versión 20031217)",
+      "nivel": "normal",
+      "huella": "47513cf3174cbdd3"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C09-013",
+    "origen": "generada",
+    "enunciado": "Según la Ley 5/2010, de 11 de junio, de Autonomía Local de Andalucía, el proyecto de estatutos de una mancomunidad se somete a información pública por un plazo mínimo de ___ y se remite a las diputaciones provinciales afectadas para que lo informen en el plazo de ___:",
+    "opciones": {
+      "a": "Un mes; dos meses.",
+      "b": "Veinte días; un mes.",
+      "c": "Un mes; un mes.",
+      "d": "Dos meses; tres meses."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 70 LAULA dispone que el proyecto de estatutos será sometido a información pública «por plazo mínimo de un mes» y se remitirá a las diputaciones provinciales afectadas para que lo informen «en el plazo de dos meses»; transcurrido este sin notificarse los informes, se entiende cumplimentado el trámite.",
+    "explicacion_opciones": {
+      "b": "La información pública es de un mes como mínimo, no de veinte días, y el informe provincial de dos meses (art. 70 LAULA).",
+      "c": "El informe de las diputaciones sobre los estatutos de una mancomunidad tiene un plazo de dos meses; el de un mes corresponde a los estatutos de los consorcios (arts. 70 y 80.2 LAULA).",
+      "d": "La información pública es de un mes como mínimo y el informe de las diputaciones de dos meses, no de tres (art. 70 LAULA)."
+    },
+    "referencias": [
+      {
+        "norma": "laula",
+        "articulo": "70",
+        "version_boe": "20100623"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C09"
+      ],
+      "dipucadiz_aux_44": []
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 70 LAULA: información pública mínimo un mes e informe de diputaciones en dos meses (a). El mes del art. 80.2 es de consorcios, como dice la explicación.",
+      "texto_comprobado": "laula art. 70 (versión 20100623); art. 80.2 contrastado",
+      "nivel": "normal",
+      "huella": "8d77d4d94926eaad"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C09-014",
+    "origen": "generada",
+    "enunciado": "Según el artículo 45.2 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, la iniciativa para la creación de una entidad de ámbito territorial inferior al Municipio corresponde:",
+    "opciones": {
+      "a": "Exclusivamente al Ayuntamiento correspondiente.",
+      "b": "Indistintamente a la población interesada o al Ayuntamiento correspondiente.",
+      "c": "A la Diputación Provincial, oído el Ayuntamiento.",
+      "d": "Ninguna de las anteriores es correcta."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 45.2.a) LBRL dispone que «la iniciativa corresponderá indistintamente a la población interesada o al Ayuntamiento correspondiente. Este último debe ser oído en todo caso».",
+    "explicacion_opciones": {
+      "a": "No es exclusiva del Ayuntamiento: también puede partir de la población interesada (art. 45.2.a LBRL).",
+      "c": "La ley no atribuye la iniciativa a la Diputación, sino a la población interesada o al Ayuntamiento (art. 45.2.a LBRL).",
+      "d": "La opción b) reproduce el art. 45.2.a) LBRL, por lo que sí hay una respuesta correcta."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "45",
+        "apartado": "2",
+        "version_boe": "19900111"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C09"
+      ],
+      "dipucadiz_aux_44": []
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 45.2.a: iniciativa indistintamente de la población interesada o del Ayuntamiento (b). 'Ninguna' (d) es falsa. El apartado 2.b (no básico por STC 214/1989) no se pregunta.",
+      "texto_comprobado": "lbrl art. 45.2.a (versión 19900111)",
+      "nivel": "normal",
+      "huella": "6cd906b4113899dd"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C09-015",
+    "origen": "generada",
+    "enunciado": "Según el artículo 45.2.c) de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, deberán ser ratificados por el Ayuntamiento los acuerdos de las entidades de ámbito territorial inferior al Municipio sobre:",
+    "opciones": {
+      "a": "Disposición de bienes, operaciones de crédito y expropiación forzosa.",
+      "b": "Aprobación del presupuesto, ordenanzas fiscales y plantilla de personal.",
+      "c": "Disposición de bienes, contratación de obras y concesión de licencias.",
+      "d": "Operaciones de crédito, imposición de tasas y nombramiento de personal."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 45.2.c) LBRL establece que «los acuerdos sobre disposición de bienes, operaciones de crédito y expropiación forzosa deberán ser ratificados por el Ayuntamiento».",
+    "explicacion_opciones": {
+      "b": "Ni el presupuesto, ni las ordenanzas fiscales ni la plantilla figuran entre los acuerdos que exigen ratificación (art. 45.2.c LBRL).",
+      "c": "La contratación de obras y la concesión de licencias no están en la lista; sí la disposición de bienes, junto con operaciones de crédito y expropiación forzosa (art. 45.2.c LBRL).",
+      "d": "La imposición de tasas y el nombramiento de personal no figuran en el art. 45.2.c) LBRL; sí las operaciones de crédito, la disposición de bienes y la expropiación forzosa."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "45",
+        "apartado": "2",
+        "version_boe": "19900111"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C09"
+      ],
+      "dipucadiz_aux_44": []
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 45.2.c: disposición de bienes, operaciones de crédito y expropiación forzosa deben ser ratificados por el Ayuntamiento. Clave a. Precepto básico (la STC 214/1989 solo afecta al 2.b, párrafos 1 y 2).",
+      "texto_comprobado": "lbrl art. 45.2.c (versión 19900111)",
+      "nivel": "normal",
+      "huella": "ff01a671d931d8bd"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C09-016",
+    "origen": "generada",
+    "enunciado": "Según la escala del artículo 127.2 de la Ley 5/2010, de 11 de junio, de Autonomía Local de Andalucía, a la junta vecinal de una entidad local autónoma con una población de 3.200 vecinos le corresponden:",
+    "opciones": {
+      "a": "Dos vocales.",
+      "b": "Cuatro vocales.",
+      "c": "Seis vocales.",
+      "d": "Ocho vocales."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 127.2 LAULA fija una escala de vocales (número siempre par): hasta 250 vecinos, dos; de 251 a 2.000, cuatro; de 2.001 a 5.000, seis; más de 5.000, ocho. 3.200 vecinos está en el tramo de 2.001 a 5.000: seis vocales.",
+    "explicacion_opciones": {
+      "a": "Dos vocales corresponden a entidades de hasta 250 vecinos (art. 127.2.a LAULA).",
+      "b": "Cuatro vocales corresponden al tramo de 251 a 2.000 vecinos (art. 127.2.b LAULA).",
+      "d": "Ocho vocales corresponden a poblaciones de más de 5.000 vecinos (art. 127.2.d LAULA)."
+    },
+    "referencias": [
+      {
+        "norma": "laula",
+        "articulo": "127",
+        "apartado": "2",
+        "version_boe": "20100623"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C09"
+      ],
+      "dipucadiz_aux_44": []
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 127.2.c LAULA: 2.001 a 5.000 vecinos, seis vocales; 3.200 está en ese tramo. Clave c correcta.",
+      "texto_comprobado": "laula art. 127.2 (versión 20100623)",
+      "nivel": "normal",
+      "huella": "8d1365aaaed0cd81"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C09-017",
+    "origen": "generada",
+    "enunciado": "Conforme a la Ley 5/2010, de 11 de junio, de Autonomía Local de Andalucía, a la persona titular de la presidencia de una entidad local autónoma:",
+    "opciones": {
+      "a": "Se le aplica el régimen de moción de censura previsto para los alcaldes.",
+      "b": "No le es aplicable el régimen de moción de censura ni el de cuestión de confianza.",
+      "c": "Solo le es aplicable el régimen de cuestión de confianza.",
+      "d": "La nombra el alcalde o alcaldesa de entre los vocales de la junta vecinal."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 126.4 LAULA dispone que no será aplicable a quienes ostenten la presidencia de las entidades locales autónomas el régimen de moción de censura o cuestión de confianza. Además, esa persona es elegida directamente por la vecindad (art. 126.1).",
+    "explicacion_opciones": {
+      "a": "La moción de censura no es aplicable a la presidencia de la entidad local autónoma (art. 126.4 LAULA).",
+      "c": "Tampoco se aplica la cuestión de confianza (art. 126.4 LAULA).",
+      "d": "El nombramiento por el alcalde de entre los vocales es propio de la presidencia de la junta vecinal de las entidades vecinales (art. 117.3 LAULA); en la entidad local autónoma la presidencia se elige directamente por la vecindad (art. 126.1)."
+    },
+    "referencias": [
+      {
+        "norma": "laula",
+        "articulo": "126",
+        "apartado": "4",
+        "version_boe": "20100623"
+      },
+      {
+        "norma": "laula",
+        "articulo": "126",
+        "apartado": "1",
+        "version_boe": "20100623"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C09"
+      ],
+      "dipucadiz_aux_44": []
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 126.4: no es aplicable ni moción de censura ni cuestión de confianza (b). Art. 126.1 elección directa; d falsa. Sin doble negación problemática: la negación es literal de la ley.",
+      "texto_comprobado": "laula art. 126.1 y 126.4 (versión 20100623)",
+      "nivel": "normal",
+      "huella": "7680b1af5f3a06f8"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C09-018",
+    "origen": "generada",
+    "enunciado": "¿Cuál de las siguientes materias figura entre las competencias propias que, como mínimo, atribuye a las entidades locales autónomas el artículo 123 de la Ley 5/2010, de 11 de junio, de Autonomía Local de Andalucía?",
+    "opciones": {
+      "a": "Concesión de licencias de obras mayores.",
+      "b": "Policía local.",
+      "c": "Alumbrado público.",
+      "d": "Planeamiento urbanístico general."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 123.1.c) LAULA incluye el alumbrado público entre las competencias propias mínimas de las entidades locales autónomas, junto con licencias de obras menores, pavimentación, limpieza viaria, ferias y fiestas, abastos, servicios funerarios, agua en baja, alcantarillado, recogida de residuos y control de alimentos.",
+    "explicacion_opciones": {
+      "a": "El art. 123.1.a) LAULA se refiere a las licencias de obras menores, no a las mayores.",
+      "b": "La policía local no figura en la relación del art. 123.1 LAULA.",
+      "d": "El planeamiento urbanístico general no figura en la relación del art. 123.1 LAULA."
+    },
+    "referencias": [
+      {
+        "norma": "laula",
+        "articulo": "123",
+        "apartado": "1",
+        "version_boe": "20100623"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C09"
+      ],
+      "dipucadiz_aux_44": []
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 123.1.c: alumbrado público (c). Licencias solo de obras menores; policía local y planeamiento general no figuran. Clave única.",
+      "texto_comprobado": "laula art. 123.1 (versión 20100623)",
+      "nivel": "normal",
+      "huella": "0a49e05d6026347c"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C09-019",
+    "origen": "generada",
+    "enunciado": "Conforme a la Ley 5/2010, de 11 de junio, de Autonomía Local de Andalucía, los estatutos de una mancomunidad garantizarán que la composición del órgano de representación municipal asegure:",
+    "opciones": {
+      "a": "Que el municipio de mayor población ostente la mayoría absoluta.",
+      "b": "Un número igual de representantes por municipio, sin atender a los resultados electorales.",
+      "c": "La presencia de un representante designado por cada una de las diputaciones provinciales afectadas.",
+      "d": "La presencia de miembros electos de todos los municipios, sin que ninguno ostente la mayoría absoluta."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 67.1 LAULA exige que los estatutos garanticen que la composición del órgano de representación municipal asegure la presencia de miembros electos de todos los municipios, sin que ninguno pueda ostentar la mayoría absoluta; y el art. 67.2 añade que los representantes se designan por cada municipio de forma proporcional a los resultados electorales.",
+    "explicacion_opciones": {
+      "a": "Es justo lo contrario: ningún municipio puede ostentar la mayoría absoluta (art. 67.1 LAULA).",
+      "b": "Los representantes se designan de forma proporcional a los resultados de las últimas elecciones locales (art. 67.2 LAULA).",
+      "c": "La ley no prevé representantes de las diputaciones en el órgano de representación municipal, que se integra por miembros electos de los municipios (art. 67.1 LAULA)."
+    },
+    "referencias": [
+      {
+        "norma": "laula",
+        "articulo": "67",
+        "apartado": "1",
+        "version_boe": "20100623"
+      },
+      {
+        "norma": "laula",
+        "articulo": "67",
+        "apartado": "2",
+        "version_boe": "20100623"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C09"
+      ],
+      "dipucadiz_aux_44": []
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 67.1: presencia de miembros electos de todos los municipios sin mayoría absoluta de ninguno (d). El 67.2 refuta b. Clave correcta.",
+      "texto_comprobado": "laula art. 67.1 y 67.2 (versión 20100623)",
+      "nivel": "normal",
+      "huella": "4b725e2e00c05880"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C09-020",
+    "origen": "generada",
+    "enunciado": "De acuerdo con la Ley 5/2010, de 11 de junio, de Autonomía Local de Andalucía, el período mínimo de permanencia en la mancomunidad de los municipios integrantes, que deben recoger sus estatutos:",
+    "opciones": {
+      "a": "Nunca será inferior a cuatro años.",
+      "b": "Nunca será superior a cuatro años.",
+      "c": "Será, como mínimo, de dos años.",
+      "d": "Coincidirá con el mandato de la corporación."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 66.8 LAULA exige que los estatutos de las mancomunidades fijen «el período mínimo de permanencia en la mancomunidad de los municipios integrantes, nunca superior a cuatro años».",
+    "explicacion_opciones": {
+      "a": "Los cuatro años son el límite máximo de ese período, no el mínimo (art. 66.8 LAULA).",
+      "c": "La ley no fija un mínimo de dos años; solo establece que el período no será superior a cuatro años (art. 66.8 LAULA).",
+      "d": "La ley no vincula el período al mandato corporativo; solo dispone que no será superior a cuatro años (art. 66.8 LAULA)."
+    },
+    "referencias": [
+      {
+        "norma": "laula",
+        "articulo": "66",
+        "apartado": "8",
+        "version_boe": "20100623"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C09"
+      ],
+      "dipucadiz_aux_44": []
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 66.8: periodo mínimo de permanencia 'nunca superior a cuatro años' (b). La opción c no está en la ley (no fija mínimo de dos años), por lo que es falsa; clave única.",
+      "texto_comprobado": "laula art. 66.8 (versión 20100623)",
+      "nivel": "normal",
+      "huella": "eff9b6ad86e670f4"
+    }
+  }
+]

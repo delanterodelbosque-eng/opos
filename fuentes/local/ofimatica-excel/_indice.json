@@ -1,0 +1,1531 @@
+{
+  "clave": "ofimatica-excel",
+  "nombre": "Microsoft Excel (Microsoft 365) · ayuda oficial",
+  "tipo": "local",
+  "url": null,
+  "autoridad": "Microsoft (support.microsoft.com/es-es)",
+  "fecha_actualizacion": "20261130",
+  "descargado": "2026-11-30T19:32:05",
+  "bloques": [
+    {
+      "id": "s001",
+      "titulo": "Apartado 1. Métodos abreviados de teclado de Excel",
+      "archivo": "s001.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "a4cc355c27e6b63e"
+    },
+    {
+      "id": "s002",
+      "titulo": "Apartado 2. Contenido",
+      "archivo": "s002.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "10476e374cc3196c"
+    },
+    {
+      "id": "s003",
+      "titulo": "Apartado 3. Métodos abreviados de teclado más usados",
+      "archivo": "s003.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "0c1b9165b9fdb927"
+    },
+    {
+      "id": "s004",
+      "titulo": "Apartado 4. Métodos abreviados de teclado de la cinta",
+      "archivo": "s004.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "9e04a1165f9e4b49"
+    },
+    {
+      "id": "s005",
+      "titulo": "Apartado 5. Usar las teclas de acceso para las pestañas de la cinta de opciones",
+      "archivo": "s005.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "b5c22bf0343188db"
+    },
+    {
+      "id": "s006",
+      "titulo": "Apartado 6. Trabajar en la cinta de opciones con el teclado",
+      "archivo": "s006.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "e1589ab7d9158db0"
+    },
+    {
+      "id": "s007",
+      "titulo": "Apartado 7. Métodos abreviados de teclado para navegar por celdas",
+      "archivo": "s007.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "9cc6a4a2cead48b0"
+    },
+    {
+      "id": "s008",
+      "titulo": "Apartado 8. Métodos abreviados de teclado para dar formato a celdas",
+      "archivo": "s008.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "4b379a3e1a844571"
+    },
+    {
+      "id": "s009",
+      "titulo": "Apartado 9. Métodos abreviados de teclado en el cuadro de diálogo Pegado especial en Excel",
+      "archivo": "s009.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "2073271414fee1c2"
+    },
+    {
+      "id": "s010",
+      "titulo": "Apartado 10. Métodos abreviados de teclado para realizar selecciones y acciones",
+      "archivo": "s010.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "f656c765c2fdc06a"
+    },
+    {
+      "id": "s011",
+      "titulo": "Apartado 11. Métodos abreviados de teclado para trabajar con datos, funciones y la barra de fórmulas",
+      "archivo": "s011.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "2ec3007b5e7d29d7"
+    },
+    {
+      "id": "s012",
+      "titulo": "Apartado 12. Métodos abreviados de teclado para actualizar datos externos",
+      "archivo": "s012.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "ed0464662603ffa1"
+    },
+    {
+      "id": "s013",
+      "titulo": "Apartado 13. Métodos abreviados de teclado y accesibilidad en Power Pivot",
+      "archivo": "s013.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "51203a8ee3db6d5e"
+    },
+    {
+      "id": "s014",
+      "titulo": "Apartado 14. Copilot en Excel",
+      "archivo": "s014.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "a9c62cc506446226"
+    },
+    {
+      "id": "s015",
+      "titulo": "Apartado 15. Teclas de función",
+      "archivo": "s015.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "619566256877867c"
+    },
+    {
+      "id": "s016",
+      "titulo": "Apartado 16. Otras teclas de método abreviado útiles",
+      "archivo": "s016.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "7626b1fffec65f66"
+    },
+    {
+      "id": "s017",
+      "titulo": "Apartado 17. Vea también",
+      "archivo": "s017.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "781dcfca742da192"
+    },
+    {
+      "id": "s018",
+      "titulo": "Apartado 18. Contenido",
+      "archivo": "s018.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "2bcab92ea902c63e"
+    },
+    {
+      "id": "s019",
+      "titulo": "Apartado 19. Métodos abreviados de teclado más usados",
+      "archivo": "s019.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "71e748ed5ecf9ac6"
+    },
+    {
+      "id": "s020",
+      "titulo": "Apartado 20. Conflictos entre métodos abreviados",
+      "archivo": "s020.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "854fa489784809d8"
+    },
+    {
+      "id": "s021",
+      "titulo": "Apartado 21. Cambiar las preferencias del sistema para los métodos abreviados de teclado con el mouse",
+      "archivo": "s021.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "ee8bceb518214f9b"
+    },
+    {
+      "id": "s022",
+      "titulo": "Apartado 22. Trabajar en ventanas y cuadros de diálogo",
+      "archivo": "s022.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "790b06afd833edc8"
+    },
+    {
+      "id": "s023",
+      "titulo": "Apartado 23. Moverse y desplazarse por una hoja o un libro",
+      "archivo": "s023.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "08ed6bdd6203e940"
+    },
+    {
+      "id": "s024",
+      "titulo": "Apartado 24. Escribir datos en una hoja",
+      "archivo": "s024.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "a2e4602f05b3a645"
+    },
+    {
+      "id": "s025",
+      "titulo": "Apartado 25. Trabajar en celdas o la barra de fórmulas",
+      "archivo": "s025.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "f84775d024f4bbff"
+    },
+    {
+      "id": "s026",
+      "titulo": "Apartado 26. Dar formato y editar datos",
+      "archivo": "s026.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "8874e8e87fa9bafa"
+    },
+    {
+      "id": "s027",
+      "titulo": "Apartado 27. Seleccionar celdas, columnas o filas",
+      "archivo": "s027.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "67555fcafe27affd"
+    },
+    {
+      "id": "s028",
+      "titulo": "Apartado 28. Trabajar con una selección",
+      "archivo": "s028.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "5c36be18b4c10371"
+    },
+    {
+      "id": "s029",
+      "titulo": "Apartado 29. Usar gráficos",
+      "archivo": "s029.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "89406fa93b8b1948"
+    },
+    {
+      "id": "s030",
+      "titulo": "Apartado 30. Ordenar, filtrar y usar informes de tabla dinámica",
+      "archivo": "s030.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "e936f05705040e42"
+    },
+    {
+      "id": "s031",
+      "titulo": "Apartado 31. Datos del esquema",
+      "archivo": "s031.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "13e4c2a0e302fd55"
+    },
+    {
+      "id": "s032",
+      "titulo": "Apartado 32. Copilot en Excel",
+      "archivo": "s032.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "f86022c6ba3ab31f"
+    },
+    {
+      "id": "s033",
+      "titulo": "Apartado 33. Usar métodos abreviados de tecla de función",
+      "archivo": "s033.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "9af1c49cb60ebfa1"
+    },
+    {
+      "id": "s034",
+      "titulo": "Apartado 34. Cambiar las preferencias de tecla de función con el mouse",
+      "archivo": "s034.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "2696164c0de73496"
+    },
+    {
+      "id": "s035",
+      "titulo": "Apartado 35. Dibujo",
+      "archivo": "s035.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "b660ce5948277594"
+    },
+    {
+      "id": "s036",
+      "titulo": "Apartado 36. Vea también",
+      "archivo": "s036.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "a0c554f5df62ac9a"
+    },
+    {
+      "id": "s037",
+      "titulo": "Apartado 37. Contenido",
+      "archivo": "s037.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "6e53021cf27e0d86"
+    },
+    {
+      "id": "s038",
+      "titulo": "Apartado 38. Navegar por la hoja de cálculo",
+      "archivo": "s038.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "955c036614d8c798"
+    },
+    {
+      "id": "s039",
+      "titulo": "Apartado 39. Dar formato y editar datos",
+      "archivo": "s039.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "d26c474105cdf064"
+    },
+    {
+      "id": "s040",
+      "titulo": "Apartado 40. Trabajar en celdas o la barra de fórmulas",
+      "archivo": "s040.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "0095f6f72b3c5b70"
+    },
+    {
+      "id": "s041",
+      "titulo": "Apartado 41. Vea también",
+      "archivo": "s041.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "9f067cff4af5d53b"
+    },
+    {
+      "id": "s042",
+      "titulo": "Apartado 42. Contenido",
+      "archivo": "s042.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "4d0bae9964098994"
+    },
+    {
+      "id": "s043",
+      "titulo": "Apartado 43. Navegar por la hoja de cálculo",
+      "archivo": "s043.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "966ab92f506df287"
+    },
+    {
+      "id": "s044",
+      "titulo": "Apartado 44. Trabajar con celdas",
+      "archivo": "s044.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "c1f341d25e21d060"
+    },
+    {
+      "id": "s045",
+      "titulo": "Apartado 45. Vea también",
+      "archivo": "s045.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "51f33273443ab271"
+    },
+    {
+      "id": "s046",
+      "titulo": "Apartado 46. En este artículo",
+      "archivo": "s046.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "aed18fcb68e88872"
+    },
+    {
+      "id": "s047",
+      "titulo": "Apartado 47. Sugerencias rápidas para el uso de métodos abreviados de teclado con Excel para la Web",
+      "archivo": "s047.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "96366674078c8014"
+    },
+    {
+      "id": "s048",
+      "titulo": "Apartado 48. Métodos abreviados de teclado más usados",
+      "archivo": "s048.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "c8a345a69a8143c3"
+    },
+    {
+      "id": "s049",
+      "titulo": "Apartado 49. Teclas de acceso: Métodos abreviados para usar la cinta",
+      "archivo": "s049.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "685e9d3b9fb33561"
+    },
+    {
+      "id": "s050",
+      "titulo": "Apartado 50. Ir a las teclas de acceso de la cinta de opciones",
+      "archivo": "s050.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "77138e703e23437a"
+    },
+    {
+      "id": "s051",
+      "titulo": "Apartado 51. Trabajar en las pestañas y los menús de la cinta",
+      "archivo": "s051.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "b2799383e2ad5b88"
+    },
+    {
+      "id": "s052",
+      "titulo": "Apartado 52. Métodos abreviados de teclado para la edición de celdas",
+      "archivo": "s052.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "6dc731836e57d9bd"
+    },
+    {
+      "id": "s053",
+      "titulo": "Apartado 53. Métodos abreviados de teclado para la inserción de datos",
+      "archivo": "s053.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "5efb3f83f9736682"
+    },
+    {
+      "id": "s054",
+      "titulo": "Apartado 54. Métodos abreviados de teclado para la edición de datos en celdas",
+      "archivo": "s054.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "a83257299ae40108"
+    },
+    {
+      "id": "s055",
+      "titulo": "Apartado 55. Métodos abreviados de teclado para dar formato a celdas",
+      "archivo": "s055.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "a3c212e838bbc78e"
+    },
+    {
+      "id": "s056",
+      "titulo": "Apartado 56. Métodos abreviados de teclado para mover y desplazarse dentro de hojas de cálculo",
+      "archivo": "s056.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "f685802670db8167"
+    },
+    {
+      "id": "s057",
+      "titulo": "Apartado 57. Métodos abreviados de teclado para trabajar con objetos",
+      "archivo": "s057.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "9029500627b615d8"
+    },
+    {
+      "id": "s058",
+      "titulo": "Apartado 58. Métodos abreviados de teclado para trabajar con celdas, filas, columnas y objetos",
+      "archivo": "s058.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "e2be7851c293e85d"
+    },
+    {
+      "id": "s059",
+      "titulo": "Apartado 59. Métodos abreviados de teclado para moverse dentro de un rango seleccionado",
+      "archivo": "s059.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "d4905a98fcb4fd0c"
+    },
+    {
+      "id": "s060",
+      "titulo": "Apartado 60. Métodos abreviados de teclado para el cálculo de datos",
+      "archivo": "s060.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "545ee0e676a9d5d1"
+    },
+    {
+      "id": "s061",
+      "titulo": "Apartado 61. Copilot en Excel",
+      "archivo": "s061.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "7382edc4da5d4757"
+    },
+    {
+      "id": "s062",
+      "titulo": "Apartado 62. Menú de accesos directos de accesibilidad",
+      "archivo": "s062.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "99ae6fd44982eea6"
+    },
+    {
+      "id": "s063",
+      "titulo": "Apartado 63. Controlar métodos abreviados de teclado en Microsoft Excel en la Web reemplazando los métodos abreviados de teclado del explorador",
+      "archivo": "s063.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "8fdf8b7c9af202ac"
+    },
+    {
+      "id": "s064",
+      "titulo": "Apartado 64. Vea también",
+      "archivo": "s064.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "36e3f4a1c28b80fc"
+    },
+    {
+      "id": "s065",
+      "titulo": "Apartado 65. Soporte técnico para los clientes con discapacidades",
+      "archivo": "s065.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "4d02a7ea612c3f62"
+    },
+    {
+      "id": "s066",
+      "titulo": "Apartado 66. Cambiar entre referencias relativas, absolutas y mixtas",
+      "archivo": "s066.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "aa572ee6072a8191"
+    },
+    {
+      "id": "s067",
+      "titulo": "Apartado 67. Información general sobre fórmulas en Excel",
+      "archivo": "s067.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "0b6a8e6ff0b7dd26"
+    },
+    {
+      "id": "s068",
+      "titulo": "Apartado 68. Crear una fórmula que haga referencia a valores de otras celdas",
+      "archivo": "s068.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "de366a024ab15972"
+    },
+    {
+      "id": "s069",
+      "titulo": "Apartado 69. Ver una fórmula",
+      "archivo": "s069.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "4ec16fce83fc1d2f"
+    },
+    {
+      "id": "s070",
+      "titulo": "Apartado 70. Escribir una fórmula que contiene una función integrada",
+      "archivo": "s070.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "dadd3a1c9f18ec92"
+    },
+    {
+      "id": "s071",
+      "titulo": "Apartado 71. Descargar el libro Tutorial sobre fórmulas",
+      "archivo": "s071.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "0d71fc51bbb32ede"
+    },
+    {
+      "id": "s072",
+      "titulo": "Apartado 72. Análisis detallado de las fórmulas",
+      "archivo": "s072.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "2f6dff4a0db8ebf1"
+    },
+    {
+      "id": "s073",
+      "titulo": "Apartado 73. Las partes de una fórmula de Excel",
+      "archivo": "s073.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "9bfdc1b124708369"
+    },
+    {
+      "id": "s074",
+      "titulo": "Apartado 74. Usar constantes en fórmulas de Excel",
+      "archivo": "s074.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "a147a0e273b95792"
+    },
+    {
+      "id": "s075",
+      "titulo": "Apartado 75. Usar referencias en fórmulas de Excel",
+      "archivo": "s075.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "7a692fd583facbed"
+    },
+    {
+      "id": "s076",
+      "titulo": "Apartado 76. Estilo de referencia A1",
+      "archivo": "s076.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "c1e172703c65f67c"
+    },
+    {
+      "id": "s077",
+      "titulo": "Apartado 77. Hacer referencia a una celda o un rango de celdas de otra hoja de cálculo del mismo libro",
+      "archivo": "s077.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "4e7f03e23616db6f"
+    },
+    {
+      "id": "s078",
+      "titulo": "Apartado 78. Diferencia entre referencias absolutas, relativas y mixtas",
+      "archivo": "s078.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "e3b0c44298fc1c14"
+    },
+    {
+      "id": "s079",
+      "titulo": "Apartado 79. Referencias relativas",
+      "archivo": "s079.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "e00a86df9b628fa8"
+    },
+    {
+      "id": "s080",
+      "titulo": "Apartado 80. Referencias absolutas",
+      "archivo": "s080.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "b2c34b9df1a920a6"
+    },
+    {
+      "id": "s081",
+      "titulo": "Apartado 81. Referencias mixtas",
+      "archivo": "s081.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "8aecfe15be86fea5"
+    },
+    {
+      "id": "s082",
+      "titulo": "Apartado 82. Estilo de referencia 3D",
+      "archivo": "s082.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "e3b0c44298fc1c14"
+    },
+    {
+      "id": "s083",
+      "titulo": "Apartado 83. Hacer referencia de manera conveniente a varias hojas de cálculo",
+      "archivo": "s083.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "05933283c74a4f79"
+    },
+    {
+      "id": "s084",
+      "titulo": "Apartado 84. Qué ocurre cuando se mueven, copian, insertan o eliminan hojas de cálculo",
+      "archivo": "s084.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "ff655568e1714802"
+    },
+    {
+      "id": "s085",
+      "titulo": "Apartado 85. Estilo de referencia F1C1",
+      "archivo": "s085.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "8886d0fd66e6839e"
+    },
+    {
+      "id": "s086",
+      "titulo": "Apartado 86. ¿Necesitas más ayuda?",
+      "archivo": "s086.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "657e0900865d14d8"
+    },
+    {
+      "id": "s087",
+      "titulo": "Apartado 87. Consulte también",
+      "archivo": "s087.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "f9622f0226993b10"
+    },
+    {
+      "id": "s088",
+      "titulo": "Apartado 88. SI (función SI)",
+      "archivo": "s088.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "69f46bcc66840349"
+    },
+    {
+      "id": "s089",
+      "titulo": "Apartado 89. Sintaxis",
+      "archivo": "s089.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "aac315685389c1a2"
+    },
+    {
+      "id": "s090",
+      "titulo": "Apartado 90. Ejemplos sencillos de SI",
+      "archivo": "s090.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "f4fe0bf05f6eda4a"
+    },
+    {
+      "id": "s091",
+      "titulo": "Apartado 91. Problemas comunes",
+      "archivo": "s091.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "c1105fe58c6df274"
+    },
+    {
+      "id": "s092",
+      "titulo": "Apartado 92. ¿Necesitas más ayuda?",
+      "archivo": "s092.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "a9a31b000e89a6b7"
+    },
+    {
+      "id": "s093",
+      "titulo": "Apartado 93. Función SUMAR.SI",
+      "archivo": "s093.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "86eb048acdbf2fbd"
+    },
+    {
+      "id": "s094",
+      "titulo": "Apartado 94. Sintaxis",
+      "archivo": "s094.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "8cd959d62f500b95"
+    },
+    {
+      "id": "s095",
+      "titulo": "Apartado 95. Ejemplos",
+      "archivo": "s095.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "cbb05c54e5ca9a52"
+    },
+    {
+      "id": "s096",
+      "titulo": "Apartado 96. Función CONSULTAV",
+      "archivo": "s096.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "5df90d40e78c3636"
+    },
+    {
+      "id": "s097",
+      "titulo": "Apartado 97. Detalles técnicos",
+      "archivo": "s097.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "39d0e33ed0a3e4c8"
+    },
+    {
+      "id": "s098",
+      "titulo": "Apartado 98. Primeros pasos",
+      "archivo": "s098.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "8fa91f49e0b43071"
+    },
+    {
+      "id": "s099",
+      "titulo": "Apartado 99. Ejemplos",
+      "archivo": "s099.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "004e4c1fedb4e360"
+    },
+    {
+      "id": "s100",
+      "titulo": "Apartado 100. Ejemplo 1",
+      "archivo": "s100.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "e3b0c44298fc1c14"
+    },
+    {
+      "id": "s101",
+      "titulo": "Apartado 101. Ejemplo 2",
+      "archivo": "s101.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "e3b0c44298fc1c14"
+    },
+    {
+      "id": "s102",
+      "titulo": "Apartado 102. Ejemplo 3",
+      "archivo": "s102.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "e3b0c44298fc1c14"
+    },
+    {
+      "id": "s103",
+      "titulo": "Apartado 103. Ejemplo 4",
+      "archivo": "s103.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "e3b0c44298fc1c14"
+    },
+    {
+      "id": "s104",
+      "titulo": "Apartado 104. Ejemplo 5",
+      "archivo": "s104.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "e3b0c44298fc1c14"
+    },
+    {
+      "id": "s105",
+      "titulo": "Apartado 105. Problemas comunes",
+      "archivo": "s105.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "0d3425ba05f3d13f"
+    },
+    {
+      "id": "s106",
+      "titulo": "Apartado 106. Prácticas recomendadas",
+      "archivo": "s106.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "39066a2977d33deb"
+    },
+    {
+      "id": "s107",
+      "titulo": "Apartado 107. ¿Necesitas más ayuda?",
+      "archivo": "s107.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "837f408062288766"
+    },
+    {
+      "id": "s108",
+      "titulo": "Apartado 108. Contar números o fechas a partir de una condición en Excel",
+      "archivo": "s108.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "61ad04ad5c928a16"
+    },
+    {
+      "id": "s109",
+      "titulo": "Apartado 109. Ejemplo",
+      "archivo": "s109.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "b8321bd39dfc0f8d"
+    },
+    {
+      "id": "s110",
+      "titulo": "Apartado 110. Filtrar datos de una tabla o un rango en Excel",
+      "archivo": "s110.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "3e596cbb592a5452"
+    },
+    {
+      "id": "s111",
+      "titulo": "Apartado 111. Filtrar un rango de datos",
+      "archivo": "s111.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "73e9b8d1c3db0d78"
+    },
+    {
+      "id": "s112",
+      "titulo": "Apartado 112. Filtrar datos en una tabla",
+      "archivo": "s112.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "33a908cb4c3af178"
+    },
+    {
+      "id": "s113",
+      "titulo": "Apartado 113. Artículos relacionados",
+      "archivo": "s113.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "b3f80f2cd18eb991"
+    },
+    {
+      "id": "s114",
+      "titulo": "Apartado 114. Más información sobre el filtrado",
+      "archivo": "s114.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "dba1082a1fed6221"
+    },
+    {
+      "id": "s115",
+      "titulo": "Apartado 115. Filtrar datos en una tabla",
+      "archivo": "s115.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "b17d20b55bd98ec4"
+    },
+    {
+      "id": "s116",
+      "titulo": "Apartado 116. Filtrar un rango de datos",
+      "archivo": "s116.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "85a4424444506361"
+    },
+    {
+      "id": "s117",
+      "titulo": "Apartado 117. Opciones de filtrado para tablas o rangos",
+      "archivo": "s117.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "c03ec1b3f4912c99"
+    },
+    {
+      "id": "s118",
+      "titulo": "Apartado 118. Para borrar un filtro de una columna",
+      "archivo": "s118.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "001624c452ce9cd3"
+    },
+    {
+      "id": "s119",
+      "titulo": "Apartado 119. Para quitar todos los filtros de una tabla o rango",
+      "archivo": "s119.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "65555d79071f3304"
+    },
+    {
+      "id": "s120",
+      "titulo": "Apartado 120. Filtrar el conjunto de valores superior o inferior",
+      "archivo": "s120.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "500a0f948e75d77b"
+    },
+    {
+      "id": "s121",
+      "titulo": "Apartado 121. Filtrar por un número específico o un rango de números",
+      "archivo": "s121.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "33b9222e0d7e2714"
+    },
+    {
+      "id": "s122",
+      "titulo": "Apartado 122. Filtrar por color de fuente, color de celda o conjuntos de iconos",
+      "archivo": "s122.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "6781587b4934e5de"
+    },
+    {
+      "id": "s123",
+      "titulo": "Apartado 123. Filtrar celdas en blanco",
+      "archivo": "s123.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "6de9c1cb4baa0e31"
+    },
+    {
+      "id": "s124",
+      "titulo": "Apartado 124. Filtrar por un texto determinado",
+      "archivo": "s124.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "c2de4261ca667904"
+    },
+    {
+      "id": "s125",
+      "titulo": "Apartado 125. Filtrar por el principio o el final de una línea de texto",
+      "archivo": "s125.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "daf7d454dea8bd1b"
+    },
+    {
+      "id": "s126",
+      "titulo": "Apartado 126. Usar caracteres comodín para filtrar",
+      "archivo": "s126.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "a5efdd0b34f3047f"
+    },
+    {
+      "id": "s127",
+      "titulo": "Apartado 127. Quitar o volver a aplicar un filtro",
+      "archivo": "s127.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "419349f783f6daf4"
+    },
+    {
+      "id": "s128",
+      "titulo": "Apartado 128. Más información sobre el filtrado",
+      "archivo": "s128.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "48ab3f4e1bb51561"
+    },
+    {
+      "id": "s129",
+      "titulo": "Apartado 129. ¿Necesitas más ayuda?",
+      "archivo": "s129.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "60292e28ab8b898e"
+    },
+    {
+      "id": "s130",
+      "titulo": "Apartado 130. Crear una tabla dinámica para analizar datos de una hoja de cálculo",
+      "archivo": "s130.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "9148907b9998ba02"
+    },
+    {
+      "id": "s131",
+      "titulo": "Apartado 131. Crear una tabla dinámica en Excel para Windows",
+      "archivo": "s131.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "ff324b2f02167cb9"
+    },
+    {
+      "id": "s132",
+      "titulo": "Apartado 132. Tablas dinámicas de otros orígenes",
+      "archivo": "s132.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "ba2c580a4d85b225"
+    },
+    {
+      "id": "s133",
+      "titulo": "Apartado 133. Creación de la tabla dinámica",
+      "archivo": "s133.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "da56832e0b2bf2b3"
+    },
+    {
+      "id": "s134",
+      "titulo": "Apartado 134. Actualización de las tablas dinámicas",
+      "archivo": "s134.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "58c0c96f993a3b94"
+    },
+    {
+      "id": "s135",
+      "titulo": "Apartado 135. Trabajar con valores de tabla dinámica",
+      "archivo": "s135.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "35cfd4e5c953198f"
+    },
+    {
+      "id": "s136",
+      "titulo": "Apartado 136. Insertar una tabla dinámica",
+      "archivo": "s136.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "8e6e40d5e8639e02"
+    },
+    {
+      "id": "s137",
+      "titulo": "Apartado 137. Cambiar el origen de los datos",
+      "archivo": "s137.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "fc89ffe0d80c1a35"
+    },
+    {
+      "id": "s138",
+      "titulo": "Apartado 138. Trabajar con el panel Campos de tabla dinámica",
+      "archivo": "s138.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "38d4af27159d92d4"
+    },
+    {
+      "id": "s139",
+      "titulo": "Apartado 139. Trabajar con valores de tabla dinámica",
+      "archivo": "s139.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "a13b6a39f7e2f84a"
+    },
+    {
+      "id": "s140",
+      "titulo": "Apartado 140. Actualización de las tablas dinámicas",
+      "archivo": "s140.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "57848d63dc94b880"
+    },
+    {
+      "id": "s141",
+      "titulo": "Apartado 141. Eliminar una tabla dinámica",
+      "archivo": "s141.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "f81f7596f0f50969"
+    },
+    {
+      "id": "s142",
+      "titulo": "Apartado 142. Antes de empezar",
+      "archivo": "s142.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "28679b03055282e5"
+    },
+    {
+      "id": "s143",
+      "titulo": "Apartado 143. Crear mediante una tabla dinámica recomendada",
+      "archivo": "s143.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "66ed3c23a9b3d4b7"
+    },
+    {
+      "id": "s144",
+      "titulo": "Apartado 144. Crear manualmente una tabla dinámica",
+      "archivo": "s144.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "87d7a7c90672aa4d"
+    },
+    {
+      "id": "s145",
+      "titulo": "Apartado 145. Trabajar con la lista de campos de tabla dinámica",
+      "archivo": "s145.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "df7b67fbb1099019"
+    },
+    {
+      "id": "s146",
+      "titulo": "Apartado 146. Valores de tabla dinámica",
+      "archivo": "s146.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "c426c1e3538e2293"
+    },
+    {
+      "id": "s147",
+      "titulo": "Apartado 147. Actualización de las tablas dinámicas",
+      "archivo": "s147.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "320ae4ec6e3ffa2e"
+    },
+    {
+      "id": "s148",
+      "titulo": "Apartado 148. Eliminar una tabla dinámica",
+      "archivo": "s148.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "5886b820c0e220fc"
+    },
+    {
+      "id": "s149",
+      "titulo": "Apartado 149. Crear una tabla dinámica en Excel en iPad",
+      "archivo": "s149.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "325743d084e995fe"
+    },
+    {
+      "id": "s150",
+      "titulo": "Apartado 150. Trabajar con la lista de campos de tabla dinámica",
+      "archivo": "s150.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "8f28ac0837f233f5"
+    },
+    {
+      "id": "s151",
+      "titulo": "Apartado 151. Actualización de las tablas dinámicas",
+      "archivo": "s151.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "a4d94b37ba32312f"
+    },
+    {
+      "id": "s152",
+      "titulo": "Apartado 152. Eliminar una tabla dinámica",
+      "archivo": "s152.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "c2f997f2ffddfffe"
+    },
+    {
+      "id": "s153",
+      "titulo": "Apartado 153. Sugerencias y trucos sobre el formato de datos",
+      "archivo": "s153.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "c0521d2a02a8e7da"
+    },
+    {
+      "id": "s154",
+      "titulo": "Apartado 154. ¿Necesitas más ayuda?",
+      "archivo": "s154.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "657e0900865d14d8"
+    },
+    {
+      "id": "s155",
+      "titulo": "Apartado 155. Microsoft Privacy Policy",
+      "archivo": "s155.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "a64b10509b3058b1"
+    },
+    {
+      "id": "s156",
+      "titulo": "Apartado 156. Artículos relacionados",
+      "archivo": "s156.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "d06389a33b1b8d96"
+    },
+    {
+      "id": "s157",
+      "titulo": "Apartado 157. Utilice el formato condicional para resaltar la información en Excel",
+      "archivo": "s157.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "65a87608b39ac5f4"
+    },
+    {
+      "id": "s158",
+      "titulo": "Apartado 158. Aplicar formato condicional a un informe de tabla dinámica",
+      "archivo": "s158.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "6358b72101d5aa0a"
+    },
+    {
+      "id": "s159",
+      "titulo": "Apartado 159. Usar el Análisis rápido para aplicar formato condicional en Excel",
+      "archivo": "s159.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "92930eb5786f13bd"
+    },
+    {
+      "id": "s160",
+      "titulo": "Apartado 160. Descargar un libro de ejemplo",
+      "archivo": "s160.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "f7cf0732b57d0b7d"
+    },
+    {
+      "id": "s161",
+      "titulo": "Apartado 161. Aplicar formato a las celdas empleando una escala de dos colores",
+      "archivo": "s161.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "016970dfcc26e5a2"
+    },
+    {
+      "id": "s162",
+      "titulo": "Apartado 162. Aplicar formato a las celdas empleando una escala de tres colores en Excel",
+      "archivo": "s162.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "9ed21fb1d233733b"
+    },
+    {
+      "id": "s163",
+      "titulo": "Apartado 163. Aplicar formato a las celdas usando barras de datos",
+      "archivo": "s163.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "33aca9ab9b3b4961"
+    },
+    {
+      "id": "s164",
+      "titulo": "Apartado 164. Aplicar formato a las celdas empleando un conjunto de iconos",
+      "archivo": "s164.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "29f2a4ddb3a6c485"
+    },
+    {
+      "id": "s165",
+      "titulo": "Apartado 165. Aplicar formato a las celdas que contienen valores de texto, número, o fecha y hora",
+      "archivo": "s165.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "275314832fb1d4dc"
+    },
+    {
+      "id": "s166",
+      "titulo": "Apartado 166. Aplicar formato únicamente a los valores de rango inferior o superior",
+      "archivo": "s166.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "50184d245d1292c4"
+    },
+    {
+      "id": "s167",
+      "titulo": "Apartado 167. Aplicar formato a los valores por encima o por debajo del promedio",
+      "archivo": "s167.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "7e3b09e98f6bf24c"
+    },
+    {
+      "id": "s168",
+      "titulo": "Apartado 168. Aplicar formato únicamente a los valores únicos o duplicados",
+      "archivo": "s168.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "9524c8acd6655c71"
+    },
+    {
+      "id": "s169",
+      "titulo": "Apartado 169. Establecer sus propias reglas de formato condicional.",
+      "archivo": "s169.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "10fff25a90b4721d"
+    },
+    {
+      "id": "s170",
+      "titulo": "Apartado 170. Usar una fórmula que determine las celdas para aplicar formato",
+      "archivo": "s170.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "a8d8257bb96b6c0e"
+    },
+    {
+      "id": "s171",
+      "titulo": "Apartado 171. Copiar y pegar el formato condicional",
+      "archivo": "s171.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "518feadd3890bd3f"
+    },
+    {
+      "id": "s172",
+      "titulo": "Apartado 172. Encontrar celdas con formato condicional",
+      "archivo": "s172.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "8b8c84f6a38ac7b1"
+    },
+    {
+      "id": "s173",
+      "titulo": "Apartado 173. Administrar reglas de formato condicional",
+      "archivo": "s173.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "04018d6de939d004"
+    },
+    {
+      "id": "s174",
+      "titulo": "Apartado 174. Editar el orden en el que se evalúan las reglas de formato condicional",
+      "archivo": "s174.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "cc215db558a9238a"
+    },
+    {
+      "id": "s175",
+      "titulo": "Apartado 175. Borrar formato condicional",
+      "archivo": "s175.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "99291a8d7926c83b"
+    },
+    {
+      "id": "s176",
+      "titulo": "Apartado 176. Agregar una nueva regla de formato condicional",
+      "archivo": "s176.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "acc659c54406811a"
+    },
+    {
+      "id": "s177",
+      "titulo": "Apartado 177. Editar una regla de formato condicional",
+      "archivo": "s177.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "07abe430fd9afb36"
+    },
+    {
+      "id": "s178",
+      "titulo": "Apartado 178. Administrar reglas de formato condicional",
+      "archivo": "s178.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "40bd90f1c52ef65b"
+    },
+    {
+      "id": "s179",
+      "titulo": "Apartado 179. Usar una fórmula que determine las celdas para aplicar formato",
+      "archivo": "s179.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "8ea40caa54fa5de9"
+    },
+    {
+      "id": "s180",
+      "titulo": "Apartado 180. Borrar formato condicional",
+      "archivo": "s180.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "12e6a3dd0844ca98"
+    },
+    {
+      "id": "s181",
+      "titulo": "Apartado 181. Aplicar formato a las celdas empleando una escala de color",
+      "archivo": "s181.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "00336dab443d51c2"
+    },
+    {
+      "id": "s182",
+      "titulo": "Apartado 182. Aplicar formato a las celdas usando barras de datos",
+      "archivo": "s182.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "19743661ded83642"
+    },
+    {
+      "id": "s183",
+      "titulo": "Apartado 183. Aplicar formato a las celdas empleando un conjunto de iconos",
+      "archivo": "s183.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "f9ea2c1381663ace"
+    },
+    {
+      "id": "s184",
+      "titulo": "Apartado 184. Aplicar formato solo a las celdas que contienen valores de texto, número o fecha y hora",
+      "archivo": "s184.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "d94f756b29fca1e9"
+    },
+    {
+      "id": "s185",
+      "titulo": "Apartado 185. Aplicar formato únicamente a los valores de rango inferior o superior",
+      "archivo": "s185.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "bb97ead11858726f"
+    },
+    {
+      "id": "s186",
+      "titulo": "Apartado 186. Aplicar formato a los valores por encima o por debajo del promedio",
+      "archivo": "s186.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "1285e4d7c9c29b19"
+    },
+    {
+      "id": "s187",
+      "titulo": "Apartado 187. Aplicar formato únicamente a los valores únicos o duplicados",
+      "archivo": "s187.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "265af7201923d815"
+    },
+    {
+      "id": "s188",
+      "titulo": "Apartado 188. Copiar y pegar el formato condicional",
+      "archivo": "s188.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "fe9e98e958eea184"
+    },
+    {
+      "id": "s189",
+      "titulo": "Apartado 189. ¿Necesitas más ayuda?",
+      "archivo": "s189.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "657e0900865d14d8"
+    },
+    {
+      "id": "s190",
+      "titulo": "Apartado 190. Consulte también",
+      "archivo": "s190.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "3a68a86286e5068f"
+    }
+  ]
+}

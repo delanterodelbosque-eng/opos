@@ -1,0 +1,77 @@
+{
+  "generado": "2026-11-30T14:08:33",
+  "articulos": {
+    "ce:a1": {
+      "norma": "ce",
+      "norma_nombre": "Constitución Española de 1978",
+      "titulo": "Artículo 1",
+      "texto": "1. España se constituye en un Estado social y democrático de Derecho, que propugna como valores superiores de su ordenamiento jurídico la libertad, la justicia, la igualdad y el pluralismo político.\n\n2. La soberanía nacional reside en el pueblo español, del que emanan los poderes del Estado.\n\n3. La forma política del Estado español es la Monarquía parlamentaria.\n\n[DEMO: extracto tecleado para la demostración; en el proyecto se usa el texto descargado del BOE]",
+      "version": "demo",
+      "url": null
+    },
+    "ce:a140": {
+      "norma": "ce",
+      "norma_nombre": "Constitución Española de 1978",
+      "titulo": "Artículo 140",
+      "texto": "La Constitución garantiza la autonomía de los municipios. Estos gozarán de personalidad jurídica plena. Su gobierno y administración corresponden a sus respectivos Ayuntamientos, integrados por los Alcaldes y los Concejales. Los Concejales serán elegidos por los vecinos del municipio mediante sufragio universal, igual, libre, directo y secreto, en la forma establecida por la ley. Los Alcaldes serán elegidos por los Concejales o por los vecinos. La ley regulará las condiciones en las que proceda el régimen del concejo abierto.\n\n[DEMO: extracto tecleado para la demostración; en el proyecto se usa el texto descargado del BOE]",
+      "version": "demo",
+      "url": null
+    },
+    "lbrl:a20": {
+      "norma": "lbrl",
+      "norma_nombre": "Ley 7/1985, Reguladora de las Bases del Régimen Local",
+      "titulo": "Artículo 20",
+      "texto": "1. La organización municipal responde a las siguientes reglas:\n\na) El Alcalde, los Tenientes de Alcalde y el Pleno existen en todos los ayuntamientos.\n\nb) La Junta de Gobierno Local existe en todos los municipios con población superior a 5.000 habitantes y en los de menos, cuando así lo disponga su reglamento orgánico o así lo acuerde el Pleno de su ayuntamiento.\n\n[…]\n\n[DEMO: extracto tecleado para la demostración; en el proyecto se usa el texto descargado del BOE]",
+      "version": "demo",
+      "url": null
+    },
+    "trebep:a8": {
+      "norma": "trebep",
+      "norma_nombre": "RDLeg 5/2015, texto refundido del Estatuto Básico del Empleado Público",
+      "titulo": "Artículo 8. Concepto y clases de empleados públicos",
+      "texto": "[…]\n\n2. Los empleados públicos se clasifican en:\n\na) Funcionarios de carrera.\n\nb) Funcionarios interinos.\n\nc) Personal laboral, ya sea fijo, por tiempo indefinido o temporal.\n\nd) Personal eventual.\n\n[DEMO: extracto tecleado para la demostración; en el proyecto se usa el texto descargado del BOE]",
+      "version": "demo",
+      "url": null
+    },
+    "ley39-2015:a30": {
+      "norma": "ley39-2015",
+      "norma_nombre": "Ley 39/2015, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "titulo": "Artículo 30. Cómputo de plazos",
+      "texto": "[…]\n\n2. Siempre que por Ley o en el Derecho de la Unión Europea no se exprese otro cómputo, cuando los plazos se señalen por días, se entiende que éstos son hábiles, excluyéndose del cómputo los sábados, los domingos y los declarados festivos. […]\n\n4. Si el plazo se fija en meses o años, éstos se computarán a partir del día siguiente a aquel en que tenga lugar la notificación o publicación del acto de que se trate, o desde el siguiente a aquel en que se produzca la estimación o desestimación por silencio administrativo. El plazo concluirá el mismo día en que se produjo la notificación, publicación o silencio administrativo en el mes o el año de vencimiento. Si en el mes de vencimiento no hubiera día equivalente a aquel en que comienza el cómputo, se entenderá que el plazo expira el último día del mes. […]\n\n[DEMO: extracto tecleado para la demostración; en el proyecto se usa el texto descargado del BOE]",
+      "version": "demo",
+      "url": null
+    },
+    "ley39-2015:a21": {
+      "norma": "ley39-2015",
+      "norma_nombre": "Ley 39/2015, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "titulo": "Artículo 21. Obligación de resolver",
+      "texto": "1. La Administración está obligada a dictar resolución expresa y a notificarla en todos los procedimientos cualquiera que sea su forma de iniciación. […]\n\n2. El plazo máximo en el que debe notificarse la resolución expresa será el fijado por la norma reguladora del correspondiente procedimiento. Este plazo no podrá exceder de seis meses salvo que una norma con rango de Ley establezca uno mayor o así venga previsto en el Derecho de la Unión Europea.\n\n3. Cuando las normas reguladoras de los procedimientos no fijen el plazo máximo, éste será de tres meses. […]\n\n[DEMO: extracto tecleado para la demostración; en el proyecto se usa el texto descargado del BOE]",
+      "version": "demo",
+      "url": null
+    },
+    "ley39-2015:a68": {
+      "norma": "ley39-2015",
+      "norma_nombre": "Ley 39/2015, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "titulo": "Artículo 68. Subsanación y mejora de la solicitud",
+      "texto": "1. Si la solicitud de iniciación no reúne los requisitos que señala el artículo 66, y, en su caso, los que señala el artículo 67 u otros exigidos por la legislación específica aplicable, se requerirá al interesado para que, en un plazo de diez días, subsane la falta o acompañe los documentos preceptivos, con indicación de que, si así no lo hiciera, se le tendrá por desistido de su petición, previa resolución que deberá ser dictada en los términos previstos en el artículo 21. […]\n\n[DEMO: extracto tecleado para la demostración; en el proyecto se usa el texto descargado del BOE]",
+      "version": "demo",
+      "url": null
+    },
+    "ley39-2015:a122": {
+      "norma": "ley39-2015",
+      "norma_nombre": "Ley 39/2015, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "titulo": "Artículo 122. Plazos",
+      "texto": "1. El plazo para la interposición del recurso de alzada será de un mes, si el acto fuera expreso. Transcurrido dicho plazo sin haberse interpuesto el recurso, la resolución será firme a todos los efectos. […]\n\n2. El plazo máximo para dictar y notificar la resolución será de tres meses. Transcurrido este plazo sin que recaiga resolución, se podrá entender desestimado el recurso, salvo en el supuesto previsto en el artículo 24.1, tercer párrafo. […]\n\n[DEMO: extracto tecleado para la demostración; en el proyecto se usa el texto descargado del BOE]",
+      "version": "demo",
+      "url": null
+    },
+    "ley39-2015:a124": {
+      "norma": "ley39-2015",
+      "norma_nombre": "Ley 39/2015, del Procedimiento Administrativo Común de las Administraciones Públicas",
+      "titulo": "Artículo 124. Plazos",
+      "texto": "1. El plazo para la interposición del recurso de reposición será de un mes, si el acto fuera expreso. Transcurrido dicho plazo, únicamente podrá interponerse recurso contencioso-administrativo, sin perjuicio, en su caso, de la procedencia del recurso extraordinario de revisión. […]\n\n2. El plazo máximo para dictar y notificar la resolución del recurso será de un mes. […]\n\n[DEMO: extracto tecleado para la demostración; en el proyecto se usa el texto descargado del BOE]",
+      "version": "demo",
+      "url": null
+    }
+  }
+}

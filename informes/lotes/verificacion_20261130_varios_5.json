@@ -1,0 +1,237 @@
+[
+ {
+  "id": "OF-SAS-AUX-2025-E1-R152",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: ley39-2015 art. 35.1",
+   "explicacion": "Art. 35.1.b LPAC: deben motivarse los actos que resuelvan procedimientos de revisión de oficio, recursos administrativos y procedimientos de arbitraje. La tramitación de emergencia no está en el art. 35 (sí la de urgencia) y la admisión de pruebas no se motiva (solo el rechazo, 35.1.f).",
+   "texto_comprobado": "ley39-2015 art. 35.1"
+  }
+ },
+ {
+  "id": "OF-SAS-AUX-2025-E1-R153",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin referencias: el código seguro de verificación (CSV) se define en el art. 42.b Ley 40/2015 (fuente disponible); proponer referencia ley40-2015 art. 42 y reverificar; el nombre del portafirmas es institucional de la Junta.",
+   "texto_comprobado": ""
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-001",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: ce art. 1.2",
+   "explicacion": "Art. 1.2 CE: los poderes del Estado emanan del pueblo español.",
+   "texto_comprobado": "ce art. 1.2"
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-002",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: eaa art. 55.1",
+   "explicacion": "Art. 55.1 EAA: la Comunidad tiene competencia exclusiva sobre organización, funcionamiento interno, evaluación, inspección y control de centros, servicios y establecimientos sanitarios.",
+   "texto_comprobado": "eaa art. 55.1"
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-007",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: ley1-2014-and art. 7",
+   "explicacion": "Art. 7 Ley 1/2014 de Transparencia de Andalucía: la ley reconoce el derecho de acceso a la información pública. No existe un derecho a la confidencialidad total ni un «derecho al olvido» de información pública en ese texto.",
+   "texto_comprobado": "ley1-2014-and art. 7"
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-008",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: lopdgdd art. 16",
+   "explicacion": "Art. 16 LOPDGDD: derecho a la limitación del tratamiento. El art. 13 es acceso, el 18 oposición y el 12 disposiciones generales.",
+   "texto_comprobado": "lopdgdd art. 16"
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-011",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: ley12-2007-and art. 1 (versión 20181015)",
+   "explicacion": "Art. 1 Ley 12/2007: la ley tiene por objeto hacer efectivo el derecho de igualdad de trato y oportunidades entre mujeres y hombres, para seguir avanzando hacia una sociedad más democrática, más justa y más solidaria.",
+   "texto_comprobado": "ley12-2007-and art. 1 (versión 20181015)"
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-021",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: trebep art. 8.2",
+   "explicacion": "Art. 8.2 TREBEP: los empleados públicos son funcionarios de carrera, funcionarios interinos, personal laboral (fijo, por tiempo indefinido o temporal) y personal eventual. A) y B) son ciertas.",
+   "texto_comprobado": "trebep art. 8.2"
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-022",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: trebep art. 14",
+   "explicacion": "El Capítulo I del Título III TREBEP, art. 14, recoge los derechos individuales de los empleados públicos; el art. 15 recoge los derechos individuales ejercidos colectivamente.",
+   "texto_comprobado": "trebep art. 14"
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-023",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: ley40-2015 art. 3.1",
+   "explicacion": "Art. 3.1 Ley 40/2015: las Administraciones sirven con objetividad los intereses generales y actúan de acuerdo con los principios de eficacia, jerarquía, descentralización, desconcentración y coordinación. La centralización y concentración no figuran.",
+   "texto_comprobado": "ley40-2015 art. 3.1"
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-024",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: ley39-2015 art. 4.1",
+   "explicacion": "Art. 4.1.b LPAC: son interesados quienes, sin haber iniciado el procedimiento, tengan derechos que puedan resultar afectados por la decisión. Los promotores lo son como titulares de derechos o intereses legítimos.",
+   "texto_comprobado": "ley39-2015 art. 4.1"
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-025",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: ley39-2015 art. 32.1",
+   "explicacion": "Art. 32.1 LPAC: la Administración, salvo precepto en contrario, puede conceder de oficio o a petición de los interesados una ampliación de los plazos que no exceda de la mitad de los mismos.",
+   "texto_comprobado": "ley39-2015 art. 32.1"
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-026",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: ley39-2015 art. 96.3",
+   "explicacion": "Art. 96.3 LPAC: la Administración puede desestimar la solicitud de tramitación simplificada en el plazo de cinco días desde su presentación.",
+   "texto_comprobado": "ley39-2015 art. 96.3"
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-027",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: ley39-2015 art. 126.3",
+   "explicacion": "Art. 126.3 LPAC: transcurridos tres meses desde la interposición del recurso extraordinario de revisión sin resolución expresa, se entiende desestimado, quedando expedita la vía contencioso-administrativa.",
+   "texto_comprobado": "ley39-2015 art. 126.3"
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-028",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: ley40-2015 art. 3.1.i",
+   "explicacion": "Art. 3.1.i Ley 40/2015: entre los principios generales de actuación está la economía, suficiencia y adecuación estricta de los medios a los fines institucionales.",
+   "texto_comprobado": "ley40-2015 art. 3.1.i"
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-029",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: ley40-2015 art. 17",
+   "explicacion": "Art. 17.1 Ley 40/2015: para la válida constitución del órgano colegiado se requiere la asistencia del Presidente y Secretario (o suplentes) y de la mitad, al menos, de sus miembros.",
+   "texto_comprobado": "ley40-2015 art. 17"
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-030",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: ley39-2015 art. 67.1",
+   "explicacion": "Art. 67.1 LPAC: el derecho a reclamar por responsabilidad patrimonial prescribe al año de producido el hecho o de manifestarse su efecto lesivo.",
+   "texto_comprobado": "ley39-2015 art. 67.1"
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-031",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: ley40-2015 art. 34.2",
+   "explicacion": "Art. 34.2 Ley 40/2015: la indemnización se calcula con los criterios de valoración de la legislación fiscal, de expropiación forzosa y demás normas aplicables, ponderando las valoraciones predominantes en el mercado.",
+   "texto_comprobado": "ley40-2015 art. 34.2"
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-035",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: Decreto 622/2019 de la Junta de Andalucía no está en fuentes/ y la pregunta no tiene referencias.",
+   "texto_comprobado": ""
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-055",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: lcsp art. 11.3 (versión 20171109)",
+   "explicacion": "Art. 11.3 LCSP: los contratos relativos a servicios de arbitraje y conciliación quedan excluidos de la Ley. Las entidades de la Seguridad Social y las agencias estatales sí son sector público sujeto; la defensa no figura en esta exclusión de la LCSP.",
+   "texto_comprobado": "lcsp art. 11.3 (versión 20171109)"
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-056",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: lcsp art. 17",
+   "explicacion": "Art. 17 LCSP: son contratos de servicios los de prestaciones de hacer, incluyendo aquellos en que el adjudicatario se obliga a ejecutar el servicio de forma sucesiva y por precio unitario. No pueden implicar ejercicio de autoridad inherente a los poderes públicos, y la adquisición de bienes muebles es suministro.",
+   "texto_comprobado": "lcsp art. 17"
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-069",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: informática (malware), sin documento en fuentes/local y sin referencias.",
+   "texto_comprobado": ""
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-070",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: LibreOffice Writer, sin ayuda oficial del fabricante en fuentes/local y sin referencias.",
+   "texto_comprobado": ""
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-071",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: LibreOffice, sin ayuda oficial del fabricante en fuentes/local y sin referencias.",
+   "texto_comprobado": ""
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-072",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: informática (navegador), sin documento en fuentes/local y sin referencias.",
+   "texto_comprobado": ""
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-073",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: informática (Moodle), sin documento en fuentes/local y sin referencias.",
+   "texto_comprobado": ""
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-075",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: plataforma de registro de la Junta de Andalucía, sin documento oficial en fuentes/local y sin referencias.",
+   "texto_comprobado": ""
+  }
+ }
+]

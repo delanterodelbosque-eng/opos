@@ -1,0 +1,18 @@
+[
+ {
+  "id": "GEN-dipucadiz_admin-E26-011",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Reformulada: solo c (intervención humana por parte del responsable) figura en el art. 22.3 RGPD; a (revisión previa por la autoridad de control), b (decisión del DPD) y d (indemnización automática) no aparecen. Única respuesta defendible; se resuelve la duda de la versión anterior.",
+   "texto_comprobado": "rgpd art. 22.3 (versión 20261130)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E26-020",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Reformulada sin cómputo de fechas: art. 22.3 LOPDGDD, 72 horas desde que se tuviera conocimiento de la grabación (a). b cambia el dies a quo, c es el plazo general de supresión (un mes desde la captación) y d no existe en la ley. El enunciado conserva fechas del caso pero no se computan.",
+   "texto_comprobado": "lopdgdd art. 22.3 (versión 20181206)"
+  }
+ }
+]

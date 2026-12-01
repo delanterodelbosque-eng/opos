@@ -1,0 +1,542 @@
+// Vistas: inicio, estudiar, ramas (RPG), misiones, liga, estadísticas y ajustes.
+import { h, montar, barra, toast, copiar, descargar, num, pct, confirmar, duracion } from "./ui.js";
+import { iniciarSesion, idsMazmorra } from "./juego.js";
+import { prioridades, fuertesYDebiles, notaEstimada, temasDeConvocatoria } from "./maestria.js";
+import { ramas, personaje, rachaDias, bloquesDe, LOGROS, xpHoy } from "./rpg.js";
+import { campana, diarias, semanales, reclamar } from "./misiones.js";
+import { avisosHoy, pildoraDelDia, generarICS, TIPOS } from "./recordatorios.js";
+import { vencidos } from "./fsrs.js";
+import { sumarXP, exportar, importar, estadoInicial, validarPrivado } from "./estado.js";
+import * as Liga from "./liga.js";
+import { DIA, inicioDia, hoyClave } from "./util.js";
+import { MODOS, TODAS } from "./sesion.js";
+import { GRUPOS, resumenGrupos, convocatoriasDeGrupo } from "./oposicion.js";
+import { progresoMazmorra, estadoJefe, registroMazmorras, PREGUNTAS_JEFE } from "./mazmorra.js";
+
+// ---------- comunes
+export function cabecera(ctx) {
+  const p = personaje(ctx.estado.perfil.nombre, ctx.estado.xp.total, []);
+  const el = document.getElementById("chip-nivel");
+  if (el) el.textContent = `Nv ${p.nivel} · 🔥${rachaDias(ctx.estado.intentos)}`;
+  const marca = document.querySelector(".barra-superior .marca");
+  const g = GRUPOS[ctx.estado.perfil.grupo];
+  if (marca) marca.textContent = g ? `📚 ${g.codigo === "C1" ? "Administrativo" : "Auxiliar"} ${g.codigo}` : "📚 Oposiciones";
+}
+
+// ---------- Elegir oposición (primera pantalla; también desde Ajustes)
+export function elegirVista(ctx, [grupoElegido]) {
+  const grupos = resumenGrupos(ctx.convs);
+  const fijar = (grupo, convId) => {
+    const nuevo = ctx.estado.perfil.grupo !== grupo;
+    ctx.estado.perfil.grupo = grupo;
+    ctx.estado.perfil.convocatoria = convId;
+    ctx.guardar();
+    toast(`${nuevo ? "Oposición" : "Proceso"}: ${GRUPOS[grupo].nombre} (${grupo})`, "exito");
+    ctx.ir("#inicio");
+  };
+  const elegirGrupo = (g) => {
+    if (g.convocatorias.length === 1) return fijar(g.codigo, g.convocatorias[0][0]);
+    ctx.ir(`#elegir/${g.codigo}`);
+  };
+  const g = grupos.find((x) => x.codigo === grupoElegido && x.convocatorias.length);
+  if (g) {
+    return h("div.elegir",
+      h("h2", `${g.icono} ${g.nombre} (${g.codigo})`),
+      h("p", "¿Con qué proceso quieres prepararte? Cada uno trae su temario y el formato de su examen (preguntas, tiempo y penalización). Puedes cambiarlo cuando quieras en Ajustes."),
+      h("div.lista-oposiciones", g.convocatorias.map(([id, c]) => h("button.oposicion", { onclick: () => fijar(g.codigo, id) },
+        h("strong", c.organismo),
+        h("span", `${c.plaza}${c.plazas ? ` · ${c.plazas} plazas` : ""}`),
+        c.estado && h("small", `Estado: ${c.estado}`)))),
+      h("button.boton.secundario", { onclick: () => ctx.ir("#elegir") }, "← Volver"));
+  }
+  return h("div.elegir",
+    h("h2", "¿Qué oposición preparas?"),
+    h("p", "Elige tu grupo para ver solo las preguntas, temas y simulacros de tu examen. Podrás cambiarlo en Ajustes."),
+    h("div.lista-oposiciones", grupos.map((x) => {
+      const sin = !x.convocatorias.length;
+      return h("button.oposicion.grupo", { disabled: sin, "aria-disabled": sin ? "true" : "false", onclick: () => !sin && elegirGrupo(x) },
+        h("span.icono-grande", x.icono),
+        h("strong", `${x.nombre} (${x.codigo})`),
+        h("span", x.desc),
+        h("small", sin ? "Aún no hay temario de este grupo cargado en la app"
+          : `Temario y examen de referencia: ${[...new Set(x.convocatorias.map(([, c]) => c.organismo))].join(" · ")}`));
+    })));
+}
+
+function accion(ctx, a) {
+  if (!a) return;
+  if (a.startsWith("tema:")) return iniciarSesion(ctx, "tema", { temas: [a.slice(5)], titulo: `Tema ${a.slice(5)}` });
+  if (a === "estudiar") return ctx.ir("#estudiar");
+  if (a === "ajustes") return ctx.ir("#ajustes");
+  if (a === "simulacro") return iniciarSesion(ctx, "simulacro", { ejercicio: 0 });
+  return iniciarSesion(ctx, a);
+}
+
+function tarjetaPersonaje(ctx, listaRamas, grande = false) {
+  const p = personaje(ctx.estado.perfil.nombre, ctx.estado.xp.total, listaRamas);
+  return h("div.tarjeta.personaje", { class: grande ? "grande" : "" },
+    h("div.avatar", p.mejor && p.mejor.poder >= 30 ? p.mejor.icono : "🧭"),
+    h("div.datos-personaje",
+      h("div.nombre", p.nombre),
+      h("div.titulo-rpg", p.titulo),
+      h("div.nivel", `Nivel ${p.nivel}`, h("span.xp-texto", ` · ${p.xp - p.desde}/${p.hasta - p.desde} XP`)),
+      barra(p.progreso, { clase: "xp" })),
+    h("div.racha", { title: "Días seguidos estudiando" }, `🔥 ${rachaDias(ctx.estado.intentos)}`));
+}
+
+// ---------- Inicio
+export function inicio(ctx) {
+  const stats = ctx.stats();
+  const listaRamas = ramas(ctx.conv, stats);
+  const est = notaEstimada(stats, ctx.conv, 0);
+  const camp = campana(ctx.estado, stats, ctx.convId);
+  const hoy = ctx.estado.intentos.filter((i) => i.t >= inicioDia() && i.ok !== null).length;
+  const objetivo = ctx.estado.perfil.objetivoDiario || 30;
+  const nVenc = vencidos(ctx.estado.fsrs).length;
+  const pildora = ctx.estado.perfil.recordatorios?.pildora !== false ? pildoraDelDia(ctx.articulos, ctx.tarjetas) : null;
+  return h("div",
+    ctx.demo && h("div.aviso-demo", "🧪 Modo demostración: 14 preguntas de ejemplo. Con tu banco real (/construir-banco) desaparece este aviso."),
+    !ctx.estado.perfil.nombre && h("div.tarjeta.bienvenida", h("h2", "¡Bienvenido/a, opositor/a!"),
+      h("p", "Ponte un nombre para la liga, pon la fecha del examen cuando se publique."),
+      h("button.boton", { onclick: () => ctx.ir("#ajustes") }, "Configurar")),
+    tarjetaPersonaje(ctx, listaRamas),
+    h("div.avisos", avisosHoy(ctx.estado, { instalada: ctx.instalada, persistente: ctx.persistente }).filter((a) => a.tipo !== "diario").map((a) => h("button.aviso", { class: a.nivel, onclick: () => accion(ctx, a.accion) }, a.texto))),
+    h("div.tarjeta",
+      h("div.fila-entre", h("h3", "🎯 Objetivo de hoy"), h("span", `${hoy}/${objetivo} · ${xpHoy(ctx.estado)} XP`)),
+      barra(hoy / objetivo, { clase: hoy >= objetivo ? "completa" : "" })),
+    est && h("div.tarjeta.estimacion", { onclick: () => ctx.ir("#ramas") },
+      h("h3", "🔮 Si te examinaras hoy (1er ejercicio)"),
+      est.fiabilidad < 0.25
+        ? h("p", `Practica al menos una cuarta parte de los temas para estimar tu nota (llevas ${pct(est.fiabilidad)}).`)
+        : [h("div.fila-entre", h("span.nota-media", num(est.nota, 1)), h("span", `${pct(est.pAprobar)} de aprobar`)),
+          h("p.nota", est.fiabilidad < 0.6
+            ? `Orientativa: has practicado el ${pct(est.fiabilidad)} de los temas y los demás cuentan como azar.`
+            : `±${num(est.sd, 1)} puntos. Basado en tu acierto reciente por tema y la penalización real.`)]),
+    camp.actual && h("div.tarjeta.mision-principal",
+      h("p.etiqueta", `⚔️ Campaña · Capítulo ${camp.actual.numero} de ${camp.capitulos.length}`),
+      h("h3", `${camp.actual.tema} · ${camp.actual.titulo}`),
+      camp.actual.objetivos.map((o) => h("div.objetivo", h("span", o.texto), barra(o.actual / o.meta), h("span.nota", `${o.actual}/${o.meta}`))),
+      h("button.boton", { onclick: () => accion(ctx, `tema:${camp.actual.tema}`) }, "Continuar la campaña")),
+    h("div.rejilla-acciones",
+      h("button.accion", { onclick: () => iniciarSesion(ctx, "repaso") }, h("span.icono-grande", "🧠"), "Repaso", h("small", `${nVenc} pendientes`)),
+      h("button.accion", { onclick: () => iniciarSesion(ctx, "relampago") }, h("span.icono-grande", "⚡"), "Relámpago", h("small", "60 segundos")),
+      h("button.accion", { onclick: () => iniciarSesion(ctx, "tarjetas") }, h("span.icono-grande", "🧩"), "Tarjetas", h("small", "texto literal")),
+      h("button.accion", { onclick: () => iniciarSesion(ctx, "simulacro", { ejercicio: 0 }) }, h("span.icono-grande", "📝"), "Simulacro", h("small", "como el examen"))),
+    pildora && h("div.tarjeta.pildora",
+      h("h3", "💊 Píldora del día"),
+      h("p.etiqueta", `${pildora.norma_nombre} · ${pildora.titulo}`),
+      h("p", pildora.texto.length > 420 ? pildora.texto.slice(0, 420) + "…" : pildora.texto)),
+    tarjetaNovedades(ctx));
+}
+
+// Reformas recientes o a punto de entrar en vigor: suelen caer en el examen siguiente
+function tarjetaNovedades(ctx) {
+  const lista = (ctx.novedades || []).slice(0, 5);
+  if (!lista.length) return null;
+  const f = (d) => (d && d.length >= 8 ? `${d.slice(6, 8)}/${d.slice(4, 6)}/${d.slice(0, 4)}` : "");
+  return h("details.tarjeta.novedades",
+    h("summary", h("strong", `📰 Novedades normativas (${(ctx.novedades || []).length})`)),
+    h("ul", lista.map((n) => h("li", h("strong", n.norma_nombre), ` · ${n.titulo} — `,
+      n.entra_en_vigor ? h("span.aviso-texto", `entra en vigor el ${f(n.entra_en_vigor)}`) : `modificado el ${f(n.fecha)}`))),
+    h("p.nota", "Estúdialas aunque aún no tengan preguntas: los tribunales preguntan mucho por lo último que ha cambiado."));
+}
+
+// ---------- Estudiar
+export function estudiar(ctx) {
+  const stats = ctx.stats();
+  const bloques = bloquesDe(ctx.conv);
+  const n = { valor: 15 };
+  const hayCasos = ctx.datos.preguntas.some((p) => p.caso && p.temas?.[ctx.convId]?.length);
+  const ejercicios = (ctx.conv.ejercicios || []).map((e, i) => ({ ...e, i })).filter((e) => e.tipo === "test");
+  return h("div",
+    h("h2", "Estudiar"),
+    h("div.tarjeta",
+      h("h3", "Modos"),
+      h("div.lista-modos",
+        modo("🧠", "Repaso espaciado", `${vencidos(ctx.estado.fsrs).length} pendientes hoy (FSRS)`, () => iniciarSesion(ctx, "repaso")),
+        modo("🔁", "Repaso de falladas", "Lo último que fallaste", () => iniciarSesion(ctx, "falladas")),
+        modo("🧩", "Tarjetas de huecos", "Plazos, órganos y mayorías del texto literal", () => iniciarSesion(ctx, "tarjetas")),
+        modo("⚡", "Relámpago", "60 segundos, todo vale", () => iniciarSesion(ctx, "relampago")),
+        ...ejercicios.map((e) => modo("📝", `Simulacro · ejercicio ${e.id}`, `${e.preguntas} preguntas · ${e.minutos} min · +${e.puntuacion?.acierto ?? "?"}/${e.puntuacion?.error ?? "?"}`,
+          () => iniciarSesion(ctx, "simulacro", { ejercicio: e.i, titulo: `Simulacro · ejercicio ${e.id}` }))),
+        hayCasos && modo("📂", "Supuesto práctico", "Casos con varias preguntas", () => iniciarSesion(ctx, "practico")),
+        modo("🎧", "Modo audio", "Te lee preguntas y respuestas: para caminar o conducir", () => ctx.ir("#audio")),
+        modo("🖨️", "Simulacro en papel", "Imprímelo, hazlo con boli y corrígelo aquí", () => ctx.ir("#papel")))),
+    h("div.tarjeta",
+      h("div.fila-entre", h("h3", "Por tema"),
+        h("label.nota", "Preguntas ", h("select", { onchange: (e) => (n.valor = +e.target.value) },
+          [[10, "10"], [15, "15"], [25, "25"], [40, "40"], [TODAS, "Todas (tema completo)"]].map(([x, t]) => h("option", { value: x, selected: x === 15 }, t))))),
+      bloques.map((b) => h("details.bloque", { open: true },
+        h("summary", `${b.icono} ${b.nombre}`,
+          h("button.mini", { onclick: (e) => { e.preventDefault(); iniciarSesion(ctx, "bloque", { temas: b.temas, n: n.valor, titulo: b.nombre }); } }, "Todo el bloque"),
+          botonJefe(ctx, b, true)),
+        b.temas.map((t) => {
+          const s = stats[t];
+          if (!s) return null;
+          return h("div.fila-tema-accion",
+            h("button.fila-tema.boton-tema", { onclick: () => iniciarSesion(ctx, "tema", { temas: [t], n: n.valor, titulo: `${t} · ${s.titulo}` }), disabled: !s.total },
+              h("span.codigo", t), h("span.titulo-tema", s.titulo),
+              h("span.insignia", { class: s.nivel.clase }, s.nivel.nombre),
+              h("span.nota", s.total ? `${s.total} preg.` : "sin preguntas")),
+            botonMazmorra(ctx, t));
+        }))),
+      h("p.nota", "🏰 Mazmorra: recorre TODAS las preguntas del tema en salas de 10, sin repetir, y retómala cuando quieras. 👹 Jefe: examen del bloque con la puntuación real; derrótalo aprobando.")));
+}
+
+// ---------- Mazmorras y jefes (test de tema completo con toque MMORPG)
+function botonMazmorra(ctx, tema) {
+  if (!idsMazmorra(ctx, tema).length) return null;
+  const pr = progresoMazmorra(ctx.estado.mazmorras?.[ctx.convId]?.[tema]);
+  const texto = pr.limpiada ? "🏆 Limpiada" : pr.hechas ? `🏰 ${pr.hechas}/${pr.total}` : "🏰 Mazmorra";
+  return h("button.mini.mazmorra", {
+    title: pr.limpiada ? "Mazmorra limpiada: pulsa para otra vuelta" : "Test del tema completo, por salas",
+    "aria-label": `Mazmorra del tema ${tema}: ${pr.limpiada ? "limpiada, empezar otra vuelta" : pr.hechas ? `${pr.hechas} de ${pr.total} preguntas` : "empezar"}`,
+    onclick: (e) => { e.preventDefault(); ctx.ir(`#mazmorra/${tema}`); },
+  }, texto);
+}
+
+// Entrada de la mazmorra: aquí (y solo aquí) se ve el tiempo; dentro no hay cronómetro.
+export function mazmorraVista(ctx, [tema] = []) {
+  const s = ctx.stats()[tema];
+  if (!s) return h("div.tarjeta", h("p", "Ese tema no existe en tu convocatoria."), h("button.boton", { onclick: () => ctx.ir("#estudiar") }, "Volver"));
+  const m = ctx.estado.mazmorras?.[ctx.convId]?.[tema];
+  const pr = progresoMazmorra(m);
+  const total = pr.total || idsMazmorra(ctx, tema).length;
+  const salas = pr.salas || Math.ceil(total / 10);
+  if (!total) return h("div.tarjeta", h("p", "Este tema aún no tiene preguntas de test para su mazmorra (solo supuestos prácticos)."), h("button.boton", { onclick: () => ctx.ir("#estudiar") }, "Volver"));
+  const registro = registroMazmorras(ctx.estado, ctx.convId).filter((v) => v.tema === tema);
+  const empezada = pr.hechas > 0 && !pr.limpiada;
+  return h("div",
+    h("h2", `🏰 Mazmorra ${tema}`),
+    h("div.tarjeta.mazmorra-entrada",
+      h("p", h("strong", s.titulo)),
+      h("p.nota", `${total} ${total === 1 ? "pregunta" : "preguntas"} en ${salas} ${salas === 1 ? "sala" : "salas"} de 10. Recorres el tema entero, sin repetir, a tu ritmo: puedes salir cuando quieras y retomarla donde la dejaste.`),
+      empezada && [barra(pr.pct), h("p", `Vas por la sala ${pr.sala} de ${pr.salas} · ${pr.hechas}/${pr.total} preguntas · ${pct(pr.acierto || 0)} de aciertos`)],
+      h("div.marcadores",
+        h("div.marcador", h("span.nota", empezada ? "⏱️ Llevas en esta vuelta" : "⏱️ Tiempo"), h("strong", empezada ? duracion(m.tiempoMs || 0) : "Empieza a contar al entrar")),
+        h("div.marcador", h("span.nota", "🥇 Tu récord"), h("strong", m?.mejorMs != null ? duracion(m.mejorMs) : "Sin récord aún"))),
+      h("p.nota", "Sin cronómetro: dentro no verás el reloj. Se apunta solo lo que tardas en contestar cada pregunta (máximo 3 min por pregunta) y lo verás aquí y al limpiarla."),
+      h("div.fila",
+        h("button.boton", { onclick: () => iniciarSesion(ctx, "mazmorra", { tema, reiniciar: pr.limpiada }) },
+          pr.limpiada ? "Empezar otra vuelta ▶" : empezada ? `Entrar en la sala ${pr.sala} ▶` : "Entrar ▶"),
+        h("button.boton.secundario", { onclick: () => history.back() }, "Volver"))),
+    h("div.tarjeta",
+      h("h3", "📜 Registro"),
+      registro.length
+        ? h("table.registro", h("thead", h("tr", h("th", "Vuelta"), h("th", "Fecha"), h("th", "Tiempo"), h("th", "Acierto"))),
+          h("tbody", registro.map((v) => h("tr", { class: v.mejor ? "mejor" : "" },
+            h("td", `${v.vuelta}${v.mejor ? " 🥇" : ""}`), h("td", new Date(v.fin).toLocaleDateString("es-ES")), h("td", duracion(v.ms)), h("td", pct(v.acierto))))))
+        : h("p.nota", "Aún no has limpiado esta mazmorra. Cuando la termines, cada vuelta quedará aquí con su tiempo y su acierto.")));
+}
+
+function tarjetaRegistroMazmorras(ctx) {
+  const reg = registroMazmorras(ctx.estado, ctx.convId).slice(0, 10);
+  if (!reg.length) return null;
+  return h("div.tarjeta",
+    h("h3", "📜 Registro de mazmorras"),
+    h("table.registro", h("thead", h("tr", h("th", "Tema"), h("th", "Vuelta"), h("th", "Tiempo"), h("th", "Acierto"))),
+      h("tbody", reg.map((v) => h("tr", { class: v.mejor ? "mejor" : "" },
+        h("td", h("button.enlace-boton", { onclick: () => ctx.ir(`#mazmorra/${v.tema}`) }, v.tema)), h("td", `${v.vuelta}${v.mejor ? " 🥇" : ""}`), h("td", duracion(v.ms)), h("td", pct(v.acierto)))))));
+}
+
+function botonJefe(ctx, bloque, enSummary = false) {
+  const j = estadoJefe(ctx.estado, ctx.convId, bloque.id);
+  const conPreg = ctx.datos.preguntas.some((p) => !p.caso && p.temas?.[ctx.convId]?.some((t) => bloque.temas.includes(t)));
+  if (!conPreg) return null;
+  return h("button.mini.jefe", {
+    title: j.derrotado ? `Jefe derrotado · mejor nota ${num(j.mejor, 2)}` : "Mini-examen del bloque con la puntuación real",
+    onclick: (e) => { if (enSummary) e.preventDefault(); iniciarSesion(ctx, "jefe", { temas: bloque.temas, n: PREGUNTAS_JEFE, bloque: bloque.id, ejercicio: 0, titulo: `👹 Jefe · ${bloque.nombre}` }); },
+  }, j.derrotado ? "⚔️ Jefe vencido" : "👹 Jefe");
+}
+
+function modo(icono, titulo, desc, fn) {
+  return h("button.modo", { onclick: fn }, h("span.icono-grande", icono), h("span", h("strong", titulo), h("br"), h("small", desc)));
+}
+
+// ---------- Ramas (RPG)
+function radar(lista) {
+  const n = lista.length, R = 90, c = 110;
+  const punto = (i, r) => [c + r * Math.sin((2 * Math.PI * i) / n), c - r * Math.cos((2 * Math.PI * i) / n)];
+  const ns = "http://www.w3.org/2000/svg";
+  const svg = document.createElementNS(ns, "svg");
+  svg.setAttribute("viewBox", "0 0 220 220");
+  svg.setAttribute("class", "radar");
+  svg.setAttribute("role", "img");
+  svg.setAttribute("aria-label", "Poder por rama: " + lista.map((r) => `${r.nombre} ${r.poder}`).join(", "));
+  const el = (tag, attrs) => { const e = document.createElementNS(ns, tag); for (const [k, v] of Object.entries(attrs)) e.setAttribute(k, v); svg.append(e); return e; };
+  for (const f of [0.25, 0.5, 0.75, 1]) el("polygon", { points: lista.map((_, i) => punto(i, R * f).join(",")).join(" "), class: "malla" });
+  lista.forEach((r, i) => {
+    const [x, y] = punto(i, R + 12);
+    el("line", { x1: c, y1: c, x2: punto(i, R)[0], y2: punto(i, R)[1], class: "eje" });
+    const t = el("text", { x, y, "text-anchor": "middle", "dominant-baseline": "middle", class: "etiqueta-radar" });
+    t.textContent = r.icono;
+  });
+  el("polygon", { points: lista.map((r, i) => punto(i, (R * Math.max(r.poder, 3)) / 100).join(",")).join(" "), class: "area" });
+  return svg;
+}
+
+export function ramasVista(ctx) {
+  const stats = ctx.stats();
+  const lista = ramas(ctx.conv, stats);
+  const { fuertes, debiles } = fuertesYDebiles(stats);
+  const ests = (ctx.conv.ejercicios || []).map((e, i) => ({ e, est: notaEstimada(stats, ctx.conv, i) })).filter((x) => x.est);
+  return h("div",
+    h("h2", "Tus ramas"),
+    tarjetaPersonaje(ctx, lista, true),
+    tarjetaRegistroMazmorras(ctx),
+    h("div.tarjeta.centro", radar(lista), h("p.nota", "Poder de cada rama (0-100): tu dominio de sus temas, ponderado por lo que valen en el examen.")),
+    ests.length > 0 && h("div.tarjeta", h("h3", "🔮 Nota estimada hoy"),
+      ests.map(({ e, est }) => h("div.fila-entre", h("span", `Ejercicio ${e.id}`), h("strong", `${num(est.nota, 1)} ± ${num(est.sd, 1)}`), h("span", `${pct(est.pAprobar)} aprobar`)))),
+    (fuertes.length > 0 || debiles.length > 0) && h("div.tarjeta.dos-columnas",
+      h("div", h("h3", "💪 Lo llevas bien"), fuertes.map((s) => h("p", `${s.codigo} · ${pct(s.maestria)}`))),
+      h("div", h("h3", "🎯 A reforzar"), debiles.map((s) => h("button.enlace-boton", { onclick: () => accion(ctx, `tema:${s.codigo}`) }, `${s.codigo} · ${pct(s.maestria)} →`)))),
+    lista.map((r) => h("details.tarjeta.rama",
+      h("summary", h("span.icono-grande", r.icono), h("span.rama-nombre", h("strong", r.nombre), h("br"), h("small", `${r.rango} · ${r.clase}`)),
+        h("span.poder", r.poder)),
+      barra(r.poder / 100, { clase: "poder" }),
+      h("p.nota", `Exploración: ${pct(r.exploracion)} de sus temas practicados`),
+      r.temas.map((s) => h("div.nodo", { class: s.nivel.clase },
+        h("div.fila-entre", h("span", h("strong", s.codigo), ` ${s.titulo}`), h("span.insignia", { class: s.nivel.clase }, s.nivel.nombre)),
+        barra(s.maestria),
+        h("div.fila-entre.nota",
+          h("span", `Maestría ${pct(s.maestria)} · acierto reciente ${s.n ? pct(s.accRec) : "—"} · ${s.vistos}/${s.total} vistas`),
+          s.tendencia != null && h("span", s.tendencia > 0.05 ? "📈" : s.tendencia < -0.05 ? "📉" : "➡️")),
+        h("div.fila", h("button.mini", { onclick: () => accion(ctx, `tema:${s.codigo}`), disabled: !s.total }, "Entrenar"),
+          botonMazmorra(ctx, s.codigo)))),
+      h("div.centro", botonJefe(ctx, { id: r.id, nombre: r.nombre, temas: r.temas.map((s) => s.codigo) })))));
+}
+
+// ---------- Misiones
+export function misionesVista(ctx) {
+  const stats = ctx.stats();
+  const camp = campana(ctx.estado, stats, ctx.convId);
+  const dia = diarias(ctx.estado, stats);
+  const sem = semanales(ctx.estado);
+  const cont = h("div");
+  const repintar = () => montar(cont, misionesVista(ctx));
+  const cobrar = (m) => {
+    const xp = reclamar(ctx.estado, m);
+    if (xp) { sumarXP(ctx.estado, xp, `mision:${m.id}`); ctx.guardar(); toast(`🎁 +${xp} XP`, "exito"); ctx.comprobarLogros(); repintar(); }
+  };
+  const fila = (m) => h("div.mision", { class: m.completada ? "hecha" : "" },
+    h("div.fila-entre", h("span", m.titulo), h("span.nota", `${Math.min(m.actual, m.meta)}/${m.meta}`)),
+    barra(m.actual / m.meta),
+    m.completada
+      ? (m.reclamada ? h("span.nota", "✔ Recompensa cobrada") : h("button.mini.dorado", { onclick: () => cobrar(m) }, `Cobrar +${m.recompensa} XP`))
+      : m.accion && h("button.mini", { onclick: () => accion(ctx, m.accion) }, "Ir"));
+  const capsReclamables = camp.capitulos.filter((c) => c.completado).map((c) => ({ ...c, completada: true, reclamada: Boolean(ctx.estado.misiones.reclamadas[c.id]) }));
+  montar(cont,
+    h("h2", "Misiones"),
+    h("div.tarjeta",
+      h("h3", `⚔️ Campaña principal · ${camp.completados}/${camp.capitulos.length}`),
+      h("p.nota", "El orden lo decide tu algoritmo: primero lo que más vale en el examen y peor llevas."),
+      (() => {
+        const idx = camp.actual ? camp.capitulos.indexOf(camp.actual) : camp.capitulos.length;
+        const visibles = camp.capitulos.filter((c, i) => i >= idx - 1 && i <= idx + 3);
+        const lista = (caps) => h("ol.campana", caps.map((c) => h("li", { value: c.numero, class: c.completado ? "hecho" : c === camp.actual ? "actual" : c.sinMaterial ? "bloqueado" : "" },
+        h("div.fila-entre", h("span", `${c.tema} · ${c.titulo}`), h("span", c.completado ? "✔" : c.sinMaterial ? "🔒" : "")),
+        c === camp.actual && [c.objetivos.map((o) => h("div.objetivo", h("span.nota", o.texto), barra(o.actual / o.meta))),
+          h("button.mini", { onclick: () => accion(ctx, `tema:${c.tema}`) }, "Jugar capítulo")],
+        capsReclamables.find((x) => x.id === c.id && !x.reclamada) && h("button.mini.dorado", { onclick: () => cobrar(capsReclamables.find((x) => x.id === c.id)) }, `Cobrar +${c.recompensa} XP`))));
+        return [lista(visibles), h("details", h("summary.nota", `Ver los ${camp.capitulos.length} capítulos`), lista(camp.capitulos))];
+      })()),
+    h("div.tarjeta", h("h3", "☀️ Misiones del día"), dia.map(fila)),
+    h("div.tarjeta", h("h3", "📅 Misiones de la semana"), sem.map(fila)),
+    h("div.tarjeta", h("h3", `🏆 Logros · ${Object.keys(ctx.estado.logros).length}/${LOGROS.length}`),
+      h("div.logros", LOGROS.map((l) => h("div.logro", { class: ctx.estado.logros[l.id] ? "conseguido" : "", title: l.desc },
+        h("span.icono-grande", l.icono), h("strong", l.nombre), h("small", l.desc))))));
+  return cont;
+}
+
+// ---------- Liga
+export function ligaVista(ctx) {
+  const stats = ctx.stats();
+  const lista = ramas(ctx.conv, stats);
+  const p = personaje(ctx.estado.perfil.nombre, ctx.estado.xp.total, lista);
+  const racha = rachaDias(ctx.estado.intentos);
+  const codigo = Liga.miTarjeta(ctx.estado, { nivel: p.nivel, racha, ramas: lista });
+  const yo = Liga.decodificar(codigo, "LIGA");
+  const tabla = Liga.clasificacion(ctx.estado, yo);
+  const cont = h("div");
+  const repintar = () => montar(cont, ligaVista(ctx));
+  const entradaAmigo = h("textarea", { rows: 2, placeholder: "Pega aquí el código LIGA1… de tu amigo/a" });
+  const entradaReto = h("textarea", { rows: 2, placeholder: "Pega un código RETO1… para jugarlo o RES1… para añadir un resultado" });
+  const nReto = { v: 20 };
+  const retos = Object.entries(ctx.estado.liga.retos || {});
+  montar(cont,
+    h("h2", "Liga con amigos"),
+    !ctx.estado.perfil.nombre && h("div.aviso.medio", "Ponte un nombre en Ajustes para que tus amigos te reconozcan."),
+    h("div.tarjeta",
+      h("h3", `🏆 Clasificación · semana ${yo.sem.split("-W")[1]}`),
+      h("table.tabla", h("thead", h("tr", h("th", "#"), h("th", "Nombre"), h("th", "XP semana"), h("th", "Nivel"), h("th", "🔥"))),
+        h("tbody", tabla.map((f, i) => h("tr", { class: f.yo ? "yo" : "" }, h("td", i === 0 ? "🥇" : i === 1 ? "🥈" : i === 2 ? "🥉" : i + 1),
+          h("td", f.nombre, !f.yo && h("small.nota", ` · hace ${Math.max(0, Math.round((Date.now() - f.actualizado) / DIA))} d`)),
+          h("td", f.xpSemana), h("td", f.nivel), h("td", f.racha))))),
+      h("p.nota", "Sin servidor: cada uno comparte su código cuando quiera y los demás lo pegan. Actualizadlo a menudo (por ejemplo, en vuestro grupo de WhatsApp).")),
+    h("div.tarjeta",
+      h("h3", "📤 Tu código"),
+      h("textarea.codigo", { readonly: true, rows: 3 }, codigo),
+      h("div.acciones",
+        h("button.boton", { onclick: () => copiar(codigo) }, "Copiar"),
+        navigator.share && h("button.boton.secundario", { onclick: () => navigator.share({ text: `Mi progreso en la liga de oposiciones: ${codigo}` }).catch(() => {}) }, "Compartir"))),
+    h("div.tarjeta",
+      h("h3", "➕ Añadir o actualizar amigo/a"),
+      entradaAmigo,
+      h("button.boton", { onclick: () => {
+        try { const d = Liga.anadirAmigo(ctx.estado, entradaAmigo.value); ctx.guardar(); ctx.comprobarLogros(); toast(`${d.n} añadido/a a tu liga`, "exito"); repintar(); }
+        catch (e) { toast(e.message, "error"); }
+      } }, "Añadir")),
+    h("div.tarjeta",
+      h("h3", "⚔️ Retos: mismas preguntas, a ver quién saca más"),
+      h("div.fila-entre",
+        h("label", "Preguntas ", h("select", { onchange: (e) => (nReto.v = +e.target.value) }, [10, 20, 30, 50].map((x) => h("option", { value: x, selected: x === 20 }, x)))),
+        h("button.boton", { onclick: () => {
+          const c = Liga.crearReto({ conv: ctx.convId, n: nReto.v, versionBanco: ctx.banco.version, nombre: ctx.estado.perfil.nombre });
+          copiar(c);
+          entradaReto.value = c;
+        } }, "Crear reto y copiar código")),
+      entradaReto,
+      h("button.boton.secundario", { onclick: () => {
+        const v = entradaReto.value.trim();
+        try {
+          if (v.startsWith("RES")) { const r = Liga.registrarResultado(ctx.estado, v); ctx.guardar(); toast(`Resultado de ${r.n} añadido`, "exito"); repintar(); return; }
+          const reto = Liga.decodificar(v, "RETO");
+          if (reto.v && reto.v !== ctx.banco.version) toast("Aviso: tu banco de preguntas es distinto al de quien creó el reto; las preguntas pueden no coincidir.", "aviso");
+          const listaP = Liga.preguntasReto(reto, ctx.banco.preguntas, reto.c);
+          iniciarSesion(ctx, "reto", { lista: ctx.datos.preguntas.filter((x) => listaP.some((y) => y.id === x.id)), reto, titulo: `Reto de ${reto.de}` });
+        } catch (e) { toast(e.message, "error"); }
+      } }, "Jugar reto / añadir resultado"),
+      retos.map(([semilla, r]) => h("div.reto", h("p.etiqueta", `Reto ${String(semilla).slice(-5)}`),
+        Object.values(r.resultados).sort((a, b) => b.nota - a.nota || a.ms - b.ms).map((x, i) => h("div.fila-entre",
+          h("span", `${i + 1}. ${x.n}`), h("span", `${num(x.nota, 2)} · ${x.a}✅ ${x.f}❌ · ${Math.round(x.ms / 1000)} s`)))))));
+  return cont;
+}
+
+// ---------- Estadísticas
+export function statsVista(ctx) {
+  const stats = ctx.stats();
+  const intentos = ctx.estado.intentos.filter((i) => i.ok !== null);
+  const total = intentos.length, ok = intentos.filter((i) => i.ok).length;
+  const ms = intentos.filter((i) => i.ms).map((i) => i.ms);
+  const porDia = {};
+  for (const i of intentos) porDia[hoyClave(i.t)] = (porDia[hoyClave(i.t)] || 0) + 1;
+  const dias = 12 * 7;
+  const inicioMapa = inicioDia() - (dias - 1) * DIA;
+  const celdas = Array.from({ length: dias }, (_, k) => {
+    const t = inicioMapa + k * DIA, n = porDia[hoyClave(t)] || 0;
+    return h("span.celda", { class: n === 0 ? "c0" : n < 15 ? "c1" : n < 40 ? "c2" : "c3", title: `${hoyClave(t)}: ${n}` });
+  });
+  const simus = ctx.estado.simulacros.filter((s) => s.conv === ctx.convId);
+  return h("div",
+    h("h2", "Estadísticas"),
+    h("div.tarjeta.cifras-grandes",
+      h("div", h("strong", total), h("small", "respuestas")),
+      h("div", h("strong", pct(total ? ok / total : 0)), h("small", "acierto")),
+      h("div", h("strong", ms.length ? `${Math.round(ms.reduce((a, b) => a + b, 0) / ms.length / 1000)} s` : "—"), h("small", "por pregunta")),
+      h("div", h("strong", ctx.estado.xp.total), h("small", "XP total"))),
+    h("div.tarjeta", h("h3", "Actividad (12 semanas)"), h("div.mapa-calor", celdas)),
+    simus.length > 0 && h("div.tarjeta", h("h3", "Simulacros"),
+      simus.slice(-10).reverse().map((s) => h("div.fila-entre", h("span", new Date(s.t).toLocaleDateString("es-ES")),
+        h("span", `Ej. ${s.ejercicio + 1}`), h("strong", { class: s.aprobado ? "aprobado" : "suspenso" }, num(s.nota, 2)), h("span.nota", `${s.aciertos}✅ ${s.fallos}❌ ${s.blancos}⬜`)))),
+    h("div.tarjeta", h("h3", "Por tema"),
+      h("table.tabla", h("thead", h("tr", h("th", "Tema"), h("th", "Resp."), h("th", "Acierto"), h("th", "Maestría"), h("th", "Nivel"))),
+        h("tbody", Object.values(stats).map((s) => h("tr", h("td", s.codigo), h("td", s.n), h("td", s.n ? pct(s.accRec) : "—"),
+          h("td", pct(s.maestria)), h("td", h("span.insignia", { class: s.nivel.clase }, s.nivel.nombre))))))),
+    h("p.nota", "Maestría = acierto reciente (pesa más lo último), recuerdo estimado por repetición espaciada y cobertura del tema, ajustada por el nº de intentos."));
+}
+
+// ---------- Ajustes
+export function ajustesVista(ctx) {
+  const p = ctx.estado.perfil;
+  const cont = h("div");
+  const cambiar = (campo, valor) => { p[campo] = valor; ctx.guardar(); };
+  const pegado = h("textarea", { rows: 3, placeholder: "Pega aquí el progreso copiado en otro dispositivo" });
+  const archivo = h("input", { type: "file", accept: "application/json", onchange: async (e) => {
+    try { importar(ctx.estado, JSON.parse(await e.target.files[0].text())); ctx.guardar(); toast("Progreso importado y fusionado", "exito"); }
+    catch (err) { toast(err.message, "error"); }
+  } });
+  montar(cont,
+    h("h2", "Ajustes"),
+    h("div.tarjeta.formulario",
+      h("label", "Tu nombre (para la liga)", h("input", { value: p.nombre, maxlength: 24, onchange: (e) => cambiar("nombre", e.target.value.trim()) })),
+      h("div.fila-entre", h("span", h("strong", "Oposición: "), GRUPOS[p.grupo] ? `${GRUPOS[p.grupo].nombre} (${p.grupo})` : "sin elegir"),
+        h("button.boton.secundario", { onclick: () => ctx.ir("#elegir") }, "Cambiar")),
+      h("label", "Proceso de referencia (temario y examen)", h("select", { onchange: (e) => { cambiar("convocatoria", e.target.value); toast("Proceso cambiado"); } },
+        (p.grupo ? convocatoriasDeGrupo(ctx.convs, p.grupo) : Object.entries(ctx.convs)).map(([id, c]) => h("option", { value: id, selected: id === ctx.convId }, `${c.organismo} · ${c.plaza} (${id})`)))),
+      h("label", "Fecha del examen", h("input", { type: "date", value: p.fechaExamen, onchange: (e) => cambiar("fechaExamen", e.target.value) })),
+      h("label", "Objetivo diario de preguntas", h("input", { type: "number", min: 5, max: 300, value: p.objetivoDiario, onchange: (e) => cambiar("objetivoDiario", +e.target.value || 30) })),
+      h("label", "Apariencia", h("select", { onchange: (e) => { cambiar("tema", e.target.value); ctx.aplicarTema?.(e.target.value); } },
+        [["auto", "Automática (como el sistema)"], ["claro", "Clara"], ["oscuro", "Oscura"]].map(([v, t]) => h("option", { value: v, selected: (p.tema || "auto") === v }, t))))),
+    h("div.tarjeta.formulario",
+      h("h3", "🔔 Recordatorios"),
+      Object.entries(TIPOS).map(([k, desc]) => h("label.interruptor", h("input", { type: "checkbox", checked: p.recordatorios[k] !== false,
+        onchange: (e) => { p.recordatorios[k] = e.target.checked; ctx.guardar(); } }), ` ${desc}`)),
+      h("label", "Hora del recordatorio diario", h("input", { type: "time", value: p.horaRecordatorio, onchange: (e) => cambiar("horaRecordatorio", e.target.value) })),
+      h("div.acciones",
+        "Notification" in window && h("button.boton.secundario", { onclick: async () => {
+          const r = await Notification.requestPermission();
+          toast(r === "granted" ? "Notificaciones activadas (funcionan con la app abierta o instalada)" : "Permiso denegado", r === "granted" ? "exito" : "aviso");
+        } }, "Activar notificaciones"),
+        h("button.boton", { onclick: () => {
+          const orden = campana(ctx.estado, ctx.stats(), ctx.convId).capitulos.filter((c) => !c.completado && !c.sinMaterial).map((c) => `${c.tema} ${c.titulo}`.slice(0, 60));
+          descargar("oposiciones.ics", generarICS({ perfil: p, temasPorDia: orden, dias: 28 }), "text/calendar");
+          toast("Ábrelo en tu móvil para añadir los avisos a tu calendario");
+        } }, "Descargar calendario (.ics)")),
+      h("p.nota", "El calendario es la forma más fiable de recibir avisos aunque la app esté cerrada: incluye tus sesiones diarias con el tema de la campaña, el simulacro de los sábados y la cuenta atrás del examen.")),
+    bancoPrivado(ctx),
+    h("div.tarjeta.formulario",
+      h("h3", "💾 Tu progreso"),
+      h("div.acciones",
+        h("button.boton", { onclick: () => { ctx.estado.ultimaCopia = Date.now(); ctx.guardar(); descargar(`progreso-${hoyClave()}.json`, JSON.stringify(exportar(ctx.estado), null, 1)); } }, "Exportar"),
+        h("label.boton.secundario", "Importar", archivo)),
+      h("p", { class: ctx.persistente || ctx.instalada ? "nota" : "aviso medio" },
+        ctx.persistente ? "🔒 El navegador ha marcado tu progreso como permanente."
+          : ctx.instalada ? "📲 App instalada: el progreso está más protegido, pero haz copia de vez en cuando."
+            : "⚠️ Tu progreso vive solo en este navegador y puede borrarse (sobre todo en iPhone si pasas días sin abrir la app). Instálala en la pantalla de inicio y exporta cada semana."),
+      h("p.nota", `Última copia: ${ctx.estado.ultimaCopia ? new Date(ctx.estado.ultimaCopia).toLocaleDateString("es-ES") : "nunca"}.`),
+      h("p.nota", "Exportar sirve como copia de seguridad, para pasar el progreso a otro dispositivo (importar fusiona sin duplicar) y para enviar tus reportes y estadísticas al proyecto con /importar-reportes."),
+      h("details",
+        h("summary.nota", "¿No puedes descargar archivos? Copia y pega el progreso"),
+        h("div.acciones", h("button.boton.secundario", { onclick: () => { ctx.estado.ultimaCopia = Date.now(); ctx.guardar(); copiar(JSON.stringify(exportar(ctx.estado))); } }, "Copiar progreso")),
+        pegado,
+        h("button.boton.secundario", { onclick: () => {
+          try { importar(ctx.estado, JSON.parse(pegado.value)); ctx.guardar(); toast("Progreso importado y fusionado", "exito"); }
+          catch (err) { toast(err.message || "Texto no válido", "error"); }
+        } }, "Importar lo pegado")),
+      h("button.boton.peligro", { onclick: async () => {
+        if (await confirmar("¿Borrar todo tu progreso de este dispositivo? No se puede deshacer.", { si: "Borrar" })) { ctx.estado = estadoInicial(); ctx.guardar(); toast("Progreso borrado"); ctx.ir("#inicio"); }
+      } }, "Borrar progreso")),
+    h("p.nota.centro", `Banco ${ctx.banco.version || "—"} · ${ctx.datos.preguntas.length} preguntas${ctx.privadas?.length ? ` (${ctx.privadas.length} privadas)` : ""} · ${ctx.datos.cartas.length} tarjetas${ctx.demo ? " · DEMO" : ""}`));
+  return cont;
+}
+
+function bancoPrivado(ctx) {
+  const n = ctx.privadas?.length || 0;
+  const repintar = () => window.dispatchEvent(new HashChangeEvent("hashchange"));
+  const cargarTexto = (texto) => {
+    try {
+      const nuevas = validarPrivado(JSON.parse(texto));
+      const porId = new Map([...(ctx.privadas || []), ...nuevas].map((p) => [p.id, p]));
+      ctx.ponerPrivado([...porId.values()]);
+      toast(nuevas.length === 1 ? "1 pregunta privada cargada" : `${nuevas.length} preguntas privadas cargadas`, "exito");
+      repintar();
+    } catch (err) { toast(err.message || "Archivo no válido", "error"); }
+  };
+  const pegado = h("textarea", { rows: 3, placeholder: "O pega aquí el contenido de privado.json" });
+  return h("div.tarjeta.formulario",
+    h("h3", "📒 Banco privado"),
+    h("p", n ? `${n === 1 ? "1 pregunta" : `${n} preguntas`} de tests importados (academias, compañeros…), verificadas contra la ley.` : "Sin preguntas privadas."),
+    h("div.acciones",
+      h("label.boton.secundario", "Cargar privado.json", h("input", { type: "file", accept: "application/json",
+        onchange: async (e) => cargarTexto(await e.target.files[0].text()) })),
+      n > 0 && h("button.boton.peligro", { onclick: async () => {
+        if (await confirmar(`¿Quitar las ${n} preguntas privadas de este dispositivo? Tu progreso con ellas se conserva.`, { si: "Quitar" })) {
+          ctx.ponerPrivado([]); toast("Banco privado quitado"); repintar();
+        }
+      } }, "Quitar")),
+    h("details", h("summary.nota", "Pegar en lugar de cargar archivo"), pegado,
+      h("button.boton.secundario", { onclick: () => cargarTexto(pegado.value) }, "Cargar lo pegado")),
+    h("p.nota", "Lo genera /construir-banco en app/datos/privado.json con lo que importas en Claude Code. Solo vive en tu ordenador y en este navegador: no se sube a git, no se publica y no sale en los retos de la liga."));
+}
+
+export { MODOS, temasDeConvocatoria, prioridades };

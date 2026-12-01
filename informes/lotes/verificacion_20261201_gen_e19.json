@@ -1,0 +1,162 @@
+[
+  {
+    "id": "GEN-dipucadiz_admin-E19-001",
+    "verificacion": {
+      "resultado": "verificada",
+      "motivo": "Subescalas literales: Secretaría, Intervención-tesorería y Secretaría-intervención. Distractores sin base.",
+      "texto_comprobado": "92 bis.2 (versión 20260603) y rd128-2018 art. 17.1 (20180317)"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E19-002",
+    "verificacion": {
+      "resultado": "verificada",
+      "motivo": "Categorías: entrada o superior, literal. Resto sin base.",
+      "texto_comprobado": "lbrl 92 bis.3 (20260603); rd128-2018 art. 17.2-4 (20180317)"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E19-003",
+    "verificacion": {
+      "resultado": "verificada",
+      "motivo": "Corporación local hasta 5 %; 15 % es CCAA; el párrafo de méritos consta igual en la versión vigente.",
+      "texto_comprobado": "lbrl 92 bis.6 párr. 2 (20260603, redacción RDL 13/2026)"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E19-004",
+    "verificacion": {
+      "resultado": "verificada",
+      "motivo": "Libre designación excepcional en Diputaciones entre funcionarios de la subescala y categoría correspondiente; distractores falsos.",
+      "texto_comprobado": "lbrl 92 bis.6 párr. 4 (20260603, redacción RDL 13/2026)"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E19-005",
+    "verificacion": {
+      "resultado": "verificada",
+      "motivo": "Concurso unitario: naturaleza supletoria y convocado por la Administración del Estado; única opción correcta.",
+      "texto_comprobado": "lbrl 92 bis.6 párr. 3 (20260603, redacción RDL 13/2026)"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E19-006",
+    "verificacion": {
+      "resultado": "verificada",
+      "motivo": "Dos años literal. Referencia al art. 92 bis.11 en explicación c exacta (suspensión máx. 3 años por faltas graves).",
+      "texto_comprobado": "lbrl 92 bis.8 (20260603)"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E19-007",
+    "verificacion": {
+      "resultado": "verificada",
+      "motivo": "Falta muy grave tipificada en normativa básica estatal: incoa el Ministerio de Hacienda y AAPP (denominación literal de la ley). Supuesto coherente.",
+      "texto_comprobado": "lbrl 92 bis.10.c (20260603)"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E19-008",
+    "verificacion": {
+      "resultado": "verificada",
+      "motivo": "Los tres supuestos son literales; la opción comodín es la única defendible.",
+      "texto_comprobado": "lbrl 92 bis.7 (20260603)"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E19-009",
+    "verificacion": {
+      "resultado": "verificada",
+      "motivo": "Objeto: art. 92 bis LBRL y TREBEP; distractores falsos.",
+      "texto_comprobado": "rd128-2018 art. 1 (20180317)"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E19-010",
+    "verificacion": {
+      "resultado": "verificada",
+      "motivo": "Secretaría-Intervención reúne ambas funciones; literal.",
+      "texto_comprobado": "rd128-2018 art. 2.1.c (20180317); lbrl 92 bis.2.c"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E19-011",
+    "verificacion": {
+      "resultado": "verificada",
+      "motivo": "Dirección de los servicios encargados; literal.",
+      "texto_comprobado": "rd128-2018 art. 2.2 (20180317)"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E19-012",
+    "verificacion": {
+      "resultado": "verificada",
+      "motivo": "4.200 hab. y 3.400.000 EUR: población inferior a 5.001 con presupuesto superior a 3.000.000, clase segunda. Datos coherentes.",
+      "texto_comprobado": "rd128-2018 art. 8.1.b (20180317)"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E19-013",
+    "verificacion": {
+      "resultado": "verificada",
+      "motivo": "Menos de 1.000 habitantes literal; 500 hab/200.000 EUR es art. 10.1.",
+      "texto_comprobado": "rd128-2018 art. 16.1 (20180317)"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E19-014",
+    "verificacion": {
+      "resultado": "verificada",
+      "motivo": "Extracto en papel en todo caso si soporte electrónico; literal.",
+      "texto_comprobado": "rd128-2018 art. 3.2.d (20180317)"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E19-015",
+    "verificacion": {
+      "resultado": "verificada",
+      "motivo": "Transcripción 'exclusivamente garantía de autenticidad e integridad'; literal.",
+      "texto_comprobado": "rd128-2018 art. 3.2.e (20180317)"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E19-016",
+    "verificacion": {
+      "resultado": "verificada",
+      "motivo": "Custodia desde la convocatoria; literal.",
+      "texto_comprobado": "rd128-2018 art. 3.2.c (20180317)"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E19-017",
+    "verificacion": {
+      "resultado": "verificada",
+      "motivo": "Superior dirección de archivos y registros es fe pública; literal.",
+      "texto_comprobado": "rd128-2018 art. 3.2.l (20180317)"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E19-018",
+    "verificacion": {
+      "resultado": "verificada",
+      "motivo": "Fedatario en contratos y convenios: fe pública; literal.",
+      "texto_comprobado": "rd128-2018 art. 3.2.i (20180317)"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E19-019",
+    "verificacion": {
+      "resultado": "verificada",
+      "motivo": "Actas de arqueo son tesorería; las otras tres son fe pública. Una sola negativa, sin ambigüedad.",
+      "texto_comprobado": "rd128-2018 art. 3.2.e,f,k y 5.1.b.4º (20180317)"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E19-020",
+    "verificacion": {
+      "resultado": "verificada",
+      "motivo": "Remisión a AGE y CCAA; la opción d (a y b) es la única correcta; Diputación no figura.",
+      "texto_comprobado": "rd128-2018 art. 3.2.g (20180317)"
+    }
+  }
+]

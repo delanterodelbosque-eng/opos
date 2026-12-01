@@ -1,0 +1,1004 @@
+[
+  {
+    "id": "GEN-dipucadiz_admin-E13-001",
+    "origen": "generada",
+    "enunciado": "Según el Reglamento de Organización, Funcionamiento y Régimen Jurídico de las Entidades Locales, las sesiones del Pleno pueden ser:",
+    "opciones": {
+      "a": "Ordinarias, extraordinarias y constitutivas.",
+      "b": "Ordinarias y extraordinarias, sin otra clase.",
+      "c": "Ordinarias, extraordinarias y extraordinarias de carácter urgente.",
+      "d": "Ordinarias, extraordinarias y especiales."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 77 ROF enumera tres tipos de sesiones del Pleno: a) ordinarias, b) extraordinarias y c) extraordinarias de carácter urgente.",
+    "explicacion_opciones": {
+      "a": "El art. 77 ROF no incluye la sesión constitutiva entre los tipos de sesión; el tercer tipo es la extraordinaria de carácter urgente.",
+      "b": "El art. 77 ROF distingue un tercer tipo: las extraordinarias de carácter urgente.",
+      "d": "El art. 77 ROF no habla de sesiones «especiales»; el tercer tipo es la extraordinaria de carácter urgente."
+    },
+    "referencias": [
+      {
+        "norma": "rof",
+        "articulo": "77",
+        "version_boe": "19861222"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E13"
+      ],
+      "dipucadiz_aux_44": [
+        "E07"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "ROF 77 enumera ordinarias, extraordinarias y extraordinarias de carácter urgente. Coincide con la clave c; ninguna otra opción es defendible. Coherente con LBRL 46.1.",
+      "texto_comprobado": "rof art. 77 (versión 19861222)",
+      "nivel": "normal",
+      "huella": "11a702ddc0f0594b"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E13-002",
+    "origen": "generada",
+    "enunciado": "De acuerdo con el artículo 78.1 del Reglamento de Organización, Funcionamiento y Régimen Jurídico de las Entidades Locales, la periodicidad de las sesiones ordinarias del Pleno se fija:",
+    "opciones": {
+      "a": "Por decreto del Alcalde o Presidente, dentro de los treinta días siguientes al de la sesión constitutiva.",
+      "b": "Por acuerdo del Pleno en sesión extraordinaria convocada dentro de los treinta días siguientes al de la sesión constitutiva.",
+      "c": "Por acuerdo del Pleno adoptado en sesión ordinaria celebrada dentro de los quince días siguientes al de la sesión constitutiva de la Corporación.",
+      "d": "Por acuerdo del Pleno en sesión extraordinaria convocada dentro de los diez días siguientes al de la sesión constitutiva."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 78.1 ROF dispone que la periodicidad «será fijada por acuerdo del propio Pleno adoptado en sesión extraordinaria, que habrá de convocar el Alcalde o Presidente dentro de los treinta días siguientes al de la sesión constitutiva».",
+    "explicacion_opciones": {
+      "a": "No la fija el Alcalde por decreto, sino el propio Pleno por acuerdo (art. 78.1 ROF).",
+      "c": "El acuerdo se adopta en sesión extraordinaria, no ordinaria, y el plazo es de treinta días, no de quince (art. 78.1 ROF).",
+      "d": "El plazo para convocar esa sesión extraordinaria es de treinta días, no de diez (art. 78.1 ROF)."
+    },
+    "referencias": [
+      {
+        "norma": "rof",
+        "articulo": "78",
+        "apartado": "1",
+        "version_boe": "19861222"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E13"
+      ],
+      "dipucadiz_aux_44": [
+        "E07"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "ROF 78.1: periodicidad fijada por acuerdo del Pleno en sesión extraordinaria convocada en los 30 días siguientes a la constitutiva. Clave b correcta. La pregunta cita expresamente el ROF 78.1 y la LBRL 46.2.a no lo contradice (solo fija mínimos de periodicidad).",
+      "texto_comprobado": "rof art. 78.1 (versión 19861222); lbrl art. 46.2.a (versión 20200401)",
+      "nivel": "normal",
+      "huella": "ccebfb3d81c343f6"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E13-003",
+    "origen": "generada",
+    "enunciado": "Cuando la cuarta parte de los miembros de la Corporación solicita la celebración de una sesión extraordinaria, el Reglamento de Organización, Funcionamiento y Régimen Jurídico de las Entidades Locales establece que:",
+    "opciones": {
+      "a": "El Alcalde debe incluir en el orden del día todos los asuntos del escrito, sin poder excluir ninguno.",
+      "b": "La solicitud puede formularse verbalmente ante el Secretario de la Corporación.",
+      "c": "La exclusión del orden del día de alguno de los asuntos propuestos deberá ser motivada.",
+      "d": "Basta con que el escrito de solicitud lo firme el portavoz del grupo solicitante."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 78.2 ROF señala que la relación de asuntos del escrito «no enerva la facultad del Alcalde o Presidente para determinar los puntos del Orden del día, si bien la exclusión de éste de alguno de los asuntos propuestos deberá ser motivada».",
+    "explicacion_opciones": {
+      "a": "El Alcalde conserva la facultad de fijar el orden del día y puede excluir asuntos, siempre que lo motive (art. 78.2 ROF).",
+      "b": "La solicitud ha de hacerse por escrito en el que se razone el asunto o asuntos que la motiven (art. 78.2 ROF).",
+      "d": "El escrito debe ir firmado personalmente por todos los que la suscriben, no solo por el portavoz (art. 78.2 ROF)."
+    },
+    "referencias": [
+      {
+        "norma": "rof",
+        "articulo": "78",
+        "apartado": "2",
+        "version_boe": "19861222"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E13"
+      ],
+      "dipucadiz_aux_44": [
+        "E07"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "ROF 78.2 párrafo 2: la exclusión de asuntos del escrito debe ser motivada. a) falso (el Alcalde fija el orden del día), b) falso (por escrito), d) falso (firmado personalmente por todos los que suscriben). No hay conflicto con LBRL 46.2.a.",
+      "texto_comprobado": "rof art. 78.2 (versión 19861222)",
+      "nivel": "normal",
+      "huella": "8ed794670e3ba2d3"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E13-004",
+    "origen": "generada",
+    "enunciado": "Según el artículo 46.2.a) de la Ley 7/1985, de 2 de abril, si el Presidente no convoca dentro del plazo señalado el Pleno extraordinario solicitado por la cuarta parte del número legal de miembros, este quedará automáticamente convocado:",
+    "opciones": {
+      "a": "Para el quinto día hábil siguiente al de la finalización de dicho plazo, a las doce horas.",
+      "b": "Para el décimo día natural siguiente al de la finalización de dicho plazo, a las diez horas.",
+      "c": "Para el día hábil siguiente al de la finalización de dicho plazo, a la misma hora de la solicitud.",
+      "d": "Para el décimo día hábil siguiente al de la finalización de dicho plazo, a las doce horas."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 46.2.a) LBRL dispone que, si el Presidente no convoca el Pleno extraordinario solicitado dentro del plazo, «quedará automáticamente convocado para el décimo día hábil siguiente al de la finalización de dicho plazo, a las doce horas».",
+    "explicacion_opciones": {
+      "a": "Es el décimo día hábil, no el quinto (art. 46.2.a LBRL).",
+      "b": "Se computan días hábiles, no naturales, y la hora es las doce, no las diez (art. 46.2.a LBRL).",
+      "c": "La ley fija el décimo día hábil siguiente a las doce horas, no el día hábil siguiente (art. 46.2.a LBRL)."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "46",
+        "apartado": "2.a",
+        "version_boe": "20200401"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E13"
+      ],
+      "dipucadiz_aux_44": [
+        "E07"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "LBRL 46.2.a párrafo 2: queda automáticamente convocado el décimo día hábil siguiente a la finalización del plazo, a las doce horas. Clave d correcta. Se pregunta expresamente por la LBRL, que es la norma vigente (plazo de 15 días hábiles); el ROF 78.3 (4 días / 2 meses) no regula la convocatoria automática, por lo que no hay doble respuesta.",
+      "texto_comprobado": "lbrl art. 46.2.a (versión 20200401)",
+      "nivel": "normal",
+      "huella": "684d58f168df9727"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E13-005",
+    "origen": "generada",
+    "enunciado": "Conforme a la Ley Reguladora de las Bases del Régimen Local, ¿cuántas solicitudes de sesión extraordinaria del Pleno puede formular anualmente, como máximo, cada concejal?",
+    "opciones": {
+      "a": "Dos.",
+      "b": "Tres.",
+      "c": "Cuatro.",
+      "d": "No hay límite, siempre que se alcance la cuarta parte del número legal de miembros."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 46.2.a) LBRL permite solicitar sesión extraordinaria a la cuarta parte, al menos, del número legal de miembros, «sin que ningún concejal pueda solicitar más de tres anualmente».",
+    "explicacion_opciones": {
+      "a": "El límite es de tres solicitudes al año, no de dos (art. 46.2.a LBRL).",
+      "c": "El límite es de tres solicitudes al año, no de cuatro (art. 46.2.a LBRL).",
+      "d": "Sí hay límite: ningún concejal puede solicitar más de tres anualmente (art. 46.2.a LBRL)."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "46",
+        "apartado": "2.a",
+        "version_boe": "20200401"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E13"
+      ],
+      "dipucadiz_aux_44": [
+        "E07"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "LBRL 46.2.a: «sin que ningún concejal pueda solicitar más de tres anualmente». Clave b correcta; las demás son falsas.",
+      "texto_comprobado": "lbrl art. 46.2.a (versión 20200401)",
+      "nivel": "normal",
+      "huella": "ee5b3ba119ac5a3f"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E13-006",
+    "origen": "generada",
+    "enunciado": "De acuerdo con el artículo 46.2.b) de la Ley 7/1985, de 2 de abril, las sesiones plenarias han de convocarse:",
+    "opciones": {
+      "a": "Al menos con dos días hábiles de antelación, salvo las extraordinarias urgentes, cuya convocatoria con este carácter deberá ser ratificada por el Pleno.",
+      "b": "Al menos con dos días naturales de antelación, salvo las extraordinarias urgentes, cuya convocatoria deberá ser ratificada por la Junta de Gobierno Local.",
+      "c": "Al menos con tres días hábiles de antelación, salvo las extraordinarias urgentes, que no requieren ratificación.",
+      "d": "Al menos con cuarenta y ocho horas de antelación, salvo las extraordinarias urgentes, cuya urgencia apreciará el Secretario."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 46.2.b) LBRL establece que las sesiones plenarias han de convocarse, al menos, con dos días hábiles de antelación, salvo las extraordinarias urgentes, «cuya convocatoria con este carácter deberá ser ratificada por el Pleno».",
+    "explicacion_opciones": {
+      "b": "Son días hábiles, no naturales, y la ratificación corresponde al Pleno, no a la Junta de Gobierno Local (art. 46.2.b LBRL).",
+      "c": "La antelación mínima es de dos días hábiles, no tres, y la convocatoria urgente sí debe ser ratificada por el Pleno (art. 46.2.b LBRL).",
+      "d": "La ley habla de dos días hábiles, no de cuarenta y ocho horas, y la urgencia la ratifica el Pleno, no el Secretario (art. 46.2.b LBRL)."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "46",
+        "apartado": "2.b",
+        "version_boe": "20200401"
+      },
+      {
+        "norma": "rof",
+        "articulo": "80",
+        "apartado": "4",
+        "version_boe": "19861222"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E13"
+      ],
+      "dipucadiz_aux_44": [
+        "E07"
+      ]
+    },
+    "estado": "rechazada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "LBRL 46.2.b: dos días hábiles, salvo extraordinarias urgentes, cuya convocatoria debe ser ratificada por el Pleno. Coincide con ROF 80.4 (dos días hábiles), sin discrepancia. Clave a correcta; b, c y d contienen errores claros (naturales, Junta de Gobierno, tres días, sin ratificación, Secretario).",
+      "texto_comprobado": "lbrl art. 46.2.b (versión 20200401); rof art. 80.4 (versión 19861222)",
+      "nivel": "normal",
+      "huella": "32bb0670cbcc930e"
+    },
+    "notas": "[2026-12-01] Casi idéntica a OF-DIPU-AUX-2026-E1-A-008 (mismo enunciado y misma respuesta): no aporta como pregunta espejo"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E13-007",
+    "origen": "generada",
+    "enunciado": "En una sesión extraordinaria urgente del Pleno, si el Pleno no aprecia la urgencia, según el Reglamento de Organización, Funcionamiento y Régimen Jurídico de las Entidades Locales:",
+    "opciones": {
+      "a": "Se tratan los asuntos como sesión extraordinaria, sin necesidad de nueva convocatoria.",
+      "b": "La sesión se entiende convocada automáticamente para dos días hábiles después.",
+      "c": "Decide sobre la continuación de la sesión el voto de calidad del Presidente.",
+      "d": "Se levantará acto seguido la sesión."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 79 ROF exige incluir como primer punto del orden del día el pronunciamiento del Pleno sobre la urgencia y añade: «Si ésta no resulta apreciada por el Pleno, se levantará acto seguido la sesión».",
+    "explicacion_opciones": {
+      "a": "Si no se aprecia la urgencia no se tratan los asuntos: la sesión se levanta acto seguido (art. 79 ROF).",
+      "b": "El ROF no prevé una convocatoria automática en este caso; la sesión se levanta acto seguido (art. 79 ROF).",
+      "c": "El voto de calidad solo dirime empates (art. 100.2 ROF); si el Pleno no aprecia la urgencia, la sesión se levanta (art. 79 ROF)."
+    },
+    "referencias": [
+      {
+        "norma": "rof",
+        "articulo": "79",
+        "version_boe": "19861222"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E13"
+      ],
+      "dipucadiz_aux_44": [
+        "E07"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "ROF 79: si el Pleno no aprecia la urgencia, se levanta acto seguido la sesión. Clave d correcta, coherente con LBRL 46.2.b (ratificación por el Pleno). Distractores falsos.",
+      "texto_comprobado": "rof art. 79 (versión 19861222); lbrl art. 46.2.b (versión 20200401)",
+      "nivel": "normal",
+      "huella": "b17e44c3aab460f2"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E13-008",
+    "origen": "generada",
+    "enunciado": "Según el Reglamento de Organización, Funcionamiento y Régimen Jurídico de las Entidades Locales, a la convocatoria de las sesiones del Pleno se acompañará:",
+    "opciones": {
+      "a": "El orden del día y copia íntegra de todos los expedientes incluidos en él.",
+      "b": "Únicamente el orden del día de los asuntos a tratar.",
+      "c": "El orden del día y los borradores de actas de sesiones anteriores que deban ser aprobados en la sesión.",
+      "d": "El orden del día y los informes de la Intervención sobre cada asunto."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 80.2 ROF dispone que a la convocatoria se acompañará el orden del día comprensivo de los asuntos a tratar con el suficiente detalle, «y los borradores de actas de sesiones anteriores que deban ser aprobados en la sesión».",
+    "explicacion_opciones": {
+      "a": "La documentación de los asuntos no se remite con la convocatoria: queda a disposición de los miembros en la Secretaría desde el día de la convocatoria (art. 84 ROF).",
+      "b": "Además del orden del día se acompañan los borradores de actas que deban aprobarse (art. 80.2 ROF).",
+      "d": "El art. 80.2 ROF no menciona informes de la Intervención, sino los borradores de actas de sesiones anteriores."
+    },
+    "referencias": [
+      {
+        "norma": "rof",
+        "articulo": "80",
+        "apartado": "2",
+        "version_boe": "19861222"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E13"
+      ],
+      "dipucadiz_aux_44": [
+        "E07"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "ROF 80.2: se acompaña el orden del día y los borradores de actas de sesiones anteriores a aprobar. Clave c correcta. a) falso (la documentación queda en Secretaría, ROF 84 y LBRL 46.2.b), b) incompleto, d) no previsto.",
+      "texto_comprobado": "rof art. 80.2 y 84 (versión 19861222)",
+      "nivel": "normal",
+      "huella": "c967f01c1a5017ca"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E13-009",
+    "origen": "generada",
+    "enunciado": "¿Cuál de los siguientes documentos NO figura entre los que, según el artículo 81.1 del Reglamento de Organización, Funcionamiento y Régimen Jurídico de las Entidades Locales, deben constar en el expediente de la convocatoria de una sesión?",
+    "opciones": {
+      "a": "La fijación del orden del día por el Alcalde o Presidente.",
+      "b": "La minuta del acta.",
+      "c": "Las copias de las notificaciones cursadas a los miembros de la Corporación.",
+      "d": "El informe de la Intervención sobre cada asunto del orden del día."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 81.1 ROF enumera lo que debe constar en el expediente de la convocatoria: relación de expedientes conclusos, fijación del orden del día, copias de las notificaciones, copia del anuncio en el tablón, minuta del acta, oficios de remisión de acuerdos al Estado y a la Comunidad Autónoma y publicación de los acuerdos en el tablón. No incluye informes de la Intervención.",
+    "explicacion_opciones": {
+      "a": "Sí figura: «La fijación del Orden del día por el Alcalde o Presidente» (art. 81.1.b ROF).",
+      "b": "Sí figura: «Minuta del acta» (art. 81.1.e ROF).",
+      "c": "Sí figura: «Las copias de las notificaciones cursadas a los miembros de la Corporación» (art. 81.1.c ROF)."
+    },
+    "referencias": [
+      {
+        "norma": "rof",
+        "articulo": "81",
+        "apartado": "1",
+        "version_boe": "19861222"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E13"
+      ],
+      "dipucadiz_aux_44": [
+        "E07"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "ROF 81.1 enumera a) a g); a, b y c figuran (81.1.b, e, c); el informe de la Intervención no figura. Clave d correcta. Enunciado con una sola negativa, sin ambigüedad.",
+      "texto_comprobado": "rof art. 81.1 (versión 19861222)",
+      "nivel": "normal",
+      "huella": "96ba6353f7b91b01"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E13-010",
+    "origen": "generada",
+    "enunciado": "Conforme al Reglamento de Organización, Funcionamiento y Régimen Jurídico de las Entidades Locales, los ruegos formulados en el seno del Pleno:",
+    "opciones": {
+      "a": "Podrán ser debatidos y sometidos a votación.",
+      "b": "Podrán ser debatidos, pero en ningún caso sometidos a votación.",
+      "c": "No podrán ser debatidos ni sometidos a votación.",
+      "d": "Solo podrán formularse por escrito y a través de los portavoces de los grupos municipales."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 97.6 ROF define el ruego como la formulación de una propuesta de actuación dirigida a los órganos de gobierno y dispone que «podrán ser debatidos, pero en ningún caso sometidos a votación».",
+    "explicacion_opciones": {
+      "a": "Los ruegos no pueden someterse a votación en ningún caso (art. 97.6 ROF).",
+      "c": "Los ruegos sí pueden ser debatidos; lo que se prohíbe es votarlos (art. 97.6 ROF).",
+      "d": "Pueden efectuarse oralmente o por escrito, y plantearlos todos los miembros o los grupos a través de sus portavoces (art. 97.6 ROF)."
+    },
+    "referencias": [
+      {
+        "norma": "rof",
+        "articulo": "97",
+        "apartado": "6",
+        "version_boe": "19861222"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E13"
+      ],
+      "dipucadiz_aux_44": [
+        "E07"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "ROF 97.6: los ruegos podrán ser debatidos pero en ningún caso sometidos a votación. Clave b correcta; d falso (oral o escrito, miembros o grupos por portavoces).",
+      "texto_comprobado": "rof art. 97.6 (versión 19861222)",
+      "nivel": "normal",
+      "huella": "cc9585b9d205693c"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E13-011",
+    "origen": "generada",
+    "enunciado": "Según el artículo 82.3 del Reglamento de Organización, Funcionamiento y Régimen Jurídico de las Entidades Locales, cuando el Alcalde incluye en el orden del día, por razones de urgencia, un asunto no informado previamente por la Comisión Informativa:",
+    "opciones": {
+      "a": "La Comisión Informativa competente deberá dictaminarlo antes de la votación, en la misma sesión plenaria.",
+      "b": "Basta con que la urgencia la aprecie la Junta de Gobierno Local.",
+      "c": "No podrá adoptarse acuerdo sobre él sin que el Pleno ratifique su inclusión en el orden del día.",
+      "d": "Solo puede hacerlo a propuesta de la mayoría de los portavoces de los grupos."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 82.3 ROF permite al Alcalde, por urgencia debidamente motivada, incluir asuntos no informados por la Comisión Informativa, «pero en este supuesto no podrá adoptarse acuerdo alguno sobre estos asuntos sin que el Pleno ratifique su inclusión en el orden del día».",
+    "explicacion_opciones": {
+      "a": "El ROF no exige dictamen posterior de la Comisión: exige que el Pleno ratifique la inclusión del asunto (art. 82.3 ROF).",
+      "b": "La ratificación corresponde al Pleno, no a la Junta de Gobierno Local (art. 82.3 ROF).",
+      "d": "El Alcalde puede incluirlo a iniciativa propia o a propuesta de alguno de los portavoces, sin exigirse mayoría de ellos (art. 82.3 ROF)."
+    },
+    "referencias": [
+      {
+        "norma": "rof",
+        "articulo": "82",
+        "apartado": "3",
+        "version_boe": "19861222"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E13"
+      ],
+      "dipucadiz_aux_44": [
+        "E07"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "ROF 82.3: no puede adoptarse acuerdo sin que el Pleno ratifique la inclusión en el orden del día. Clave c correcta; a, b y d no tienen apoyo en el texto. Sin contradicción con LBRL (la LBRL no regula este extremo).",
+      "texto_comprobado": "rof art. 82.3 (versión 19861222)",
+      "nivel": "normal",
+      "huella": "423976a5cae84a3d"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E13-012",
+    "origen": "generada",
+    "enunciado": "De conformidad con el artículo 83 del Reglamento de Organización, Funcionamiento y Régimen Jurídico de las Entidades Locales, los acuerdos adoptados en sesiones extraordinarias sobre asuntos no comprendidos en su convocatoria son:",
+    "opciones": {
+      "a": "Anulables.",
+      "b": "Nulos.",
+      "c": "Válidos, si se ratifican en la siguiente sesión ordinaria.",
+      "d": "Ninguna de las anteriores es correcta."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 83 ROF dispone: «Serán nulos los acuerdos adoptados en sesiones extraordinarias sobre asuntos no comprendidos en su convocatoria».",
+    "explicacion_opciones": {
+      "a": "El ROF los califica de nulos, no de anulables (art. 83 ROF).",
+      "c": "El ROF no prevé su convalidación por ratificación posterior: son nulos (art. 83 ROF).",
+      "d": "La opción b) es correcta: el art. 83 ROF declara nulos esos acuerdos."
+    },
+    "referencias": [
+      {
+        "norma": "rof",
+        "articulo": "83",
+        "version_boe": "19861222"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E13"
+      ],
+      "dipucadiz_aux_44": [
+        "E07"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "ROF 83: son nulos los acuerdos adoptados en sesiones extraordinarias sobre asuntos no comprendidos en su convocatoria. La salvedad de urgencia del art. 83 solo afecta a las sesiones ordinarias, por lo que la clave b es única. La opción d (ninguna de las anteriores) es el único comodín y es falsa. La remisión del ROF 83 al art. 47.3 LBRL no incide en esta pregunta.",
+      "texto_comprobado": "rof art. 83 (versión 19861222); lbrl art. 47 (versión 20031217)",
+      "nivel": "normal",
+      "huella": "1fb8614d184452d7"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E13-013",
+    "origen": "generada",
+    "enunciado": "Respecto de la documentación de los asuntos incluidos en el orden del día del Pleno, el Reglamento de Organización, Funcionamiento y Régimen Jurídico de las Entidades Locales dispone que:",
+    "opciones": {
+      "a": "Pueden obtenerse copias de documentos concretos, pero los originales no pueden salir del lugar en que se encuentren.",
+      "b": "Debe estar a disposición de los miembros de la Corporación en la Secretaría desde el día siguiente al de la convocatoria.",
+      "c": "Los miembros de la Corporación pueden examinarla, pero no obtener copias de ella.",
+      "d": "Los portavoces pueden retirar los originales con autorización del Secretario."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 84 ROF dispone que la documentación estará a disposición de los miembros desde el mismo día de la convocatoria en la Secretaría, y que cualquier miembro podrá examinarla «e incluso obtener copias de documentos concretos que la integre, pero los originales no podrán salir del lugar en que se encuentren puestos de manifiesto».",
+    "explicacion_opciones": {
+      "b": "Debe estar a disposición desde el mismo día de la convocatoria, no desde el día siguiente (art. 84 ROF y art. 46.2.b LBRL).",
+      "c": "Los miembros sí pueden obtener copias de documentos concretos (art. 84 ROF).",
+      "d": "Los originales no pueden salir del lugar en que se encuentren puestos de manifiesto, sin excepción para los portavoces (art. 84 ROF)."
+    },
+    "referencias": [
+      {
+        "norma": "rof",
+        "articulo": "84",
+        "version_boe": "19861222"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E13"
+      ],
+      "dipucadiz_aux_44": [
+        "E07"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "ROF 84: documentación a disposición desde el mismo día de la convocatoria; copias de documentos concretos, originales no salen. Clave a correcta; b falsa (día siguiente), c falsa, d falsa. Coincide con LBRL 46.2.b.",
+      "texto_comprobado": "rof art. 84 (versión 19861222); lbrl art. 46.2.b (versión 20200401)",
+      "nivel": "normal",
+      "huella": "25800275c0c7038f"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E13-014",
+    "origen": "generada",
+    "enunciado": "El Pleno de un ayuntamiento, convocado en primera convocatoria para el lunes a las 10:00 horas, no alcanza el quórum de constitución. Según el Reglamento de Organización, Funcionamiento y Régimen Jurídico de las Entidades Locales:",
+    "opciones": {
+      "a": "Se entenderá convocada automáticamente para el martes a las 10:00 horas.",
+      "b": "Se entenderá convocada automáticamente para el mismo lunes a las 11:00 horas.",
+      "c": "Se entenderá convocada automáticamente para el miércoles a las 10:00 horas.",
+      "d": "La Presidencia dejará sin efecto la convocatoria y los asuntos pasarán a la primera sesión que se celebre."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 90.2 ROF establece que, si en primera convocatoria no existe quórum, «se entenderá convocada la sesión automáticamente a la misma hora, dos días después». Dos días después del lunes es el miércoles, a la misma hora (10:00).",
+    "explicacion_opciones": {
+      "a": "El martes es un día después; el ROF dice «a la misma hora, dos días después» (art. 90.2 ROF).",
+      "b": "El ROF no prevé una segunda convocatoria una hora después, sino a la misma hora dos días después (art. 90.2 ROF).",
+      "d": "Eso solo ocurre si tampoco se alcanza el quórum en la segunda convocatoria (art. 90.2 ROF)."
+    },
+    "referencias": [
+      {
+        "norma": "rof",
+        "articulo": "90",
+        "apartado": "2",
+        "version_boe": "19861222"
+      }
+    ],
+    "dificultad": 3,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E13"
+      ],
+      "dipucadiz_aux_44": [
+        "E07"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "ROF 90.2: segunda convocatoria automática a la misma hora, dos días después; lunes 10:00 equivale a miércoles 10:00 (igual contando días naturales o hábiles). Clave c correcta. La LBRL 46.2.c solo fija el quórum de un tercio (igual que ROF 90.1) y no regula la segunda convocatoria, sin conflicto.",
+      "texto_comprobado": "rof art. 90 (versión 19861222); lbrl art. 46.2.c (versión 20200401)",
+      "nivel": "normal",
+      "huella": "d09885792dcad329"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E13-015",
+    "origen": "generada",
+    "enunciado": "Al someterse a aprobación el acta de la sesión anterior del Pleno, según el Reglamento de Organización, Funcionamiento y Régimen Jurídico de las Entidades Locales:",
+    "opciones": {
+      "a": "En ningún caso podrá modificarse el fondo de los acuerdos adoptados y solo cabrá subsanar los meros errores materiales o de hecho.",
+      "b": "Podrá modificarse el fondo de los acuerdos si así lo decide la mayoría absoluta del número legal de miembros.",
+      "c": "Si se formulan observaciones, su aprobación quedará aplazada a la sesión siguiente.",
+      "d": "El Secretario deberá darle lectura íntegra antes de someterla a votación."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 91.1 ROF dispone que, si hay observaciones al acta, se debatirán y decidirán las rectificaciones que procedan, pero «en ningún caso podrá modificarse el fondo de los acuerdos adoptados y sólo cabrá subsanar los meros errores materiales o de hecho».",
+    "explicacion_opciones": {
+      "b": "El fondo de los acuerdos no puede modificarse en ningún caso, con independencia de la mayoría (art. 91.1 ROF).",
+      "c": "Si hay observaciones se debaten y deciden las rectificaciones en la misma sesión; no se aplaza la aprobación (art. 91.1 ROF).",
+      "d": "El ROF no exige lectura íntegra: el Presidente pregunta si hay observaciones al acta distribuida con la convocatoria y, si no las hay, se considera aprobada (art. 91.1 ROF)."
+    },
+    "referencias": [
+      {
+        "norma": "rof",
+        "articulo": "91",
+        "apartado": "1",
+        "version_boe": "19861222"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E13"
+      ],
+      "dipucadiz_aux_44": [
+        "E07"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "ROF 91.1: en ningún caso puede modificarse el fondo de los acuerdos; solo errores materiales o de hecho. Clave a correcta; c falsa (se debaten y deciden en la misma sesión), d sin apoyo en el texto.",
+      "texto_comprobado": "rof art. 91.1 (versión 19861222)",
+      "nivel": "normal",
+      "huella": "b62045d60b975317"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E13-016",
+    "origen": "generada",
+    "enunciado": "Según el Reglamento de Organización, Funcionamiento y Régimen Jurídico de las Entidades Locales, en el acta de cada sesión del Pleno habrá de constar:",
+    "opciones": {
+      "a": "La hora en que comienza la sesión.",
+      "b": "Las opiniones sintetizadas de los grupos o miembros que hubiesen intervenido en las deliberaciones.",
+      "c": "La hora en que el Presidente levante la sesión.",
+      "d": "Todas las anteriores son correctas."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 109.1 ROF incluye en el contenido del acta, entre otros extremos, la hora en que comienza (letra c), las opiniones sintetizadas de los grupos o miembros que hubiesen intervenido en las deliberaciones (letra g) y la hora en que el Presidente levante la sesión (letra j).",
+    "explicacion_opciones": {
+      "a": "Es correcta (art. 109.1.c ROF), pero también lo son b) y c), por lo que la respuesta es d).",
+      "b": "Es correcta (art. 109.1.g ROF), pero también lo son a) y c), por lo que la respuesta es d).",
+      "c": "Es correcta (art. 109.1.j ROF), pero también lo son a) y b), por lo que la respuesta es d)."
+    },
+    "referencias": [
+      {
+        "norma": "rof",
+        "articulo": "109",
+        "apartado": "1",
+        "version_boe": "19861222"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E13"
+      ],
+      "dipucadiz_aux_44": [
+        "E07"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "ROF 109.1: constan la hora de comienzo (c), las opiniones sintetizadas de los intervinientes (g) y la hora en que se levanta la sesión (j). Las tres son correctas, por lo que d (comodín único) es la respuesta.",
+      "texto_comprobado": "rof art. 109.1.c, g, j (versión 19861222)",
+      "nivel": "normal",
+      "huella": "014437990b04477f"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E13-017",
+    "origen": "generada",
+    "enunciado": "Conforme al artículo 205 del Reglamento de Organización, Funcionamiento y Régimen Jurídico de las Entidades Locales, el «visto bueno» del Presidente en las certificaciones sirve para significar:",
+    "opciones": {
+      "a": "Que el Presidente está conforme con el contenido del acuerdo certificado.",
+      "b": "Que el Secretario o funcionario que la expide está en el ejercicio del cargo y que su firma es auténtica.",
+      "c": "Que el acuerdo certificado es firme en vía administrativa.",
+      "d": "Que el acta que contiene el acuerdo ha sido aprobada."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 205 ROF dispone que las certificaciones se expedirán por orden del Presidente y con su «visto bueno», «para significar que el Secretario o funcionario que las expide y autoriza está en el ejercicio del cargo y que su firma es auténtica».",
+    "explicacion_opciones": {
+      "a": "El visto bueno no expresa conformidad con el contenido del acuerdo, sino que acredita el ejercicio del cargo y la autenticidad de la firma de quien certifica (art. 205 ROF).",
+      "c": "El art. 205 ROF no vincula el visto bueno a la firmeza del acuerdo.",
+      "d": "Pueden expedirse certificaciones antes de aprobarse el acta, con la advertencia correspondiente (art. 206 ROF); el visto bueno no acredita esa aprobación (art. 205 ROF)."
+    },
+    "referencias": [
+      {
+        "norma": "rof",
+        "articulo": "205",
+        "version_boe": "19861222"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E13"
+      ],
+      "dipucadiz_aux_44": [
+        "E07"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "ROF 205: el visto bueno significa que el Secretario o funcionario que expide la certificación está en el ejercicio del cargo y su firma es auténtica. Clave b correcta; a, c y d no se derivan del texto.",
+      "texto_comprobado": "rof art. 205 y 206 (versión 19861222)",
+      "nivel": "normal",
+      "huella": "d25381d90f1395f5"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E13-018",
+    "origen": "generada",
+    "enunciado": "Según el artículo 47.2 de la Ley 7/1985, de 2 de abril, requiere el voto favorable de la mayoría absoluta del número legal de miembros de la corporación:",
+    "opciones": {
+      "a": "La enajenación de bienes, cuando su cuantía exceda del 10 por ciento de los recursos ordinarios de su presupuesto.",
+      "b": "La concesión de bienes o servicios por más de tres años, siempre que su cuantía exceda del 10 por ciento de los recursos ordinarios del presupuesto.",
+      "c": "Las operaciones de crédito cuando su importe supere el 5 por ciento de los recursos ordinarios de su presupuesto.",
+      "d": "La alteración de la calificación jurídica de los bienes demaniales o comunales."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 47.2.n) LBRL exige mayoría absoluta del número legal de miembros para la «alteración de la calificación jurídica de los bienes demaniales o comunales».",
+    "explicacion_opciones": {
+      "a": "Para la enajenación de bienes el umbral es el 20 por ciento de los recursos ordinarios, no el 10 (art. 47.2.m LBRL).",
+      "b": "La concesión de bienes o servicios exige más de cinco años y cuantía superior al 20 por ciento de los recursos ordinarios (art. 47.2.j LBRL).",
+      "c": "Para las operaciones financieras o de crédito el umbral es el 10 por ciento de los recursos ordinarios, no el 5 (art. 47.2.l LBRL)."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "47",
+        "apartado": "2.n",
+        "version_boe": "20031217"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E13"
+      ],
+      "dipucadiz_aux_44": [
+        "E07"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "LBRL 47.2.n: alteración de la calificación jurídica de bienes demaniales o comunales exige mayoría absoluta del número legal. a) falso (20 %, 47.2.m), b) falso (cinco años y 20 %, 47.2.j), c) falso (10 %, 47.2.l). Clave d correcta. Referencia con versión 20031217, la del archivo.",
+      "texto_comprobado": "lbrl art. 47.2 (versión 20031217)",
+      "nivel": "normal",
+      "huella": "14499839b4aa7f10"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E13-019",
+    "origen": "generada",
+    "enunciado": "De acuerdo con el artículo 17.2 de la Ley 40/2015, de 1 de octubre, para la válida constitución de un órgano colegiado se requiere la asistencia, presencial o a distancia, del Presidente y del Secretario o de quienes les suplan, y la de:",
+    "opciones": {
+      "a": "La mitad, al menos, de sus miembros.",
+      "b": "Un tercio, al menos, de sus miembros.",
+      "c": "Dos tercios, al menos, de sus miembros.",
+      "d": "La totalidad de sus miembros."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 17.2 de la Ley 40/2015 exige la asistencia, presencial o a distancia, del Presidente y Secretario o de quienes les suplan, «y la de la mitad, al menos, de sus miembros».",
+    "explicacion_opciones": {
+      "b": "El tercio es el quórum del Pleno local (art. 46.2.c LBRL); para los órganos colegiados de la Ley 40/2015 se exige la mitad (art. 17.2).",
+      "c": "La Ley 40/2015 exige la mitad de los miembros, no dos tercios (art. 17.2).",
+      "d": "La totalidad solo se exige para constituirse sin convocatoria previa si así lo deciden todos (art. 17.2, párrafo tercero); el quórum general es la mitad."
+    },
+    "referencias": [
+      {
+        "norma": "ley40-2015",
+        "articulo": "17",
+        "apartado": "2",
+        "version_boe": "20151002"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E13"
+      ],
+      "dipucadiz_aux_44": [
+        "E07"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Ley 40/2015 art. 17.2: asistencia del Presidente, Secretario y de la mitad, al menos, de los miembros. Clave a correcta. La pregunta cita expresamente la Ley 40/2015 y el quórum de un tercio del Pleno local (LBRL 46.2.c) no es opción, por lo que no hay ambigüedad.",
+      "texto_comprobado": "ley40-2015 art. 17.2 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "b6ee63fe09c53b40"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E13-020",
+    "origen": "generada",
+    "enunciado": "Según la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, un asunto que no figure en el orden del día de un órgano colegiado podrá ser objeto de deliberación o acuerdo:",
+    "opciones": {
+      "a": "Cuando lo decida el Presidente por razones de urgencia.",
+      "b": "Cuando asista, al menos, la mitad de sus miembros y la urgencia se declare por mayoría absoluta de estos.",
+      "c": "Cuando asistan todos los miembros y sea declarada la urgencia por el voto favorable de la mayoría.",
+      "d": "En ningún caso."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 17.4 de la Ley 40/2015 dispone que no podrá ser objeto de deliberación o acuerdo ningún asunto que no figure en el orden del día, «salvo que asistan todos los miembros del órgano colegiado y sea declarada la urgencia del asunto por el voto favorable de la mayoría».",
+    "explicacion_opciones": {
+      "a": "La urgencia no la decide el Presidente: deben asistir todos los miembros y declararla la mayoría (art. 17.4 Ley 40/2015).",
+      "b": "Se exige la asistencia de todos los miembros, no de la mitad, y basta la mayoría (art. 17.4 Ley 40/2015).",
+      "d": "Sí es posible, si asisten todos los miembros y la mayoría declara la urgencia (art. 17.4 Ley 40/2015)."
+    },
+    "referencias": [
+      {
+        "norma": "ley40-2015",
+        "articulo": "17",
+        "apartado": "4",
+        "version_boe": "20151002"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E13"
+      ],
+      "dipucadiz_aux_44": [
+        "E07"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Ley 40/2015 art. 17.4: solo si asisten todos los miembros y la urgencia es declarada por voto favorable de la mayoría. Clave c correcta; a, b y d falsas.",
+      "texto_comprobado": "ley40-2015 art. 17.4 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "cc845dd8e3850d14"
+    }
+  }
+]

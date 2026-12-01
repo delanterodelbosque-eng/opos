@@ -1,0 +1,437 @@
+[
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-053",
+  "clasificacion": {
+   "referencias": [
+    {
+     "norma": "ley13-2007-and",
+     "articulo": "27",
+     "apartado": "2",
+     "version_boe": "20180801"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-053",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "ley13-2007-and art. 27.2 (versión 20180801)"
+  },
+  "explicacion": "El art. 27.2 de la Ley 13/2007 extiende los derechos del apartado 1 a las víctimas de las letras b), c) y d) del art. 1 bis."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-054",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "ley39-2015 art. 34.1 (versión 20151002)"
+  },
+  "explicacion": "El art. 34.1 de la Ley 39/2015 dispone que los actos se producen por el órgano competente, ajustándose a los requisitos y al procedimiento establecidos."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-055",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "ley39-2015 art. 54.1 (versión 20151002)"
+  },
+  "explicacion": "El art. 54.1 de la Ley 39/2015 establece que los procedimientos pueden iniciarse de oficio o a solicitud del interesado."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-056",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "ley39-2015 art. 30.2 (versión 20151002)"
+  },
+  "explicacion": "El art. 30.2 de la Ley 39/2015: salvo disposición en contrario de una Ley o del Derecho de la Unión Europea, los plazos por días se entienden hábiles, excluyendo sábados, domingos y festivos."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-057",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "ley39-2015 art. 47.1.b (versión 20151002)"
+  },
+  "explicacion": "El art. 47.1.b de la Ley 39/2015 declara nulos de pleno derecho los actos dictados por órgano manifiestamente incompetente por razón de la materia o del territorio."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-058",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "ley39-2015 art. 114.1.a (versión 20151002)"
+  },
+  "explicacion": "El art. 114.1.a de la Ley 39/2015 señala que ponen fin a la vía administrativa las resoluciones de los recursos de alzada."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-059",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "ley39-2015 art. 117.1 y 117.2 (versión 20151002)"
+  },
+  "explicacion": "Según el art. 117 de la Ley 39/2015, la interposición del recurso no suspende la ejecución, pero el órgano competente puede suspenderla de oficio o a solicitud del recurrente si la ejecución causa perjuicios de imposible o difícil reparación (o si concurre nulidad de pleno derecho)."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-060",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "ley39-2015 arts. 122.1 y 122.2 (versión 20151002)"
+  },
+  "explicacion": "El recurso de alzada se interpone en un mes si el acto es expreso (art. 122.1) y el plazo máximo para dictar y notificar la resolución es de tres meses (art. 122.2)."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-061",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "ley39-2015 arts. 118.1 y 119 (versión 20151002)"
+  },
+  "explicacion": "Según el art. 118.1 de la Ley 39/2015, los nuevos hechos o documentos no incluidos en el expediente se ponen de manifiesto a los interesados por plazo no inferior a diez ni superior a quince días."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-062",
+  "verificacion": {
+   "resultado": "rechazada",
+   "motivo": "Dos opciones correctas: a) ampliación de plazos (art. 35.1.e Ley 39/2015) y c) rechazo de pruebas (art. 35.1.f) exigen motivación; la clave solo da c.",
+   "texto_comprobado": "ley39-2015 art. 35.1 (versión 20151002)"
+  }
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-063",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "ley39-2015 art. 40.2 (versión 20151002)"
+  },
+  "explicacion": "El art. 40.2 de la Ley 39/2015 exige que la notificación contenga el texto íntegro de la resolución, si pone fin o no a la vía administrativa, los recursos procedentes y el plazo para interponerlos."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-064",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "ley39-2015 art. 39.1 (versión 20151002)"
+  },
+  "explicacion": "El art. 39.1 de la Ley 39/2015 establece que los actos producen efectos desde la fecha en que se dicten, salvo que en ellos se disponga otra cosa."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-065",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "ley39-2015 art. 48.1 (versión 20151002)"
+  },
+  "explicacion": "El art. 48.1 de la Ley 39/2015 declara anulables los actos que incurran en cualquier infracción del ordenamiento jurídico, incluso la desviación de poder. Las demás opciones son causas de nulidad (art. 47.1)."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-066",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "lbrl art. 49.c (versión 19990422)"
+  },
+  "explicacion": "El art. 49.c LBRL establece que, si no se presenta reclamación ni sugerencia, el acuerdo hasta entonces provisional se entiende definitivamente adoptado."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-067",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "lbrl art. 46.2.b (versión 20200401)"
+  },
+  "explicacion": "El art. 46.2.b LBRL exige convocar las sesiones plenarias con al menos dos días hábiles de antelación, salvo las extraordinarias urgentes. La documentación debe estar disponible desde el día de la convocatoria."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-068",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "rof art. 82.2, 82.3 y 82.4 (versión 19861222)"
+  },
+  "explicacion": "Según el art. 82.2 ROF solo pueden incluirse en el orden del día asuntos dictaminados por la Comisión Informativa; por urgencia motivada pueden incluirse otros si el Pleno ratifica la inclusión (art. 82.3). El punto de ruegos y preguntas es obligatorio en las ordinarias (art. 82.4)."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-069",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "rof art. 206 (versión 19861222)"
+  },
+  "explicacion": "El art. 206 ROF permite expedir certificaciones de acuerdos antes de aprobarse el acta, haciendo la advertencia o salvedad a reserva de los términos de la aprobación del acta."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-070",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "ley39-2015 art. 16.4 (versión 20151002)"
+  },
+  "explicacion": "El art. 16.4.a de la Ley 39/2015 permite presentar escritos en el registro electrónico de la Administración u organismo destinatario y en los restantes registros electrónicos de las Administraciones, además de otras vías (Correos, oficinas de asistencia en materia de registros, etc.)."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-071",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "ley39-2015 art. 16.3 (versión 20151002)"
+  },
+  "explicacion": "El art. 16.3 de la Ley 39/2015 exige que el asiento registral recoja, entre otros, fecha y hora de presentación, identificación del interesado, órgano remitente y destinatario y referencia al contenido del documento."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-072",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "ley39-2015 art. 43.2 (versión 20151002)"
+  },
+  "explicacion": "El art. 43.2 de la Ley 39/2015 entiende rechazada la notificación electrónica cuando transcurren diez días naturales desde su puesta a disposición sin acceder a su contenido."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-073",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: archivística (principio de procedencia) no importada en fuentes/local",
+   "texto_comprobado": "sin fuente"
+  }
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-074",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "trlrhl art. 164.1 (versión 20040309)"
+  },
+  "explicacion": "El art. 164.1 TRLRHL integra en el presupuesto general el de la propia entidad, los de sus organismos autónomos y los estados de previsión de las sociedades mercantiles de capital íntegramente local."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-075",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "trlrhl arts. 168.4 y 169.1 (versión vigente del archivo)"
+  },
+  "explicacion": "Según el art. 168.4 TRLRHL el Presidente remite el presupuesto al Pleno antes del 15 de octubre; el art. 169.1 fija exposición pública de 15 días y aprobación definitiva automática si no hay reclamaciones."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-076",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "trlrhl art. 177.1 (versión 20040309)"
+  },
+  "explicacion": "El art. 177.1 TRLRHL prevé crédito extraordinario o suplemento de crédito para gastos que no pueden demorarse al ejercicio siguiente y para los que no existe crédito o es insuficiente y no ampliable."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-077",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "trebep art. 9.1 (versión 20151031)"
+  },
+  "explicacion": "El art. 9.1 TREBEP define a los funcionarios de carrera: nombramiento legal, relación estatutaria regulada por el Derecho Administrativo y servicios profesionales retribuidos de carácter permanente."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-078",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "trebep art. 12 (versión 20151031)"
+  },
+  "explicacion": "El art. 12 TREBEP define al personal eventual como el que realiza funciones de confianza o asesoramiento especial, de nombramiento y cese libres."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-079",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "trebep art. 15.a (versión 20151031)"
+  },
+  "explicacion": "El art. 15.a TREBEP reconoce a los empleados públicos el derecho a la libertad sindical, que se ejerce de forma colectiva."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-080",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "trebep art. 94.2 (versión 20151031)"
+  },
+  "explicacion": "El art. 94.2 TREBEP somete la potestad disciplinaria a los principios de legalidad y tipicidad, irretroactividad de las disposiciones no favorables, proporcionalidad, culpabilidad y presunción de inocencia."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-081",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "lbrl art. 80.1 (versión 19850403)"
+  },
+  "explicacion": "El art. 80.1 LBRL declara los bienes comunales y demás bienes de dominio público inalienables, inembargables e imprescriptibles y no sujetos a tributo alguno."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-082",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "rbel art. 109.2 (versión 19860707)"
+  },
+  "explicacion": "El art. 109.2 RBEL solo permite ceder gratuitamente bienes inmuebles patrimoniales a entidades o instituciones públicas para fines de beneficio de los habitantes del término municipal y a instituciones privadas de interés público sin ánimo de lucro."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-083",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "lcsp art. 118.1 (versión 20200205)"
+  },
+  "explicacion": "El art. 118.1 LCSP considera contratos menores los de obras de valor estimado inferior a 40.000 euros y los de suministro o servicios inferior a 15.000 euros."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-086",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "ley39-2015 art. 24.1 (versión 20151002)"
+  },
+  "explicacion": "El art. 24.1 de la Ley 39/2015 da efecto desestimatorio al silencio cuando la estimación transferiría al solicitante o a terceros facultades relativas al dominio público o al servicio público."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-087",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "ley39-2015 art. 67.1 (versión 20151002)"
+  },
+  "explicacion": "El art. 67.1 de la Ley 39/2015 fija en un año el plazo para reclamar desde el hecho lesivo o su manifestación; en daños físicos o psíquicos, desde la curación o la determinación del alcance de las secuelas."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-088",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "ley1-2014-and art. 10.3 (versión 20140630)"
+  },
+  "explicacion": "El art. 10.3 de la Ley 1/2014 obliga a las entidades locales andaluzas a publicar además la información establecida en la Ley 5/2010 y las actas de las sesiones plenarias."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-089",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "ley19-2013 art. 17.3 (versión 20131210)"
+  },
+  "explicacion": "El art. 12 de la Ley 19/2013 reconoce el derecho de acceso a todas las personas y el art. 17.3 dispone que el solicitante no está obligado a motivar su solicitud."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-090",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "ley19-2013 art. 20.1 (versión 20131210)"
+  },
+  "explicacion": "El art. 20.1 de la Ley 19/2013 fija un mes desde la recepción de la solicitud por el órgano competente, ampliable otro mes por volumen o complejidad, previa notificación al solicitante."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-091",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "ley39-2015 art. 13.b (versión 20151002)"
+  },
+  "explicacion": "El art. 13.b de la Ley 39/2015 reconoce el derecho a ser asistidos en el uso de medios electrónicos en las relaciones con las Administraciones Públicas."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-092",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "ley39-2015 art. 14.2 (versión 20151002)"
+  },
+  "explicacion": "El art. 14.2.a de la Ley 39/2015 obliga a relacionarse electrónicamente a las personas jurídicas. Las personas físicas pueden elegir (art. 14.1)."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-093",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: LibreOffice Writer; las fuentes locales son ayuda de Microsoft Word, no LibreOffice",
+   "texto_comprobado": "sin fuente"
+  }
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-094",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: LibreOffice Writer; fuentes locales solo de Microsoft Word",
+   "texto_comprobado": "sin fuente"
+  }
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-095",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: LibreOffice Calc; fuentes locales solo de Microsoft Excel",
+   "texto_comprobado": "sin fuente"
+  }
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-096",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: LibreOffice Calc; la referencia ofimatica-excel s080 es Microsoft Excel",
+   "texto_comprobado": "sin fuente"
+  }
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-R005",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "ley39-2015 art. 16.3 (versión 20151002)"
+  },
+  "explicacion": "El art. 16.3 de la Ley 39/2015 exige que el asiento registral recoja, entre otros, número, fecha y hora de presentación, identificación del interesado, órgano remitente y destinatario y referencia al contenido del documento."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-R006",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: LibreOffice Writer (AutoTexto/F3); fuentes locales solo de Microsoft Word",
+   "texto_comprobado": "sin fuente"
+  }
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-R007",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: sintaxis LibreOffice Calc de referencia a otra hoja; fuentes locales solo de Microsoft Excel",
+   "texto_comprobado": "sin fuente"
+  }
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-R008",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "ley39-2015 art. 70.3 (versión 20151002)"
+  },
+  "explicacion": "El art. 70.3 de la Ley 39/2015 exige que el expediente electrónico se remita con índice autentificado, cuya autenticación garantiza la integridad e inmutabilidad del expediente desde su firma y permite su recuperación."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-R009",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: LibreOffice Writer (Combinar correspondencia); fuentes locales solo de Microsoft Word",
+   "texto_comprobado": "sin fuente"
+  }
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-R010",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: LibreOffice Calc (tabla dinámica); fuentes locales solo de Microsoft Excel",
+   "texto_comprobado": "sin fuente"
+  }
+ }
+]

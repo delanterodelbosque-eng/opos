@@ -1,0 +1,1403 @@
+{
+  "clave": "ofimatica-correo-internet",
+  "nombre": "Correo electrónico, Internet y redes · documentación oficial (Outlook / navegador)",
+  "tipo": "local",
+  "url": null,
+  "autoridad": "Microsoft / INCIBE",
+  "fecha_actualizacion": "20261130",
+  "descargado": "2026-11-30T19:32:05",
+  "bloques": [
+    {
+      "id": "s001",
+      "titulo": "Apartado 1. Mostrar, ocultar y ver el campo CCO (copia carbón oculta) en Outlook para Windows",
+      "archivo": "s001.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "394b5f22d65d9e0c"
+    },
+    {
+      "id": "s002",
+      "titulo": "Apartado 2. Desactivar CCO",
+      "archivo": "s002.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "d1b8879d95e1896d"
+    },
+    {
+      "id": "s003",
+      "titulo": "Apartado 3. Ver destinatarios del cuadro CCO",
+      "archivo": "s003.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "53c8fe81adaf4ba8"
+    },
+    {
+      "id": "s004",
+      "titulo": "Apartado 4. Procedimientos recomendados para usar el cuadro CCO",
+      "archivo": "s004.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "739ed3ed2564fd65"
+    },
+    {
+      "id": "s005",
+      "titulo": "Apartado 5. Ideas para usar el cuadro CCO",
+      "archivo": "s005.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "5efc1412e91ff0a3"
+    },
+    {
+      "id": "s006",
+      "titulo": "Apartado 6. Artículos relacionados",
+      "archivo": "s006.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "dca26cf796546194"
+    },
+    {
+      "id": "s007",
+      "titulo": "Apartado 7. Procedimientos recomendados para Outlook",
+      "archivo": "s007.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "ce8839a4735c6247"
+    },
+    {
+      "id": "s008",
+      "titulo": "Apartado 8. Para administradores de TI",
+      "archivo": "s008.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "83347b8a4ec2e397"
+    },
+    {
+      "id": "s009",
+      "titulo": "Apartado 9. En este artículo",
+      "archivo": "s009.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "35ce3aa06c9b53c1"
+    },
+    {
+      "id": "s010",
+      "titulo": "Apartado 10. Principios básicos de buena administración del tiempo",
+      "archivo": "s010.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "6df68ffc167050c4"
+    },
+    {
+      "id": "s011",
+      "titulo": "Apartado 11. Configurar Outlook: El diseño",
+      "archivo": "s011.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "dfecbb93ece1997a"
+    },
+    {
+      "id": "s012",
+      "titulo": "Apartado 12. Carpetas",
+      "archivo": "s012.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "9918c22117958eea"
+    },
+    {
+      "id": "s013",
+      "titulo": "Apartado 13. Carpetas de búsqueda",
+      "archivo": "s013.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "ad268e756c521bbd"
+    },
+    {
+      "id": "s014",
+      "titulo": "Apartado 14. Favoritos (opcional)",
+      "archivo": "s014.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "e469fc07b4d0045f"
+    },
+    {
+      "id": "s015",
+      "titulo": "Apartado 15. Reglas",
+      "archivo": "s015.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "237776ea1c71212e"
+    },
+    {
+      "id": "s016",
+      "titulo": "Apartado 16. Barra Tareas pendientes",
+      "archivo": "s016.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "256c05e360202c58"
+    },
+    {
+      "id": "s017",
+      "titulo": "Apartado 17. Marca predeterminada",
+      "archivo": "s017.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "b4095a8a734ae9fb"
+    },
+    {
+      "id": "s018",
+      "titulo": "Apartado 18. Notificaciones",
+      "archivo": "s018.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "88d6b50cb6ed6417"
+    },
+    {
+      "id": "s019",
+      "titulo": "Apartado 19. Categorías",
+      "archivo": "s019.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "b482833d72d0fa05"
+    },
+    {
+      "id": "s020",
+      "titulo": "Apartado 20. Pasos rápidos",
+      "archivo": "s020.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "c036892b7010eece"
+    },
+    {
+      "id": "s021",
+      "titulo": "Apartado 21. Pasos rápidos opcionales",
+      "archivo": "s021.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "43750df3a30bffd1"
+    },
+    {
+      "id": "s022",
+      "titulo": "Apartado 22. Controlar la Bandeja de entrada con los cuatro criterios",
+      "archivo": "s022.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "e4b70a17c1b316b8"
+    },
+    {
+      "id": "s023",
+      "titulo": "Apartado 23. Eliminarlo",
+      "archivo": "s023.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "e596fc9e8e79b907"
+    },
+    {
+      "id": "s024",
+      "titulo": "Apartado 24. Hágalo: El simulacro de dos minutos",
+      "archivo": "s024.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "43fcd7b4b33ddc07"
+    },
+    {
+      "id": "s025",
+      "titulo": "Apartado 25. Delegarlo",
+      "archivo": "s025.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "69f51f86c139fd90"
+    },
+    {
+      "id": "s026",
+      "titulo": "Apartado 26. Aplazarlo",
+      "archivo": "s026.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "e3b0c44298fc1c14"
+    },
+    {
+      "id": "s027",
+      "titulo": "Apartado 27. Cuándo aplazar un mensaje",
+      "archivo": "s027.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "c9a57d86bdb43bf0"
+    },
+    {
+      "id": "s028",
+      "titulo": "Apartado 28. Cómo aplazar un mensaje: marcarlo",
+      "archivo": "s028.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "9b04d7f8cbc43760"
+    },
+    {
+      "id": "s029",
+      "titulo": "Apartado 29. Si quiere agregar más información a los elementos marcados",
+      "archivo": "s029.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "480a8f7924fb4a8c"
+    },
+    {
+      "id": "s030",
+      "titulo": "Apartado 30. ¿Cuándo atender las tareas aplazadas?",
+      "archivo": "s030.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "1c16083d9ae59879"
+    },
+    {
+      "id": "s031",
+      "titulo": "Apartado 31. Simplemente archívelo",
+      "archivo": "s031.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "5a1585a0b6a6d5b9"
+    },
+    {
+      "id": "s032",
+      "titulo": "Apartado 32. Revisión diaria: administración del tiempo y las tareas",
+      "archivo": "s032.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "fe8b416d9342a1f1"
+    },
+    {
+      "id": "s033",
+      "titulo": "Apartado 33. Decir que no",
+      "archivo": "s033.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "96cd735c7031a01c"
+    },
+    {
+      "id": "s034",
+      "titulo": "Apartado 34. Administración de calendarios",
+      "archivo": "s034.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "bb43c65d7027823a"
+    },
+    {
+      "id": "s035",
+      "titulo": "Apartado 35. Formas de crear tareas",
+      "archivo": "s035.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "28a103beb6c6a503"
+    },
+    {
+      "id": "s036",
+      "titulo": "Apartado 36. Formas de administrar tareas",
+      "archivo": "s036.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "8437fc2c46fac3ef"
+    },
+    {
+      "id": "s037",
+      "titulo": "Apartado 37. Usar el calendario: crear citas para administrar el tiempo",
+      "archivo": "s037.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "a3853a3b02ce571f"
+    },
+    {
+      "id": "s038",
+      "titulo": "Apartado 38. Tareas: hacer el trabajo",
+      "archivo": "s038.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "e3b0c44298fc1c14"
+    },
+    {
+      "id": "s039",
+      "titulo": "Apartado 39. Revisión semanal",
+      "archivo": "s039.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "d1e5c94ed336da99"
+    },
+    {
+      "id": "s040",
+      "titulo": "Apartado 40. Dónde realizar el trabajo",
+      "archivo": "s040.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "2a6368c2c7e5e791"
+    },
+    {
+      "id": "s041",
+      "titulo": "Apartado 41. Proceso masivo de las tareas",
+      "archivo": "s041.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "033a8c6f4a60d4a9"
+    },
+    {
+      "id": "s042",
+      "titulo": "Apartado 42. Finalización de las tareas",
+      "archivo": "s042.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "038f1d9ce08a2387"
+    },
+    {
+      "id": "s043",
+      "titulo": "Apartado 43. Trabajar sin conexión",
+      "archivo": "s043.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "d8086d30497b18a7"
+    },
+    {
+      "id": "s044",
+      "titulo": "Apartado 44. Encontrar ese mensaje: búsqueda eficaz",
+      "archivo": "s044.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "e3b0c44298fc1c14"
+    },
+    {
+      "id": "s045",
+      "titulo": "Apartado 45. Cómo encontrar un mensaje de una persona en concreto",
+      "archivo": "s045.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "3c1f82145a2ff4fa"
+    },
+    {
+      "id": "s046",
+      "titulo": "Apartado 46. Cómo encontrar un mensaje con datos adjuntos",
+      "archivo": "s046.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "f60b00d8f7259d69"
+    },
+    {
+      "id": "s047",
+      "titulo": "Apartado 47. Para encontrar mensajes en todo el buzón",
+      "archivo": "s047.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "dd7212ae7afb72a0"
+    },
+    {
+      "id": "s048",
+      "titulo": "Apartado 48. Para detener la búsqueda",
+      "archivo": "s048.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "745ed8e8a2df4cc6"
+    },
+    {
+      "id": "s049",
+      "titulo": "Apartado 49. Escribir mensajes de correo excelentes",
+      "archivo": "s049.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "5809e0b696acd3d8"
+    },
+    {
+      "id": "s050",
+      "titulo": "Apartado 50. Reglas básicas de mensajes excelentes: recomendaciones",
+      "archivo": "s050.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "97644f7235103b10"
+    },
+    {
+      "id": "s051",
+      "titulo": "Apartado 51. Seguimiento: marcar al enviar",
+      "archivo": "s051.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "c8d2c39d64e699c9"
+    },
+    {
+      "id": "s052",
+      "titulo": "Apartado 52. Reglas básicas de mensajes excelentes: prohibiciones",
+      "archivo": "s052.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "90dcec92756ed4e4"
+    },
+    {
+      "id": "s053",
+      "titulo": "Apartado 53. Consejos para los grupos de contactos (anteriormente denominados listas de distribución)",
+      "archivo": "s053.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "8a137c7afdef972c"
+    },
+    {
+      "id": "s054",
+      "titulo": "Apartado 54. Cómo redirigir a los usuarios",
+      "archivo": "s054.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "97f8f6a3432f0000"
+    },
+    {
+      "id": "s055",
+      "titulo": "Apartado 55. Cómo ser quitado de un grupo de contactos",
+      "archivo": "s055.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "c1001f6180e2e921"
+    },
+    {
+      "id": "s056",
+      "titulo": "Apartado 56. Cómo insertar comentarios",
+      "archivo": "s056.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "a76c648db0cd0bb9"
+    },
+    {
+      "id": "s057",
+      "titulo": "Apartado 57. Cuándo usar Cco",
+      "archivo": "s057.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "d24e70b6b6997bec"
+    },
+    {
+      "id": "s058",
+      "titulo": "Apartado 58. Calendario y reuniones",
+      "archivo": "s058.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "e3b0c44298fc1c14"
+    },
+    {
+      "id": "s059",
+      "titulo": "Apartado 59. ¿Cuándo es conveniente convocar una reunión?",
+      "archivo": "s059.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "ced27c7243daf3eb"
+    },
+    {
+      "id": "s060",
+      "titulo": "Apartado 60. A quién invitar",
+      "archivo": "s060.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "a9258840052e497c"
+    },
+    {
+      "id": "s061",
+      "titulo": "Apartado 61. Cómo elegir una hora para reunirse",
+      "archivo": "s061.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "d858a3135ce1b9dd"
+    },
+    {
+      "id": "s062",
+      "titulo": "Apartado 62. Cuándo reunirse en persona y no de manera remota",
+      "archivo": "s062.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "7431c5c387584489"
+    },
+    {
+      "id": "s063",
+      "titulo": "Apartado 63. Cómo manejar documentos relacionados",
+      "archivo": "s063.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "a89073ab1520a678"
+    },
+    {
+      "id": "s064",
+      "titulo": "Apartado 64. Preparación de una agenda: dejar que las tareas ayuden",
+      "archivo": "s064.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "2c9844a7cc7a035a"
+    },
+    {
+      "id": "s065",
+      "titulo": "Apartado 65. Durante la reunión: cómo colaborar",
+      "archivo": "s065.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "362bebe096bef254"
+    },
+    {
+      "id": "s066",
+      "titulo": "Apartado 66. Cómo finalizar una reunión periódica",
+      "archivo": "s066.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "26bcbdee9de96aa9"
+    },
+    {
+      "id": "s067",
+      "titulo": "Apartado 67. Cuándo y cómo compartir el calendario",
+      "archivo": "s067.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "087e2e7794ce44c8"
+    },
+    {
+      "id": "s068",
+      "titulo": "Apartado 68. Contactos",
+      "archivo": "s068.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "e3b0c44298fc1c14"
+    },
+    {
+      "id": "s069",
+      "titulo": "Apartado 69. Cuándo usar Contactos de Outlook en un entorno corporativo",
+      "archivo": "s069.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "e308f201f1d561eb"
+    },
+    {
+      "id": "s070",
+      "titulo": "Apartado 70. Cuándo crear un grupo de contactos en Outlook",
+      "archivo": "s070.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "b7da68fc3713ea13"
+    },
+    {
+      "id": "s071",
+      "titulo": "Apartado 71. Preguntas más frecuentes",
+      "archivo": "s071.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "e3b0c44298fc1c14"
+    },
+    {
+      "id": "s072",
+      "titulo": "Apartado 72. ¿Qué son los pasos rápidos?",
+      "archivo": "s072.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "ce891e86e7adc5d5"
+    },
+    {
+      "id": "s073",
+      "titulo": "Apartado 73. ¿Por qué mostrar el panel de lectura a la derecha y no la parte inferior (o desactivarlo)?",
+      "archivo": "s073.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "f7117f4d61db056e"
+    },
+    {
+      "id": "s074",
+      "titulo": "Apartado 74. ¿Qué hacer con las carpetas que he ya no necesite?",
+      "archivo": "s074.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "70a1ae30db64f6d5"
+    },
+    {
+      "id": "s075",
+      "titulo": "Apartado 75. ¿Cómo puedo volver azules todos los mensajes que me envíen a mí?",
+      "archivo": "s075.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "3c935148f5f49955"
+    },
+    {
+      "id": "s076",
+      "titulo": "Apartado 76. ¿Cuándo debo usar la vista de conversaciones?",
+      "archivo": "s076.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "71a94737b725b352"
+    },
+    {
+      "id": "s077",
+      "titulo": "Apartado 77. ¿Debo mantener juntos los mensajes personales y profesionales?",
+      "archivo": "s077.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "018a2b96bd442fed"
+    },
+    {
+      "id": "s078",
+      "titulo": "Apartado 78. ¿Cómo me ayudan los estados leído y no leído?",
+      "archivo": "s078.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "ecc0f5c56c62c0f2"
+    },
+    {
+      "id": "s079",
+      "titulo": "Apartado 79. ¿Por qué no es suficiente el estado leído/no leído?",
+      "archivo": "s079.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "25f147f35de69912"
+    },
+    {
+      "id": "s080",
+      "titulo": "Apartado 80. ¿Por qué debo archivar mis mensajes?",
+      "archivo": "s080.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "238f4e6d718967d2"
+    },
+    {
+      "id": "s081",
+      "titulo": "Apartado 81. ¿Por qué debo tener solo una carpeta de referencia?",
+      "archivo": "s081.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "d41d9382da1d12bc"
+    },
+    {
+      "id": "s082",
+      "titulo": "Apartado 82. ¿Por qué debo tener carpetas diferentes para grupos de contactos?",
+      "archivo": "s082.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "75b98dcd64eecd79"
+    },
+    {
+      "id": "s083",
+      "titulo": "Apartado 83. ¿Por qué necesito carpetas independientes para grupos de contactos y RSS?",
+      "archivo": "s083.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "2c95d94debff990d"
+    },
+    {
+      "id": "s084",
+      "titulo": "Apartado 84. ¿Qué grupos de contacto deben ir a una carpeta en lugar de mi Bandeja de entrada?",
+      "archivo": "s084.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "1324f9abd13d5324"
+    },
+    {
+      "id": "s085",
+      "titulo": "Apartado 85. ¿Cómo puedo configurar reglas para RSS?",
+      "archivo": "s085.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "6721f3671dfa2a12"
+    },
+    {
+      "id": "s086",
+      "titulo": "Apartado 86. ¿Qué debo hacer si tengo directivas de retención o un archivo en línea de Exchange Server?",
+      "archivo": "s086.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "af7c1c07c7cf21fd"
+    },
+    {
+      "id": "s087",
+      "titulo": "Apartado 87. ¿Por qué debo usar reglas?",
+      "archivo": "s087.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "1c360c940d5c40f0"
+    },
+    {
+      "id": "s088",
+      "titulo": "Apartado 88. Qué fechas establecen las marcas",
+      "archivo": "s088.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "682c3e3a29d76172"
+    },
+    {
+      "id": "s089",
+      "titulo": "Apartado 89. ¿Qué debo hacer con las tareas y el correo marcado de hace varios años que hay en mi barra Tareas pendientes?",
+      "archivo": "s089.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "d5ba5d5aa46f0b94"
+    },
+    {
+      "id": "s090",
+      "titulo": "Apartado 90. ¿Qué debo hacer con las categorías que no se usan?",
+      "archivo": "s090.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "e2e035e6860ef64f"
+    },
+    {
+      "id": "s091",
+      "titulo": "Apartado 91. ¿Cuál es la mejor manera de elegir los colores?",
+      "archivo": "s091.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "1e8c0e93bb5150e2"
+    },
+    {
+      "id": "s092",
+      "titulo": "Apartado 92. ¿Por qué he de programar tiempo para mí mismo?",
+      "archivo": "s092.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "5b92064b4c093fba"
+    },
+    {
+      "id": "s093",
+      "titulo": "Apartado 93. ¿Cómo puedo manejar los 10.000 mensajes de mi Bandeja de entrada?",
+      "archivo": "s093.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "f7d29f577096dead"
+    },
+    {
+      "id": "s094",
+      "titulo": "Apartado 94. ¿Por qué recibo tantos mensajes?",
+      "archivo": "s094.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "75b1d0ed514298af"
+    },
+    {
+      "id": "s095",
+      "titulo": "Apartado 95. Dispongo de 10 minutos: ¿qué debo leer primero en mi Bandeja de entrada?",
+      "archivo": "s095.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "dd96bc03b23d326b"
+    },
+    {
+      "id": "s096",
+      "titulo": "Apartado 96. ¿Con qué frecuencia debo leer mis mensajes?",
+      "archivo": "s096.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "862795b7e6bfa2cf"
+    },
+    {
+      "id": "s097",
+      "titulo": "Apartado 97. ¿Cómo puedo administrar tareas complicadas?",
+      "archivo": "s097.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "008036f56d3eea41"
+    },
+    {
+      "id": "s098",
+      "titulo": "Apartado 98. ¿Debo mantener juntas las tareas personales y profesionales?",
+      "archivo": "s098.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "e0d005d5385cafc4"
+    },
+    {
+      "id": "s099",
+      "titulo": "Apartado 99. ¿Qué hay de malo en mantener las tareas en mi cabeza?",
+      "archivo": "s099.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "31c6ec21cd4146b7"
+    },
+    {
+      "id": "s100",
+      "titulo": "Apartado 100. ¿Por qué mantener mis tareas en Outlook?",
+      "archivo": "s100.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "7c02900aaf4b5fb7"
+    },
+    {
+      "id": "s101",
+      "titulo": "Apartado 101. Avanzado: ¿cómo puedo crear una carpeta de búsqueda para los mensajes de correo?",
+      "archivo": "s101.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "467bb0a4de8898c8"
+    },
+    {
+      "id": "s102",
+      "titulo": "Apartado 102. Referencias",
+      "archivo": "s102.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "362505adaadee248"
+    },
+    {
+      "id": "s103",
+      "titulo": "Apartado 103. Libros y otros recursos",
+      "archivo": "s103.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "fb33411663be3e09"
+    },
+    {
+      "id": "s104",
+      "titulo": "Apartado 104. Métodos abreviados de teclado para Outlook",
+      "archivo": "s104.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "8e39db5efa46debd"
+    },
+    {
+      "id": "s105",
+      "titulo": "Apartado 105. Contenido",
+      "archivo": "s105.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "4c9e1b131a553956"
+    },
+    {
+      "id": "s106",
+      "titulo": "Apartado 106. Métodos abreviados de teclado más usados",
+      "archivo": "s106.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "421b640c551f52ed"
+    },
+    {
+      "id": "s107",
+      "titulo": "Apartado 107. Editar texto",
+      "archivo": "s107.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "15edff13fee18574"
+    },
+    {
+      "id": "s108",
+      "titulo": "Apartado 108. Dar formato al texto",
+      "archivo": "s108.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "4d093c4b23a10bd5"
+    },
+    {
+      "id": "s109",
+      "titulo": "Apartado 109. Métodos abreviados de teclado de correo en el nuevo Outlook",
+      "archivo": "s109.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "e3b0c44298fc1c14"
+    },
+    {
+      "id": "s110",
+      "titulo": "Apartado 110. Usar el panel Carpeta",
+      "archivo": "s110.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "79b550f7ffdc5220"
+    },
+    {
+      "id": "s111",
+      "titulo": "Apartado 111. Usar el mensaje y la lista de lectura",
+      "archivo": "s111.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "b190fa02e2e82476"
+    },
+    {
+      "id": "s112",
+      "titulo": "Apartado 112. Usar la lista de mensajes",
+      "archivo": "s112.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "57f5caeef17fde86"
+    },
+    {
+      "id": "s113",
+      "titulo": "Apartado 113. Usar la lista de lectura",
+      "archivo": "s113.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "ed3067769235316a"
+    },
+    {
+      "id": "s114",
+      "titulo": "Apartado 114. Métodos abreviados de teclado del Calendar en el nuevo Outlook",
+      "archivo": "s114.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "bddc805c9f645927"
+    },
+    {
+      "id": "s115",
+      "titulo": "Apartado 115. Métodos abreviados de teclado de Contactos (Personas)",
+      "archivo": "s115.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "d827f98f43212d88"
+    },
+    {
+      "id": "s116",
+      "titulo": "Apartado 116. Usar métodos abreviados de teclado para agregar acentos y caracteres especiales para el nuevo Outlook",
+      "archivo": "s116.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "88e0a5ca4de15c93"
+    },
+    {
+      "id": "s117",
+      "titulo": "Apartado 117. Vocales con acentos",
+      "archivo": "s117.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "39ca509e349d826d"
+    },
+    {
+      "id": "s118",
+      "titulo": "Apartado 118. Puntuación, consonantes y vocales especiales",
+      "archivo": "s118.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "d21ca2f45188c864"
+    },
+    {
+      "id": "s119",
+      "titulo": "Apartado 119. Caracteres especiales",
+      "archivo": "s119.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "f88c5cdc957f1605"
+    },
+    {
+      "id": "s120",
+      "titulo": "Apartado 120. Vea también",
+      "archivo": "s120.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "2d5bafb4c30b3c9e"
+    },
+    {
+      "id": "s121",
+      "titulo": "Apartado 121. Contenido",
+      "archivo": "s121.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "2a5d2afd137aeaeb"
+    },
+    {
+      "id": "s122",
+      "titulo": "Apartado 122. Métodos abreviados de teclado más usados",
+      "archivo": "s122.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "89a36d83fde9e6bf"
+    },
+    {
+      "id": "s123",
+      "titulo": "Apartado 123. Accesos directos para la navegación básica",
+      "archivo": "s123.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "b84fb04e9cf2834f"
+    },
+    {
+      "id": "s124",
+      "titulo": "Apartado 124. Ir a la cinta de opciones",
+      "archivo": "s124.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "03ad4bb74005dfab"
+    },
+    {
+      "id": "s125",
+      "titulo": "Apartado 125. Crear un elemento o archivo en Outlook clásico",
+      "archivo": "s125.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "bc95eb2c4f9d92a5"
+    },
+    {
+      "id": "s126",
+      "titulo": "Apartado 126. Dar formato al texto",
+      "archivo": "s126.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "d1d6e8f9d7671569"
+    },
+    {
+      "id": "s127",
+      "titulo": "Apartado 127. Usar la búsqueda en Outlook clásico",
+      "archivo": "s127.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "f91b49d995fad343"
+    },
+    {
+      "id": "s128",
+      "titulo": "Apartado 128. Imprimir elementos en la versión clásica de Outlook",
+      "archivo": "s128.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "0134f63282d59c95"
+    },
+    {
+      "id": "s129",
+      "titulo": "Apartado 129. Usar marcas",
+      "archivo": "s129.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "fa96e5f47f98ef2f"
+    },
+    {
+      "id": "s130",
+      "titulo": "Apartado 130. Usar categorías de color",
+      "archivo": "s130.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "9fc42d2db51594e6"
+    },
+    {
+      "id": "s131",
+      "titulo": "Apartado 131. Métodos abreviados de teclado de correo en Outlook clásico",
+      "archivo": "s131.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "a67ab08dbe84685b"
+    },
+    {
+      "id": "s132",
+      "titulo": "Apartado 132. Usar el panel Carpeta",
+      "archivo": "s132.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "8f2b1c322578d8bc"
+    },
+    {
+      "id": "s133",
+      "titulo": "Apartado 133. Usar la lista de mensajes en Outlook clásico",
+      "archivo": "s133.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "cf3f9fbe12a4388b"
+    },
+    {
+      "id": "s134",
+      "titulo": "Apartado 134. Usar el panel de lectura en Outlook clásico",
+      "archivo": "s134.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "7bb734a318bd5da4"
+    },
+    {
+      "id": "s135",
+      "titulo": "Apartado 135. Buscar nuevos correos electrónicos y enviar mensajes salientes (Enviar o recibir) en Outlook clásico",
+      "archivo": "s135.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "8f692a8c1bf35a95"
+    },
+    {
+      "id": "s136",
+      "titulo": "Apartado 136. Métodos abreviados de teclado del Calendar en Outlook clásico",
+      "archivo": "s136.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "1e59f8ddb58207e9"
+    },
+    {
+      "id": "s137",
+      "titulo": "Apartado 137. Usar la vista día/semana/mes",
+      "archivo": "s137.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "37019c20479eb56a"
+    },
+    {
+      "id": "s138",
+      "titulo": "Apartado 138. Usar la vista de un solo día",
+      "archivo": "s138.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "021b8227b946fe75"
+    },
+    {
+      "id": "s139",
+      "titulo": "Apartado 139. Usar la vista Semana",
+      "archivo": "s139.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "7b83b6efcf308242"
+    },
+    {
+      "id": "s140",
+      "titulo": "Apartado 140. Usar la vista Mes",
+      "archivo": "s140.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "ad33400f5515ba42"
+    },
+    {
+      "id": "s141",
+      "titulo": "Apartado 141. Usar la vista Navegador de fechas",
+      "archivo": "s141.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "d9a66782abc39a1f"
+    },
+    {
+      "id": "s142",
+      "titulo": "Apartado 142. Métodos abreviados de teclado de People en Outlook clásico",
+      "archivo": "s142.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "44aafcedc6cd0584"
+    },
+    {
+      "id": "s143",
+      "titulo": "Apartado 143. Usar la vista Tarjetas de presentación o Dirección en Outlook clásico",
+      "archivo": "s143.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "0ae6549a3aa59cf9"
+    },
+    {
+      "id": "s144",
+      "titulo": "Apartado 144. Accesos directos en el cuadro de diálogo Editar tarjetas de presentación en Outlook clásico",
+      "archivo": "s144.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "aff84a723dd9192b"
+    },
+    {
+      "id": "s145",
+      "titulo": "Apartado 145. Desplazarse entre los campos de una tarjeta de presentación abierta en Outlook clásico",
+      "archivo": "s145.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "8ef0689eff0758fc"
+    },
+    {
+      "id": "s146",
+      "titulo": "Apartado 146. Desplazarse entre caracteres en un campo de tarjeta de presentación en Outlook clásico",
+      "archivo": "s146.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "124a3897f1c2685d"
+    },
+    {
+      "id": "s147",
+      "titulo": "Apartado 147. Métodos abreviados de teclado de Tasks en Outlook clásico",
+      "archivo": "s147.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "99c41fcf27ed196c"
+    },
+    {
+      "id": "s148",
+      "titulo": "Apartado 148. Usar la vista Escala de tiempo cuando se selecciona un elemento en Outlook clásico",
+      "archivo": "s148.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "a2009545b415fe62"
+    },
+    {
+      "id": "s149",
+      "titulo": "Apartado 149. Usar la vista Escala de tiempo cuando se selecciona un grupo en Outlook clásico",
+      "archivo": "s149.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "38382c66311b86d2"
+    },
+    {
+      "id": "s150",
+      "titulo": "Apartado 150. Usar la vista Escala de tiempo cuando se selecciona una unidad de tiempo en la escala de tiempo para días",
+      "archivo": "s150.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "31ae4c663fe7351b"
+    },
+    {
+      "id": "s151",
+      "titulo": "Apartado 151. Abrir el Editor de Visual Basic",
+      "archivo": "s151.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "efff3191e905b0bb"
+    },
+    {
+      "id": "s152",
+      "titulo": "Apartado 152. Reproducir macros",
+      "archivo": "s152.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "70ac80ce5d414ba9"
+    },
+    {
+      "id": "s153",
+      "titulo": "Apartado 153. Trabajar con grupos de elementos",
+      "archivo": "s153.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "a7636c178b807f9c"
+    },
+    {
+      "id": "s154",
+      "titulo": "Apartado 154. Vea también",
+      "archivo": "s154.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "b60050333435b03e"
+    },
+    {
+      "id": "s155",
+      "titulo": "Apartado 155. En este tema",
+      "archivo": "s155.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "417b02821f1eb17d"
+    },
+    {
+      "id": "s156",
+      "titulo": "Apartado 156. Cambiar la versión de los métodos abreviados de teclado",
+      "archivo": "s156.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "3f6386650c595031"
+    },
+    {
+      "id": "s157",
+      "titulo": "Apartado 157. Métodos abreviados de teclado más usados",
+      "archivo": "s157.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "93753dcd5b411dda"
+    },
+    {
+      "id": "s158",
+      "titulo": "Apartado 158. Editar texto",
+      "archivo": "s158.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "928a2692dd146611"
+    },
+    {
+      "id": "s159",
+      "titulo": "Apartado 159. Dar formato al texto",
+      "archivo": "s159.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "9debee8396447be9"
+    },
+    {
+      "id": "s160",
+      "titulo": "Apartado 160. Métodos abreviados de teclado de correo",
+      "archivo": "s160.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "e3b0c44298fc1c14"
+    },
+    {
+      "id": "s161",
+      "titulo": "Apartado 161. Usar el panel Carpeta",
+      "archivo": "s161.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "31cb9d3ab7803664"
+    },
+    {
+      "id": "s162",
+      "titulo": "Apartado 162. Usar el mensaje y la lista de lectura",
+      "archivo": "s162.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "f66434afd8975592"
+    },
+    {
+      "id": "s163",
+      "titulo": "Apartado 163. Usar la lista de mensajes",
+      "archivo": "s163.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "a5a5a1831a5ef2b8"
+    },
+    {
+      "id": "s164",
+      "titulo": "Apartado 164. Usar la lista de lectura",
+      "archivo": "s164.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "a00f62247c57e4aa"
+    },
+    {
+      "id": "s165",
+      "titulo": "Apartado 165. Métodos abreviados de teclado del calendario",
+      "archivo": "s165.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "df26d706b92a88a0"
+    },
+    {
+      "id": "s166",
+      "titulo": "Apartado 166. Usar formularios de calendario",
+      "archivo": "s166.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "d8e47b8164760585"
+    },
+    {
+      "id": "s167",
+      "titulo": "Apartado 167. Métodos abreviados de teclado de la aplicación Contactos",
+      "archivo": "s167.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "72c3da0793822bf5"
+    },
+    {
+      "id": "s168",
+      "titulo": "Apartado 168. Usar métodos abreviados de teclado para agregar marcas de énfasis y caracteres especiales",
+      "archivo": "s168.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "7c93ff32b18db4f9"
+    },
+    {
+      "id": "s169",
+      "titulo": "Apartado 169. Vocales con acentos",
+      "archivo": "s169.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "180478e1099687ff"
+    },
+    {
+      "id": "s170",
+      "titulo": "Apartado 170. Puntuación, consonantes y vocales especiales",
+      "archivo": "s170.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "d21ca2f45188c864"
+    },
+    {
+      "id": "s171",
+      "titulo": "Apartado 171. Caracteres especiales",
+      "archivo": "s171.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "f88c5cdc957f1605"
+    },
+    {
+      "id": "s172",
+      "titulo": "Apartado 172. Vea también",
+      "archivo": "s172.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "82fb644c76a18e5d"
+    },
+    {
+      "id": "s173",
+      "titulo": "Apartado 173. Soporte técnico para los clientes con discapacidades",
+      "archivo": "s173.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "4f33c1f05a0d2854"
+    },
+    {
+      "id": "s174",
+      "titulo": "Apartado 174. Métodos abreviados de teclado en Microsoft Edge",
+      "archivo": "s174.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "ad5cd824ab8f4982"
+    }
+  ]
+}

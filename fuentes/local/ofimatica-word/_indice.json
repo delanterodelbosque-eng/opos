@@ -1,0 +1,923 @@
+{
+  "clave": "ofimatica-word",
+  "nombre": "Microsoft Word (Microsoft 365) · ayuda oficial",
+  "tipo": "local",
+  "url": null,
+  "autoridad": "Microsoft (support.microsoft.com/es-es)",
+  "fecha_actualizacion": "20261130",
+  "descargado": "2026-11-30T19:32:04",
+  "bloques": [
+    {
+      "id": "s001",
+      "titulo": "Apartado 1. Métodos abreviados de teclado de Word",
+      "archivo": "s001.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "474059211e643d68"
+    },
+    {
+      "id": "s002",
+      "titulo": "Apartado 2. Contenido",
+      "archivo": "s002.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "6074be9f246e5247"
+    },
+    {
+      "id": "s003",
+      "titulo": "Apartado 3. Métodos abreviados de teclado más usados",
+      "archivo": "s003.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "652ec428cf4c98d2"
+    },
+    {
+      "id": "s004",
+      "titulo": "Apartado 4. Cerrar un panel de tareas",
+      "archivo": "s004.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "250818a63acf31af"
+    },
+    {
+      "id": "s005",
+      "titulo": "Apartado 5. Métodos abreviados de teclado de la cinta",
+      "archivo": "s005.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "969a2f944cf333ac"
+    },
+    {
+      "id": "s006",
+      "titulo": "Apartado 6. Usar las teclas de acceso para las pestañas de la cinta de opciones",
+      "archivo": "s006.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "cbd3c64603e17aa4"
+    },
+    {
+      "id": "s007",
+      "titulo": "Apartado 7. Trabajar en la cinta de opciones con el teclado",
+      "archivo": "s007.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "6cf3aea6c5a37a97"
+    },
+    {
+      "id": "s008",
+      "titulo": "Apartado 8. Navegar por el documento",
+      "archivo": "s008.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "b4562586b8d7bb4d"
+    },
+    {
+      "id": "s009",
+      "titulo": "Apartado 9. Obtener una vista previa e imprimir documentos",
+      "archivo": "s009.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "07c58f8ff76d47aa"
+    },
+    {
+      "id": "s010",
+      "titulo": "Apartado 10. Seleccionar texto y gráficos",
+      "archivo": "s010.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "acdb34d7a0573e36"
+    },
+    {
+      "id": "s011",
+      "titulo": "Apartado 11. Extender una selección",
+      "archivo": "s011.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "004da2f8effb7435"
+    },
+    {
+      "id": "s012",
+      "titulo": "Apartado 12. Editar texto y gráficos",
+      "archivo": "s012.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "f1826d995d43eb35"
+    },
+    {
+      "id": "s013",
+      "titulo": "Apartado 13. Alinear y dar formato a párrafos",
+      "archivo": "s013.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "84f99b151a2ff6dc"
+    },
+    {
+      "id": "s014",
+      "titulo": "Apartado 14. Aplicar formato a caracteres",
+      "archivo": "s014.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "8d90a5b191c9606f"
+    },
+    {
+      "id": "s015",
+      "titulo": "Apartado 15. Administrar el formato del texto",
+      "archivo": "s015.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "394b03e3d5e9a88f"
+    },
+    {
+      "id": "s016",
+      "titulo": "Apartado 16. Insertar caracteres especiales",
+      "archivo": "s016.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "8636c2f7114dc2f1"
+    },
+    {
+      "id": "s017",
+      "titulo": "Apartado 17. Trabajar con contenido web",
+      "archivo": "s017.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "d51a63f95b931eeb"
+    },
+    {
+      "id": "s018",
+      "titulo": "Apartado 18. Trabajar con tablas",
+      "archivo": "s018.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "e3b0c44298fc1c14"
+    },
+    {
+      "id": "s019",
+      "titulo": "Apartado 19. Desplazarse por una tabla",
+      "archivo": "s019.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "f4a308957d34e0c4"
+    },
+    {
+      "id": "s020",
+      "titulo": "Apartado 20. Seleccionar contenido de tabla",
+      "archivo": "s020.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "e5e60d2ca66da658"
+    },
+    {
+      "id": "s021",
+      "titulo": "Apartado 21. Insertar párrafos y tabulaciones en una tabla",
+      "archivo": "s021.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "b0f0b31288d9e411"
+    },
+    {
+      "id": "s022",
+      "titulo": "Apartado 22. Revisar un documento",
+      "archivo": "s022.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "40bd384c5b65edca"
+    },
+    {
+      "id": "s023",
+      "titulo": "Apartado 23. Trabajar con referencias, citas e indices",
+      "archivo": "s023.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "aa4f40171e05a8e8"
+    },
+    {
+      "id": "s024",
+      "titulo": "Apartado 24. Trabajar con campos y correo combinado",
+      "archivo": "s024.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "c71413c6d1f74b11"
+    },
+    {
+      "id": "s025",
+      "titulo": "Apartado 25. Realizar una combinación de correspondencia",
+      "archivo": "s025.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "9e8d4de4308fd5bd"
+    },
+    {
+      "id": "s026",
+      "titulo": "Apartado 26. Trabajar con campos",
+      "archivo": "s026.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "6e76e3f7fc6b4e15"
+    },
+    {
+      "id": "s027",
+      "titulo": "Apartado 27. Trabajar con texto en otros idiomas",
+      "archivo": "s027.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "e3b0c44298fc1c14"
+    },
+    {
+      "id": "s028",
+      "titulo": "Apartado 28. Establecer el idioma de corrección",
+      "archivo": "s028.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "da75378702c3e323"
+    },
+    {
+      "id": "s029",
+      "titulo": "Apartado 29. Insertar caracteres internacionales",
+      "archivo": "s029.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "cefb6a037950afb0"
+    },
+    {
+      "id": "s030",
+      "titulo": "Apartado 30. Usar Editores de métodos de entrada para idiomas de Asia Oriental",
+      "archivo": "s030.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "6349b076b3114805"
+    },
+    {
+      "id": "s031",
+      "titulo": "Apartado 31. Trabajar con vistas de documentos",
+      "archivo": "s031.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "246fc44d01d40d5a"
+    },
+    {
+      "id": "s032",
+      "titulo": "Apartado 32. Cambiar la vista del documento",
+      "archivo": "s032.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "114061595487f699"
+    },
+    {
+      "id": "s033",
+      "titulo": "Apartado 33. Crear un esquema de un documento",
+      "archivo": "s033.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "a3e96912b58ee102"
+    },
+    {
+      "id": "s034",
+      "titulo": "Apartado 34. Desplazarse por el documento en modo Lectura",
+      "archivo": "s034.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "c6ac489a746f0718"
+    },
+    {
+      "id": "s035",
+      "titulo": "Apartado 35. Acercar y ajustar la vista",
+      "archivo": "s035.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "08718e8ca7ee11cc"
+    },
+    {
+      "id": "s036",
+      "titulo": "Apartado 36. Usar métodos abreviados de tecla de función",
+      "archivo": "s036.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "e74583e73f44a540"
+    },
+    {
+      "id": "s037",
+      "titulo": "Apartado 37. Vea también",
+      "archivo": "s037.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "2620190a70fa416c"
+    },
+    {
+      "id": "s038",
+      "titulo": "Apartado 38. Contenido",
+      "archivo": "s038.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "3e612a9f54c11356"
+    },
+    {
+      "id": "s039",
+      "titulo": "Apartado 39. Métodos abreviados de teclado más usados",
+      "archivo": "s039.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "3c949739706bcb60"
+    },
+    {
+      "id": "s040",
+      "titulo": "Apartado 40. Conflictos entre métodos abreviados",
+      "archivo": "s040.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "b21744c017b1350b"
+    },
+    {
+      "id": "s041",
+      "titulo": "Apartado 41. Cambiar las preferencias del sistema para los métodos abreviados de teclado",
+      "archivo": "s041.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "af858d299f6e359f"
+    },
+    {
+      "id": "s042",
+      "titulo": "Apartado 42. Navegar por el documento",
+      "archivo": "s042.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "96c88f9335e20973"
+    },
+    {
+      "id": "s043",
+      "titulo": "Apartado 43. Seleccionar texto y gráficos",
+      "archivo": "s043.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "cbdadae9b38dc7b3"
+    },
+    {
+      "id": "s044",
+      "titulo": "Apartado 44. Extender una selección",
+      "archivo": "s044.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "351fbc38d6020b7b"
+    },
+    {
+      "id": "s045",
+      "titulo": "Apartado 45. Editar texto y gráficos",
+      "archivo": "s045.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "93a0bba26dc05366"
+    },
+    {
+      "id": "s046",
+      "titulo": "Apartado 46. Alinear y dar formato a párrafos",
+      "archivo": "s046.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "b07b2630c4fc8ffd"
+    },
+    {
+      "id": "s047",
+      "titulo": "Apartado 47. Aplicar formato a caracteres",
+      "archivo": "s047.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "ed5968cac7f066cc"
+    },
+    {
+      "id": "s048",
+      "titulo": "Apartado 48. Insertar caracteres especiales",
+      "archivo": "s048.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "80d6cf63c78e45c8"
+    },
+    {
+      "id": "s049",
+      "titulo": "Apartado 49. Trabajar con tablas",
+      "archivo": "s049.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "e3b0c44298fc1c14"
+    },
+    {
+      "id": "s050",
+      "titulo": "Apartado 50. Desplazarse por una tabla",
+      "archivo": "s050.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "d321d1041198e7d3"
+    },
+    {
+      "id": "s051",
+      "titulo": "Apartado 51. Seleccionar contenido de tabla",
+      "archivo": "s051.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "2745b45b485b8872"
+    },
+    {
+      "id": "s052",
+      "titulo": "Apartado 52. Cambiar el tamaño de las columnas de una tabla con la regla",
+      "archivo": "s052.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "dac1ef7fa5d2918c"
+    },
+    {
+      "id": "s053",
+      "titulo": "Apartado 53. Cambiar el tamaño de las columnas de una tabla directamente en una tabla",
+      "archivo": "s053.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "5a36e77d2b63e598"
+    },
+    {
+      "id": "s054",
+      "titulo": "Apartado 54. Insertar párrafos y tabulaciones en una tabla",
+      "archivo": "s054.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "d9b57faca7e3decd"
+    },
+    {
+      "id": "s055",
+      "titulo": "Apartado 55. Dibujo",
+      "archivo": "s055.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "f637f1f2f45c2b4a"
+    },
+    {
+      "id": "s056",
+      "titulo": "Apartado 56. Trabajar con campos",
+      "archivo": "s056.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "fe9384db0eae46e4"
+    },
+    {
+      "id": "s057",
+      "titulo": "Apartado 57. Crear un esquema de un documento",
+      "archivo": "s057.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "02ece1a3e132c56b"
+    },
+    {
+      "id": "s058",
+      "titulo": "Apartado 58. Revisar un documento",
+      "archivo": "s058.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "c7fbcbeea10f1bc0"
+    },
+    {
+      "id": "s059",
+      "titulo": "Apartado 59. Usar notas al pie y notas al final",
+      "archivo": "s059.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "a3d054c3779d541f"
+    },
+    {
+      "id": "s060",
+      "titulo": "Apartado 60. Trabajar con idiomas de derecha a izquierda",
+      "archivo": "s060.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "d39cdd3ec02588c6"
+    },
+    {
+      "id": "s061",
+      "titulo": "Apartado 61. Acercar y ajustar la vista",
+      "archivo": "s061.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "300414922dc6379f"
+    },
+    {
+      "id": "s062",
+      "titulo": "Apartado 62. Usar métodos abreviados de tecla de función",
+      "archivo": "s062.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "f4e00f8e7f7e7187"
+    },
+    {
+      "id": "s063",
+      "titulo": "Apartado 63. Cambiar las preferencias de tecla de función",
+      "archivo": "s063.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "c562b3a23457065f"
+    },
+    {
+      "id": "s064",
+      "titulo": "Apartado 64. Vea también",
+      "archivo": "s064.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "ecab712abbd639af"
+    },
+    {
+      "id": "s065",
+      "titulo": "Apartado 65. Contenido",
+      "archivo": "s065.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "001a49c80f23bf2b"
+    },
+    {
+      "id": "s066",
+      "titulo": "Apartado 66. Métodos abreviados de teclado más usados",
+      "archivo": "s066.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "4367ad2a45858c02"
+    },
+    {
+      "id": "s067",
+      "titulo": "Apartado 67. Navegar por el documento",
+      "archivo": "s067.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "8b979b0c39d2dcdb"
+    },
+    {
+      "id": "s068",
+      "titulo": "Apartado 68. Editar y dar formato al documento",
+      "archivo": "s068.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "a1a8fcd3e82dbbcc"
+    },
+    {
+      "id": "s069",
+      "titulo": "Apartado 69. Vea también",
+      "archivo": "s069.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "0035c5f8f2b3ac69"
+    },
+    {
+      "id": "s070",
+      "titulo": "Apartado 70. Contenido",
+      "archivo": "s070.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "6ad21025338b3452"
+    },
+    {
+      "id": "s071",
+      "titulo": "Apartado 71. Navegar por el documento",
+      "archivo": "s071.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "8a5f78c0de43e70e"
+    },
+    {
+      "id": "s072",
+      "titulo": "Apartado 72. Editar y dar formato al documento",
+      "archivo": "s072.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "dfc28be5cc76b130"
+    },
+    {
+      "id": "s073",
+      "titulo": "Apartado 73. Vea también",
+      "archivo": "s073.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "75e7598333819dfb"
+    },
+    {
+      "id": "s074",
+      "titulo": "Apartado 74. Contenido",
+      "archivo": "s074.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "0994ef38205661a8"
+    },
+    {
+      "id": "s075",
+      "titulo": "Apartado 75. Métodos abreviados de teclado más usados",
+      "archivo": "s075.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "6ca2d32995761141"
+    },
+    {
+      "id": "s076",
+      "titulo": "Apartado 76. Métodos abreviados de teclado de la cinta",
+      "archivo": "s076.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "400a0ba287f0c81a"
+    },
+    {
+      "id": "s077",
+      "titulo": "Apartado 77. Ir a las teclas de acceso de la cinta de opciones",
+      "archivo": "s077.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "000e03b74c01bc2a"
+    },
+    {
+      "id": "s078",
+      "titulo": "Apartado 78. Uso de la búsqueda",
+      "archivo": "s078.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "7e9c9dbf80ce1fa8"
+    },
+    {
+      "id": "s079",
+      "titulo": "Apartado 79. Trabajar en las pestañas y los menús de la cinta",
+      "archivo": "s079.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "aa088aa468d4f18f"
+    },
+    {
+      "id": "s080",
+      "titulo": "Apartado 80. Navegar por el documento",
+      "archivo": "s080.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "c68bd638389a74c7"
+    },
+    {
+      "id": "s081",
+      "titulo": "Apartado 81. Editar y dar formato al documento",
+      "archivo": "s081.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "b641755f0aba8c97"
+    },
+    {
+      "id": "s082",
+      "titulo": "Apartado 82. Trabajar con comentarios",
+      "archivo": "s082.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "f21dfb0fb6bd85a5"
+    },
+    {
+      "id": "s083",
+      "titulo": "Apartado 83. Vea también",
+      "archivo": "s083.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "28ebefa2925ff87d"
+    },
+    {
+      "id": "s084",
+      "titulo": "Apartado 84. Soporte técnico para los clientes con discapacidades",
+      "archivo": "s084.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "2265988a3a8344f9"
+    },
+    {
+      "id": "s085",
+      "titulo": "Apartado 85. Usar combinación de correspondencia para personalizar cartas",
+      "archivo": "s085.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "98bd8f7d693df935"
+    },
+    {
+      "id": "s086",
+      "titulo": "Apartado 86. Prepara tu carta",
+      "archivo": "s086.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "02aa0aba65224ab2"
+    },
+    {
+      "id": "s087",
+      "titulo": "Apartado 87. Configurar la lista de distribución de correo",
+      "archivo": "s087.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "f998dcb136a0ad17"
+    },
+    {
+      "id": "s088",
+      "titulo": "Apartado 88. Agregar contenido personalizado a la carta",
+      "archivo": "s088.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "e976c50c598a4a93"
+    },
+    {
+      "id": "s089",
+      "titulo": "Apartado 89. Previsualizar e imprimir las cartas",
+      "archivo": "s089.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "1a224cc73312f7b1"
+    },
+    {
+      "id": "s090",
+      "titulo": "Apartado 90. Guardar la carta personalizada",
+      "archivo": "s090.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "6b68461db345ccaf"
+    },
+    {
+      "id": "s091",
+      "titulo": "Apartado 91. Preparar el documento principal",
+      "archivo": "s091.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "02aa0aba65224ab2"
+    },
+    {
+      "id": "s092",
+      "titulo": "Apartado 92. Configurar la lista de distribución de correo",
+      "archivo": "s092.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "f998dcb136a0ad17"
+    },
+    {
+      "id": "s093",
+      "titulo": "Apartado 93. Agregar contenido personalizado a la carta",
+      "archivo": "s093.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "657f5fc040084fb6"
+    },
+    {
+      "id": "s094",
+      "titulo": "Apartado 94. Previsualizar e imprimir las cartas",
+      "archivo": "s094.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "453342fa05fdf6dc"
+    },
+    {
+      "id": "s095",
+      "titulo": "Apartado 95. Guardar la carta personalizada",
+      "archivo": "s095.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "c4c5c59a8d10f52f"
+    },
+    {
+      "id": "s096",
+      "titulo": "Apartado 96. Insertar una tabla de contenido",
+      "archivo": "s096.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "9199e95b3962d2d6"
+    },
+    {
+      "id": "s097",
+      "titulo": "Apartado 97. Crear la tabla de contenido",
+      "archivo": "s097.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "c91d887d40e9fd8e"
+    },
+    {
+      "id": "s098",
+      "titulo": "Apartado 98. Si faltan entradas",
+      "archivo": "s098.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "3aef914dcbe4b352"
+    },
+    {
+      "id": "s099",
+      "titulo": "Apartado 99. Crear la tabla de contenido",
+      "archivo": "s099.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "e9489b6750b117cd"
+    },
+    {
+      "id": "s100",
+      "titulo": "Apartado 100. Si faltan entradas",
+      "archivo": "s100.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "082bdc41b5b65ae3"
+    },
+    {
+      "id": "s101",
+      "titulo": "Apartado 101. Consulte también",
+      "archivo": "s101.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "703fabc2cbabf826"
+    },
+    {
+      "id": "s102",
+      "titulo": "Apartado 102. Agregar números de página a un encabezado o pie de página en Word",
+      "archivo": "s102.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "ad637335a21b6d38"
+    },
+    {
+      "id": "s103",
+      "titulo": "Apartado 103. Agregar números de página a un encabezado o pie de página en Word para Windows",
+      "archivo": "s103.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "e904f0c42d6c0018"
+    },
+    {
+      "id": "s104",
+      "titulo": "Apartado 104. Cambiar el lugar en el que aparece el número de página en Word para Windows",
+      "archivo": "s104.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "b4be8af4bd39effc"
+    },
+    {
+      "id": "s105",
+      "titulo": "Apartado 105. Cambiar la apariencia del número de página en Word para Windows",
+      "archivo": "s105.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "36c69c06bab60f2f"
+    },
+    {
+      "id": "s106",
+      "titulo": "Apartado 106. Agregar números de página a un encabezado o pie de página en Word para Mac",
+      "archivo": "s106.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "f4f6f292dffd5942"
+    },
+    {
+      "id": "s107",
+      "titulo": "Apartado 107. Usar el código de campo Página para insertar números de página en Word para Mac",
+      "archivo": "s107.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "c6bea88514aa434d"
+    },
+    {
+      "id": "s108",
+      "titulo": "Apartado 108. Agregar números de página a un encabezado o pie de página en Word para la Web",
+      "archivo": "s108.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "9a4ad2c8502a7e69"
+    },
+    {
+      "id": "s109",
+      "titulo": "Apartado 109. Artículos relacionados",
+      "archivo": "s109.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "28621ba4ac4f0468"
+    },
+    {
+      "id": "s110",
+      "titulo": "Apartado 110. Use los saltos de sección para cambiar el diseño o el formato en una sección del documento de Word",
+      "archivo": "s110.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "e81222a49b856998"
+    },
+    {
+      "id": "s111",
+      "titulo": "Apartado 111. Usar saltos de sección para diseñar o dar formato a un documento",
+      "archivo": "s111.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "89940342f5c00abe"
+    },
+    {
+      "id": "s112",
+      "titulo": "Apartado 112. Trabajar con saltos de sección",
+      "archivo": "s112.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "70334600653f7479"
+    },
+    {
+      "id": "s113",
+      "titulo": "Apartado 113. Dar formato a los saltos de sección",
+      "archivo": "s113.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "0056d7549ba30fac"
+    },
+    {
+      "id": "s114",
+      "titulo": "Apartado 114. Insertar una tabla",
+      "archivo": "s114.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "6c64c84baadf2304"
+    }
+  ]
+}

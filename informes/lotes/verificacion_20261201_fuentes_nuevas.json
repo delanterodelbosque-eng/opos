@@ -1,0 +1,708 @@
+[
+ {
+  "id": "OF-CADIZ-AUX3E-2024-E1-026",
+  "clasificacion": {
+   "referencias": [
+    {
+     "norma": "rom-cadiz",
+     "articulo": "38"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-CADIZ-AUX3E-2024-E1-027",
+  "clasificacion": {
+   "referencias": [
+    {
+     "norma": "rom-cadiz",
+     "articulo": "90",
+     "apartado": "1"
+    },
+    {
+     "norma": "rom-cadiz",
+     "articulo": "90",
+     "apartado": "2"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-CADIZ-AUX7-2024-E2-086",
+  "clasificacion": {
+   "referencias": [
+    {
+     "norma": "rom-cadiz",
+     "articulo": "31"
+    },
+    {
+     "norma": "rom-cadiz",
+     "articulo": "32"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-CADIZ-AUX9-2025-E1-060",
+  "clasificacion": {
+   "referencias": [
+    {
+     "norma": "rom-cadiz",
+     "articulo": "1",
+     "apartado": "1"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-CADIZ-AUX9-2025-E1-061",
+  "clasificacion": {
+   "referencias": [
+    {
+     "norma": "rom-cadiz",
+     "articulo": "3",
+     "apartado": "1"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-CADIZ-AUX9-2025-E1-062",
+  "clasificacion": {
+   "referencias": [
+    {
+     "norma": "rom-cadiz",
+     "articulo": "36",
+     "apartado": "1"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-096",
+  "clasificacion": {
+   "referencias": [
+    {
+     "norma": "ofimatica-libreoffice-calc",
+     "articulo": "s031"
+    },
+    {
+     "norma": "ofimatica-libreoffice-calc",
+     "articulo": "s014"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-R007",
+  "clasificacion": {
+   "referencias": [
+    {
+     "norma": "ofimatica-libreoffice-calc",
+     "articulo": "s027"
+    },
+    {
+     "norma": "ofimatica-libreoffice-calc",
+     "articulo": "s496"
+    },
+    {
+     "norma": "ofimatica-libreoffice-calc",
+     "articulo": "s045"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-R009",
+  "clasificacion": {
+   "referencias": [
+    {
+     "norma": "ofimatica-libreoffice-writer",
+     "articulo": "s025"
+    },
+    {
+     "norma": "ofimatica-libreoffice-writer",
+     "articulo": "s028"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-CADIZ-AUX9-2025-E1-065",
+  "clasificacion": {
+   "referencias": [
+    {
+     "norma": "ofimatica-libreoffice-calc",
+     "articulo": "s066"
+    },
+    {
+     "norma": "ofimatica-libreoffice-calc",
+     "articulo": "s064"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX-2026-E1-A-014",
+  "clasificacion": {
+   "referencias": [
+    {
+     "norma": "ofimatica-libreoffice-calc",
+     "articulo": "s037"
+    },
+    {
+     "norma": "ofimatica-libreoffice-calc",
+     "articulo": "s038"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX-2026-E1-A-023",
+  "clasificacion": {
+   "referencias": [
+    {
+     "norma": "ofimatica-libreoffice-calc",
+     "articulo": "s015"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-071",
+  "clasificacion": {
+   "referencias": [
+    {
+     "norma": "ofimatica-libreoffice-impress",
+     "articulo": "s001"
+    },
+    {
+     "norma": "ofimatica-libreoffice-impress",
+     "articulo": "s035"
+    },
+    {
+     "norma": "ofimatica-libreoffice-impress",
+     "articulo": "s041"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX21-2023-E1-A-041",
+  "clasificacion": {
+   "referencias": [
+    {
+     "norma": "ofimatica-libreoffice-calc",
+     "articulo": "s017"
+    },
+    {
+     "norma": "ofimatica-libreoffice-calc",
+     "articulo": "s019"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-DIPU-ADM-2026-E1-A-R004",
+  "clasificacion": {
+   "referencias": [
+    {
+     "norma": "informatica-basica",
+     "articulo": "s160"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-033",
+  "clasificacion": {
+   "referencias": [
+    {
+     "norma": "informatica-basica",
+     "articulo": "s093"
+    },
+    {
+     "norma": "informatica-basica",
+     "articulo": "s092"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-069",
+  "clasificacion": {
+   "referencias": [
+    {
+     "norma": "informatica-basica",
+     "articulo": "s138"
+    },
+    {
+     "norma": "informatica-basica",
+     "articulo": "s065"
+    },
+    {
+     "norma": "informatica-basica",
+     "articulo": "s137"
+    },
+    {
+     "norma": "informatica-basica",
+     "articulo": "s155"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-SAS-AUX-2025-E1-070",
+  "clasificacion": {
+   "referencias": [
+    {
+     "norma": "informatica-basica",
+     "articulo": "s138"
+    },
+    {
+     "norma": "informatica-basica",
+     "articulo": "s065"
+    },
+    {
+     "norma": "informatica-basica",
+     "articulo": "s137"
+    },
+    {
+     "norma": "informatica-basica",
+     "articulo": "s155"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-SAS-AUX-2025-E1-071",
+  "clasificacion": {
+   "referencias": [
+    {
+     "norma": "informatica-basica",
+     "articulo": "s083"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM-2026-E1-012",
+  "clasificacion": {
+   "referencias": [
+    {
+     "norma": "tue",
+     "articulo": "17",
+     "apartado": "1"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM-2026-E1-013",
+  "clasificacion": {
+   "referencias": [
+    {
+     "norma": "tue",
+     "articulo": "14",
+     "apartado": "1"
+    },
+    {
+     "norma": "tue",
+     "articulo": "16",
+     "apartado": "1"
+    },
+    {
+     "norma": "tue",
+     "articulo": "15",
+     "apartado": "1"
+    },
+    {
+     "norma": "tue",
+     "articulo": "15",
+     "apartado": "2"
+    },
+    {
+     "norma": "tue",
+     "articulo": "10",
+     "apartado": "2"
+    },
+    {
+     "norma": "tue",
+     "articulo": "14",
+     "apartado": "3"
+    },
+    {
+     "norma": "tue",
+     "articulo": "17",
+     "apartado": "1"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM-2026-E1-014",
+  "clasificacion": {
+   "referencias": [
+    {
+     "norma": "tue",
+     "articulo": "16",
+     "apartado": "1"
+    },
+    {
+     "norma": "tue",
+     "articulo": "16",
+     "apartado": "2"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-026",
+  "clasificacion": {
+   "referencias": [
+    {
+     "norma": "tue",
+     "articulo": "15",
+     "apartado": "1"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-JEREZ-ADM-2023-E1-033",
+  "clasificacion": {
+   "referencias": [
+    {
+     "norma": "tue",
+     "articulo": "10",
+     "apartado": "1"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-JEREZ-ADM-2023-E1-034",
+  "clasificacion": {
+   "referencias": [
+    {
+     "norma": "tue",
+     "articulo": "13",
+     "apartado": "1"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-CADIZ-AUX3E-2024-E1-026",
+  "verificacion": {
+   "motivo": "ROM Cádiz art. 38: «Las sesiones del Pleno pueden ser ordinarias, extraordinarias y extraordinarias de carácter urgente». Coincide con la clave d; las demás enumeraciones no figuran en el Reglamento. La clave del tribunal (2024) coincide con el texto consolidado a 16/03/2021.",
+   "texto_comprobado": "rom-cadiz art. 38 (versión local 20261201: texto del Ayuntamiento consolidado a 16/03/2021, con la 2ª modificación (BOP 111 de 12/06/2018))",
+   "explicacion": "El artículo 38 del Reglamento Orgánico Municipal de Cádiz dice que las sesiones del Pleno pueden ser ordinarias, extraordinarias y extraordinarias de carácter urgente.",
+   "explicacion_opciones": {
+    "a": "El ROM no prevé sesiones «de emergencia»: son ordinarias, extraordinarias y extraordinarias de carácter urgente (art. 38).",
+    "b": "Falta el tercer tipo: las extraordinarias de carácter urgente (art. 38).",
+    "c": "No existen sesiones «urgentes» ni «preferentes» como tipos propios: art. 38."
+   },
+   "resultado": "verificada"
+  }
+ },
+ {
+  "id": "OF-CADIZ-AUX3E-2024-E1-027",
+  "verificacion": {
+   "motivo": "ROM Cádiz art. 90.1 (libro distinto del Pleno; contenido mínimo del acta) y 90.2 (aprobación en la siguiente sesión; en caso de urgencia, en el mismo acto). Las afirmaciones a, b y c son literales, así que la clave d («Todas son correctas») es la única defendible.",
+   "texto_comprobado": "rom-cadiz art. 90.1 y 90.2 (versión local 20261201: texto del Ayuntamiento consolidado a 16/03/2021, con la 2ª modificación (BOP 111 de 12/06/2018))",
+   "explicacion": "El artículo 90 del ROM de Cádiz recoge las tres afirmaciones: las actas de la Junta de Gobierno Local se transcriben en libro distinto del Pleno y tienen un contenido mínimo (90.1), y se aprueban en la siguiente sesión o, si hay urgencia, en el mismo acto (90.2). Por eso todas son correctas.",
+   "explicacion_opciones": {
+    "a": "Es cierta (art. 90.1), pero también lo son b y c: la respuesta es «Todas son correctas».",
+    "b": "Es cierta (art. 90.1), pero también lo son a y c: la respuesta es «Todas son correctas».",
+    "c": "Es cierta (art. 90.2), pero también lo son a y b: la respuesta es «Todas son correctas»."
+   },
+   "resultado": "verificada"
+  }
+ },
+ {
+  "id": "OF-CADIZ-AUX7-2024-E2-086",
+  "verificacion": {
+   "motivo": "En el texto del ROM, tras el art. 31 figura el epígrafe «CAPÍTULO II. DEL FUNCIONAMIENTO DEL PLENO» (Título III. El Pleno), que empieza en el art. 32. «Derecho a la información» es el Cap. II del Título II; «De las comisiones informativas del Pleno» es el Cap. III del Título III; «Participación telemática» no es denominación de capítulo. Clave c correcta y única.",
+   "texto_comprobado": "rom-cadiz epígrafes del Título III (bloques a29, a31 y a73) (versión local 20261201: texto del Ayuntamiento consolidado a 16/03/2021, con la 2ª modificación (BOP 111 de 12/06/2018))",
+   "explicacion": "El Título III del ROM de Cádiz («El Pleno») tiene un Capítulo I (Composición y atribuciones), un Capítulo II «Del funcionamiento del Pleno», que empieza en el artículo 32, y un Capítulo III (De las comisiones informativas del Pleno).",
+   "explicacion_opciones": {
+    "a": "«Derecho a la información» es el Capítulo II del Título II, no del Título III.",
+    "b": "«De las comisiones informativas del Pleno» es el Capítulo III del Título III, no el II.",
+    "d": "Ningún capítulo del ROM se llama «Participación telemática»; el Capítulo II del Título III es «Del funcionamiento del Pleno»."
+   },
+   "resultado": "verificada"
+  }
+ },
+ {
+  "id": "OF-CADIZ-AUX9-2025-E1-060",
+  "verificacion": {
+   "motivo": "ROM Cádiz art. 1.1: «tiene por objeto regular la organización y el régimen de funcionamiento de los órganos de Gobierno y de la Administración del municipio de Cádiz». Literal con c; a cambia «organización» por «gestión», b dice «provincia» y d dice «órgano ejecutivo».",
+   "texto_comprobado": "rom-cadiz art. 1.1 (versión local 20261201: texto del Ayuntamiento consolidado a 16/03/2021, con la 2ª modificación (BOP 111 de 12/06/2018))",
+   "explicacion": "Según el artículo 1.1 del ROM, su objeto es regular la organización y el régimen de funcionamiento de los órganos de Gobierno y de la Administración del municipio de Cádiz.",
+   "explicacion_opciones": {
+    "a": "El art. 1.1 habla de «organización», no de «gestión».",
+    "b": "Es el municipio de Cádiz, no la provincia (art. 1.1).",
+    "d": "Se refiere a los «órganos de Gobierno», no solo al «órgano ejecutivo» (art. 1.1)."
+   },
+   "resultado": "verificada"
+  }
+ },
+ {
+  "id": "OF-CADIZ-AUX9-2025-E1-061",
+  "verificacion": {
+   "motivo": "ROM Cádiz art. 3.1: «La organización del Ayuntamiento se estructura en Órganos Básicos y Órganos Complementarios». Clave b literal; los demás pares no aparecen.",
+   "texto_comprobado": "rom-cadiz art. 3.1 (versión local 20261201: texto del Ayuntamiento consolidado a 16/03/2021, con la 2ª modificación (BOP 111 de 12/06/2018))",
+   "explicacion": "El artículo 3.1 del ROM de Cádiz dice que la organización del Ayuntamiento se estructura en Órganos Básicos y Órganos Complementarios.",
+   "explicacion_opciones": {
+    "a": "No son «principales», sino «básicos» y complementarios (art. 3.1).",
+    "c": "El art. 3.1 habla de órganos básicos y complementarios, no de principales y secundarios.",
+    "d": "Los segundos son «complementarios», no «secundarios» (art. 3.1)."
+   },
+   "resultado": "verificada"
+  }
+ },
+ {
+  "id": "OF-CADIZ-AUX9-2025-E1-062",
+  "verificacion": {
+   "motivo": "ROM Cádiz art. 36.1: «Todas las sesiones respetarán el principio de unidad de acto». El enunciado se ciñe al art. 36, que no menciona la publicidad (regulada en el art. 37), la transparencia ni la celeridad. Clave d única; coincide con la desestimación de la alegación.",
+   "texto_comprobado": "rom-cadiz art. 36.1 (versión local 20261201: texto del Ayuntamiento consolidado a 16/03/2021, con la 2ª modificación (BOP 111 de 12/06/2018))",
+   "explicacion": "El artículo 36.1 del ROM de Cádiz dispone que todas las sesiones respetarán el principio de unidad de acto: deben terminar el mismo día en que comienzan.",
+   "explicacion_opciones": {
+    "a": "El art. 36 no menciona la celeridad ni la eficacia: habla del principio de unidad de acto.",
+    "b": "La publicidad de las sesiones se regula en el art. 37; el art. 36 recoge el principio de unidad de acto.",
+    "c": "El art. 36 no se refiere a la transparencia, sino a la unidad de acto."
+   },
+   "resultado": "verificada"
+  }
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-096",
+  "verificacion": {
+   "motivo": "Ayuda oficial de LibreOffice Calc, «Referencia absoluta»: se escribe $A$1, con el dólar delante de cada dato absoluto; A$1 solo fija la fila y $A1 solo la columna; A1 es relativa (apartado «Referencia relativa»). Clave b única. Se sustituye la referencia anterior (ofimatica-excel, ayuda de Microsoft) por la de Calc.",
+   "texto_comprobado": "ofimatica-libreoffice-calc s031 y s014 (ayuda oficial, versión local 20261201)",
+   "explicacion": "En LibreOffice Calc una referencia absoluta lleva el signo $ delante de la columna y de la fila: $A$1. Así no cambia al copiar la fórmula (ayuda de Calc, «Referencia absoluta»).",
+   "explicacion_opciones": {
+    "a": "A1 es una referencia relativa: se ajusta al copiar la fórmula.",
+    "c": "A$1 es mixta: solo la fila es absoluta; la columna cambia al copiar.",
+    "d": "$A1 es mixta: solo la columna es absoluta; la fila cambia al copiar."
+   },
+   "resultado": "verificada"
+  }
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-R007",
+  "verificacion": {
+   "motivo": "Ayuda de Calc: una celda se identifica completamente por la hoja a la que pertenece (referencia completa Hoja.A1, s027); los ejemplos oficiales usan Hoja2.A1 para la celda A1 de la Hoja2 (s496) y SUMA «suma un conjunto de números» (s045). Por tanto =SUMA(Hoja2.A1:Hoja2.A10) suma A1:A10 de la Hoja2. Clave b única.",
+   "texto_comprobado": "ofimatica-libreoffice-calc s027, s496 y s045 (ayuda oficial, versión local 20261201)",
+   "explicacion": "En Calc, la referencia completa de una celda incluye la hoja, separada por un punto (Hoja2.A1). La fórmula =SUMA(Hoja2.A1:Hoja2.A10) suma los valores de A1 a A10 de la Hoja2.",
+   "explicacion_opciones": {
+    "a": "La fórmula indica la Hoja2 de forma expresa, no la hoja activa.",
+    "c": "SUMA suma valores; contar celdas no vacías es tarea de otra función.",
+    "d": "Calc sí admite referencias a celdas de otra hoja con la forma Hoja2.A1."
+   },
+   "resultado": "verificada"
+  }
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-R009",
+  "verificacion": {
+   "motivo": "Ayuda de Writer: la combinación de correspondencia une un documento de texto con campos y una base de datos de direcciones para crear cartas modelo para imprimir o enviar por correo electrónico (s025); el asistente parte de una plantilla y una lista de direcciones (s026, s028). Clave a; b, c y d describen funciones distintas.",
+   "texto_comprobado": "ofimatica-libreoffice-writer s025 y s028 (ayuda oficial, versión local 20261201)",
+   "explicacion": "Según la ayuda de Writer, combinar correspondencia une un documento modelo con una base de datos de direcciones para generar cartas (u otros envíos) personalizadas para cada destinatario.",
+   "explicacion_opciones": {
+    "b": "Unir documentos no es combinar correspondencia: esta une un documento modelo con una base de datos de direcciones.",
+    "c": "La corrección ortográfica es otra herramienta; combinar correspondencia genera documentos a partir de una lista de destinatarios.",
+    "d": "Exportar a PDF con contraseña no tiene relación con combinar correspondencia."
+   },
+   "resultado": "verificada"
+  }
+ },
+ {
+  "id": "OF-CADIZ-AUX9-2025-E1-065",
+  "verificacion": {
+   "motivo": "Ayuda de Calc: «use Editar ▸ Pegado especial» (s064, s066). El comando está en el menú Editar; la ayuda no lo sitúa en Hoja ni en Insertar, y Calc no tiene menú «Diseño». Clave c.",
+   "texto_comprobado": "ofimatica-libreoffice-calc s064 y s066 (ayuda oficial, versión local 20261201)",
+   "explicacion": "La ayuda de LibreOffice Calc indica la ruta Editar ▸ Pegado especial: el comando está en el menú Editar.",
+   "explicacion_opciones": {
+    "a": "Pegado especial no está en el menú Hoja, sino en Editar.",
+    "b": "Pegado especial no está en el menú Insertar, sino en Editar.",
+    "d": "Calc no tiene un menú «Diseño»; Pegado especial está en Editar."
+   },
+   "resultado": "verificada"
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX-2026-E1-A-014",
+  "verificacion": {
+   "motivo": "Ayuda de Calc, «Combinar celdas»: si más de una celda a combinar tiene contenido, se abre el diálogo Combinar celdas (s037) con tres opciones: mover el contenido de las celdas ocultas a la primera celda, mantenerlo o vaciarlo (s038). Clave c literal; a, b y d no aparecen.",
+   "texto_comprobado": "ofimatica-libreoffice-calc s037 y s038 (ayuda oficial, versión local 20261201)",
+   "explicacion": "Si al combinar celdas más de una tiene contenido, Calc abre el diálogo Combinar celdas con tres opciones: mover el contenido de las celdas ocultas a la primera, mantenerlo o vaciarlo.",
+   "explicacion_opciones": {
+    "a": "No se borra automáticamente: Calc pregunta mediante un diálogo (mover, mantener o vaciar).",
+    "b": "Los datos no pasan a otra hoja; el diálogo ofrece moverlos a la primera celda, mantenerlos o vaciarlos.",
+    "d": "No hay fusión automática separada por tabulaciones; Calc muestra un diálogo con tres opciones."
+   },
+   "resultado": "verificada"
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX-2026-E1-A-023",
+  "verificacion": {
+   "motivo": "Ayuda de Calc, «Formato numérico a través de atajos de teclado»: «Abrir el diálogo Formato de celdas: Ctrl+1». Clave c; Ctrl+Mayús+1 es otro formato numérico y Ctrl+F1, Mayús+1 y Alt+1 no figuran para este diálogo.",
+   "texto_comprobado": "ofimatica-libreoffice-calc s015 (ayuda oficial, versión local 20261201)",
+   "explicacion": "En LibreOffice Calc el atajo Ctrl+1 abre el diálogo Formato de celdas (ayuda de Calc, atajos de formato numérico).",
+   "explicacion_opciones": {
+    "a": "Ctrl+F1 no abre Formato de celdas; el atajo es Ctrl+1.",
+    "b": "Mayús+1 no abre el diálogo: el atajo es Ctrl+1 (Ctrl+Mayús+1 aplica dos decimales y separador de miles).",
+    "d": "Alt+1 no es el atajo de Formato de celdas; es Ctrl+1."
+   },
+   "resultado": "verificada"
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-071",
+  "verificacion": {
+   "motivo": "La ayuda oficial de LibreOffice Impress trata de diapositivas, pases de diapositivas y presentaciones (s001, s033, s035 «Imprimir presentaciones»; archivos .odp abiertos con -show) y distingue las «diapositivas de Impress» de las «páginas de Draw» (s040, s041). Impress es el componente de presentaciones: clave b.",
+   "texto_comprobado": "ofimatica-libreoffice-impress s001, s035 y s041 (ayuda oficial, versión local 20261201)",
+   "explicacion": "LibreOffice Impress es el programa de presentaciones de LibreOffice: su ayuda oficial trata de diapositivas, pases de diapositivas y presentaciones.",
+   "explicacion_opciones": {
+    "a": "Draw es el componente de dibujo (trabaja con «páginas», no con diapositivas); el de presentaciones es Impress.",
+    "c": "Base es el gestor de bases de datos de LibreOffice; el de presentaciones es Impress.",
+    "d": "Math es el editor de fórmulas de LibreOffice; el de presentaciones es Impress."
+   },
+   "resultado": "verificada"
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX21-2023-E1-A-041",
+  "verificacion": {
+   "motivo": "Ayuda de Calc, «Cambiar la altura de filas o la anchura de columnas»: el tamaño se modifica con la altura de fila y la anchura de columna (s017; s019: órdenes Altura de fila y Anchura de columna). Clave d; b invierte los términos (alto de columna, ancho de fila); a y c no determinan el tamaño. Pregunta genérica de hoja de cálculo: la fuente de Calc basta.",
+   "texto_comprobado": "ofimatica-libreoffice-calc s017 y s019 (ayuda oficial, versión local 20261201)",
+   "explicacion": "El tamaño de las celdas depende del ancho de la columna y del alto de la fila (ayuda de Calc: «Modificar altura de fila o ancho de columna»).",
+   "explicacion_opciones": {
+    "a": "La alineación coloca el contenido dentro de la celda, pero no cambia su tamaño.",
+    "b": "Están invertidos: se ajusta el ancho de la columna y el alto de la fila.",
+    "c": "Dar nombre a un rango no cambia el tamaño de las celdas."
+   },
+   "resultado": "verificada"
+  }
+ },
+ {
+  "id": "OF-DIPU-ADM-2026-E1-A-R004",
+  "verificacion": {
+   "motivo": "Glosario de ciberseguridad de INCIBE, entrada URL: «Las siglas URL (Uniform Resource Locator) hacen referencia a la dirección que identifica un contenido colgado en Internet». Clave b; las demás desarrollan las siglas de forma inventada. Sustituye la referencia genérica ofimatica-correo-internet.",
+   "texto_comprobado": "informatica-basica s160 (glosario INCIBE, versión local 20261201)",
+   "explicacion": "Según el glosario de ciberseguridad de INCIBE, URL significa Uniform Resource Locator (Localizador Uniforme de Recursos): la dirección que identifica un contenido publicado en Internet.",
+   "explicacion_opciones": {
+    "a": "No es «Unified Resource Link»: URL es Uniform Resource Locator.",
+    "c": "URL no tiene que ver con el inicio de sesión: significa Uniform Resource Locator.",
+    "d": "No es «Universal Route Line»: URL es Uniform Resource Locator."
+   },
+   "resultado": "verificada"
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-033",
+  "verificacion": {
+   "motivo": "Glosario INCIBE: la dirección MAC, «también conocida como dirección física», es un valor único que identifica todo dispositivo conectado a una red y está escrito en el hardware del interfaz de red (s093). La dirección IP es el número que identifica el sistema en la red, sin carácter físico (s092). Clave c; coincide con la desestimación de la alegación.",
+   "texto_comprobado": "informatica-basica s093 y s092 (glosario INCIBE, versión local 20261201)",
+   "explicacion": "La dirección MAC (Media Access Control), también llamada dirección física, es un valor único grabado en el hardware de la interfaz de red al fabricarla (glosario INCIBE).",
+   "explicacion_opciones": {
+    "a": "«NIP» no es una dirección de red; la dirección física es la MAC.",
+    "b": "La IP identifica al sistema en la red, pero no es la dirección física grabada en la tarjeta: esa es la MAC."
+   },
+   "resultado": "verificada"
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-069",
+  "verificacion": {
+   "motivo": "Glosario INCIBE, entrada Ransomware: el ciberdelincuente toma el control del equipo, «secuestra» la información cifrándola y pide un rescate económico a cambio (s138). Botnet (s065), puerta trasera o backdoor (s137) y spyware (s155) tienen definiciones distintas. Clave d única.",
+   "texto_comprobado": "informatica-basica s138, s065, s137 y s155 (glosario INCIBE, versión local 20261201)",
+   "explicacion": "El ransomware secuestra la información del equipo infectado (la cifra o bloquea el acceso) y pide un rescate a cambio de liberarla (glosario INCIBE).",
+   "explicacion_opciones": {
+    "a": "Una botnet es una red de equipos controlados a distancia por un atacante; no pide rescate.",
+    "b": "Una puerta trasera (backdoor) permite acceder a un sistema sin autorización; no pide rescate.",
+    "c": "El spyware recopila información del equipo sin consentimiento; no pide rescate."
+   },
+   "resultado": "verificada"
+  }
+ },
+ {
+  "id": "OF-SAS-AUX-2025-E1-070",
+  "verificacion": {
+   "motivo": "Glosario INCIBE, entrada Ransomware: el ciberdelincuente toma el control del equipo, «secuestra» la información cifrándola y pide un rescate económico a cambio (s138). Botnet (s065), puerta trasera o backdoor (s137) y spyware (s155) tienen definiciones distintas. Clave d única.",
+   "texto_comprobado": "informatica-basica s138, s065, s137 y s155 (glosario INCIBE, versión local 20261201)",
+   "explicacion": "El ransomware secuestra la información del equipo infectado (la cifra o bloquea el acceso) y pide un rescate a cambio de liberarla (glosario INCIBE).",
+   "explicacion_opciones": {
+    "a": "Una botnet es una red de equipos controlados a distancia por un atacante; no pide rescate.",
+    "b": "Una puerta trasera (backdoor) permite acceder a un sistema sin autorización; no pide rescate.",
+    "c": "El spyware recopila información del equipo sin consentimiento; no pide rescate."
+   },
+   "resultado": "verificada"
+  }
+ },
+ {
+  "id": "OF-SAS-AUX-2025-E1-071",
+  "verificacion": {
+   "motivo": "Glosario INCIBE, entrada Cortafuegos (sinónimo: Firewall): sistema de software o hardware situado en los límites de una red que permite y limita el tráfico según unas normas, para que las comunicaciones entre la red e Internet sigan la política de seguridad. Clave b; ransomware es malware (s138); firmware y FireWire no son sistemas de seguridad.",
+   "texto_comprobado": "informatica-basica s083 (glosario INCIBE, versión local 20261201)",
+   "explicacion": "El cortafuegos o firewall es un sistema de software o hardware situado en los límites de una red que permite o bloquea el tráfico según unas normas de seguridad (glosario INCIBE).",
+   "explicacion_opciones": {
+    "a": "El firmware es el software interno de un dispositivo, no un sistema para bloquear accesos; ese es el firewall.",
+    "c": "El ransomware es un programa malicioso que pide un rescate, no una protección.",
+    "d": "FireWire es un tipo de conexión de dispositivos, no un sistema de seguridad: la respuesta es firewall."
+   },
+   "resultado": "verificada"
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM-2026-E1-012",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "Con el texto de 2010 la clave a es correcta y única: art. 17.1 TUE (la Comisión promoverá el interés general de la Unión, velará por que se apliquen los Tratados y supervisará la aplicación del Derecho de la Unión). El enunciado dice «proponer» en lugar de «promover»; no afecta a la unicidad. El archivo local es la versión consolidada del TUE publicada en el DOUE C 83 de 30/03/2010 (BOE DOUE-Z-2010-70005); hay versiones consolidadas posteriores (2012, 2016) que no están en fuentes/local, así que la fuente no permite confirmar que el texto siga igual. Se escala por el criterio del encargo (TUE posterior a 2016). Conviene importar la última versión consolidada y reverificar.",
+   "texto_comprobado": "tue art. 17.1 (DOUE C 83, 30/03/2010; versión local 20261201)"
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM-2026-E1-013",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "Con el texto de 2010 la clave d es correcta: el Parlamento ejerce la función legislativa conjuntamente con el Consejo (arts. 14.1 y 16.1 TUE), así que «únicamente» es falso. La opción a coincide en lo esencial con el art. 15.1 y 15.2, y la b con los arts. 10.2 y 14.3. La c es descriptiva, no literal: el art. 17.1 dice que la Comisión «promoverá el interés general» y le atribuye funciones de ejecución. El archivo local es la versión consolidada del TUE publicada en el DOUE C 83 de 30/03/2010 (BOE DOUE-Z-2010-70005); hay versiones consolidadas posteriores (2012, 2016) que no están en fuentes/local, así que la fuente no permite confirmar que el texto siga igual. Se escala por el criterio del encargo (TUE posterior a 2016). Conviene importar la última versión consolidada y reverificar.",
+   "texto_comprobado": "tue art. 14.1, art. 16.1, art. 15.1, art. 15.2, art. 10.2, art. 14.3, art. 17.1 (DOUE C 83, 30/03/2010; versión local 20261201)"
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM-2026-E1-014",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "Con el texto de 2010 la clave b es correcta: el Consejo está compuesto por un representante de rango ministerial de cada Estado miembro y ejerce la función legislativa con el Parlamento, además de funciones de definición de políticas y de coordinación (art. 16.1 y 16.2 TUE). a describe el Parlamento, c la Comisión y d el Tribunal de Cuentas. El archivo local es la versión consolidada del TUE publicada en el DOUE C 83 de 30/03/2010 (BOE DOUE-Z-2010-70005); hay versiones consolidadas posteriores (2012, 2016) que no están en fuentes/local, así que la fuente no permite confirmar que el texto siga igual. Se escala por el criterio del encargo (TUE posterior a 2016). Conviene importar la última versión consolidada y reverificar.",
+   "texto_comprobado": "tue art. 16.1, art. 16.2 (DOUE C 83, 30/03/2010; versión local 20261201)"
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-026",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "Con el texto de 2010 la clave b es correcta: el Consejo Europeo «definirá sus orientaciones y prioridades políticas generales» (art. 15.1 TUE). c y d son funciones de la Comisión (art. 17.1); a se acerca más al Consejo (art. 10.2: los Estados están representados en el Consejo por sus Gobiernos). Le faltan temas: conviene clasificarla. El archivo local es la versión consolidada del TUE publicada en el DOUE C 83 de 30/03/2010 (BOE DOUE-Z-2010-70005); hay versiones consolidadas posteriores (2012, 2016) que no están en fuentes/local, así que la fuente no permite confirmar que el texto siga igual. Se escala por el criterio del encargo (TUE posterior a 2016). Conviene importar la última versión consolidada y reverificar.",
+   "texto_comprobado": "tue art. 15.1 (DOUE C 83, 30/03/2010; versión local 20261201)"
+  }
+ },
+ {
+  "id": "OF-JEREZ-ADM-2023-E1-033",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "Con el texto de 2010 la clave b es literal: «El funcionamiento de la Unión se basa en la democracia representativa» (art. 10.1 TUE). Le faltan temas: conviene clasificarla. El archivo local es la versión consolidada del TUE publicada en el DOUE C 83 de 30/03/2010 (BOE DOUE-Z-2010-70005); hay versiones consolidadas posteriores (2012, 2016) que no están en fuentes/local, así que la fuente no permite confirmar que el texto siga igual. Se escala por el criterio del encargo (TUE posterior a 2016). Conviene importar la última versión consolidada y reverificar.",
+   "texto_comprobado": "tue art. 10.1 (DOUE C 83, 30/03/2010; versión local 20261201)"
+  }
+ },
+ {
+  "id": "OF-JEREZ-ADM-2023-E1-034",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "Con el texto de 2010 la clave c es correcta: el art. 13.1 TUE enumera siete instituciones; a (Parlamento Europeo, Consejo Europeo y Consejo) y b (Comisión, TJUE, BCE y Tribunal de Cuentas) recogen entre las dos la lista completa, sin errores. Coincide con la desestimación de las alegaciones. Le faltan temas: conviene clasificarla. El archivo local es la versión consolidada del TUE publicada en el DOUE C 83 de 30/03/2010 (BOE DOUE-Z-2010-70005); hay versiones consolidadas posteriores (2012, 2016) que no están en fuentes/local, así que la fuente no permite confirmar que el texto siga igual. Se escala por el criterio del encargo (TUE posterior a 2016). Conviene importar la última versión consolidada y reverificar.",
+   "texto_comprobado": "tue art. 13.1 (DOUE C 83, 30/03/2010; versión local 20261201)"
+  }
+ }
+]

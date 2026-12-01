@@ -1,0 +1,815 @@
+[
+  {
+    "id": "OF-JEREZ-ADMPI-2026-E2-001",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo (promoción interna)",
+      "anio": 2026,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 1,
+      "reserva": false,
+      "url": "https://www.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/ADMINISTRATIVO_PROM_INTERNA/cuestionario_del_examen.pdf",
+      "archivo": "jerez_admin-pi_2026_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "De acuerdo con el artículo 4 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, se consideran interesados en el procedimiento administrativo:",
+    "opciones": {
+      "a": "Aquellos cuyos intereses legítimos, individuales o colectivos, puedan resultar afectados por la resolución sin necesidad de que se personen en el procedimiento en tanto no haya recaído resolución definitiva.",
+      "b": "Los que, sin haber iniciado el procedimiento, tengan derechos que puedan resultar afectados por la decisión que en el mismo se adopte y se personen en el procedimiento en tanto no haya recaído resolución definitiva.",
+      "c": "Quienes lo promuevan como titulares de derechos o intereses legítimos individuales o colectivos."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "4",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C08",
+        "E11"
+      ],
+      "dipucadiz_admin": [
+        "E01"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "OF-JEREZ-ADMPI-2026-E2-CASO1",
+      "texto": "Pepe presenta una solicitud para iniciar un procedimiento administrativo en el Servicio de Medio Ambiente del Ayuntamiento. En relación con dicha solicitud de iniciación, el interesado estableció que se le notificara en soporte papel. Tras la presentación de la solicitud, se dio un plazo de 10 días al interesado para que subsanara la solicitud, recibiendo la notificación de subsanación el 13 de octubre de 2025 (lunes). En la fecha en que iba a recibir la notificación estaba de viaje, por lo que optó por entrar con su firma en la sede electrónica y ver dicha notificación. El primer intento de notificación en papel se produjo el 13 de diciembre de 2025 a las 10:00 horas. El interesado accedió a la notificación el 14 de diciembre de 2025 a través de medios informáticos. Durante el procedimiento se adoptaron medidas provisionales. El Ayuntamiento notificó debidamente al interesado la resolución expresa de la Junta de Gobierno Local con sentido desestimatorio."
+    },
+    "notas": "El PDF del examen se llama jerez_admin-pi_2026_ej1_examen.pdf pero es el 2o ejercicio (21/05/2026); plantilla solo provisional (el acuerdo del tribunal de 16/04/2026 trata el 1er ejercicio, sin anulaciones).",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible. Plantilla provisional (no definitiva): revisar si se publica la definitiva.",
+      "texto_comprobado": "ley39-2015 art. 4.1",
+      "nivel": "normal",
+      "huella": "e826916b1c0f9e63"
+    },
+    "explicacion": "Art. 4.1.a Ley 39/2015: son interesados quienes promuevan el procedimiento como titulares de derechos o intereses legítimos. Las otras opciones alteran el requisito de personación (art. 4.1.b y c)."
+  },
+  {
+    "id": "OF-JEREZ-ADMPI-2026-E2-002",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo (promoción interna)",
+      "anio": 2026,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 2,
+      "reserva": false,
+      "url": "https://www.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/ADMINISTRATIVO_PROM_INTERNA/cuestionario_del_examen.pdf",
+      "archivo": "jerez_admin-pi_2026_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Cuando el interesado estaba de viaje, ¿en qué fecha se entiende por notificado?:",
+    "opciones": {
+      "a": "13 de diciembre de 2025.",
+      "b": "14 de diciembre de 2025.",
+      "c": "Cuando se produzca el segundo intento de notificación."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "41",
+        "version_boe": "20151002"
+      },
+      {
+        "norma": "ley39-2015",
+        "articulo": "43",
+        "apartado": "2",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E05"
+      ],
+      "dipucadiz_admin": [
+        "E03"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "OF-JEREZ-ADMPI-2026-E2-CASO1",
+      "texto": "Pepe presenta una solicitud para iniciar un procedimiento administrativo en el Servicio de Medio Ambiente del Ayuntamiento. En relación con dicha solicitud de iniciación, el interesado estableció que se le notificara en soporte papel. Tras la presentación de la solicitud, se dio un plazo de 10 días al interesado para que subsanara la solicitud, recibiendo la notificación de subsanación el 13 de octubre de 2025 (lunes). En la fecha en que iba a recibir la notificación estaba de viaje, por lo que optó por entrar con su firma en la sede electrónica y ver dicha notificación. El primer intento de notificación en papel se produjo el 13 de diciembre de 2025 a las 10:00 horas. El interesado accedió a la notificación el 14 de diciembre de 2025 a través de medios informáticos. Durante el procedimiento se adoptaron medidas provisionales. El Ayuntamiento notificó debidamente al interesado la resolución expresa de la Junta de Gobierno Local con sentido desestimatorio."
+    },
+    "notas": "Enunciado ambiguo: no precisa a que notificacion se refiere (la de subsanacion de 13/10 o la de papel de diciembre). Clave provisional: b). Verificador: revisar con art. 41.7 y 43.2 Ley 39/2015.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible. Plantilla provisional (no definitiva): revisar si se publica la definitiva.",
+      "texto_comprobado": "ley39-2015 art. 41.7; 43",
+      "nivel": "normal",
+      "huella": "cc1d77a335f68fda"
+    },
+    "explicacion": "Art. 41.7 Ley 39/2015: si se notifica por distintos cauces, cuenta la fecha de la primera notificación correcta. El intento en papel del 13 fue fallido; vale el acceso electrónico del 14 de diciembre."
+  },
+  {
+    "id": "OF-JEREZ-ADMPI-2026-E2-003",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo (promoción interna)",
+      "anio": 2026,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 3,
+      "reserva": false,
+      "url": "https://www.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/ADMINISTRATIVO_PROM_INTERNA/cuestionario_del_examen.pdf",
+      "archivo": "jerez_admin-pi_2026_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Con independencia del medio utilizado, ¿qué requiere la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, para que la notificación sea válida?:",
+    "opciones": {
+      "a": "Que permita tener constancia de su envío o puesta a disposición de la recepción o acceso por el interesado.",
+      "b": "Que permita tener constancia del contenido íntegro y de la identidad fidedigna del remitente y destinatario.",
+      "c": "Ambas son correctas."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "41",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E05"
+      ],
+      "dipucadiz_admin": [
+        "E03"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "OF-JEREZ-ADMPI-2026-E2-CASO1",
+      "texto": "Pepe presenta una solicitud para iniciar un procedimiento administrativo en el Servicio de Medio Ambiente del Ayuntamiento. En relación con dicha solicitud de iniciación, el interesado estableció que se le notificara en soporte papel. Tras la presentación de la solicitud, se dio un plazo de 10 días al interesado para que subsanara la solicitud, recibiendo la notificación de subsanación el 13 de octubre de 2025 (lunes). En la fecha en que iba a recibir la notificación estaba de viaje, por lo que optó por entrar con su firma en la sede electrónica y ver dicha notificación. El primer intento de notificación en papel se produjo el 13 de diciembre de 2025 a las 10:00 horas. El interesado accedió a la notificación el 14 de diciembre de 2025 a través de medios informáticos. Durante el procedimiento se adoptaron medidas provisionales. El Ayuntamiento notificó debidamente al interesado la resolución expresa de la Junta de Gobierno Local con sentido desestimatorio."
+    },
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible. Plantilla provisional (no definitiva): revisar si se publica la definitiva.",
+      "texto_comprobado": "ley39-2015 art. 41.1",
+      "nivel": "normal",
+      "huella": "4fd6013384ad7f12"
+    },
+    "explicacion": "Art. 41.1 Ley 39/2015: la notificación es válida si permite constancia del envío y de la recepción o acceso, del contenido íntegro y de la identidad fidedigna de remitente y destinatario. Ambas opciones son correctas."
+  },
+  {
+    "id": "OF-JEREZ-ADMPI-2026-E2-004",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo (promoción interna)",
+      "anio": 2026,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 4,
+      "reserva": false,
+      "url": "https://www.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/ADMINISTRATIVO_PROM_INTERNA/cuestionario_del_examen.pdf",
+      "archivo": "jerez_admin-pi_2026_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "¿Puede la Administración realizar las siguientes notificaciones electrónicamente?",
+    "opciones": {
+      "a": "Sí, siempre que el interesado acepte que las notificaciones se produzcan en formato electrónico.",
+      "b": "Sí, siempre que el interesado acepte que las notificaciones se produzcan en formato electrónico, aunque el interesado tendrá también disponible las notificaciones en la sede electrónica.",
+      "c": "No, solo deben realizarse en formato papel."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "41",
+        "apartado": "1",
+        "version_boe": "20151002"
+      },
+      {
+        "norma": "ley39-2015",
+        "articulo": "42",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E05"
+      ],
+      "dipucadiz_admin": [
+        "E03"
+      ]
+    },
+    "estado": "rechazada",
+    "caso": {
+      "id": "OF-JEREZ-ADMPI-2026-E2-CASO1",
+      "texto": "Pepe presenta una solicitud para iniciar un procedimiento administrativo en el Servicio de Medio Ambiente del Ayuntamiento. En relación con dicha solicitud de iniciación, el interesado estableció que se le notificara en soporte papel. Tras la presentación de la solicitud, se dio un plazo de 10 días al interesado para que subsanara la solicitud, recibiendo la notificación de subsanación el 13 de octubre de 2025 (lunes). En la fecha en que iba a recibir la notificación estaba de viaje, por lo que optó por entrar con su firma en la sede electrónica y ver dicha notificación. El primer intento de notificación en papel se produjo el 13 de diciembre de 2025 a las 10:00 horas. El interesado accedió a la notificación el 14 de diciembre de 2025 a través de medios informáticos. Durante el procedimiento se adoptaron medidas provisionales. El Ayuntamiento notificó debidamente al interesado la resolución expresa de la Junta de Gobierno Local con sentido desestimatorio."
+    },
+    "notas": "Enunciado incompleto ('las siguientes notificaciones') sin indicar cuales. Clave provisional: b). Verificador: revisar con art. 41.1 y 42.1 Ley 39/2015.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "rechazada",
+      "motivo": "Enunciado incompleto («las siguientes notificaciones», que no se indican). Además, a) y b) parten de una premisa falsa: según el art. 41.1 Ley 39/2015, las notificaciones electrónicas son obligatorias para los obligados del art. 14.2 sin necesidad de que acepten. Y b) solo añade a a) un dato (disponibilidad en sede) que el art. 42.1 prevé para las notificaciones en papel. No hay respuesta única defendible.",
+      "texto_comprobado": "ley39-2015 arts. 14.2, 41.1, 42.1 y 43 (versión 20151002)",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-JEREZ-ADMPI-2026-E2-005",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo (promoción interna)",
+      "anio": 2026,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 5,
+      "reserva": false,
+      "url": "https://www.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/ADMINISTRATIVO_PROM_INTERNA/cuestionario_del_examen.pdf",
+      "archivo": "jerez_admin-pi_2026_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "En caso de que el interesado no se encontrara en el domicilio en el primer intento de notificación, el segundo intento:",
+    "opciones": {
+      "a": "Deberá realizarse el día siguiente a la misma hora.",
+      "b": "Deberá realizarse dentro de los dos días siguientes antes de las 15:00 horas.",
+      "c": "Deberá realizarse dentro de los tres días siguientes después de las 15:00 horas."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "42",
+        "apartado": "2",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E05"
+      ],
+      "dipucadiz_admin": [
+        "E03"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "OF-JEREZ-ADMPI-2026-E2-CASO1",
+      "texto": "Pepe presenta una solicitud para iniciar un procedimiento administrativo en el Servicio de Medio Ambiente del Ayuntamiento. En relación con dicha solicitud de iniciación, el interesado estableció que se le notificara en soporte papel. Tras la presentación de la solicitud, se dio un plazo de 10 días al interesado para que subsanara la solicitud, recibiendo la notificación de subsanación el 13 de octubre de 2025 (lunes). En la fecha en que iba a recibir la notificación estaba de viaje, por lo que optó por entrar con su firma en la sede electrónica y ver dicha notificación. El primer intento de notificación en papel se produjo el 13 de diciembre de 2025 a las 10:00 horas. El interesado accedió a la notificación el 14 de diciembre de 2025 a través de medios informáticos. Durante el procedimiento se adoptaron medidas provisionales. El Ayuntamiento notificó debidamente al interesado la resolución expresa de la Junta de Gobierno Local con sentido desestimatorio."
+    },
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible. Plantilla provisional (no definitiva): revisar si se publica la definitiva.",
+      "texto_comprobado": "ley39-2015 art. 42.2",
+      "nivel": "normal",
+      "huella": "a50f2738c43fd91d"
+    },
+    "explicacion": "Art. 42.2 Ley 39/2015: segundo intento dentro de los tres días siguientes y, si el primero fue antes de las 15:00, el segundo después de las 15:00."
+  },
+  {
+    "id": "OF-JEREZ-ADMPI-2026-E2-006",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo (promoción interna)",
+      "anio": 2026,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 6,
+      "reserva": false,
+      "url": "https://www.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/ADMINISTRATIVO_PROM_INTERNA/cuestionario_del_examen.pdf",
+      "archivo": "jerez_admin-pi_2026_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "En el caso de que el medio elegido por el interesado sea electrónico y haya facilitado un correo electrónico para el aviso:",
+    "opciones": {
+      "a": "Deberá enviar la Administración un aviso al correo electrónico del interesado indicándole que va a recibir una notificación.",
+      "b": "Podrá enviar la Administración un aviso al correo electrónico del interesado indicándole que va a recibir una notificación.",
+      "c": "El correo electrónico se puede utilizar para recibir notificaciones por parte del interesado."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "41",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E05"
+      ],
+      "dipucadiz_admin": [
+        "E03"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "OF-JEREZ-ADMPI-2026-E2-CASO1",
+      "texto": "Pepe presenta una solicitud para iniciar un procedimiento administrativo en el Servicio de Medio Ambiente del Ayuntamiento. En relación con dicha solicitud de iniciación, el interesado estableció que se le notificara en soporte papel. Tras la presentación de la solicitud, se dio un plazo de 10 días al interesado para que subsanara la solicitud, recibiendo la notificación de subsanación el 13 de octubre de 2025 (lunes). En la fecha en que iba a recibir la notificación estaba de viaje, por lo que optó por entrar con su firma en la sede electrónica y ver dicha notificación. El primer intento de notificación en papel se produjo el 13 de diciembre de 2025 a las 10:00 horas. El interesado accedió a la notificación el 14 de diciembre de 2025 a través de medios informáticos. Durante el procedimiento se adoptaron medidas provisionales. El Ayuntamiento notificó debidamente al interesado la resolución expresa de la Junta de Gobierno Local con sentido desestimatorio."
+    },
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible. Plantilla provisional (no definitiva): revisar si se publica la definitiva.",
+      "texto_comprobado": "ley39-2015 art. 41.6",
+      "nivel": "normal",
+      "huella": "ba6b4be5c3806ee3"
+    },
+    "explicacion": "Art. 41.6 Ley 39/2015: la Administración enviará un aviso al correo comunicado por el interesado; su falta no invalida la notificación."
+  },
+  {
+    "id": "OF-JEREZ-ADMPI-2026-E2-007",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo (promoción interna)",
+      "anio": 2026,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 7,
+      "reserva": false,
+      "url": "https://www.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/ADMINISTRATIVO_PROM_INTERNA/cuestionario_del_examen.pdf",
+      "archivo": "jerez_admin-pi_2026_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "¿Como pueden establecer las Administraciones la obligación de practicar electrónicamente las notificaciones para determinados colectivos de personas físicas que, por razón de su capacidad económica, técnica, dedicación profesional u otros motivos, quede acreditado que tienen acceso y disponibilidad de los medios electrónicos necesarios?:",
+    "opciones": {
+      "a": "Legalmente.",
+      "b": "Reglamentariamente",
+      "c": "Mediante comunicación motivada a dichos colectivos."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "41",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E05"
+      ],
+      "dipucadiz_admin": [
+        "E03"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "OF-JEREZ-ADMPI-2026-E2-CASO1",
+      "texto": "Pepe presenta una solicitud para iniciar un procedimiento administrativo en el Servicio de Medio Ambiente del Ayuntamiento. En relación con dicha solicitud de iniciación, el interesado estableció que se le notificara en soporte papel. Tras la presentación de la solicitud, se dio un plazo de 10 días al interesado para que subsanara la solicitud, recibiendo la notificación de subsanación el 13 de octubre de 2025 (lunes). En la fecha en que iba a recibir la notificación estaba de viaje, por lo que optó por entrar con su firma en la sede electrónica y ver dicha notificación. El primer intento de notificación en papel se produjo el 13 de diciembre de 2025 a las 10:00 horas. El interesado accedió a la notificación el 14 de diciembre de 2025 a través de medios informáticos. Durante el procedimiento se adoptaron medidas provisionales. El Ayuntamiento notificó debidamente al interesado la resolución expresa de la Junta de Gobierno Local con sentido desestimatorio."
+    },
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible. Plantilla provisional (no definitiva): revisar si se publica la definitiva.",
+      "texto_comprobado": "ley39-2015 art. 41.1; art. 14.3",
+      "nivel": "normal",
+      "huella": "70efd03873a393eb"
+    },
+    "explicacion": "Art. 41.1 Ley 39/2015: la obligación de notificación electrónica para ciertos colectivos de personas físicas se establece reglamentariamente."
+  },
+  {
+    "id": "OF-JEREZ-ADMPI-2026-E2-008",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo (promoción interna)",
+      "anio": 2026,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 8,
+      "reserva": false,
+      "url": "https://www.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/ADMINISTRATIVO_PROM_INTERNA/cuestionario_del_examen.pdf",
+      "archivo": "jerez_admin-pi_2026_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "¿Cuál es el último día que tiene el interesado para subsanar?",
+    "opciones": {
+      "a": "24 de octubre.",
+      "b": "26 de octubre.",
+      "c": "27 de octubre."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "68",
+        "apartado": "1",
+        "version_boe": "20151002"
+      },
+      {
+        "norma": "ley39-2015",
+        "articulo": "30",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04",
+        "E03"
+      ],
+      "dipucadiz_admin": [
+        "E06"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "OF-JEREZ-ADMPI-2026-E2-CASO1",
+      "texto": "Pepe presenta una solicitud para iniciar un procedimiento administrativo en el Servicio de Medio Ambiente del Ayuntamiento. En relación con dicha solicitud de iniciación, el interesado estableció que se le notificara en soporte papel. Tras la presentación de la solicitud, se dio un plazo de 10 días al interesado para que subsanara la solicitud, recibiendo la notificación de subsanación el 13 de octubre de 2025 (lunes). En la fecha en que iba a recibir la notificación estaba de viaje, por lo que optó por entrar con su firma en la sede electrónica y ver dicha notificación. El primer intento de notificación en papel se produjo el 13 de diciembre de 2025 a las 10:00 horas. El interesado accedió a la notificación el 14 de diciembre de 2025 a través de medios informáticos. Durante el procedimiento se adoptaron medidas provisionales. El Ayuntamiento notificó debidamente al interesado la resolución expresa de la Junta de Gobierno Local con sentido desestimatorio."
+    },
+    "notas": "Requiere calculo de plazo (10 dias habiles desde el dia siguiente a la notificacion del 13/10/2025). Clave provisional: c) 27 de octubre.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible. Plantilla provisional (no definitiva): revisar si se publica la definitiva.",
+      "texto_comprobado": "ley39-2015 art. 68.1; art. 30",
+      "nivel": "normal",
+      "huella": "53a6049dcf36537f"
+    },
+    "explicacion": "Notificado el 13 de octubre (lunes), el plazo de diez días hábiles (art. 68.1) empieza el 14 y, descontando sábados y domingos, termina el 27 de octubre."
+  },
+  {
+    "id": "OF-JEREZ-ADMPI-2026-E2-009",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo (promoción interna)",
+      "anio": 2026,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 9,
+      "reserva": false,
+      "url": "https://www.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/ADMINISTRATIVO_PROM_INTERNA/cuestionario_del_examen.pdf",
+      "archivo": "jerez_admin-pi_2026_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "De acuerdo con la Ley 39/2015 de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, cuando se ignore el lugar de notificación del interesado:",
+    "opciones": {
+      "a": "La notificación se hará por medio de un anuncio publicado en el Boletín Oficial del Estado.",
+      "b": "La notificación se hará por medio de un anuncio publicado en el Boletín Oficial de la Junta de Andalucía.",
+      "c": "La notificación se hará por medio de un anuncio publicado en el Boletín Oficial de la Provincia de Cádiz."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "44",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E05"
+      ],
+      "dipucadiz_admin": [
+        "E03"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "OF-JEREZ-ADMPI-2026-E2-CASO1",
+      "texto": "Pepe presenta una solicitud para iniciar un procedimiento administrativo en el Servicio de Medio Ambiente del Ayuntamiento. En relación con dicha solicitud de iniciación, el interesado estableció que se le notificara en soporte papel. Tras la presentación de la solicitud, se dio un plazo de 10 días al interesado para que subsanara la solicitud, recibiendo la notificación de subsanación el 13 de octubre de 2025 (lunes). En la fecha en que iba a recibir la notificación estaba de viaje, por lo que optó por entrar con su firma en la sede electrónica y ver dicha notificación. El primer intento de notificación en papel se produjo el 13 de diciembre de 2025 a las 10:00 horas. El interesado accedió a la notificación el 14 de diciembre de 2025 a través de medios informáticos. Durante el procedimiento se adoptaron medidas provisionales. El Ayuntamiento notificó debidamente al interesado la resolución expresa de la Junta de Gobierno Local con sentido desestimatorio."
+    },
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible. Plantilla provisional (no definitiva): revisar si se publica la definitiva.",
+      "texto_comprobado": "ley39-2015 art. 44",
+      "nivel": "normal",
+      "huella": "4cdcf5800beb41cf"
+    },
+    "explicacion": "Art. 44 Ley 39/2015: si se ignora el lugar de notificación, se publica anuncio en el Boletín Oficial del Estado."
+  },
+  {
+    "id": "OF-JEREZ-ADMPI-2026-E2-010",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo (promoción interna)",
+      "anio": 2026,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 10,
+      "reserva": false,
+      "url": "https://www.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/ADMINISTRATIVO_PROM_INTERNA/cuestionario_del_examen.pdf",
+      "archivo": "jerez_admin-pi_2026_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Las medidas provisionales debieron ser adoptadas por:",
+    "opciones": {
+      "a": "El órgano competente para iniciar el procedimiento.",
+      "b": "El órgano competente para instruir el procedimiento.",
+      "c": "El órgano competente para resolver."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "56",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E06"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "OF-JEREZ-ADMPI-2026-E2-CASO1",
+      "texto": "Pepe presenta una solicitud para iniciar un procedimiento administrativo en el Servicio de Medio Ambiente del Ayuntamiento. En relación con dicha solicitud de iniciación, el interesado estableció que se le notificara en soporte papel. Tras la presentación de la solicitud, se dio un plazo de 10 días al interesado para que subsanara la solicitud, recibiendo la notificación de subsanación el 13 de octubre de 2025 (lunes). En la fecha en que iba a recibir la notificación estaba de viaje, por lo que optó por entrar con su firma en la sede electrónica y ver dicha notificación. El primer intento de notificación en papel se produjo el 13 de diciembre de 2025 a las 10:00 horas. El interesado accedió a la notificación el 14 de diciembre de 2025 a través de medios informáticos. Durante el procedimiento se adoptaron medidas provisionales. El Ayuntamiento notificó debidamente al interesado la resolución expresa de la Junta de Gobierno Local con sentido desestimatorio."
+    },
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible. Plantilla provisional (no definitiva): revisar si se publica la definitiva.",
+      "texto_comprobado": "ley39-2015 art. 56.1",
+      "nivel": "normal",
+      "huella": "5bfa2985baa27cba"
+    },
+    "explicacion": "Art. 56.1 Ley 39/2015: iniciado el procedimiento, las medidas provisionales las adopta el órgano competente para resolver."
+  },
+  {
+    "id": "OF-JEREZ-ADMPI-2026-E2-011",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo (promoción interna)",
+      "anio": 2026,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 11,
+      "reserva": false,
+      "url": "https://www.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/ADMINISTRATIVO_PROM_INTERNA/cuestionario_del_examen.pdf",
+      "archivo": "jerez_admin-pi_2026_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "La resolución del procedimiento administrativo por la Junta de Gobierno Local:",
+    "opciones": {
+      "a": "No pone fin a la vía administrativa.",
+      "b": "Pone fin a la vía administrativa.",
+      "c": "Ninguna es correcta."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "52",
+        "apartado": "2",
+        "version_boe": "20031217"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E06"
+      ],
+      "dipucadiz_admin": [
+        "E21"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "OF-JEREZ-ADMPI-2026-E2-CASO1",
+      "texto": "Pepe presenta una solicitud para iniciar un procedimiento administrativo en el Servicio de Medio Ambiente del Ayuntamiento. En relación con dicha solicitud de iniciación, el interesado estableció que se le notificara en soporte papel. Tras la presentación de la solicitud, se dio un plazo de 10 días al interesado para que subsanara la solicitud, recibiendo la notificación de subsanación el 13 de octubre de 2025 (lunes). En la fecha en que iba a recibir la notificación estaba de viaje, por lo que optó por entrar con su firma en la sede electrónica y ver dicha notificación. El primer intento de notificación en papel se produjo el 13 de diciembre de 2025 a las 10:00 horas. El interesado accedió a la notificación el 14 de diciembre de 2025 a través de medios informáticos. Durante el procedimiento se adoptaron medidas provisionales. El Ayuntamiento notificó debidamente al interesado la resolución expresa de la Junta de Gobierno Local con sentido desestimatorio."
+    },
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible. Plantilla provisional (no definitiva): revisar si se publica la definitiva.",
+      "texto_comprobado": "lbrl art. 52.2.a",
+      "nivel": "normal",
+      "huella": "7d130828e62f5332"
+    },
+    "explicacion": "Art. 52.2.a LBRL: las resoluciones del Pleno, Alcalde y Junta de Gobierno ponen fin a la vía administrativa."
+  },
+  {
+    "id": "OF-JEREZ-ADMPI-2026-E2-012",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo (promoción interna)",
+      "anio": 2026,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 12,
+      "reserva": false,
+      "url": "https://www.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/ADMINISTRATIVO_PROM_INTERNA/cuestionario_del_examen.pdf",
+      "archivo": "jerez_admin-pi_2026_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Al hilo de la pregunta anterior, y dado que la resolución tiene sentido desestimatorio, ¿qué recurso administrativo podría interponer el interesado?:",
+    "opciones": {
+      "a": "Recurso de alzada.",
+      "b": "Recurso potestativo de reposición.",
+      "c": "Ninguna es correcta."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "52",
+        "apartado": "1",
+        "version_boe": "20031217"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E06"
+      ],
+      "dipucadiz_admin": [
+        "E21"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "OF-JEREZ-ADMPI-2026-E2-CASO1",
+      "texto": "Pepe presenta una solicitud para iniciar un procedimiento administrativo en el Servicio de Medio Ambiente del Ayuntamiento. En relación con dicha solicitud de iniciación, el interesado estableció que se le notificara en soporte papel. Tras la presentación de la solicitud, se dio un plazo de 10 días al interesado para que subsanara la solicitud, recibiendo la notificación de subsanación el 13 de octubre de 2025 (lunes). En la fecha en que iba a recibir la notificación estaba de viaje, por lo que optó por entrar con su firma en la sede electrónica y ver dicha notificación. El primer intento de notificación en papel se produjo el 13 de diciembre de 2025 a las 10:00 horas. El interesado accedió a la notificación el 14 de diciembre de 2025 a través de medios informáticos. Durante el procedimiento se adoptaron medidas provisionales. El Ayuntamiento notificó debidamente al interesado la resolución expresa de la Junta de Gobierno Local con sentido desestimatorio."
+    },
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible. Plantilla provisional (no definitiva): revisar si se publica la definitiva.",
+      "texto_comprobado": "lbrl art. 52.1; ley39-2015 art. 123.1",
+      "nivel": "normal",
+      "huella": "e20bc6eb85aa7c2e"
+    },
+    "explicacion": "Art. 52.1 LBRL: contra actos que ponen fin a la vía administrativa cabe recurso de reposición potestativo."
+  },
+  {
+    "id": "OF-JEREZ-ADMPI-2026-E2-013",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo (promoción interna)",
+      "anio": 2026,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 13,
+      "reserva": false,
+      "url": "https://www.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/ADMINISTRATIVO_PROM_INTERNA/cuestionario_del_examen.pdf",
+      "archivo": "jerez_admin-pi_2026_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Siguiendo el hilo de la pregunta anterior, ¿en qué plazo debería interponer dicho recurso?",
+    "opciones": {
+      "a": "1 mes.",
+      "b": "2 meses.",
+      "c": "3 meses."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "124",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E06"
+      ],
+      "dipucadiz_admin": [
+        "E09"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "OF-JEREZ-ADMPI-2026-E2-CASO1",
+      "texto": "Pepe presenta una solicitud para iniciar un procedimiento administrativo en el Servicio de Medio Ambiente del Ayuntamiento. En relación con dicha solicitud de iniciación, el interesado estableció que se le notificara en soporte papel. Tras la presentación de la solicitud, se dio un plazo de 10 días al interesado para que subsanara la solicitud, recibiendo la notificación de subsanación el 13 de octubre de 2025 (lunes). En la fecha en que iba a recibir la notificación estaba de viaje, por lo que optó por entrar con su firma en la sede electrónica y ver dicha notificación. El primer intento de notificación en papel se produjo el 13 de diciembre de 2025 a las 10:00 horas. El interesado accedió a la notificación el 14 de diciembre de 2025 a través de medios informáticos. Durante el procedimiento se adoptaron medidas provisionales. El Ayuntamiento notificó debidamente al interesado la resolución expresa de la Junta de Gobierno Local con sentido desestimatorio."
+    },
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible. Plantilla provisional (no definitiva): revisar si se publica la definitiva.",
+      "texto_comprobado": "ley39-2015 art. 124.1",
+      "nivel": "normal",
+      "huella": "b6c922d0c9e3f6c9"
+    },
+    "explicacion": "Art. 124.1 Ley 39/2015: el recurso de reposición se interpone en un mes si el acto es expreso."
+  },
+  {
+    "id": "OF-JEREZ-ADMPI-2026-E2-014",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo (promoción interna)",
+      "anio": 2026,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 14,
+      "reserva": false,
+      "url": "https://www.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/ADMINISTRATIVO_PROM_INTERNA/cuestionario_del_examen.pdf",
+      "archivo": "jerez_admin-pi_2026_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Siguiendo el hilo de la pregunta anterior, ¿ante qué órgano debería interponer dicho recurso?",
+    "opciones": {
+      "a": "Ante el órgano superior jerárquico del que lo ha dictado.",
+      "b": "Ante el mismo órgano que lo ha dictado.",
+      "c": "Ante cualquiera de los anteriores indistintamente."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "123",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E06"
+      ],
+      "dipucadiz_admin": [
+        "E09"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "OF-JEREZ-ADMPI-2026-E2-CASO1",
+      "texto": "Pepe presenta una solicitud para iniciar un procedimiento administrativo en el Servicio de Medio Ambiente del Ayuntamiento. En relación con dicha solicitud de iniciación, el interesado estableció que se le notificara en soporte papel. Tras la presentación de la solicitud, se dio un plazo de 10 días al interesado para que subsanara la solicitud, recibiendo la notificación de subsanación el 13 de octubre de 2025 (lunes). En la fecha en que iba a recibir la notificación estaba de viaje, por lo que optó por entrar con su firma en la sede electrónica y ver dicha notificación. El primer intento de notificación en papel se produjo el 13 de diciembre de 2025 a las 10:00 horas. El interesado accedió a la notificación el 14 de diciembre de 2025 a través de medios informáticos. Durante el procedimiento se adoptaron medidas provisionales. El Ayuntamiento notificó debidamente al interesado la resolución expresa de la Junta de Gobierno Local con sentido desestimatorio."
+    },
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible. Plantilla provisional (no definitiva): revisar si se publica la definitiva.",
+      "texto_comprobado": "ley39-2015 art. 123.1",
+      "nivel": "normal",
+      "huella": "6cd1e9a014e1dce4"
+    },
+    "explicacion": "Art. 123.1 Ley 39/2015: la reposición se interpone ante el mismo órgano que dictó el acto."
+  },
+  {
+    "id": "OF-JEREZ-ADMPI-2026-E2-015",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo (promoción interna)",
+      "anio": 2026,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 15,
+      "reserva": false,
+      "url": "https://www.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/ADMINISTRATIVO_PROM_INTERNA/cuestionario_del_examen.pdf",
+      "archivo": "jerez_admin-pi_2026_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Si el procedimiento se hubiera iniciado de oficio por parte del Ayuntamiento en ejercicio de su potestad sancionadora, el vencimiento del plazo máximo sin que se haya dictado y notificado resolución expresa, producirá:",
+    "opciones": {
+      "a": "El silencio negativo.",
+      "b": "La caducidad del procedimiento.",
+      "c": "La prescripción del procedimiento."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "25",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E08"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "OF-JEREZ-ADMPI-2026-E2-CASO1",
+      "texto": "Pepe presenta una solicitud para iniciar un procedimiento administrativo en el Servicio de Medio Ambiente del Ayuntamiento. En relación con dicha solicitud de iniciación, el interesado estableció que se le notificara en soporte papel. Tras la presentación de la solicitud, se dio un plazo de 10 días al interesado para que subsanara la solicitud, recibiendo la notificación de subsanación el 13 de octubre de 2025 (lunes). En la fecha en que iba a recibir la notificación estaba de viaje, por lo que optó por entrar con su firma en la sede electrónica y ver dicha notificación. El primer intento de notificación en papel se produjo el 13 de diciembre de 2025 a las 10:00 horas. El interesado accedió a la notificación el 14 de diciembre de 2025 a través de medios informáticos. Durante el procedimiento se adoptaron medidas provisionales. El Ayuntamiento notificó debidamente al interesado la resolución expresa de la Junta de Gobierno Local con sentido desestimatorio."
+    },
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible. Plantilla provisional (no definitiva): revisar si se publica la definitiva.",
+      "texto_comprobado": "ley39-2015 art. 25.1.b",
+      "nivel": "normal",
+      "huella": "ae595fabb4b5fa16"
+    },
+    "explicacion": "Art. 25.1.b Ley 39/2015: en procedimientos sancionadores iniciados de oficio, el vencimiento del plazo máximo produce la caducidad."
+  }
+]

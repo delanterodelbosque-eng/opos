@@ -1,0 +1,12 @@
+---
+norma: loreg
+boe_id: BOE-A-1985-11672
+bloque: cviii-2
+titulo: CAPÍTULO VIII
+fecha_version: 19850620
+norma_modificadora: BOE-A-1985-11672
+url: https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672#cviii-2
+---
+CAPÍTULO VIII
+
+Mandato y constitución de las Corporaciones Municipales

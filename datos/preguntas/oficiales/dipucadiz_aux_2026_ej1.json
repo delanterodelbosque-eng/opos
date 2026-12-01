@@ -1,0 +1,3279 @@
+[
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-001",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 1,
+      "reserva": false,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "En relación con la aptitud para contratar y los criterios relativos a la solvencia y clasificación regulados en la Ley 9/2017, de Contratos del Sector Público por la que se transponen al ordenamiento jurídico español las Directivas del Parlamento Europeo y del Consejo 2014/23/UE y 2014/24/UE, de 26 de febrero de 2014, señale la afirmación correcta:",
+    "opciones": {
+      "a": "La acreditación de la solvencia económica y financiera y técnica o profesional puede ser sustituida, en todo caso y para cualquier contrato, por la presentación de una declaración responsable, sin necesidad de ulterior justificación documental.",
+      "b": "Un empresario podrá basarse en la solvencia y medios de otras entidades, con independencia de la naturaleza jurídica de los vínculos que tenga con ellas, siempre que demuestre al poder adjudicador que dispondrá efectivamente de dichos medios durante toda la ejecución del contrato.",
+      "c": "La clasificación empresarial exigida para contratar obras con las Administraciones Públicas será obligatoria en todos los contratos de obras cuyo valor estimado exceda de 200.000 euros.",
+      "d": "Las prohibiciones de contratar apreciadas en una empresa integrante de una unión temporal de empresarios únicamente afectarán a la empresa incursa en la prohibición, pudiendo el resto de integrantes mantener su participación en la licitación."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "lcsp",
+        "articulo": "75",
+        "apartado": "1",
+        "version_boe": "20171109"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [],
+      "dipucadiz_aux_44": [
+        "E08"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Alegaciones desestimadas; el tribunal ratifica la clave oficial.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+      "texto_comprobado": "lcsp art. 75.1, 77.1.a y 69.8 (version 20171109)",
+      "nivel": "normal",
+      "huella": "2094b6ad94be09a3"
+    },
+    "explicacion": "Art. 75.1 LCSP: el empresario puede basarse en la solvencia y medios de otras entidades, con independencia de la naturaleza juridica del vinculo, siempre que demuestre que dispondra efectivamente de ellos durante toda la ejecucion.",
+    "explicacion_opciones": {
+      "a": "La declaracion responsable no sustituye en todo caso la acreditacion de la solvencia: el adjudicatario debe justificarla documentalmente.",
+      "c": "La clasificacion es exigible en obras de valor estimado igual o superior a 500.000 euros, no 200.000 (art. 77.1.a).",
+      "d": "Si una empresa de la UTE incurre en prohibicion de contratar, la UTE queda excluida del procedimiento (art. 69.8)."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-002",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 2,
+      "reserva": false,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el tenor literal del artículo 2.g) de la Ley 7/2011, de 3 de noviembre, de Documentos, Archivos y Patrimonio Documental de Andalucía, ¿cuál de las siguientes opciones define con exactitud el concepto de «archivo de oficina»?",
+    "opciones": {
+      "a": "El conjunto inorgánico de expedientes clasificados y conservados en el ejercicio de sus funciones por un registro general.",
+      "b": "El conjunto orgánico de documentos transferidos y custodiados en el ejercicio de sus funciones por un archivo central.",
+      "c": "El conjunto orgánico de documentos producidos o recibidos en el ejercicio de sus funciones por una unidad administrativa.",
+      "d": "El conjunto sistemático de resoluciones dictadas y publicadas en el ejercicio de sus funciones por un órgano directivo."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley7-2011-and",
+        "articulo": "2",
+        "apartado": "g",
+        "version_boe": "20111111"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E25"
+      ],
+      "dipucadiz_aux_44": [
+        "E12"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Alegaciones desestimadas (fuera de programa): el Tema 12 de las bases cubre el archivo y sus tipos; art. 2.g Ley 7/2011.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+      "texto_comprobado": "ley7-2011-and art. 2.g (version 20111111)",
+      "nivel": "normal",
+      "huella": "869a0720051b0176"
+    },
+    "explicacion": "Art. 2.g Ley 7/2011: archivo de oficina es el conjunto organico de documentos producidos o recibidos en el ejercicio de sus funciones por una unidad administrativa.",
+    "explicacion_opciones": {
+      "a": "No es un conjunto inorganico ni de un registro general: art. 2.g.",
+      "b": "Los documentos transferidos a un archivo central no definen el archivo de oficina (art. 2.g y 2.h).",
+      "d": "No se define por resoluciones dictadas por un organo directivo: art. 2.g."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-003",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 3,
+      "reserva": false,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según la Constitución Española de 1978 en su artículo 128:",
+    "opciones": {
+      "a": "Toda la riqueza del país en sus distintas formas y sea cual fuere su titularidad está subordinada al interés general.",
+      "b": "Toda la riqueza del país de titularidad pública está subordinada al interés general.",
+      "c": "Toda la riqueza del país en sus distintas formas está subordinada tanto al interés general como al interés particular.",
+      "d": "Ninguna de las anteriores es cierta."
+    },
+    "correcta": null,
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "128",
+        "version_boe": "19781229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [],
+      "dipucadiz_aux_44": []
+    },
+    "estado": "anulada",
+    "notas": "ANULADA por el tribunal (resolucion de alegaciones, sesion 28/09/2026): excede el programa (art. 128 CE, Titulo VII). Plantilla provisional: a). Sustituida por la reserva 1."
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-004",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 4,
+      "reserva": false,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Los órganos específicos de representación de los funcionarios son:",
+    "opciones": {
+      "a": "Los comités de empresa.",
+      "b": "Las juntas de personal y los delegados de personal.",
+      "c": "Los consejos de administración.",
+      "d": "Los tribunales de selección."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "39",
+        "version_boe": "20151031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [],
+      "dipucadiz_aux_44": [
+        "E02"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+      "texto_comprobado": "trebep art. 39.1 (version 20151031)",
+      "nivel": "normal",
+      "huella": "7d7ad1ec6c58ebac"
+    },
+    "explicacion": "Art. 39.1 TREBEP: los organos especificos de representacion de los funcionarios son los Delegados de Personal y las Juntas de Personal.",
+    "explicacion_opciones": {
+      "a": "Los comites de empresa representan al personal laboral, no a los funcionarios (art. 39.1).",
+      "c": "Los consejos de administracion no son organos de representacion de funcionarios.",
+      "d": "Los tribunales de seleccion no representan a los funcionarios."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-005",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 5,
+      "reserva": false,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Atendiendo al artículo 81 de la Constitución Española, la aprobación, modificación o derogación de las leyes orgánicas:",
+    "opciones": {
+      "a": "Exigirá mayoría absoluta del Congreso, en una votación final sobre el conjunto del proyecto.",
+      "b": "Exigirá ser aprobada por dos tercios del Congreso, en una votación final del proyecto.",
+      "c": "Exigirá mayoría absoluta del Parlamento, pudiéndose delegar dicha potestad.",
+      "d": "Ninguna de las anteriores es cierta."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "81",
+        "apartado": "2",
+        "version_boe": "19781229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "C02"
+      ],
+      "dipucadiz_aux_44": [
+        "C02"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+      "texto_comprobado": "ce art. 81.2 (version 19781229)",
+      "nivel": "normal",
+      "huella": "ac25d02c8a660736"
+    },
+    "explicacion": "Art. 81.2 CE: la aprobacion, modificacion o derogacion de las leyes organicas exige mayoria absoluta del Congreso, en una votacion final sobre el conjunto del proyecto.",
+    "explicacion_opciones": {
+      "b": "No se exigen dos tercios, sino mayoria absoluta (art. 81.2).",
+      "c": "La mayoria es del Congreso, no del Parlamento, y no se puede delegar (art. 81.2).",
+      "d": "La opcion a es correcta."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-006",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 6,
+      "reserva": false,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Cuál no es competencia exclusiva de la Comunidad Autónoma de Andalucía en materia de enseñanza Universitaria?",
+    "opciones": {
+      "a": "El marco jurídico de los títulos propios de las universidades.",
+      "b": "La coordinación de los procedimientos de acceso a las universidades (una vez fijadas las bases estatales).",
+      "c": "La creación de universidades públicas y la autorización de las privadas.",
+      "d": "La regulación del régimen de acceso a las universidades."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "eaa",
+        "articulo": "53",
+        "apartado": "1",
+        "version_boe": "20070320"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "C05"
+      ],
+      "dipucadiz_aux_44": [
+        "C04"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Alegaciones desestimadas; el tribunal ratifica la clave oficial.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+      "texto_comprobado": "eaa art. 53.1 y 53.2 (version 20070320)",
+      "nivel": "normal",
+      "huella": "5626ebc180105ab5"
+    },
+    "explicacion": "El regimen de acceso a las universidades es competencia compartida (art. 53.2.d EAA), no exclusiva.",
+    "explicacion_opciones": {
+      "a": "El marco juridico de los titulos propios es exclusiva (art. 53.1.e).",
+      "b": "La coordinacion de los procedimientos de acceso es exclusiva (art. 53.1.d).",
+      "c": "La creacion de universidades publicas y autorizacion de las privadas es exclusiva (art. 53.1.b)."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-007",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 7,
+      "reserva": false,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Cuando la declaración responsable referida en el artículo 140 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público por la que se transponen al ordenamiento jurídico español las Directivas del Parlamento Europeo y del Consejo 2014/23/UE y 2014/24/UE, de 26 de febrero de 2014, tenga defectos que se aprecien subsanables:",
+    "opciones": {
+      "a": "Se dará un plazo de 3 días hábiles al empresario para que los corrija.",
+      "b": "Se dará un plazo de 10 días hábiles al empresario para que los corrija",
+      "c": "Se sigue con la licitación, ya que solo en el caso de que resulte propuesto adjudicatario, se le solicitará subsanación en el plazo de 15 días hábiles.",
+      "d": "Ninguna de las anteriores es correcta."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "lcsp",
+        "articulo": "141",
+        "apartado": "2",
+        "version_boe": "20171109"
+      },
+      {
+        "norma": "lcsp",
+        "articulo": "da12",
+        "version_boe": "20171109"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [],
+      "dipucadiz_aux_44": [
+        "E08"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Clave d) mantenida: art. 141.2 LCSP da 'tres dias' y la DA 12 LCSP los computa como naturales salvo indicacion; la opcion a) dice '3 dias habiles'. Alegaciones desestimadas.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+      "texto_comprobado": "lcsp art. 141.2 y DA 12 (version 20171109)",
+      "nivel": "normal",
+      "huella": "5a0aca3d216bd4c0"
+    },
+    "explicacion": "Art. 141.2 LCSP: ante defectos subsanables, la mesa da un plazo de tres dias; la DA 12 los entiende naturales salvo indicacion expresa de habiles. Ni a, ni b, ni c son correctas.",
+    "explicacion_opciones": {
+      "a": "Son tres dias, pero naturales, no habiles (art. 141.2 y DA 12).",
+      "b": "El plazo es de tres dias, no diez (art. 141.2).",
+      "c": "La mesa concede tres dias para subsanar en ese momento (art. 141.2); no se difiere al propuesto adjudicatario."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-008",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 8,
+      "reserva": false,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "De conformidad con el artículo 46.2.b) de la Ley 7/1985, de 2 de abril, reguladora de las Bases del Régimen Local, las sesiones plenarias han de convocarse:",
+    "opciones": {
+      "a": "Al menos con cinco días hábiles de antelación, incluidas las extraordinarias de carácter urgente.",
+      "b": "Al menos con dos días hábiles de antelación, salvo las extraordinarias de carácter urgente, cuya convocatoria con este carácter deberá ser ratificada por el Pleno.",
+      "c": "Al menos con dos días naturales de antelación, salvo las ordinarias, que deberán convocarse con diez días hábiles.",
+      "d": "Sin sujeción a plazo mínimo, siempre que se garantice la remisión del orden del día."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "46",
+        "apartado": "2",
+        "version_boe": "20200401"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E13"
+      ],
+      "dipucadiz_aux_44": [
+        "E07"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+      "texto_comprobado": "lbrl art. 46.2.b (version 20200401)",
+      "nivel": "normal",
+      "huella": "22562df7d16d0ab9"
+    },
+    "explicacion": "Art. 46.2.b LBRL: las sesiones plenarias se convocan con al menos dos dias habiles de antelacion, salvo las extraordinarias urgentes, cuya convocatoria debe ser ratificada por el Pleno.",
+    "explicacion_opciones": {
+      "a": "Son dos dias habiles, no cinco, y las urgentes quedan exceptuadas (art. 46.2.b).",
+      "c": "Son dias habiles, no naturales; el art. 46.2.b no fija diez dias para las ordinarias.",
+      "d": "Existe plazo minimo de dos dias habiles (art. 46.2.b)."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-009",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 9,
+      "reserva": false,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "En el marco del proceso de archivo administrativo, y según lo establecido en el artículo 2 de la Ley 7/2011, de 3 de noviembre, de Documentos, Archivos y Patrimonio Documental de Andalucía ¿cómo se define el concepto de \"archivo intermedio\"?",
+    "opciones": {
+      "a": "Archivo cuya función es la gestión documental aplicada a los documentos de los organismos a los que están adscritos, transferidos directamente desde las unidades productoras.",
+      "b": "Archivo cuya función es la custodia y conservación de los documentos calificados como de conservación permanente.",
+      "c": "Archivo cuya función es la gestión de los documentos transferidos desde los archivos centrales hasta su eliminación o transferencia a un archivo histórico para su conservación definitiva.",
+      "d": "Archivo cuya función es la custodia y servicio de los documentos generados por las entidades públicas en el ejercicio de sus competencias durante la fase procedimental en vigor."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley7-2011-and",
+        "articulo": "2",
+        "apartado": "i",
+        "version_boe": "20111111"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E25"
+      ],
+      "dipucadiz_aux_44": [
+        "E12"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Alegaciones desestimadas; el tribunal ratifica la clave oficial.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+      "texto_comprobado": "ley7-2011-and art. 2.i (version 20111111)",
+      "nivel": "normal",
+      "huella": "87a406f79e116334"
+    },
+    "explicacion": "Art. 2.i Ley 7/2011: archivo intermedio es el que gestiona los documentos transferidos desde los archivos centrales hasta su eliminacion o transferencia a un archivo historico.",
+    "explicacion_opciones": {
+      "a": "Describe el archivo central (art. 2.h).",
+      "b": "Describe el archivo historico (art. 2.j).",
+      "d": "Describe un archivo publico en fase vigente (art. 2.e), no el intermedio."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-010",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 10,
+      "reserva": false,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El orden del día de las sesiones será fijado:",
+    "opciones": {
+      "a": "Por el Alcalde o Presidente asistido de la Secretaría.",
+      "b": "Por la Secretaría, con el visto bueno del Alcalde o Presidente.",
+      "c": "Por el funcionario que haya tramitado el expediente, con la asistencia del Alcalde o Presidente.",
+      "d": "Por los miembros de la Corporación Local, por mayoría simple."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "rof",
+        "articulo": "82",
+        "apartado": "1",
+        "version_boe": "19861222"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E13"
+      ],
+      "dipucadiz_aux_44": [
+        "E07"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Art. 82.1 ROF: orden del día fijado por el Alcalde o Presidente asistido de la Secretaría. Correcta a).",
+      "texto_comprobado": "rof art. 82.1 (versión 19861222)",
+      "nivel": "normal",
+      "huella": "5978c4c1e8024259"
+    },
+    "explicacion": "Art. 82.1 ROF: el orden del dia sera fijado por el Alcalde o Presidente asistido de la Secretaria (art. 81.1.b: fijacion por la Alcaldia o Presidencia).",
+    "explicacion_opciones": {
+      "b": "No lo fija la Secretaria, sino el Alcalde o Presidente asistido por ella (art. 82.1).",
+      "c": "No lo fija el funcionario que tramita el expediente (art. 82.1).",
+      "d": "No lo fijan los miembros de la Corporacion por mayoria (art. 82.1)."
+    },
+    "notas": "[2026-11-30] Referencias cambiadas tras verificar: reverificar."
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-011",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 11,
+      "reserva": false,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El inicio del cómputo de los plazos que hayan cumplir las Administraciones Públicas vendrá determinado por:",
+    "opciones": {
+      "a": "La fecha del acuerdo de incoación del procedimiento.",
+      "b": "La fecha y hora de presentación en el registro electrónico de cada Administración y Organismo.",
+      "c": "La fecha de notificación al interesado del acuerdo de incoación del procedimiento.",
+      "d": "El día siguiente a la fecha de presentación en el registro electrónico de cada Administración y Organismo."
+    },
+    "correcta": null,
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "31",
+        "apartado": "2.c",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E06"
+      ],
+      "dipucadiz_aux_44": [
+        "E03"
+      ]
+    },
+    "estado": "anulada",
+    "notas": "ANULADA por el tribunal: enunciado ambiguo (no precisa si se refiere al computo en registros electronicos, art. 31.2.c, o a plazos de resolucion, art. 21.3 Ley 39/2015). Plantilla provisional: b). Sustituida por la reserva 2."
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-012",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 12,
+      "reserva": false,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Las personas jurídicas:",
+    "opciones": {
+      "a": "No pueden ser interesadas en el procedimiento administrativo sin previamente designar representante.",
+      "b": "Tienen derecho a la asistencia en el uso de medios electrónicos.",
+      "c": "Tienen derecho a optar si se comunican con la Administración a través de medios electrónicos.",
+      "d": "Pueden actuar en representación de otras si así lo prevén sus Estatutos."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "5",
+        "apartado": "2",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E01"
+      ],
+      "dipucadiz_aux_44": [
+        "E11"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Alegaciones desestimadas; el tribunal ratifica la clave oficial.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+      "texto_comprobado": "ley39-2015 art. 5.2 (version 20151002)",
+      "nivel": "normal",
+      "huella": "4ec5f595e21e72d9"
+    },
+    "explicacion": "Art. 5.2 Ley 39/2015: las personas juridicas, siempre que lo prevean sus Estatutos, pueden actuar en representacion de otras ante las Administraciones.",
+    "explicacion_opciones": {
+      "a": "Pueden ser interesadas sin designar representante: actuan por medio de sus organos.",
+      "b": "La asistencia del art. 12.2 es para quienes no estan incluidos en el art. 14.2 y 3, y las personas juridicas lo estan (art. 14.2.a).",
+      "c": "No pueden optar: las personas juridicas estan obligadas a relacionarse electronicamente (art. 14.2.a)."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-013",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 13,
+      "reserva": false,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El Alto Patronazgo de las Reales Academias corresponde a:",
+    "opciones": {
+      "a": "El Presidente del Congreso por delegación de la Cámara.",
+      "b": "El Rey.",
+      "c": "La Reina consorte.",
+      "d": "El Rey y la Reina Consorte."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "62",
+        "apartado": "j",
+        "version_boe": "19781229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "C02"
+      ],
+      "dipucadiz_aux_44": [
+        "C02"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+      "texto_comprobado": "ce art. 62.j (version 19781229)",
+      "nivel": "normal",
+      "huella": "b8d7827e62d94409"
+    },
+    "explicacion": "Art. 62.j CE: corresponde al Rey el Alto Patronazgo de las Reales Academias.",
+    "explicacion_opciones": {
+      "a": "No corresponde al Presidente del Congreso (art. 62.j).",
+      "c": "La Constitucion no atribuye esa funcion a la Reina consorte.",
+      "d": "Solo corresponde al Rey (art. 62.j)."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-014",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 14,
+      "reserva": false,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "En LibreOffice Calc, si un usuario decide combinar un intervalo de celdas contiguas y estas contienen datos, ¿qué sucede con la información alojada en las celdas que quedarán ocultas?",
+    "opciones": {
+      "a": "Se elimina de forma automática sin posibilidad de recuperación.",
+      "b": "Se transfiere directamente a una nueva hoja de cálculo dentro del mismo libro.",
+      "c": "Se abre un diálogo mostrando opciones para mover, mantener o vaciar los datos de las celdas ocultas.",
+      "d": "Se fusionan todos los textos y números en una única cadena separada por tabulaciones."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ofimatica-libreoffice-calc",
+        "articulo": "s037",
+        "version_boe": "20261201"
+      },
+      {
+        "norma": "ofimatica-libreoffice-calc",
+        "articulo": "s038",
+        "version_boe": "20261201"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E27"
+      ],
+      "dipucadiz_aux_44": [
+        "E14"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Pregunta de ofimatica LibreOffice: la fuente citada por el tribunal es la Guia oficial de LibreOffice 26.2 (books.libreoffice.org/es); no esta en config/leyes.yaml, pendiente de importar con fuente_local.py. Alegaciones (dependencia de version) desestimadas.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Ayuda de Calc, «Combinar celdas»: si más de una celda a combinar tiene contenido, se abre el diálogo Combinar celdas (s037) con tres opciones: mover el contenido de las celdas ocultas a la primera celda, mantenerlo o vaciarlo (s038). Clave c literal; a, b y d no aparecen.",
+      "texto_comprobado": "ofimatica-libreoffice-calc s037 y s038 (ayuda oficial, versión local 20261201)",
+      "nivel": "normal",
+      "huella": "51571cfb63f557ce"
+    },
+    "explicacion": "Si al combinar celdas más de una tiene contenido, Calc abre el diálogo Combinar celdas con tres opciones: mover el contenido de las celdas ocultas a la primera, mantenerlo o vaciarlo.",
+    "explicacion_opciones": {
+      "a": "No se borra automáticamente: Calc pregunta mediante un diálogo (mover, mantener o vaciar).",
+      "b": "Los datos no pasan a otra hoja; el diálogo ofrece moverlos a la primera celda, mantenerlos o vaciarlos.",
+      "d": "No hay fusión automática separada por tabulaciones; Calc muestra un diálogo con tres opciones."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-015",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 15,
+      "reserva": false,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "En las Diputaciones Provinciales, las sesiones ordinarias han de celebrarse:",
+    "opciones": {
+      "a": "Como mínimo cada dos meses.",
+      "b": "Cuando lo decida el Presidente, como mínimo cada tres meses.",
+      "c": "Como mínimo cada tres meses.",
+      "d": "Como mínimo cada mes."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "46",
+        "apartado": "2.a",
+        "version_boe": "20200401"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E13"
+      ],
+      "dipucadiz_aux_44": [
+        "E07"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Alegacion desestimada: art. 46.2.a LBRL fija sesion ordinaria como minimo mensual en Diputaciones; el art. 78.1 ROF habla de 'limite trimestral' pero prevalece la ley.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+      "texto_comprobado": "lbrl art. 46.2.a (version 20200401)",
+      "nivel": "normal",
+      "huella": "de255a1b2c64f36e"
+    },
+    "explicacion": "Art. 46.2.a LBRL: el Pleno celebra sesion ordinaria como minimo cada mes en municipios de mas de 20.000 habitantes y en las Diputaciones Provinciales.",
+    "explicacion_opciones": {
+      "a": "En Diputaciones es cada mes, no cada dos (art. 46.2.a).",
+      "b": "No depende de la decision del Presidente: es cada mes como minimo (art. 46.2.a).",
+      "c": "Cada tres meses es para municipios de hasta 5.000 habitantes; las Diputaciones, cada mes (art. 46.2.a)."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-016",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 16,
+      "reserva": false,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "De acuerdo con lo establecido en el artículo 15 de la Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales en lo referente a la adopción de medidas preventivas, ¿qué tipo de conductas o actuaciones relativas al trabajador debe prever la efectividad de dichas medidas?",
+    "opciones": {
+      "a": "Exclusivamente las imprudencias temerarias cometidas por la falta de asistencia a los cursos de formación específicos.",
+      "b": "Las distracciones o imprudencias no temerarias que pudiera cometer el trabajador.",
+      "c": "Cualquier negligencia profesional que incida de manera directa sobre la salud de terceras personas ajenas al centro de trabajo.",
+      "d": "El incumplimiento consciente y doloso de las instrucciones facilitadas por escrito por los delegados de prevención."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "lprl",
+        "articulo": "15",
+        "apartado": "4",
+        "version_boe": "19951110"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "C11"
+      ],
+      "dipucadiz_aux_44": [
+        "C09"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Alegaciones desestimadas; el tribunal ratifica la clave oficial.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+      "texto_comprobado": "lprl art. 15.4 (version 19951110)",
+      "nivel": "normal",
+      "huella": "5196dbee1d8187ab"
+    },
+    "explicacion": "Art. 15.4 LPRL: la efectividad de las medidas preventivas debera prever las distracciones o imprudencias no temerarias que pudiera cometer el trabajador.",
+    "explicacion_opciones": {
+      "a": "No se limita a imprudencias temerarias por falta de asistencia a cursos (art. 15.4).",
+      "c": "No se refiere a negligencias que afecten a terceros ajenos al centro (art. 15.4).",
+      "d": "No se refiere al incumplimiento doloso de instrucciones de los delegados de prevencion (art. 15.4)."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-017",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 17,
+      "reserva": false,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "De los tres objetivos principales recogidos en el Anexo referente al III Plan Estratégico para la igualdad de mujeres y hombres en la provincia de Cádiz 2023-2028, ¿hacia qué colectivo poblacional se dirige una atención prioritaria y referenciada de forma explícita?",
+    "opciones": {
+      "a": "Hacia las mujeres jóvenes menores de treinta años que buscan su primer empleo en los entornos urbanos de la provincia gaditana.",
+      "b": "Hacia las empleadas públicas que prestan servicio en la propia estructura organizativa y administrativa de la Diputación de Cádiz.",
+      "c": "Hacia las mujeres que residen en municipios de la provincia de Cádiz con una población inferior a 20.000 habitantes.",
+      "d": "Hacia las víctimas de violencia de género que carecen de recursos económicos y precisan alojamiento institucional urgente."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "plan-igualdad-dipucadiz",
+        "articulo": "s005",
+        "version_boe": "20230101"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "C12"
+      ],
+      "dipucadiz_aux_44": [
+        "C10"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Fuente: tema 'Politicas de igualdad entre mujeres y hombres' del Area de Igualdad de la Diputacion (Anexo, p. 20); no esta en fuentes/local, pendiente de importar con fuente_local.py. Alegaciones desestimadas.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "El apartado 5 (Objetivos) del III Plan 2023-2028 enuncia tres objetivos y en los tres añade «especialmente de las que residen en municipios de población inferior a 20.000 habitantes». Ninguno de los otros colectivos aparece como destinatario prioritario de los objetivos.",
+      "texto_comprobado": "plan-igualdad-dipucadiz s005 (versión 20230101)",
+      "nivel": "experto",
+      "huella": "3019844bcd6f4dc8"
+    },
+    "explicacion": "Los tres objetivos del III Plan estratégico para la igualdad de mujeres y hombres en la provincia de Cádiz 2023-2028 (apartado 5) se refieren a las mujeres de la provincia, «especialmente de las que residen en municipios de población inferior a 20.000 habitantes»."
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-018",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 18,
+      "reserva": false,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "De conformidad con la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, la ordenación del procedimiento comprende los preceptos relativos a expediente administrativo, impulso, concentración de trámites, cumplimiento de trámites y cuestiones incidentales regulados en:",
+    "opciones": {
+      "a": "Artículos 75 y 76.",
+      "b": "Artículos 77 y 78.",
+      "c": "Artículos 79 a 81.",
+      "d": "Artículos 70 a 74."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "70",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E07"
+      ],
+      "dipucadiz_aux_44": [
+        "E04"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Alegaciones desestimadas; el tribunal ratifica la clave oficial.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+      "texto_comprobado": "ley39-2015 arts. 70 a 74 (version 20151002)",
+      "nivel": "normal",
+      "huella": "69af8a4e1404df58"
+    },
+    "explicacion": "La ordenacion del procedimiento (expediente, impulso, concentracion de tramites, cumplimiento de tramites y cuestiones incidentales) se regula en los arts. 70 a 74.",
+    "explicacion_opciones": {
+      "a": "Los arts. 75 y 76 regulan actos de instruccion y alegaciones.",
+      "b": "Los arts. 77 y 78 regulan la prueba.",
+      "c": "Los arts. 79 a 81 regulan peticion e informes."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-019",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 19,
+      "reserva": false,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "La autonomía municipal queda garantizada:",
+    "opciones": {
+      "a": "En los artículos 137 y 140 de la Constitución Española.",
+      "b": "En los artículos 138 y 140 de la Constitución Española.",
+      "c": "Exclusivamente en la Carta Europea de Autonomía Local de 1985.",
+      "d": "En el artículo 11 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "137",
+        "version_boe": "19781229"
+      },
+      {
+        "norma": "ce",
+        "articulo": "140",
+        "version_boe": "19781229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "C06"
+      ],
+      "dipucadiz_aux_44": [
+        "C05"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Alegacion desestimada: la clave a) (arts. 137 y 140 CE) se mantiene por interpretacion conjunta; el art. 140 es el que 'garantiza' la autonomia municipal.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+      "texto_comprobado": "ce arts. 137 y 140 (version 19781229)",
+      "nivel": "normal",
+      "huella": "d7d6167ba8805a60"
+    },
+    "explicacion": "La autonomia de los municipios se garantiza en los arts. 137 y 140 CE.",
+    "explicacion_opciones": {
+      "b": "El art. 138 trata de la solidaridad y el equilibrio territorial, no de la autonomia municipal.",
+      "c": "No es exclusivamente la Carta Europea: la CE la garantiza (arts. 137 y 140).",
+      "d": "La garantia constitucional esta en los arts. 137 y 140 CE; el art. 11 LBRL define el municipio."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-020",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 20,
+      "reserva": false,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "La asistencia al Presidente de la Diputación en el ejercicio de sus atribuciones corresponde a:",
+    "opciones": {
+      "a": "Los Vicepresidentes.",
+      "b": "La Junta de Gobierno.",
+      "c": "Los Diputados.",
+      "d": "El personal directivo de la Diputación."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "35",
+        "apartado": "2",
+        "version_boe": "20031217"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "C07"
+      ],
+      "dipucadiz_aux_44": [
+        "C06"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Alegaciones desestimadas; el tribunal ratifica la clave oficial.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+      "texto_comprobado": "lbrl art. 35.2.a (version 20031217)",
+      "nivel": "normal",
+      "huella": "90852ab0e2eabc78"
+    },
+    "explicacion": "Art. 35.2.a LBRL: corresponde a la Junta de Gobierno la asistencia al Presidente en el ejercicio de sus atribuciones.",
+    "explicacion_opciones": {
+      "a": "Los Vicepresidentes no tienen atribuida esa asistencia (art. 35.2.a).",
+      "c": "Los Diputados en general no la tienen atribuida (art. 35.2.a).",
+      "d": "El personal directivo no es el organo de asistencia (art. 35.2.a)."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-021",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 21,
+      "reserva": false,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El artículo del Estatuto de Autonomía para Andalucía que regula las competencias exclusivas en materia de servicios sociales en la Comunidad Autónoma es el:",
+    "opciones": {
+      "a": "Artículo 61",
+      "b": "Artículo 63",
+      "c": "Artículo 64",
+      "d": "Artículo 65"
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "eaa",
+        "articulo": "61",
+        "version_boe": "20070320"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "C05"
+      ],
+      "dipucadiz_aux_44": [
+        "C04"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Alegaciones desestimadas; el tribunal ratifica la clave oficial.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+      "texto_comprobado": "eaa art. 61 (version 20070320)",
+      "nivel": "normal",
+      "huella": "ab49560b1c0687de"
+    },
+    "explicacion": "El art. 61 EAA atribuye a la Comunidad Autonoma la competencia exclusiva en servicios sociales.",
+    "explicacion_opciones": {
+      "b": "El art. 63 no regula servicios sociales.",
+      "c": "El art. 64 no regula servicios sociales.",
+      "d": "El art. 65 no regula servicios sociales."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-022",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 22,
+      "reserva": false,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El funcionamiento del registro electrónico permitirá la presentación de documentos conforme a las siguientes reglas:",
+    "opciones": {
+      "a": "Todos los días del año durante las veinticuatro horas.",
+      "b": "Solo los días hábiles, excluyéndose sábados, domingos y festivos.",
+      "c": "Solo los días y horas que establezca cada Administración en su calendario de atención.",
+      "d": "Ninguna de las anteriores es correcta."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "31",
+        "apartado": "2.a",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E06"
+      ],
+      "dipucadiz_aux_44": [
+        "E03"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+      "texto_comprobado": "ley39-2015 art. 31.2.a (version 20151002)",
+      "nivel": "normal",
+      "huella": "8397793d85eb2600"
+    },
+    "explicacion": "Art. 31.2.a Ley 39/2015: el registro electronico permite la presentacion de documentos todos los dias del ano durante las veinticuatro horas.",
+    "explicacion_opciones": {
+      "b": "No se limita a dias habiles (art. 31.2.a).",
+      "c": "No depende del calendario de cada Administracion (art. 31.2.a).",
+      "d": "La opcion a es correcta."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-023",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 23,
+      "reserva": false,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "En LibreOffice Calc, ¿cuál es el atajo de teclado predeterminado para abrir el cuadro de diálogo «Formato de celdas» y modificar las propiedades de los datos introducidos?",
+    "opciones": {
+      "a": "Ctrl+F1",
+      "b": "Mayús+1",
+      "c": "Ctrl+1",
+      "d": "Alt+1"
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ofimatica-libreoffice-calc",
+        "articulo": "s015",
+        "version_boe": "20261201"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E27"
+      ],
+      "dipucadiz_aux_44": [
+        "E14"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Pregunta de ofimatica LibreOffice: la fuente citada por el tribunal es la Guia oficial de LibreOffice 26.2 (books.libreoffice.org/es); no esta en config/leyes.yaml, pendiente de importar con fuente_local.py. Alegaciones desestimadas.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Ayuda de Calc, «Formato numérico a través de atajos de teclado»: «Abrir el diálogo Formato de celdas: Ctrl+1». Clave c; Ctrl+Mayús+1 es otro formato numérico y Ctrl+F1, Mayús+1 y Alt+1 no figuran para este diálogo.",
+      "texto_comprobado": "ofimatica-libreoffice-calc s015 (ayuda oficial, versión local 20261201)",
+      "nivel": "normal",
+      "huella": "82bd80e83a34c272"
+    },
+    "explicacion": "En LibreOffice Calc el atajo Ctrl+1 abre el diálogo Formato de celdas (ayuda de Calc, atajos de formato numérico).",
+    "explicacion_opciones": {
+      "a": "Ctrl+F1 no abre Formato de celdas; el atajo es Ctrl+1.",
+      "b": "Mayús+1 no abre el diálogo: el atajo es Ctrl+1 (Ctrl+Mayús+1 aplica dos decimales y separador de miles).",
+      "d": "Alt+1 no es el atajo de Formato de celdas; es Ctrl+1."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-024",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 24,
+      "reserva": false,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El derecho al disfrute de un medio ambiente adecuado y el deber de conservarlo se recoge en la Constitución Española de 1978 en:",
+    "opciones": {
+      "a": "El artículo 45.3 que hace mención expresa al derecho y deber del reciclaje.",
+      "b": "El artículo 45 refiriendo que los poderes públicos velarán por la utilización racional de todos los recursos naturales.",
+      "c": "El artículo 44 que refiere expresamente que los poderes públicos velarán por la utilización racional de todos los recursos naturales.",
+      "d": "Ninguna de las anteriores es cierta."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "45",
+        "version_boe": "19781229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "C01"
+      ],
+      "dipucadiz_aux_44": [
+        "C01"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Alegaciones desestimadas; el tribunal ratifica la clave oficial.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+      "texto_comprobado": "ce art. 45 (version 19781229)",
+      "nivel": "normal",
+      "huella": "4edee30f307cefaf"
+    },
+    "explicacion": "Art. 45 CE: derecho a un medio ambiente adecuado y deber de conservarlo; el apartado 2 dice que los poderes publicos velaran por la utilizacion racional de todos los recursos naturales.",
+    "explicacion_opciones": {
+      "a": "El art. 45.3 preve sanciones y obligacion de reparar el dano, no el deber de reciclaje.",
+      "c": "Es el art. 45, no el 44, el que recoge el derecho al medio ambiente.",
+      "d": "La opcion b es correcta."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-025",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 25,
+      "reserva": false,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Las contribuciones especiales se exigen:",
+    "opciones": {
+      "a": "Por la utilización privativa del dominio público.",
+      "b": "Por la prestación de servicios públicos.",
+      "c": "Por la obtención de un beneficio o aumento de valor de los bienes como consecuencia de obras o servicios públicos.",
+      "d": "Por la realización de actividades económicas."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "trlrhl",
+        "articulo": "28",
+        "version_boe": "20040309"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E23"
+      ],
+      "dipucadiz_aux_44": [
+        "E09"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Alegaciones desestimadas; el tribunal ratifica la clave oficial.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+      "texto_comprobado": "trlrhl art. 28 (version 20040309)",
+      "nivel": "normal",
+      "huella": "397e248528ba2a6d"
+    },
+    "explicacion": "Art. 28 TRLRHL: el hecho imponible de las contribuciones especiales es la obtencion de un beneficio o aumento de valor de bienes por obras o servicios publicos locales.",
+    "explicacion_opciones": {
+      "a": "Es hecho imponible de las tasas (utilizacion privativa del dominio publico).",
+      "b": "Es hecho imponible de las tasas (prestacion de servicios).",
+      "d": "Es hecho imponible del impuesto sobre actividades economicas."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-026",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 26,
+      "reserva": false,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Corresponde al Rey:",
+    "opciones": {
+      "a": "Previa autorización de las Cortes Generales , declarar la guerra y hacer la paz.",
+      "b": "Elegir y nombrar al candidato a Presidente del Gobierno.",
+      "c": "Aprobar y promulgar las leyes.",
+      "d": "Ejercer el derecho de gracia mediante la autorización de indultos generales."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "63",
+        "apartado": "3",
+        "version_boe": "19781229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "C02"
+      ],
+      "dipucadiz_aux_44": [
+        "C02"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+      "texto_comprobado": "ce art. 63.3 (version 19781229)",
+      "nivel": "normal",
+      "huella": "75738d526f957819"
+    },
+    "explicacion": "Art. 63.3 CE: al Rey corresponde, previa autorizacion de las Cortes Generales, declarar la guerra y hacer la paz.",
+    "explicacion_opciones": {
+      "b": "El Rey propone candidato a Presidente (art. 99), no lo elige y nombra.",
+      "c": "El Rey sanciona y promulga las leyes (art. 62.a), no las aprueba.",
+      "d": "El Rey ejerce el derecho de gracia con arreglo a la ley, sin poder autorizar indultos generales (art. 62.i)."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-027",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 27,
+      "reserva": false,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "En materia de Planes de Igualdad aplicables a las empleadas y empleados públicos, ¿qué norma recoge expresamente la obligación de las Administraciones Públicas de elaborar y aplicar un plan de igualdad a desarrollar en el convenio colectivo o acuerdo de condiciones de trabajo?",
+    "opciones": {
+      "a": "El artículo 45 de la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres, aplicable directamente a todas las entidades locales.",
+      "b": "El artículo 64 de la Ley 12/2007, de 26 de noviembre, para la promoción de la igualdad de género en Andalucía, de aplicación exclusiva a la Administración de la Junta de Andalucía.",
+      "c": "La disposición adicional séptima del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público.",
+      "d": "El artículo 25 de la Ley 7/1985, de 2 de abril, reguladora de las Bases del Régimen Local, al considerarse las actuaciones en promoción de la igualdad una competencia propia municipal."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "da7",
+        "version_boe": "20221224"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "C12"
+      ],
+      "dipucadiz_aux_44": [
+        "C10"
+      ]
+    },
+    "estado": "obsoleta",
+    "notas": "Posible OBSOLETA (decision de criterio): el enunciado ('obligacion de elaborar y aplicar un plan de igualdad') reproduce la redaccion anterior de la DA 7 TREBEP; la redaccion vigente (Ley 31/2022, BOE-A-2022-22128, version 20221224) dice 'aprobaran, al inicio de cada legislatura, un Plan para la Igualdad'. El tribunal admite el cambio pero mantiene c) porque la norma aplicable es la misma. Clave oficial c). El verificador decide si se reincorpora."
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-028",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 28,
+      "reserva": false,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "En los municipios con población inferior a 20.000 habitantes, la Diputación o entidad equivalente coordinará la prestación entre otros, de los siguientes servicios:",
+    "opciones": {
+      "a": "Alumbrado público y pavimentación de vías urbanas.",
+      "b": "Prevención y extinción de incendios.",
+      "c": "Atención inmediata a personas en situación o riesgo de exclusión social.",
+      "d": "Protección civil."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "26",
+        "apartado": "2",
+        "version_boe": "20160715"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "C08"
+      ],
+      "dipucadiz_aux_44": [
+        "C07"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Alegaciones desestimadas; el tribunal ratifica la clave oficial.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+      "texto_comprobado": "lbrl art. 26.2 (version 20160715)",
+      "nivel": "normal",
+      "huella": "8902a4165a416d84"
+    },
+    "explicacion": "Art. 26.2 LBRL: en municipios de menos de 20.000 habitantes la Diputacion coordina, entre otros, el alumbrado publico y la pavimentacion de vias urbanas.",
+    "explicacion_opciones": {
+      "b": "Prevencion y extincion de incendios es servicio de municipios de mas de 20.000 (art. 26.1.c).",
+      "c": "La atencion a personas en riesgo de exclusion es servicio de municipios de mas de 20.000 (art. 26.1.c).",
+      "d": "La proteccion civil es servicio de municipios de mas de 20.000 (art. 26.1.c)."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-029",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 29,
+      "reserva": false,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "De conformidad con el artículo 46.1 de la Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa, el plazo para interponer recurso contencioso-administrativo frente a un acto presunto será:",
+    "opciones": {
+      "a": "De dos meses, contados desde el día siguiente a aquel en que se produzca el acto presunto.",
+      "b": "De diez días, contados desde el día siguiente a aquel en que se produzca el acto presunto.",
+      "c": "No cabe recurso contencioso-administrativo frente a actos presuntos.",
+      "d": "De seis meses, contados para el solicitante y otros posibles interesados a partir del día siguiente a aquel en que, de acuerdo con su normativa específica, se produzca el acto presunto."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ljca",
+        "articulo": "46",
+        "apartado": "1",
+        "version_boe": "19980714"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E21"
+      ],
+      "dipucadiz_aux_44": [
+        "E06"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Alegaciones desestimadas: la STC 52/2014 no anula el art. 46.1 LJCA (solo interpretacion conforme para silencio negativo). Clave d) segun el tenor literal.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+      "texto_comprobado": "ljca art. 46.1 (version 19980714)",
+      "nivel": "normal",
+      "huella": "9361cfaa8c38d166"
+    },
+    "explicacion": "Art. 46.1 LJCA: si el acto no es expreso, el plazo es de seis meses, contados para el solicitante y otros interesados desde el dia siguiente a aquel en que se produzca el acto presunto segun su normativa especifica.",
+    "explicacion_opciones": {
+      "a": "Dos meses es el plazo ante actos expresos (art. 46.1).",
+      "b": "Diez dias es el plazo en via de hecho con requerimiento (art. 46.3).",
+      "c": "Si cabe recurso contra actos presuntos (art. 46.1)."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-030",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 30,
+      "reserva": false,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "En LibreOffice Writer, ¿cuáles son las tres formas visuales principales de trabajar con los documentos que ofrece el procesador de texto?",
+    "opciones": {
+      "a": "Vista Normal, Vista Web y Vista de Pantalla completa.",
+      "b": "Vista Normal, Vista Web y Vista de Impresión.",
+      "c": "Vista de Lectura, Vista Web y Vista de Diseño.",
+      "d": "Vista Normal, Vista de Esquema y Vista de Pantalla completa."
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_admin": [
+        "E27"
+      ],
+      "dipucadiz_aux_44": [
+        "E14"
+      ]
+    },
+    "estado": "revisar",
+    "notas": "Pregunta de ofimatica LibreOffice: la fuente citada por el tribunal es la Guia oficial de LibreOffice 26.2 (books.libreoffice.org/es); no esta en config/leyes.yaml, pendiente de importar con fuente_local.py. Alegaciones desestimadas (version/terminologia).",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "sin fuente: falta la ayuda oficial o la Guía de LibreOffice Writer (vistas del documento).",
+      "texto_comprobado": "sin fuente",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-031",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 31,
+      "reserva": false,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Las competencias propias de los Municipios, las Provincias, las Islas y demás Entidades Locales territoriales:",
+    "opciones": {
+      "a": "No se ejercen en régimen de autonomía y propia responsabilidad.",
+      "b": "Sólo podrán ser determinadas por Ley y se ejercen en régimen de autonomía y bajo la propia responsabilidad, atendiendo siempre a la debida coordinación en su programación y ejecución con las demás Administraciones Públicas.",
+      "c": "Se ejercen en régimen de autonomía y bajo la propia responsabilidad, sin depender en su programación y ejecución a la coordinación con las demás Administraciones Públicas.",
+      "d": "No están sometidas al Título I de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "7",
+        "apartado": "2",
+        "version_boe": "20131230"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "C06"
+      ],
+      "dipucadiz_aux_44": [
+        "C05"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Alegaciones desestimadas; el tribunal ratifica la clave oficial.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+      "texto_comprobado": "lbrl art. 7.2 (version 20131230)",
+      "nivel": "normal",
+      "huella": "8fc45962afd4a14c"
+    },
+    "explicacion": "Art. 7.2 LBRL: las competencias propias solo pueden determinarse por Ley y se ejercen en regimen de autonomia y bajo la propia responsabilidad, con debida coordinacion con las demas Administraciones.",
+    "explicacion_opciones": {
+      "a": "Si se ejercen en regimen de autonomia (art. 7.2).",
+      "c": "Deben atender a la debida coordinacion con las demas Administraciones (art. 7.2).",
+      "d": "Los entes locales territoriales estan sometidos a la ley (Titulo I)."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-032",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 32,
+      "reserva": false,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Las notificaciones se practicarán preferentemente por medios electrónicos, y en todo caso cuando el interesado resulte obligado a recibirlas por esta vía:",
+    "opciones": {
+      "a": "En todo caso sin excepción, puesto que el obligado a recibir notificaciones electrónicas no puede recibir la notificación por medio no electrónico.",
+      "b": "Se podrá practicar notificaciones por medios no electrónicos cuando la notificación se realice con ocasión de la comparecencia espontánea del interesado o su representante en las oficinas de asistencia en materia de registro y solicite la comunicación o notificación personal en ese momento.",
+      "c": "Se podrá practicar notificaciones por medios no electrónicos, cuando el interesado obligado a recibir notificaciones electrónicas, lo solicite de forma expresa en el procedimiento.",
+      "d": "Ninguna de las anteriores es correcta."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "41",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E03"
+      ],
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Alegaciones desestimadas; el tribunal ratifica la clave oficial.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+      "texto_comprobado": "ley39-2015 art. 41.1 (version 20151002)",
+      "nivel": "normal",
+      "huella": "11930767606d42ad"
+    },
+    "explicacion": "Art. 41.1.a: se admiten notificaciones no electronicas con ocasion de la comparecencia espontanea del interesado en las oficinas de asistencia en materia de registro si solicita la notificacion personal en ese momento.",
+    "explicacion_opciones": {
+      "a": "Hay excepciones (art. 41.1.a y b).",
+      "c": "La mera solicitud expresa en el procedimiento no es excepcion (art. 41.1).",
+      "d": "La opcion b es correcta."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-033",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 33,
+      "reserva": false,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "En relación con la organización provincial, señale la afirmación incorrecta:",
+    "opciones": {
+      "a": "El Gobierno y la administración autónoma de las provincias estarán encomendadas exclusivamente a las Diputaciones.",
+      "b": "El Pleno de la Diputación está constituido por el Presidente y los Diputados.",
+      "c": "El Presidente de la Diputación puede nombrar vicepresidentes.",
+      "d": "La Junta de Gobierno existe en todas las Diputaciones."
+    },
+    "correcta": null,
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "32",
+        "version_boe": "20031217"
+      },
+      {
+        "norma": "lbrl",
+        "articulo": "34",
+        "version_boe": "20071031"
+      },
+      {
+        "norma": "ce",
+        "articulo": "141",
+        "apartado": "2",
+        "version_boe": "19781229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "C07"
+      ],
+      "dipucadiz_aux_44": [
+        "C06"
+      ]
+    },
+    "estado": "anulada",
+    "notas": "ANULADA por el tribunal: la opcion c) ('puede nombrar vicepresidentes') genera duda y compromete la unicidad de respuesta. Plantilla provisional: a). Sustituida por la reserva 3."
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-034",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 34,
+      "reserva": false,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "A los efectos de las categorías especiales de datos reguladas en el artículo 9 de la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales ¿es suficiente el solo consentimiento del afectado para levantar la prohibición del tratamiento de datos cuyo fin principal sea identificar su ideología, afiliación sindical, religión, orientación sexual, creencias u origen racial o étnico?",
+    "opciones": {
+      "a": "Sí, el consentimiento expreso y por escrito del afectado levantará la prohibición en la tramitación de expedientes administrativos.",
+      "b": "Sí, siempre que el consentimiento se preste ante la autoridad de control competente y sea ratificado mediante firma electrónica.",
+      "c": "El solo consentimiento del afectado no bastará para levantar la prohibición del tratamiento de datos cuya finalidad principal sea identificar su ideología, afiliación sindical, religión, orientación sexual, creencias u origen racial o étnico.",
+      "d": "Sí, siempre que exista además una habilitación legal expresa y se cuente con la autorización del Delegado de Protección de Datos de la entidad."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "lopdgdd",
+        "articulo": "9",
+        "apartado": "1",
+        "version_boe": "20181206"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E26"
+      ],
+      "dipucadiz_aux_44": [
+        "E13"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Correcta con el texto de LOPDGDD 9.1, que se basta por si mismo; el RGPD solo aparece como remision y no hace falta para resolverla.",
+      "texto_comprobado": "lopdgdd art. 9.1 (version 20181206)",
+      "nivel": "normal",
+      "huella": "147bcc7dc9298572"
+    },
+    "explicacion": "Art. 9.1 LOPDGDD: el solo consentimiento del afectado no basta para levantar la prohibicion de tratar datos cuya finalidad principal sea identificar su ideologia, afiliacion sindical, religion, orientacion sexual, creencias u origen racial o etnico.",
+    "explicacion_opciones": {
+      "a": "El consentimiento solo no basta (art. 9.1).",
+      "b": "La ley no exige consentimiento ante la autoridad de control; el consentimiento solo no basta (art. 9.1).",
+      "d": "El art. 9.1 no exige autorizacion del Delegado de Proteccion de Datos."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-035",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 35,
+      "reserva": false,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "En la elección de Presidente de la Diputación, si ningún candidato obtiene mayoría absoluta en primera votación:",
+    "opciones": {
+      "a": "Se repite la elección a los quince días.",
+      "b": "Resulta elegido el candidato de la lista más votada.",
+      "c": "Se realiza una segunda votación y resulta elegido quien obtenga más votos.",
+      "d": "Se realiza una segunda votación y resulta elegido quien obtenga un tercio de los votos."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "loreg",
+        "articulo": "207",
+        "apartado": "2"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "C07"
+      ],
+      "dipucadiz_aux_44": [
+        "C06"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Alegacion desestimada: 'mas votos' equivale a mayoria simple (art. 207.2 LOREG).",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+      "texto_comprobado": "loreg art. 207.2 (version 19990422)",
+      "nivel": "normal",
+      "huella": "0a391d2aa1a49a16"
+    },
+    "explicacion": "Art. 207.2 LOREG: para elegir al Presidente de la Diputacion, el candidato necesita mayoria absoluta en la primera votacion y simple en la segunda.",
+    "explicacion_opciones": {
+      "a": "No se repite la eleccion: hay segunda votacion (art. 207.2).",
+      "b": "No se elige al de la lista mas votada, sino al de mayoria simple en segunda votacion (art. 207.2).",
+      "d": "No basta un tercio: es mayoria simple (art. 207.2)."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-036",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 36,
+      "reserva": false,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Los actos de las Administraciones Públicas sujetos al Derecho Administrativo se presumirán:",
+    "opciones": {
+      "a": "Válidos y producirán efectos desde la fecha en que se dicten, salvo recurso interpuesto frente al mismo.",
+      "b": "Válidos y producirán efectos desde el día siguiente a la fecha en que se dicten, salvo que en ellos se disponga otra cosa.",
+      "c": "Válidos y producirán efectos desde la fecha en que se dicten, salvo que sean contrarios a una disposición de carácter general.",
+      "d": "Válidos y producirán efectos desde la fecha en que se dicten, salvo que en ellos se disponga otra cosa."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "39",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E03"
+      ],
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+      "texto_comprobado": "ley39-2015 art. 39.1 (version 20151002)",
+      "nivel": "normal",
+      "huella": "b30a84bf4a8d6a47"
+    },
+    "explicacion": "Art. 39.1 Ley 39/2015: los actos se presumen validos y producen efectos desde la fecha en que se dicten, salvo que en ellos se disponga otra cosa.",
+    "explicacion_opciones": {
+      "a": "La salvedad no es la interposicion de recurso (art. 39.1).",
+      "b": "Producen efectos desde la fecha en que se dicten, no desde el dia siguiente (art. 39.1).",
+      "c": "La salvedad es que el acto disponga otra cosa, no que sea contrario a una disposicion general (art. 39.1)."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-037",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 37,
+      "reserva": false,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 151 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público por la que se transponen al ordenamiento jurídico español las Directivas del Parlamento Europeo y del Consejo 2014/23/UE y 2014/24/UE, de 26 de febrero de 2014, la resolución de adjudicación deberá ser motivada y se notificará a los candidatos y licitadores, debiendo ser publicada en el perfil de contratante en el plazo de:",
+    "opciones": {
+      "a": "10 días hábiles.",
+      "b": "10 días naturales.",
+      "c": "15 días naturales.",
+      "d": "15 días hábiles."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "lcsp",
+        "articulo": "151",
+        "apartado": "1",
+        "version_boe": "20171109"
+      },
+      {
+        "norma": "lcsp",
+        "articulo": "da12",
+        "version_boe": "20171109"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [],
+      "dipucadiz_aux_44": [
+        "E08"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Alegaciones desestimadas: el art. 151.1 LCSP dice 15 dias; la DA 12 LCSP los computa naturales.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+      "texto_comprobado": "lcsp art. 151.1 y DA 12 (version 20171109)",
+      "nivel": "normal",
+      "huella": "a88c5355e58d2c0f"
+    },
+    "explicacion": "Art. 151.1 LCSP: la resolucion de adjudicacion se publica en el perfil de contratante en 15 dias; por la DA 12, al no decir habiles, son naturales.",
+    "explicacion_opciones": {
+      "a": "Son 15 dias, no 10.",
+      "b": "Son 15 dias, no 10 (art. 151.1).",
+      "d": "El plazo no se cuenta en dias habiles (DA 12)."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-038",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 38,
+      "reserva": false,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Señale la opción incorrecta respecto a la identificación y firma de los interesados en el procedimiento:",
+    "opciones": {
+      "a": "Los interesados podrán firmar a través de cualquier medio que permita acreditar la autenticidad de la expresión de su voluntad y consentimiento, así como la integridad e inalterabilidad del documento.",
+      "b": "Con carácter general, para realizar cualquier actuación prevista en el procedimiento administrativo, será suficiente con que los interesados acrediten previamente su identidad a través de cualquiera de los medios de identificación previstos en la Ley.",
+      "c": "Cuando los interesados utilicen un sistema de firma de los previstos en el artículo 10 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, su identidad se entenderá ya acreditada mediante el propio acto de la firma.",
+      "d": "Las Administraciones Públicas sólo requerirán a los interesados el uso obligatorio de firma para formular solicitudes, presentar declaraciones responsables o comunicaciones, interponer recursos y desistir de acciones."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "11",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E01"
+      ],
+      "dipucadiz_aux_44": [
+        "E11"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Alegaciones desestimadas; el tribunal ratifica la clave oficial.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+      "texto_comprobado": "ley39-2015 arts. 10 y 11 (version 20151002)",
+      "nivel": "normal",
+      "huella": "f30a4b9e7f8acab8"
+    },
+    "explicacion": "Art. 11.2: la firma obligatoria se exige para formular solicitudes, presentar declaraciones responsables o comunicaciones, interponer recursos, desistir de acciones y renunciar a derechos; la opcion d omite renunciar a derechos.",
+    "explicacion_opciones": {
+      "a": "Es correcta: art. 10.1.",
+      "b": "Es correcta: art. 11.1.",
+      "c": "Es correcta: art. 11.3."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-039",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 39,
+      "reserva": false,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "En relación con la asistencia en el uso de medios electrónicos prevista en la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas:",
+    "opciones": {
+      "a": "Es un derecho de los interesados en el procedimiento previsto en el artículo 53, no correspondiendo a todas las personas en sus relaciones con las Administraciones Públicas que no ostenten dicha condición.",
+      "b": "Las Administraciones Públicas asistirán en el uso de medios electrónicos a los interesados incluidos en los apartados 2 y 3 del artículo 14 que así lo soliciten.",
+      "c": "Si alguno de estos interesados con derecho a asistencia en el uso de medios electrónicos no dispone de los medios electrónicos necesarios, su identificación o firma electrónica en el procedimiento administrativo podrá ser válidamente realizada por un funcionario público mediante el uso del sistema de firma electrónica del que esté dotado para ello.",
+      "d": "La asistencia es exclusivamente a efectos de identificación y firma electrónica, presentación de solicitudes a través de registro electrónico y obtención de copias."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "12",
+        "apartado": "2",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E01"
+      ],
+      "dipucadiz_aux_44": [
+        "E11"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Alegaciones desestimadas; el tribunal ratifica la clave oficial.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+      "texto_comprobado": "ley39-2015 art. 12.2 (version 20151002)",
+      "nivel": "normal",
+      "huella": "10ab3fe752d43d0c"
+    },
+    "explicacion": "Art. 12.2 Ley 39/2015: si el interesado carece de medios electronicos, su identificacion o firma puede ser realizada por un funcionario publico con su sistema de firma, con consentimiento expreso.",
+    "explicacion_opciones": {
+      "a": "El art. 12.2 se refiere a los interesados no incluidos en el art. 14.2 y 3; el art. 53 no es la base de la asistencia.",
+      "b": "Se asiste a los interesados NO incluidos en los apartados 2 y 3 del art. 14 (art. 12.2).",
+      "d": "La asistencia es 'especialmente' en esos aspectos, no exclusivamente (art. 12.2)."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-040",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 40,
+      "reserva": false,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El inicio de los procedimientos de naturaleza sancionadora se realizará:",
+    "opciones": {
+      "a": "De oficio o a instancia de parte, y establecerán la debida separación entre la fase instructora y sancionadora, que se encomendará a órganos distintos.",
+      "b": "Sólo a instancia de parte, mediante denuncia del perjudicado, y establecerán la debida separación entre la fase instructora y sancionadora, que se encomendará a órganos distintos.",
+      "c": "Sólo a instancia del órgano superior al competente para resolver, y establecerán la debida separación entre la fase instructora y sancionadora, que se encomendará a órganos distintos.",
+      "d": "Siempre de oficio por acuerdo del órgano competente y establecerán la debida separación entre la fase instructora y la sancionadora, que se encomendará a órganos distintos."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "63",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E06"
+      ],
+      "dipucadiz_aux_44": [
+        "E04"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Alegaciones desestimadas; el tribunal ratifica la clave oficial.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+      "texto_comprobado": "ley39-2015 art. 63.1 (version 20151002)",
+      "nivel": "normal",
+      "huella": "84ee2dcb7499f83e"
+    },
+    "explicacion": "Art. 63.1 Ley 39/2015: los procedimientos sancionadores se inician siempre de oficio por acuerdo del organo competente, con separacion entre instruccion y sancion.",
+    "explicacion_opciones": {
+      "a": "No se inician a instancia de parte (art. 63.1).",
+      "b": "No solo a instancia de parte mediante denuncia (art. 63.1).",
+      "c": "No se inician a instancia del organo superior (art. 63.1)."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-041",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 41,
+      "reserva": false,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El supremo órgano consultivo del Gobierno es:",
+    "opciones": {
+      "a": "El Consejo de Estado.",
+      "b": "El Congreso de los Diputados, una ley orgánica regulará su composición y competencia.",
+      "c": "El Tribunal Supremo.",
+      "d": "El Consejo General del Poder Judicial."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "107",
+        "version_boe": "19781229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "C03"
+      ],
+      "dipucadiz_aux_44": [
+        "C02"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+      "texto_comprobado": "ce art. 107 (version 19781229)",
+      "nivel": "normal",
+      "huella": "61fbd414a94a5696"
+    },
+    "explicacion": "Art. 107 CE: el Consejo de Estado es el supremo organo consultivo del Gobierno.",
+    "explicacion_opciones": {
+      "b": "El Congreso no es organo consultivo del Gobierno (art. 107).",
+      "c": "El Tribunal Supremo es el organo jurisdiccional superior (art. 123).",
+      "d": "El CGPJ es el organo de gobierno del Poder Judicial (art. 122)."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-042",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 42,
+      "reserva": false,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Qué situación administrativa se produce cuando el funcionario es nombrado para un cargo político?",
+    "opciones": {
+      "a": "Excedencia voluntaria.",
+      "b": "Servicios especiales.",
+      "c": "Servicio activo.",
+      "d": "Suspensión provisional."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "87",
+        "version_boe": "20151031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E17"
+      ],
+      "dipucadiz_aux_44": [
+        "E02"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+      "texto_comprobado": "trebep art. 87.1 (version 20151031)",
+      "nivel": "normal",
+      "huella": "ee7e586bc3a52913"
+    },
+    "explicacion": "Art. 87.1 TREBEP: los funcionarios de carrera se declaran en servicios especiales cuando son nombrados altos cargos.",
+    "explicacion_opciones": {
+      "a": "La excedencia voluntaria no se declara por nombramiento politico (art. 89).",
+      "c": "El servicio activo no es la situacion del que pasa a cargo politico.",
+      "d": "La suspension provisional es medida disciplinaria (art. 98.3)."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-043",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 43,
+      "reserva": false,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "En relación con el derecho a la protección frente a los riesgos laborales regulado en el artículo 14 de la Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales, señale la afirmación correcta respecto al coste de las medidas relativas a la seguridad y la salud en el trabajo:",
+    "opciones": {
+      "a": "Deberá ser asumido íntegramente por el empresario, salvo en los casos en que el trabajador haya cometido una imprudencia debidamente acreditada.",
+      "b": "Podrá ser repercutido de forma equitativa a los trabajadores si así se recoge mediante negociación en convenio colectivo.",
+      "c": "No deberá recaer en modo alguno sobre los trabajadores.",
+      "d": "Será cofinanciado a partes iguales por el empresario y la Administración Pública competente en materia de sanidad y trabajo."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "lprl",
+        "articulo": "14",
+        "apartado": "5",
+        "version_boe": "20031213"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "C11"
+      ],
+      "dipucadiz_aux_44": [
+        "C09"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Alegaciones desestimadas; el tribunal ratifica la clave oficial.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+      "texto_comprobado": "lprl art. 14.5 (version 20031213)",
+      "nivel": "normal",
+      "huella": "011230fdf586a29d"
+    },
+    "explicacion": "Art. 14.5 LPRL: el coste de las medidas de seguridad y salud no debera recaer en modo alguno sobre los trabajadores.",
+    "explicacion_opciones": {
+      "a": "No hay excepcion por imprudencia (art. 14.5).",
+      "b": "No puede repercutirse a los trabajadores ni por convenio (art. 14.5).",
+      "d": "La ley no preve cofinanciacion de la Administracion (art. 14.5)."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-044",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 44,
+      "reserva": false,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Señale la respuesta correcta:",
+    "opciones": {
+      "a": "El artículo 18 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas establece la obligación de las personas de facilitar toda la información que les solicite la Administración, sin excepción.",
+      "b": "Los interesados que conozcan datos que permitan identificar a otros interesados que no hayan comparecido en él tienen el deber de proporcionárselos a la Administración actuante.",
+      "c": "La comparecencia de las personas ante las oficinas públicas, ya sea presencialmente o por medios electrónicos, sólo será obligatoria cuando así esté previsto en una norma reglamentaria.",
+      "d": "Las inspecciones practicadas nunca pueden implicar entrada en el domicilio del afectado, al ser éste un derecho garantizado constitucionalmente."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "18",
+        "apartado": "2",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [],
+      "dipucadiz_aux_44": [
+        "C08"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+      "texto_comprobado": "ley39-2015 art. 18 (version 20151002)",
+      "nivel": "normal",
+      "huella": "46f7dbcb3dfc7742"
+    },
+    "explicacion": "Art. 18.2: los interesados que conozcan datos que permitan identificar a otros interesados que no hayan comparecido deben proporcionarselos a la Administracion.",
+    "explicacion_opciones": {
+      "a": "Tiene excepciones: honor, intimidad y datos confidenciales (art. 18.1).",
+      "c": "La comparecencia obligatoria debe estar prevista en una norma con rango de ley (art. 19.1).",
+      "d": "Las inspecciones pueden implicar entrada en domicilio con autorizacion (arts. 18.3 y 100)."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-045",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 45,
+      "reserva": false,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "En el procedimiento abierto simplificado del artículo 159.4 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público por la que se transponen al ordenamiento jurídico español las Directivas del Parlamento Europeo y del Consejo 2014/23/UE y 2014/24/UE, de 26 de febrero de 2014, se exime a los licitadores de:",
+    "opciones": {
+      "a": "Constitución de garantía provisional.",
+      "b": "Constitución de garantía definitiva.",
+      "c": "Inscripción en el Registro Oficial de Licitadores y Empresas Clasificadas del Sector Público.",
+      "d": "Acreditación de la solvencia económica y financiera y técnica o profesional."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "lcsp",
+        "articulo": "159",
+        "apartado": "4",
+        "version_boe": "20211229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [],
+      "dipucadiz_aux_44": [
+        "E08"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Alegaciones desestimadas (fuera de programa): art. 159.4.b LCSP, no procede garantia provisional.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+      "texto_comprobado": "lcsp art. 159.4 y 159.6.b (version 20211229)",
+      "nivel": "normal",
+      "huella": "be96e244e06c7f05"
+    },
+    "explicacion": "Art. 159.4.b LCSP: en el procedimiento abierto simplificado no procede constituir garantia provisional.",
+    "explicacion_opciones": {
+      "b": "La garantia definitiva se exige al propuesto adjudicatario (art. 159.4.f.4).",
+      "c": "Los licitadores deben estar inscritos en el Registro Oficial de Licitadores (art. 159.4.a).",
+      "d": "La exencion de solvencia es del procedimiento simplificado abreviado del art. 159.6.b, no del 159.4."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-046",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 46,
+      "reserva": false,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según lo recogido en la Constitución Española de 1978:",
+    "opciones": {
+      "a": "Nadie podrá ser miembro de las dos Cámaras simultáneamente aunque sí acumular el acta de una Asamblea de Comunidad Autónoma con la de Diputado al Congreso.",
+      "b": "Las reuniones de Parlamentarios que se celebren sin convocatoria reglamentaria no vincularán a las Cámaras aunque sí podrán ejercer sus funciones y ostentar sus privilegios.",
+      "c": "Los miembros de las Cortes Generales estarán ligados por mandato imperativo.",
+      "d": "El artículo 70 establece que la ley electoral determinará las causas de inelegibilidad e incompatibilidad de los Diputados y Senadores."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "70",
+        "apartado": "1",
+        "version_boe": "19781229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "C02"
+      ],
+      "dipucadiz_aux_44": [
+        "C02"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Alegaciones desestimadas; el tribunal ratifica la clave oficial.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+      "texto_comprobado": "ce arts. 67 y 70 (version 19781229)",
+      "nivel": "normal",
+      "huella": "112d662be956ad56"
+    },
+    "explicacion": "Art. 70.1 CE: la ley electoral determinara las causas de inelegibilidad e incompatibilidad de Diputados y Senadores.",
+    "explicacion_opciones": {
+      "a": "Tambien es incompatible acumular acta de Asamblea autonomica con la de Diputado (art. 67.1).",
+      "b": "Las reuniones sin convocatoria reglamentaria no vincularan a las Camaras y no podran ejercer sus funciones ni ostentar sus privilegios (art. 67.3).",
+      "c": "No hay mandato imperativo (art. 67.2)."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-047",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 47,
+      "reserva": false,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Los actos administrativos serán objeto de publicación en todo caso:",
+    "opciones": {
+      "a": "Cuando el acto tenga por destinatario a una pluralidad determinada de personas o cuando la Administración estime que la notificación efectuada a un solo interesado es insuficiente para garantizar la notificación a todos, siendo en este último caso, adicional a la individualmente realizada.",
+      "b": "Sólo si lo establece una norma con rango de ley.",
+      "c": "Cuando el acto tenga por destinatario a una pluralidad indeterminada de personas o cuando la Administración estime que la notificación efectuada a un solo interesado es insuficiente para garantizar la notificación a todos, siendo en este último caso, adicional a la individualmente realizada.",
+      "d": "Solo cuando lo acuerde el órgano competente en cada procedimiento."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "45",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E03"
+      ],
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+      "texto_comprobado": "ley39-2015 art. 45.1 (version 20151002)",
+      "nivel": "normal",
+      "huella": "e904b8772838d3cb"
+    },
+    "explicacion": "Art. 45.1.a: se publican en todo caso los actos con destinatario una pluralidad indeterminada de personas, o cuando la notificacion a un solo interesado sea insuficiente.",
+    "explicacion_opciones": {
+      "a": "Es pluralidad indeterminada, no determinada (art. 45.1.a).",
+      "b": "No exige rango de ley: tambien cuando lo establezcan las normas del procedimiento o razones de interes publico (art. 45.1).",
+      "d": "No depende solo del acuerdo del organo competente (art. 45.1)."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-048",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 48,
+      "reserva": false,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Atendiendo al artículo 116 de la Constitución Española, los estados de alarma, de excepción y de sitio y las competencias y limitaciones correspondientes:",
+    "opciones": {
+      "a": "Serán regulados por una Ley Orgánica.",
+      "b": "Serán declarados por la mayoría del Congreso de los Diputados a propuesta del Gobierno.",
+      "c": "Podrán prorrogarse en los mismos términos mediante Decreto acordado por el Consejo de Ministros.",
+      "d": "Podrán modificar el principio de responsabilidad del Gobierno y de sus agentes reconocidos en la Constitución y en las leyes."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "116",
+        "version_boe": "19781229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "C03"
+      ],
+      "dipucadiz_aux_44": [
+        "C02"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "CAMBIO DE CLAVE respecto de la plantilla provisional: provisional d), corregida a a) por edicto de rectificacion de error (11/06/2026, art. 109 Ley 39/2015); la definitiva mantiene a).",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+      "texto_comprobado": "ce art. 116 (version 19781229)",
+      "nivel": "normal",
+      "huella": "21999b0d9465a56a"
+    },
+    "explicacion": "Art. 116.1 CE: una ley organica regulara los estados de alarma, excepcion y sitio.",
+    "explicacion_opciones": {
+      "b": "Los declara el Gobierno (alarma, excepcion) o la mayoria absoluta del Congreso (sitio): art. 116.2-4.",
+      "c": "La prorroga del estado de alarma requiere autorizacion del Congreso (art. 116.2).",
+      "d": "No modifican el principio de responsabilidad del Gobierno (art. 116.6)."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-049",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 49,
+      "reserva": false,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Las ordenanzas fiscales entran en vigor:",
+    "opciones": {
+      "a": "El mismo día de su aprobación provisional.",
+      "b": "Tras su publicación íntegra en el boletín oficial correspondiente y una vez transcurrido el plazo legal previsto.",
+      "c": "Tras su aprobación por el alcalde.",
+      "d": "Al inicio del siguiente ejercicio presupuestario en todo caso."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "trlrhl",
+        "articulo": "17",
+        "apartado": "4",
+        "version_boe": "20040309"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E23"
+      ],
+      "dipucadiz_aux_44": [
+        "E09"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Alegaciones desestimadas; el tribunal ratifica la clave oficial.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+      "texto_comprobado": "trlrhl art. 17.4 (version 20040309)",
+      "nivel": "normal",
+      "huella": "d40f51439ce5bead"
+    },
+    "explicacion": "Art. 17.4 TRLRHL: los acuerdos definitivos y el texto integro de las ordenanzas se publican en el boletin oficial y no entran en vigor hasta esa publicacion.",
+    "explicacion_opciones": {
+      "a": "No entran en vigor con la aprobacion provisional (art. 17.4).",
+      "c": "No entran en vigor por la aprobacion del alcalde (art. 17.4).",
+      "d": "No es al inicio del ejercicio siguiente en todo caso (art. 17.4)."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-050",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 50,
+      "reserva": false,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El nombramiento de funcionarios interinos procede:",
+    "opciones": {
+      "a": "Para el desempeño permanente de puestos estructurales.",
+      "b": "Solo en casos de sustitución de funcionarios de carrera.",
+      "c": "Por razones expresamente justificadas de necesidad y urgencia.",
+      "d": "Exclusivamente para programas temporales inferiores a seis meses."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "10",
+        "apartado": "1",
+        "version_boe": "20211229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E16"
+      ],
+      "dipucadiz_aux_44": [
+        "E01"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+      "texto_comprobado": "trebep art. 10.1 (version 20211229)",
+      "nivel": "normal",
+      "huella": "e9a9312a83647b93"
+    },
+    "explicacion": "Art. 10.1 TREBEP (redaccion vigente tras Ley 20/2021): los interinos se nombran por razones expresamente justificadas de necesidad y urgencia.",
+    "explicacion_opciones": {
+      "a": "No es para el desempeno permanente de puestos estructurales (art. 10.1).",
+      "b": "No solo para sustitucion: tambien vacantes, programas y exceso de tareas (art. 10.1).",
+      "d": "No es solo para programas temporales de menos de seis meses (art. 10.1)."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-R001",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 1,
+      "reserva": true,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "La imposición de sanciones por faltas leves podrá efectuarse:",
+    "opciones": {
+      "a": "Mediante procedimiento sumario con audiencia del interesado.",
+      "b": "Sin ningún trámite previo.",
+      "c": "Exclusivamente mediante sentencia judicial.",
+      "d": "Con autorización sindical obligatoria."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "98",
+        "apartado": "1",
+        "version_boe": "20151031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E17"
+      ],
+      "dipucadiz_aux_44": [
+        "E02"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Reserva 1: sustituye a la ordinaria 3 (anulada). Clave a) segun plantilla definitiva. [2026-11-30] Referencias cambiadas tras verificar: reverificar.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Art. 98.1 TREBEP: faltas leves por procedimiento sumario con audiencia al interesado. Correcta a).",
+      "texto_comprobado": "trebep art. 98.1 (versión 20151031)",
+      "nivel": "normal",
+      "huella": "4e4f5a01a96333a0"
+    },
+    "explicacion": "Art. 98.1 TREBEP: las faltas leves se sancionan por procedimiento sumario con audiencia del interesado.",
+    "explicacion_opciones": {
+      "b": "Siempre hay procedimiento sumario con audiencia (art. 98.1).",
+      "c": "No se exige sentencia judicial (art. 98.1).",
+      "d": "No se exige autorizacion sindical (art. 98.1)."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-R002",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 2,
+      "reserva": true,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según los principios de la acción preventiva previstos en el artículo 15 de la Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales el empresario aplicará las medidas que integran el deber general de prevención. Indique cuál de las siguientes directrices constituye expresamente uno de estos principios:",
+    "opciones": {
+      "a": "Adoptar medidas que antepongan la protección individual de cada trabajador frente a la protección colectiva.",
+      "b": "Sustituir lo peligroso por lo que entrañe poco o ningún peligro.",
+      "c": "Mantener el trabajo monótono y repetitivo compensando económicamente al trabajador por la penosidad del mismo.",
+      "d": "Evaluar de forma prioritaria aquellos riesgos que puedan ser eliminados mediante simples instrucciones verbales."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "lprl",
+        "articulo": "15",
+        "apartado": "1",
+        "version_boe": "19951110"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "C11"
+      ],
+      "dipucadiz_aux_44": [
+        "C09"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Reserva 2: sustituye a la ordinaria 11 (anulada). Clave b) segun plantilla definitiva.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+      "texto_comprobado": "lprl art. 15.1 (version 19951110)",
+      "nivel": "normal",
+      "huella": "57f4a771fd61bdcb"
+    },
+    "explicacion": "Art. 15.1.f LPRL: sustituir lo peligroso por lo que entrane poco o ningun peligro.",
+    "explicacion_opciones": {
+      "a": "Se antepone la proteccion colectiva a la individual (art. 15.1.h).",
+      "c": "Se debe atenuar el trabajo monotono y repetitivo (art. 15.1.d).",
+      "d": "No es principio evaluar prioritariamente riesgos eliminables con instrucciones verbales (art. 15.1)."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-R003",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 3,
+      "reserva": true,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "A tenor de lo dispuesto en el artículo 6.1 de la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres ¿cuál es la definición de discriminación directa por razón de sexo?",
+    "opciones": {
+      "a": "La situación en que se encuentra una persona que sea, haya sido o pudiera ser tratada, en atención a su género, de manera menos favorable que otra en situación comparable.",
+      "b": "La situación en que se encuentra una persona que sea, haya sido o pudiera ser tratada, en atención a su sexo, de manera más perjudicial que otra en situación idéntica.",
+      "c": "La situación en que se encuentra una persona que sea, haya sido o pudiera ser tratada, en atención a su género, de manera más perjudicial que otra en situación idéntica.",
+      "d": "La situación en que se encuentra una persona que sea, haya sido o pudiera ser tratada, en atención a su sexo, de manera menos favorable que otra en situación comparable."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "lo3-2007",
+        "articulo": "6",
+        "apartado": "1",
+        "version_boe": "20070323"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "C12"
+      ],
+      "dipucadiz_aux_44": [
+        "C10"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Reserva 3: sustituye a la ordinaria 33 (anulada). Clave d) segun plantilla definitiva.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+      "texto_comprobado": "lo3-2007 art. 6.1 (version 20070323)",
+      "nivel": "normal",
+      "huella": "0b320be484dc9ed6"
+    },
+    "explicacion": "Art. 6.1 LOI: discriminacion directa por razon de sexo es ser tratada, en atencion al sexo, de manera menos favorable que otra en situacion comparable.",
+    "explicacion_opciones": {
+      "a": "Habla de genero, no de sexo (art. 6.1).",
+      "b": "Dice mas perjudicial y situacion identica, no la formula legal (art. 6.1).",
+      "c": "Habla de genero, mas perjudicial e identica (art. 6.1)."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-R004",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 4,
+      "reserva": true,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "De conformidad con las definiciones que establece el artículo 2 de la Ley 7/2011, de 3 de noviembre, de Documentos, Archivos y Patrimonio Documental de Andalucía, ¿cuál de las siguientes opciones define con exactitud el concepto legal de «archivo histórico»?",
+    "opciones": {
+      "a": "Archivo cuya función es la custodia y conservación de los documentos calificados como de conservación transitoria o temporal.",
+      "b": "Archivo cuya función es la custodia y conservación de los expedientes calificados como de valoración provisional.",
+      "c": "Archivo cuya función es la custodia y conservación de los documentos calificados como de conservación permanente.",
+      "d": "Archivo cuya función es la custodia y conservación de los registros calificados como de retención administrativa."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley7-2011-and",
+        "articulo": "2",
+        "apartado": "j",
+        "version_boe": "20111111"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E25"
+      ],
+      "dipucadiz_aux_44": [
+        "E12"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Reserva no utilizada: la plantilla definitiva solo recoge las reservas 1-3; clave tomada de la plantilla provisional.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+      "texto_comprobado": "ley7-2011-and art. 2.j (version 20111111)",
+      "nivel": "normal",
+      "huella": "ef42b8fdb137cd90"
+    },
+    "explicacion": "Art. 2.j Ley 7/2011: archivo historico es el que custodia y conserva documentos de conservacion permanente.",
+    "explicacion_opciones": {
+      "a": "No es de conservacion transitoria o temporal (art. 2.j).",
+      "b": "No son expedientes de valoracion provisional (art. 2.j).",
+      "d": "No son registros de retencion administrativa (art. 2.j)."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-R005",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 5,
+      "reserva": true,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Los que sin haber iniciado el procedimiento, tengan derechos que puedan resultar afectados por la decisión que en el mismo se adopte:",
+    "opciones": {
+      "a": "Son interesados en el procedimiento y cuentan con los derechos previstos en el artículo 53 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.",
+      "b": "Son interesados en el procedimiento y cuentan con los derechos previstos en el artículo 52 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.",
+      "c": "Son interesados siempre que se personen.",
+      "d": "No son interesados, cuentan con los derechos previstos en el artículo 13 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "4",
+        "apartado": "1",
+        "version_boe": "20151002"
+      },
+      {
+        "norma": "ley39-2015",
+        "articulo": "53",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E01"
+      ],
+      "dipucadiz_aux_44": [
+        "C08"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Reserva no utilizada: la plantilla definitiva solo recoge las reservas 1-3; clave tomada de la plantilla provisional.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+      "texto_comprobado": "ley39-2015 arts. 4.1.b y 53 (version 20151002)",
+      "nivel": "normal",
+      "huella": "bc15cd6259275536"
+    },
+    "explicacion": "Art. 4.1.b: son interesados quienes, sin haber iniciado el procedimiento, tengan derechos que puedan resultar afectados; el art. 53 recoge sus derechos.",
+    "explicacion_opciones": {
+      "b": "Los derechos de los interesados estan en el art. 53, no en el 52.",
+      "c": "La condicion de interesado no depende de personarse (art. 4.1.b).",
+      "d": "Si son interesados (art. 4.1.b)."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-R006",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 6,
+      "reserva": true,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Una vez aprobada provisionalmente una ordenanza fiscal, deberá exponerse al público por un plazo mínimo de:",
+    "opciones": {
+      "a": "15 días.",
+      "b": "20 días hábiles.",
+      "c": "30 días.",
+      "d": "Un mes."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "trlrhl",
+        "articulo": "17",
+        "apartado": "1",
+        "version_boe": "20040309"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E23"
+      ],
+      "dipucadiz_aux_44": [
+        "E09"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Reserva no utilizada: la plantilla definitiva solo recoge las reservas 1-3; clave tomada de la plantilla provisional. [2026-11-30] Referencias cambiadas tras verificar: reverificar.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 17.1 TRLRHL: exposición en el tablón «durante treinta días, como mínimo». La opción c es literal. «Un mes» no equivale: el art. 17.1 fija el plazo en días (hábiles, art. 30.2 Ley 39/2015), no en meses; 15 y 20 días son inferiores. Clave de plantilla provisional, pero coincide con el texto legal.",
+      "texto_comprobado": "trlrhl art. 17.1 (versión 20040309); ley39-2015 art. 30.2 (versión 20151002)",
+      "nivel": "experto",
+      "huella": "d6cb418e8f166038"
+    },
+    "explicacion": "Art. 17.1 TRLRHL: exposicion publica durante treinta dias como minimo.",
+    "explicacion_opciones": {
+      "a": "El plazo minimo es de 30 dias, no 15.",
+      "b": "Son treinta dias, no veinte habiles.",
+      "d": "La ley dice treinta dias, no un mes."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-R007",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 7,
+      "reserva": true,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "En su calidad de Administraciones públicas de carácter territorial, y dentro de la esfera de sus competencias, corresponden en todo caso a los municipios, las provincias y las islas:",
+    "opciones": {
+      "a": "Las potestades reglamentaria y legislativa.",
+      "b": "Las potestades de ejecución forzosa y sancionadora.",
+      "c": "La presunción de no legitimidad de sus actos.",
+      "d": "Ninguna de las anteriores es cierta."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "4",
+        "apartado": "1",
+        "version_boe": "20031217"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "C06",
+        "E12"
+      ],
+      "dipucadiz_aux_44": [
+        "C05"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Reserva no utilizada: la plantilla definitiva solo recoge las reservas 1-3; clave tomada de la plantilla provisional.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+      "texto_comprobado": "lbrl art. 4.1.f (version 20031217)",
+      "nivel": "normal",
+      "huella": "d09d95d2d1cd20f9"
+    },
+    "explicacion": "Art. 4.1.f LBRL: corresponden en todo caso a municipios, provincias e islas las potestades de ejecucion forzosa y sancionadora.",
+    "explicacion_opciones": {
+      "a": "La potestad legislativa no corresponde a las entidades locales (art. 4.1.a).",
+      "c": "Tienen presuncion de legitimidad y ejecutividad de sus actos (art. 4.1.e).",
+      "d": "La opcion b es correcta."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-R008",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 8,
+      "reserva": true,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "¿Cómo se clasifican los bienes de las entidades locales?",
+    "opciones": {
+      "a": "En bienes muebles e inmuebles únicamente.",
+      "b": "En bienes públicos y privados.",
+      "c": "En bienes de dominio público y bienes patrimoniales.",
+      "d": "En bienes comunales y privados exclusivamente."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "79",
+        "version_boe": "19850403"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E15"
+      ],
+      "dipucadiz_aux_44": [
+        "E10"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Reserva no utilizada: la plantilla definitiva solo recoge las reservas 1-3; clave tomada de la plantilla provisional.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+      "texto_comprobado": "lbrl art. 79.2 (version 19850403)",
+      "nivel": "normal",
+      "huella": "d0d38b1cdd576f5b"
+    },
+    "explicacion": "Art. 79.2 LBRL: los bienes de las entidades locales son de dominio publico o patrimoniales.",
+    "explicacion_opciones": {
+      "a": "No se clasifican en muebles e inmuebles (art. 79.2).",
+      "b": "No se denominan publicos y privados, sino de dominio publico y patrimoniales (art. 79.2).",
+      "d": "Los comunales son una subcategoria de dominio publico (art. 79.3)."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-R009",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 9,
+      "reserva": true,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según la Constitución Española, las funciones, principios básicos de actuación y estatutos de las Fuerzas y Cuerpos de seguridad:",
+    "opciones": {
+      "a": "Serán desarrollados por una Ley Orgánica.",
+      "b": "Serán desarrollados por una Ley de Bases.",
+      "c": "Se recogen en los artículos 106 y 107.",
+      "d": "Ninguna de las anteriores es cierta."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "104",
+        "apartado": "2",
+        "version_boe": "19781229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "C03",
+        "C04"
+      ],
+      "dipucadiz_aux_44": [
+        "C02",
+        "C03"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Reserva no utilizada: la plantilla definitiva solo recoge las reservas 1-3; clave tomada de la plantilla provisional. La alegacion de una aspirante no fue estudiada por el tribunal.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+      "texto_comprobado": "ce art. 104.2 (version 19781229)",
+      "nivel": "normal",
+      "huella": "ad04fea494844001"
+    },
+    "explicacion": "Art. 104.2 CE: una ley organica determinara las funciones, principios basicos de actuacion y estatutos de las Fuerzas y Cuerpos de seguridad.",
+    "explicacion_opciones": {
+      "b": "No se desarrollan mediante Ley de Bases (art. 104.2).",
+      "c": "Los arts. 106 y 107 no los regulan (art. 104.2).",
+      "d": "La opcion a es correcta."
+    }
+  },
+  {
+    "id": "OF-DIPU-AUX-2026-E1-A-R010",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Diputación de Cádiz",
+      "plaza": "Auxiliar Administrativo",
+      "anio": 2026,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 10,
+      "reserva": true,
+      "url": "https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf",
+      "archivo": "dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "La protección de datos de carácter personal:",
+    "opciones": {
+      "a": "Es un derecho que asiste a todas las personas en sus relaciones con las Administraciones Públicas, tal y como establece el artículo 13 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.",
+      "b": "Es un derecho que asiste exclusivamente a los interesados en el procedimiento administrativo tal y como establece el artículo 52 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.",
+      "c": "Es un derecho que asiste exclusivamente a los interesados en el procedimiento administrativo tal y como establece el artículo 53 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.",
+      "d": "Es un derecho garantizado por la Ley Orgánica 3/2017, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales. PLANTILLA PROVISIONAL DE RESPUESTAS CORRECTAS DEL EXAMEN “A”."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "13",
+        "apartado": "h",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E05"
+      ],
+      "dipucadiz_aux_44": [
+        "C08"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Reserva no utilizada: la plantilla definitiva solo recoge las reservas 1-3; clave tomada de la plantilla provisional. Errata del examen en la opcion d): 'Ley Organica 3/2017' (la LOPDGDD es la 3/2018); no se corrige.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+      "texto_comprobado": "ley39-2015 art. 13.h (version 20151002)",
+      "nivel": "normal",
+      "huella": "d785c4ed551ac1b4"
+    },
+    "explicacion": "Art. 13.h Ley 39/2015: toda persona tiene derecho en sus relaciones con las Administraciones a la proteccion de datos de caracter personal.",
+    "explicacion_opciones": {
+      "b": "No es exclusivo de los interesados (art. 13.h).",
+      "c": "No es exclusivo de los interesados (art. 13.h).",
+      "d": "La ley citada es la Ley Organica 3/2018, no la 3/2017."
+    }
+  }
+]

@@ -1,0 +1,3701 @@
+[
+  {
+    "id": "OF-UCA-AUX-2024-E1-001",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 1,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "La forma política del Estado español es (artículo 1 CE):",
+    "opciones": {
+      "a": "La Monarquía parlamentaria.",
+      "b": "La democracia parlamentaria.",
+      "c": "La República.",
+      "d": "La Monarquía hereditaria."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "1",
+        "version_boe": "19781229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C01"
+      ],
+      "dipucadiz_admin": [
+        "C01"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ce art. 1.3",
+      "texto_comprobado": "ce art. 1.3",
+      "nivel": "normal",
+      "huella": "db3ba11f614acd5b"
+    },
+    "explicacion": "Art. 1.3 CE: la forma política del Estado español es la Monarquía parlamentaria."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-002",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 2,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El derecho a la amnistía:",
+    "opciones": {
+      "a": "Es un derecho fundamental recogido en la Constitución española.",
+      "b": "Es una libertad pública recogida en la Constitución española.",
+      "c": "Está prohibido según la Constitución española.",
+      "d": "No está recogido en la Constitución española."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "62",
+        "apartado": "i",
+        "version_boe": "19781229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C01"
+      ],
+      "dipucadiz_admin": [
+        "C01"
+      ]
+    },
+    "estado": "rechazada",
+    "notas": "Sin artículo citado en el enunciado; sin referencia asignada (CE).",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "rechazada",
+      "motivo": "La CE no menciona la amnistía (solo prohíbe los indultos generales, art. 62.i); que esté permitida o prohibida es cuestión doctrinal y discutida. No se publica.",
+      "texto_comprobado": "",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-003",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 3,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El Estado español podrá concertar tratados de doble nacionalidad (artículo 11 CE):",
+    "opciones": {
+      "a": "Con los países iberoamericanos.",
+      "b": "Con los países que hayan tenido una particular vinculación con España.",
+      "c": "Con los países que tengan una particular vinculación con España.",
+      "d": "Con todos los países anteriores."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "11",
+        "version_boe": "19781229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C01"
+      ],
+      "dipucadiz_admin": [
+        "C01"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ce art. 11.3",
+      "texto_comprobado": "ce art. 11.3",
+      "nivel": "normal",
+      "huella": "5442b3376bf00026"
+    },
+    "explicacion": "Art. 11.3 CE: el Estado podrá concertar tratados de doble nacionalidad con los países iberoamericanos o con aquellos que hayan tenido o tengan una particular vinculación con España. Las tres primeras opciones son ciertas."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-004",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 4,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según la Constitución Española (artículo 6), los partidos políticos son instrumento fundamental para:",
+    "opciones": {
+      "a": "La paz social.",
+      "b": "La tranquilidad política.",
+      "c": "La alternancia política.",
+      "d": "La participación política."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "6",
+        "version_boe": "19781229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C01"
+      ],
+      "dipucadiz_admin": [
+        "C01"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ce art. 6",
+      "texto_comprobado": "ce art. 6",
+      "nivel": "normal",
+      "huella": "e4d5df3805901b9b"
+    },
+    "explicacion": "Art. 6 CE: los partidos políticos son instrumento fundamental para la participación política."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-005",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 5,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Queda abolida la pena de muerte en la Constitución? (artículo 15 CE):",
+    "opciones": {
+      "a": "Sí, totalmente.",
+      "b": "No.",
+      "c": "Sí, salvo lo que puedan disponer las leyes penales militares para tiempos de guerra.",
+      "d": "Sí, salvo lo que pueda disponer una ley orgánica para tiempos de guerra."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "15",
+        "version_boe": "19781229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C01"
+      ],
+      "dipucadiz_admin": [
+        "C01"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ce art. 15",
+      "texto_comprobado": "ce art. 15",
+      "nivel": "normal",
+      "huella": "b6270fb448ecf5cf"
+    },
+    "explicacion": "Art. 15 CE: queda abolida la pena de muerte, salvo lo que puedan disponer las leyes penales militares para tiempos de guerra."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-006",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 6,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Respecto del Estado, el Rey es símbolo de su (artículo 56 CE):",
+    "opciones": {
+      "a": "Unidad e integridad.",
+      "b": "Unidad y permanencia.",
+      "c": "Independencia y soberanía.",
+      "d": "Integridad y soberanía."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "56",
+        "version_boe": "19781229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C02"
+      ],
+      "dipucadiz_admin": [
+        "C02"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ce art. 56.1",
+      "texto_comprobado": "ce art. 56.1",
+      "nivel": "normal",
+      "huella": "50b9f91d94d42edb"
+    },
+    "explicacion": "Art. 56.1 CE: el Rey es símbolo de la unidad y permanencia del Estado."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-007",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 7,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Los poderes del Estado emanan (artículo 1 CE):",
+    "opciones": {
+      "a": "De la nación.",
+      "b": "Del pueblo español.",
+      "c": "De las Cortes Generales.",
+      "d": "Del Rey."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "1",
+        "version_boe": "19781229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C01"
+      ],
+      "dipucadiz_admin": [
+        "C01"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ce art. 1.2",
+      "texto_comprobado": "ce art. 1.2",
+      "nivel": "normal",
+      "huella": "786305c4ae60d79d"
+    },
+    "explicacion": "Art. 1.2 CE: los poderes del Estado emanan del pueblo español."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-008",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 8,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según la Constitución Española (artículo 69), la Cámara de representación territorial es:",
+    "opciones": {
+      "a": "El Congreso.",
+      "b": "El Senado.",
+      "c": "El Parlamento Autonómico.",
+      "d": "Las Cortes Generales."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "69",
+        "version_boe": "20260520"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C02"
+      ],
+      "dipucadiz_admin": [
+        "C02"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ce art. 69.1",
+      "texto_comprobado": "ce art. 69.1",
+      "nivel": "normal",
+      "huella": "65116718f2b49ab3"
+    },
+    "explicacion": "Art. 69.1 CE: el Senado es la Cámara de representación territorial."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-009",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 9,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "La ley regulará un procedimiento para producir la inmediata puesta a disposición judicial de toda persona detenida ilegalmente llamado (artículo 17 CE):",
+    "opciones": {
+      "a": "De detención ilegal.",
+      "b": "De detención legal.",
+      "c": "De protección judicial.",
+      "d": "De “habeas corpus”."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "17",
+        "version_boe": "19781229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C01"
+      ],
+      "dipucadiz_admin": [
+        "C01"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ce art. 17.4",
+      "texto_comprobado": "ce art. 17.4",
+      "nivel": "normal",
+      "huella": "d020e10433dfbb72"
+    },
+    "explicacion": "Art. 17.4 CE: la ley regulará un procedimiento de «habeas corpus» para producir la inmediata puesta a disposición judicial de toda persona detenida ilegalmente."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-010",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 10,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El Congreso de los Diputados puede exigir la responsabilidad política del Gobierno mediante la adopción por mayoría absoluta de (artículo 113 CE):",
+    "opciones": {
+      "a": "La cuestión de confianza.",
+      "b": "La dimisión en bloque del Gobierno.",
+      "c": "La moción de censura.",
+      "d": "Interpelaciones y preguntas."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "113",
+        "version_boe": "19781229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C02"
+      ],
+      "dipucadiz_admin": [
+        "C03"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ce art. 113.1",
+      "texto_comprobado": "ce art. 113.1",
+      "nivel": "normal",
+      "huella": "f78e26548f744705"
+    },
+    "explicacion": "Art. 113.1 CE: el Congreso puede exigir la responsabilidad política del Gobierno mediante la adopción por mayoría absoluta de la moción de censura."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-011",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 11,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Las actuaciones judiciales (artículo 120 CE):",
+    "opciones": {
+      "a": "Serán privadas, con las excepciones que prevean las leyes de procedimiento.",
+      "b": "Serán televisadas, con las excepciones que prevean las leyes de procedimiento.",
+      "c": "Serán restringidas, con las excepciones que prevean las leyes de procedimiento.",
+      "d": "Serán públicas, con las excepciones que prevean las leyes de procedimiento."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "120",
+        "version_boe": "19781229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C02"
+      ],
+      "dipucadiz_admin": [
+        "C03"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ce art. 120.1",
+      "texto_comprobado": "ce art. 120.1",
+      "nivel": "normal",
+      "huella": "42e55dfe58242b4a"
+    },
+    "explicacion": "Art. 120.1 CE: las actuaciones judiciales serán públicas, con las excepciones que prevean las leyes de procedimiento."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-012",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 12,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Si una Comunidad Autónoma no cumpliere las obligaciones que la Constitución u otras leyes le impongan, o actuare de forma que atente gravemente al interés general de España, el Gobierno, previo requerimiento al Presidente de la Comunidad Autónoma, en el caso de no ser atendido podrá adoptar las medidas necesarias para obligar a aquélla al cumplimiento forzoso de dichas obligaciones o para la protección del mencionado interés general (artículo 155 CE):",
+    "opciones": {
+      "a": "Con la aprobación por mayoría absoluta del Senado.",
+      "b": "Con la aprobación por mayoría absoluta del Congreso de los Diputados.",
+      "c": "Con la aprobación por mayoría absoluta de las Cortes Generales.",
+      "d": "Con la aprobación de una ley orgánica."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "155",
+        "version_boe": "19781229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C03"
+      ],
+      "dipucadiz_admin": [
+        "C04"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ce art. 155.1",
+      "texto_comprobado": "ce art. 155.1",
+      "nivel": "normal",
+      "huella": "5c404fb386e6d79a"
+    },
+    "explicacion": "Art. 155.1 CE: el Gobierno puede adoptar las medidas necesarias, previo requerimiento al Presidente de la Comunidad Autónoma, con la aprobación por mayoría absoluta del Senado."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-013",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 13,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el Estatuto de Autonomía de Andalucía, se reconoce el derecho a declarar la voluntad vital anticipada que deberá respetarse:",
+    "opciones": {
+      "a": "En los términos que establezca el Reglamento que dicte el Consejo de Gobierno.",
+      "b": "En los términos que establezca la ley.",
+      "c": "En los términos que establezca la Constitución.",
+      "d": "En los términos que establezca el Decreto del Consejero competente."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "eaa",
+        "articulo": "20"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente"
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-014",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 14,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "No se encuentra entre los deberes recogidos para todas las personas por el Estatuto de Autonomía de Andalucía:",
+    "opciones": {
+      "a": "Contribuir al sostenimiento del gasto público en función de sus ingresos.",
+      "b": "Conservar el medio ambiente.",
+      "c": "Colaborar en las situaciones de emergencia.",
+      "d": "Contribuir económicamente al total de costes de la enseñanza obligatoria de sus hijos."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "eaa",
+        "articulo": "36"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente"
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-015",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 15,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el Estatuto de Autonomía de Andalucía, corresponde a la Comunidad Autónoma, en materia de enseñanza universitaria, sin perjuicio de la autonomía universitaria, la competencia exclusiva sobre:",
+    "opciones": {
+      "a": "La aprobación de los Reglamentos de funcionamiento de los Departamentos.",
+      "b": "La gestión de los procesos de acceso a las Facultades.",
+      "c": "El marco jurídico de los títulos propios de las universidades.",
+      "d": "La elección del Rector."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "eaa",
+        "articulo": "53",
+        "version_boe": "20070320"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C04"
+      ],
+      "dipucadiz_admin": [
+        "C05"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: eaa art. 53.1.e (versión 20070320)",
+      "texto_comprobado": "eaa art. 53.1.e (versión 20070320)",
+      "nivel": "normal",
+      "huella": "729698dfb20b3f5d"
+    },
+    "explicacion": "Art. 53.1.e EAA: la Comunidad tiene competencia exclusiva sobre el marco jurídico de los títulos propios de las universidades. La aprobación de estatutos (c) afecta a las universidades, no a reglamentos de departamentos; el acceso se limita a su coordinación (d); la elección del Rector es autonomía universitaria."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-016",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 16,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según la Ley Orgánica 3/2007 de 22 de marzo para la igualdad efectiva de mujeres y hombres, en su art. 5, se establece que NO constituirá discriminación en el acceso al empleo una diferencia de trato basada en una característica relacionada con el sexo cuando:",
+    "opciones": {
+      "a": "Debido a la naturaleza de las actividades profesionales concretas o al contexto en el que se lleven a cabo, dicha característica constituya un requisito profesional esencial y determinante, siempre y cuando el objetivo sea legítimo y el requisito proporcionado.",
+      "b": "Dicha diferencia de trato no pueda determinarse con claridad y siempre y cuando el objetivo que se persiga en su aplicación sea legítimo y proporcionado.",
+      "c": "Dicha diferencia no afecte a la integridad moral del trabajador/a y constituya un requisito necesario para el desempeño de actividades profesionales concretas, según los criterios establecidos por la empresa o Administración Pública de que se trate.",
+      "d": "Cualquier diferencia de trato basada en una característica relacionada con el sexo, constituye siempre una discriminación en el acceso al empleo."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "lo3-2007",
+        "articulo": "5",
+        "version_boe": "20070323"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C10"
+      ],
+      "dipucadiz_admin": [
+        "C12"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: lo3-2007 art. 5",
+      "texto_comprobado": "lo3-2007 art. 5",
+      "nivel": "normal",
+      "huella": "8a1366d32f2c14dd"
+    },
+    "explicacion": "Art. 5 LO 3/2007: no constituye discriminación en el acceso al empleo la diferencia de trato basada en una característica relacionada con el sexo cuando, por la naturaleza de la actividad o su contexto, constituya un requisito profesional esencial y determinante, siempre que el objetivo sea legítimo y el requisito proporcionado."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-017",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 17,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "La LO 3/2007 para la igualdad efectiva de mujeres y hombres determina en su art. 6 las formas de discriminación por razón de sexo, que podrán ser:",
+    "opciones": {
+      "a": "Abierta y directa.",
+      "b": "Directa e indirecta.",
+      "c": "Objetiva y subjetiva.",
+      "d": "Real y demostrable."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "lo3-2007",
+        "articulo": "6",
+        "version_boe": "20070323"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C10"
+      ],
+      "dipucadiz_admin": [
+        "C12"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: lo3-2007 art. 6",
+      "texto_comprobado": "lo3-2007 art. 6",
+      "nivel": "normal",
+      "huella": "21c8910cb5389796"
+    },
+    "explicacion": "Art. 6 LO 3/2007: la discriminación por razón de sexo puede ser directa (6.1) o indirecta (6.2)."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-018",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 18,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "En cuanto a las consecuencias jurídicas de las conductas discriminatorias, la LO 3/2007 para la igualdad efectiva de mujeres y hombres, determina que:",
+    "opciones": {
+      "a": "Los actos y las cláusulas de los negocios jurídicos que constituyan o causen discriminación por razón de sexo se considerarán anulables y sin efectos, pudiendo dar lugar a responsabilidad a través de un sistema de reparaciones o indemnizaciones.",
+      "b": "Los actos y las cláusulas de los negocios jurídicos que constituyan o causen discriminación por razón de sexo se considerarán anulables, pudiendo esos actos tener efectos si se implanta un sistema eficaz y disuasorio de sanciones que prevenga la realización de conductas discriminatorias.",
+      "c": "Los actos y las cláusulas de los negocios jurídicos que constituyan o causen discriminación por razón de sexo se considerarán nulos y sin efecto, y darán lugar a responsabilidad a través de un sistema de reparaciones o indemnizaciones.",
+      "d": "Los actos y las cláusulas de los negocios jurídicos que constituyan o causen discriminación por razón de sexo no darán lugar a responsabilidad alguna."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "lo3-2007",
+        "articulo": "10",
+        "version_boe": "20070323"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C10"
+      ],
+      "dipucadiz_admin": [
+        "C12"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: lo3-2007 art. 10",
+      "texto_comprobado": "lo3-2007 art. 10",
+      "nivel": "normal",
+      "huella": "fd547b85f4099b2e"
+    },
+    "explicacion": "Art. 10 LO 3/2007: los actos y cláusulas de negocios jurídicos que constituyan o causen discriminación por razón de sexo se consideran nulos y sin efecto, y dan lugar a responsabilidad mediante reparaciones o indemnizaciones reales, efectivas y proporcionadas."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-019",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 19,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "En cuanto a la “prueba” la LO 3/2007 para la igualdad efectiva entre mujeres y hombres, establece en su art. 13 lo siguiente:",
+    "opciones": {
+      "a": "En aquellos procedimientos en los que las alegaciones de la parte actora se fundamenten en actuaciones discriminatorias, por razón de sexo, corresponderá a la persona demandada probar la ausencia de discriminación en las medidas adoptadas y su proporcionalidad.",
+      "b": "En aquellos procedimientos en los que las alegaciones de la parte actora se fundamenten en actuaciones discriminatorias, por razón de sexo, corresponderá al propio demandante, probar que ha existido discriminación por razón de sexo en su contra.",
+      "c": "A los efectos de la prueba, el órgano judicial estará obligado a solicitar un informe o dictamen de los organismos públicos competentes.",
+      "d": "Lo establecido en la LO 3/2007 con respecto a la prueba, se aplicará también en los procesos penales."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "lo3-2007",
+        "articulo": "13",
+        "version_boe": "20070323"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C10"
+      ],
+      "dipucadiz_admin": [
+        "C12"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: lo3-2007 art. 13",
+      "texto_comprobado": "lo3-2007 art. 13",
+      "nivel": "normal",
+      "huella": "532d66971bcb90d9"
+    },
+    "explicacion": "Art. 13.1 LO 3/2007: cuando las alegaciones del actor se fundamenten en actuaciones discriminatorias por razón de sexo y aporte indicios fundados, corresponde al demandado probar la ausencia de discriminación y la proporcionalidad de las medidas. Se excluye el proceso penal (13.3)."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-020",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 20,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "En cuanto al tratamiento de datos basado en el consentimiento del afectado y según establece la LO 3/2018 de 5 de diciembre de protección de datos personales y garantía de los derechos digitales (art. 6):",
+    "opciones": {
+      "a": "Se entiende por consentimiento del afectado toda manifestación de voluntad libre, específica, informada e inequívoca por la que éste acepta, ya sea mediante una declaración o una clara acción afirmativa, el tratamiento de datos personales que le conciernen.",
+      "b": "Sólo es necesario el consentimiento del afectado para el uso de datos personales donde aparezca el domicilio y documento de identidad de éste, pudiendo utilizarse cualquier otro tipo de datos para expedientes dentro del ámbito de la Administración Pública.",
+      "c": "Se entiende por consentimiento del afectado toda manifestación de voluntad de carácter general, de tal manera que pueda deducirse que acepta el uso de sus datos personales por tiempo indeterminado y exclusivamente para un objetivo basado en el bien general.",
+      "d": "La LO 3/2018 de 5 de diciembre de protección de datos personales y garantía de los derechos digitales, deja la regulación del consentimiento del afectado a un posible desarrollo reglamentario."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "lopdgdd",
+        "articulo": "6",
+        "version_boe": "20181206"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E13"
+      ],
+      "dipucadiz_admin": [
+        "E26"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: lopdgdd art. 6.1",
+      "texto_comprobado": "lopdgdd art. 6.1",
+      "nivel": "normal",
+      "huella": "aba954061d5e1a34"
+    },
+    "explicacion": "Art. 6.1 LOPDGDD: se entiende por consentimiento toda manifestación de voluntad libre, específica, informada e inequívoca por la que el afectado acepta, mediante declaración o clara acción afirmativa, el tratamiento de sus datos."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-021",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 21,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Con respecto al consentimiento de los menores de edad para el tratamiento de los datos personales que les afecten, la LO 3/2018 de 5 de diciembre de protección de datos personales y garantía de los derechos digitales, establece que (art. 7):",
+    "opciones": {
+      "a": "El tratamiento de los datos personales de un menor de edad únicamente podrá fundarse en su consentimiento cuando sea mayor de dieciséis años.",
+      "b": "El tratamiento de los datos personales de un menor de edad únicamente podrá fundarse en su consentimiento cuando sea mayor de catorce años.",
+      "c": "El tratamiento de los datos personales de un menor de edad únicamente podrá fundarse en su consentimiento cuando sea mayor de quince años.",
+      "d": "El tratamiento de los datos personales de un menor de edad únicamente podrá fundarse en su consentimiento cuando sea mayor de diecisiete años."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "lopdgdd",
+        "articulo": "7",
+        "version_boe": "20181206"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E13"
+      ],
+      "dipucadiz_admin": [
+        "E26"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: lopdgdd art. 7.1",
+      "texto_comprobado": "lopdgdd art. 7.1",
+      "nivel": "normal",
+      "huella": "412238130f3dc953"
+    },
+    "explicacion": "Art. 7.1 LOPDGDD: el tratamiento de datos de un menor solo puede fundarse en su consentimiento cuando sea mayor de catorce años."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-022",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 22,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "En relación con el ejercicio de los derechos reconocidos en el Título III, Capítulo II (Ejercicio de los derechos) por la LO 3/2018 de 5 de diciembre de protección de datos personales y garantía de los derechos digitales, será obligación del responsable del tratamiento de datos (art. 12):",
+    "opciones": {
+      "a": "Informar al afectado sobre los medios a su disposición para ejercer los derechos que le corresponden, pudiéndosele denegar dichos derechos si el afectado opta por utilizar un medio distinto.",
+      "b": "Informar al afectado sobre los medios a su disposición para ejercer los derechos que le corresponden, siendo decisión del responsable del tratamiento de datos el medio concreto que vaya a utilizarse.",
+      "c": "Informar al afectado sobre los medios a su disposición para ejercer los derechos que le corresponden, no pudiéndosele denegar dichos derechos por el solo motivo de optar el afectado por otro medio.",
+      "d": "Informar al afectado de que el ejercicio de sus derechos solo podrá realizarse directamente y no a través de representante legal o voluntario."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "lopdgdd",
+        "articulo": "12",
+        "version_boe": "20181206"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E13"
+      ],
+      "dipucadiz_admin": [
+        "E26"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Art. 12 LOPDGDD no descargado en fuentes/leyes/lopdgdd (solo constan otros bloques); referencia sin comprobar contra texto local.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: lopdgdd art. 12 (versión 20181206)",
+      "texto_comprobado": "lopdgdd art. 12 (versión 20181206)",
+      "nivel": "normal",
+      "huella": "404c879f680af4b6"
+    },
+    "explicacion": "Art. 12.4 LOPDGDD: el responsable debe informar al afectado sobre los medios para ejercer sus derechos, y el ejercicio no puede denegarse por el solo motivo de optar el afectado por otro medio."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-023",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 23,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 8 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público:",
+    "opciones": {
+      "a": "La delegación de competencias, las encomiendas de gestión, la delegación de firma y la avocación no suponen alteración de la titularidad de la competencia, aunque sí de los elementos determinantes de su ejercicio que en cada caso se prevén.",
+      "b": "Las encomiendas de gestión, la delegación de firma y la suplencia suponen alteración de la titularidad de la competencia, así como de los elementos determinantes de su ejercicio que en cada caso se prevén.",
+      "c": "La delegación de competencias, las encomiendas de gestión, la delegación de firma y la suplencia no suponen alteración de la titularidad de la competencia, aunque sí de los elementos determinantes de su ejercicio que en cada caso se prevén.",
+      "d": "Las encomiendas de gestión, la delegación de firma y la avocación suponen alteración de la titularidad de la competencia, así como de los elementos determinantes de su ejercicio que en cada caso se prevén."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley40-2015",
+        "articulo": "8"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente"
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-024",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 24,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "En el artículo 10 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público se establece en relación a la avocación:",
+    "opciones": {
+      "a": "En los supuestos de delegación de competencias en órganos no dependientes jerárquicamente, el conocimiento de un asunto podrá ser avocado únicamente por el órgano delegante.",
+      "b": "En los supuestos de delegación de competencias en órganos dependientes jerárquicamente, el conocimiento de un asunto podrá ser avocado únicamente por el órgano delegante.",
+      "c": "En los supuestos de delegación de competencias en órganos no dependientes jerárquicamente, el conocimiento de un asunto podrá ser avocado por cualquier órgano superior.",
+      "d": "En los supuestos de delegación de competencias en órganos no dependientes jerárquicamente, el conocimiento de un asunto no podrá ser avocado en ningún caso."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley40-2015",
+        "articulo": "10"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente"
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-025",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 25,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 13 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, en la forma que disponga cada Administración Pública, los titulares de los órganos administrativos podrán ser suplidos temporalmente en los supuestos de:",
+    "opciones": {
+      "a": "Vacante, ausencia o enfermedad, así como en los casos en que haya sido declarada su abstención o recusación, y otros casos previstos en la norma.",
+      "b": "Vacante, ausencia o enfermedad, exclusivamente.",
+      "c": "Sólo en los casos en los que haya sido declarada su abstención o recusación.",
+      "d": "Vacante, ausencia o enfermedad, así como en los casos en que haya sido declarada su abstención o recusación."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ley40-2015",
+        "articulo": "13"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente"
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-026",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 26,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "En relación al artículo 17 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, para la válida constitución del órgano, a efectos de la celebración de sesiones, deliberaciones y toma de acuerdos se requerirá:",
+    "opciones": {
+      "a": "La asistencia presencial en todo caso del Presidente y Secretario o en su caso, de quienes les suplan, y la de la mitad, al menos, de sus miembros.",
+      "b": "La asistencia, presencial o a distancia, del Presidente y Secretario o en su caso, de quienes les suplan, y la de la mitad, al menos, de sus miembros.",
+      "c": "La asistencia presencial en todo caso del Presidente y Secretario o en su caso, de quienes les suplan, y la de un tercio, al menos, de sus miembros.",
+      "d": "La asistencia, presencial o a distancia, del Presidente y Secretario o en su caso, de quienes les suplan, y la de un tercio, al menos, de sus miembros."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley40-2015",
+        "articulo": "17",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E07"
+      ],
+      "dipucadiz_admin": [
+        "E13"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ley40-2015 art. 17",
+      "texto_comprobado": "ley40-2015 art. 17",
+      "nivel": "normal",
+      "huella": "b8c41ad4437dea40"
+    },
+    "explicacion": "Art. 17.1 Ley 40/2015: para la válida constitución del órgano colegiado se requiere la asistencia, presencial o a distancia, del Presidente y el Secretario (o quienes les suplan) y de la mitad, al menos, de sus miembros."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-027",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 27,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 24 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, si el recusado niega la causa de recusación:",
+    "opciones": {
+      "a": "El superior resolverá en el plazo de cinco días, previos los informes y comprobaciones que considere oportunos.",
+      "b": "El superior resolverá en el plazo de tres días, previos los informes y comprobaciones que considere oportunos.",
+      "c": "El superior acordará su sustitución acto seguido.",
+      "d": "El superior resolverá en el plazo de diez días, previos los informes y comprobaciones que considere oportunos."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley40-2015",
+        "articulo": "24",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": [
+        "E21"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ley40-2015 art. 24.2",
+      "texto_comprobado": "ley40-2015 art. 24.2",
+      "nivel": "normal",
+      "huella": "a55dcd9438f15744"
+    },
+    "explicacion": "Art. 24.2 Ley 40/2015: si el recusado niega la causa de recusación, el superior resolverá en el plazo de tres días, previos los informes y comprobaciones oportunos."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-028",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 28,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 38 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, la sede electrónica es aquella dirección electrónica, disponible para los ciudadanos a través de redes de telecomunicaciones, cuya titularidad puede corresponder a:",
+    "opciones": {
+      "a": "Entidades de Derecho Público.",
+      "b": "Uno o varios organismos públicos.",
+      "c": "Una Administración Pública.",
+      "d": "Todas las respuestas anteriores son correctas."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ley40-2015",
+        "articulo": "38",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E11"
+      ],
+      "dipucadiz_admin": []
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ley40-2015 art. 38.1",
+      "texto_comprobado": "ley40-2015 art. 38.1",
+      "nivel": "normal",
+      "huella": "a6a60e124a05e20a"
+    },
+    "explicacion": "Art. 38.1 Ley 40/2015: la sede electrónica es una dirección electrónica cuya titularidad corresponde a una Administración Pública, o a uno o varios organismos públicos o entidades de Derecho público. Las tres opciones son ciertas."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-029",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 29,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "De acuerdo con el artículo 41 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, se entiende por actuación administrativa automatizada:",
+    "opciones": {
+      "a": "Cualquier acto o actuación realizada íntegramente a través de medios electrónicos por una Administración Pública en el marco de un procedimiento administrativo y en la que no haya intervenido de forma directa un empleado público.",
+      "b": "Cualquier acto o actuación realizada por un interesado obligado a relacionarse con la Administración Pública por medios electrónicos.",
+      "c": "Cualquier acto o actuación realizada mayoritariamente a través de medios electrónicos por una Administración Pública en el marco de un procedimiento administrativo, aunque haya intervenido de forma directa un empleado público.",
+      "d": "Cualquier acto o actuación realizada íntegramente por un funcionario del Registro de Funcionarios Habilitados."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley40-2015",
+        "articulo": "41",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E11"
+      ],
+      "dipucadiz_admin": [
+        "E01"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ley40-2015 art. 41",
+      "texto_comprobado": "ley40-2015 art. 41",
+      "nivel": "normal",
+      "huella": "0cbd1e1f0917fc28"
+    },
+    "explicacion": "Art. 41.1 Ley 40/2015: actuación administrativa automatizada es cualquier acto o actuación realizada íntegramente a través de medios electrónicos por una Administración en un procedimiento y en la que no haya intervenido de forma directa un empleado público."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-030",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 30,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 43 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, en relación a la firma electrónica del personal al servicio de las Administraciones Públicas:",
+    "opciones": {
+      "a": "Las Administraciones Públicas no podrán determinar los sistemas de firma electrónica que debe utilizar su personal.",
+      "b": "Los sistemas de firma electrónica podrán identificar de forma conjunta al titular del puesto de trabajo o cargo y a la Administración u órgano en la que presta sus servicios.",
+      "c": "Los sistemas de firma electrónica nunca podrán referirse sólo al número de identificación profesional del empleado público.",
+      "d": "Todas las respuestas anteriores son correctas."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley40-2015",
+        "articulo": "43",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E11"
+      ],
+      "dipucadiz_admin": [
+        "E01"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ley40-2015 art. 43.2",
+      "texto_comprobado": "ley40-2015 art. 43.2",
+      "nivel": "normal",
+      "huella": "81d758119281641b"
+    },
+    "explicacion": "Art. 43.2 Ley 40/2015: cada Administración determina los sistemas de firma electrónica de su personal, que pueden identificar conjuntamente al titular del puesto y a la Administración u órgano. Por razones de seguridad pública, pueden referirse solo al número de identificación profesional, por lo que la c) es falsa."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-031",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 31,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "De acuerdo con el artículo 5 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, se podrá presumir la representación del interesado para:",
+    "opciones": {
+      "a": "Presentar comunicaciones.",
+      "b": "Actos y gestiones de mero trámite.",
+      "c": "Formular solicitudes.",
+      "d": "Todas las respuestas anteriores son correctas."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "5",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E11"
+      ],
+      "dipucadiz_admin": [
+        "E01"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ley39-2015 art. 5.3",
+      "texto_comprobado": "ley39-2015 art. 5.3",
+      "nivel": "normal",
+      "huella": "9fdf3cbd9a44c4cd"
+    },
+    "explicacion": "Art. 5.3 LPAC: para formular solicitudes, presentar comunicaciones, etc., hay que acreditar la representación; solo se presume en los actos y gestiones de mero trámite."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-032",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 32,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 6 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, los poderes que se inscriban en los registros electrónicos de apoderamientos, tendrán una validez determinada máxima de:",
+    "opciones": {
+      "a": "Tres años a contar desde la fecha de inscripción, pudiendo prorrogarse como máximo por otros tres.",
+      "b": "Cinco años a contar desde la fecha de inscripción, pudiendo prorrogarse como máximo por otros tres.",
+      "c": "Cinco años a contar desde la fecha de inscripción, pudiendo prorrogarse como máximo por otros cinco.",
+      "d": "Tres años a contar desde la fecha de inscripción, pudiendo prorrogarse como máximo por otro año más."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "6",
+        "version_boe": "20180622"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E11"
+      ],
+      "dipucadiz_admin": [
+        "E01"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ley39-2015 art. 6.4",
+      "texto_comprobado": "ley39-2015 art. 6.4",
+      "nivel": "normal",
+      "huella": "439e41e4ae7b04d4"
+    },
+    "explicacion": "Art. 6.4 LPAC: los poderes inscritos en el registro electrónico de apoderamientos tienen una validez máxima de cinco años desde la inscripción, prorrogables por otros cinco."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-033",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 33,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "De acuerdo con lo establecido en el artículo 14 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, en todo caso, estarán obligados a relacionarse a través de medios electrónicos con las Administraciones Públicas para la realización de cualquier trámite de un procedimiento administrativo, al menos, los siguientes sujetos:",
+    "opciones": {
+      "a": "Los notarios, para los trámites y actuaciones que realicen con las Administraciones Públicas en el ejercicio de dicha actividad profesional.",
+      "b": "Las entidades sin personalidad jurídica.",
+      "c": "Las personas jurídicas.",
+      "d": "Todas las respuestas anteriores son correctas."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "14",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E11"
+      ],
+      "dipucadiz_admin": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ley39-2015 art. 14.2",
+      "texto_comprobado": "ley39-2015 art. 14.2",
+      "nivel": "normal",
+      "huella": "d9d8c251fe8fab35"
+    },
+    "explicacion": "Art. 14.2 LPAC: están obligados a relacionarse electrónicamente, en todo caso, las personas jurídicas, las entidades sin personalidad jurídica y los notarios (en el ejercicio de su función pública), entre otros. Las tres opciones son ciertas."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-034",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 34,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según lo establecido en el artículo 21 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, cuando las normas reguladoras de los procedimientos no fijen el plazo máximo para resolver, éste será de:",
+    "opciones": {
+      "a": "Seis meses.",
+      "b": "Tres meses.",
+      "c": "Nueve meses.",
+      "d": "Un mes."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "21",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E08"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ley39-2015 art. 21.3",
+      "texto_comprobado": "ley39-2015 art. 21.3",
+      "nivel": "normal",
+      "huella": "7a5948f842f3802f"
+    },
+    "explicacion": "Art. 21.3 LPAC: si la norma no fija el plazo máximo para resolver, este es de tres meses."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-035",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 35,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "De acuerdo con el artículo 33 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, contra el acuerdo que declare la aplicación de la tramitación de urgencia de un procedimiento, se podrá interponer:",
+    "opciones": {
+      "a": "Recurso potestativo de reposición.",
+      "b": "Recurso de alzada.",
+      "c": "No cabrá interponer recurso alguno contra dicho acuerdo.",
+      "d": "Recurso extraordinario de revisión."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "33",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E03"
+      ],
+      "dipucadiz_admin": [
+        "E06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ley39-2015 art. 33.2",
+      "texto_comprobado": "ley39-2015 art. 33.2",
+      "nivel": "normal",
+      "huella": "fcf1a04d7cd88519"
+    },
+    "explicacion": "Art. 33.2 LPAC: contra el acuerdo que declare la aplicación de la tramitación de urgencia no cabe recurso alguno."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-036",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 36,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 37 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, las resoluciones administrativas de carácter particular podrán vulnerar lo establecido en una disposición de carácter general:",
+    "opciones": {
+      "a": "En ningún caso.",
+      "b": "Sólo cuando aquellas procedan de un órgano de igual o superior jerarquía al que dictó la disposición general.",
+      "c": "Sólo cuando aquellas procedan de un órgano de superior jerarquía al que dictó la disposición general.",
+      "d": "Cuando el órgano que dicte la resolución administrativa de carácter particular lo considere conveniente."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "37",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E05"
+      ],
+      "dipucadiz_admin": [
+        "E03"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ley39-2015 art. 37.2",
+      "texto_comprobado": "ley39-2015 art. 37.2",
+      "nivel": "normal",
+      "huella": "41001889fed53be4"
+    },
+    "explicacion": "Art. 37.2 LPAC: las resoluciones de carácter particular no pueden vulnerar una disposición general, aunque procedan de un órgano de igual o superior jerarquía al que la dictó (inderogabilidad singular)."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-037",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 37,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "En relación al artículo 41 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, las Administraciones podrán establecer reglamentariamente la obligación de practicar electrónicamente las notificaciones:",
+    "opciones": {
+      "a": "En todo caso.",
+      "b": "Para determinados procedimientos y para ciertos colectivos de personas físicas.",
+      "c": "Siempre que éstas contengan medios de pago a favor de los obligados, tales como cheques.",
+      "d": "En las que el acto a notificar vaya acompañado de elementos que no sean susceptibles de conversión en formato electrónico."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "41",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E05"
+      ],
+      "dipucadiz_admin": [
+        "E03"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ley39-2015 art. 41.1",
+      "texto_comprobado": "ley39-2015 art. 41.1",
+      "nivel": "normal",
+      "huella": "d5f298507cd90bf4"
+    },
+    "explicacion": "Art. 41.1 LPAC: las Administraciones pueden establecer reglamentariamente la obligación de notificar electrónicamente para determinados procedimientos y ciertos colectivos de personas físicas con acceso y disponibilidad de medios electrónicos."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-038",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 38,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 43 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, cuando la notificación por medios electrónicos sea de carácter obligatorio, o haya sido expresamente elegida por el interesado, se entenderá rechazada cuando hayan transcurrido:",
+    "opciones": {
+      "a": "Diez días naturales desde la puesta a disposición de la notificación en la sede electrónica de la Administración u Organismo actuante sin que se acceda a su contenido.",
+      "b": "Cinco días naturales desde la puesta a disposición de la notificación en la sede electrónica de la Administración u Organismo actuante sin que se acceda a su contenido.",
+      "c": "Cinco días hábiles desde la puesta a disposición de la notificación en la sede electrónica de la Administración u Organismo actuante sin que se acceda a su contenido.",
+      "d": "Diez días hábiles desde la puesta a disposición de la notificación en la sede electrónica de la Administración u Organismo actuante sin que se acceda a su contenido."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "43",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E05"
+      ],
+      "dipucadiz_admin": [
+        "E03"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ley39-2015 art. 43.2",
+      "texto_comprobado": "ley39-2015 art. 43.2",
+      "nivel": "normal",
+      "huella": "eb7b62bed76cbecf"
+    },
+    "explicacion": "Art. 43.2 LPAC: la notificación electrónica obligatoria o elegida se entiende rechazada cuando transcurren diez días naturales desde su puesta a disposición sin acceder a su contenido."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-039",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 39,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "De acuerdo con lo dispuesto en el artículo 47 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, son actos nulos de pleno derecho:",
+    "opciones": {
+      "a": "Los dictados por órgano manifiestamente incompetente por razón del territorio.",
+      "b": "Los que tengan un contenido imposible.",
+      "c": "Los dictados por órgano manifiestamente incompetente por razón de la materia.",
+      "d": "Todas las respuestas anteriores son correctas."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "47",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E05"
+      ],
+      "dipucadiz_admin": [
+        "E04"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ley39-2015 art. 47.1",
+      "texto_comprobado": "ley39-2015 art. 47.1",
+      "nivel": "normal",
+      "huella": "9699d7f486cc663e"
+    },
+    "explicacion": "Art. 47.1 LPAC: son nulos los actos dictados por órgano manifiestamente incompetente por razón de la materia o del territorio (b) y los de contenido imposible (c). Las tres opciones son ciertas."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-040",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 40,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "De acuerdo con el artículo 68 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, el plazo de subsanación de solicitudes es de:",
+    "opciones": {
+      "a": "Diez días, pudiendo ser ampliado hasta diez días más en determinados casos.",
+      "b": "Diez días, pudiendo ser ampliado hasta cinco días en determinados casos.",
+      "c": "Diez días, pudiendo ser ampliado sólo en procedimientos selectivos o de concurrencia competitiva.",
+      "d": "Diez días, no pudiendo ampliarse en ningún caso."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "68",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ley39-2015 art. 68",
+      "texto_comprobado": "ley39-2015 art. 68",
+      "nivel": "normal",
+      "huella": "22c1b549c7307555"
+    },
+    "explicacion": "Art. 68.1 y 68.2 LPAC: plazo de diez días para subsanar, ampliable hasta cinco días si la aportación presenta dificultades especiales, salvo en procedimientos selectivos o de concurrencia competitiva."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-041",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 41,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "De acuerdo con el artículo 80 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, salvo disposición expresa en contrario, los informes emitidos durante la instrucción de un procedimiento serán:",
+    "opciones": {
+      "a": "Facultativos y vinculantes.",
+      "b": "Facultativos y no vinculantes.",
+      "c": "Preceptivos y vinculantes.",
+      "d": "Preceptivos y no vinculantes."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "80",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E07"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ley39-2015 art. 80.1",
+      "texto_comprobado": "ley39-2015 art. 80.1",
+      "nivel": "normal",
+      "huella": "d833ffeaa38ac618"
+    },
+    "explicacion": "Art. 80.1 LPAC: salvo disposición expresa en contrario, los informes son facultativos y no vinculantes."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-042",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 42,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 95 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, en los procedimientos iniciados a solicitud del interesado, cuando se produzca su paralización por causa imputable al mismo, la Administración le advertirá que se producirá la caducidad del procedimiento en el transcurso de:",
+    "opciones": {
+      "a": "Un mes.",
+      "b": "Seis meses.",
+      "c": "Tres meses.",
+      "d": "Nunca se puede producir la caducidad de un procedimiento iniciado a solicitud de un interesado."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "95",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E08"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ley39-2015 art. 95.1",
+      "texto_comprobado": "ley39-2015 art. 95.1",
+      "nivel": "normal",
+      "huella": "5356b7cb22f8ce9a"
+    },
+    "explicacion": "Art. 95.1 LPAC: en procedimientos iniciados a solicitud, si se paraliza por causa imputable al interesado, la Administración le advierte de que transcurridos tres meses se producirá la caducidad."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-043",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 43,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 114 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, ponen fin a la vía administrativa:",
+    "opciones": {
+      "a": "Las resoluciones de los órganos administrativos, en todo caso.",
+      "b": "Las resoluciones de los recursos de alzada.",
+      "c": "Los acuerdos, pactos, convenios o contratos, en todo caso.",
+      "d": "Todas las respuestas anteriores son correctas."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "114",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E06"
+      ],
+      "dipucadiz_admin": [
+        "E09"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ley39-2015 art. 114.1",
+      "texto_comprobado": "ley39-2015 art. 114.1",
+      "nivel": "normal",
+      "huella": "469b74ad4a7d1b28"
+    },
+    "explicacion": "Art. 114.1 LPAC: ponen fin a la vía administrativa, entre otras, las resoluciones de los recursos de alzada. No lo hacen «en todo caso» las resoluciones de los órganos administrativos (solo las de los que carecen de superior jerárquico)."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-044",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 44,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El art.9.1 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, establece que son funcionarios de carrera quienes, en virtud de nombramiento legal, están vinculados a una Administración Pública por una relación estatutaria regulada por el Derecho Administrativo para el desempeño de servicios profesionales retribuidos de carácter…:",
+    "opciones": {
+      "a": "Fijo.",
+      "b": "Firme.",
+      "c": "Estable.",
+      "d": "Permanente."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "9",
+        "apartado": "1",
+        "version_boe": "20151031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E01"
+      ],
+      "dipucadiz_admin": [
+        "E16"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: trebep art. 9.1",
+      "texto_comprobado": "trebep art. 9.1",
+      "nivel": "normal",
+      "huella": "fefecaf0b85c285b"
+    },
+    "explicacion": "Art. 9.1 TREBEP: funcionarios de carrera son quienes tienen una relación estatutaria regulada por el Derecho Administrativo para servicios profesionales retribuidos de carácter permanente."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-045",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 45,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el art.10.2 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, los principios que rigen los procedimientos de selección de personal funcionario interino son los principios de:",
+    "opciones": {
+      "a": "Igualdad, mérito, capacidad, publicidad y objetividad.",
+      "b": "Igualdad, mérito, capacidad, publicidad y celeridad.",
+      "c": "Igualdad, capacidad, publicidad, objetividad y celeridad.",
+      "d": "Igualdad, mérito, capacidad, legalidad y celeridad."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "10",
+        "apartado": "2",
+        "version_boe": "20211229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E01"
+      ],
+      "dipucadiz_admin": [
+        "E16"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: trebep art. 10.2 (versión 20211229)",
+      "texto_comprobado": "trebep art. 10.2 (versión 20211229)",
+      "nivel": "normal",
+      "huella": "4a0de6c053b3848f"
+    },
+    "explicacion": "Art. 10.2 TREBEP: la selección de funcionarios interinos se rige por los principios de igualdad, mérito, capacidad, publicidad y celeridad."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-046",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 46,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el art.11.1 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, en función de la duración del contrato del personal laboral, éste podrá ser:",
+    "opciones": {
+      "a": "Fijo, por tiempo indefinido o temporal.",
+      "b": "Fijo, por tiempo definido o temporal.",
+      "c": "Fijo, fijo discontinuo o temporal.",
+      "d": "Fijo, por tiempo indefinido o discontinuo."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "11",
+        "apartado": "1",
+        "version_boe": "20211229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E01"
+      ],
+      "dipucadiz_admin": [
+        "E16"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: trebep art. 11.1",
+      "texto_comprobado": "trebep art. 11.1",
+      "nivel": "normal",
+      "huella": "c4b9f31790eccd13"
+    },
+    "explicacion": "Art. 11.1 TREBEP: en función de la duración del contrato, el personal laboral puede ser fijo, por tiempo indefinido o temporal."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-047",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 47,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el art. 14.g) del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, ¿cuándo podrán ejercitar el derecho a la formación continua y a la actualización de sus conocimientos y capacidades profesionales los empleados públicos?:",
+    "opciones": {
+      "a": "Preferentemente en horario laboral.",
+      "b": "Discrecionalmente en horario laboral.",
+      "c": "Obligatoriamente en horario laboral.",
+      "d": "Preceptivamente en horario laboral."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "14",
+        "apartado": "g",
+        "version_boe": "20230301"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E02"
+      ],
+      "dipucadiz_admin": [
+        "E16"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: trebep art. 14.g",
+      "texto_comprobado": "trebep art. 14.g",
+      "nivel": "normal",
+      "huella": "33baa37595d0360b"
+    },
+    "explicacion": "Art. 14.g TREBEP: derecho a la formación continua y a la actualización permanente de conocimientos y capacidades profesionales, preferentemente en horario laboral."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-048",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 48,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el art. 15 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, ¿cómo podrán los empleados públicos plantear conflictos colectivos de trabajo?",
+    "opciones": {
+      "a": "De acuerdo con la legislación desarrollada en cada caso.",
+      "b": "De acuerdo con la legislación básica en cada caso.",
+      "c": "De acuerdo con la legislación aplicable en cada caso.",
+      "d": "De acuerdo con la legislación única en cada caso."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "15",
+        "version_boe": "20151031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E02"
+      ],
+      "dipucadiz_admin": [
+        "E16"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: trebep art. 15",
+      "texto_comprobado": "trebep art. 15",
+      "nivel": "normal",
+      "huella": "cafe8dc97d6f66fd"
+    },
+    "explicacion": "Art. 15 TREBEP: los empleados públicos tienen derecho a plantear conflictos colectivos de trabajo de acuerdo con la legislación aplicable en cada caso."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-049",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 49,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el art. 22.2 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, ¿qué comprenden las retribuciones básicas según el TREBEP?",
+    "opciones": {
+      "a": "Los componentes de sueldo y complementos de las pagas extraordinaria.",
+      "b": "Los componentes de sueldo y trienios de las pagas extraordinarias.",
+      "c": "Los componentes de sueldo y complementos específicos.",
+      "d": "Los componentes de sueldo y complementos de categorías."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "22",
+        "apartado": "2",
+        "version_boe": "20151031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E01"
+      ],
+      "dipucadiz_admin": []
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: trebep art. 22.2",
+      "texto_comprobado": "trebep art. 22.2",
+      "nivel": "normal",
+      "huella": "e0d26c122736884e"
+    },
+    "explicacion": "Art. 22.2 TREBEP: las retribuciones básicas comprenden los componentes de sueldo y trienios de las pagas extraordinarias."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-050",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 50,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Quiénes serán los responsables del normal desarrollo de las reuniones en el centro de trabajo según el art. 46.2 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público?",
+    "opciones": {
+      "a": "Los empleados.",
+      "b": "Los directores de área.",
+      "c": "Los sindicatos.",
+      "d": "Los convocantes de la misma."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "46",
+        "apartado": "2",
+        "version_boe": "20151031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E02"
+      ],
+      "dipucadiz_admin": []
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: trebep art. 46.2",
+      "texto_comprobado": "trebep art. 46.2",
+      "nivel": "normal",
+      "huella": "379b8f2f21af678b"
+    },
+    "explicacion": "Art. 46.2 TREBEP: los convocantes de la reunión son responsables de su normal desarrollo, y la reunión no debe perjudicar la prestación de los servicios."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-051",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 51,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Podrá eximirse el requisito de la nacionalidad en el acceso al empleo público según lo establecido en el art. 57.5 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público?",
+    "opciones": {
+      "a": "Sí, por razones de interés general.",
+      "b": "Sí, por razones de interés individual.",
+      "c": "No, la Constitución Española lo prohíbe.",
+      "d": "No, el TREBEP lo prohíbe."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "57",
+        "apartado": "5"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente"
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-052",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 52,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el art. 60.1 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, ¿cómo serán los órganos de selección?",
+    "opciones": {
+      "a": "Consolidados.",
+      "b": "Solidarios.",
+      "c": "Colegiados.",
+      "d": "Mancomunados."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "60",
+        "apartado": "1"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente"
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-053",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 53,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el art. 61.6 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, ¿qué carácter tendrá la aplicación el sistema de concurso cuando se trate de seleccionar a los funcionarios de carrera?",
+    "opciones": {
+      "a": "Supletorio.",
+      "b": "Preceptivo.",
+      "c": "Excepcional.",
+      "d": "Complementario."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "61",
+        "apartado": "6"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente"
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-054",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 54,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Qué notas características definen la jubilación forzosa según el art. 67.3 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público?",
+    "opciones": {
+      "a": "Se declarará de oficio al cumplir el funcionario los sesenta y cinco años de edad.",
+      "b": "Se declarará de oficio al cumplir el funcionario los sesenta y siete años de edad.",
+      "c": "Se declarará a instancia de parte al cumplir el funcionario los sesenta y cinco años de edad.",
+      "d": "Se declarará a instancia de parte al cumplir el funcionario los sesenta y siete años de edad."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "67",
+        "apartado": "3"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente"
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-055",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 55,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Cómo se crean, modifican y suprimen los cuerpos y escalas de funcionarios según el art. 75.2 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público?",
+    "opciones": {
+      "a": "Reglamentariamente.",
+      "b": "Por resolución del órgano superior competente.",
+      "c": "Por ley de las Cortes Generales o de las asambleas legislativas de las comunidades autónomas.",
+      "d": "Por Real Decreto."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "75",
+        "apartado": "2"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente"
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-056",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 56,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El art. 76 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público establece que los cuerpos y escalas se clasifican en grupos, de acuerdo con…:",
+    "opciones": {
+      "a": "El tipo de pruebas a superar para el acceso a los mismos.",
+      "b": "La fecha de nacimiento de quienes acceden a los mismos.",
+      "c": "La titulación exigida para el acceso a los mismos.",
+      "d": "La categoría exigida para el acceso a los mismos."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "76"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente"
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-057",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 57,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Cómo se aprecia la idoneidad de los candidatos en la libre designación con convocatoria pública según el art. 80.1 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público?",
+    "opciones": {
+      "a": "De manera reglada.",
+      "b": "De manera discrecional.",
+      "c": "De manera colegiada.",
+      "d": "De manera solidaria."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "80",
+        "apartado": "1",
+        "version_boe": "20151031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": [
+        "E17"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: trebep art. 80.1",
+      "texto_comprobado": "trebep art. 80.1",
+      "nivel": "normal",
+      "huella": "f483b46dc94f0959"
+    },
+    "explicacion": "Art. 80.1 TREBEP: la libre designación consiste en la apreciación discrecional por el órgano competente de la idoneidad de los candidatos para el puesto."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-058",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 58,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el art. 82.1 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, ¿qué deberá protegerse en las actuaciones y procedimientos relacionados con la violencia de género?",
+    "opciones": {
+      "a": "La intimidad de las victimas.",
+      "b": "El expediente administrativo.",
+      "c": "El procedimiento administrativo.",
+      "d": "La motivación de la resolución."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "82",
+        "apartado": "1",
+        "version_boe": "20240802"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": [
+        "E17"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: trebep art. 82",
+      "texto_comprobado": "trebep art. 82",
+      "nivel": "normal",
+      "huella": "dd4b7221bd1c4606"
+    },
+    "explicacion": "Art. 82 TREBEP: en las actuaciones y procedimientos sobre violencia de género o sexual se protege la intimidad de las víctimas, en especial sus datos personales y los de sus descendientes o personas bajo su guarda."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-059",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 59,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el art. 94.3 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, ¿qué sucede con los hechos declarados probados por resoluciones judiciales firmes?",
+    "opciones": {
+      "a": "Que desvinculan a la administración.",
+      "b": "Que vinculan a la administración.",
+      "c": "Que desvinculan al interesado.",
+      "d": "Que vinculan al interesado."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "94",
+        "apartado": "3",
+        "version_boe": "20151031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E02"
+      ],
+      "dipucadiz_admin": [
+        "E17"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Redacción vigente comprobada: art. 94.3 TREBEP, último párrafo.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: trebep art. 94.3",
+      "texto_comprobado": "trebep art. 94.3",
+      "nivel": "normal",
+      "huella": "ae2b055a6216a5bb"
+    },
+    "explicacion": "Art. 94.3 TREBEP: los hechos declarados probados por resoluciones judiciales firmes vinculan a las Administraciones respecto de los procedimientos sancionadores que tramiten."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-060",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 60,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El Tercer Plan Estratégico de la Universidad de Cádiz define su Misión como:",
+    "opciones": {
+      "a": "La Universidad de Cádiz es una institución pública de educación superior comprometida con su entorno, entregada a la generación, proyección y transferencia de conocimiento y cultura, así como a la formación integral de las personas a lo largo de toda la vida. Las características culturales, históricas y geográficas de la provincia de Cádiz definen nuestra estructura, excepcionalidad y capacidad de adaptación a los cambios de la sociedad.",
+      "b": "La Universidad de Cádiz es una institución pública comprometida con su entorno, dirigida a la creación, transferencia y proyección del conocimiento y cultura, así como a la formación permanente a lo largo de toda la vida. Las características sociales, culturales y geográficas de la provincia de Cádiz definen nuestra configuración, singularidad y capacidad de adaptación a los constantes cambios de la sociedad.",
+      "c": "La Universidad de Cádiz es una institución pública comprometida con su entorno, entregada a la generación, difusión y transferencia de conocimiento y cultura, así como a la formación integral a lo largo de toda la vida. Las características geográficas, históricas y sociales de la provincia de Cádiz definen nuestra estructura, singularidad y capacidad de adaptación a los cambios de la sociedad.",
+      "d": "La Universidad de Cádiz es una institución pública de educación superior comprometida con su entorno, entregada a la generación y transferencia de conocimiento y a la difusión de la cultura, así como a la formación integral a lo largo de toda la vida. Las características históricas, culturales y sociales de la provincia de Cádiz definen nuestra estructura, excepcionalidad y capacidad de adaptación a los cambios de la sociedad."
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Normativa interna UCA (Tercer Plan Estratégico); no está en fuentes locales; sin referencia. Verificador: comprobar si sigue vigente."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-061",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 61,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "De acuerdo con el Diagnóstico que se contiene en el Tercer Plan Estratégico de la Universidad de Cádiz, señala cuál de las siguientes opciones se refiere, respectivamente, a una Debilidad y una Amenaza para la UCA:",
+    "opciones": {
+      "a": "Dificultades para la atracción y conservación del talento / Competitividad creciente (Universidades Públicas y Privadas).",
+      "b": "Disminución de oferta no reglada y escasa financiación privada / Dificultades para la atracción y conservación del talento",
+      "c": "Excesiva dependencia de la financiación autonómica / Competitividad creciente (Universidades Públicas y Privadas).",
+      "d": "Tasas académicas mejorables (Graduación, Abandono, Rendimiento) / Desequilibrio entre Oferta y Demanda en algunas titulaciones."
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Mismo enunciado y opciones que la 63 (anulada). Normativa interna UCA sin fuente local."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-062",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 62,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El Tercer Plan Estratégico de la Universidad de Cádiz establece que la UCA considera como propios los siguientes valores:",
+    "opciones": {
+      "a": "Ámbito de las relaciones (participación, globalidad, inclusión, diversidad, integración, respeto a las personas y las ideas y solidaridad).",
+      "b": "Ámbito de las relaciones (participación, pluralidad, inclusión, ejemplaridad, integración, respeto a las personas y las ideas y solidaridad).",
+      "c": "Ámbito de las relaciones (participación, honestidad, pluralidad, integración, diversidad, respeto a las personas y las ideas y solidaridad),",
+      "d": "Ámbito de las relaciones (participación, pluralidad, inclusión, diversidad, integración, respeto a las personas y las ideas y solidaridad)."
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Normativa interna UCA (Tercer Plan Estratégico) sin fuente local."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-063",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 63,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "De acuerdo con el Diagnóstico que se contiene en el Tercer Plan Estratégico de la Universidad de Cádiz, señala cuál de las siguientes opciones se refiere, respectivamente, a una Debilidad y una Amenaza para la UCA:",
+    "opciones": {
+      "a": "Dificultades para la atracción y conservación del talento / Competitividad creciente (Universidades Públicas y Privadas).",
+      "b": "Disminución de oferta no reglada y escasa financiación privada / Dificultades para la atracción y conservación del talento",
+      "c": "Excesiva dependencia de la financiación autonómica / Competitividad creciente (Universidades Públicas y Privadas).",
+      "d": "Tasas académicas mejorables (Graduación, Abandono, Rendimiento) / Desequilibrio entre Oferta y Demanda en algunas titulaciones."
+    },
+    "correcta": null,
+    "referencias": [],
+    "temas": {},
+    "estado": "anulada",
+    "notas": "Anulada por el tribunal según la plantilla. Plantilla definitiva: ANULADA."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-064",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 64,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según establece el art. 2 de la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, es una función del Sistema Universitario:",
+    "opciones": {
+      "a": "La promoción de la investigación a partir del conocimiento en los ámbitos sociales, económicos, medioambientales, tecnológicos e institucionales.",
+      "b": "La transferencia e intercambio de la investigación, del conocimiento y de la cultura al conjunto de la sociedad a través de la actividad universitaria y la formación permanente o a lo largo de la vida del conjunto de la ciudadanía.",
+      "c": "La generación de espacios de cultura y difusión de pensamiento crítico.",
+      "d": "La generación de espacios de creación y difusión de pensamiento crítico."
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "LOSU (LO 2/2023) citada con artículo 2; no está en config/leyes.yaml ni en fuentes locales; sin referencia. Verificador: comprobar contra el BOE."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-065",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 65,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según determina el art. 2 de la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, el ejercicio de las funciones del Sistema Universitario tendrá como referente:",
+    "opciones": {
+      "a": "Los derechos y deberes fundamentales, la memoria democrática, la proyección de la equidad e igualdad, el fomento de la sostenibilidad, la lucha contra el cambio climático y los valores que se desprenden de los Objetivos de Desarrollo Sostenible.",
+      "b": "Los derechos humanos y fundamentales, la igualdad, la inclusión y la participación social, la diversidad, la lucha contra el cambio climático y los valores que se desprenden de los Objetivos de Desarrollo Sostenible.",
+      "c": "Los derechos humanos y fundamentales, la memoria democrática, el fomento de la equidad e igualdad, el impulso de la sostenibilidad, la lucha contra el cambio climático y los valores que se desprenden de los Objetivos de Desarrollo Sostenible.",
+      "d": "Los derechos y deberes fundamentales, la globalidad, la proyección de la equidad e igualdad, la responsabilidad social, la lucha contra el cambio climático y los valores que se desprenden de los Objetivos de Desarrollo Sostenible."
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "LOSU (LO 2/2023) citada con artículo 2; no está en config/leyes.yaml ni en fuentes locales; sin referencia. Verificador: comprobar contra el BOE."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-066",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 66,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "De acuerdo con el art. 3 de la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, la autonomía de las universidades comprende y requiere:",
+    "opciones": {
+      "a": "La propuesta y determinación de la estructura y organización de la oferta de enseñanzas universitarias oficiales, así como de enseñanzas propias universitarias, incluida la formación a lo largo de la vida.",
+      "b": "Los criterios de acceso del estudiantado, régimen de permanencia, evaluación de conocimientos y gestión de sus expedientes académicos.",
+      "c": "La aprobación de sus Estatutos, en el caso de las universidades públicas, y de sus normas de organización y funcionamiento, en el caso de las universidades privadas.",
+      "d": "La aprobación de programas propios de movilidad nacional e internacional."
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "LOSU (LO 2/2023) citada con artículo 3; no está en config/leyes.yaml ni en fuentes locales; sin referencia. Verificador: comprobar contra el BOE."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-067",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 67,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El art. 4 de la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, establece que la creación de las universidades públicas y el reconocimiento de las universidades privadas del sistema universitario español se llevará a cabo:",
+    "opciones": {
+      "a": "Por ley de las Cortes Generales, a propuesta de la Comunidad Autónoma en cuyo territorio vaya a ubicarse, previo informe preceptivo de la Conferencia General de Política Universitaria.",
+      "b": "Por ley de las Cortes Generales a propuesta del Consejo de Gobierno de la Comunidad Autónoma en cuyo ámbito territorial hayan de establecerse, cuando se trate de universidades de especiales características, previo informe preceptivo de la Conferencia General de Política Universitaria.",
+      "c": "Por ley de la Asamblea Legislativa de la Comunidad Autónoma en cuyo territorio vaya a ubicarse, a propuesta del Consejo de Gobierno, previo informe preceptivo de la Conferencia General de Política Universitaria.",
+      "d": "Por ley de las Cortes Generales a propuesta del Gobierno, de acuerdo con el Consejo de Gobierno de la Comunidad Autónoma en cuyo ámbito territorial hayan de establecerse, cuando se trate de universidades de especiales características, previo informe preceptivo de la Conferencia General de Política Universitaria."
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "LOSU (LO 2/2023) citada con artículo 4; no está en config/leyes.yaml ni en fuentes locales; sin referencia. Verificador: comprobar contra el BOE."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-068",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 68,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El art. 4 de la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, establece lo siguiente:",
+    "opciones": {
+      "a": "Corresponde al Gobierno otorgar la autorización para el inicio de las actividades de universidades públicas o privadas una vez comprobado el cumplimiento de las condiciones y requisitos establecidos.",
+      "b": "Corresponde a los órganos competentes de la Comunidad Autónoma en la que radique la Universidad otorgar la autorización para el inicio de sus actividades una vez comprobado el cumplimiento de las condiciones y requisitos establecidos.",
+      "c": "Corresponde a los órganos competentes de la Comunidad Autónoma en la que radique la Universidad otorgar la autorización para el inicio de sus actividades, previo informe preceptivo de la Conferencia General de Política Universitaria.",
+      "d": "Corresponde al Gobierno, mediante real decreto, otorgar la autorización para el inicio de actividades de universidades públicas o privadas, una vez comprobado el cumplimiento de las condiciones y requisitos establecidos."
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "LOSU (LO 2/2023) citada con artículo 4; no está en config/leyes.yaml ni en fuentes locales; sin referencia. Verificador: comprobar contra el BOE."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-069",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 69,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "La Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, indica en su art. 38 que:",
+    "opciones": {
+      "a": "Las universidades públicas se regirán por esta ley orgánica, por la ley de su creación, por los Estatutos de la Comunidad Autónoma en cuyo ámbito territorial hayan de establecerse y por sus Estatutos.",
+      "b": "Las universidades públicas se regirán por esta ley orgánica, por la ley de su creación y por sus Estatutos.",
+      "c": "Los Estatutos de las universidades públicas serán elaborados y aprobados por aquéllas, previo control de su legalidad por la Comunidad Autónoma correspondiente.",
+      "d": "Una vez aprobados, los Estatutos se publicarán en el plazo de cuatro meses en el diario oficial de la Comunidad Autónoma. Asimismo, serán publicados en el “Boletín Oficial del Estado”."
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "LOSU (LO 2/2023) citada con artículo 38; no está en config/leyes.yaml ni en fuentes locales; sin referencia. Verificador: comprobar contra el BOE."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-070",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 70,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "En el art. 41 de la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, se establece lo siguiente:",
+    "opciones": {
+      "a": "La creación, modificación y supresión de escuelas de doctorado serán acordadas por la Comunidad Autónoma, a iniciativa de la universidad mediante propuesta y aprobación de su Consejo de Gobierno.",
+      "b": "La creación, modificación y supresión de facultades y escuelas serán acordadas por la Comunidad Autónoma, previo informe preceptivo de la Conferencia General de Política Universitaria.",
+      "c": "La creación, modificación y supresión de facultades y escuelas serán acordadas por la Comunidad Autónoma, a iniciativa de la universidad mediante propuesta y aprobación de su Consejo de Gobierno.",
+      "d": "La creación, modificación y supresión de departamentos e institutos serán acordadas por la universidad, previo control de su legalidad por la Comunidad Autónoma correspondiente."
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "LOSU (LO 2/2023) citada con artículo 41; no está en config/leyes.yaml ni en fuentes locales; sin referencia. Verificador: comprobar contra el BOE."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-071",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 71,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "En el art. 50 de la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, se indica que:",
+    "opciones": {
+      "a": "El Equipo de Gobierno será presidido por el Rector o Rectora y estará integrado por los Vicerrectores y Vicerrectoras, los Directores y Directoras Generales, el o la Gerente y el Secretario o la Secretaria General, así como por cualquier otro miembro que establezcan los Estatutos de cada universidad.",
+      "b": "Las personas titulares de las Vicerrectorías serán nombradas de entre las funcionarias y funcionarios doctores que prestan servicios en la universidad.",
+      "c": "La persona titular de la Secretaría General será nombrada de entre el personal docente e investigador funcionario doctor que presta servicios en la Universidad.",
+      "d": "La persona titular de la Secretaría General será nombrada de entre el personal docente e investigador funcionario doctor o el personal técnico, de gestión y de administración y servicios funcionario con titulación universitaria que preste servicios en la universidad."
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "LOSU (LO 2/2023) citada con artículo 50; no está en config/leyes.yaml ni en fuentes locales; sin referencia. Verificador: comprobar contra el BOE."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-072",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 72,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El art. 47 de la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, establece en su art. 47 que:",
+    "opciones": {
+      "a": "Los Estatutos de la universidad regularán la composición del Consejo Social procurando que su funcionamiento sea eficaz y eficiente.",
+      "b": "Por ley de la Comunidad Autónoma se regulará la composición del Consejo Social procurando que su funcionamiento sea eficaz y eficiente.",
+      "c": "El Consejo Social aprobará la oferta y la programación docente de la universidad.",
+      "d": "El Consejo de Gobierno debatirá y realizará propuestas de política universitaria para que sean elevadas al Equipo de Gobierno, para su aprobación por el Consejo Social."
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "LOSU (LO 2/2023) citada con artículo 47; no está en config/leyes.yaml ni en fuentes locales; sin referencia. Verificador: comprobar contra el BOE."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-073",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 73,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "La Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario, establece en su art. 31 lo siguiente:",
+    "opciones": {
+      "a": "Por ley de la Comunidad Autónoma correspondiente, previo informe de la Conferencia General de Política Universitaria y del Consejo de Estudiantes Universitario, se establecerán las normas básicas para el acceso del estudiantado a las enseñanzas universitarias oficiales.",
+      "b": "Corresponde al Gobierno, a propuesta de la Comunidad Autónoma correspondiente, establecer los criterios de acceso del estudiantado a las enseñanzas universitarias oficiales.",
+      "c": "Las Comunidades Autónomas, previo informe de la Conferencia General de Política Universitaria, mediante real decreto, establecerán las normas básicas para el acceso del estudiantado a las enseñanzas universitarias oficiales.",
+      "d": "Corresponde al Gobierno, previo informe de la Conferencia General de Política Universitaria y del Consejo de Estudiantes Universitario, mediante real decreto, establecer las normas básicas para el acceso del estudiantado a las enseñanzas universitarias oficiales."
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "LOSU (LO 2/2023) citada con artículo 31; no está en config/leyes.yaml ni en fuentes locales; sin referencia. Verificador: comprobar contra el BOE."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-074",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 74,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Cuál de los siguientes NO es un derecho del estudiantado relativo a la formación académica, de acuerdo con el art. 33 de la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario?",
+    "opciones": {
+      "a": "A un diseño de las actividades académicas que facilite la conciliación de los estudios con la vida laboral y familiar.",
+      "b": "A proponer normas que regulen el progreso y la permanencia del estudiantado en la universidad, de acuerdo con las características de los respectivos estudios.",
+      "c": "A la protección de la Seguridad Social, en los términos y condiciones que establezca la legislación vigente.",
+      "d": "A ser informado previamente al período de matriculación de las modalidades, presencial, virtual o híbrida, de la docencia y la evaluación."
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "LOSU (LO 2/2023) citada con artículo 33; no está en config/leyes.yaml ni en fuentes locales; sin referencia. Verificador: comprobar contra el BOE."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-075",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 75,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según lo establecido en el art. 64 de la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario:",
+    "opciones": {
+      "a": "El profesorado con contrato laboral no podrá superar el 8% en efectivos de la plantilla de personal docente e investigador, computándose a tal efecto el profesorado asociado de Ciencias de la Salud y el profesorado ayudante doctor.",
+      "b": "El profesorado con contrato laboral temporal no podrá superar el 8% en efectivos de la plantilla de personal docente e investigador, computándose a tal efecto el profesorado asociado de Ciencias de la Salud y el profesorado ayudante doctor.",
+      "c": "El profesorado con contrato laboral temporal no podrá superar el 8% en efectivos de la plantilla de personal docente e investigador, no computándose a tal efecto el profesorado asociado de Ciencias de la Salud y el profesorado ayudante doctor.",
+      "d": "El profesorado con contrato laboral temporal podrá superar, excepcionalmente, el 8% en efectivos de la plantilla de personal docente e investigador, no computándose a tal efecto el profesorado asociado de Ciencias de la Salud y profesorado ayudante doctor."
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "LOSU (LO 2/2023) citada con artículo 64; no está en config/leyes.yaml ni en fuentes locales; sin referencia. Verificador: comprobar contra el BOE."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-076",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 76,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El Título Preliminar de los Estatutos de la Universidad de Cádiz establece lo siguiente:",
+    "opciones": {
+      "a": "La Universidad de Cádiz es una Entidad de Derecho Público dotada de personalidad jurídica y patrimonio propio que, de acuerdo con el Artículo 27.10 de la Constitución, goza de autonomía en el marco de lo dispuesto en la Ley Orgánica de Universidades.",
+      "b": "La Universidad de Cádiz estará sometida a los principios de legalidad, eficacia, eficiencia, transparencia, calidad y mejor servicio a la sociedad.",
+      "c": "La Universidad de Cádiz estará sometida a los principios de legalidad, eficacia, eficiencia, transparencia, igualdad y participación.",
+      "d": "La Universidad de Cádiz estará sometida a los principios de legalidad, eficacia, eficiencia, transparencia, calidad y vocación de servicio público."
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Estatutos de la UCA (Decreto 233/2011) sin fuente local; sin referencia. Verificador: comprobar vigencia tras la LOSU (LO 2/2023) y posibles modificaciones estatutarias."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-077",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 77,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "De acuerdo con lo que establece el art. 7 de los Estatutos de la Universidad de Cádiz, cuál de las siguientes funciones NO corresponde a las Facultades, Escuelas Técnicas y Politécnicas Superiores, Escuelas Universitarias y Escuelas Politécnicas:",
+    "opciones": {
+      "a": "Elaborar o modificar planes de estudio, atendiendo a las directrices del Consejo de Gobierno y bajo la coordinación del Vicerrectorado competente.",
+      "b": "Organizar y desarrollar las enseñanzas propias del área o áreas de conocimiento correspondientes y los Estudios de Doctorado que puedan corresponderles.",
+      "c": "Expedir certificados académicos y tramitar traslados de expediente, matriculación y otras funciones similares, en coordinación con la organización administrativa del Campus.",
+      "d": "Promover la contratación y ejecución de trabajos científicos, técnicos y artísticos con personas físicas o entidades públicas en el marco de la legislación vigente."
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Estatutos de la UCA (Decreto 233/2011) sin fuente local; sin referencia. Verificador: comprobar vigencia tras la LOSU (LO 2/2023) y posibles modificaciones estatutarias."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-078",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 78,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El art. 18 de los Estatutos de la Universidad de Cádiz establece lo siguiente:",
+    "opciones": {
+      "a": "La creación, modificación y supresión de los Institutos Universitarios de Investigación propios serán aprobadas por el Consejo de Gobierno de la Universidad de Cádiz, con informe previo favorable del Consejo Social.",
+      "b": "La creación, modificación y supresión de los Institutos Universitarios de Investigación propios podrán ser acordadas por la Comunidad Autónoma por propia iniciativa, con informe favorable del Claustro de la Universidad de Cádiz y de los Departamentos, Escuelas y Facultades afectados y se realizará un trámite de información pública.",
+      "c": "La creación, modificación y supresión de los Institutos Universitarios de Investigación propios podrán ser acordadas por iniciativa de la Universidad de Cádiz mediante propuesta de su Consejo de Gobierno, con informe previo favorable del Consejo Social.",
+      "d": "La creación, modificación y supresión de los Institutos Universitarios de Investigación propios serán acordadas por la Comunidad Autónoma por propia iniciativa, mediante propuesta del Consejo Social de la Universidad y previo informe favorable del Consejo de Gobierno."
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Estatutos de la UCA (Decreto 233/2011) sin fuente local; sin referencia. Verificador: comprobar vigencia tras la LOSU (LO 2/2023) y posibles modificaciones estatutarias."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-079",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 79,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "En relación con la composición del Consejo de Gobierno, los Estatutos de la Universidad de Cádiz establecen en su art. 45 lo siguiente:",
+    "opciones": {
+      "a": "Estará formado por cincuenta miembros de la comunidad universitaria, incluidos el Rector o Vicerrector que lo sustituye, el Secretario General y el Gerente como miembros natos.",
+      "b": "Formarán parte de él los Vicerrectores y, en su caso, los miembros designados por el Rector, hasta un máximo de veinte en total.",
+      "c": "Formarán parte de él un máximo de tres miembros elegidos por y entre los Directores de Departamento y un máximo de tres miembros elegidos por y entre los Directores de Instituto Universitario de Investigación.",
+      "d": "Formarán parte de él cincuenta miembros de la comunidad universitaria, de los cuales seis miembros serán elegidos por y entre los Directores de Departamento o Instituto Universitario de Investigación."
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Estatutos de la UCA (Decreto 233/2011) sin fuente local; sin referencia. Verificador: comprobar vigencia tras la LOSU (LO 2/2023) y posibles modificaciones estatutarias."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-080",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 80,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "En relación con la figura del Rector, la Sección 1ª del Capítulo III del Título II de los Estatutos de la Universidad de Cádiz establecen lo siguiente:",
+    "opciones": {
+      "a": "Preside y ejecuta los acuerdos de todos los órganos colegiados de la Universidad de Cádiz, contando con voto dirimente en caso de empate.",
+      "b": "Será elegido por la comunidad universitaria entre funcionarios del cuerpo de Catedráticos de Universidad, en activo, que presten servicios en la Universidad de Cádiz y nombrado por el Consejo de Gobierno de la Junta de Andalucía.",
+      "c": "El voto para la elección del Rector será ponderado por sectores de la comunidad universitaria, que son el de profesores doctores, el de profesores no doctores con vinculación permanente a la universidad, el de personal docente e investigador sin vinculación permanente a la universidad, el de los estudiantes y el del personal de administración y servicios.",
+      "d": "De no haberse determinado previamente, la sustitución del Rector corresponderá al Vicerrector de mayor categoría académica, antigüedad y edad, por ese orden."
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Estatutos de la UCA (Decreto 233/2011) sin fuente local; sin referencia. Verificador: comprobar vigencia tras la LOSU (LO 2/2023) y posibles modificaciones estatutarias."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-081",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 81,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "En cuanto a los siguientes órganos centrales unipersonales, el Capítulo III del Título II de los Estatutos de la Universidad de Cádiz, indica lo siguiente:",
+    "opciones": {
+      "a": "El Secretario General será designado y nombrado por el Rector entre los profesores doctores que presten servicios en la Universidad.",
+      "b": "El Secretario General nombrará un Vicesecretario General de entre los funcionarios del grupo A que presten servicios en la Universidad.",
+      "c": "Los Vicerrectores serán designados y nombrados por el Rector entre los profesores doctores que presten servicios en la Universidad.",
+      "d": "Los Vicerrectores serán designados y nombrados por el Rector entre los profesores doctores con vinculación permanente que presten servicios en la Universidad."
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Estatutos de la UCA (Decreto 233/2011) sin fuente local; sin referencia. Verificador: comprobar vigencia tras la LOSU (LO 2/2023) y posibles modificaciones estatutarias."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-082",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 82,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Los Estatutos de la Universidad de Cádiz establecen en su art. 104 que los únicos instrumentos mediante los que se ordenan los efectivos docentes e investigadores:",
+    "opciones": {
+      "a": "Deberán ser aprobados por el Consejo de Gobierno, a propuesta de los Departamentos y previo informe de los Centros afectados.",
+      "b": "Deberán ser aprobados por el Consejo de Gobierno, a propuesta del Rector y previo informe de los Departamentos, oídos los Centros.",
+      "c": "Son las relaciones de puestos de trabajo, cuya configuración será anual, a partir de las plazas necesarias en cada ejercicio y para las que se cuente con dotación presupuestaria.",
+      "d": "Son la planificación docente y las relaciones de puestos de trabajo."
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Estatutos de la UCA (Decreto 233/2011) sin fuente local; sin referencia. Verificador: comprobar vigencia tras la LOSU (LO 2/2023) y posibles modificaciones estatutarias."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-083",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 83,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Tienen derecho al disfrute de un año sabático, según el art. 117 de los Estatutos de la Universidad de Cádiz:",
+    "opciones": {
+      "a": "Los profesores doctores con una antigüedad mayor a cinco años en los cuerpos docentes universitarios.",
+      "b": "Quienes hayan desempeñado previamente un mínimo de cinco años de servicios activos continuados en la Universidad de Cádiz.",
+      "c": "Quienes tengan una antigüedad no inferior a cinco años en los cuerpos docentes universitarios o en el contrato del profesor propuesto y transcurso de, al menos, cinco años desde la finalización de su último año sabático.",
+      "d": "Quienes tengan una antigüedad no inferior a seis años en los cuerpos docentes universitarios o en el contrato del profesor propuesto y transcurso de, al menos, seis años desde la finalización de su último año sabático."
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Estatutos de la UCA (Decreto 233/2011) sin fuente local; sin referencia. Verificador: comprobar vigencia tras la LOSU (LO 2/2023) y posibles modificaciones estatutarias."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-084",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 84,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El patrimonio de la Universidad de Cádiz está constituido, según establece el artº 218 de sus Estatutos, por:",
+    "opciones": {
+      "a": "Los bienes de dominio privado afectos al cumplimiento de sus funciones.",
+      "b": "Los derechos de propiedad industrial y mercantil de los que sea titular como consecuencia del desempeño de su personal docente e investigador de las funciones que les son propia.",
+      "c": "El conjunto de bienes y derechos cuya titularidad ostente, así como los derechos de propiedad industrial e intelectual de los que sea titular como consecuencia del desempeño del personal de la Universidad de las funciones que le son propias.",
+      "d": "El conjunto de bienes, derechos y obligaciones cuya titularidad ostente y cuantos otros pueda adquirir o le sean atribuidos por el ordenamiento jurídico, así como los derechos de propiedad industrial e intelectual de los que sea titular como consecuencia del desempeño por el personal de la Universidad de las funciones que les son propias."
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Estatutos de la UCA (Decreto 233/2011) sin fuente local; sin referencia. Verificador: comprobar vigencia tras la LOSU (LO 2/2023) y posibles modificaciones estatutarias."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-085",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 85,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según se establece en el artº 230 de los Estatutos de la Universidad de Cádiz:",
+    "opciones": {
+      "a": "El Rector, oído el Consejo de Gobierno, fijará la composición y funciones de la mesa de contratación. En todo caso, deben formar parte de dicha mesa de contratación un funcionario que tenga atribuido el asesoramiento jurídico del órgano de contratación y un auditor interno de la Universidad.",
+      "b": "El Consejo de Gobierno, a propuesta de la Gerencia, fijará la composición y funciones de la mesa de contratación. En todo caso, deben formar parte de dicha mesa de contratación un funcionario que tenga atribuido el asesoramiento jurídico del órgano de contratación y un auditor interno de la Universidad.",
+      "c": "La Gerencia, oído el Consejo de Gobierno, fijará la composición y funciones de la mesa de contratación. En todo caso, deben formar parte de dicha mesa de contratación un funcionario que tenga atribuido el asesoramiento jurídico del órgano de contratación y un auditor interno de la Universidad.",
+      "d": "El Rector, oído el Consejo Social, fijará la composición y funciones de la mesa de contratación. En todo caso, deben formar parte de dicha mesa de contratación un funcionario que tenga atribuido el asesoramiento jurídico del órgano de contratación y un auditor interno de la Universidad."
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Estatutos de la UCA (Decreto 233/2011) sin fuente local; sin referencia. Verificador: comprobar vigencia tras la LOSU (LO 2/2023) y posibles modificaciones estatutarias."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-086",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 86,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según establece el artº 14 de las Normas de Ejecución del Presupuesto de la Universidad de Cádiz para el año 2023:",
+    "opciones": {
+      "a": "Los créditos incluidos en el Estado de Gastos del Presupuesto se ordenarán también según su naturaleza económica, atendiendo a la codificación por artículos, conceptos, subconceptos y, en su caso, partidas.",
+      "b": "Los créditos incluidos en el Estado de Gastos del Presupuesto se ordenarán también según su naturaleza económica, atendiendo a la codificación por capítulos, artículos, conceptos y subconceptos.",
+      "c": "Los créditos incluidos en el Estado de Gastos del Presupuesto se ordenarán también según su naturaleza económica, atendiendo a la codificación por capítulos, artículos, conceptos y, en su caso, subconceptos.",
+      "d": "Los créditos incluidos en el Estado de Gastos del Presupuesto se ordenarán también según su naturaleza económica, atendiendo a la codificación por capítulos, artículos, conceptos, subconceptos y, en su caso, partidas."
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Normas de Ejecución del Presupuesto de la UCA 2023; norma anual sin fuente local. Verificador: comprobar si la redacción citada sigue vigente."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-087",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 87,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El Código ético de la Universidad de Cádiz fue aprobado por Acuerdo del:",
+    "opciones": {
+      "a": "Claustro Universitario en su sesión del 19 de noviembre de 2005.",
+      "b": "Consejo de Gobierno en su sesión 29 de noviembre de 2005.",
+      "c": "Claustro Universitario en su sesión del 29 de noviembre de 2005.",
+      "d": "Consejo de Gobierno en su sesión de 19 de noviembre de 2005."
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Código Ético UCA; sin fuente local."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-088",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 88,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Los valores básicos que la Universidad de Cádiz tiene como propios e inspiran el Código Ético son los siguientes:",
+    "opciones": {
+      "a": "La transparencia, la participación, el diálogo, el consenso, la búsqueda de la mejora continua y la capacidad de adaptación a los cambios.",
+      "b": "La transparencia, el diálogo, el compromiso con la preservación del medio ambiente, la búsqueda de la mejora continua y la capacidad de adaptación a los cambios.",
+      "c": "La transparencia, la participación, el diálogo, el sentido crítico, la solidaridad, el reconocimiento de la diversidad, la búsqueda de la mejora continua y la capacidad de adaptación a los cambios.",
+      "d": "La transparencia, la participación, la pluralidad, el diálogo, el sentido crítico, la solidaridad, el reconocimiento de la diversidad, el compromiso con la preservación del medio ambiente, el consenso, la búsqueda de la mejora continua y la capacidad de adaptación a los cambios."
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Código Ético UCA; sin fuente local."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-089",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 89,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El Código Ético de la Universidad de Cádiz está compuesto de:",
+    "opciones": {
+      "a": "26 epígrafes.",
+      "b": "25 epígrafes.",
+      "c": "24 epígrafes.",
+      "d": "22 epígrafes."
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Código Ético UCA; sin fuente local."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E1-090",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 90,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el Código Ético de la Universidad de Cádiz, la relación clientelar se refiere:",
+    "opciones": {
+      "a": "Al uso privado por parte de algunas personas de la posición de poder.",
+      "b": "A la falta de respeto.",
+      "c": "Al abuso de poder como extralimitación de la posición privilegiada.",
+      "d": "A la que mantienen algunas personas que amplían ilícitamente su poder, invadiendo competencias de otras y de otros dominios."
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Código Ético UCA; sin fuente local."
+  }
+]

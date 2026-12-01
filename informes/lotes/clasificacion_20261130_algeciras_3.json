@@ -1,0 +1,136 @@
+[
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-R001",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [],
+    "dipucadiz_admin": []
+   }
+  }
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-R002",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [],
+    "dipucadiz_admin": []
+   }
+  }
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-R003",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [],
+    "dipucadiz_admin": []
+   }
+  }
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-R004",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [],
+    "dipucadiz_admin": []
+   },
+   "referencias": [
+    {
+     "norma": "rscl",
+     "articulo": "9",
+     "apartado": "1"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-R005",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [
+     "E03"
+    ],
+    "dipucadiz_admin": [
+     "E06"
+    ]
+   },
+   "referencias": [
+    {
+     "norma": "ley39-2015",
+     "articulo": "16",
+     "apartado": "3"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-R006",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [
+     "E14"
+    ],
+    "dipucadiz_admin": [
+     "E27"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-R007",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [
+     "E14"
+    ],
+    "dipucadiz_admin": [
+     "E27"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-R008",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [
+     "E04"
+    ],
+    "dipucadiz_admin": [
+     "E07"
+    ]
+   },
+   "referencias": [
+    {
+     "norma": "ley39-2015",
+     "articulo": "70"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-R009",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [
+     "E14"
+    ],
+    "dipucadiz_admin": [
+     "E27"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-R010",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [
+     "E14"
+    ],
+    "dipucadiz_admin": [
+     "E27"
+    ]
+   }
+  }
+ }
+]

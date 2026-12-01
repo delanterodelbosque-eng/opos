@@ -1,0 +1,835 @@
+{
+  "clave": "rom-cadiz",
+  "nombre": "Reglamento Orgánico Municipal del Ayuntamiento de Cádiz",
+  "tipo": "local",
+  "url": "https://institucional.cadiz.es/sites/default/files/areamunicipal/documentos/Reglamento%20Org%C3%A1nico%20Municipal.pdf",
+  "autoridad": "Ayuntamiento de Cádiz / BOP de Cádiz",
+  "fecha_actualizacion": "20261201",
+  "descargado": "2026-12-01T00:32:04",
+  "bloques": [
+    {
+      "id": "pr",
+      "titulo": "Preámbulo y disposiciones iniciales",
+      "archivo": "pr.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "98358cd56cf38c5c"
+    },
+    {
+      "id": "a1",
+      "titulo": "Artículo 1. Objeto y naturaleza.",
+      "archivo": "a1.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "1b5e8ecb0b9d5303"
+    },
+    {
+      "id": "a2",
+      "titulo": "Artículo 2. Ámbito de aplicación.",
+      "archivo": "a2.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "bba4f3b57486218c"
+    },
+    {
+      "id": "a3",
+      "titulo": "Artículo 3. Principios de la organización municipal.",
+      "archivo": "a3.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "8eae60436293c0d4"
+    },
+    {
+      "id": "a4",
+      "titulo": "Artículo 4. Régimen.",
+      "archivo": "a4.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "af2d1d07e303aeed"
+    },
+    {
+      "id": "a5",
+      "titulo": "Artículo 5. Prerrogativa y honores.",
+      "archivo": "a5.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "882fac56d792441f"
+    },
+    {
+      "id": "a6",
+      "titulo": "Artículo 6. Derecho y deber de asistencia.",
+      "archivo": "a6.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "262f5d3470a359bc"
+    },
+    {
+      "id": "a7",
+      "titulo": "Artículo 7. Observancia de las normas.",
+      "archivo": "a7.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "ec7228c02b236ed2"
+    },
+    {
+      "id": "a8",
+      "titulo": "Artículo 8. Retribuciones.",
+      "archivo": "a8.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "6fc34c9de5725d89"
+    },
+    {
+      "id": "a9",
+      "titulo": "Artículo 9. Indemnizaciones.",
+      "archivo": "a9.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "945f6b7431ab1527"
+    },
+    {
+      "id": "a10",
+      "titulo": "Artículo 10. Abstención y recusación.",
+      "archivo": "a10.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "c4a9f7ec7b6f19cb"
+    },
+    {
+      "id": "a11",
+      "titulo": "Artículo 11. Responsabilidad.",
+      "archivo": "a11.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "529e9882bcc3705e"
+    },
+    {
+      "id": "a12",
+      "titulo": "Artículo 12. Uso del cargo de Concejal.",
+      "archivo": "a12.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "fe6fb990a9e413eb"
+    },
+    {
+      "id": "a13",
+      "titulo": "Artículo 13. Ejercicio general del derecho.",
+      "archivo": "a13.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "20e00d1405ed58f2"
+    },
+    {
+      "id": "a14",
+      "titulo": "Artículo 14. Ejercicio automático del derecho.",
+      "archivo": "a14.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "496de3cc885498f6"
+    },
+    {
+      "id": "a15",
+      "titulo": "Artículo 15. Normas para el ejercicio del derecho a la información.",
+      "archivo": "a15.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "365490a76385c411"
+    },
+    {
+      "id": "a16",
+      "titulo": "Artículo 16. Declaración de incompatibilidad y de actividades y bienes patrimoniales.",
+      "archivo": "a16.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "61d15eff5a950ff9"
+    },
+    {
+      "id": "a17",
+      "titulo": "Artículo 17. Registro de intereses: contenido y normas de procedimiento.",
+      "archivo": "a17.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "e87d9d5dc512bd95"
+    },
+    {
+      "id": "a18",
+      "titulo": "Artículo 18. Publicidad de las declaraciones de incompatibilidad y de actividades y.",
+      "archivo": "a18.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "b95b159f24aa3496"
+    },
+    {
+      "id": "a19",
+      "titulo": "Artículo 19. Constitución.",
+      "archivo": "a19.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "d9596413460b3369"
+    },
+    {
+      "id": "a20",
+      "titulo": "Artículo 20. Formalización y adscripción.",
+      "archivo": "a20.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "0ed0939b0ece88df"
+    },
+    {
+      "id": "a21",
+      "titulo": "Artículo 21. Grupo Mixto.",
+      "archivo": "a21.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "3bf849907c991544"
+    },
+    {
+      "id": "a22",
+      "titulo": "Artículo 22. Miembros no adscritos.",
+      "archivo": "a22.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "13bd15424fd7bb6e"
+    },
+    {
+      "id": "a23",
+      "titulo": "Artículo 23. Dotación económica.",
+      "archivo": "a23.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "d419abd9174060e2"
+    },
+    {
+      "id": "a24",
+      "titulo": "Artículo 24. Medios personales y materiales.",
+      "archivo": "a24.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "d07e5bad438e59c7"
+    },
+    {
+      "id": "a25",
+      "titulo": "Artículo 25. Naturaleza y composición.",
+      "archivo": "a25.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "5b8733d151b58d24"
+    },
+    {
+      "id": "a26",
+      "titulo": "Artículo 26. Convocatoria.",
+      "archivo": "a26.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "155d97b70bdd18af"
+    },
+    {
+      "id": "a27",
+      "titulo": "Artículo 27. Sesión obligatoria.",
+      "archivo": "a27.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "317f021f69d7c0e9"
+    },
+    {
+      "id": "a28",
+      "titulo": "Artículo 28. Funciones.",
+      "archivo": "a28.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "931a6caa6c714a2b"
+    },
+    {
+      "id": "a29",
+      "titulo": "Artículo 29. Régimen jurídico.",
+      "archivo": "a29.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "65c33d1088847a36"
+    },
+    {
+      "id": "a30",
+      "titulo": "Artículo 30. Composición y competencias.",
+      "archivo": "a30.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "1cb5bf5f2694e099"
+    },
+    {
+      "id": "a31",
+      "titulo": "Artículo 31. Presidencia del Pleno.",
+      "archivo": "a31.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "4cea5b181fe05fa2"
+    },
+    {
+      "id": "a32",
+      "titulo": "Artículo 32. Propuestas.",
+      "archivo": "a32.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "78d15bc793680d2e"
+    },
+    {
+      "id": "a33",
+      "titulo": "Artículo 33. Propuestas de urgencia.",
+      "archivo": "a33.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "bb34a88b3d064642"
+    },
+    {
+      "id": "a34",
+      "titulo": "Artículo 34. Declaraciones Institucionales.",
+      "archivo": "a34.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "0eb4448ec22d618c"
+    },
+    {
+      "id": "a35",
+      "titulo": "Artículo 35. Lugar de las sesiones.",
+      "archivo": "a35.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "fcfd15f46cb99f0d"
+    },
+    {
+      "id": "a36",
+      "titulo": "Artículo 36. Duración.",
+      "archivo": "a36.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "d05cdec15f976bd1"
+    },
+    {
+      "id": "a37",
+      "titulo": "Artículo 37. Publicidad y difusión de las sesiones.",
+      "archivo": "a37.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "abc3e96e93d6e1e3"
+    },
+    {
+      "id": "a38",
+      "titulo": "Artículo 38. Tipos de sesiones.",
+      "archivo": "a38.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "f79f05f6f789bd92"
+    },
+    {
+      "id": "a39",
+      "titulo": "Artículo 39. Sesiones ordinarias.",
+      "archivo": "a39.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "76494a7f280fa349"
+    },
+    {
+      "id": "a40",
+      "titulo": "Artículo 40. Sesiones extraordinarias.",
+      "archivo": "a40.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "7167a62bce348241"
+    },
+    {
+      "id": "a41",
+      "titulo": "Artículo 41. Sesiones extraordinarias y urgentes.",
+      "archivo": "a41.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "24b83a6178812f6a"
+    },
+    {
+      "id": "a42",
+      "titulo": "Artículo 42. Convocatoria.",
+      "archivo": "a42.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "1ec60ce7b7c9ab4c"
+    },
+    {
+      "id": "a43",
+      "titulo": "Artículo 43. Orden del día.",
+      "archivo": "a43.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "d6d349093eaff10f"
+    },
+    {
+      "id": "a44",
+      "titulo": "Artículo 44. Constitución de las sesiones.",
+      "archivo": "a44.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "86cc978d2d4f26a5"
+    },
+    {
+      "id": "a45",
+      "titulo": "Artículo 45. Apertura de las sesiones.",
+      "archivo": "a45.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "5914a6442daaa36c"
+    },
+    {
+      "id": "a46",
+      "titulo": "Artículo 46. Desarrollo de las sesiones.",
+      "archivo": "a46.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "aa3c89326dd8e4a2"
+    },
+    {
+      "id": "a47",
+      "titulo": "Artículo 47. Asuntos retirados o sobre la mesa.",
+      "archivo": "a47.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "facd067d20ababcc"
+    },
+    {
+      "id": "a48",
+      "titulo": "Artículo 48. Orden de colocación.",
+      "archivo": "a48.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "d9c00642c76aa4fb"
+    },
+    {
+      "id": "a49",
+      "titulo": "Artículo 49. Ordenación de los debates.",
+      "archivo": "a49.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "80166c40502dfb78"
+    },
+    {
+      "id": "a50",
+      "titulo": "Artículo 50. Participación de la ciudadanía en el Pleno.",
+      "archivo": "a50.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "ca875449fba568e6"
+    },
+    {
+      "id": "a51",
+      "titulo": "Artículo 51. Intervención en el Pleno de colectivos ciudadanos y órganos de.",
+      "archivo": "a51.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "f985433214351c0a"
+    },
+    {
+      "id": "a52",
+      "titulo": "Artículo 52. Comportamiento del público asistente.",
+      "archivo": "a52.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "639225850eb4858c"
+    },
+    {
+      "id": "a53",
+      "titulo": "Artículo 53. Informe preceptivo de la Secretaría General y de la Intervención.",
+      "archivo": "a53.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "39f31aae55ff3f88"
+    },
+    {
+      "id": "a54",
+      "titulo": "Artículo 54. Lectura de los asuntos incluidos en el orden del día.",
+      "archivo": "a54.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "66d09f3d80fb3556"
+    },
+    {
+      "id": "a55",
+      "titulo": "Artículo 55. Reglas del debate.",
+      "archivo": "a55.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "600892ae22b90882"
+    },
+    {
+      "id": "a56",
+      "titulo": "Artículo 56. Cuestión de orden.",
+      "archivo": "a56.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "c110ef195440410f"
+    },
+    {
+      "id": "a57",
+      "titulo": "Artículo 57. Llamada al orden.",
+      "archivo": "a57.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "a1fb89cdb3e76b91"
+    },
+    {
+      "id": "a58",
+      "titulo": "Artículo 58. Abstención y abandono obligado de la sesión.",
+      "archivo": "a58.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "d00e55252c848056"
+    },
+    {
+      "id": "a59",
+      "titulo": "Artículo 59. Enmiendas, ruegos y preguntas.",
+      "archivo": "a59.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "c6b6496e6202f67e"
+    },
+    {
+      "id": "a60",
+      "titulo": "Artículo 60. Asesoramiento técnico.",
+      "archivo": "a60.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "3ef60c1184fc826f"
+    },
+    {
+      "id": "a61",
+      "titulo": "Artículo 61. Planteamiento de los términos de la votación.",
+      "archivo": "a61.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "88b801fe22283af5"
+    },
+    {
+      "id": "a62",
+      "titulo": "Artículo 62. Tipos de votación.",
+      "archivo": "a62.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "ea7c77fa52d2864f"
+    },
+    {
+      "id": "a63",
+      "titulo": "Artículo 63. Procedencia de cada tipo de votación.",
+      "archivo": "a63.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "34b64db8c4c94d56"
+    },
+    {
+      "id": "a64",
+      "titulo": "Artículo 64. Interrupción de las votaciones.",
+      "archivo": "a64.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "79dec69c59d46701"
+    },
+    {
+      "id": "a65",
+      "titulo": "Artículo 65. Voto de calidad.",
+      "archivo": "a65.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "c8afb2091df6350d"
+    },
+    {
+      "id": "a66",
+      "titulo": "Artículo 66. Quórum para la adopción válida de acuerdos.",
+      "archivo": "a66.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "f317a1f5be13589b"
+    },
+    {
+      "id": "a67",
+      "titulo": "Artículo 67. Proclamación de acuerdos.",
+      "archivo": "a67.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "ea391dc0a6a8259b"
+    },
+    {
+      "id": "a68",
+      "titulo": "Artículo 68. Explicación del voto.",
+      "archivo": "a68.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "18927b3963654796"
+    },
+    {
+      "id": "a69",
+      "titulo": "Artículo 69. Pleno extraordinario sobre el “Estado de la Ciudad”.",
+      "archivo": "a69.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "a398027aeaa589ab"
+    },
+    {
+      "id": "a70",
+      "titulo": "Artículo 70. Publicación de los acuerdos.",
+      "archivo": "a70.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "449ddd259b7f3033"
+    },
+    {
+      "id": "a71",
+      "titulo": "Artículo 71. Ejecutividad de los acuerdos.",
+      "archivo": "a71.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "a612b79c5ad94440"
+    },
+    {
+      "id": "a72",
+      "titulo": "Artículo 72. Recursos y reclamaciones.",
+      "archivo": "a72.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "47d9f7f22b8af409"
+    },
+    {
+      "id": "a73",
+      "titulo": "Artículo 73. Solicitud de participación no presencial.",
+      "archivo": "a73.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "7ecf5f0331bb5a65"
+    },
+    {
+      "id": "a74",
+      "titulo": "Artículo 74. Constitución, composición y funciones.",
+      "archivo": "a74.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "6e5b1608d62d0f5e"
+    },
+    {
+      "id": "a75",
+      "titulo": "Artículo 75. Tipos de Comisión.",
+      "archivo": "a75.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "25102d38d94cdec2"
+    },
+    {
+      "id": "a76",
+      "titulo": "Artículo 76. Periodicidad de las sesiones.",
+      "archivo": "a76.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "36c12f3fce8c4c67"
+    },
+    {
+      "id": "a77",
+      "titulo": "Artículo 77. Convocatoria.",
+      "archivo": "a77.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "31df902f4ce5ccb6"
+    },
+    {
+      "id": "a78",
+      "titulo": "Artículo 78. Documentación a disposición de los miembros de las Comisiones.",
+      "archivo": "a78.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "4df2f5cf4e71205d"
+    },
+    {
+      "id": "a79",
+      "titulo": "Artículo 79. Válida constitución.",
+      "archivo": "a79.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "e7ba9a88c3b7ef6d"
+    },
+    {
+      "id": "a80",
+      "titulo": "Artículo 80. Debates.",
+      "archivo": "a80.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "b43a5f1f97be9d2e"
+    },
+    {
+      "id": "a81",
+      "titulo": "Artículo 81. Dictámenes.",
+      "archivo": "a81.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "e508bfd882a563bb"
+    },
+    {
+      "id": "a82",
+      "titulo": "Artículo 82. Actas.",
+      "archivo": "a82.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "9f74068a390a057c"
+    },
+    {
+      "id": "a83",
+      "titulo": "Artículo 83. Comisión Especial de Cuentas.",
+      "archivo": "a83.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "94c24f1d6d10aa26"
+    },
+    {
+      "id": "a84",
+      "titulo": "Artículo 84. Comisiones de Investigación.",
+      "archivo": "a84.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "a126be9f2a38c5fd"
+    },
+    {
+      "id": "a85",
+      "titulo": "Artículo 85. Naturaleza y funciones.",
+      "archivo": "a85.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "483da05a8ec0f5d7"
+    },
+    {
+      "id": "a86",
+      "titulo": "Artículo 86. Sesión constitutiva.",
+      "archivo": "a86.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "ddcc6f4f0e3a610d"
+    },
+    {
+      "id": "a87",
+      "titulo": "Artículo 87. Composición.",
+      "archivo": "a87.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "71b7178f14abf1bb"
+    },
+    {
+      "id": "a88",
+      "titulo": "Artículo 88. Sesiones.",
+      "archivo": "a88.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "770eff28c6d67977"
+    },
+    {
+      "id": "a89",
+      "titulo": "Artículo 89. Desarrollo de las sesiones.",
+      "archivo": "a89.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "d7643468969e9ec7"
+    },
+    {
+      "id": "a90",
+      "titulo": "Artículo 90. Actas.",
+      "archivo": "a90.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "695003248ca92402"
+    },
+    {
+      "id": "a91",
+      "titulo": "Artículo 91. Reuniones deliberantes.",
+      "archivo": "a91.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "2bb40d4f0f6e936e"
+    },
+    {
+      "id": "a92",
+      "titulo": "Artículo 92. Aplicación subsidiaria de las normas reguladoras del Pleno.",
+      "archivo": "a92.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "a305edac31d2eb8f"
+    },
+    {
+      "id": "a93",
+      "titulo": "Artículo 93. Competencias.",
+      "archivo": "a93.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "eab8c199aebd7447"
+    },
+    {
+      "id": "a94",
+      "titulo": "Artículo 94. Responsabilidad.",
+      "archivo": "a94.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "65caeed846fa5214"
+    },
+    {
+      "id": "a95",
+      "titulo": "Artículo 95. Nombramiento y cese.",
+      "archivo": "a95.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "9f92f182293ebd67"
+    },
+    {
+      "id": "a96",
+      "titulo": "Artículo 96. Funciones.",
+      "archivo": "a96.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "c80cee6e7348bee2"
+    },
+    {
+      "id": "a97",
+      "titulo": "Artículo 97. Prohibición de revocación de delegaciones.",
+      "archivo": "a97.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "28ffe322ca2bc176"
+    },
+    {
+      "id": "a98",
+      "titulo": "Artículo 98. Normas supletorias.",
+      "archivo": "a98.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "aceaf681316eae0b"
+    },
+    {
+      "id": "a99",
+      "titulo": "Artículo 99. Actas por medios electrónicos de Órganos Colegiados.",
+      "archivo": "a99.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "7021cca4c0a051b9"
+    },
+    {
+      "id": "dti",
+      "titulo": "DISPOSICIÓN TRANSITORIA I. ADAPTACIÓN DE MEDIOS TÉCNICOS",
+      "archivo": "dti.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "3c1730b4c2f361a9"
+    },
+    {
+      "id": "dtii",
+      "titulo": "DISPOSICIÓN TRANSITORIA II. ADAPTACIÓN DEL REGISTRO DE",
+      "archivo": "dtii.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "000986df7c8a636a"
+    },
+    {
+      "id": "ddúnica",
+      "titulo": "DISPOSICIÓN DEROGATORIA ÚNICA",
+      "archivo": "ddúnica.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "a8f9f6e7c8b8eda6"
+    }
+  ]
+}

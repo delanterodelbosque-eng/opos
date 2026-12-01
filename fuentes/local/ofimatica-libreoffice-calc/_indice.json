@@ -1,0 +1,4011 @@
+{
+  "clave": "ofimatica-libreoffice-calc",
+  "nombre": "LibreOffice Calc · ayuda oficial (español)",
+  "tipo": "local",
+  "url": null,
+  "autoridad": "The Document Foundation (help.libreoffice.org/latest/es)",
+  "fecha_actualizacion": "20261201",
+  "descargado": "2026-12-01T00:31:16",
+  "bloques": [
+    {
+      "id": "s001",
+      "titulo": "Apartado 1. Combinaciones de teclas en las hojas de cálculo",
+      "archivo": "s001.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "e37738115739309c"
+    },
+    {
+      "id": "s002",
+      "titulo": "Apartado 2. Para rellenar un intervalo de celdas seleccionado con una fórmula",
+      "archivo": "s002.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "c827f4da86b9406f"
+    },
+    {
+      "id": "s003",
+      "titulo": "Apartado 3. Para introducir una fórmula matricial",
+      "archivo": "s003.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "2da13cfe8458904b"
+    },
+    {
+      "id": "s004",
+      "titulo": "Apartado 4. Para seleccionar varias celdas",
+      "archivo": "s004.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "b896c3810315fd7d"
+    },
+    {
+      "id": "s005",
+      "titulo": "Apartado 5. Para seleccionar varias hojas",
+      "archivo": "s005.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "75f1fe19889318bb"
+    },
+    {
+      "id": "s006",
+      "titulo": "Apartado 6. Para insertar un salto manual",
+      "archivo": "s006.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "dab72e52aa1cc883"
+    },
+    {
+      "id": "s007",
+      "titulo": "Apartado 7. Para eliminar contenido",
+      "archivo": "s007.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "438ec5560fedcfff"
+    },
+    {
+      "id": "s008",
+      "titulo": "Apartado 8. Para cortar contenido sin quitar el formato de las celdas de origen",
+      "archivo": "s008.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "4993c3edc391da66"
+    },
+    {
+      "id": "s009",
+      "titulo": "Apartado 9. Mover el cursor",
+      "archivo": "s009.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "856a6c3d822e7784"
+    },
+    {
+      "id": "s010",
+      "titulo": "Apartado 10. Selección",
+      "archivo": "s010.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "486de83142bbef38"
+    },
+    {
+      "id": "s011",
+      "titulo": "Apartado 11. Abrir, mostrar u ocultar",
+      "archivo": "s011.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "544609a0659be962"
+    },
+    {
+      "id": "s012",
+      "titulo": "Apartado 12. Suma e Inserción",
+      "archivo": "s012.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "be1e2d5232fe8e33"
+    },
+    {
+      "id": "s013",
+      "titulo": "Apartado 13. Copia y cambio de nombre de hojas",
+      "archivo": "s013.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "080da966bda73b24"
+    },
+    {
+      "id": "s014",
+      "titulo": "Apartado 14. Otras teclas utilizadas en hojas de cálculo",
+      "archivo": "s014.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "3f60a9557ed90f7f"
+    },
+    {
+      "id": "s015",
+      "titulo": "Apartado 15. Formato numérico a través de atajos de teclado",
+      "archivo": "s015.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "47592e4e374d24d6"
+    },
+    {
+      "id": "s016",
+      "titulo": "Apartado 16. Uso de las tablas dinámicas",
+      "archivo": "s016.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "02c2f23e8ca07afd"
+    },
+    {
+      "id": "s017",
+      "titulo": "Apartado 17. Cambiar la altura de filas o la anchura de columnas",
+      "archivo": "s017.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "098934c696ebb44d"
+    },
+    {
+      "id": "s018",
+      "titulo": "Apartado 18. Usar el ratón para cambiar la altura de filas o la anchura de columnas",
+      "archivo": "s018.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "07bd8bc1d46c4cae"
+    },
+    {
+      "id": "s019",
+      "titulo": "Apartado 19. Modificar la altura de filas o la anchura de columnas mediante diálogo",
+      "archivo": "s019.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "71f0c03d6d6e50da"
+    },
+    {
+      "id": "s020",
+      "titulo": "Apartado 20. Dar formato a hojas de cálculo",
+      "archivo": "s020.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "c30f16205e4062ea"
+    },
+    {
+      "id": "s021",
+      "titulo": "Apartado 21. Dar formato a texto en una hoja de cálculo",
+      "archivo": "s021.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "9ba779f0e258243a"
+    },
+    {
+      "id": "s022",
+      "titulo": "Apartado 22. Formatear números en una hoja de cálculo",
+      "archivo": "s022.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "981980ad46c1c0f3"
+    },
+    {
+      "id": "s023",
+      "titulo": "Apartado 23. Formatear los bordes y el fondo para las celdas y la página",
+      "archivo": "s023.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "29e8ca98acd200f5"
+    },
+    {
+      "id": "s024",
+      "titulo": "Apartado 24. Dar formato a números con decimales",
+      "archivo": "s024.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "4bc7986ed508666c"
+    },
+    {
+      "id": "s025",
+      "titulo": "Apartado 25. Introducir fórmulas",
+      "archivo": "s025.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "1e67af46e0debd21"
+    },
+    {
+      "id": "s026",
+      "titulo": "Apartado 26. Direcciones y referencias, absolutas y relativas",
+      "archivo": "s026.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "ced782766c37acca"
+    },
+    {
+      "id": "s027",
+      "titulo": "Apartado 27. Referencias a celdas",
+      "archivo": "s027.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "630a9295d38256b8"
+    },
+    {
+      "id": "s028",
+      "titulo": "Apartado 28. Intervalos de celdas",
+      "archivo": "s028.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "45c11be9d62f3ca0"
+    },
+    {
+      "id": "s029",
+      "titulo": "Apartado 29. Operadores de referencia",
+      "archivo": "s029.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "043e8af9e54ee4dd"
+    },
+    {
+      "id": "s030",
+      "titulo": "Apartado 30. Referencia relativa",
+      "archivo": "s030.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "f5a58d7adcba78d2"
+    },
+    {
+      "id": "s031",
+      "titulo": "Apartado 31. Referencia absoluta",
+      "archivo": "s031.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "5fc9cff43f1a5d5f"
+    },
+    {
+      "id": "s032",
+      "titulo": "Apartado 32. ¿Cuándo usar referencias relativas y cuándo absolutas?",
+      "archivo": "s032.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "72cd0cd9d68ee0e0"
+    },
+    {
+      "id": "s033",
+      "titulo": "Apartado 33. Dar nombre a celdas",
+      "archivo": "s033.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "5b979eae5ca6f921"
+    },
+    {
+      "id": "s034",
+      "titulo": "Apartado 34. Nombres permitidos",
+      "archivo": "s034.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "7322af0bd6a56991"
+    },
+    {
+      "id": "s035",
+      "titulo": "Apartado 35. Aplicar filtro automático",
+      "archivo": "s035.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "4dd970a9d61f902c"
+    },
+    {
+      "id": "s036",
+      "titulo": "Apartado 36. Combinar y separar celdas",
+      "archivo": "s036.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "c095d5bf13573e27"
+    },
+    {
+      "id": "s037",
+      "titulo": "Apartado 37. Combinar celdas",
+      "archivo": "s037.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "f0eeb4382eccd9b2"
+    },
+    {
+      "id": "s038",
+      "titulo": "Apartado 38. Opciones del diálogo Combinar celdas",
+      "archivo": "s038.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "c8dc0b16bcb210c5"
+    },
+    {
+      "id": "s039",
+      "titulo": "Apartado 39. Separar celdas",
+      "archivo": "s039.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "cf2b7fc0f96f70c1"
+    },
+    {
+      "id": "s040",
+      "titulo": "Apartado 40. Funciones matemáticas",
+      "archivo": "s040.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "94e1cb2ef0729fe1"
+    },
+    {
+      "id": "s041",
+      "titulo": "Apartado 41. Función AGREGAR",
+      "archivo": "s041.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "39455ccb4b16c6b3"
+    },
+    {
+      "id": "s042",
+      "titulo": "Apartado 42. TRUNCAR",
+      "archivo": "s042.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "100fb80dd9f0970d"
+    },
+    {
+      "id": "s043",
+      "titulo": "Apartado 43. RESTA.BRUTO",
+      "archivo": "s043.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "a55dc1cd87999c7f"
+    },
+    {
+      "id": "s044",
+      "titulo": "Apartado 44. REDONDEAR.MENOS",
+      "archivo": "s044.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "9130711788187f72"
+    },
+    {
+      "id": "s045",
+      "titulo": "Apartado 45. SUMA",
+      "archivo": "s045.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "d31f3471dd4e3f02"
+    },
+    {
+      "id": "s046",
+      "titulo": "Apartado 46. SUMAR.SI",
+      "archivo": "s046.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "d7c45e442576e25d"
+    },
+    {
+      "id": "s047",
+      "titulo": "Apartado 47. COLOR",
+      "archivo": "s047.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "45aa7558fb99f121"
+    },
+    {
+      "id": "s048",
+      "titulo": "Apartado 48. SUMAR.SI.CONJUNTO",
+      "archivo": "s048.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "3ab563e340d46699"
+    },
+    {
+      "id": "s049",
+      "titulo": "Apartado 49. ABS",
+      "archivo": "s049.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "dedaac622d19ee76"
+    },
+    {
+      "id": "s050",
+      "titulo": "Apartado 50. Sintaxis",
+      "archivo": "s050.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "e0cc32465e8e71f5"
+    },
+    {
+      "id": "s051",
+      "titulo": "Apartado 51. Ejemplo",
+      "archivo": "s051.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "e35ac4e317d3d287"
+    },
+    {
+      "id": "s052",
+      "titulo": "Apartado 52. ACOS",
+      "archivo": "s052.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "9dc442a9e139287a"
+    },
+    {
+      "id": "s053",
+      "titulo": "Apartado 53. Sintaxis",
+      "archivo": "s053.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "30376fe1c5c7bf00"
+    },
+    {
+      "id": "s054",
+      "titulo": "Apartado 54. Ejemplo",
+      "archivo": "s054.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "3100ce5ea9a980be"
+    },
+    {
+      "id": "s055",
+      "titulo": "Apartado 55. ACOSH",
+      "archivo": "s055.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "1cefc1246f87905b"
+    },
+    {
+      "id": "s056",
+      "titulo": "Apartado 56. Sintaxis",
+      "archivo": "s056.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "8bbbc6d622e0ce5e"
+    },
+    {
+      "id": "s057",
+      "titulo": "Apartado 57. Ejemplo",
+      "archivo": "s057.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "aa1fe8863351e64d"
+    },
+    {
+      "id": "s058",
+      "titulo": "Apartado 58. ACOT",
+      "archivo": "s058.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "6f4a587583f0acfe"
+    },
+    {
+      "id": "s059",
+      "titulo": "Apartado 59. Sintaxis",
+      "archivo": "s059.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "272a9a0536a38a40"
+    },
+    {
+      "id": "s060",
+      "titulo": "Apartado 60. Ejemplo",
+      "archivo": "s060.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "4267a35c6126b280"
+    },
+    {
+      "id": "s061",
+      "titulo": "Apartado 61. ACOTH",
+      "archivo": "s061.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "b42044180cf67f4d"
+    },
+    {
+      "id": "s062",
+      "titulo": "Apartado 62. Sintaxis",
+      "archivo": "s062.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "3a89ba874e7e043f"
+    },
+    {
+      "id": "s063",
+      "titulo": "Apartado 63. Ejemplo",
+      "archivo": "s063.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "a4a83a87b73edb89"
+    },
+    {
+      "id": "s064",
+      "titulo": "Apartado 64. Sintaxis",
+      "archivo": "s064.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "b2c34f037b20036e"
+    },
+    {
+      "id": "s065",
+      "titulo": "Apartado 65. Ejemplo",
+      "archivo": "s065.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "52aef717f8127904"
+    },
+    {
+      "id": "s066",
+      "titulo": "Apartado 66. Sintaxis",
+      "archivo": "s066.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "30d9819412c96b95"
+    },
+    {
+      "id": "s067",
+      "titulo": "Apartado 67. Ejemplo",
+      "archivo": "s067.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "efc62fce4bdf6aca"
+    },
+    {
+      "id": "s068",
+      "titulo": "Apartado 68. Sintaxis",
+      "archivo": "s068.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "446ca7a470eda500"
+    },
+    {
+      "id": "s069",
+      "titulo": "Apartado 69. Ejemplo",
+      "archivo": "s069.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "558a39195a087b19"
+    },
+    {
+      "id": "s070",
+      "titulo": "Apartado 70. Información técnica",
+      "archivo": "s070.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "f6a826102d9e7b55"
+    },
+    {
+      "id": "s071",
+      "titulo": "Apartado 71. Sintaxis",
+      "archivo": "s071.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "4436e2e8fc2003dc"
+    },
+    {
+      "id": "s072",
+      "titulo": "Apartado 72. Ejemplo",
+      "archivo": "s072.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "f7d5002adcdd2780"
+    },
+    {
+      "id": "s073",
+      "titulo": "Apartado 73. Información técnica",
+      "archivo": "s073.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "b13feecb70c48da5"
+    },
+    {
+      "id": "s074",
+      "titulo": "Apartado 74. ASENO",
+      "archivo": "s074.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "233c625feb9ad6f7"
+    },
+    {
+      "id": "s075",
+      "titulo": "Apartado 75. Sintaxis",
+      "archivo": "s075.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "a40e5a5269e97809"
+    },
+    {
+      "id": "s076",
+      "titulo": "Apartado 76. Ejemplo",
+      "archivo": "s076.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "62dfcf863dfce0ff"
+    },
+    {
+      "id": "s077",
+      "titulo": "Apartado 77. ASENOH",
+      "archivo": "s077.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "a7fbedd585ea10c0"
+    },
+    {
+      "id": "s078",
+      "titulo": "Apartado 78. Sintaxis",
+      "archivo": "s078.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "698d4964d8205215"
+    },
+    {
+      "id": "s079",
+      "titulo": "Apartado 79. Ejemplo",
+      "archivo": "s079.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "c702ff560e634bde"
+    },
+    {
+      "id": "s080",
+      "titulo": "Apartado 80. ATAN",
+      "archivo": "s080.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "dc8907685edfc293"
+    },
+    {
+      "id": "s081",
+      "titulo": "Apartado 81. Sintaxis",
+      "archivo": "s081.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "69d28c07620bed9c"
+    },
+    {
+      "id": "s082",
+      "titulo": "Apartado 82. Ejemplo",
+      "archivo": "s082.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "d045dfcacd7912fb"
+    },
+    {
+      "id": "s083",
+      "titulo": "Apartado 83. ATAN2",
+      "archivo": "s083.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "4ab2b474125de52c"
+    },
+    {
+      "id": "s084",
+      "titulo": "Apartado 84. Sintaxis",
+      "archivo": "s084.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "c8e389111245e421"
+    },
+    {
+      "id": "s085",
+      "titulo": "Apartado 85. Ejemplo",
+      "archivo": "s085.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "63366d7f50f04786"
+    },
+    {
+      "id": "s086",
+      "titulo": "Apartado 86. ATANH",
+      "archivo": "s086.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "cf83dbc4aaad028c"
+    },
+    {
+      "id": "s087",
+      "titulo": "Apartado 87. Sintaxis",
+      "archivo": "s087.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "a4e227cbcf1e89f9"
+    },
+    {
+      "id": "s088",
+      "titulo": "Apartado 88. Ejemplo",
+      "archivo": "s088.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "ae0d6a9bad1c2271"
+    },
+    {
+      "id": "s089",
+      "titulo": "Apartado 89. COCIENTE",
+      "archivo": "s089.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "383ca25725d2ec9a"
+    },
+    {
+      "id": "s090",
+      "titulo": "Apartado 90. Sintaxis",
+      "archivo": "s090.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "a8ed2b3ac7644bd6"
+    },
+    {
+      "id": "s091",
+      "titulo": "Apartado 91. Ejemplo",
+      "archivo": "s091.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "7a7ff956c0e6c93c"
+    },
+    {
+      "id": "s092",
+      "titulo": "Apartado 92. COMBINAT",
+      "archivo": "s092.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "8aecab541e06d5dd"
+    },
+    {
+      "id": "s093",
+      "titulo": "Apartado 93. Sintaxis",
+      "archivo": "s093.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "fc321db735df234a"
+    },
+    {
+      "id": "s094",
+      "titulo": "Apartado 94. Ejemplo",
+      "archivo": "s094.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "669bfabf3570f8a9"
+    },
+    {
+      "id": "s095",
+      "titulo": "Apartado 95. COMBINATA",
+      "archivo": "s095.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "a0aa217b414900a9"
+    },
+    {
+      "id": "s096",
+      "titulo": "Apartado 96. Sintaxis",
+      "archivo": "s096.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "c47a9ab16bee7a57"
+    },
+    {
+      "id": "s097",
+      "titulo": "Apartado 97. Ejemplo",
+      "archivo": "s097.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "9f6af68a7d50244d"
+    },
+    {
+      "id": "s098",
+      "titulo": "Apartado 98. CONVERTIR_OOO",
+      "archivo": "s098.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "70f924823a6c7f1e"
+    },
+    {
+      "id": "s099",
+      "titulo": "Apartado 99. Sintaxis",
+      "archivo": "s099.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "c50422e026843c8f"
+    },
+    {
+      "id": "s100",
+      "titulo": "Apartado 100. Ejemplo",
+      "archivo": "s100.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "66788bb5492d0b21"
+    },
+    {
+      "id": "s101",
+      "titulo": "Apartado 101. COS",
+      "archivo": "s101.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "b46f9eb41fad94ec"
+    },
+    {
+      "id": "s102",
+      "titulo": "Apartado 102. Sintaxis",
+      "archivo": "s102.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "1c3a8438f4d57d18"
+    },
+    {
+      "id": "s103",
+      "titulo": "Apartado 103. Ejemplo",
+      "archivo": "s103.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "eb09ed977fecb096"
+    },
+    {
+      "id": "s104",
+      "titulo": "Apartado 104. COSH",
+      "archivo": "s104.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "49edbc61d85f45b6"
+    },
+    {
+      "id": "s105",
+      "titulo": "Apartado 105. Sintaxis",
+      "archivo": "s105.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "a6fa5a96a9a2860a"
+    },
+    {
+      "id": "s106",
+      "titulo": "Apartado 106. Ejemplo",
+      "archivo": "s106.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "b766f56c632ee65a"
+    },
+    {
+      "id": "s107",
+      "titulo": "Apartado 107. COT",
+      "archivo": "s107.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "d599340e9f736d8b"
+    },
+    {
+      "id": "s108",
+      "titulo": "Apartado 108. Sintaxis",
+      "archivo": "s108.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "4869442193c5724d"
+    },
+    {
+      "id": "s109",
+      "titulo": "Apartado 109. Ejemplos:",
+      "archivo": "s109.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "edeb0bcfa3e82674"
+    },
+    {
+      "id": "s110",
+      "titulo": "Apartado 110. COTH",
+      "archivo": "s110.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "fe1a688b2dd18564"
+    },
+    {
+      "id": "s111",
+      "titulo": "Apartado 111. Sintaxis",
+      "archivo": "s111.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "2433d1c838e38d68"
+    },
+    {
+      "id": "s112",
+      "titulo": "Apartado 112. Ejemplo",
+      "archivo": "s112.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "c316fcdca1dff431"
+    },
+    {
+      "id": "s113",
+      "titulo": "Apartado 113. CSC",
+      "archivo": "s113.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "799d196467b7f0e1"
+    },
+    {
+      "id": "s114",
+      "titulo": "Apartado 114. Sintaxis",
+      "archivo": "s114.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "8b39f7f401a66e04"
+    },
+    {
+      "id": "s115",
+      "titulo": "Apartado 115. Ejemplo",
+      "archivo": "s115.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "47f16b0bf7bc0dad"
+    },
+    {
+      "id": "s116",
+      "titulo": "Apartado 116. CSCH",
+      "archivo": "s116.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "9eefabbf07a8ce29"
+    },
+    {
+      "id": "s117",
+      "titulo": "Apartado 117. Sintaxis",
+      "archivo": "s117.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "709afcb8d606337f"
+    },
+    {
+      "id": "s118",
+      "titulo": "Apartado 118. Ejemplo",
+      "archivo": "s118.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "8ffaac6ec8f74828"
+    },
+    {
+      "id": "s119",
+      "titulo": "Apartado 119. ENTERO",
+      "archivo": "s119.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "925a9526cd89e4b8"
+    },
+    {
+      "id": "s120",
+      "titulo": "Apartado 120. Sintaxis",
+      "archivo": "s120.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "d6b1c4bb2d896ce7"
+    },
+    {
+      "id": "s121",
+      "titulo": "Apartado 121. Ejemplo",
+      "archivo": "s121.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "ee7a5e037be6959d"
+    },
+    {
+      "id": "s122",
+      "titulo": "Apartado 122. EUROCONVERT",
+      "archivo": "s122.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "f94790dae89c4c7b"
+    },
+    {
+      "id": "s123",
+      "titulo": "Apartado 123. Sintaxis",
+      "archivo": "s123.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "cca051ebdc36f27e"
+    },
+    {
+      "id": "s124",
+      "titulo": "Apartado 124. Ejemplos",
+      "archivo": "s124.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "4024024a85253203"
+    },
+    {
+      "id": "s125",
+      "titulo": "Apartado 125. EXP",
+      "archivo": "s125.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "bb779f2c04ee5154"
+    },
+    {
+      "id": "s126",
+      "titulo": "Apartado 126. Sintaxis",
+      "archivo": "s126.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "ad9523bfa375f8b1"
+    },
+    {
+      "id": "s127",
+      "titulo": "Apartado 127. Ejemplo",
+      "archivo": "s127.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "54ab0881e597947a"
+    },
+    {
+      "id": "s128",
+      "titulo": "Apartado 128. FACT",
+      "archivo": "s128.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "8b017419052840ce"
+    },
+    {
+      "id": "s129",
+      "titulo": "Apartado 129. Sintaxis",
+      "archivo": "s129.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "8f2cb54ea5398528"
+    },
+    {
+      "id": "s130",
+      "titulo": "Apartado 130. Ejemplo",
+      "archivo": "s130.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "c1efba65947e998d"
+    },
+    {
+      "id": "s131",
+      "titulo": "Apartado 131. GRADOS",
+      "archivo": "s131.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "387ba2d721198c93"
+    },
+    {
+      "id": "s132",
+      "titulo": "Apartado 132. Sintaxis",
+      "archivo": "s132.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "68cfb0bf20d90e95"
+    },
+    {
+      "id": "s133",
+      "titulo": "Apartado 133. Ejemplo",
+      "archivo": "s133.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "602df987746c83b2"
+    },
+    {
+      "id": "s134",
+      "titulo": "Apartado 134. LN",
+      "archivo": "s134.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "1a48f100f42ba7e5"
+    },
+    {
+      "id": "s135",
+      "titulo": "Apartado 135. Sintaxis",
+      "archivo": "s135.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "200b32aa8d7b3330"
+    },
+    {
+      "id": "s136",
+      "titulo": "Apartado 136. Ejemplo",
+      "archivo": "s136.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "0fb563298b0ebece"
+    },
+    {
+      "id": "s137",
+      "titulo": "Apartado 137. LOG",
+      "archivo": "s137.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "5bacc1a91c5b9d92"
+    },
+    {
+      "id": "s138",
+      "titulo": "Apartado 138. Sintaxis",
+      "archivo": "s138.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "fb453ef915769632"
+    },
+    {
+      "id": "s139",
+      "titulo": "Apartado 139. Ejemplo",
+      "archivo": "s139.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "117b450823db3b06"
+    },
+    {
+      "id": "s140",
+      "titulo": "Apartado 140. LOG10",
+      "archivo": "s140.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "cfed437cb1977e20"
+    },
+    {
+      "id": "s141",
+      "titulo": "Apartado 141. Sintaxis",
+      "archivo": "s141.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "7da6c4bc1253b6f4"
+    },
+    {
+      "id": "s142",
+      "titulo": "Apartado 142. Ejemplo",
+      "archivo": "s142.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "bb9eb67fa28b4eda"
+    },
+    {
+      "id": "s143",
+      "titulo": "Apartado 143. M.C.D",
+      "archivo": "s143.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "4cf3e4b8f0b7be90"
+    },
+    {
+      "id": "s144",
+      "titulo": "Apartado 144. Sintaxis",
+      "archivo": "s144.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "9d7fb4bcb1f6812c"
+    },
+    {
+      "id": "s145",
+      "titulo": "Apartado 145. Ejemplo",
+      "archivo": "s145.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "936dbea53ca7a48d"
+    },
+    {
+      "id": "s146",
+      "titulo": "Apartado 146. M.C.D_EXCEL2003",
+      "archivo": "s146.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "fdc6621e8cfde254"
+    },
+    {
+      "id": "s147",
+      "titulo": "Apartado 147. Sintaxis",
+      "archivo": "s147.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "45ee9c5266e6546e"
+    },
+    {
+      "id": "s148",
+      "titulo": "Apartado 148. Ejemplo",
+      "archivo": "s148.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "9b0043d7e9e048dc"
+    },
+    {
+      "id": "s149",
+      "titulo": "Apartado 149. M.C.M",
+      "archivo": "s149.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "bab4b1736fc19d61"
+    },
+    {
+      "id": "s150",
+      "titulo": "Apartado 150. Sintaxis",
+      "archivo": "s150.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "cd69ceb9f6727a48"
+    },
+    {
+      "id": "s151",
+      "titulo": "Apartado 151. Ejemplo",
+      "archivo": "s151.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "9cfff705be5e1d8d"
+    },
+    {
+      "id": "s152",
+      "titulo": "Apartado 152. M.C.M_EXCEL2003",
+      "archivo": "s152.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "64e4527333cce412"
+    },
+    {
+      "id": "s153",
+      "titulo": "Apartado 153. Sintaxis",
+      "archivo": "s153.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "acc38991240693d3"
+    },
+    {
+      "id": "s154",
+      "titulo": "Apartado 154. Ejemplo",
+      "archivo": "s154.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "950a1b9cc2e40b52"
+    },
+    {
+      "id": "s155",
+      "titulo": "Apartado 155. MULTINOMIAL",
+      "archivo": "s155.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "20eacb5626e1b210"
+    },
+    {
+      "id": "s156",
+      "titulo": "Apartado 156. Sintaxis",
+      "archivo": "s156.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "f9e945bd8be2b323"
+    },
+    {
+      "id": "s157",
+      "titulo": "Apartado 157. Ejemplo",
+      "archivo": "s157.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "a1787fe2db8ad325"
+    },
+    {
+      "id": "s158",
+      "titulo": "Apartado 158. PI",
+      "archivo": "s158.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "8b7b53facbae136b"
+    },
+    {
+      "id": "s159",
+      "titulo": "Apartado 159. Sintaxis",
+      "archivo": "s159.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "dfc880967f71d0c4"
+    },
+    {
+      "id": "s160",
+      "titulo": "Apartado 160. Ejemplo",
+      "archivo": "s160.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "4f6fec75ed43e017"
+    },
+    {
+      "id": "s161",
+      "titulo": "Apartado 161. POTENCIA",
+      "archivo": "s161.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "ad27a33f149ba7fe"
+    },
+    {
+      "id": "s162",
+      "titulo": "Apartado 162. Sintaxis",
+      "archivo": "s162.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "b98b918574494248"
+    },
+    {
+      "id": "s163",
+      "titulo": "Apartado 163. Ejemplo",
+      "archivo": "s163.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "4ecd23ac1279a7c5"
+    },
+    {
+      "id": "s164",
+      "titulo": "Apartado 164. Sintaxis",
+      "archivo": "s164.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "e9dee9ad5e073d31"
+    },
+    {
+      "id": "s165",
+      "titulo": "Apartado 165. Ejemplo",
+      "archivo": "s165.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "d7d65b8ca56769f5"
+    },
+    {
+      "id": "s166",
+      "titulo": "Apartado 166. RADIANES",
+      "archivo": "s166.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "fbb3a741645d42ac"
+    },
+    {
+      "id": "s167",
+      "titulo": "Apartado 167. Sintaxis",
+      "archivo": "s167.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "df46d184453edd2f"
+    },
+    {
+      "id": "s168",
+      "titulo": "Apartado 168. Ejemplo",
+      "archivo": "s168.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "a7f1aac62b5adead"
+    },
+    {
+      "id": "s169",
+      "titulo": "Apartado 169. RAIZ",
+      "archivo": "s169.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "c14ade21f2276160"
+    },
+    {
+      "id": "s170",
+      "titulo": "Apartado 170. Sintaxis",
+      "archivo": "s170.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "d941aeceff9f23df"
+    },
+    {
+      "id": "s171",
+      "titulo": "Apartado 171. Ejemplo",
+      "archivo": "s171.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "f76d689ecec49d06"
+    },
+    {
+      "id": "s172",
+      "titulo": "Apartado 172. RAIZ2PI",
+      "archivo": "s172.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "de1842c532ea3f57"
+    },
+    {
+      "id": "s173",
+      "titulo": "Apartado 173. Sintaxis",
+      "archivo": "s173.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "44366524bc439107"
+    },
+    {
+      "id": "s174",
+      "titulo": "Apartado 174. Ejemplo",
+      "archivo": "s174.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "d5877416749d00a0"
+    },
+    {
+      "id": "s175",
+      "titulo": "Apartado 175. REDOND.MULT",
+      "archivo": "s175.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "f8303085ecd22aa4"
+    },
+    {
+      "id": "s176",
+      "titulo": "Apartado 176. Sintaxis",
+      "archivo": "s176.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "90818e14b54886da"
+    },
+    {
+      "id": "s177",
+      "titulo": "Apartado 177. Ejemplo",
+      "archivo": "s177.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "43170b54d2c3a838"
+    },
+    {
+      "id": "s178",
+      "titulo": "Apartado 178. REDONDEA.IMPAR",
+      "archivo": "s178.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "adbdbe9d17dfde46"
+    },
+    {
+      "id": "s179",
+      "titulo": "Apartado 179. Sintaxis",
+      "archivo": "s179.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "6ce8f3f3b29bf93c"
+    },
+    {
+      "id": "s180",
+      "titulo": "Apartado 180. Ejemplo",
+      "archivo": "s180.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "f1a0b3772bd15514"
+    },
+    {
+      "id": "s181",
+      "titulo": "Apartado 181. REDONDEA.PAR",
+      "archivo": "s181.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "8a265c3360852ebe"
+    },
+    {
+      "id": "s182",
+      "titulo": "Apartado 182. Sintaxis",
+      "archivo": "s182.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "69fe752141cfd0ff"
+    },
+    {
+      "id": "s183",
+      "titulo": "Apartado 183. Ejemplo",
+      "archivo": "s183.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "d0f9d3d96f964b88"
+    },
+    {
+      "id": "s184",
+      "titulo": "Apartado 184. REDONDEAR",
+      "archivo": "s184.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "fabbd0c6222e6b5c"
+    },
+    {
+      "id": "s185",
+      "titulo": "Apartado 185. Sintaxis",
+      "archivo": "s185.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "637a8f647347f9b4"
+    },
+    {
+      "id": "s186",
+      "titulo": "Apartado 186. Ejemplo",
+      "archivo": "s186.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "946d1df6bb185c99"
+    },
+    {
+      "id": "s187",
+      "titulo": "Apartado 187. REDONDEAR.MAS",
+      "archivo": "s187.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "fe655505ef39be31"
+    },
+    {
+      "id": "s188",
+      "titulo": "Apartado 188. Sintaxis",
+      "archivo": "s188.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "5a7d032664bc216b"
+    },
+    {
+      "id": "s189",
+      "titulo": "Apartado 189. Ejemplo",
+      "archivo": "s189.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "0392d4f378feaaff"
+    },
+    {
+      "id": "s190",
+      "titulo": "Apartado 190. RESIDUO",
+      "archivo": "s190.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "0a66afbdef1dab3d"
+    },
+    {
+      "id": "s191",
+      "titulo": "Apartado 191. Sintaxis",
+      "archivo": "s191.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "2295353cf9f8b9c0"
+    },
+    {
+      "id": "s192",
+      "titulo": "Apartado 192. Ejemplo",
+      "archivo": "s192.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "ed49cc5bea8b3bfe"
+    },
+    {
+      "id": "s193",
+      "titulo": "Apartado 193. SEC",
+      "archivo": "s193.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "a6d0805db5018622"
+    },
+    {
+      "id": "s194",
+      "titulo": "Apartado 194. Sintaxis",
+      "archivo": "s194.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "8735e4804af23ea7"
+    },
+    {
+      "id": "s195",
+      "titulo": "Apartado 195. Ejemplo",
+      "archivo": "s195.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "a79cf5ada5ab258a"
+    },
+    {
+      "id": "s196",
+      "titulo": "Apartado 196. SECH",
+      "archivo": "s196.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "daef58ef9edf9bc4"
+    },
+    {
+      "id": "s197",
+      "titulo": "Apartado 197. Sintaxis",
+      "archivo": "s197.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "6df64c094964bf1e"
+    },
+    {
+      "id": "s198",
+      "titulo": "Apartado 198. Ejemplo",
+      "archivo": "s198.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "c59f7513939f0dfe"
+    },
+    {
+      "id": "s199",
+      "titulo": "Apartado 199. SENO",
+      "archivo": "s199.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "088390633e32cac9"
+    },
+    {
+      "id": "s200",
+      "titulo": "Apartado 200. Sintaxis",
+      "archivo": "s200.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "972cb3985f57b4f0"
+    },
+    {
+      "id": "s201",
+      "titulo": "Apartado 201. Ejemplo",
+      "archivo": "s201.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "68626e20955d3c0b"
+    },
+    {
+      "id": "s202",
+      "titulo": "Apartado 202. SENOH",
+      "archivo": "s202.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "56d8c94a0c548cc5"
+    },
+    {
+      "id": "s203",
+      "titulo": "Apartado 203. Sintaxis",
+      "archivo": "s203.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "ffe0aa50c8585018"
+    },
+    {
+      "id": "s204",
+      "titulo": "Apartado 204. Ejemplo",
+      "archivo": "s204.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "2f4c5fd16bdb2061"
+    },
+    {
+      "id": "s205",
+      "titulo": "Apartado 205. SIGNO",
+      "archivo": "s205.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "53fefb32f9c10eb6"
+    },
+    {
+      "id": "s206",
+      "titulo": "Apartado 206. Sintaxis",
+      "archivo": "s206.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "084c13a82119f45e"
+    },
+    {
+      "id": "s207",
+      "titulo": "Apartado 207. Ejemplo",
+      "archivo": "s207.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "63203eca442903bb"
+    },
+    {
+      "id": "s208",
+      "titulo": "Apartado 208. SUBTOTALES",
+      "archivo": "s208.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "9e280009e1ac3ff2"
+    },
+    {
+      "id": "s209",
+      "titulo": "Apartado 209. Sintaxis",
+      "archivo": "s209.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "6a5689b8ce91cfa3"
+    },
+    {
+      "id": "s210",
+      "titulo": "Apartado 210. Ejemplo",
+      "archivo": "s210.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "1972037f5e84949a"
+    },
+    {
+      "id": "s211",
+      "titulo": "Apartado 211. SUMA.CUADRADOS",
+      "archivo": "s211.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "e3f1d22c3cdb75c3"
+    },
+    {
+      "id": "s212",
+      "titulo": "Apartado 212. Sintaxis",
+      "archivo": "s212.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "eba883aafce0132f"
+    },
+    {
+      "id": "s213",
+      "titulo": "Apartado 213. Ejemplo",
+      "archivo": "s213.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "dfc9104d13018c45"
+    },
+    {
+      "id": "s214",
+      "titulo": "Apartado 214. SUMA.SERIES",
+      "archivo": "s214.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "6276ebb68f12f067"
+    },
+    {
+      "id": "s215",
+      "titulo": "Apartado 215. Sintaxis",
+      "archivo": "s215.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "f9625c502fd56aa0"
+    },
+    {
+      "id": "s216",
+      "titulo": "Apartado 216. Ejemplo",
+      "archivo": "s216.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "88f03b3f33552fa4"
+    },
+    {
+      "id": "s217",
+      "titulo": "Apartado 217. TAN",
+      "archivo": "s217.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "b1f0224d21d742e2"
+    },
+    {
+      "id": "s218",
+      "titulo": "Apartado 218. Sintaxis",
+      "archivo": "s218.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "1fc62cada0abb247"
+    },
+    {
+      "id": "s219",
+      "titulo": "Apartado 219. Ejemplo",
+      "archivo": "s219.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "deeb55412d158e13"
+    },
+    {
+      "id": "s220",
+      "titulo": "Apartado 220. TANH",
+      "archivo": "s220.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "7420adadb58aa3e0"
+    },
+    {
+      "id": "s221",
+      "titulo": "Apartado 221. Sintaxis",
+      "archivo": "s221.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "6ac078b61849429f"
+    },
+    {
+      "id": "s222",
+      "titulo": "Apartado 222. Ejemplo",
+      "archivo": "s222.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "72414f5f65d8af18"
+    },
+    {
+      "id": "s223",
+      "titulo": "Apartado 223. Funciones estadísticas, primera parte",
+      "archivo": "s223.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "d6ae2675a3621b20"
+    },
+    {
+      "id": "s224",
+      "titulo": "Apartado 224. CONTAR.SI.CONJUNTO",
+      "archivo": "s224.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "f284d5b5f7acd604"
+    },
+    {
+      "id": "s225",
+      "titulo": "Apartado 225. B",
+      "archivo": "s225.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "95b9000831d7e21a"
+    },
+    {
+      "id": "s226",
+      "titulo": "Apartado 226. Sintaxis",
+      "archivo": "s226.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "c223f72db6e8d839"
+    },
+    {
+      "id": "s227",
+      "titulo": "Apartado 227. Ejemplo",
+      "archivo": "s227.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "b735dc27731efd23"
+    },
+    {
+      "id": "s228",
+      "titulo": "Apartado 228. CHISQDIST",
+      "archivo": "s228.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "d022e41d7af594a4"
+    },
+    {
+      "id": "s229",
+      "titulo": "Apartado 229. Sintaxis",
+      "archivo": "s229.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "a84dc5b4d0bb3dd1"
+    },
+    {
+      "id": "s230",
+      "titulo": "Apartado 230. Ejemplo",
+      "archivo": "s230.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "40d476545ac6e0dd"
+    },
+    {
+      "id": "s231",
+      "titulo": "Apartado 231. CHISQINV",
+      "archivo": "s231.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "599e9cb9be5ed8c0"
+    },
+    {
+      "id": "s232",
+      "titulo": "Apartado 232. Sintaxis",
+      "archivo": "s232.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "dcb9aa1de13bc9e9"
+    },
+    {
+      "id": "s233",
+      "titulo": "Apartado 233. Ejemplo",
+      "archivo": "s233.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "e258e5a68181cd85"
+    },
+    {
+      "id": "s234",
+      "titulo": "Apartado 234. COEFICIENTE.R2",
+      "archivo": "s234.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "18dbd60d6ebcbfd6"
+    },
+    {
+      "id": "s235",
+      "titulo": "Apartado 235. Sintaxis",
+      "archivo": "s235.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "0c79d8fb7de0e991"
+    },
+    {
+      "id": "s236",
+      "titulo": "Apartado 236. Ejemplo",
+      "archivo": "s236.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "e4e996768408dd3d"
+    },
+    {
+      "id": "s237",
+      "titulo": "Apartado 237. Sintaxis",
+      "archivo": "s237.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "13c85b94e2dcb0d6"
+    },
+    {
+      "id": "s238",
+      "titulo": "Apartado 238. Ejemplo",
+      "archivo": "s238.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "b00bcc6327df9bc1"
+    },
+    {
+      "id": "s239",
+      "titulo": "Apartado 239. Sintaxis",
+      "archivo": "s239.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "ee66ee9dc4b4794f"
+    },
+    {
+      "id": "s240",
+      "titulo": "Apartado 240. Ejemplo",
+      "archivo": "s240.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "dae3791ce5e8bad2"
+    },
+    {
+      "id": "s241",
+      "titulo": "Apartado 241. Sintaxis",
+      "archivo": "s241.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "e5a778e368c71e35"
+    },
+    {
+      "id": "s242",
+      "titulo": "Apartado 242. Ejemplo",
+      "archivo": "s242.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "2283f063dbd47d05"
+    },
+    {
+      "id": "s243",
+      "titulo": "Apartado 243. Sintaxis",
+      "archivo": "s243.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "563d116647042458"
+    },
+    {
+      "id": "s244",
+      "titulo": "Apartado 244. Ejemplo",
+      "archivo": "s244.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "0b29758891175fd0"
+    },
+    {
+      "id": "s245",
+      "titulo": "Apartado 245. DISTR.BETA",
+      "archivo": "s245.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "4f55f78c7779e75a"
+    },
+    {
+      "id": "s246",
+      "titulo": "Apartado 246. Sintaxis",
+      "archivo": "s246.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "654a0afaa7722356"
+    },
+    {
+      "id": "s247",
+      "titulo": "Apartado 247. Ejemplo",
+      "archivo": "s247.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "b27f9d7771b8e45a"
+    },
+    {
+      "id": "s248",
+      "titulo": "Apartado 248. DISTR.BETA.INV",
+      "archivo": "s248.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "515940285c1a2be4"
+    },
+    {
+      "id": "s249",
+      "titulo": "Apartado 249. Sintaxis",
+      "archivo": "s249.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "5426f13e29d78f8b"
+    },
+    {
+      "id": "s250",
+      "titulo": "Apartado 250. Ejemplo",
+      "archivo": "s250.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "3232ce1f3a0b83de"
+    },
+    {
+      "id": "s251",
+      "titulo": "Apartado 251. DISTR.BETA.N",
+      "archivo": "s251.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "2f57f52e3c130236"
+    },
+    {
+      "id": "s252",
+      "titulo": "Apartado 252. Sintaxis",
+      "archivo": "s252.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "fb0f95d19fe33717"
+    },
+    {
+      "id": "s253",
+      "titulo": "Apartado 253. Ejemplo",
+      "archivo": "s253.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "6f25d41df9632493"
+    },
+    {
+      "id": "s254",
+      "titulo": "Apartado 254. Información técnica",
+      "archivo": "s254.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "863a10440aa494e3"
+    },
+    {
+      "id": "s255",
+      "titulo": "Apartado 255. DISTR.BINOM",
+      "archivo": "s255.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "5832287b39404931"
+    },
+    {
+      "id": "s256",
+      "titulo": "Apartado 256. Sintaxis",
+      "archivo": "s256.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "c71dd5dcadc92d33"
+    },
+    {
+      "id": "s257",
+      "titulo": "Apartado 257. Ejemplo",
+      "archivo": "s257.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "92eb0060679ab097"
+    },
+    {
+      "id": "s258",
+      "titulo": "Apartado 258. DISTR.BINOM.N",
+      "archivo": "s258.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "5832287b39404931"
+    },
+    {
+      "id": "s259",
+      "titulo": "Apartado 259. Sintaxis",
+      "archivo": "s259.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "15f08486c6b45edf"
+    },
+    {
+      "id": "s260",
+      "titulo": "Apartado 260. Ejemplo",
+      "archivo": "s260.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "30fdda34d608314f"
+    },
+    {
+      "id": "s261",
+      "titulo": "Apartado 261. Información técnica",
+      "archivo": "s261.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "f3b15d840edd2783"
+    },
+    {
+      "id": "s262",
+      "titulo": "Apartado 262. DISTR.CHI",
+      "archivo": "s262.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "b36abecddf9cd87e"
+    },
+    {
+      "id": "s263",
+      "titulo": "Apartado 263. Sintaxis",
+      "archivo": "s263.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "96161fe8486495b8"
+    },
+    {
+      "id": "s264",
+      "titulo": "Apartado 264. Ejemplo",
+      "archivo": "s264.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "985bb4b3478f84dd"
+    },
+    {
+      "id": "s265",
+      "titulo": "Apartado 265. DISTR.CHICUAD",
+      "archivo": "s265.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "8d4f06e7ad6e46e0"
+    },
+    {
+      "id": "s266",
+      "titulo": "Apartado 266. Sintaxis",
+      "archivo": "s266.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "e1eece6235b558cb"
+    },
+    {
+      "id": "s267",
+      "titulo": "Apartado 267. Ejemplo",
+      "archivo": "s267.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "de61b797579bedb3"
+    },
+    {
+      "id": "s268",
+      "titulo": "Apartado 268. Información técnica",
+      "archivo": "s268.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "ce1f4169fe245b09"
+    },
+    {
+      "id": "s269",
+      "titulo": "Apartado 269. DISTR.CHICUAD.CD",
+      "archivo": "s269.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "4341c0c13ed4a87d"
+    },
+    {
+      "id": "s270",
+      "titulo": "Apartado 270. Sintaxis",
+      "archivo": "s270.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "d3bdf0d1ed5097a9"
+    },
+    {
+      "id": "s271",
+      "titulo": "Apartado 271. Ejemplo",
+      "archivo": "s271.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "0d499b16dc5737b9"
+    },
+    {
+      "id": "s272",
+      "titulo": "Apartado 272. Información técnica",
+      "archivo": "s272.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "4a2447792dd3aecb"
+    },
+    {
+      "id": "s273",
+      "titulo": "Apartado 273. DISTR.EXP",
+      "archivo": "s273.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "4a819e76453eaa1f"
+    },
+    {
+      "id": "s274",
+      "titulo": "Apartado 274. Sintaxis",
+      "archivo": "s274.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "69c487a14f40b272"
+    },
+    {
+      "id": "s275",
+      "titulo": "Apartado 275. Ejemplo",
+      "archivo": "s275.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "aaefacc141b1bbaa"
+    },
+    {
+      "id": "s276",
+      "titulo": "Apartado 276. DISTR.EXP.N",
+      "archivo": "s276.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "4a819e76453eaa1f"
+    },
+    {
+      "id": "s277",
+      "titulo": "Apartado 277. Sintaxis",
+      "archivo": "s277.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "16506553ad0256d4"
+    },
+    {
+      "id": "s278",
+      "titulo": "Apartado 278. Ejemplo",
+      "archivo": "s278.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "bc048119053aeeab"
+    },
+    {
+      "id": "s279",
+      "titulo": "Apartado 279. Información técnica",
+      "archivo": "s279.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "daef954a713caf1b"
+    },
+    {
+      "id": "s280",
+      "titulo": "Apartado 280. INV.BETA.N",
+      "archivo": "s280.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "3198b2bc0d014268"
+    },
+    {
+      "id": "s281",
+      "titulo": "Apartado 281. Sintaxis",
+      "archivo": "s281.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "a28835bd9323c2eb"
+    },
+    {
+      "id": "s282",
+      "titulo": "Apartado 282. Ejemplo",
+      "archivo": "s282.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "1dac824d572a03f5"
+    },
+    {
+      "id": "s283",
+      "titulo": "Apartado 283. Información técnica",
+      "archivo": "s283.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "039fc9b34646e912"
+    },
+    {
+      "id": "s284",
+      "titulo": "Apartado 284. INV.BINOM",
+      "archivo": "s284.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "21d1512b018eed1b"
+    },
+    {
+      "id": "s285",
+      "titulo": "Apartado 285. Sintaxis",
+      "archivo": "s285.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "818d4cbb912d2487"
+    },
+    {
+      "id": "s286",
+      "titulo": "Apartado 286. Ejemplo",
+      "archivo": "s286.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "870f8ae4a4503835"
+    },
+    {
+      "id": "s287",
+      "titulo": "Apartado 287. Información técnica",
+      "archivo": "s287.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "0082f9e5cb222431"
+    },
+    {
+      "id": "s288",
+      "titulo": "Apartado 288. INV.CHICUAD",
+      "archivo": "s288.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "82f001edd4694ee8"
+    },
+    {
+      "id": "s289",
+      "titulo": "Apartado 289. Sintaxis",
+      "archivo": "s289.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "bd947011e1be9d6f"
+    },
+    {
+      "id": "s290",
+      "titulo": "Apartado 290. Ejemplo",
+      "archivo": "s290.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "0d17d7cc2f094473"
+    },
+    {
+      "id": "s291",
+      "titulo": "Apartado 291. Información técnica",
+      "archivo": "s291.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "a2589240250c28be"
+    },
+    {
+      "id": "s292",
+      "titulo": "Apartado 292. INV.CHICUAD.CD",
+      "archivo": "s292.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "7dc03fcbbc698104"
+    },
+    {
+      "id": "s293",
+      "titulo": "Apartado 293. Sintaxis",
+      "archivo": "s293.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "506209a135ad6986"
+    },
+    {
+      "id": "s294",
+      "titulo": "Apartado 294. Ejemplo",
+      "archivo": "s294.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "cf2ab97897b9da6c"
+    },
+    {
+      "id": "s295",
+      "titulo": "Apartado 295. Información técnica",
+      "archivo": "s295.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "213412e36dc83e3a"
+    },
+    {
+      "id": "s296",
+      "titulo": "Apartado 296. NTERSECCIÓN.EJE",
+      "archivo": "s296.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "e24add8ed6e85e3d"
+    },
+    {
+      "id": "s297",
+      "titulo": "Apartado 297. Sintaxis",
+      "archivo": "s297.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "0054809a6a2a8607"
+    },
+    {
+      "id": "s298",
+      "titulo": "Apartado 298. Ejemplo",
+      "archivo": "s298.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "d4bdc2a613c72fa2"
+    },
+    {
+      "id": "s299",
+      "titulo": "Apartado 299. PRUEBA.CHI",
+      "archivo": "s299.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "02b9095a07233498"
+    },
+    {
+      "id": "s300",
+      "titulo": "Apartado 300. Sintaxis",
+      "archivo": "s300.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "e5f004b8d685ccb8"
+    },
+    {
+      "id": "s301",
+      "titulo": "Apartado 301. Ejemplo",
+      "archivo": "s301.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "3558f33103cdf75e"
+    },
+    {
+      "id": "s302",
+      "titulo": "Apartado 302. PRUEBA.CHI.INV",
+      "archivo": "s302.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "c4408414e4318d7e"
+    },
+    {
+      "id": "s303",
+      "titulo": "Apartado 303. Sintaxis",
+      "archivo": "s303.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "92cd33e75986e9d7"
+    },
+    {
+      "id": "s304",
+      "titulo": "Apartado 304. Ejemplo",
+      "archivo": "s304.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "152b5f3100c2d5e1"
+    },
+    {
+      "id": "s305",
+      "titulo": "Apartado 305. PRUEBA.CHICUAD",
+      "archivo": "s305.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "27b2025afcc598ac"
+    },
+    {
+      "id": "s306",
+      "titulo": "Apartado 306. Sintaxis",
+      "archivo": "s306.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "2898eb034656a60c"
+    },
+    {
+      "id": "s307",
+      "titulo": "Apartado 307. Ejemplo",
+      "archivo": "s307.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "61970ba708e7dd17"
+    },
+    {
+      "id": "s308",
+      "titulo": "Apartado 308. Información técnica",
+      "archivo": "s308.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "67b12eda0f1c2174"
+    },
+    {
+      "id": "s309",
+      "titulo": "Apartado 309. Funciones estadísticas, cuarta parte",
+      "archivo": "s309.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "944900051300a9cd"
+    },
+    {
+      "id": "s310",
+      "titulo": "Apartado 310. PROMEDIO.SI",
+      "archivo": "s310.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "50dd493706af535e"
+    },
+    {
+      "id": "s311",
+      "titulo": "Apartado 311. PROMEDIO.SI.CONJUNTO",
+      "archivo": "s311.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "97135271e907ef42"
+    },
+    {
+      "id": "s312",
+      "titulo": "Apartado 312. CUARTIL",
+      "archivo": "s312.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "a7c68934e840aa74"
+    },
+    {
+      "id": "s313",
+      "titulo": "Apartado 313. Sintaxis",
+      "archivo": "s313.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "115f286bed0212ad"
+    },
+    {
+      "id": "s314",
+      "titulo": "Apartado 314. Ejemplo",
+      "archivo": "s314.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "52fc564dd9f94b5a"
+    },
+    {
+      "id": "s315",
+      "titulo": "Apartado 315. CUARTIL.EXC",
+      "archivo": "s315.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "db8c221b99430728"
+    },
+    {
+      "id": "s316",
+      "titulo": "Apartado 316. Sintaxis",
+      "archivo": "s316.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "9df5f2f1b7041882"
+    },
+    {
+      "id": "s317",
+      "titulo": "Apartado 317. Ejemplo",
+      "archivo": "s317.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "bfdf57ebbe9aa615"
+    },
+    {
+      "id": "s318",
+      "titulo": "Apartado 318. Información técnica",
+      "archivo": "s318.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "9def9c1f5aee2f19"
+    },
+    {
+      "id": "s319",
+      "titulo": "Apartado 319. CUARTIL.INC",
+      "archivo": "s319.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "972f2857fe4df9c0"
+    },
+    {
+      "id": "s320",
+      "titulo": "Apartado 320. Sintaxis",
+      "archivo": "s320.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "ea0008fcfa402b3e"
+    },
+    {
+      "id": "s321",
+      "titulo": "Apartado 321. Ejemplo",
+      "archivo": "s321.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "ac04b29e0dc84495"
+    },
+    {
+      "id": "s322",
+      "titulo": "Apartado 322. Información técnica",
+      "archivo": "s322.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "f8b87a8ab6d3f4d6"
+    },
+    {
+      "id": "s323",
+      "titulo": "Apartado 323. Sintaxis",
+      "archivo": "s323.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "a769114ebbf21164"
+    },
+    {
+      "id": "s324",
+      "titulo": "Apartado 324. Ejemplo",
+      "archivo": "s324.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "d68196974ca524d8"
+    },
+    {
+      "id": "s325",
+      "titulo": "Apartado 325. DISTR.NORM",
+      "archivo": "s325.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "612e39ac890a357f"
+    },
+    {
+      "id": "s326",
+      "titulo": "Apartado 326. Sintaxis",
+      "archivo": "s326.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "6f5e1d9327d34e7e"
+    },
+    {
+      "id": "s327",
+      "titulo": "Apartado 327. Ejemplo",
+      "archivo": "s327.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "649729b8bd6a11ea"
+    },
+    {
+      "id": "s328",
+      "titulo": "Apartado 328. DISTR.NORM.INV",
+      "archivo": "s328.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "b432a93a712482cd"
+    },
+    {
+      "id": "s329",
+      "titulo": "Apartado 329. Sintaxis",
+      "archivo": "s329.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "20c7b467bf695df2"
+    },
+    {
+      "id": "s330",
+      "titulo": "Apartado 330. Ejemplo",
+      "archivo": "s330.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "9a5fcb6722c04da2"
+    },
+    {
+      "id": "s331",
+      "titulo": "Apartado 331. DISTR.NORM.N",
+      "archivo": "s331.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "732cfbe06b1593d3"
+    },
+    {
+      "id": "s332",
+      "titulo": "Apartado 332. Sintaxis",
+      "archivo": "s332.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "5ddb329bd5df256e"
+    },
+    {
+      "id": "s333",
+      "titulo": "Apartado 333. Ejemplo",
+      "archivo": "s333.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "0291ebeba7aa298a"
+    },
+    {
+      "id": "s334",
+      "titulo": "Apartado 334. Información técnica",
+      "archivo": "s334.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "20ff10b59856052e"
+    },
+    {
+      "id": "s335",
+      "titulo": "Apartado 335. DISTR.POISSON",
+      "archivo": "s335.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "847e2e2e2771396f"
+    },
+    {
+      "id": "s336",
+      "titulo": "Apartado 336. Sintaxis",
+      "archivo": "s336.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "e653ff598230e02b"
+    },
+    {
+      "id": "s337",
+      "titulo": "Apartado 337. Ejemplo",
+      "archivo": "s337.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "f5dc94e9bf7eaa5e"
+    },
+    {
+      "id": "s338",
+      "titulo": "Apartado 338. Información técnica",
+      "archivo": "s338.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "8eb6f430e6669d68"
+    },
+    {
+      "id": "s339",
+      "titulo": "Apartado 339. FI",
+      "archivo": "s339.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "d9040b058cadfd24"
+    },
+    {
+      "id": "s340",
+      "titulo": "Apartado 340. Sintaxis",
+      "archivo": "s340.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "ee728422b8bd952c"
+    },
+    {
+      "id": "s341",
+      "titulo": "Apartado 341. Ejemplo",
+      "archivo": "s341.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "c7329f002c2e4688"
+    },
+    {
+      "id": "s342",
+      "titulo": "Apartado 342. INV.NORM",
+      "archivo": "s342.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "b9cc1deb01caec0a"
+    },
+    {
+      "id": "s343",
+      "titulo": "Apartado 343. Sintaxis",
+      "archivo": "s343.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "dae49958739c9d8b"
+    },
+    {
+      "id": "s344",
+      "titulo": "Apartado 344. Ejemplo",
+      "archivo": "s344.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "b243558bb8bcb52d"
+    },
+    {
+      "id": "s345",
+      "titulo": "Apartado 345. Información técnica",
+      "archivo": "s345.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "c2004ca636659d37"
+    },
+    {
+      "id": "s346",
+      "titulo": "Apartado 346. Sintaxis",
+      "archivo": "s346.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "4b7bef230fa32c0a"
+    },
+    {
+      "id": "s347",
+      "titulo": "Apartado 347. Ejemplo",
+      "archivo": "s347.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "ae5c30bada2aec2a"
+    },
+    {
+      "id": "s348",
+      "titulo": "Apartado 348. Sintaxis",
+      "archivo": "s348.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "058bf60459a04295"
+    },
+    {
+      "id": "s349",
+      "titulo": "Apartado 349. Ejemplo",
+      "archivo": "s349.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "514d3edf8c4582db"
+    },
+    {
+      "id": "s350",
+      "titulo": "Apartado 350. Sintaxis",
+      "archivo": "s350.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "72bf9ac96ffe1664"
+    },
+    {
+      "id": "s351",
+      "titulo": "Apartado 351. Ejemplo",
+      "archivo": "s351.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "d0970c02b41b108e"
+    },
+    {
+      "id": "s352",
+      "titulo": "Apartado 352. Sintaxis",
+      "archivo": "s352.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "0c8248a4ca9aa5b7"
+    },
+    {
+      "id": "s353",
+      "titulo": "Apartado 353. Ejemplo",
+      "archivo": "s353.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "d301fc532d358006"
+    },
+    {
+      "id": "s354",
+      "titulo": "Apartado 354. Sintaxis",
+      "archivo": "s354.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "ea75689e18f5820b"
+    },
+    {
+      "id": "s355",
+      "titulo": "Apartado 355. Ejemplo",
+      "archivo": "s355.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "a114467324330599"
+    },
+    {
+      "id": "s356",
+      "titulo": "Apartado 356. MODA",
+      "archivo": "s356.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "069476abd121beed"
+    },
+    {
+      "id": "s357",
+      "titulo": "Apartado 357. Sintaxis",
+      "archivo": "s357.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "fb1e4ba2fe832468"
+    },
+    {
+      "id": "s358",
+      "titulo": "Apartado 358. Ejemplo",
+      "archivo": "s358.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "c1de1eccfc8fc835"
+    },
+    {
+      "id": "s359",
+      "titulo": "Apartado 359. MODA.UNO",
+      "archivo": "s359.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "9e766d6f865badef"
+    },
+    {
+      "id": "s360",
+      "titulo": "Apartado 360. Sintaxis",
+      "archivo": "s360.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "6fc109eb7a515e82"
+    },
+    {
+      "id": "s361",
+      "titulo": "Apartado 361. Ejemplo",
+      "archivo": "s361.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "5c0b6900b3d7f156"
+    },
+    {
+      "id": "s362",
+      "titulo": "Apartado 362. Información técnica",
+      "archivo": "s362.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "93d3d87668524a82"
+    },
+    {
+      "id": "s363",
+      "titulo": "Apartado 363. MODA.VARIOS",
+      "archivo": "s363.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "58067d2d37346a1d"
+    },
+    {
+      "id": "s364",
+      "titulo": "Apartado 364. Sintaxis",
+      "archivo": "s364.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "355af8afe2730d00"
+    },
+    {
+      "id": "s365",
+      "titulo": "Apartado 365. Ejemplo",
+      "archivo": "s365.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "f2d0c5eeaf73ca9a"
+    },
+    {
+      "id": "s366",
+      "titulo": "Apartado 366. Información técnica",
+      "archivo": "s366.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "bb80b459bb35666e"
+    },
+    {
+      "id": "s367",
+      "titulo": "Apartado 367. NEGBINOM.DIST",
+      "archivo": "s367.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "fed0f15f3be7d913"
+    },
+    {
+      "id": "s368",
+      "titulo": "Apartado 368. Sintaxis",
+      "archivo": "s368.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "c2b0c76495752d5f"
+    },
+    {
+      "id": "s369",
+      "titulo": "Apartado 369. Ejemplo",
+      "archivo": "s369.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "2a3f96f0b0d263c1"
+    },
+    {
+      "id": "s370",
+      "titulo": "Apartado 370. Información técnica",
+      "archivo": "s370.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "f76fb408507648dd"
+    },
+    {
+      "id": "s371",
+      "titulo": "Apartado 371. NEGBINOMDIST",
+      "archivo": "s371.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "02f39561650bfb64"
+    },
+    {
+      "id": "s372",
+      "titulo": "Apartado 372. Sintaxis",
+      "archivo": "s372.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "1a8169dd95c5016c"
+    },
+    {
+      "id": "s373",
+      "titulo": "Apartado 373. Ejemplo",
+      "archivo": "s373.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "ca8f1bdae611b428"
+    },
+    {
+      "id": "s374",
+      "titulo": "Apartado 374. PEARSON",
+      "archivo": "s374.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "0967eab8c5af2621"
+    },
+    {
+      "id": "s375",
+      "titulo": "Apartado 375. Sintaxis",
+      "archivo": "s375.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "d6d9faa3c432f620"
+    },
+    {
+      "id": "s376",
+      "titulo": "Apartado 376. Ejemplo",
+      "archivo": "s376.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "90572d530109c3d2"
+    },
+    {
+      "id": "s377",
+      "titulo": "Apartado 377. PERCENTIL",
+      "archivo": "s377.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "c7b8f6c583bb07b4"
+    },
+    {
+      "id": "s378",
+      "titulo": "Apartado 378. Sintaxis",
+      "archivo": "s378.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "f29467a8ef708d0f"
+    },
+    {
+      "id": "s379",
+      "titulo": "Apartado 379. Ejemplo",
+      "archivo": "s379.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "29b064eaa4e7a864"
+    },
+    {
+      "id": "s380",
+      "titulo": "Apartado 380. PERCENTIL.EXC",
+      "archivo": "s380.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "c2c94c7443d5adc1"
+    },
+    {
+      "id": "s381",
+      "titulo": "Apartado 381. Sintaxis",
+      "archivo": "s381.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "7441446f28561475"
+    },
+    {
+      "id": "s382",
+      "titulo": "Apartado 382. Ejemplo",
+      "archivo": "s382.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "0a8229683afa7eb5"
+    },
+    {
+      "id": "s383",
+      "titulo": "Apartado 383. Información técnica",
+      "archivo": "s383.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "55d3fc20e2dbe32e"
+    },
+    {
+      "id": "s384",
+      "titulo": "Apartado 384. PERCENTIL.INC",
+      "archivo": "s384.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "8c88bebb836de2ae"
+    },
+    {
+      "id": "s385",
+      "titulo": "Apartado 385. Sintaxis",
+      "archivo": "s385.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "f1e460cbb1068ffd"
+    },
+    {
+      "id": "s386",
+      "titulo": "Apartado 386. Ejemplo",
+      "archivo": "s386.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "676a98b8cc255c04"
+    },
+    {
+      "id": "s387",
+      "titulo": "Apartado 387. Información técnica",
+      "archivo": "s387.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "8fbdad203e185639"
+    },
+    {
+      "id": "s388",
+      "titulo": "Apartado 388. POISSON",
+      "archivo": "s388.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "847e2e2e2771396f"
+    },
+    {
+      "id": "s389",
+      "titulo": "Apartado 389. Sintaxis",
+      "archivo": "s389.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "015879daa758a1dd"
+    },
+    {
+      "id": "s390",
+      "titulo": "Apartado 390. Ejemplo",
+      "archivo": "s390.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "56f1da8c39875ff8"
+    },
+    {
+      "id": "s391",
+      "titulo": "Apartado 391. Sintaxis",
+      "archivo": "s391.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "fc069f988dfe575e"
+    },
+    {
+      "id": "s392",
+      "titulo": "Apartado 392. Ejemplo",
+      "archivo": "s392.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "23352d5580a5da97"
+    },
+    {
+      "id": "s393",
+      "titulo": "Apartado 393. Sintaxis",
+      "archivo": "s393.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "fd3866dc5ac16c72"
+    },
+    {
+      "id": "s394",
+      "titulo": "Apartado 394. Ejemplo",
+      "archivo": "s394.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "297aea70f050bc39"
+    },
+    {
+      "id": "s395",
+      "titulo": "Apartado 395. RANGO.PERCENTIL",
+      "archivo": "s395.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "a9f5d04ab6ad44a8"
+    },
+    {
+      "id": "s396",
+      "titulo": "Apartado 396. Sintaxis",
+      "archivo": "s396.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "9750fa0fd49d4d37"
+    },
+    {
+      "id": "s397",
+      "titulo": "Apartado 397. Ejemplo",
+      "archivo": "s397.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "3103052652934198"
+    },
+    {
+      "id": "s398",
+      "titulo": "Apartado 398. RANGO.PERCENTIL.EXC",
+      "archivo": "s398.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "a6ed094ff48aa815"
+    },
+    {
+      "id": "s399",
+      "titulo": "Apartado 399. Sintaxis",
+      "archivo": "s399.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "6e18fb0b27545708"
+    },
+    {
+      "id": "s400",
+      "titulo": "Apartado 400. Ejemplo",
+      "archivo": "s400.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "21e2735941180a59"
+    },
+    {
+      "id": "s401",
+      "titulo": "Apartado 401. Información técnica",
+      "archivo": "s401.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "3fc9740220147fd2"
+    },
+    {
+      "id": "s402",
+      "titulo": "Apartado 402. RANGO.PERCENTIL.INC",
+      "archivo": "s402.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "ef6dfbaf5521331e"
+    },
+    {
+      "id": "s403",
+      "titulo": "Apartado 403. Sintaxis",
+      "archivo": "s403.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "31b13b115e9cc4c5"
+    },
+    {
+      "id": "s404",
+      "titulo": "Apartado 404. Ejemplo",
+      "archivo": "s404.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "672be1e72ca827bf"
+    },
+    {
+      "id": "s405",
+      "titulo": "Apartado 405. Información técnica",
+      "archivo": "s405.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "92732118258d0bda"
+    },
+    {
+      "id": "s406",
+      "titulo": "Apartado 406. Funciones lógicas",
+      "archivo": "s406.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "e3b0c44298fc1c14"
+    },
+    {
+      "id": "s407",
+      "titulo": "Apartado 407. Funciones lógicas",
+      "archivo": "s407.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "404f86f6a3ddedcd"
+    },
+    {
+      "id": "s408",
+      "titulo": "Apartado 408. Tratamiento de argumentos no lógicos en funciones lógicas",
+      "archivo": "s408.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "e82b40a55759fed6"
+    },
+    {
+      "id": "s409",
+      "titulo": "Apartado 409. ESNOD",
+      "archivo": "s409.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "255085a170c9a16c"
+    },
+    {
+      "id": "s410",
+      "titulo": "Apartado 410. Sintaxis",
+      "archivo": "s410.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "06e365c533532b06"
+    },
+    {
+      "id": "s411",
+      "titulo": "Apartado 411. Ejemplo",
+      "archivo": "s411.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "59a5097e68ced263"
+    },
+    {
+      "id": "s412",
+      "titulo": "Apartado 412. SI.ERROR",
+      "archivo": "s412.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "1a3b34db1478879d"
+    },
+    {
+      "id": "s413",
+      "titulo": "Apartado 413. Sintaxis",
+      "archivo": "s413.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "415b9dc8e8252f19"
+    },
+    {
+      "id": "s414",
+      "titulo": "Apartado 414. Ejemplo",
+      "archivo": "s414.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "84127d709000f6a5"
+    },
+    {
+      "id": "s415",
+      "titulo": "Apartado 415. SI.CONJUNTO",
+      "archivo": "s415.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "66489a82b59c1b05"
+    },
+    {
+      "id": "s416",
+      "titulo": "Apartado 416. CAMBIAR",
+      "archivo": "s416.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "35804e4761fa3379"
+    },
+    {
+      "id": "s417",
+      "titulo": "Apartado 417. FALSO",
+      "archivo": "s417.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "32015eef41cc9480"
+    },
+    {
+      "id": "s418",
+      "titulo": "Apartado 418. Sintaxis",
+      "archivo": "s418.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "476addb0d713800e"
+    },
+    {
+      "id": "s419",
+      "titulo": "Apartado 419. Ejemplo",
+      "archivo": "s419.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "11810a80fb5ab93c"
+    },
+    {
+      "id": "s420",
+      "titulo": "Apartado 420. NO",
+      "archivo": "s420.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "b81a13cd05e1cb94"
+    },
+    {
+      "id": "s421",
+      "titulo": "Apartado 421. Sintaxis",
+      "archivo": "s421.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "0e0667fcff52e78f"
+    },
+    {
+      "id": "s422",
+      "titulo": "Apartado 422. Ejemplo",
+      "archivo": "s422.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "b9c649362ede3a93"
+    },
+    {
+      "id": "s423",
+      "titulo": "Apartado 423. O",
+      "archivo": "s423.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "51f0c8fca30bc18b"
+    },
+    {
+      "id": "s424",
+      "titulo": "Apartado 424. Sintaxis",
+      "archivo": "s424.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "b2cc2c3d49ea40b1"
+    },
+    {
+      "id": "s425",
+      "titulo": "Apartado 425. Ejemplo",
+      "archivo": "s425.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "6159bc843c1f224a"
+    },
+    {
+      "id": "s426",
+      "titulo": "Apartado 426. SI",
+      "archivo": "s426.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "fcd58f1e9a902541"
+    },
+    {
+      "id": "s427",
+      "titulo": "Apartado 427. Sintaxis",
+      "archivo": "s427.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "803e286a89cd8adf"
+    },
+    {
+      "id": "s428",
+      "titulo": "Apartado 428. Ejemplo",
+      "archivo": "s428.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "072bdb538c75b4a2"
+    },
+    {
+      "id": "s429",
+      "titulo": "Apartado 429. VERDADERO",
+      "archivo": "s429.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "17a9059d22226cc6"
+    },
+    {
+      "id": "s430",
+      "titulo": "Apartado 430. Sintaxis",
+      "archivo": "s430.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "673252ac81b435ce"
+    },
+    {
+      "id": "s431",
+      "titulo": "Apartado 431. Ejemplo",
+      "archivo": "s431.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "f723cae024adb980"
+    },
+    {
+      "id": "s432",
+      "titulo": "Apartado 432. XOR",
+      "archivo": "s432.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "e8660ffc2d7238b3"
+    },
+    {
+      "id": "s433",
+      "titulo": "Apartado 433. Sintaxis",
+      "archivo": "s433.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "8c1e616809918ec3"
+    },
+    {
+      "id": "s434",
+      "titulo": "Apartado 434. Ejemplo",
+      "archivo": "s434.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "ed8a4758fd7ab46b"
+    },
+    {
+      "id": "s435",
+      "titulo": "Apartado 435. Y",
+      "archivo": "s435.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "d65a54e6cd7c5a24"
+    },
+    {
+      "id": "s436",
+      "titulo": "Apartado 436. Sintaxis",
+      "archivo": "s436.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "ee45e60a9a86a983"
+    },
+    {
+      "id": "s437",
+      "titulo": "Apartado 437. Ejemplo",
+      "archivo": "s437.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "f4d0b726264a0225"
+    },
+    {
+      "id": "s438",
+      "titulo": "Apartado 438. Funciones de hoja de cálculo",
+      "archivo": "s438.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "e3b0c44298fc1c14"
+    },
+    {
+      "id": "s439",
+      "titulo": "Apartado 439. Funciones de hoja de cálculo",
+      "archivo": "s439.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "ea369c07978a8891"
+    },
+    {
+      "id": "s440",
+      "titulo": "Apartado 440. ERROR.TYPE",
+      "archivo": "s440.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "747fc2fea429d716"
+    },
+    {
+      "id": "s441",
+      "titulo": "Apartado 441. LOOKUP",
+      "archivo": "s441.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "67bba3a668759c90"
+    },
+    {
+      "id": "s442",
+      "titulo": "Apartado 442. STYLE",
+      "archivo": "s442.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "b958f1ae8e2415c9"
+    },
+    {
+      "id": "s443",
+      "titulo": "Apartado 443. AREAS",
+      "archivo": "s443.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "27b4a8d054e99a1c"
+    },
+    {
+      "id": "s444",
+      "titulo": "Apartado 444. Sintaxis",
+      "archivo": "s444.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "7a33d800bcc5d65e"
+    },
+    {
+      "id": "s445",
+      "titulo": "Apartado 445. Ejemplo",
+      "archivo": "s445.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "edfb7386ad8749a7"
+    },
+    {
+      "id": "s446",
+      "titulo": "Apartado 446. BUSCARH",
+      "archivo": "s446.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "a2f71f804da8d9ef"
+    },
+    {
+      "id": "s447",
+      "titulo": "Apartado 447. Sintaxis",
+      "archivo": "s447.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "0332ce3e4abdeed0"
+    },
+    {
+      "id": "s448",
+      "titulo": "Apartado 448. Ejemplo",
+      "archivo": "s448.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "40ec5f06b62ba207"
+    },
+    {
+      "id": "s449",
+      "titulo": "Apartado 449. BUSCARV",
+      "archivo": "s449.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "1027afeeaf1ddfa1"
+    },
+    {
+      "id": "s450",
+      "titulo": "Apartado 450. Sintaxis",
+      "archivo": "s450.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "4466688b9de72dfe"
+    },
+    {
+      "id": "s451",
+      "titulo": "Apartado 451. Ejemplo",
+      "archivo": "s451.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "952cabac61d41490"
+    },
+    {
+      "id": "s452",
+      "titulo": "Apartado 452. COINCIDIR",
+      "archivo": "s452.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "41061080e1ab25c4"
+    },
+    {
+      "id": "s453",
+      "titulo": "Apartado 453. Sintaxis",
+      "archivo": "s453.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "9cf3bc1582820933"
+    },
+    {
+      "id": "s454",
+      "titulo": "Apartado 454. Ejemplo",
+      "archivo": "s454.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "1f2ad67c826825c1"
+    },
+    {
+      "id": "s455",
+      "titulo": "Apartado 455. COLUMNA",
+      "archivo": "s455.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "f6fbdce67b0ed37f"
+    },
+    {
+      "id": "s456",
+      "titulo": "Apartado 456. Sintaxis",
+      "archivo": "s456.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "dfacfb61dad45a28"
+    },
+    {
+      "id": "s457",
+      "titulo": "Apartado 457. Ejemplo",
+      "archivo": "s457.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "45981f6a2ce83eee"
+    },
+    {
+      "id": "s458",
+      "titulo": "Apartado 458. COLUMNAS",
+      "archivo": "s458.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "bff441e5f6beb959"
+    },
+    {
+      "id": "s459",
+      "titulo": "Apartado 459. Sintaxis",
+      "archivo": "s459.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "31b373b7db72adf1"
+    },
+    {
+      "id": "s460",
+      "titulo": "Apartado 460. Ejemplo",
+      "archivo": "s460.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "6fda7702b2cf62b5"
+    },
+    {
+      "id": "s461",
+      "titulo": "Apartado 461. DDE",
+      "archivo": "s461.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "1f9cf832baa8769f"
+    },
+    {
+      "id": "s462",
+      "titulo": "Apartado 462. Sintaxis",
+      "archivo": "s462.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "430fd9e5305dfab9"
+    },
+    {
+      "id": "s463",
+      "titulo": "Apartado 463. Ejemplo",
+      "archivo": "s463.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "1b60a2d9ac3b20f2"
+    },
+    {
+      "id": "s464",
+      "titulo": "Apartado 464. DESREF",
+      "archivo": "s464.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "ad9b598585668484"
+    },
+    {
+      "id": "s465",
+      "titulo": "Apartado 465. Sintaxis",
+      "archivo": "s465.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "6b270798c148b254"
+    },
+    {
+      "id": "s466",
+      "titulo": "Apartado 466. Ejemplo",
+      "archivo": "s466.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "6e38b8d83afbe9a5"
+    },
+    {
+      "id": "s467",
+      "titulo": "Apartado 467. DIRECCION",
+      "archivo": "s467.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "c42a9cbc37ec5a6d"
+    },
+    {
+      "id": "s468",
+      "titulo": "Apartado 468. Sintaxis",
+      "archivo": "s468.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "662a036b70c4558b"
+    },
+    {
+      "id": "s469",
+      "titulo": "Apartado 469. Ejemplo:",
+      "archivo": "s469.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "a791f47f2b887a34"
+    },
+    {
+      "id": "s470",
+      "titulo": "Apartado 470. ELEGIR",
+      "archivo": "s470.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "8db8d74a97d46770"
+    },
+    {
+      "id": "s471",
+      "titulo": "Apartado 471. Sintaxis",
+      "archivo": "s471.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "154344696aace854"
+    },
+    {
+      "id": "s472",
+      "titulo": "Apartado 472. Ejemplo",
+      "archivo": "s472.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "35b288a2f2fbc188"
+    },
+    {
+      "id": "s473",
+      "titulo": "Apartado 473. FILA",
+      "archivo": "s473.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "9d22d45b1dbb5fcb"
+    },
+    {
+      "id": "s474",
+      "titulo": "Apartado 474. Sintaxis",
+      "archivo": "s474.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "4dfb735ea61268f1"
+    },
+    {
+      "id": "s475",
+      "titulo": "Apartado 475. Ejemplo",
+      "archivo": "s475.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "96758e0a1af8a5d6"
+    },
+    {
+      "id": "s476",
+      "titulo": "Apartado 476. FILAS",
+      "archivo": "s476.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "4d04b143989b9157"
+    },
+    {
+      "id": "s477",
+      "titulo": "Apartado 477. Sintaxis",
+      "archivo": "s477.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "f493521a8fef7c53"
+    },
+    {
+      "id": "s478",
+      "titulo": "Apartado 478. Ejemplo",
+      "archivo": "s478.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "15b9cda1ccbd9f74"
+    },
+    {
+      "id": "s479",
+      "titulo": "Apartado 479. HIPERVINCULO",
+      "archivo": "s479.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "3805b55521112d2a"
+    },
+    {
+      "id": "s480",
+      "titulo": "Apartado 480. Sintaxis",
+      "archivo": "s480.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "becf3431b0e0a3b1"
+    },
+    {
+      "id": "s481",
+      "titulo": "Apartado 481. Ejemplo",
+      "archivo": "s481.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "902c8fee3e34db69"
+    },
+    {
+      "id": "s482",
+      "titulo": "Apartado 482. HOJAS",
+      "archivo": "s482.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "68c0b37f82367539"
+    },
+    {
+      "id": "s483",
+      "titulo": "Apartado 483. Sintaxis",
+      "archivo": "s483.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "ca1f8162424f9433"
+    },
+    {
+      "id": "s484",
+      "titulo": "Apartado 484. Ejemplo",
+      "archivo": "s484.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "aa30e75165bbd585"
+    },
+    {
+      "id": "s485",
+      "titulo": "Apartado 485. IMPORTARDATOSDINAMICOS",
+      "archivo": "s485.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "c62d68d4dfa19834"
+    },
+    {
+      "id": "s486",
+      "titulo": "Apartado 486. Sintaxis",
+      "archivo": "s486.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "936a36ca6bb5683d"
+    },
+    {
+      "id": "s487",
+      "titulo": "Apartado 487. Primera sintaxis",
+      "archivo": "s487.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "704e361cc6ed9904"
+    },
+    {
+      "id": "s488",
+      "titulo": "Apartado 488. Segunda sintaxis",
+      "archivo": "s488.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "6b258c88d3116517"
+    },
+    {
+      "id": "s489",
+      "titulo": "Apartado 489. Sintaxis",
+      "archivo": "s489.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "f76333af0491cdeb"
+    },
+    {
+      "id": "s490",
+      "titulo": "Apartado 490. Ejemplo",
+      "archivo": "s490.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "fd944c14012bcc2e"
+    },
+    {
+      "id": "s491",
+      "titulo": "Apartado 491. INDIRECTO",
+      "archivo": "s491.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "6a84340438d9c48c"
+    },
+    {
+      "id": "s492",
+      "titulo": "Apartado 492. Sintaxis",
+      "archivo": "s492.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "8a312a1cbf1961fc"
+    },
+    {
+      "id": "s493",
+      "titulo": "Apartado 493. Ejemplo",
+      "archivo": "s493.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "575f513778366177"
+    },
+    {
+      "id": "s494",
+      "titulo": "Apartado 494. SHEET",
+      "archivo": "s494.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "04bc4234bd28d65e"
+    },
+    {
+      "id": "s495",
+      "titulo": "Apartado 495. Sintaxis",
+      "archivo": "s495.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "cd7af8acef6dd2ac"
+    },
+    {
+      "id": "s496",
+      "titulo": "Apartado 496. Ejemplo",
+      "archivo": "s496.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "97f6ab9c00f303f0"
+    },
+    {
+      "id": "s497",
+      "titulo": "Apartado 497. TIPO.DE.ERROR.OOO",
+      "archivo": "s497.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "e15218e0f02431e0"
+    },
+    {
+      "id": "s498",
+      "titulo": "Apartado 498. Sintaxis",
+      "archivo": "s498.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "771ed38f207f8458"
+    },
+    {
+      "id": "s499",
+      "titulo": "Apartado 499. Ejemplo",
+      "archivo": "s499.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "7a409ed92d3921b5"
+    },
+    {
+      "id": "s500",
+      "titulo": "Apartado 500. Información técnica",
+      "archivo": "s500.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "2dc0f0ea223eb7ac"
+    }
+  ]
+}

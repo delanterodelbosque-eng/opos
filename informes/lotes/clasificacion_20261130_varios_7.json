@@ -1,0 +1,558 @@
+[
+ {
+  "id": "OF-SAS-AUX-2025-E1-063",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [],
+    "dipucadiz_admin": []
+   }
+  }
+ },
+ {
+  "id": "OF-SAS-AUX-2025-E1-064",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [],
+    "dipucadiz_admin": []
+   }
+  }
+ },
+ {
+  "id": "OF-SAS-AUX-2025-E1-065",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [],
+    "dipucadiz_admin": []
+   }
+  }
+ },
+ {
+  "id": "OF-SAS-AUX-2025-E1-066",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [],
+    "dipucadiz_admin": []
+   }
+  }
+ },
+ {
+  "id": "OF-SAS-AUX-2025-E1-067",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [
+     "E11"
+    ],
+    "dipucadiz_admin": [
+     "E01"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-SAS-AUX-2025-E1-068",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [],
+    "dipucadiz_admin": []
+   }
+  }
+ },
+ {
+  "id": "OF-SAS-AUX-2025-E1-069",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [
+     "E11"
+    ],
+    "dipucadiz_admin": []
+   }
+  }
+ },
+ {
+  "id": "OF-SAS-AUX-2025-E1-070",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [
+     "E14"
+    ],
+    "dipucadiz_admin": [
+     "E27"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-SAS-AUX-2025-E1-071",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [
+     "E14"
+    ],
+    "dipucadiz_admin": [
+     "E27"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-SAS-AUX-2025-E1-072",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [
+     "E14"
+    ],
+    "dipucadiz_admin": [
+     "E27"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-SAS-AUX-2025-E1-073",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [
+     "E14"
+    ],
+    "dipucadiz_admin": [
+     "E27"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-SAS-AUX-2025-E1-074",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [
+     "E14"
+    ],
+    "dipucadiz_admin": [
+     "E27"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-SAS-AUX-2025-E1-075",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [
+     "E14"
+    ],
+    "dipucadiz_admin": [
+     "E27"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-SAS-AUX-2025-E1-R151",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [
+     "E11"
+    ],
+    "dipucadiz_admin": []
+   }
+  }
+ },
+ {
+  "id": "OF-SAS-AUX-2025-E1-R152",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [
+     "E05"
+    ],
+    "dipucadiz_admin": [
+     "E02"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-SAS-AUX-2025-E1-R153",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [
+     "E11"
+    ],
+    "dipucadiz_admin": [
+     "E01"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-001",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [
+     "C01"
+    ],
+    "dipucadiz_admin": [
+     "C01"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-002",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [
+     "C04"
+    ],
+    "dipucadiz_admin": [
+     "C05"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-003",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [],
+    "dipucadiz_admin": []
+   }
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-004",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [],
+    "dipucadiz_admin": []
+   }
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-005",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [],
+    "dipucadiz_admin": []
+   }
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-006",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [],
+    "dipucadiz_admin": []
+   }
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-007",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [],
+    "dipucadiz_admin": [
+     "E28"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-008",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [
+     "E13"
+    ],
+    "dipucadiz_admin": [
+     "E26"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-009",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [],
+    "dipucadiz_admin": []
+   }
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-010",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [],
+    "dipucadiz_admin": []
+   }
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-011",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [
+     "C10"
+    ],
+    "dipucadiz_admin": [
+     "C12"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-012",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [],
+    "dipucadiz_admin": []
+   }
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-013",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [],
+    "dipucadiz_admin": []
+   }
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-014",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [],
+    "dipucadiz_admin": []
+   }
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-015",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [],
+    "dipucadiz_admin": []
+   }
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-016",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [],
+    "dipucadiz_admin": []
+   }
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-017",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [],
+    "dipucadiz_admin": []
+   }
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-018",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [],
+    "dipucadiz_admin": []
+   }
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-019",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [],
+    "dipucadiz_admin": []
+   }
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-020",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [],
+    "dipucadiz_admin": []
+   }
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-021",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [
+     "E01"
+    ],
+    "dipucadiz_admin": [
+     "E16"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-022",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [
+     "E02"
+    ],
+    "dipucadiz_admin": [
+     "E16"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-023",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [
+     "C03"
+    ],
+    "dipucadiz_admin": [
+     "C04",
+     "E12"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-024",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [
+     "C08",
+     "E11"
+    ],
+    "dipucadiz_admin": [
+     "E01"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-025",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [
+     "E03"
+    ],
+    "dipucadiz_admin": [
+     "E06"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-026",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [
+     "E04"
+    ],
+    "dipucadiz_admin": []
+   }
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-027",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [
+     "E06"
+    ],
+    "dipucadiz_admin": [
+     "E09"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-028",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [
+     "C03"
+    ],
+    "dipucadiz_admin": [
+     "C04",
+     "E12"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-029",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [
+     "E07"
+    ],
+    "dipucadiz_admin": [
+     "E13"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-030",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [
+     "E04"
+    ],
+    "dipucadiz_admin": [
+     "E06",
+     "E11"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-031",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [],
+    "dipucadiz_admin": [
+     "E11"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-033",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [],
+    "dipucadiz_admin": []
+   }
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-034",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [],
+    "dipucadiz_admin": []
+   }
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-035",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [
+     "E03"
+    ],
+    "dipucadiz_admin": [
+     "E06"
+    ]
+   }
+  }
+ }
+]

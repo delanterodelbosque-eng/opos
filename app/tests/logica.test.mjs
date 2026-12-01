@@ -1,0 +1,293 @@
+// Tests de la lógica de la app: node --test app/tests
+import test from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { fileURLToPath } from "node:url";
+import { dirname, join } from "node:path";
+
+import * as F from "../js/fsrs.js";
+import { puntuar, analizarEstrategia } from "../js/puntuacion.js";
+import * as M from "../js/maestria.js";
+import * as R from "../js/rpg.js";
+import * as Mi from "../js/misiones.js";
+import * as L from "../js/liga.js";
+import * as Re from "../js/recordatorios.js";
+import * as S from "../js/sesion.js";
+import { resaltar } from "../js/articulos.js";
+import { estadoInicial, exportar, importar, cargar, guardar, validarPrivado, cargarPrivado, guardarPrivado } from "../js/estado.js";
+import { DIA } from "../js/util.js";
+import * as O from "../js/oposicion.js";
+import * as Mz from "../js/mazmorra.js";
+
+const aqui = dirname(fileURLToPath(import.meta.url));
+const leer = (f) => JSON.parse(readFileSync(join(aqui, "..", "datos-demo", f), "utf8"));
+const banco = leer("banco.json").preguntas;
+const tarjetas = leer("tarjetas.json").tarjetas;
+const conv = leer("convocatorias.json").convocatorias.dipucadiz_aux_44;
+const articulos = leer("articulos.json").articulos;
+const convId = "dipucadiz_aux_44";
+const datos = S.normalizar(banco, tarjetas);
+const T0 = new Date("2026-12-01T10:00:00").getTime();
+
+test("FSRS: intervalos crecen con los aciertos y un fallo vuelve en 10 minutos", () => {
+  let e = F.repasar(null, F.NOTA.BIEN, T0);
+  assert.equal(Math.round((e.proximo - T0) / DIA), F.intervalo(F.W[2]));
+  const e2 = F.repasar(e, F.NOTA.BIEN, e.proximo);
+  assert.ok(e2.S > e.S);
+  const e3 = F.repasar(e2, F.NOTA.OTRA_VEZ, e2.proximo);
+  assert.ok(e3.S < e2.S && e3.proximo - e2.proximo === 10 * 60000 && e3.olvidos === 1);
+  assert.ok(Math.abs(F.recuerdo(e2.S, e2.S) - 0.9) < 0.01); // al cabo de S días queda el 90 %
+});
+
+test("Puntuación oficial de la Diputación (+0,20 / -0,075)", () => {
+  const ej = conv.ejercicios[0];
+  const r = puntuar([...Array(30).fill({ ok: true }), ...Array(10).fill({ ok: false }), ...Array(10).fill({ ok: null })], ej);
+  assert.deepEqual([r.aciertos, r.fallos, r.blancos, r.nota, r.aprobado], [30, 10, 10, 5.25, true]);
+  assert.equal(puntuar(Array(50).fill({ ok: false }), ej).nota, 0);
+  const a = analizarEstrategia([{ ok: true }, { ok: false, dudo: true }, { ok: false, dudo: true }], ej);
+  assert.ok(a.sinDudas.nota > a.real.nota && a.consejo.includes("restó"));
+});
+
+test("Maestría: sin datos es baja y sube con aciertos; nota estimada y fortalezas", () => {
+  const estado = estadoInicial();
+  let st = M.estadisticasTemas({ conv, convId, items: datos.todos, estado, ahora: T0 });
+  assert.equal(st.E03.nivel.nombre, "Sin explorar");
+  assert.ok(Math.abs(st.E03.maestria - 0.25) < 1e-9);
+  const p = datos.preguntas.filter((x) => x.temas[convId].includes("E03"));
+  for (let i = 0; i < 20; i++) S.responder(estado, p[i % p.length], { letra: p[i % p.length].correcta, modo: "tema", convId, ahora: T0 + i * 1000 });
+  for (let i = 0; i < 8; i++) S.responder(estado, datos.preguntas[0], { letra: "a", modo: "tema", convId, ahora: T0 + i * 1000 });
+  st = M.estadisticasTemas({ conv, convId, items: datos.todos, estado, ahora: T0 + 60000 });
+  assert.ok(st.E03.maestria > 0.6 && st.C01.maestria < st.E03.maestria);
+  const { fuertes, debiles } = M.fuertesYDebiles(st, 1);
+  assert.equal(fuertes[0].codigo, "E03");
+  assert.equal(debiles[0].codigo, "C01");
+  const est = M.notaEstimada(st, conv, 0);
+  assert.ok(est.nota >= 0 && est.nota <= 10 && est.pAprobar >= 0 && est.pAprobar <= 1);
+  assert.equal(M.pesoTema(conv, "E03"), 2);
+  assert.equal(M.pesoTema(conv, "C01"), 1);
+});
+
+test("RPG: niveles, rachas, ramas y logros", () => {
+  assert.equal(R.nivelDesdeXP(0).nivel, 1);
+  assert.equal(R.nivelDesdeXP(100).nivel, 2);
+  assert.equal(R.xpRespuesta({ ok: true, dificultad: 2 }), 20);
+  assert.equal(R.xpRespuesta({ ok: null }), 0);
+  assert.equal(R.xpRespuesta({ ok: false }), 0); // fallar no da XP: no se sube de nivel pulsando al azar
+  assert.equal(R.xpRespuesta({ ok: true, vencida: true }), 15);
+  assert.equal(R.xpRespuesta({ ok: true, repetidaHoy: true }), 5);
+  const intentos = [0, 1, 2].map((d) => ({ t: T0 - d * DIA, ok: true }));
+  assert.equal(R.rachaDias(intentos, T0), 3);
+  assert.equal(R.rachaDias(intentos, T0 + DIA), 3); // hoy aún no ha estudiado: la racha sigue viva
+  assert.equal(R.rachaDias(intentos, T0 + 2 * DIA), 0);
+  const estado = estadoInicial();
+  const st = M.estadisticasTemas({ conv, convId, items: datos.todos, estado, ahora: T0 });
+  const ramas = R.ramas(conv, st);
+  assert.equal(ramas.length, 7);
+  assert.ok(ramas.find((r) => r.id === "procedimiento").temas.length === 5);
+  S.responder(estado, datos.preguntas[0], { letra: datos.preguntas[0].correcta, modo: "tema", convId, ahora: T0 });
+  assert.ok(R.logrosNuevos(estado, st, T0).some((l) => l.id === "primeros_pasos"));
+});
+
+test("Misiones: campaña ordenada por prioridad, diarias deterministas y recompensa única", () => {
+  const estado = estadoInicial();
+  const st = M.estadisticasTemas({ conv, convId, items: datos.todos, estado, ahora: T0 });
+  const c = Mi.campana(estado, st, convId);
+  assert.equal(c.capitulos.length, 24);
+  assert.ok(c.actual && !c.actual.sinMaterial);
+  assert.ok(conv.temas.especificos[c.capitulos[0].tema]); // los específicos (valen doble) van primero
+  const d1 = Mi.diarias(estado, st, T0), d2 = Mi.diarias(estado, st, T0 + 3600000);
+  assert.deepEqual(d1.map((x) => x.id), d2.map((x) => x.id));
+  const sem = Mi.semanales(estado, T0);
+  const m = { ...sem[0], completada: true };
+  assert.equal(Mi.reclamar(estado, m, T0), Mi.RECOMPENSA.semanal);
+  assert.equal(Mi.reclamar(estado, m, T0), 0);
+});
+
+test("Liga: códigos, errores de copia, clasificación y retos reproducibles", () => {
+  const estado = estadoInicial();
+  estado.perfil.nombre = "Leo";
+  const codigo = L.miTarjeta(estado, { nivel: 3, racha: 2, ramas: [{ id: "x", poder: 40 }] }, T0);
+  const amigo = estadoInicial();
+  amigo.perfil.nombre = "Ana";
+  L.anadirAmigo(amigo, codigo);
+  assert.equal(Object.keys(amigo.liga.amigos)[0], "Leo");
+  assert.throws(() => L.decodificar(codigo.slice(0, -2) + "zz"), /copió mal/);
+  assert.throws(() => L.anadirAmigo(estado, codigo), /propio/);
+  const reto = L.decodificar(L.crearReto({ conv: convId, n: 5, versionBanco: "v" }), "RETO");
+  const a = L.preguntasReto(reto, banco, convId).map((p) => p.id), b = L.preguntasReto(reto, [...banco].reverse(), convId).map((p) => p.id);
+  assert.deepEqual(a, b);
+  const res = L.codigoResultado(reto, "Ana", { aciertos: 4, fallos: 1, blancos: 0, nota: 7.9, ms: 60000 });
+  assert.equal(L.registrarResultado(estado, res).a, 4);
+});
+
+test("Recordatorios: avisos e .ics válido", () => {
+  const estado = estadoInicial();
+  estado.perfil.fechaExamen = "2027-05-15";
+  estado.intentos.push({ id: "x", t: T0 - DIA, ok: true });
+  const tarde = new Date("2026-12-01T19:00:00").getTime();
+  const avisos = Re.avisosHoy(estado, { ahora: tarde });
+  assert.ok(avisos.some((a) => a.tipo === "racha") && avisos.some((a) => a.tipo === "examen"));
+  const ics = Re.generarICS({ perfil: estado.perfil, temasPorDia: ["E03"], dias: 7, ahora: T0 });
+  assert.ok(ics.startsWith("BEGIN:VCALENDAR\r\n") && ics.endsWith("END:VCALENDAR\r\n"));
+  assert.ok((ics.match(/BEGIN:VEVENT/g) || []).length >= 8);
+  assert.ok(Re.pildoraDelDia(articulos, tarjetas, T0).texto.length > 20);
+});
+
+test("Sesiones: simulacro reparte temas, respuestas actualizan repaso y XP", () => {
+  const estado = estadoInicial();
+  const sim = S.seleccionar("simulacro", { datos, conv, convId, estado, ahora: T0, semilla: 1 });
+  assert.equal(sim.length, datos.preguntas.length);
+  assert.equal(new Set(sim.map((p) => p.id)).size, sim.length);
+  const tema = S.seleccionar("tema", { datos, conv, convId, estado, ahora: T0, temas: ["E04"], semilla: 2 });
+  assert.ok(tema.length === 3 && tema.every((p) => p.temas[convId].includes("E04")));
+  const r = S.responder(estado, tema[0], { letra: tema[0].correcta, modo: "tema", convId, ahora: T0 });
+  assert.ok(r.ok && r.xp > 0 && estado.fsrs[tema[0].id]);
+  S.responder(estado, tema[1], { letra: null, modo: "simulacro", convId, ahora: T0 });
+  assert.equal(estado.fsrs[tema[1].id], undefined); // en blanco no programa repaso
+  const rep = S.seleccionar("repaso", { datos, conv, convId, estado, ahora: T0 + 30 * DIA });
+  assert.deepEqual(rep.map((x) => x.id), [tema[0].id]);
+});
+
+test("Artículo literal: se resalta la frase que resuelve la pregunta", () => {
+  const art = articulos["ley39-2015:a21"];
+  const frases = resaltar(art.texto, { respuesta: "Seis meses.", enunciado: "plazo máximo no podrá exceder" });
+  const d = frases.find((f) => f.destacada);
+  assert.ok(d && d.texto.includes("seis meses"));
+});
+
+test("Estado: guardar/cargar seguros y exportar/importar sin duplicar", () => {
+  const roto = { getItem: () => { throw new Error("bloqueado"); }, setItem: () => { throw new Error("lleno"); } };
+  assert.equal(cargar(roto).version, 1);
+  assert.equal(guardar(estadoInicial(), roto), false);
+  const a = estadoInicial();
+  S.responder(a, datos.preguntas[0], { letra: "a", modo: "tema", convId, ahora: T0 });
+  a.reportes.push({ id: datos.preguntas[0].id, motivo: "dudosa", fecha: "2026-12-01" });
+  const exp = exportar(a, T0);
+  assert.equal(exp.estadisticas[0].vistas, 1);
+  const b = importar(estadoInicial(), exp);
+  importar(b, exp);
+  assert.equal(b.intentos.length, 1);
+  assert.equal(b.xp.total, a.xp.total);
+  assert.equal(b.reportes.length, 1);
+});
+
+test("Banco privado: valida, se guarda aparte y nunca entra en los retos de la liga", () => {
+  assert.throws(() => validarPrivado({ nada: 1 }));
+  const priv = validarPrivado({ preguntas: [
+    { id: "IMP-a-001", enunciado: "¿X?", opciones: { a: "1", b: "2", c: "3" }, correcta: "b", temas: { c1: ["E01"] } },
+    { id: "IMP-a-002", enunciado: "sin clave", opciones: { a: "1", b: "2", c: "3" } },
+  ] });
+  assert.equal(priv.length, 1);
+  assert.equal(priv[0].origen, "importada");
+  const mem = new Map();
+  const almacen = { getItem: (k) => mem.get(k) ?? null, setItem: (k, v) => mem.set(k, v), removeItem: (k) => mem.delete(k) };
+  guardarPrivado(priv, almacen);
+  assert.deepEqual(cargarPrivado(almacen).map((p) => p.id), ["IMP-a-001"]);
+  assert.equal(cargar(almacen).intentos.length, 0); // el progreso no se mezcla con el banco privado
+  const publica = { id: "GEN-1", enunciado: "¿Y?", opciones: { a: "1", b: "2", c: "3" }, correcta: "a", temas: { c1: ["E01"] } };
+  const reto = L.preguntasReto({ s: 7, n: 10 }, [publica, ...priv], "c1");
+  assert.deepEqual(reto.map((p) => p.id), ["GEN-1"]);
+  guardarPrivado([], almacen);
+  assert.deepEqual(cargarPrivado(almacen), []);
+});
+
+test("Simulacro en papel: lectura de marcas tecleadas", async () => {
+  const { leerMarcas } = await import("../js/papel.js");
+  assert.deepEqual(leerMarcas("ab-d c", 5), ["a", "b", null, "d", "c"]);
+  assert.deepEqual(leerMarcas("1a 3c 4-", 4), ["a", null, "c", null]);
+  assert.deepEqual(leerMarcas("1.b, 2) d", 2), ["b", "d"]);
+});
+
+test("Audio: texto adaptado al oído", async () => {
+  const { paraOir, textoPregunta, textoRespuesta } = await import("../js/audio.js");
+  assert.equal(paraOir("Según el art. 21 de la Ley 39/2015"), "Según el artículo 21 de la Ley 39 de 2015");
+  const item = { enunciado: "¿Plazo?", opciones: { a: "Diez días", b: "Un mes" }, correcta: "b", explicacion: "Art. 30." };
+  assert.match(textoPregunta(item), /A: Diez días\. B: Un mes\./);
+  assert.match(textoRespuesta(item), /^Respuesta B: Un mes\. Artículo 30\./);
+});
+
+test("Avisos de copia de seguridad e instalación", () => {
+  const ahora = new Date(2026, 11, 10, 12).getTime();
+  const e = estadoInicial();
+  e.intentos = Array.from({ length: 60 }, (_, i) => ({ id: `p${i}`, t: ahora - i * 1000, ok: true }));
+  const tipos = (o) => Re.avisosHoy(e, { ahora, ...o }).map((a) => a.tipo);
+  assert.ok(tipos({ instalada: false, persistente: false }).includes("copia"));
+  assert.ok(tipos({ instalada: false, persistente: false }).includes("instalar"));
+  assert.ok(!tipos({ instalada: true, persistente: true }).includes("instalar"));
+  e.ultimaCopia = ahora - DIA;
+  assert.ok(!tipos({}).includes("copia"));
+  e.ultimaCopia = ahora - 9 * DIA;
+  assert.ok(tipos({}).includes("copia"));
+});
+
+test("Oposición: la convocatoria activa respeta el grupo elegido (C1/C2)", () => {
+  const convs = { a2: { grupo: "C2" }, b2: { grupo: "C2" }, c1: { grupo: "C1" } };
+  assert.deepEqual(O.convocatoriasDeGrupo(convs, "C2").map(([id]) => id), ["a2", "b2"]);
+  assert.equal(O.convocatoriaActiva(convs, "C2", "b2"), "b2");
+  assert.equal(O.convocatoriaActiva(convs, "C1", "b2"), "c1", "si la guardada es de otro grupo, toma la del grupo elegido");
+  assert.equal(O.convocatoriaActiva(convs, "", "b2"), "b2", "sin grupo elegido se mantiene la guardada");
+  assert.equal(O.convocatoriaActiva({ a2: { grupo: "C2" } }, "C1", "x"), "a2", "grupo sin convocatorias: no rompe");
+  const r = O.resumenGrupos(leer("convocatorias.json").convocatorias);
+  assert.deepEqual(r.map((g) => g.codigo), ["C2", "C1"]);
+  assert.ok(r[0].convocatorias.length >= 1);
+  assert.equal(estadoInicial().perfil.grupo, "", "la primera vez hay que elegir");
+});
+
+test("Mazmorra: recorre todo el tema una vez, por salas, reanudable y con preguntas nuevas al final", () => {
+  const estado = estadoInicial();
+  const ids = Array.from({ length: 23 }, (_, i) => `P${i}`);
+  const m = Mz.abrirMazmorra(estado, "c", "E01", ids, T0);
+  assert.equal(Mz.progresoMazmorra(m).salas, 3);
+  const vistas = new Set();
+  let sala = Mz.salaActual(m);
+  assert.equal(sala.length, 10);
+  sala.forEach((id) => vistas.add(id));
+  // Solo responde 7 de la sala: las otras 3 vuelven en la siguiente
+  let r = Mz.avanzarMazmorra(m, sala.map((id, i) => (i < 7 ? { ok: i % 2 === 0 } : undefined)), T0);
+  assert.equal(r.hechas, 7);
+  assert.equal(Mz.salaActual(m)[0], sala[7]);
+  // Llegan 2 preguntas nuevas al banco y desaparece una ya vista
+  const m2 = Mz.abrirMazmorra(estado, "c", "E01", [...ids.filter((id) => id !== sala[0]), "N1", "N2"], T0 + DIA);
+  assert.equal(m2.orden.length, 24);
+  assert.equal(m2.cursor, 6);
+  assert.deepEqual(m2.orden.slice(-2).sort(), ["N1", "N2"]);
+  while (!(r = Mz.avanzarMazmorra(m2, Mz.salaActual(m2).map(() => ({ ok: true })), T0 + DIA)).acabada) Mz.salaActual(m2).forEach((id) => vistas.add(id));
+  assert.ok(r.limpiada && r.pct === 1);
+  assert.equal(new Set(m2.orden).size, m2.orden.length); // nunca repite dentro de una vuelta
+  assert.equal(Mz.reiniciarMazmorra(estado, "c", "E01", T0).cursor, 0);
+});
+
+test("Jefe de bloque: simulacro acotado al bloque y registro de la victoria", () => {
+  const estado = estadoInicial();
+  const temasBloque = ["E03", "E04"];
+  const items = S.seleccionar("jefe", { datos, conv, convId, estado, ahora: T0, temas: temasBloque, n: 6 });
+  assert.ok(items.length > 0 && items.length <= 6);
+  assert.ok(items.every((p) => p.temas[convId].some((t) => temasBloque.includes(t))));
+  Mz.registrarJefe(estado, convId, "procedimiento", { nota: 4, aprobado: false, minima: 5 }, T0);
+  const j = Mz.registrarJefe(estado, convId, "procedimiento", { nota: 6, aprobado: true, minima: 5 }, T0 + DIA);
+  assert.equal(j.intentos, 2);
+  assert.equal(j.mejor, 6);
+  assert.equal(j.derrotado, T0 + DIA);
+});
+
+test("Mazmorra: tiempo sin cronómetro (tope por pregunta), registro de vueltas y récord", () => {
+  const estado = {};
+  const ids = Array.from({ length: 12 }, (_, i) => `T${i}`);
+  const m = Mz.abrirMazmorra(estado, "c", "E02", ids, T0);
+  // 10 preguntas de 20 s, una de 10 min (cuenta solo el tope de 3 min)
+  Mz.avanzarMazmorra(m, [...Array(9).fill({ ok: true, ms: 20000 }), { ok: false, ms: 600000 }], T0);
+  assert.equal(m.tiempoMs, 9 * 20000 + Mz.TOPE_PREGUNTA_MS);
+  assert.equal(Mz.registroMazmorras(estado, "c").length, 0); // aún no limpiada
+  let r = Mz.avanzarMazmorra(m, [{ ok: true, ms: 30000 }, { ok: true, ms: 30000 }], T0 + DIA);
+  assert.ok(r.acabada && r.record);
+  assert.equal(r.tiempoMs, 9 * 20000 + Mz.TOPE_PREGUNTA_MS + 60000);
+  assert.equal(Mz.registroMazmorras(estado, "c")[0].vuelta, 1);
+  // Segunda vuelta más rápida: nuevo récord; el registro guarda las dos
+  Mz.reiniciarMazmorra(estado, "c", "E02", T0 + 2 * DIA);
+  assert.equal(m.tiempoMs, 0);
+  r = Mz.avanzarMazmorra(m, ids.map(() => ({ ok: true, ms: 5000 })), T0 + 3 * DIA);
+  assert.ok(r.record && m.mejorMs === 60000);
+  const reg = Mz.registroMazmorras(estado, "c");
+  assert.equal(reg.length, 2);
+  assert.ok(reg[0].mejor && reg[0].vuelta === 2 && !reg[1].mejor);
+});

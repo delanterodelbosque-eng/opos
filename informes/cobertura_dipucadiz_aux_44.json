@@ -1,0 +1,444 @@
+[
+  {
+    "tema": "C01",
+    "articulos": 59,
+    "cubiertos": 40,
+    "cobertura": 0.678,
+    "cobertura_ponderada": 0.843,
+    "frecuencia_examenes": 62,
+    "verificadas": 77,
+    "peso_ejercicios": 1,
+    "prioridad": 1.131,
+    "faltan_frecuentes": [
+      "ce Artículo 4 (0)",
+      "ce Artículo 5 (0)",
+      "ce Artículo 8 (0)",
+      "ce Artículo 19 (0)",
+      "ce Artículo 23 (0)"
+    ],
+    "sin_leyes": false
+  },
+  {
+    "tema": "C02",
+    "articulos": 106,
+    "cubiertos": 43,
+    "cobertura": 0.406,
+    "cobertura_ponderada": 0.652,
+    "frecuencia_examenes": 75,
+    "verificadas": 73,
+    "peso_ejercicios": 1,
+    "prioridad": 2.959,
+    "faltan_frecuentes": [
+      "ce Artículo 59 (0)",
+      "ce Artículo 61 (0)",
+      "ce Artículo 65 (0)",
+      "ce Artículo 71 (0)",
+      "ce Artículo 74 (0)"
+    ],
+    "sin_leyes": false
+  },
+  {
+    "tema": "C03",
+    "articulos": 36,
+    "cubiertos": 23,
+    "cobertura": 0.639,
+    "cobertura_ponderada": 0.873,
+    "frecuencia_examenes": 66,
+    "verificadas": 58,
+    "peso_ejercicios": 1,
+    "prioridad": 0.969,
+    "faltan_frecuentes": [
+      "ce Artículo 106 (0)",
+      "ce Artículo 143 (0)",
+      "ce Artículo 146 (0)",
+      "ce Artículo 150 (0)",
+      "ce Artículo 152 (0)"
+    ],
+    "sin_leyes": false
+  },
+  {
+    "tema": "C04",
+    "articulos": 68,
+    "cubiertos": 20,
+    "cobertura": 0.294,
+    "cobertura_ponderada": 0.505,
+    "frecuencia_examenes": 29,
+    "verificadas": 50,
+    "peso_ejercicios": 1,
+    "prioridad": 1.93,
+    "faltan_frecuentes": [
+      "eaa Artículo 9 (0)",
+      "eaa Artículo 10 (0)",
+      "eaa Artículo 11 (0)",
+      "eaa Artículo 45 (0)",
+      "eaa Artículo 48 (0)"
+    ],
+    "sin_leyes": false
+  },
+  {
+    "tema": "C05",
+    "articulos": 23,
+    "cubiertos": 9,
+    "cobertura": 0.391,
+    "cobertura_ponderada": 0.731,
+    "frecuencia_examenes": 29,
+    "verificadas": 26,
+    "peso_ejercicios": 1,
+    "prioridad": 1.05,
+    "faltan_frecuentes": [
+      "lbrl Artículo 2 (0)",
+      "lbrl Artículo 5 (0)",
+      "lbrl Artículo 6 (0)",
+      "lbrl Artículo 8 (0)",
+      "lbrl Artículo 9 (0)"
+    ],
+    "sin_leyes": false
+  },
+  {
+    "tema": "C06",
+    "articulos": 17,
+    "cubiertos": 6,
+    "cobertura": 0.353,
+    "cobertura_ponderada": 0.577,
+    "frecuencia_examenes": 9,
+    "verificadas": 14,
+    "peso_ejercicios": 1,
+    "prioridad": 0.804,
+    "faltan_frecuentes": [
+      "lbrl Artículo 32 bis (0)",
+      "lbrl Artículo 37 (0)",
+      "lbrl Artículo 38 (0)",
+      "lbrl Artículo 39 (0)",
+      "lbrl Artículo 40 (0)"
+    ],
+    "sin_leyes": false
+  },
+  {
+    "tema": "C07",
+    "articulos": 23,
+    "cubiertos": 14,
+    "cobertura": 0.609,
+    "cobertura_ponderada": 0.875,
+    "frecuencia_examenes": 49,
+    "verificadas": 54,
+    "peso_ejercicios": 1,
+    "prioridad": 0.738,
+    "faltan_frecuentes": [
+      "lbrl Artículo 13 (0)",
+      "lbrl Artículo 17 (0)",
+      "lbrl Artículo 24 (0)",
+      "lbrl Artículo 24 bis (0)",
+      "lbrl Artículo 27 (0)"
+    ],
+    "sin_leyes": false
+  },
+  {
+    "tema": "C08",
+    "articulos": 12,
+    "cubiertos": 6,
+    "cobertura": 0.5,
+    "cobertura_ponderada": 0.842,
+    "frecuencia_examenes": 26,
+    "verificadas": 23,
+    "peso_ejercicios": 1,
+    "prioridad": 0.568,
+    "faltan_frecuentes": [
+      "lbrl Artículo 69 (0)",
+      "lbrl Artículo 70 bis (0)",
+      "lbrl Artículo 70 ter (0)",
+      "lbrl Artículo 70 quater (0)",
+      "lbrl Artículo 71 (0)"
+    ],
+    "sin_leyes": false
+  },
+  {
+    "tema": "C09",
+    "articulos": 21,
+    "cubiertos": 9,
+    "cobertura": 0.429,
+    "cobertura_ponderada": 0.684,
+    "frecuencia_examenes": 17,
+    "verificadas": 19,
+    "peso_ejercicios": 1,
+    "prioridad": 0.853,
+    "faltan_frecuentes": [
+      "lprl Artículo 1 (0)",
+      "lprl Artículo 5 (0)",
+      "lprl Artículo 17 (0)",
+      "lprl Artículo 18 (0)",
+      "lprl Artículo 20 (0)"
+    ],
+    "sin_leyes": false
+  },
+  {
+    "tema": "C10",
+    "articulos": 30,
+    "cubiertos": 17,
+    "cobertura": 0.567,
+    "cobertura_ponderada": 0.8,
+    "frecuencia_examenes": 35,
+    "verificadas": 43,
+    "peso_ejercicios": 1,
+    "prioridad": 0.9,
+    "faltan_frecuentes": [
+      "lo3-2007 Artículo 1 (0)",
+      "lo3-2007 Artículo 4 (0)",
+      "lo3-2007 Artículo 9 (0)",
+      "lo3-2007 Artículo 12 (0)",
+      "lo3-2007 Artículo 14 (0)"
+    ],
+    "sin_leyes": false
+  },
+  {
+    "tema": "E01",
+    "articulos": 16,
+    "cubiertos": 11,
+    "cobertura": 0.688,
+    "cobertura_ponderada": 0.891,
+    "frecuencia_examenes": 39,
+    "verificadas": 49,
+    "peso_ejercicios": 2,
+    "prioridad": 1.069,
+    "faltan_frecuentes": [
+      "trebep Artículo 25 (1)",
+      "trebep Artículo 21 (0)",
+      "trebep Artículo 26 (0)",
+      "trebep Artículo 28 (0)",
+      "trebep Artículo 29 (0)"
+    ],
+    "sin_leyes": false
+  },
+  {
+    "tema": "E02",
+    "articulos": 32,
+    "cubiertos": 17,
+    "cobertura": 0.531,
+    "cobertura_ponderada": 0.833,
+    "frecuencia_examenes": 58,
+    "verificadas": 67,
+    "peso_ejercicios": 2,
+    "prioridad": 2.267,
+    "faltan_frecuentes": [
+      "trebep Artículo 32 (0)",
+      "trebep Artículo 34 (0)",
+      "trebep Artículo 35 (0)",
+      "trebep Artículo 36 (0)",
+      "trebep Artículo 38 (0)"
+    ],
+    "sin_leyes": false
+  },
+  {
+    "tema": "E03",
+    "articulos": 9,
+    "cubiertos": 7,
+    "cobertura": 0.778,
+    "cobertura_ponderada": 0.961,
+    "frecuencia_examenes": 42,
+    "verificadas": 39,
+    "peso_ejercicios": 2,
+    "prioridad": 0.408,
+    "faltan_frecuentes": [
+      "ley39-2015 Artículo 2 (0)",
+      "ley39-2015 Artículo 29 (0)"
+    ],
+    "sin_leyes": false
+  },
+  {
+    "tema": "E04",
+    "articulos": 49,
+    "cubiertos": 38,
+    "cobertura": 0.776,
+    "cobertura_ponderada": 0.944,
+    "frecuencia_examenes": 146,
+    "verificadas": 139,
+    "peso_ejercicios": 2,
+    "prioridad": 1.76,
+    "faltan_frecuentes": [
+      "ley39-2015 Artículo 55 (0)",
+      "ley39-2015 Artículo 59 (0)",
+      "ley39-2015 Artículo 60 (0)",
+      "ley39-2015 Artículo 65 (0)",
+      "ley39-2015 Artículo 78 (0)"
+    ],
+    "sin_leyes": false
+  },
+  {
+    "tema": "E05",
+    "articulos": 19,
+    "cubiertos": 17,
+    "cobertura": 0.895,
+    "cobertura_ponderada": 0.982,
+    "frecuencia_examenes": 93,
+    "verificadas": 83,
+    "peso_ejercicios": 2,
+    "prioridad": 0.368,
+    "faltan_frecuentes": [
+      "ley39-2015 Artículo 46 (0)",
+      "ley39-2015 Artículo 50 (0)"
+    ],
+    "sin_leyes": false
+  },
+  {
+    "tema": "E06",
+    "articulos": 29,
+    "cubiertos": 21,
+    "cobertura": 0.724,
+    "cobertura_ponderada": 0.926,
+    "frecuencia_examenes": 92,
+    "verificadas": 82,
+    "peso_ejercicios": 2,
+    "prioridad": 1.517,
+    "faltan_frecuentes": [
+      "ley39-2015 Artículo 110 (1)",
+      "ley39-2015 Artículo 108 (0)",
+      "ley39-2015 Artículo 111 (0)",
+      "ley39-2015 Artículo 120 (0)",
+      "ljca Artículo 1 (0)"
+    ],
+    "sin_leyes": false
+  },
+  {
+    "tema": "E07",
+    "articulos": 43,
+    "cubiertos": 17,
+    "cobertura": 0.395,
+    "cobertura_ponderada": 0.683,
+    "frecuencia_examenes": 39,
+    "verificadas": 68,
+    "peso_ejercicios": 2,
+    "prioridad": 3.107,
+    "faltan_frecuentes": [
+      "rof Artículo 85 (0)",
+      "rof Artículo 86 (0)",
+      "rof Artículo 87 (0)",
+      "rof Artículo 88 (0)",
+      "rof Artículo 89 (0)"
+    ],
+    "sin_leyes": false
+  },
+  {
+    "tema": "E08",
+    "articulos": 42,
+    "cubiertos": 15,
+    "cobertura": 0.357,
+    "cobertura_ponderada": 0.658,
+    "frecuencia_examenes": 37,
+    "verificadas": 79,
+    "peso_ejercicios": 2,
+    "prioridad": 3.213,
+    "faltan_frecuentes": [
+      "lcsp Artículo 12 (0)",
+      "lcsp Artículo 14 (0)",
+      "lcsp Artículo 15 (0)",
+      "lcsp Artículo 115 (0)",
+      "lcsp Artículo 117 (0)"
+    ],
+    "sin_leyes": false
+  },
+  {
+    "tema": "E09",
+    "articulos": 34,
+    "cubiertos": 17,
+    "cobertura": 0.5,
+    "cobertura_ponderada": 0.827,
+    "frecuencia_examenes": 64,
+    "verificadas": 86,
+    "peso_ejercicios": 2,
+    "prioridad": 2.567,
+    "faltan_frecuentes": [
+      "trlrhl Artículo 18 (0)",
+      "trlrhl Artículo 19 (0)",
+      "trlrhl Artículo 170 (0)",
+      "trlrhl Artículo 183 (0)",
+      "trlrhl Artículo 186 (0)"
+    ],
+    "sin_leyes": false
+  },
+  {
+    "tema": "E10",
+    "articulos": 21,
+    "cubiertos": 6,
+    "cobertura": 0.286,
+    "cobertura_ponderada": 0.483,
+    "frecuencia_examenes": 8,
+    "verificadas": 15,
+    "peso_ejercicios": 2,
+    "prioridad": 1.862,
+    "faltan_frecuentes": [
+      "lbrl Artículo 81 (0)",
+      "lbrl Artículo 82 (0)",
+      "lbrl Artículo 83 (0)",
+      "rbel Artículo 1 (0)",
+      "rbel Artículo 2 (0)"
+    ],
+    "sin_leyes": false
+  },
+  {
+    "tema": "E11",
+    "articulos": 11,
+    "cubiertos": 8,
+    "cobertura": 0.727,
+    "cobertura_ponderada": 0.955,
+    "frecuencia_examenes": 56,
+    "verificadas": 67,
+    "peso_ejercicios": 2,
+    "prioridad": 0.591,
+    "faltan_frecuentes": [
+      "ley39-2015 Artículo 8 (0)",
+      "ley39-2015 Artículo 9 (0)",
+      "ley39-2015 Artículo 10 (0)"
+    ],
+    "sin_leyes": false
+  },
+  {
+    "tema": "E12",
+    "articulos": 16,
+    "cubiertos": 3,
+    "cobertura": 0.188,
+    "cobertura_ponderada": 0.435,
+    "frecuencia_examenes": 7,
+    "verificadas": 9,
+    "peso_ejercicios": 2,
+    "prioridad": 1.922,
+    "faltan_frecuentes": [
+      "ley39-2015 Artículo 27 (0)",
+      "ley7-2011-and Artículo 1 (0)",
+      "ley7-2011-and Artículo 3 (0)",
+      "ley7-2011-and Artículo 4 (0)",
+      "ley7-2011-and Artículo 5 (0)"
+    ],
+    "sin_leyes": false
+  },
+  {
+    "tema": "E13",
+    "articulos": 62,
+    "cubiertos": 26,
+    "cobertura": 0.419,
+    "cobertura_ponderada": 0.6,
+    "frecuencia_examenes": 28,
+    "verificadas": 47,
+    "peso_ejercicios": 2,
+    "prioridad": 3.04,
+    "faltan_frecuentes": [
+      "rgpd Artículo 16. Derecho de rectificación. (0)",
+      "rgpd Artículo 19. Obligación de notificación relativa a la rectif (0)",
+      "rgpd Artículo 20. Derecho a la portabilidad de los datos. (0)",
+      "rgpd Artículo 24. Responsabilidad del responsable del tratamiento (0)",
+      "rgpd Artículo 25. Protección de datos desde el diseño y por defec (0)"
+    ],
+    "sin_leyes": false
+  },
+  {
+    "tema": "E14",
+    "articulos": 0,
+    "cubiertos": 0,
+    "cobertura": null,
+    "cobertura_ponderada": null,
+    "frecuencia_examenes": 0,
+    "verificadas": 17,
+    "peso_ejercicios": 2,
+    "prioridad": 2.0,
+    "faltan_frecuentes": [],
+    "sin_leyes": true
+  }
+]

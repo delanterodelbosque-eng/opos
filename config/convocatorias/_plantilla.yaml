@@ -1,0 +1,37 @@
+# Copia este archivo como <organismo>_<plaza>.yaml para cada convocatoria nueva.
+id: organismo_plaza
+organismo: ""
+plaza: ""
+grupo: C2            # C1 | C2
+plazas: null
+estado: ""
+bases:
+  boletin: ""
+  url: ""
+verificado_contra_bases: false
+
+# Qué redacción de las leyes vale según las bases (busca «normativa vigente» en ellas)
+normativa:
+  criterio: vigente_hoy   # vigente_hoy | vigente_publicacion | vigente_examen | fecha
+  fecha: null             # solo con criterio: fecha (AAAA-MM-DD)
+  fecha_publicacion: null # fecha de publicación de las bases (criterio vigente_publicacion)
+  fecha_examen: null      # criterio vigente_examen
+  cita_bases: null        # copia literal de la base
+ejercicios:
+  - id: 1
+    tipo: test        # test | practico | ortografia | psicotecnico | ofimatica_practica | desarrollo | oral | idioma
+    preguntas: 50
+    reserva: 10
+    opciones: 4       # 3 o 4 (Jerez suele usar 3)
+    minutos: 60
+    temas: todos      # todos | comunes | especificos | [lista de códigos]
+    puntuacion: {acierto: 0.20, error: -0.05, blanco: 0}
+    nota_minima: 5
+    escala: [0, 10]
+bloques:     # ramas del RPG de la app
+  bloque1: {nombre: "", icono: "📘", temas: [C01]}
+temas:
+  comunes:
+    C01: ""
+  especificos:
+    E01: ""

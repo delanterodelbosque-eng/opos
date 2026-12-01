@@ -1,0 +1,234 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Pregunta tipo test",
+  "description": "Cada archivo de datos/preguntas/ es un array de estos objetos. La validación real la hace scripts/validar_preguntas.py.",
+  "type": "object",
+  "required": [
+    "id",
+    "origen",
+    "enunciado",
+    "opciones",
+    "correcta",
+    "referencias",
+    "temas",
+    "estado"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "description": "OF-DIPU-AUX-2026-E1-A-017 (oficial) o GEN-dipucadiz_aux_44-E05-003 (generada)"
+    },
+    "origen": {
+      "enum": [
+        "oficial",
+        "generada",
+        "importada"
+      ]
+    },
+    "fuente": {
+      "type": "object",
+      "description": "Obligatorio si origen = oficial",
+      "properties": {
+        "organismo": {
+          "type": "string"
+        },
+        "plaza": {
+          "type": "string"
+        },
+        "anio": {
+          "type": "integer"
+        },
+        "ejercicio": {
+          "type": "integer"
+        },
+        "modelo": {
+          "type": "string",
+          "description": "A, B… si hay varios modelos"
+        },
+        "numero": {
+          "type": "integer"
+        },
+        "reserva": {
+          "type": "boolean"
+        },
+        "url": {
+          "type": "string"
+        },
+        "archivo": {
+          "type": "string"
+        },
+        "plantilla": {
+          "enum": [
+            "definitiva",
+            "provisional"
+          ]
+        }
+      }
+    },
+    "enunciado": {
+      "type": "string"
+    },
+    "opciones": {
+      "type": "object",
+      "description": "3 o 4 opciones con claves a, b, c[, d]",
+      "propertyNames": {
+        "enum": [
+          "a",
+          "b",
+          "c",
+          "d"
+        ]
+      },
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "correcta": {
+      "enum": [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    "explicacion": {
+      "type": "string",
+      "description": "Obligatoria en generadas: por qué la correcta lo es y por qué fallan los distractores"
+    },
+    "referencias": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "norma"
+        ],
+        "properties": {
+          "norma": {
+            "type": "string",
+            "description": "clave de config/leyes.yaml"
+          },
+          "articulo": {
+            "type": "string",
+            "description": "21, 7bis, da2…"
+          },
+          "apartado": {
+            "type": "string"
+          },
+          "version_boe": {
+            "type": "string",
+            "pattern": "^\\d{8}$",
+            "description": "fecha_version del bloque usado (AAAAMMDD)"
+          }
+        }
+      }
+    },
+    "temas": {
+      "type": "object",
+      "description": "{convocatoria: [códigos de tema]}, p. ej. {\"dipucadiz_aux_44\": [\"E05\"]}",
+      "additionalProperties": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      }
+    },
+    "dificultad": {
+      "enum": [
+        1,
+        2,
+        3
+      ]
+    },
+    "estado": {
+      "enum": [
+        "pendiente",
+        "verificada",
+        "rechazada",
+        "revisar",
+        "anulada",
+        "obsoleta"
+      ]
+    },
+    "verificacion": {
+      "type": "object",
+      "properties": {
+        "fecha": {
+          "type": "string"
+        },
+        "resultado": {
+          "enum": [
+            "verificada",
+            "rechazada",
+            "obsoleta"
+          ]
+        },
+        "motivo": {
+          "type": "string"
+        },
+        "texto_comprobado": {
+          "type": "string"
+        }
+      }
+    },
+    "notas": {
+      "type": "string"
+    },
+    "explicacion_opciones": {
+      "type": "object",
+      "description": "{letra: por qué esa opción es incorrecta (o correcta)}. Obligatorio en generadas; el verificador lo añade a las oficiales.",
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "caso": {
+      "type": "object",
+      "description": "Supuesto práctico compartido por varias preguntas",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "texto": {
+          "type": "string"
+        }
+      }
+    },
+    "generacion": {
+      "type": "object",
+      "properties": {
+        "agente": {
+          "type": "string"
+        },
+        "modelo": {
+          "type": "string"
+        },
+        "fecha": {
+          "type": "string"
+        },
+        "modo": {
+          "enum": [
+            "normal",
+            "espejo",
+            "supuesto"
+          ]
+        }
+      }
+    },
+    "alegaciones": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "privada": {
+      "type": "boolean",
+      "description": "Importadas de terceros: no se suben a git, no se comparten en retos, van a app/datos/privado.json"
+    },
+    "correcta_original": {
+      "type": "string",
+      "description": "Clave que traía la fuente importada antes de que el verificador la corrigiera"
+    },
+    "duplicada_de": {
+      "type": "string"
+    }
+  }
+}

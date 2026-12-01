@@ -1,0 +1,122 @@
+[
+ {
+  "id": "OF-CADIZ-AUX3E-2024-E1-016",
+  "clasificacion": {
+   "referencias": [
+    {
+     "norma": "ley39-2015",
+     "articulo": "31",
+     "apartado": "2.a"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-CADIZ-AUX3E-2024-E1-024",
+  "clasificacion": {
+   "referencias": [
+    {
+     "norma": "ley39-2015",
+     "articulo": "39",
+     "apartado": "1"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-CADIZ-AUX3E-2024-E1-034",
+  "clasificacion": {
+   "referencias": [
+    {
+     "norma": "ley39-2015",
+     "articulo": "62",
+     "apartado": "5"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-CADIZ-AUX3E-2024-E1-035",
+  "clasificacion": {
+   "referencias": [
+    {
+     "norma": "ley39-2015",
+     "articulo": "66"
+    },
+    {
+     "norma": "ley39-2015",
+     "articulo": "68",
+     "apartado": "1"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-CADIZ-AUX7-2024-E2-003",
+  "clasificacion": {
+   "referencias": [
+    {
+     "norma": "trlrhl",
+     "articulo": "168",
+     "apartado": "5"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-CADIZ-AUX7-2024-E2-073",
+  "clasificacion": {
+   "referencias": [
+    {
+     "norma": "rd128-2018",
+     "articulo": "3",
+     "apartado": "2.d"
+    },
+    {
+     "norma": "rof",
+     "articulo": "109",
+     "apartado": "1"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-CADIZ-AUX7-2024-E2-076",
+  "clasificacion": {
+   "referencias": [
+    {
+     "norma": "lcsp",
+     "articulo": "190"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-CADIZ-AUX7-2024-E2-082",
+  "clasificacion": {
+   "referencias": [
+    {
+     "norma": "ley39-2015",
+     "articulo": "62",
+     "apartado": "5"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-CADIZ-AUX7-2024-E2-083",
+  "clasificacion": {
+   "referencias": [
+    {
+     "norma": "ley39-2015",
+     "articulo": "66"
+    },
+    {
+     "norma": "ley39-2015",
+     "articulo": "68",
+     "apartado": "1"
+    }
+   ]
+  }
+ }
+]

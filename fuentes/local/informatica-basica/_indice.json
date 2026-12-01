@@ -1,0 +1,1419 @@
+{
+  "clave": "informatica-basica",
+  "nombre": "Informática básica · documentación oficial (INCIBE / OSI)",
+  "tipo": "local",
+  "url": "https://www.incibe.es/sites/default/files/contenidos/guias/doc/guia_glosario_ciberseguridad_metad.pdf",
+  "autoridad": "INCIBE (Instituto Nacional de Ciberseguridad)",
+  "fecha_actualizacion": "20261201",
+  "descargado": "2026-12-01T00:32:28",
+  "bloques": [
+    {
+      "id": "s000",
+      "titulo": "Introducción",
+      "archivo": "s000.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "297dbcd907793dfa"
+    },
+    {
+      "id": "s001",
+      "titulo": "Apartado 1. 1 Introducción _____________________________________________________________________6",
+      "archivo": "s001.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "e3b0c44298fc1c14"
+    },
+    {
+      "id": "s002",
+      "titulo": "Apartado 2. 2 Definiciones _____________________________________________________________________7",
+      "archivo": "s002.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "e3b0c44298fc1c14"
+    },
+    {
+      "id": "s003",
+      "titulo": "Apartado 3. 2.1 A _____________________________________________________________________________7",
+      "archivo": "s003.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "c3e7fbabcc001fb6"
+    },
+    {
+      "id": "s004",
+      "titulo": "Apartado 4. 2.2 B _____________________________________________________________________________11",
+      "archivo": "s004.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "3591d1c1033ee0ef"
+    },
+    {
+      "id": "s005",
+      "titulo": "Apartado 5. 2.3 C _____________________________________________________________________________14",
+      "archivo": "s005.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "2b774ede0e9705e4"
+    },
+    {
+      "id": "s006",
+      "titulo": "Apartado 6. 2.4 D _____________________________________________________________________________20",
+      "archivo": "s006.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "91bb90ec9a6a8c47"
+    },
+    {
+      "id": "s007",
+      "titulo": "Apartado 7. 2.5 E _____________________________________________________________________________22",
+      "archivo": "s007.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "86a405ac39bedb30"
+    },
+    {
+      "id": "s008",
+      "titulo": "Apartado 8. 2.6 F _____________________________________________________________________________22",
+      "archivo": "s008.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "e14dabf402c0643a"
+    },
+    {
+      "id": "s009",
+      "titulo": "Apartado 9. 2.7 G _____________________________________________________________________________23",
+      "archivo": "s009.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "916ca8a22369815f"
+    },
+    {
+      "id": "s010",
+      "titulo": "Apartado 10. 2.8 H _____________________________________________________________________________23",
+      "archivo": "s010.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "9ec2cc4999398575"
+    },
+    {
+      "id": "s011",
+      "titulo": "Apartado 11. 2.9 I ______________________________________________________________________________24",
+      "archivo": "s011.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "6a13c851957447b6"
+    },
+    {
+      "id": "s012",
+      "titulo": "Apartado 12. 2.10 L ____________________________________________________________________________26",
+      "archivo": "s012.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "a8a4eca77f6cccc3"
+    },
+    {
+      "id": "s013",
+      "titulo": "Apartado 13. 2.11 M ____________________________________________________________________________26",
+      "archivo": "s013.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "4fc3ab1a4db58add"
+    },
+    {
+      "id": "s014",
+      "titulo": "Apartado 14. 2.12 N ____________________________________________________________________________27",
+      "archivo": "s014.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "9a65b8733b5fa874"
+    },
+    {
+      "id": "s015",
+      "titulo": "Apartado 15. 2.13 P ____________________________________________________________________________27",
+      "archivo": "s015.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "9c69aa6ca445b6a7"
+    },
+    {
+      "id": "s016",
+      "titulo": "Apartado 16. 2.14 R ____________________________________________________________________________31",
+      "archivo": "s016.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "4dae0bcf718a45f1"
+    },
+    {
+      "id": "s017",
+      "titulo": "Apartado 17. 2.15 S ____________________________________________________________________________32",
+      "archivo": "s017.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "022cdc91d5a5ad64"
+    },
+    {
+      "id": "s018",
+      "titulo": "Apartado 18. 2.16 T ____________________________________________________________________________36",
+      "archivo": "s018.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "8fbc4be13e7f5ffd"
+    },
+    {
+      "id": "s019",
+      "titulo": "Apartado 19. 2.17 U ____________________________________________________________________________36",
+      "archivo": "s019.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "7c288fec6a05e04b"
+    },
+    {
+      "id": "s020",
+      "titulo": "Apartado 20. 2.18 V ____________________________________________________________________________37",
+      "archivo": "s020.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "84e4fc0609cb22e0"
+    },
+    {
+      "id": "s021",
+      "titulo": "Apartado 21. 2.19 W ____________________________________________________________________________38",
+      "archivo": "s021.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "dd7ed8da26f72903"
+    },
+    {
+      "id": "s022",
+      "titulo": "Apartado 22. 2.20 X ____________________________________________________________________________38",
+      "archivo": "s022.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "ff1975d24249c6cd"
+    },
+    {
+      "id": "s023",
+      "titulo": "Apartado 23. 2.21 Z ____________________________________________________________________________39",
+      "archivo": "s023.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "1ed496f069540f8a"
+    },
+    {
+      "id": "s024",
+      "titulo": "Apartado 24. 3 Fuentes de referencia ______________________________________________________________40",
+      "archivo": "s024.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "3ed4ea31b271a7e4"
+    },
+    {
+      "id": "s025",
+      "titulo": "Apartado 25. 1 Introducción",
+      "archivo": "s025.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "77ae07bd44bf3583"
+    },
+    {
+      "id": "s026",
+      "titulo": "Apartado 26. 6 Glosario de términos de ciberseguridad: una guía de aproximación para el empresario",
+      "archivo": "s026.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "97676da5a3d19719"
+    },
+    {
+      "id": "s027",
+      "titulo": "Apartado 27. 2 Definiciones",
+      "archivo": "s027.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "5bf163cdda93d6ff"
+    },
+    {
+      "id": "s028",
+      "titulo": "Apartado 28. 2.1.1 Activo de información",
+      "archivo": "s028.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "5099e206b4433eff"
+    },
+    {
+      "id": "s029",
+      "titulo": "Apartado 29. 2.1.2 Acuerdo de licencia",
+      "archivo": "s029.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "0ba17aae313974b4"
+    },
+    {
+      "id": "s030",
+      "titulo": "Apartado 30. 2.1.3 Administración Electrónica",
+      "archivo": "s030.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "cddd33cbab12c5e2"
+    },
+    {
+      "id": "s031",
+      "titulo": "Apartado 31. 2.1.4 Adware",
+      "archivo": "s031.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "b56adbd71ff8ed28"
+    },
+    {
+      "id": "s032",
+      "titulo": "Apartado 32. 7 Glosario de términos de ciberseguridad: una guía de aproximación para el empresario",
+      "archivo": "s032.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "fabf50992cb31f63"
+    },
+    {
+      "id": "s033",
+      "titulo": "Apartado 33. 2.1.5 Agujero de seguridad",
+      "archivo": "s033.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "97f43f491d3bba22"
+    },
+    {
+      "id": "s034",
+      "titulo": "Apartado 34. 2.1.6 Algoritmos de cifrado",
+      "archivo": "s034.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "f97e044fe2074d31"
+    },
+    {
+      "id": "s035",
+      "titulo": "Apartado 35. 2.1.7 Amenaza",
+      "archivo": "s035.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "2123d49af9dd60f2"
+    },
+    {
+      "id": "s036",
+      "titulo": "Apartado 36. 2.1.8 Antivirus",
+      "archivo": "s036.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "f5163b320ae1c267"
+    },
+    {
+      "id": "s037",
+      "titulo": "Apartado 37. 8 Glosario de términos de ciberseguridad: una guía de aproximación para el empresario",
+      "archivo": "s037.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "d99a97dd57336f9a"
+    },
+    {
+      "id": "s038",
+      "titulo": "Apartado 38. 2.1.9 Análisis de riesgos",
+      "archivo": "s038.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "6f545b4ab3ee8dec"
+    },
+    {
+      "id": "s039",
+      "titulo": "Apartado 39. 2.1.10 Ataque diccionario",
+      "archivo": "s039.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "5a29bc14d2c34cc4"
+    },
+    {
+      "id": "s040",
+      "titulo": "Apartado 40. 2.1.11 Ataque de fuerza bruta",
+      "archivo": "s040.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "26b9ba23c76eb2be"
+    },
+    {
+      "id": "s041",
+      "titulo": "Apartado 41. 2.1.12 Ataque combinado",
+      "archivo": "s041.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "7b8a2fab301542a5"
+    },
+    {
+      "id": "s042",
+      "titulo": "Apartado 42. 2.1.13 Ataque de repetición",
+      "archivo": "s042.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "0af1d79586af6049"
+    },
+    {
+      "id": "s043",
+      "titulo": "Apartado 43. 2.1.14 Auditoría de seguridad",
+      "archivo": "s043.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "50d619f8dd69d2bf"
+    },
+    {
+      "id": "s044",
+      "titulo": "Apartado 44. 2.1.15 Autenticación",
+      "archivo": "s044.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "73d3511951d437b0"
+    },
+    {
+      "id": "s045",
+      "titulo": "Apartado 45. 2.1.16 Autenticidad",
+      "archivo": "s045.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "f69380846eb1e03c"
+    },
+    {
+      "id": "s046",
+      "titulo": "Apartado 46. 2.1.17 Autoridad de certificación",
+      "archivo": "s046.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "32ecefb282314ace"
+    },
+    {
+      "id": "s047",
+      "titulo": "Apartado 47. 2.1.18 Autoridad de registro",
+      "archivo": "s047.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "16c8c45b5530c27b"
+    },
+    {
+      "id": "s048",
+      "titulo": "Apartado 48. 10 Glosario de términos de ciberseguridad: una guía de aproximación para el empresario",
+      "archivo": "s048.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "98623e555023b907"
+    },
+    {
+      "id": "s049",
+      "titulo": "Apartado 49. 2.1.19 Autoridad de validación",
+      "archivo": "s049.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "7a8ac6cf7ebd7d40"
+    },
+    {
+      "id": "s050",
+      "titulo": "Apartado 50. 2.1.20 Aviso Legal",
+      "archivo": "s050.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "d4f9c6ae60acbfba"
+    },
+    {
+      "id": "s051",
+      "titulo": "Apartado 51. 1 Términos y condiciones de uso",
+      "archivo": "s051.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "e3b0c44298fc1c14"
+    },
+    {
+      "id": "s052",
+      "titulo": "Apartado 52. 2 Política de privacidad y protección de datos si recogen datos de carácter personal se-",
+      "archivo": "s052.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "eebcc32dc6ff8c83"
+    },
+    {
+      "id": "s053",
+      "titulo": "Apartado 53. 3 Información general a la que se hace referencia en al artículo 10 de la LSSI-CE y otra",
+      "archivo": "s053.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "49c2bce83b7bee57"
+    },
+    {
+      "id": "s054",
+      "titulo": "Apartado 54. 4 Qué elementos están sujetos a los derechos de propiedad intelectual e industrial, en-",
+      "archivo": "s054.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "79d36f1484fcae93"
+    },
+    {
+      "id": "s055",
+      "titulo": "Apartado 55. 2.2.1 B2B",
+      "archivo": "s055.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "dab1583d0cde14ab"
+    },
+    {
+      "id": "s056",
+      "titulo": "Apartado 56. 11 Glosario de términos de ciberseguridad: una guía de aproximación para el empresario",
+      "archivo": "s056.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "91d19f250f4faa19"
+    },
+    {
+      "id": "s057",
+      "titulo": "Apartado 57. 2.2.2 B2C",
+      "archivo": "s057.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "339d2117f8a9dad2"
+    },
+    {
+      "id": "s058",
+      "titulo": "Apartado 58. 2.2.3 Backdoor",
+      "archivo": "s058.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "79a390eb37042097"
+    },
+    {
+      "id": "s059",
+      "titulo": "Apartado 59. 2.2.4 Backup",
+      "archivo": "s059.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "720040f10b75e72b"
+    },
+    {
+      "id": "s060",
+      "titulo": "Apartado 60. 2.2.5 BIA",
+      "archivo": "s060.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "376f065a1717367b"
+    },
+    {
+      "id": "s061",
+      "titulo": "Apartado 61. 12 Glosario de términos de ciberseguridad: una guía de aproximación para el empresario",
+      "archivo": "s061.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "f7a63e673a82f387"
+    },
+    {
+      "id": "s062",
+      "titulo": "Apartado 62. 2.2.6 Biometría",
+      "archivo": "s062.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "3e3c10d57b960247"
+    },
+    {
+      "id": "s063",
+      "titulo": "Apartado 63. 2.2.7 Bluetooth",
+      "archivo": "s063.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "eb362a072e281467"
+    },
+    {
+      "id": "s064",
+      "titulo": "Apartado 64. 2.2.8 Bomba Lógica",
+      "archivo": "s064.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "bf2b506142e3fc9a"
+    },
+    {
+      "id": "s065",
+      "titulo": "Apartado 65. 2.2.9 Botnet",
+      "archivo": "s065.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "8a0e64fc6535fe60"
+    },
+    {
+      "id": "s066",
+      "titulo": "Apartado 66. 2.2.10 Bug",
+      "archivo": "s066.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "3dad34d4a027963d"
+    },
+    {
+      "id": "s067",
+      "titulo": "Apartado 67. 2.2.11 Bulo",
+      "archivo": "s067.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "bbe7431fc3fa117e"
+    },
+    {
+      "id": "s068",
+      "titulo": "Apartado 68. 2.3.1 Cartas nigerianas",
+      "archivo": "s068.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "32272cd2b58ecd4b"
+    },
+    {
+      "id": "s069",
+      "titulo": "Apartado 69. 14 Glosario de términos de ciberseguridad: una guía de aproximación para el empresario",
+      "archivo": "s069.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "9603a52b59127ced"
+    },
+    {
+      "id": "s070",
+      "titulo": "Apartado 70. 2.3.2 Centro de respaldo",
+      "archivo": "s070.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "e82e6c6fc0947a7c"
+    },
+    {
+      "id": "s071",
+      "titulo": "Apartado 71. 2.3.3 Certificado de autenticidad",
+      "archivo": "s071.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "d5d0fafaae6e22d1"
+    },
+    {
+      "id": "s072",
+      "titulo": "Apartado 72. 15 Glosario de términos de ciberseguridad: una guía de aproximación para el empresario",
+      "archivo": "s072.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "246f0d697b76e1fc"
+    },
+    {
+      "id": "s073",
+      "titulo": "Apartado 73. 2.3.4 Certificado digital",
+      "archivo": "s073.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "883de7afc22bec2b"
+    },
+    {
+      "id": "s074",
+      "titulo": "Apartado 74. 2.3.5 Cesión de datos",
+      "archivo": "s074.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "863facc117e3a6db"
+    },
+    {
+      "id": "s075",
+      "titulo": "Apartado 75. 2.3.6 Cifrado",
+      "archivo": "s075.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "eb4f033380d1f503"
+    },
+    {
+      "id": "s076",
+      "titulo": "Apartado 76. 2.3.7 Clave pública",
+      "archivo": "s076.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "962e6230bcfaec43"
+    },
+    {
+      "id": "s077",
+      "titulo": "Apartado 77. 2.3.8 Clave privada",
+      "archivo": "s077.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "e3b0c44298fc1c14"
+    },
+    {
+      "id": "s078",
+      "titulo": "Apartado 78. 16 Glosario de términos de ciberseguridad: una guía de aproximación para el empresario",
+      "archivo": "s078.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "e18423e1de69dd77"
+    },
+    {
+      "id": "s079",
+      "titulo": "Apartado 79. 2.3.9 Cloud computing",
+      "archivo": "s079.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "6d523ff6d7b0eda6"
+    },
+    {
+      "id": "s080",
+      "titulo": "Apartado 80. 2.3.10 Confidencialidad",
+      "archivo": "s080.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "3f84f082cc3061af"
+    },
+    {
+      "id": "s081",
+      "titulo": "Apartado 81. 2.3.11 Control parental",
+      "archivo": "s081.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "e5ec3862d97dab27"
+    },
+    {
+      "id": "s082",
+      "titulo": "Apartado 82. 2.3.12 Cookie",
+      "archivo": "s082.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "30712c75619c4c6b"
+    },
+    {
+      "id": "s083",
+      "titulo": "Apartado 83. 2.3.13 Cortafuegos",
+      "archivo": "s083.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "32b264c0631c96fc"
+    },
+    {
+      "id": "s084",
+      "titulo": "Apartado 84. 18 Glosario de términos de ciberseguridad: una guía de aproximación para el empresario",
+      "archivo": "s084.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "ce90452f875a6127"
+    },
+    {
+      "id": "s085",
+      "titulo": "Apartado 85. 2.3.14 Criptografía",
+      "archivo": "s085.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "54ed0473a4c5b63d"
+    },
+    {
+      "id": "s086",
+      "titulo": "Apartado 86. 2.3.15 CRL",
+      "archivo": "s086.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "75f1dbcac8d51064"
+    },
+    {
+      "id": "s087",
+      "titulo": "Apartado 87. 2.3.16 Códigos de conducta",
+      "archivo": "s087.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "18fab7948d46fb07"
+    },
+    {
+      "id": "s088",
+      "titulo": "Apartado 88. 19 Glosario de términos de ciberseguridad: una guía de aproximación para el empresario",
+      "archivo": "s088.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "51ef381d20aeb531"
+    },
+    {
+      "id": "s089",
+      "titulo": "Apartado 89. 2.4.1 Denegación de servicio",
+      "archivo": "s089.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "579e37f6d5f3a860"
+    },
+    {
+      "id": "s090",
+      "titulo": "Apartado 90. 2.4.2 Desbordamiento de búfer",
+      "archivo": "s090.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "69bef1e674ebcd34"
+    },
+    {
+      "id": "s091",
+      "titulo": "Apartado 91. 2.4.3 Dirección IP",
+      "archivo": "s091.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "e3b0c44298fc1c14"
+    },
+    {
+      "id": "s092",
+      "titulo": "Apartado 92. 20 Glosario de términos de ciberseguridad: una guía de aproximación para el empresario",
+      "archivo": "s092.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "0bb3a4413558ab5d"
+    },
+    {
+      "id": "s093",
+      "titulo": "Apartado 93. 2.4.4 Dirección MAC",
+      "archivo": "s093.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "a68939a44266149c"
+    },
+    {
+      "id": "s094",
+      "titulo": "Apartado 94. 2.4.5 Disponibilidad",
+      "archivo": "s094.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "dd448e182a0cd3b4"
+    },
+    {
+      "id": "s095",
+      "titulo": "Apartado 95. 2.4.6 DNS",
+      "archivo": "s095.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "f79097fb2cc1ec83"
+    },
+    {
+      "id": "s096",
+      "titulo": "Apartado 96. 21 Glosario de términos de ciberseguridad: una guía de aproximación para el empresario",
+      "archivo": "s096.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "8590241ee3bbfbd9"
+    },
+    {
+      "id": "s097",
+      "titulo": "Apartado 97. 2.5.2 Exploit",
+      "archivo": "s097.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "95af69dfeeda98c6"
+    },
+    {
+      "id": "s098",
+      "titulo": "Apartado 98. 2.6.1 Firma electrónica",
+      "archivo": "s098.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "e8a4b5ec55f6ed63"
+    },
+    {
+      "id": "s099",
+      "titulo": "Apartado 99. 2.6.2 Fuga de datos",
+      "archivo": "s099.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "1bc88bbcec36d152"
+    },
+    {
+      "id": "s100",
+      "titulo": "Apartado 100. 22 Glosario de términos de ciberseguridad: una guía de aproximación para el empresario",
+      "archivo": "s100.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "8f23c150243ee3b3"
+    },
+    {
+      "id": "s101",
+      "titulo": "Apartado 101. 2.6.3 FTP",
+      "archivo": "s101.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "fa26d551692f3195"
+    },
+    {
+      "id": "s102",
+      "titulo": "Apartado 102. 2.7.1 Gusano",
+      "archivo": "s102.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "408b79ee1ab4bdae"
+    },
+    {
+      "id": "s103",
+      "titulo": "Apartado 103. 2.8.1 HTTP",
+      "archivo": "s103.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "5cbb63c7513e3525"
+    },
+    {
+      "id": "s104",
+      "titulo": "Apartado 104. 2.8.2 HTTPS",
+      "archivo": "s104.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "56a3aa8e6e158df4"
+    },
+    {
+      "id": "s105",
+      "titulo": "Apartado 105. 23 Glosario de términos de ciberseguridad: una guía de aproximación para el empresario",
+      "archivo": "s105.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "6eb97db45b610ae2"
+    },
+    {
+      "id": "s106",
+      "titulo": "Apartado 106. 2.9.1 IDS",
+      "archivo": "s106.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "faf76730d0d1d82e"
+    },
+    {
+      "id": "s107",
+      "titulo": "Apartado 107. 2.9.2 Incidente de seguridad",
+      "archivo": "s107.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "cdcdf6c129823dd6"
+    },
+    {
+      "id": "s108",
+      "titulo": "Apartado 108. 2.9.3 Informática forense",
+      "archivo": "s108.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "1b165f4334ea9e04"
+    },
+    {
+      "id": "s109",
+      "titulo": "Apartado 109. 24 Glosario de términos de ciberseguridad: una guía de aproximación para el empresario",
+      "archivo": "s109.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "97696dbc1458ced3"
+    },
+    {
+      "id": "s110",
+      "titulo": "Apartado 110. 2.9.4 Infraestructura de clave pública",
+      "archivo": "s110.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "33b56b976d9b7d86"
+    },
+    {
+      "id": "s111",
+      "titulo": "Apartado 111. 2.9.5 Ingeniería social",
+      "archivo": "s111.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "dbef08bb0dcd1eb3"
+    },
+    {
+      "id": "s112",
+      "titulo": "Apartado 112. 2.9.6 Integridad",
+      "archivo": "s112.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "8058d8554fb2906f"
+    },
+    {
+      "id": "s113",
+      "titulo": "Apartado 113. 2.9.7 Inyección SQL",
+      "archivo": "s113.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "b33184bd8f5d779a"
+    },
+    {
+      "id": "s114",
+      "titulo": "Apartado 114. 2.9.8 IPS",
+      "archivo": "s114.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "9adb614fe9bf83e7"
+    },
+    {
+      "id": "s115",
+      "titulo": "Apartado 115. 2.10.1 LAN",
+      "archivo": "s115.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "947b91aad0508be0"
+    },
+    {
+      "id": "s116",
+      "titulo": "Apartado 116. 2.11.1 Malware",
+      "archivo": "s116.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "2b661ef8e155b40e"
+    },
+    {
+      "id": "s117",
+      "titulo": "Apartado 117. 2.11.2 Malvertising",
+      "archivo": "s117.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "16e5c917cbbfbfd4"
+    },
+    {
+      "id": "s118",
+      "titulo": "Apartado 118. 2.11.3 Metadatos",
+      "archivo": "s118.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "3f8ace2e137596af"
+    },
+    {
+      "id": "s119",
+      "titulo": "Apartado 119. 26 Glosario de términos de ciberseguridad: una guía de aproximación para el empresario",
+      "archivo": "s119.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "dfd760c91f9b7f33"
+    },
+    {
+      "id": "s120",
+      "titulo": "Apartado 120. 2.12.1 No repudio",
+      "archivo": "s120.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "09e6f14ae4d2f267"
+    },
+    {
+      "id": "s121",
+      "titulo": "Apartado 121. 2.13.1 P2P",
+      "archivo": "s121.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "b8469f0c8d033c38"
+    },
+    {
+      "id": "s122",
+      "titulo": "Apartado 122. 2.13.2 Parche de seguridad",
+      "archivo": "s122.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "b2468bc5568e14d3"
+    },
+    {
+      "id": "s123",
+      "titulo": "Apartado 123. 27 Glosario de términos de ciberseguridad: una guía de aproximación para el empresario",
+      "archivo": "s123.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "b0693396099d331a"
+    },
+    {
+      "id": "s124",
+      "titulo": "Apartado 124. 2.13.3 Pentest",
+      "archivo": "s124.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "7e9a1ae81e953ef2"
+    },
+    {
+      "id": "s125",
+      "titulo": "Apartado 125. 2.13.4 PCI DSS",
+      "archivo": "s125.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "5213c914c7fc753e"
+    },
+    {
+      "id": "s126",
+      "titulo": "Apartado 126. 2.13.5 Pharming",
+      "archivo": "s126.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "4a33ccec68d6c07d"
+    },
+    {
+      "id": "s127",
+      "titulo": "Apartado 127. 2.13.6 Phishing",
+      "archivo": "s127.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "1fe40c3bbbb8284f"
+    },
+    {
+      "id": "s128",
+      "titulo": "Apartado 128. 28 Glosario de términos de ciberseguridad: una guía de aproximación para el empresario",
+      "archivo": "s128.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "8c775ed77e1297a5"
+    },
+    {
+      "id": "s129",
+      "titulo": "Apartado 129. 2.13.7 PGP",
+      "archivo": "s129.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "cbd459213009c42c"
+    },
+    {
+      "id": "s130",
+      "titulo": "Apartado 130. 2.13.8 Plan de contingencia",
+      "archivo": "s130.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "e489d22f2e1411af"
+    },
+    {
+      "id": "s131",
+      "titulo": "Apartado 131. 2.13.9 Plan de continuidad",
+      "archivo": "s131.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "4167627a316d5c64"
+    },
+    {
+      "id": "s132",
+      "titulo": "Apartado 132. 2.13.10 Política de seguridad",
+      "archivo": "s132.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "e1c67dbc2f91894e"
+    },
+    {
+      "id": "s133",
+      "titulo": "Apartado 133. 2.13.11 Protocolo",
+      "archivo": "s133.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "64913725181c275e"
+    },
+    {
+      "id": "s134",
+      "titulo": "Apartado 134. 2.13.12 Proveedor de acceso",
+      "archivo": "s134.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "2c22c9cf5717a377"
+    },
+    {
+      "id": "s135",
+      "titulo": "Apartado 135. 2.13.13 Proxy",
+      "archivo": "s135.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "98d8659ce1f50d76"
+    },
+    {
+      "id": "s136",
+      "titulo": "Apartado 136. 30 Glosario de términos de ciberseguridad: una guía de aproximación para el empresario",
+      "archivo": "s136.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "e3c65898e06028e7"
+    },
+    {
+      "id": "s137",
+      "titulo": "Apartado 137. 2.13.14 Puerta trasera",
+      "archivo": "s137.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "d8038b4d5c0eb009"
+    },
+    {
+      "id": "s138",
+      "titulo": "Apartado 138. 2.14.1 Ransomware",
+      "archivo": "s138.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "166ea0da45e21f9a"
+    },
+    {
+      "id": "s139",
+      "titulo": "Apartado 139. 2.14.2 Red privada virtual",
+      "archivo": "s139.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "a6fd4b7fd053c1bd"
+    },
+    {
+      "id": "s140",
+      "titulo": "Apartado 140. 31 Glosario de términos de ciberseguridad: una guía de aproximación para el empresario",
+      "archivo": "s140.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "f44f1b4076bc0328"
+    },
+    {
+      "id": "s141",
+      "titulo": "Apartado 141. 2.14.3 RFID",
+      "archivo": "s141.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "f3b5c0613e6ac3dc"
+    },
+    {
+      "id": "s142",
+      "titulo": "Apartado 142. 2.14.4 Router",
+      "archivo": "s142.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "5e9652517b2181ec"
+    },
+    {
+      "id": "s143",
+      "titulo": "Apartado 143. 2.14.5 RSA",
+      "archivo": "s143.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "938c5eeab7f3568e"
+    },
+    {
+      "id": "s144",
+      "titulo": "Apartado 144. 2.15.1 SaaS",
+      "archivo": "s144.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "fb247d6107bddaf9"
+    },
+    {
+      "id": "s145",
+      "titulo": "Apartado 145. 32 Glosario de términos de ciberseguridad: una guía de aproximación para el empresario",
+      "archivo": "s145.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "d5d9709a3d044f6b"
+    },
+    {
+      "id": "s146",
+      "titulo": "Apartado 146. 2.15.2 Servidor",
+      "archivo": "s146.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "9c5edcfd7719227d"
+    },
+    {
+      "id": "s147",
+      "titulo": "Apartado 147. 2.15.3 SGSI",
+      "archivo": "s147.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "80877f8c0ada1a3d"
+    },
+    {
+      "id": "s148",
+      "titulo": "Apartado 148. 2.15.4 Sistemas de reputación",
+      "archivo": "s148.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "0eb65bbad3c12700"
+    },
+    {
+      "id": "s149",
+      "titulo": "Apartado 149. 2.15.5 SLA",
+      "archivo": "s149.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "10d5da1e46f03bca"
+    },
+    {
+      "id": "s150",
+      "titulo": "Apartado 150. 33 Glosario de términos de ciberseguridad: una guía de aproximación para el empresario",
+      "archivo": "s150.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "8ae9f572dda60744"
+    },
+    {
+      "id": "s151",
+      "titulo": "Apartado 151. 2.15.6 SMTP",
+      "archivo": "s151.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "63e715f2782edad5"
+    },
+    {
+      "id": "s152",
+      "titulo": "Apartado 152. 2.15.7 Sniffer",
+      "archivo": "s152.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "d79012c564590d7e"
+    },
+    {
+      "id": "s153",
+      "titulo": "Apartado 153. 2.15.8 Spoofing",
+      "archivo": "s153.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "93a90d4a022354d0"
+    },
+    {
+      "id": "s154",
+      "titulo": "Apartado 154. 34 Glosario de términos de ciberseguridad: una guía de aproximación para el empresario",
+      "archivo": "s154.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "96a38357d0c0f3c9"
+    },
+    {
+      "id": "s155",
+      "titulo": "Apartado 155. 2.15.9 Spyware",
+      "archivo": "s155.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "0564dce3084f7500"
+    },
+    {
+      "id": "s156",
+      "titulo": "Apartado 156. 2.15.10 SSL",
+      "archivo": "s156.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "262ead7be8ddadb9"
+    },
+    {
+      "id": "s157",
+      "titulo": "Apartado 157. 2.15.11 Suplantación de identidad",
+      "archivo": "s157.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "74da9f852c0f9c1b"
+    },
+    {
+      "id": "s158",
+      "titulo": "Apartado 158. 35 Glosario de términos de ciberseguridad: una guía de aproximación para el empresario",
+      "archivo": "s158.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "41d060fe19833c90"
+    },
+    {
+      "id": "s159",
+      "titulo": "Apartado 159. 2.16.1 TCP/IP",
+      "archivo": "s159.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "d440e7c188684790"
+    },
+    {
+      "id": "s160",
+      "titulo": "Apartado 160. 2.17.1 URL",
+      "archivo": "s160.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "b25c3781f43578d4"
+    },
+    {
+      "id": "s161",
+      "titulo": "Apartado 161. 2.18.1 Virtualización",
+      "archivo": "s161.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "64f84faa1afd8eac"
+    },
+    {
+      "id": "s162",
+      "titulo": "Apartado 162. 2.18.2 Virus",
+      "archivo": "s162.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "7f167f0972a615f8"
+    },
+    {
+      "id": "s163",
+      "titulo": "Apartado 163. 2.18.3 VLAN",
+      "archivo": "s163.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "a91950d80e4c0796"
+    },
+    {
+      "id": "s164",
+      "titulo": "Apartado 164. 2.18.4 VoIP",
+      "archivo": "s164.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "143e7b24e0bc0bcd"
+    },
+    {
+      "id": "s165",
+      "titulo": "Apartado 165. 37 Glosario de términos de ciberseguridad: una guía de aproximación para el empresario",
+      "archivo": "s165.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "aaaa4820798fc211"
+    },
+    {
+      "id": "s166",
+      "titulo": "Apartado 166. 2.18.5 VPN",
+      "archivo": "s166.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "a2d185b06f3283a9"
+    },
+    {
+      "id": "s167",
+      "titulo": "Apartado 167. 2.18.6 Vulnerabilidad",
+      "archivo": "s167.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "b369c01c43f3994e"
+    },
+    {
+      "id": "s168",
+      "titulo": "Apartado 168. 2.19.1 Wifi",
+      "archivo": "s168.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "9a656b96c5fedd40"
+    },
+    {
+      "id": "s169",
+      "titulo": "Apartado 169. 2.20.1 XSS",
+      "archivo": "s169.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "30166057b6b5a6c1"
+    },
+    {
+      "id": "s170",
+      "titulo": "Apartado 170. 38 Glosario de términos de ciberseguridad: una guía de aproximación para el empresario",
+      "archivo": "s170.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "adecddca3de2e909"
+    },
+    {
+      "id": "s171",
+      "titulo": "Apartado 171. 2.21.1 Zero-day",
+      "archivo": "s171.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "b2fefa9959dea8da"
+    },
+    {
+      "id": "s172",
+      "titulo": "Apartado 172. 2.21.2 Zombie",
+      "archivo": "s172.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "3998530071b68317"
+    },
+    {
+      "id": "s173",
+      "titulo": "Apartado 173. 39 Glosario de términos de ciberseguridad: una guía de aproximación para el empresario",
+      "archivo": "s173.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "546f22f1068d6866"
+    },
+    {
+      "id": "s174",
+      "titulo": "Apartado 174. 3 Fuentes de referencia",
+      "archivo": "s174.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "e0d1fd452ce988f6"
+    },
+    {
+      "id": "s175",
+      "titulo": "Apartado 175. 40 Glosario de términos de ciberseguridad: una guía de aproximación para el empresario",
+      "archivo": "s175.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "c8f99e1c56ae2e2f"
+    }
+  ]
+}

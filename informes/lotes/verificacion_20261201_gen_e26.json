@@ -1,0 +1,162 @@
+[
+ {
+  "id": "GEN-dipucadiz_admin-E26-001",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "rgpd art. 12.3: un mes, prorrogable otros dos meses; c (un mes más) falso",
+   "texto_comprobado": "rgpd art. 12.3 (versión 20261130)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E26-002",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "lopdgdd art. 13.3: repetitivo si más de una vez en seis meses salvo causa legítima; 10-mar a 2-jul = menos de 6 meses; rgpd 12.5 admite excepciones a gratuidad",
+   "texto_comprobado": "lopdgdd art. 13.3 (20181206); rgpd art. 12.5 (20261130)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E26-003",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "rgpd art. 14.3.a: plazo razonable y a más tardar un mes; las letras b y c del 14.3 no concurren por el enunciado",
+   "texto_comprobado": "rgpd art. 14.3 (20261130)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E26-004",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "rgpd art. 14.2.f: fuente de los datos solo en art. 14; a, b y c figuran también en art. 13",
+   "texto_comprobado": "rgpd arts. 13 y 14 (20261130)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E26-005",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "rgpd art. 6.1 último párrafo: letra f) no aplicable a autoridades públicas en el ejercicio de sus funciones",
+   "texto_comprobado": "rgpd art. 6.1 (20261130)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E26-006",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "lopdgdd art. 8.2: competencia atribuida por norma con rango de ley",
+   "texto_comprobado": "lopdgdd art. 8.2 (20181206)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E26-007",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "rgpd art. 15.3: canon razonable por copias adicionales",
+   "texto_comprobado": "rgpd art. 15.3 (20261130)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E26-008",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "rgpd art. 17.3.a, b y e: las tres opciones son excepciones literales; d (todas) correcta y es el único comodín",
+   "texto_comprobado": "rgpd art. 17.3 (20261130)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E26-009",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "rgpd art. 18.1.a: limitación mientras se verifica exactitud",
+   "texto_comprobado": "rgpd art. 18.1.a (20261130)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E26-010",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "rgpd art. 21.1: oposición frente a tratamientos basados en 6.1 letras e) o f)",
+   "texto_comprobado": "rgpd art. 21.1 (20261130)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E26-011",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "Clave d (a y b) coincide con rgpd art. 22.3 (intervención humana, expresar punto de vista e impugnar), pero a) y b) son por separado afirmaciones literalmente ciertas ('como mínimo'); un opositor puede alegar que a) o b) también es correcta. Valorar si se mantiene el comodín combinado o se reformula.",
+   "texto_comprobado": "rgpd art. 22.3 (versión 20261130)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E26-012",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "lopdgdd art. 33.2 párrafo 2: quien figurando como encargado use datos para sus propias finalidades es responsable",
+   "texto_comprobado": "lopdgdd art. 33.2 (20181206)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E26-013",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "rgpd art. 5.1.f literal; a=5.1.e, c=5.1.b, d=5.1.d",
+   "texto_comprobado": "rgpd art. 5.1.f (20261130)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E26-014",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "lopdgdd art. 88.1: fuera del tiempo de trabajo legal o convencionalmente establecido",
+   "texto_comprobado": "lopdgdd art. 88.1 (20181206)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E26-015",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "lopdgdd art. 9.1 párrafo 2: no impide el tratamiento al amparo de los restantes supuestos del art. 9.2 RGPD",
+   "texto_comprobado": "lopdgdd art. 9.1 (20181206)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E26-016",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "lopdgdd art. 7.1 párrafo 2: excepción cuando la ley exija asistencia de titulares de patria potestad o tutela; c falso (umbral 14, no 16)",
+   "texto_comprobado": "lopdgdd art. 7.1 (20181206)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E26-017",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "lopdgdd art. 16.2 literal",
+   "texto_comprobado": "lopdgdd art. 16.2 (20181206)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E26-018",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "lopdgdd art. 5.3: la confidencialidad se mantiene tras finalizar la relación; 5.2 la hace complementaria, no sustitutiva, del secreto profesional",
+   "texto_comprobado": "lopdgdd art. 5 (20181206)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E26-019",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "lopdgdd art. 14: documentación justificativa de la inexactitud o carácter incompleto, cuando sea preciso",
+   "texto_comprobado": "lopdgdd art. 14 (20181206)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E26-020",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "lopdgdd art. 22.3: 72 horas desde que se tuvo conocimiento; 5-mar 9:00 + 72 h = 8-mar 9:00 (cómputo exacto); el mes de c es plazo de supresión, no de puesta a disposición",
+   "texto_comprobado": "lopdgdd art. 22.3 (20181206)"
+  }
+ }
+]

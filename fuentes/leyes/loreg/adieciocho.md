@@ -1,0 +1,24 @@
+---
+norma: loreg
+boe_id: BOE-A-1985-11672
+bloque: adieciocho
+titulo: Artículo dieciocho
+fecha_version: 19850620
+norma_modificadora: BOE-A-1985-11672
+url: https://www.boe.es/buscar/act.php?id=BOE-A-1985-11672#adieciocho
+---
+Artículo dieciocho
+
+1. Las sesiones de las Juntas Electorales son convocadas por sus respectivos Presidentes de oficio o a petición de dos Vocales. El Secretario sustituye al Presidente en el ejercicio de dicha competencia cuando éste no pueda actuar por causa justificada.
+
+2. Para que cualquier reunión se celebre válidamente es indispensable que concurran, al menos, tres de los miembros de las Juntas Provinciales y de Zona. En el caso de la Junta Electoral Central se requiere la presencia de siete de sus miembros.
+
+3. Todas las citaciones se hacen por cualquier medio que permita tener constancia de la recepción, de la fecha, del orden del día y demás circunstancias de la sesión a que se cita. La asistencia a las sesiones es obligatoria para los miembros de la Junta debidamente convocados, quienes incurren en responsabilidad si dejan de asistir sin haberse excusado y justificado oportunamente.
+
+4. No obstante lo dispuesto en los números anteriores, la Junta se entiende convocada y queda válidamente constituida para tratar cualquier asunto, siempre que estén presentes todos los miembros y acepten por unanimidad su celebración.
+
+5. Los acuerdos se adoptan por mayoría de votos de los miembros presentes, siendo de calidad el voto del Presidente.
+
+6. Las Juntas Electorales deberán proceder a publicar sus resoluciones o el contenido de las consultas evacuadas, por orden de su Presidente, cuando el carácter general de las mismas lo haga conveniente.
+
+La publicidad se hará en el «Boletín Oficial del Estado», en el caso de la Junta Electoral Central, y en el «Boletín Oficial», en los demás.

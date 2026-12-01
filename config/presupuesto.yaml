@@ -1,0 +1,9 @@
+# Control de gasto de modelos (scripts/costes.py y scripts/lanzar.py).
+# Con suscripción (Pro/Max) no pagas por uso, pero el coste equivalente que devuelve Claude Code
+# indica cuánto gastas de tu límite; con API de pago es dinero real.
+mensual_usd: 60          # al superarlo, lanzar.py no arranca tareas nuevas (salvo --forzar)
+aviso: 0.8               # avisa al llegar al 80 %
+convocatoria_principal: dipucadiz_aux_44
+objetivo_verificadas:    # preguntas verificadas que se quieren por tema (para proyectar el coste de terminar el banco)
+  comunes: 40
+  especificos: 60

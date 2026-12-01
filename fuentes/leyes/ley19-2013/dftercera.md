@@ -1,0 +1,14 @@
+---
+norma: ley19-2013
+boe_id: BOE-A-2013-12887
+bloque: dftercera
+titulo: Disposición final tercera
+fecha_version: 20131210
+norma_modificadora: BOE-A-2013-12887
+url: https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887#dftercera
+---
+Disposición final tercera. Modificación de la Ley 47/2003, de 26 de noviembre, General Presupuestaria.
+
+Se modifica el apartado 4 del artículo 136 de la Ley 47/2003, de 26 de noviembre, General Presupuestaria, que quedará redactado como sigue:
+
+«Las entidades que deban aplicar principios contables públicos, así como las restantes que no tengan obligación de publicar sus cuentas en el Registro Mercantil, publicarán anualmente en el “Boletín Oficial del Estado”, el balance de situación y la cuenta del resultado económico-patrimonial, un resumen de los restantes estados que conforman las cuentas anuales y el informe de auditoría de cuentas. A estos efectos, la Intervención General de la Administración del Estado determinará el contenido mínimo de la información a publicar.»

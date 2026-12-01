@@ -1,0 +1,588 @@
+[
+ {
+  "id": "OF-DIPU-ADM-2026-E1-A-001",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "C12"
+    ],
+    "dipucadiz_aux_44": [
+     "C10"
+    ]
+   },
+   "referencias": [
+    {
+     "norma": "trebep",
+     "articulo": "da7",
+     "apartado": "1"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-DIPU-ADM-2026-E1-A-002",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E10"
+    ],
+    "dipucadiz_aux_44": []
+   },
+   "referencias": [
+    {
+     "norma": "ley39-2015",
+     "articulo": "100",
+     "apartado": "2"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-DIPU-ADM-2026-E1-A-003",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E26"
+    ],
+    "dipucadiz_aux_44": [
+     "E13"
+    ]
+   },
+   "referencias": [
+    {
+     "norma": "rgpd",
+     "articulo": "4",
+     "apartado": "8"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-DIPU-ADM-2026-E1-A-004",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E28"
+    ],
+    "dipucadiz_aux_44": []
+   },
+   "referencias": [
+    {
+     "norma": "ley19-2013",
+     "articulo": "14",
+     "apartado": "1.a"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-DIPU-ADM-2026-E1-A-005",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "C07"
+    ],
+    "dipucadiz_aux_44": [
+     "C06"
+    ]
+   },
+   "referencias": [
+    {
+     "norma": "lbrl",
+     "articulo": "36",
+     "apartado": "1"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-DIPU-ADM-2026-E1-A-006",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E22"
+    ],
+    "dipucadiz_aux_44": [
+     "E09"
+    ]
+   },
+   "referencias": [
+    {
+     "norma": "trlrhl"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-DIPU-ADM-2026-E1-A-007",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E26"
+    ],
+    "dipucadiz_aux_44": [
+     "E13"
+    ]
+   },
+   "referencias": [
+    {
+     "norma": "lopdgdd",
+     "articulo": "88",
+     "apartado": "1"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-DIPU-ADM-2026-E1-A-008",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E24"
+    ],
+    "dipucadiz_aux_44": []
+   },
+   "referencias": [
+    {
+     "norma": "lgs",
+     "articulo": "37",
+     "apartado": "1.c"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-DIPU-ADM-2026-E1-A-009",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E13"
+    ],
+    "dipucadiz_aux_44": [
+     "E07"
+    ]
+   },
+   "referencias": [
+    {
+     "norma": "rof",
+     "articulo": "110"
+    },
+    {
+     "norma": "rof",
+     "articulo": "204"
+    },
+    {
+     "norma": "rof",
+     "articulo": "205"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-DIPU-ADM-2026-E1-A-010",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "C02"
+    ],
+    "dipucadiz_aux_44": [
+     "C02"
+    ]
+   },
+   "referencias": [
+    {
+     "norma": "ce",
+     "articulo": "73"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-DIPU-ADM-2026-E1-A-011",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "C01"
+    ],
+    "dipucadiz_aux_44": [
+     "C01"
+    ]
+   },
+   "referencias": [
+    {
+     "norma": "ce",
+     "articulo": "9",
+     "apartado": "3"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-DIPU-ADM-2026-E1-A-012",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E01"
+    ],
+    "dipucadiz_aux_44": [
+     "E11"
+    ]
+   },
+   "referencias": [
+    {
+     "norma": "ley39-2015",
+     "articulo": "5",
+     "apartado": "6"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-DIPU-ADM-2026-E1-A-013",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E23"
+    ],
+    "dipucadiz_aux_44": [
+     "E09"
+    ]
+   },
+   "referencias": [
+    {
+     "norma": "trlrhl",
+     "articulo": "2",
+     "apartado": "1.b"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-DIPU-ADM-2026-E1-A-014",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E23"
+    ],
+    "dipucadiz_aux_44": [
+     "E09"
+    ]
+   },
+   "referencias": [
+    {
+     "norma": "trlrhl",
+     "articulo": "15",
+     "apartado": "1"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-DIPU-ADM-2026-E1-A-015",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "C01"
+    ],
+    "dipucadiz_aux_44": [
+     "C01"
+    ]
+   },
+   "referencias": [
+    {
+     "norma": "ce",
+     "articulo": "17",
+     "apartado": "2"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-DIPU-ADM-2026-E1-A-016",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E04"
+    ],
+    "dipucadiz_aux_44": [
+     "E06"
+    ]
+   },
+   "referencias": [
+    {
+     "norma": "ley39-2015",
+     "articulo": "106",
+     "apartado": "5"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-DIPU-ADM-2026-E1-A-017",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E10"
+    ],
+    "dipucadiz_aux_44": []
+   },
+   "referencias": [
+    {
+     "norma": "ley39-2015",
+     "articulo": "103",
+     "apartado": "2"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-DIPU-ADM-2026-E1-A-018",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E11"
+    ],
+    "dipucadiz_aux_44": []
+   },
+   "referencias": [
+    {
+     "norma": "ley40-2015",
+     "articulo": "32",
+     "apartado": "1"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-DIPU-ADM-2026-E1-A-019",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "C01"
+    ],
+    "dipucadiz_aux_44": [
+     "C01"
+    ]
+   },
+   "referencias": [
+    {
+     "norma": "ce",
+     "articulo": "15"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-DIPU-ADM-2026-E1-A-020",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E21"
+    ],
+    "dipucadiz_aux_44": []
+   },
+   "referencias": [
+    {
+     "norma": "ley40-2015",
+     "articulo": "24",
+     "apartado": "2"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-DIPU-ADM-2026-E1-A-021",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "C08"
+    ],
+    "dipucadiz_aux_44": [
+     "C07"
+    ]
+   },
+   "referencias": [
+    {
+     "norma": "lbrl",
+     "articulo": "78",
+     "apartado": "1"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-DIPU-ADM-2026-E1-A-022",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "C06",
+     "E20"
+    ],
+    "dipucadiz_aux_44": [
+     "C05"
+    ]
+   },
+   "referencias": [
+    {
+     "norma": "lbrl",
+     "articulo": "4",
+     "apartado": "1.a"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-DIPU-ADM-2026-E1-A-023",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E06",
+     "E08"
+    ],
+    "dipucadiz_aux_44": [
+     "E04"
+    ]
+   },
+   "referencias": [
+    {
+     "norma": "ley39-2015",
+     "articulo": "23",
+     "apartado": "1"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-DIPU-ADM-2026-E1-A-024",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E16"
+    ],
+    "dipucadiz_aux_44": [
+     "E02"
+    ]
+   },
+   "referencias": [
+    {
+     "norma": "trebep",
+     "articulo": "14"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-DIPU-ADM-2026-E1-A-025",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E18"
+    ],
+    "dipucadiz_aux_44": []
+   },
+   "referencias": [
+    {
+     "norma": "trebep",
+     "articulo": "74"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-DIPU-ADM-2026-E1-A-026",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E05"
+    ],
+    "dipucadiz_aux_44": [
+     "E11"
+    ]
+   },
+   "referencias": [
+    {
+     "norma": "ley39-2015",
+     "articulo": "14",
+     "apartado": "1"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-DIPU-ADM-2026-E1-A-027",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E11"
+    ],
+    "dipucadiz_aux_44": []
+   },
+   "referencias": [
+    {
+     "norma": "ley40-2015",
+     "articulo": "34",
+     "apartado": "1"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-DIPU-ADM-2026-E1-A-028",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E17"
+    ],
+    "dipucadiz_aux_44": [
+     "E02"
+    ]
+   },
+   "referencias": [
+    {
+     "norma": "trebep",
+     "articulo": "96",
+     "apartado": "1"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-DIPU-ADM-2026-E1-A-029",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E06"
+    ],
+    "dipucadiz_aux_44": [
+     "E04"
+    ]
+   },
+   "referencias": [
+    {
+     "norma": "ley39-2015",
+     "articulo": "68",
+     "apartado": "1"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-DIPU-ADM-2026-E1-A-030",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "C07"
+    ],
+    "dipucadiz_aux_44": [
+     "C06"
+    ]
+   },
+   "referencias": [
+    {
+     "norma": "lbrl",
+     "articulo": "36"
+    }
+   ]
+  }
+ }
+]

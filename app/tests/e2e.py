@@ -1,0 +1,266 @@
+"""Prueba de la app en un navegador real (Playwright): recorre todas las pantallas como lo haría un opositor,
+falla si hay errores de JavaScript y guarda capturas en informes/capturas/ para revisarlas (o para el agente revisor-app).
+
+Uso:  python3 app/tests/e2e.py [--movil|--escritorio] [--sin-capturas]
+Requisitos: pip install playwright && playwright install chromium   (o Chrome instalado: se usa si existe)
+Sirve la carpeta app/ en un puerto libre; si app/datos/ no tiene banco usa la demo.
+"""
+from __future__ import annotations
+
+import argparse
+import asyncio
+import functools
+import http.server
+import shutil
+import socket
+import sys
+import threading
+from pathlib import Path
+
+APP = Path(__file__).resolve().parent.parent
+CAPTURAS = APP.parent / "informes" / "capturas"
+# 404 esperados: app/datos/ vacío (usa la demo) o sin privado.json
+RUIDO_ESPERADO = ("datos/banco.json", "datos/tarjetas.json", "datos/convocatorias.json", "datos/articulos.json",
+                  "datos/privado.json", "404", "Failed to load resource")
+
+
+def servidor() -> tuple[http.server.ThreadingHTTPServer, str]:
+    with socket.socket() as s:
+        s.bind(("127.0.0.1", 0))
+        puerto = s.getsockname()[1]
+    class Silencioso(http.server.SimpleHTTPRequestHandler):
+        def log_message(self, *a):
+            pass
+    manejador = functools.partial(Silencioso, directory=str(APP))
+    srv = http.server.ThreadingHTTPServer(("127.0.0.1", puerto), manejador)
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+    return srv, f"http://127.0.0.1:{puerto}/index.html"
+
+
+class Prueba:
+    def __init__(self, pagina, url, capturas: bool):
+        self.pg, self.url, self.capturas = pagina, url, capturas
+        self.errores, self.pasos = [], []
+
+    async def ir(self, ruta: str):
+        await self.pg.goto(f"{self.url}#{ruta}")
+        await self.pg.wait_for_timeout(350)
+
+    async def foto(self, nombre: str):
+        if self.capturas:
+            CAPTURAS.mkdir(parents=True, exist_ok=True)
+            await self.pg.screenshot(path=str(CAPTURAS / f"{nombre}.png"), full_page=True)
+
+    async def texto(self) -> str:
+        return await self.pg.inner_text("main")
+
+    def comprobar(self, cond: bool, paso: str):
+        self.pasos.append(("✓" if cond else "✗", paso))
+        if not cond:
+            self.errores.append(f"falló: {paso}")
+
+    async def responder(self, indice: int = 0) -> bool:
+        ops = await self.pg.query_selector_all("button.opcion:not([disabled])")
+        if not ops:
+            return False
+        await ops[min(indice, len(ops) - 1)].click()
+        await self.pg.wait_for_timeout(150)
+        return True
+
+    async def aceptar_modal(self):
+        boton = await self.pg.query_selector(".modal .boton:not(.secundario)")
+        if boton:
+            await boton.click()
+            await self.pg.wait_for_timeout(300)
+
+
+async def recorrido(t: Prueba):
+    await t.ir("inicio")
+    t.comprobar("¿Qué oposición preparas?" in await t.texto(), "la primera vez pide elegir oposición (C1/C2)")
+    t.comprobar(await t.pg.is_hidden("nav"), "el menú se oculta mientras se elige")
+    t.comprobar(await t.pg.is_enabled("button.oposicion.grupo:has-text('(C1)')"), "la opción C1 (Administrativo) está disponible")
+    await t.foto("00_elegir_oposicion")
+    await t.pg.click("button.oposicion.grupo:has-text('(C2)')")
+    await t.pg.wait_for_timeout(300)
+    if await t.pg.query_selector("button.oposicion:has-text('44 plazas')"):
+        await t.foto("00b_elegir_convocatoria")
+        await t.pg.click("button.oposicion:has-text('44 plazas')")
+        await t.pg.wait_for_timeout(300)
+    t.comprobar(await t.pg.evaluate("__ctx.estado.perfil.grupo") == "C2" and await t.pg.evaluate("__ctx.convId") == "dipucadiz_aux_44",
+                "elegir C2 y su convocatoria lleva al inicio con esa convocatoria")
+    t.comprobar("C2" in await t.pg.inner_text(".barra-superior .marca"), "la cabecera muestra la oposición elegida")
+    t.comprobar("Cargando" not in await t.texto(), "la app arranca y carga el banco")
+    await t.foto("01_inicio")
+
+    await t.ir("ajustes")
+    await t.pg.fill("input[maxlength='24']", "Prueba E2E")
+    await t.pg.press("input[maxlength='24']", "Tab")
+    t.comprobar(await t.pg.evaluate("__ctx.estado.perfil.nombre") == "Prueba E2E", "ajustes guarda el nombre")
+    t.comprobar("Banco privado" in await t.texto(), "ajustes muestra el banco privado")
+    # cargar un banco privado pegado (simula privado.json) y comprobar que se suma al banco
+    antes = await t.pg.evaluate("__ctx.datos.preguntas.length")
+    privado = await t.pg.evaluate("""JSON.stringify({preguntas: [{...__ctx.banco.preguntas[0], id: 'IMP-e2e-001',
+        origen: 'importada', fuente: {tipo: 'importada', nombre: 'Academia E2E'}}]})""")
+    await t.pg.click("summary:has-text('Pegar en lugar de cargar')")
+    await t.pg.fill("textarea[placeholder*='privado.json']", privado)
+    await t.pg.click("button:has-text('Cargar lo pegado')")
+    await t.pg.wait_for_timeout(300)
+    t.comprobar(await t.pg.evaluate("__ctx.datos.preguntas.length") == antes + 1, "el banco privado se carga desde Ajustes")
+    await t.foto("02_ajustes")
+
+    await t.ir("estudiar")
+    await t.foto("03_estudiar")
+    tema = await t.pg.query_selector("button.boton-tema")
+    t.comprobar(tema is not None, "hay temas para estudiar")
+    if tema:
+        await tema.click()
+        await t.pg.wait_for_timeout(300)
+        correcta = await t.pg.evaluate("__ctx.sesion?.items?.[__ctx.sesion.i ?? 0]?.correcta")
+        letras = "abcd"
+        mala = next((i for i, l in enumerate(letras) if l != correcta), 0)
+        await t.responder(mala)
+        txt = await t.texto()
+        t.comprobar("Correcta" in txt, "al fallar se muestra la respuesta correcta y su explicación")
+        t.comprobar(await t.pg.query_selector(".articulo-texto, .articulo-cab") is not None, "al fallar se muestra el artículo literal")
+        await t.foto("04_feedback")
+        for _ in range(30):  # terminar la sesión
+            sig = await t.pg.query_selector("button.boton.ancho")
+            if not sig:
+                break
+            await sig.click()
+            await t.pg.wait_for_timeout(120)
+            await t.responder(1)
+        await t.pg.wait_for_timeout(300)
+        t.comprobar((await t.pg.evaluate("location.hash")).startswith("#resultado"), "la sesión termina en el resultado")
+        await t.foto("05_resultado")
+
+    # Mazmorra: tema completo por salas; el progreso se guarda y se retoma
+    await t.ir("estudiar")
+    mz = await t.pg.query_selector("button.mini.mazmorra")
+    t.comprobar(mz is not None, "cada tema ofrece su mazmorra")
+    if mz:
+        await mz.click()
+        await t.pg.wait_for_timeout(300)
+        t.comprobar("Sala 1/" in await t.texto(), "la mazmorra empieza en la sala 1")
+        for _ in range(12):
+            await t.responder(0)
+            sig = await t.pg.query_selector("button.boton.ancho")
+            if not sig:
+                break
+            await sig.click()
+            await t.pg.wait_for_timeout(120)
+        await t.pg.wait_for_timeout(300)
+        hechas = await t.pg.evaluate("Object.values(__ctx.estado.mazmorras?.[__ctx.convId] || {})[0]?.cursor || 0")
+        t.comprobar(hechas > 0, "al acabar una sala el avance de la mazmorra queda guardado")
+        await t.foto("05b_mazmorra")
+
+    await t.ir("inicio")
+    simu = await t.pg.query_selector("button.accion:has-text('Simulacro')")
+    t.comprobar(simu is not None, "inicio ofrece simulacro")
+    if simu:
+        await simu.click()
+        await t.pg.wait_for_timeout(300)
+        for i in range(120):
+            if not await t.responder(i % 3):
+                break
+        entregar = await t.pg.query_selector("button.boton:has-text('Entregar')")
+        if entregar:
+            await entregar.click()
+            await t.pg.wait_for_timeout(200)
+            await t.aceptar_modal()
+        t.comprobar(await t.pg.evaluate("__ctx.estado.simulacros.length") >= 1, "el simulacro se entrega y se guarda")
+        await t.foto("06_simulacro")
+
+    for i, ruta in enumerate(["ramas", "misiones", "liga", "stats"], 7):
+        await t.ir(ruta)
+        t.comprobar("Algo ha fallado" not in await t.texto(), f"la pantalla {ruta} se pinta sin errores")
+        await t.foto(f"{i:02d}_{ruta}")
+
+    await t.ir("estudiar")
+    tarjetas = await t.pg.query_selector("button.modo:has-text('Tarjetas')")
+    if tarjetas:
+        await tarjetas.click()
+        await t.pg.wait_for_timeout(300)
+        t.comprobar(await t.responder(2), "las tarjetas de huecos funcionan")
+        await t.foto("11_tarjetas")
+
+    # Simulacro en papel: generar, marcar con el teclado rápido y corregir
+    await t.ir("papel")
+    await t.pg.click("button:has-text('Ejercicio 1')")
+    await t.pg.wait_for_timeout(200)
+    n = await t.pg.evaluate("__ctx.estado.papel.ids.length")
+    t.comprobar(n > 0 and await t.pg.query_selector(".examen-impreso li") is not None, "el simulacro en papel genera examen imprimible")
+    await t.pg.fill("input[placeholder*='teclea todas']", "abcd" * 20)
+    await t.pg.click("button:has-text('Aplicar')")
+    await t.foto("12_papel")
+    simus = await t.pg.evaluate("__ctx.estado.simulacros.length")
+    await t.pg.click("button:has-text('4. Corregir')")
+    await t.pg.wait_for_timeout(300)
+    await t.aceptar_modal()
+    t.comprobar(await t.pg.evaluate("__ctx.estado.simulacros.length") == simus + 1
+                and (await t.pg.evaluate("location.hash")).startswith("#resultado"), "el simulacro en papel se corrige y se guarda")
+
+    await t.ir("audio")
+    t.comprobar("Modo audio" in await t.texto(), "el modo audio se pinta")
+    await t.foto("13_audio")
+
+    # Tema oscuro forzado desde Ajustes
+    await t.ir("ajustes")
+    await t.pg.select_option("select:has(option[value='oscuro'])", "oscuro")
+    t.comprobar(await t.pg.evaluate("document.documentElement.dataset.tema") == "oscuro", "el tema oscuro se aplica")
+    await t.foto("14_ajustes_oscuro")
+    await t.pg.select_option("select:has(option[value='oscuro'])", "auto")
+
+    estado = await t.pg.evaluate("({xp: __ctx.estado.xp.total, intentos: __ctx.estado.intentos.length})")
+    t.comprobar(estado["intentos"] > 0 and estado["xp"] > 0, "se registran intentos y XP")
+
+
+async def principal(args) -> int:
+    try:
+        from playwright.async_api import async_playwright
+    except ImportError:
+        print("Falta Playwright: pip install playwright && playwright install chromium")
+        return 2
+    srv, url = servidor()
+    vista = {"width": 1280, "height": 900} if args.escritorio else {"width": 390, "height": 844}
+    async with async_playwright() as p:
+        chrome = shutil.which("google-chrome") or shutil.which("chromium")
+        try:
+            nav = await p.chromium.launch(args=["--no-sandbox"])
+        except Exception:  # noqa: BLE001  (sin navegador de Playwright: usar Chrome del sistema)
+            if not chrome:
+                raise
+            nav = await p.chromium.launch(executable_path=chrome, args=["--no-sandbox"])
+        pagina = await nav.new_page(viewport=vista)
+        t = Prueba(pagina, url, not args.sin_capturas)
+        pagina.on("pageerror", lambda e: t.errores.append(f"error JS: {e}"))
+        pagina.on("console", lambda m: t.errores.append(f"consola: {m.text}")
+                  if m.type == "error" and not any(r in m.text for r in RUIDO_ESPERADO) else None)
+        pagina.on("dialog", lambda d: t.errores.append(f"diálogo nativo (usa confirmar()): {d.message}") or asyncio.ensure_future(d.dismiss()))
+        try:
+            await recorrido(t)
+        except Exception as e:  # noqa: BLE001
+            t.errores.append(f"excepción en el recorrido: {e}")
+            await t.foto("99_fallo")
+        await nav.close()
+    srv.shutdown()
+    for marca, paso in t.pasos:
+        print(f"{marca} {paso}")
+    if t.capturas:
+        print(f"Capturas en {CAPTURAS}")
+    if t.errores:
+        print("\nERRORES:")
+        for e in t.errores:
+            print(f"  - {e}")
+        return 1
+    print("\nE2E correcto")
+    return 0
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    g = ap.add_mutually_exclusive_group()
+    g.add_argument("--movil", action="store_true", help="390×844 (por defecto)")
+    g.add_argument("--escritorio", action="store_true")
+    ap.add_argument("--sin-capturas", action="store_true")
+    sys.exit(asyncio.run(principal(ap.parse_args())))

@@ -1,0 +1,75 @@
+{
+  "clave": "plan-igualdad-dipucadiz",
+  "nombre": "Plan Estratégico de Igualdad de Oportunidades entre mujeres y hombres de la Diputación de Cádiz",
+  "tipo": "local",
+  "url": "https://www.dipucadiz.es/export/sites/default/igualdad/.galerias-ficheros/Programas/PlanEstrategico/Plan-estrategico-para-la-igualdad-de-mujeres-y-hombres-en-la-provincia-de-Cadiz-2023-2028.pdf",
+  "autoridad": "Diputación de Cádiz",
+  "fecha_actualizacion": "20230101",
+  "descargado": "2026-11-30T19:30:44",
+  "bloques": [
+    {
+      "id": "s000",
+      "titulo": "Introducción",
+      "archivo": "s000.md",
+      "fecha_version": "20230101",
+      "fecha_actualizacion": "20230101",
+      "hash": "2ccc386252e75282"
+    },
+    {
+      "id": "s001",
+      "titulo": "Apartado 1. 1 INTRODUCCIÓN",
+      "archivo": "s001.md",
+      "fecha_version": "20230101",
+      "fecha_actualizacion": "20230101",
+      "hash": "10867590e2c2a8a1"
+    },
+    {
+      "id": "s002",
+      "titulo": "Apartado 2. 2 MARCO NORMATIVO",
+      "archivo": "s002.md",
+      "fecha_version": "20230101",
+      "fecha_actualizacion": "20230101",
+      "hash": "cf6707e40239eab7"
+    },
+    {
+      "id": "s003",
+      "titulo": "Apartado 3. 3 PROCESO",
+      "archivo": "s003.md",
+      "fecha_version": "20230101",
+      "fecha_actualizacion": "20230101",
+      "hash": "05480ea91a62e273"
+    },
+    {
+      "id": "s004",
+      "titulo": "Apartado 4. 4 PRINCIPIOS",
+      "archivo": "s004.md",
+      "fecha_version": "20230101",
+      "fecha_actualizacion": "20230101",
+      "hash": "189892920a3012dd"
+    },
+    {
+      "id": "s005",
+      "titulo": "Apartado 5. 5 OBJETIVOS",
+      "archivo": "s005.md",
+      "fecha_version": "20230101",
+      "fecha_actualizacion": "20230101",
+      "hash": "94d2d7956d9d673c"
+    },
+    {
+      "id": "s006",
+      "titulo": "Apartado 6. 6 EJES DEL PLAN Y",
+      "archivo": "s006.md",
+      "fecha_version": "20230101",
+      "fecha_actualizacion": "20230101",
+      "hash": "8ee04e7a878a3bf0"
+    },
+    {
+      "id": "s007",
+      "titulo": "Apartado 7. 7 SISTEMA DE",
+      "archivo": "s007.md",
+      "fecha_version": "20230101",
+      "fecha_actualizacion": "20230101",
+      "hash": "811a4e1d3d4a1697"
+    }
+  ]
+}

@@ -1,0 +1,422 @@
+[
+ {
+  "id": "OF-DIPU-AUX-2026-E1-A-001",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+   "texto_comprobado": "lcsp art. 75.1, 77.1.a y 69.8 (version 20171109)",
+   "explicacion": "Art. 75.1 LCSP: el empresario puede basarse en la solvencia y medios de otras entidades, con independencia de la naturaleza juridica del vinculo, siempre que demuestre que dispondra efectivamente de ellos durante toda la ejecucion.",
+   "explicacion_opciones": {
+    "a": "La declaracion responsable no sustituye en todo caso la acreditacion de la solvencia: el adjudicatario debe justificarla documentalmente.",
+    "c": "La clasificacion es exigible en obras de valor estimado igual o superior a 500.000 euros, no 200.000 (art. 77.1.a).",
+    "d": "Si una empresa de la UTE incurre en prohibicion de contratar, la UTE queda excluida del procedimiento (art. 69.8)."
+   }
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX-2026-E1-A-002",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+   "texto_comprobado": "ley7-2011-and art. 2.g (version 20111111)",
+   "explicacion": "Art. 2.g Ley 7/2011: archivo de oficina es el conjunto organico de documentos producidos o recibidos en el ejercicio de sus funciones por una unidad administrativa.",
+   "explicacion_opciones": {
+    "a": "No es un conjunto inorganico ni de un registro general: art. 2.g.",
+    "b": "Los documentos transferidos a un archivo central no definen el archivo de oficina (art. 2.g y 2.h).",
+    "d": "No se define por resoluciones dictadas por un organo directivo: art. 2.g."
+   }
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX-2026-E1-A-004",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+   "texto_comprobado": "trebep art. 39.1 (version 20151031)",
+   "explicacion": "Art. 39.1 TREBEP: los organos especificos de representacion de los funcionarios son los Delegados de Personal y las Juntas de Personal.",
+   "explicacion_opciones": {
+    "a": "Los comites de empresa representan al personal laboral, no a los funcionarios (art. 39.1).",
+    "c": "Los consejos de administracion no son organos de representacion de funcionarios.",
+    "d": "Los tribunales de seleccion no representan a los funcionarios."
+   }
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX-2026-E1-A-005",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+   "texto_comprobado": "ce art. 81.2 (version 19781229)",
+   "explicacion": "Art. 81.2 CE: la aprobacion, modificacion o derogacion de las leyes organicas exige mayoria absoluta del Congreso, en una votacion final sobre el conjunto del proyecto.",
+   "explicacion_opciones": {
+    "b": "No se exigen dos tercios, sino mayoria absoluta (art. 81.2).",
+    "c": "La mayoria es del Congreso, no del Parlamento, y no se puede delegar (art. 81.2).",
+    "d": "La opcion a es correcta."
+   }
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX-2026-E1-A-006",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+   "texto_comprobado": "eaa art. 53.1 y 53.2 (version 20070320)",
+   "explicacion": "El regimen de acceso a las universidades es competencia compartida (art. 53.2.d EAA), no exclusiva.",
+   "explicacion_opciones": {
+    "a": "El marco juridico de los titulos propios es exclusiva (art. 53.1.e).",
+    "b": "La coordinacion de los procedimientos de acceso es exclusiva (art. 53.1.d).",
+    "c": "La creacion de universidades publicas y autorizacion de las privadas es exclusiva (art. 53.1.b)."
+   }
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX-2026-E1-A-007",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+   "texto_comprobado": "lcsp art. 141.2 y DA 12 (version 20171109)",
+   "explicacion": "Art. 141.2 LCSP: ante defectos subsanables, la mesa da un plazo de tres dias; la DA 12 los entiende naturales salvo indicacion expresa de habiles. Ni a, ni b, ni c son correctas.",
+   "explicacion_opciones": {
+    "a": "Son tres dias, pero naturales, no habiles (art. 141.2 y DA 12).",
+    "b": "El plazo es de tres dias, no diez (art. 141.2).",
+    "c": "La mesa concede tres dias para subsanar en ese momento (art. 141.2); no se difiere al propuesto adjudicatario."
+   }
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX-2026-E1-A-008",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+   "texto_comprobado": "lbrl art. 46.2.b (version 20200401)",
+   "explicacion": "Art. 46.2.b LBRL: las sesiones plenarias se convocan con al menos dos dias habiles de antelacion, salvo las extraordinarias urgentes, cuya convocatoria debe ser ratificada por el Pleno.",
+   "explicacion_opciones": {
+    "a": "Son dos dias habiles, no cinco, y las urgentes quedan exceptuadas (art. 46.2.b).",
+    "c": "Son dias habiles, no naturales; el art. 46.2.b no fija diez dias para las ordinarias.",
+    "d": "Existe plazo minimo de dos dias habiles (art. 46.2.b)."
+   }
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX-2026-E1-A-009",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+   "texto_comprobado": "ley7-2011-and art. 2.i (version 20111111)",
+   "explicacion": "Art. 2.i Ley 7/2011: archivo intermedio es el que gestiona los documentos transferidos desde los archivos centrales hasta su eliminacion o transferencia a un archivo historico.",
+   "explicacion_opciones": {
+    "a": "Describe el archivo central (art. 2.h).",
+    "b": "Describe el archivo historico (art. 2.j).",
+    "d": "Describe un archivo publico en fase vigente (art. 2.e), no el intermedio."
+   }
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX-2026-E1-A-010",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Correcta con ROF art. 82.1 y 81.1.b. Aviso: la referencia de la ficha cita solo el art. 81; el texto literal de la opcion esta en el art. 82.1.",
+   "texto_comprobado": "rof art. 82.1 y art. 81.1.b (version 19861222)",
+   "explicacion": "Art. 82.1 ROF: el orden del dia sera fijado por el Alcalde o Presidente asistido de la Secretaria (art. 81.1.b: fijacion por la Alcaldia o Presidencia).",
+   "explicacion_opciones": {
+    "b": "No lo fija la Secretaria, sino el Alcalde o Presidente asistido por ella (art. 82.1).",
+    "c": "No lo fija el funcionario que tramita el expediente (art. 82.1).",
+    "d": "No lo fijan los miembros de la Corporacion por mayoria (art. 82.1)."
+   }
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX-2026-E1-A-012",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+   "texto_comprobado": "ley39-2015 art. 5.2 (version 20151002)",
+   "explicacion": "Art. 5.2 Ley 39/2015: las personas juridicas, siempre que lo prevean sus Estatutos, pueden actuar en representacion de otras ante las Administraciones.",
+   "explicacion_opciones": {
+    "a": "Pueden ser interesadas sin designar representante: actuan por medio de sus organos.",
+    "b": "La asistencia del art. 12.2 es para quienes no estan incluidos en el art. 14.2 y 3, y las personas juridicas lo estan (art. 14.2.a).",
+    "c": "No pueden optar: las personas juridicas estan obligadas a relacionarse electronicamente (art. 14.2.a)."
+   }
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX-2026-E1-A-013",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+   "texto_comprobado": "ce art. 62.j (version 19781229)",
+   "explicacion": "Art. 62.j CE: corresponde al Rey el Alto Patronazgo de las Reales Academias.",
+   "explicacion_opciones": {
+    "a": "No corresponde al Presidente del Congreso (art. 62.j).",
+    "c": "La Constitucion no atribuye esa funcion a la Reina consorte.",
+    "d": "Solo corresponde al Rey (art. 62.j)."
+   }
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX-2026-E1-A-015",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+   "texto_comprobado": "lbrl art. 46.2.a (version 20200401)",
+   "explicacion": "Art. 46.2.a LBRL: el Pleno celebra sesion ordinaria como minimo cada mes en municipios de mas de 20.000 habitantes y en las Diputaciones Provinciales.",
+   "explicacion_opciones": {
+    "a": "En Diputaciones es cada mes, no cada dos (art. 46.2.a).",
+    "b": "No depende de la decision del Presidente: es cada mes como minimo (art. 46.2.a).",
+    "c": "Cada tres meses es para municipios de hasta 5.000 habitantes; las Diputaciones, cada mes (art. 46.2.a)."
+   }
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX-2026-E1-A-016",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+   "texto_comprobado": "lprl art. 15.4 (version 19951110)",
+   "explicacion": "Art. 15.4 LPRL: la efectividad de las medidas preventivas debera prever las distracciones o imprudencias no temerarias que pudiera cometer el trabajador.",
+   "explicacion_opciones": {
+    "a": "No se limita a imprudencias temerarias por falta de asistencia a cursos (art. 15.4).",
+    "c": "No se refiere a negligencias que afecten a terceros ajenos al centro (art. 15.4).",
+    "d": "No se refiere al incumplimiento doloso de instrucciones de los delegados de prevencion (art. 15.4)."
+   }
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX-2026-E1-A-018",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+   "texto_comprobado": "ley39-2015 arts. 70 a 74 (version 20151002)",
+   "explicacion": "La ordenacion del procedimiento (expediente, impulso, concentracion de tramites, cumplimiento de tramites y cuestiones incidentales) se regula en los arts. 70 a 74.",
+   "explicacion_opciones": {
+    "a": "Los arts. 75 y 76 regulan actos de instruccion y alegaciones.",
+    "b": "Los arts. 77 y 78 regulan la prueba.",
+    "c": "Los arts. 79 a 81 regulan peticion e informes."
+   }
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX-2026-E1-A-019",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+   "texto_comprobado": "ce arts. 137 y 140 (version 19781229)",
+   "explicacion": "La autonomia de los municipios se garantiza en los arts. 137 y 140 CE.",
+   "explicacion_opciones": {
+    "b": "El art. 138 trata de la solidaridad y el equilibrio territorial, no de la autonomia municipal.",
+    "c": "No es exclusivamente la Carta Europea: la CE la garantiza (arts. 137 y 140).",
+    "d": "La garantia constitucional esta en los arts. 137 y 140 CE; el art. 11 LBRL define el municipio."
+   }
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX-2026-E1-A-020",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+   "texto_comprobado": "lbrl art. 35.2.a (version 20031217)",
+   "explicacion": "Art. 35.2.a LBRL: corresponde a la Junta de Gobierno la asistencia al Presidente en el ejercicio de sus atribuciones.",
+   "explicacion_opciones": {
+    "a": "Los Vicepresidentes no tienen atribuida esa asistencia (art. 35.2.a).",
+    "c": "Los Diputados en general no la tienen atribuida (art. 35.2.a).",
+    "d": "El personal directivo no es el organo de asistencia (art. 35.2.a)."
+   }
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX-2026-E1-A-021",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+   "texto_comprobado": "eaa art. 61 (version 20070320)",
+   "explicacion": "El art. 61 EAA atribuye a la Comunidad Autonoma la competencia exclusiva en servicios sociales.",
+   "explicacion_opciones": {
+    "b": "El art. 63 no regula servicios sociales.",
+    "c": "El art. 64 no regula servicios sociales.",
+    "d": "El art. 65 no regula servicios sociales."
+   }
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX-2026-E1-A-022",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+   "texto_comprobado": "ley39-2015 art. 31.2.a (version 20151002)",
+   "explicacion": "Art. 31.2.a Ley 39/2015: el registro electronico permite la presentacion de documentos todos los dias del ano durante las veinticuatro horas.",
+   "explicacion_opciones": {
+    "b": "No se limita a dias habiles (art. 31.2.a).",
+    "c": "No depende del calendario de cada Administracion (art. 31.2.a).",
+    "d": "La opcion a es correcta."
+   }
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX-2026-E1-A-024",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+   "texto_comprobado": "ce art. 45 (version 19781229)",
+   "explicacion": "Art. 45 CE: derecho a un medio ambiente adecuado y deber de conservarlo; el apartado 2 dice que los poderes publicos velaran por la utilizacion racional de todos los recursos naturales.",
+   "explicacion_opciones": {
+    "a": "El art. 45.3 preve sanciones y obligacion de reparar el dano, no el deber de reciclaje.",
+    "c": "Es el art. 45, no el 44, el que recoge el derecho al medio ambiente.",
+    "d": "La opcion b es correcta."
+   }
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX-2026-E1-A-025",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+   "texto_comprobado": "trlrhl art. 28 (version 20040309)",
+   "explicacion": "Art. 28 TRLRHL: el hecho imponible de las contribuciones especiales es la obtencion de un beneficio o aumento de valor de bienes por obras o servicios publicos locales.",
+   "explicacion_opciones": {
+    "a": "Es hecho imponible de las tasas (utilizacion privativa del dominio publico).",
+    "b": "Es hecho imponible de las tasas (prestacion de servicios).",
+    "d": "Es hecho imponible del impuesto sobre actividades economicas."
+   }
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX-2026-E1-A-026",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+   "texto_comprobado": "ce art. 63.3 (version 19781229)",
+   "explicacion": "Art. 63.3 CE: al Rey corresponde, previa autorizacion de las Cortes Generales, declarar la guerra y hacer la paz.",
+   "explicacion_opciones": {
+    "b": "El Rey propone candidato a Presidente (art. 99), no lo elige y nombra.",
+    "c": "El Rey sanciona y promulga las leyes (art. 62.a), no las aprueba.",
+    "d": "El Rey ejerce el derecho de gracia con arreglo a la ley, sin poder autorizar indultos generales (art. 62.i)."
+   }
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX-2026-E1-A-028",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+   "texto_comprobado": "lbrl art. 26.2 (version 20160715)",
+   "explicacion": "Art. 26.2 LBRL: en municipios de menos de 20.000 habitantes la Diputacion coordina, entre otros, el alumbrado publico y la pavimentacion de vias urbanas.",
+   "explicacion_opciones": {
+    "b": "Prevencion y extincion de incendios es servicio de municipios de mas de 20.000 (art. 26.1.c).",
+    "c": "La atencion a personas en riesgo de exclusion es servicio de municipios de mas de 20.000 (art. 26.1.c).",
+    "d": "La proteccion civil es servicio de municipios de mas de 20.000 (art. 26.1.c)."
+   }
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX-2026-E1-A-029",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+   "texto_comprobado": "ljca art. 46.1 (version 19980714)",
+   "explicacion": "Art. 46.1 LJCA: si el acto no es expreso, el plazo es de seis meses, contados para el solicitante y otros interesados desde el dia siguiente a aquel en que se produzca el acto presunto segun su normativa especifica.",
+   "explicacion_opciones": {
+    "a": "Dos meses es el plazo ante actos expresos (art. 46.1).",
+    "b": "Diez dias es el plazo en via de hecho con requerimiento (art. 46.3).",
+    "c": "Si cabe recurso contra actos presuntos (art. 46.1)."
+   }
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX-2026-E1-A-031",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+   "texto_comprobado": "lbrl art. 7.2 (version 20131230)",
+   "explicacion": "Art. 7.2 LBRL: las competencias propias solo pueden determinarse por Ley y se ejercen en regimen de autonomia y bajo la propia responsabilidad, con debida coordinacion con las demas Administraciones.",
+   "explicacion_opciones": {
+    "a": "Si se ejercen en regimen de autonomia (art. 7.2).",
+    "c": "Deben atender a la debida coordinacion con las demas Administraciones (art. 7.2).",
+    "d": "Los entes locales territoriales estan sometidos a la ley (Titulo I)."
+   }
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX-2026-E1-A-032",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+   "texto_comprobado": "ley39-2015 art. 41.1 (version 20151002)",
+   "explicacion": "Art. 41.1.a: se admiten notificaciones no electronicas con ocasion de la comparecencia espontanea del interesado en las oficinas de asistencia en materia de registro si solicita la notificacion personal en ese momento.",
+   "explicacion_opciones": {
+    "a": "Hay excepciones (art. 41.1.a y b).",
+    "c": "La mera solicitud expresa en el procedimiento no es excepcion (art. 41.1).",
+    "d": "La opcion b es correcta."
+   }
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX-2026-E1-A-034",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Correcta con el texto de LOPDGDD 9.1, que se basta por si mismo; el RGPD solo aparece como remision y no hace falta para resolverla.",
+   "texto_comprobado": "lopdgdd art. 9.1 (version 20181206)",
+   "explicacion": "Art. 9.1 LOPDGDD: el solo consentimiento del afectado no basta para levantar la prohibicion de tratar datos cuya finalidad principal sea identificar su ideologia, afiliacion sindical, religion, orientacion sexual, creencias u origen racial o etnico.",
+   "explicacion_opciones": {
+    "a": "El consentimiento solo no basta (art. 9.1).",
+    "b": "La ley no exige consentimiento ante la autoridad de control; el consentimiento solo no basta (art. 9.1).",
+    "d": "El art. 9.1 no exige autorizacion del Delegado de Proteccion de Datos."
+   }
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX-2026-E1-A-035",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+   "texto_comprobado": "loreg art. 207.2 (version 19990422)",
+   "explicacion": "Art. 207.2 LOREG: para elegir al Presidente de la Diputacion, el candidato necesita mayoria absoluta en la primera votacion y simple en la segunda.",
+   "explicacion_opciones": {
+    "a": "No se repite la eleccion: hay segunda votacion (art. 207.2).",
+    "b": "No se elige al de la lista mas votada, sino al de mayoria simple en segunda votacion (art. 207.2).",
+    "d": "No basta un tercio: es mayoria simple (art. 207.2)."
+   }
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX-2026-E1-A-036",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+   "texto_comprobado": "ley39-2015 art. 39.1 (version 20151002)",
+   "explicacion": "Art. 39.1 Ley 39/2015: los actos se presumen validos y producen efectos desde la fecha en que se dicten, salvo que en ellos se disponga otra cosa.",
+   "explicacion_opciones": {
+    "a": "La salvedad no es la interposicion de recurso (art. 39.1).",
+    "b": "Producen efectos desde la fecha en que se dicten, no desde el dia siguiente (art. 39.1).",
+    "c": "La salvedad es que el acto disponga otra cosa, no que sea contrario a una disposicion general (art. 39.1)."
+   }
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX-2026-E1-A-037",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+   "texto_comprobado": "lcsp art. 151.1 y DA 12 (version 20171109)",
+   "explicacion": "Art. 151.1 LCSP: la resolucion de adjudicacion se publica en el perfil de contratante en 15 dias; por la DA 12, al no decir habiles, son naturales.",
+   "explicacion_opciones": {
+    "a": "Son 15 dias, no 10.",
+    "b": "Son 15 dias, no 10 (art. 151.1).",
+    "d": "El plazo no se cuenta en dias habiles (DA 12)."
+   }
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX-2026-E1-A-038",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Resuelta desde el texto vigente; coincide con la clave del tribunal.",
+   "texto_comprobado": "ley39-2015 arts. 10 y 11 (version 20151002)",
+   "explicacion": "Art. 11.2: la firma obligatoria se exige para formular solicitudes, presentar declaraciones responsables o comunicaciones, interponer recursos, desistir de acciones y renunciar a derechos; la opcion d omite renunciar a derechos.",
+   "explicacion_opciones": {
+    "a": "Es correcta: art. 10.1.",
+    "b": "Es correcta: art. 11.1.",
+    "c": "Es correcta: art. 11.3."
+   }
+  }
+ }
+]

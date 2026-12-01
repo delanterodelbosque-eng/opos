@@ -1,0 +1,539 @@
+{
+  "generado": "2026-11-30T14:08:33",
+  "version": "455750f63d",
+  "total": 14,
+  "preguntas": [
+    {
+      "id": "DEMO-001",
+      "origen": "generada",
+      "enunciado": "Según el artículo 1.2 de la Constitución Española, la soberanía nacional reside:",
+      "opciones": {
+        "a": "En las Cortes Generales.",
+        "b": "En el pueblo español.",
+        "c": "En el Rey.",
+        "d": "En la Nación española."
+      },
+      "correcta": "b",
+      "explicacion": "Art. 1.2 CE: «La soberanía nacional reside en el pueblo español, del que emanan los poderes del Estado».",
+      "explicacion_opciones": {
+        "a": "Las Cortes representan al pueblo español (art. 66), pero no son el titular de la soberanía.",
+        "c": "El Rey es el Jefe del Estado; la soberanía no reside en él.",
+        "d": "La CE habla de «Nación española» en el art. 2, pero sitúa la soberanía en el pueblo español."
+      },
+      "referencias": [
+        {
+          "norma": "ce",
+          "articulo": "1",
+          "apartado": "2",
+          "version_boe": "demo"
+        }
+      ],
+      "temas": {
+        "dipucadiz_aux_44": [
+          "C01"
+        ],
+        "dipucadiz_admin": [
+          "C01"
+        ]
+      },
+      "dificultad": 1,
+      "bloques": [
+        "ce:a1"
+      ]
+    },
+    {
+      "id": "DEMO-002",
+      "origen": "generada",
+      "enunciado": "La forma política del Estado español, según la Constitución, es:",
+      "opciones": {
+        "a": "La Monarquía constitucional.",
+        "b": "El Estado social y democrático de Derecho.",
+        "c": "La Monarquía parlamentaria.",
+        "d": "La Monarquía hereditaria."
+      },
+      "correcta": "c",
+      "explicacion": "Art. 1.3 CE.",
+      "explicacion_opciones": {
+        "a": "No es la expresión de la Constitución: dice «parlamentaria».",
+        "b": "Así se constituye España (art. 1.1), pero no es la forma política del Estado.",
+        "d": "La Corona es hereditaria (art. 57), pero la forma política es la Monarquía parlamentaria."
+      },
+      "referencias": [
+        {
+          "norma": "ce",
+          "articulo": "1",
+          "apartado": "3",
+          "version_boe": "demo"
+        }
+      ],
+      "temas": {
+        "dipucadiz_aux_44": [
+          "C01"
+        ],
+        "dipucadiz_admin": [
+          "C01"
+        ]
+      },
+      "dificultad": 1,
+      "bloques": [
+        "ce:a1"
+      ]
+    },
+    {
+      "id": "DEMO-003",
+      "origen": "generada",
+      "enunciado": "¿Cuál de los siguientes NO es un valor superior del ordenamiento jurídico según el artículo 1.1 de la Constitución?",
+      "opciones": {
+        "a": "La libertad.",
+        "b": "La seguridad jurídica.",
+        "c": "El pluralismo político.",
+        "d": "La igualdad."
+      },
+      "correcta": "b",
+      "explicacion": "Los valores superiores son la libertad, la justicia, la igualdad y el pluralismo político (art. 1.1 CE). La seguridad jurídica es un principio que garantiza el art. 9.3.",
+      "explicacion_opciones": {
+        "a": "Es valor superior (art. 1.1).",
+        "c": "Es valor superior (art. 1.1).",
+        "d": "Es valor superior (art. 1.1)."
+      },
+      "referencias": [
+        {
+          "norma": "ce",
+          "articulo": "1",
+          "apartado": "1",
+          "version_boe": "demo"
+        }
+      ],
+      "temas": {
+        "dipucadiz_aux_44": [
+          "C01"
+        ],
+        "dipucadiz_admin": [
+          "C01"
+        ]
+      },
+      "dificultad": 2,
+      "bloques": [
+        "ce:a1"
+      ]
+    },
+    {
+      "id": "DEMO-004",
+      "origen": "generada",
+      "enunciado": "Según el artículo 140 de la Constitución, los Alcaldes serán elegidos:",
+      "opciones": {
+        "a": "Exclusivamente por los vecinos.",
+        "b": "Por los Concejales o por los vecinos.",
+        "c": "Por el Pleno de la Diputación Provincial.",
+        "d": "Exclusivamente por los Concejales."
+      },
+      "correcta": "b",
+      "explicacion": "Art. 140 CE: «Los Alcaldes serán elegidos por los Concejales o por los vecinos».",
+      "explicacion_opciones": {
+        "a": "La CE admite las dos vías, no solo la de los vecinos.",
+        "c": "La Diputación no interviene en la elección del Alcalde.",
+        "d": "La CE admite también la elección por los vecinos."
+      },
+      "referencias": [
+        {
+          "norma": "ce",
+          "articulo": "140",
+          "apartado": "",
+          "version_boe": "demo"
+        }
+      ],
+      "temas": {
+        "dipucadiz_aux_44": [
+          "C05"
+        ],
+        "dipucadiz_admin": [
+          "C08"
+        ]
+      },
+      "dificultad": 1,
+      "bloques": [
+        "ce:a140"
+      ]
+    },
+    {
+      "id": "DEMO-005",
+      "origen": "generada",
+      "enunciado": "Según la Ley 7/1985, de Bases del Régimen Local, la Junta de Gobierno Local existe obligatoriamente en los municipios con población superior a:",
+      "opciones": {
+        "a": "5.000 habitantes.",
+        "b": "10.000 habitantes.",
+        "c": "20.000 habitantes.",
+        "d": "50.000 habitantes."
+      },
+      "correcta": "a",
+      "explicacion": "Art. 20.1.b) LBRL: existe en los municipios de más de 5.000 habitantes y en los de menos si lo dispone su reglamento orgánico o lo acuerda el Pleno.",
+      "explicacion_opciones": {
+        "b": "No es la cifra de la ley: son 5.000.",
+        "c": "20.000 es un umbral de otras competencias (art. 26), no de la Junta de Gobierno.",
+        "d": "50.000 es un umbral de servicios obligatorios (art. 26), no de la Junta de Gobierno."
+      },
+      "referencias": [
+        {
+          "norma": "lbrl",
+          "articulo": "20",
+          "apartado": "1",
+          "version_boe": "demo"
+        }
+      ],
+      "temas": {
+        "dipucadiz_aux_44": [
+          "C07"
+        ],
+        "dipucadiz_admin": [
+          "C08"
+        ]
+      },
+      "dificultad": 1,
+      "bloques": [
+        "lbrl:a20"
+      ]
+    },
+    {
+      "id": "DEMO-006",
+      "origen": "generada",
+      "enunciado": "De acuerdo con el artículo 20.1.a) de la Ley 7/1985, existen en todos los ayuntamientos:",
+      "opciones": {
+        "a": "El Alcalde y el Pleno únicamente.",
+        "b": "El Alcalde, el Pleno y la Junta de Gobierno Local.",
+        "c": "El Alcalde, los Tenientes de Alcalde y el Pleno.",
+        "d": "El Pleno, la Junta de Gobierno Local y las Comisiones Informativas."
+      },
+      "correcta": "c",
+      "explicacion": "Art. 20.1.a) LBRL.",
+      "explicacion_opciones": {
+        "a": "Olvida a los Tenientes de Alcalde.",
+        "b": "La Junta de Gobierno Local solo es obligatoria en municipios de más de 5.000 habitantes.",
+        "d": "Ni la Junta de Gobierno ni las Comisiones existen en todos los ayuntamientos."
+      },
+      "referencias": [
+        {
+          "norma": "lbrl",
+          "articulo": "20",
+          "apartado": "1",
+          "version_boe": "demo"
+        }
+      ],
+      "temas": {
+        "dipucadiz_aux_44": [
+          "C07"
+        ],
+        "dipucadiz_admin": [
+          "C08"
+        ]
+      },
+      "dificultad": 2,
+      "bloques": [
+        "lbrl:a20"
+      ]
+    },
+    {
+      "id": "DEMO-007",
+      "origen": "generada",
+      "enunciado": "Según el artículo 8.2 del TREBEP, ¿cuál de los siguientes NO figura como clase de empleado público?",
+      "opciones": {
+        "a": "Funcionarios interinos.",
+        "b": "Personal eventual.",
+        "c": "Personal directivo profesional.",
+        "d": "Personal laboral temporal."
+      },
+      "correcta": "c",
+      "explicacion": "El art. 8.2 clasifica a los empleados públicos en funcionarios de carrera, interinos, personal laboral y personal eventual. El personal directivo profesional se regula aparte (art. 13).",
+      "explicacion_opciones": {
+        "a": "Figura en el art. 8.2.b).",
+        "b": "Figura en el art. 8.2.d).",
+        "d": "El personal laboral puede ser temporal (art. 8.2.c)."
+      },
+      "referencias": [
+        {
+          "norma": "trebep",
+          "articulo": "8",
+          "apartado": "2",
+          "version_boe": "demo"
+        }
+      ],
+      "temas": {
+        "dipucadiz_aux_44": [
+          "E01"
+        ],
+        "dipucadiz_admin": [
+          "E16"
+        ]
+      },
+      "dificultad": 2,
+      "bloques": [
+        "trebep:a8"
+      ]
+    },
+    {
+      "id": "DEMO-008",
+      "origen": "generada",
+      "enunciado": "Según el artículo 30 de la Ley 39/2015, cuando los plazos se señalen por días, se entiende que son:",
+      "opciones": {
+        "a": "Naturales, salvo que una ley disponga otro cómputo.",
+        "b": "Hábiles, excluyéndose del cómputo los sábados, los domingos y los declarados festivos.",
+        "c": "Hábiles, excluyéndose del cómputo solo los domingos y los declarados festivos.",
+        "d": "Naturales cuando el plazo sea inferior a diez días."
+      },
+      "correcta": "b",
+      "explicacion": "Art. 30.2 Ley 39/2015.",
+      "explicacion_opciones": {
+        "a": "Invierte la regla general: son hábiles.",
+        "c": "Era la regla de la Ley 30/1992; la Ley 39/2015 excluye también los sábados.",
+        "d": "La ley no distingue según la duración del plazo."
+      },
+      "referencias": [
+        {
+          "norma": "ley39-2015",
+          "articulo": "30",
+          "apartado": "2",
+          "version_boe": "demo"
+        }
+      ],
+      "temas": {
+        "dipucadiz_aux_44": [
+          "E03"
+        ],
+        "dipucadiz_admin": [
+          "E06"
+        ]
+      },
+      "dificultad": 1,
+      "bloques": [
+        "ley39-2015:a30"
+      ]
+    },
+    {
+      "id": "DEMO-009",
+      "origen": "generada",
+      "enunciado": "Si un plazo fijado en meses empieza a computarse el 31 de enero y en el mes de vencimiento no hay día equivalente, el plazo expira:",
+      "opciones": {
+        "a": "El primer día del mes siguiente.",
+        "b": "El último día del mes de vencimiento.",
+        "c": "El día 30 del mes de vencimiento en todo caso.",
+        "d": "El siguiente día hábil."
+      },
+      "correcta": "b",
+      "explicacion": "Art. 30.4: si en el mes de vencimiento no hubiera día equivalente, el plazo expira el último día del mes.",
+      "explicacion_opciones": {
+        "a": "La ley no traslada el vencimiento al mes siguiente.",
+        "c": "Depende del mes: es el último día (28, 29, 30…).",
+        "d": "El traslado al siguiente día hábil es para cuando el último día es inhábil (art. 30.5), no para este caso."
+      },
+      "referencias": [
+        {
+          "norma": "ley39-2015",
+          "articulo": "30",
+          "apartado": "4",
+          "version_boe": "demo"
+        }
+      ],
+      "temas": {
+        "dipucadiz_aux_44": [
+          "E03"
+        ],
+        "dipucadiz_admin": [
+          "E06"
+        ]
+      },
+      "dificultad": 3,
+      "bloques": [
+        "ley39-2015:a30"
+      ]
+    },
+    {
+      "id": "DEMO-010",
+      "origen": "generada",
+      "enunciado": "Cuando las normas reguladoras de un procedimiento no fijen el plazo máximo para resolver, este será de:",
+      "opciones": {
+        "a": "Un mes.",
+        "b": "Tres meses.",
+        "c": "Seis meses.",
+        "d": "Un año."
+      },
+      "correcta": "b",
+      "explicacion": "Art. 21.3 Ley 39/2015.",
+      "explicacion_opciones": {
+        "a": "Un mes es, por ejemplo, el plazo para resolver la reposición (art. 124.2), no el supletorio general.",
+        "c": "Seis meses es el máximo que puede fijar una norma sin rango de ley (art. 21.2), no el supletorio.",
+        "d": "No es el plazo de la ley."
+      },
+      "referencias": [
+        {
+          "norma": "ley39-2015",
+          "articulo": "21",
+          "apartado": "3",
+          "version_boe": "demo"
+        }
+      ],
+      "temas": {
+        "dipucadiz_aux_44": [
+          "E04"
+        ],
+        "dipucadiz_admin": [
+          "E08"
+        ]
+      },
+      "dificultad": 1,
+      "bloques": [
+        "ley39-2015:a21"
+      ]
+    },
+    {
+      "id": "DEMO-011",
+      "origen": "generada",
+      "enunciado": "El plazo máximo para resolver y notificar fijado por la norma reguladora de un procedimiento no podrá exceder, salvo que una norma con rango de ley establezca uno mayor o lo prevea el Derecho de la UE, de:",
+      "opciones": {
+        "a": "Tres meses.",
+        "b": "Seis meses.",
+        "c": "Un año.",
+        "d": "Dieciocho meses."
+      },
+      "correcta": "b",
+      "explicacion": "Art. 21.2 Ley 39/2015.",
+      "explicacion_opciones": {
+        "a": "Tres meses es el plazo supletorio (art. 21.3).",
+        "c": "No es el límite de la ley.",
+        "d": "No es el límite de la ley."
+      },
+      "referencias": [
+        {
+          "norma": "ley39-2015",
+          "articulo": "21",
+          "apartado": "2",
+          "version_boe": "demo"
+        }
+      ],
+      "temas": {
+        "dipucadiz_aux_44": [
+          "E04"
+        ],
+        "dipucadiz_admin": [
+          "E08"
+        ]
+      },
+      "dificultad": 2,
+      "bloques": [
+        "ley39-2015:a21"
+      ]
+    },
+    {
+      "id": "DEMO-012",
+      "origen": "generada",
+      "enunciado": "Si la solicitud de iniciación no reúne los requisitos exigidos, se requerirá al interesado para que la subsane en un plazo de:",
+      "opciones": {
+        "a": "Cinco días.",
+        "b": "Diez días.",
+        "c": "Quince días.",
+        "d": "Un mes."
+      },
+      "correcta": "b",
+      "explicacion": "Art. 68.1 Ley 39/2015: diez días, con indicación de que, si no lo hiciera, se le tendrá por desistido.",
+      "explicacion_opciones": {
+        "a": "No es el plazo de subsanación.",
+        "c": "Quince días no es el plazo del art. 68.1.",
+        "d": "No es el plazo de subsanación."
+      },
+      "referencias": [
+        {
+          "norma": "ley39-2015",
+          "articulo": "68",
+          "apartado": "1",
+          "version_boe": "demo"
+        }
+      ],
+      "temas": {
+        "dipucadiz_aux_44": [
+          "E04"
+        ],
+        "dipucadiz_admin": [
+          "E06"
+        ]
+      },
+      "dificultad": 1,
+      "bloques": [
+        "ley39-2015:a68"
+      ]
+    },
+    {
+      "id": "DEMO-013",
+      "origen": "generada",
+      "enunciado": "El plazo para interponer el recurso de alzada contra un acto expreso es de:",
+      "opciones": {
+        "a": "Quince días.",
+        "b": "Un mes.",
+        "c": "Dos meses.",
+        "d": "Tres meses."
+      },
+      "correcta": "b",
+      "explicacion": "Art. 122.1 Ley 39/2015.",
+      "explicacion_opciones": {
+        "a": "No es el plazo de la ley.",
+        "c": "Dos meses es el plazo general del recurso contencioso-administrativo, no de la alzada.",
+        "d": "Tres meses es el plazo para resolver la alzada (art. 122.2), no para interponerla."
+      },
+      "referencias": [
+        {
+          "norma": "ley39-2015",
+          "articulo": "122",
+          "apartado": "1",
+          "version_boe": "demo"
+        }
+      ],
+      "temas": {
+        "dipucadiz_aux_44": [
+          "E06"
+        ],
+        "dipucadiz_admin": [
+          "E09"
+        ]
+      },
+      "dificultad": 1,
+      "bloques": [
+        "ley39-2015:a122"
+      ]
+    },
+    {
+      "id": "DEMO-014",
+      "origen": "generada",
+      "enunciado": "El plazo máximo para dictar y notificar la resolución del recurso de reposición es de:",
+      "opciones": {
+        "a": "Un mes.",
+        "b": "Dos meses.",
+        "c": "Tres meses.",
+        "d": "Seis meses."
+      },
+      "correcta": "a",
+      "explicacion": "Art. 124.2 Ley 39/2015.",
+      "explicacion_opciones": {
+        "b": "No es el plazo de la ley.",
+        "c": "Tres meses es el plazo para resolver la alzada (art. 122.2).",
+        "d": "No es el plazo de la ley."
+      },
+      "referencias": [
+        {
+          "norma": "ley39-2015",
+          "articulo": "124",
+          "apartado": "2",
+          "version_boe": "demo"
+        }
+      ],
+      "temas": {
+        "dipucadiz_aux_44": [
+          "E06"
+        ],
+        "dipucadiz_admin": [
+          "E09"
+        ]
+      },
+      "dificultad": 2,
+      "bloques": [
+        "ley39-2015:a124"
+      ]
+    }
+  ]
+}

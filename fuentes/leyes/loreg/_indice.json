@@ -1,0 +1,3135 @@
+{
+  "clave": "loreg",
+  "boe_id": "BOE-A-1985-11672",
+  "nombre": "LO 5/1985, del Régimen Electoral General",
+  "titulo_boe": "Ley Orgánica 5/1985, de 19 de junio, del Régimen Electoral General.",
+  "fecha_actualizacion": "20261105T074428Z",
+  "estatus_derogacion": "N",
+  "descargado": "2026-11-30T14:12:47",
+  "cortes": [],
+  "bloques": [
+    {
+      "id": "preambulo",
+      "titulo": "",
+      "fecha_actualizacion": "19850620",
+      "archivo": "preambulo.md",
+      "fecha_version": "19850620",
+      "hash": "00b0573be31e46b4",
+      "version_futura": null
+    },
+    {
+      "id": "pr",
+      "titulo": "",
+      "fecha_actualizacion": "19850620",
+      "archivo": "pr.md",
+      "fecha_version": "19850620",
+      "hash": "c7ad641487737e8a",
+      "version_futura": null
+    },
+    {
+      "id": "tpreliminar",
+      "titulo": "TÍTULO PRELIMINAR",
+      "fecha_actualizacion": "19850620",
+      "archivo": "tpreliminar.md",
+      "fecha_version": "19850620",
+      "hash": "02e7c8aad914d5a5",
+      "version_futura": null
+    },
+    {
+      "id": "aprimero",
+      "titulo": "Artículo primero",
+      "fecha_actualizacion": "19870403",
+      "archivo": "aprimero.md",
+      "fecha_version": "19870403",
+      "hash": "4e9fa38fb54c9243",
+      "version_futura": null
+    },
+    {
+      "id": "tprimero",
+      "titulo": "TÍTULO PRIMERO",
+      "fecha_actualizacion": "19850620",
+      "archivo": "tprimero.md",
+      "fecha_version": "19850620",
+      "hash": "c714268fc41d2413",
+      "version_futura": null
+    },
+    {
+      "id": "cprimero",
+      "titulo": "CAPÍTULO PRIMERO",
+      "fecha_actualizacion": "19850620",
+      "archivo": "cprimero.md",
+      "fecha_version": "19850620",
+      "hash": "4d78b3fb4624697b",
+      "version_futura": null
+    },
+    {
+      "id": "asegundo",
+      "titulo": "Artículo segundo",
+      "fecha_actualizacion": "20110129",
+      "archivo": "asegundo.md",
+      "fecha_version": "20110129",
+      "hash": "14f27dafab50f8e8",
+      "version_futura": null
+    },
+    {
+      "id": "atercero",
+      "titulo": "Artículo tercero",
+      "fecha_actualizacion": "20181206",
+      "archivo": "atercero.md",
+      "fecha_version": "20181206",
+      "hash": "1d7d0fdd1d307ee4",
+      "version_futura": null
+    },
+    {
+      "id": "acuarto",
+      "titulo": "Artículo cuarto",
+      "fecha_actualizacion": "19850620",
+      "archivo": "acuarto.md",
+      "fecha_version": "19850620",
+      "hash": "eb6a11df53a6a3e7",
+      "version_futura": null
+    },
+    {
+      "id": "aquinto",
+      "titulo": "Artículo quinto",
+      "fecha_actualizacion": "19850620",
+      "archivo": "aquinto.md",
+      "fecha_version": "19850620",
+      "hash": "ce33ac0ca7b406e8",
+      "version_futura": null
+    },
+    {
+      "id": "cii",
+      "titulo": "CAPÍTULO II",
+      "fecha_actualizacion": "19850620",
+      "archivo": "cii.md",
+      "fecha_version": "19850620",
+      "hash": "93a140291024d593",
+      "version_futura": null
+    },
+    {
+      "id": "asexto",
+      "titulo": "Artículo sexto",
+      "fecha_actualizacion": "20110129",
+      "archivo": "asexto.md",
+      "fecha_version": "20110129",
+      "hash": "2d94e1178b9ebf27",
+      "version_futura": null
+    },
+    {
+      "id": "aseptimo",
+      "titulo": "Artículo séptimo",
+      "fecha_actualizacion": "19850620",
+      "archivo": "aseptimo.md",
+      "fecha_version": "19850620",
+      "hash": "376bef37693051bd",
+      "version_futura": null
+    },
+    {
+      "id": "ciii",
+      "titulo": "CAPÍTULO III",
+      "fecha_actualizacion": "19850620",
+      "archivo": "ciii.md",
+      "fecha_version": "19850620",
+      "hash": "03214e3451a31afd",
+      "version_futura": null
+    },
+    {
+      "id": "si",
+      "titulo": "SECCIÓN I",
+      "fecha_actualizacion": "19850620",
+      "archivo": "si.md",
+      "fecha_version": "19850620",
+      "hash": "a6d9483ac6a20c39",
+      "version_futura": null
+    },
+    {
+      "id": "aoctavo",
+      "titulo": "Artículo octavo",
+      "fecha_actualizacion": "19850620",
+      "archivo": "aoctavo.md",
+      "fecha_version": "19850620",
+      "hash": "da1b54316016d789",
+      "version_futura": null
+    },
+    {
+      "id": "anoveno",
+      "titulo": "Artículo noveno",
+      "fecha_actualizacion": "19910314",
+      "archivo": "anoveno.md",
+      "fecha_version": "19910314",
+      "hash": "b6810fc8e97b9e17",
+      "version_futura": null
+    },
+    {
+      "id": "adiez",
+      "titulo": "Artículo diez",
+      "fecha_actualizacion": "20250103",
+      "archivo": "adiez.md",
+      "fecha_version": "20250103",
+      "hash": "494922e47421a5da",
+      "version_futura": null
+    },
+    {
+      "id": "aonce",
+      "titulo": "Artículo once",
+      "fecha_actualizacion": "20250103",
+      "archivo": "aonce.md",
+      "fecha_version": "20250103",
+      "hash": "62e15aa3dddcc487",
+      "version_futura": null
+    },
+    {
+      "id": "adoce",
+      "titulo": "Artículo doce",
+      "fecha_actualizacion": "19850620",
+      "archivo": "adoce.md",
+      "fecha_version": "19850620",
+      "hash": "1dcaafb26b2d338b",
+      "version_futura": null
+    },
+    {
+      "id": "atrece",
+      "titulo": "Artículo trece",
+      "fecha_actualizacion": "19850620",
+      "archivo": "atrece.md",
+      "fecha_version": "19850620",
+      "hash": "e527d27def7c898f",
+      "version_futura": null
+    },
+    {
+      "id": "acatorce",
+      "titulo": "Artículo catorce",
+      "fecha_actualizacion": "19850620",
+      "archivo": "acatorce.md",
+      "fecha_version": "19850620",
+      "hash": "b37d4150ce84ff74",
+      "version_futura": null
+    },
+    {
+      "id": "aquince",
+      "titulo": "Artículo quince",
+      "fecha_actualizacion": "19850620",
+      "archivo": "aquince.md",
+      "fecha_version": "19850620",
+      "hash": "1bec455daa8c7e41",
+      "version_futura": null
+    },
+    {
+      "id": "adieciseis",
+      "titulo": "Artículo dieciséis",
+      "fecha_actualizacion": "19850620",
+      "archivo": "adieciseis.md",
+      "fecha_version": "19850620",
+      "hash": "2794ae492ddf8114",
+      "version_futura": null
+    },
+    {
+      "id": "adiecisiete",
+      "titulo": "Artículo diecisiete",
+      "fecha_actualizacion": "19850620",
+      "archivo": "adiecisiete.md",
+      "fecha_version": "19850620",
+      "hash": "940d03dfbbbbde79",
+      "version_futura": null
+    },
+    {
+      "id": "adieciocho",
+      "titulo": "Artículo dieciocho",
+      "fecha_actualizacion": "19850620",
+      "archivo": "adieciocho.md",
+      "fecha_version": "19850620",
+      "hash": "cdc6b963182637b6",
+      "version_futura": null
+    },
+    {
+      "id": "adiecinueve",
+      "titulo": "Artículo diecinueve",
+      "fecha_actualizacion": "20110129",
+      "archivo": "adiecinueve.md",
+      "fecha_version": "20110129",
+      "hash": "cc7bb0bee1e3ad6a",
+      "version_futura": null
+    },
+    {
+      "id": "aveinte",
+      "titulo": "Artículo veinte",
+      "fecha_actualizacion": "19850620",
+      "archivo": "aveinte.md",
+      "fecha_version": "19850620",
+      "hash": "696a84fca8097c95",
+      "version_futura": null
+    },
+    {
+      "id": "aveintiuno",
+      "titulo": "Artículo veintiuno",
+      "fecha_actualizacion": "20110129",
+      "archivo": "aveintiuno.md",
+      "fecha_version": "20071005",
+      "hash": "df57a34fc6ed123c",
+      "version_futura": null
+    },
+    {
+      "id": "aveintidos",
+      "titulo": "Artículo veintidós",
+      "fecha_actualizacion": "19850620",
+      "archivo": "aveintidos.md",
+      "fecha_version": "19850620",
+      "hash": "37e0bb8f969e8acf",
+      "version_futura": null
+    },
+    {
+      "id": "sii",
+      "titulo": "SECCIÓN II",
+      "fecha_actualizacion": "19850620",
+      "archivo": "sii.md",
+      "fecha_version": "19850620",
+      "hash": "07954cc1494a733e",
+      "version_futura": null
+    },
+    {
+      "id": "aveintitres",
+      "titulo": "Artículo veintitrés",
+      "fecha_actualizacion": "19850620",
+      "archivo": "aveintitres.md",
+      "fecha_version": "19850620",
+      "hash": "5e81bc6b4f7e4dee",
+      "version_futura": null
+    },
+    {
+      "id": "aveinticuatro",
+      "titulo": "Artículo veinticuatro",
+      "fecha_actualizacion": "20071009",
+      "archivo": "aveinticuatro.md",
+      "fecha_version": "20071009",
+      "hash": "be84ef04206340e4",
+      "version_futura": null
+    },
+    {
+      "id": "aveinticinco",
+      "titulo": "Artículo veinticinco",
+      "fecha_actualizacion": "19850620",
+      "archivo": "aveinticinco.md",
+      "fecha_version": "19850620",
+      "hash": "c93533a73ebd4532",
+      "version_futura": null
+    },
+    {
+      "id": "aveintiseis",
+      "titulo": "Artículo veintiséis",
+      "fecha_actualizacion": "20110129",
+      "archivo": "aveintiseis.md",
+      "fecha_version": "20110129",
+      "hash": "a9f3160a5240665f",
+      "version_futura": null
+    },
+    {
+      "id": "aveintisiete",
+      "titulo": "Artículo veintisiete",
+      "fecha_actualizacion": "20110430",
+      "archivo": "aveintisiete.md",
+      "fecha_version": "20110430",
+      "hash": "fa33dab650f5f057",
+      "version_futura": null
+    },
+    {
+      "id": "aveintiocho",
+      "titulo": "Artículo veintiocho",
+      "fecha_actualizacion": "19850620",
+      "archivo": "aveintiocho.md",
+      "fecha_version": "19850620",
+      "hash": "2d1ddb651c17354d",
+      "version_futura": null
+    },
+    {
+      "id": "siii",
+      "titulo": "SECCIÓN III",
+      "fecha_actualizacion": "19850620",
+      "archivo": "siii.md",
+      "fecha_version": "19850620",
+      "hash": "3b6534d267b89b65",
+      "version_futura": null
+    },
+    {
+      "id": "aveintinueve",
+      "titulo": "Artículo veintinueve",
+      "fecha_actualizacion": "19850620",
+      "archivo": "aveintinueve.md",
+      "fecha_version": "19850620",
+      "hash": "7b1dd31345b3dac2",
+      "version_futura": null
+    },
+    {
+      "id": "atreinta",
+      "titulo": "Artículo treinta",
+      "fecha_actualizacion": "20110129",
+      "archivo": "atreinta.md",
+      "fecha_version": "20110129",
+      "hash": "37ad17d83b3ec38a",
+      "version_futura": null
+    },
+    {
+      "id": "civ",
+      "titulo": "CAPÍTULO IV",
+      "fecha_actualizacion": "19850620",
+      "archivo": "civ.md",
+      "fecha_version": "19850620",
+      "hash": "7f67826ab51f3545",
+      "version_futura": null
+    },
+    {
+      "id": "si-2",
+      "titulo": "SECCIÓN I",
+      "fecha_actualizacion": "19850620",
+      "archivo": "si-2.md",
+      "fecha_version": "19850620",
+      "hash": "26c099fd5e3d3f44",
+      "version_futura": null
+    },
+    {
+      "id": "atreintayuno",
+      "titulo": "Artículo treinta y uno",
+      "fecha_actualizacion": "20110129",
+      "archivo": "atreintayuno.md",
+      "fecha_version": "20110129",
+      "hash": "6f3f5aa862744509",
+      "version_futura": null
+    },
+    {
+      "id": "atreintaydos",
+      "titulo": "Artículo treinta y dos",
+      "fecha_actualizacion": "19950324",
+      "archivo": "atreintaydos.md",
+      "fecha_version": "19950324",
+      "hash": "1041e3eaf6eaa165",
+      "version_futura": null
+    },
+    {
+      "id": "atreintaytres",
+      "titulo": "Artículo treinta y tres",
+      "fecha_actualizacion": "19950324",
+      "archivo": "atreintaytres.md",
+      "fecha_version": "19950324",
+      "hash": "76e13da1ef21cd99",
+      "version_futura": null
+    },
+    {
+      "id": "sii-2",
+      "titulo": "SECCIÓN II",
+      "fecha_actualizacion": "19850620",
+      "archivo": "sii-2.md",
+      "fecha_version": "19850620",
+      "hash": "6450fa0b42812464",
+      "version_futura": null
+    },
+    {
+      "id": "atreintaycuatro",
+      "titulo": "Artículo treinta y cuatro",
+      "fecha_actualizacion": "20110129",
+      "archivo": "atreintaycuatro.md",
+      "fecha_version": "20110129",
+      "hash": "1fd02b71b4ec939d",
+      "version_futura": null
+    },
+    {
+      "id": "atreintaycinco",
+      "titulo": "Artículo treinta y cinco",
+      "fecha_actualizacion": "20110129",
+      "archivo": "atreintaycinco.md",
+      "fecha_version": "20110129",
+      "hash": "ca325ef84acc246d",
+      "version_futura": null
+    },
+    {
+      "id": "atreintayseis",
+      "titulo": "Artículo treinta y seis",
+      "fecha_actualizacion": "20110129",
+      "archivo": "atreintayseis.md",
+      "fecha_version": "20110129",
+      "hash": "c34ed0a405a243b3",
+      "version_futura": null
+    },
+    {
+      "id": "atreintaysiete",
+      "titulo": "Artículo treinta y siete",
+      "fecha_actualizacion": "20110129",
+      "archivo": "atreintaysiete.md",
+      "fecha_version": "20110129",
+      "hash": "a16fcb424509f0bc",
+      "version_futura": null
+    },
+    {
+      "id": "atreintayocho",
+      "titulo": "Artículo treinta y ocho",
+      "fecha_actualizacion": "20110129",
+      "archivo": "atreintayocho.md",
+      "fecha_version": "20110129",
+      "hash": "7b14c988352e2382",
+      "version_futura": null
+    },
+    {
+      "id": "siii-2",
+      "titulo": "SECCIÓN III",
+      "fecha_actualizacion": "19850620",
+      "archivo": "siii-2.md",
+      "fecha_version": "19850620",
+      "hash": "92c2aa7025e46ad1",
+      "version_futura": null
+    },
+    {
+      "id": "atreintaynueve",
+      "titulo": "Artículo treinta y nueve",
+      "fecha_actualizacion": "20181206",
+      "archivo": "atreintaynueve.md",
+      "fecha_version": "20181206",
+      "hash": "45444d6c32ee060e",
+      "version_futura": null
+    },
+    {
+      "id": "acuarenta",
+      "titulo": "Artículo cuarenta",
+      "fecha_actualizacion": "20110129",
+      "archivo": "acuarenta.md",
+      "fecha_version": "20110129",
+      "hash": "845563a66524815c",
+      "version_futura": null
+    },
+    {
+      "id": "siv",
+      "titulo": "SECCIÓN IV",
+      "fecha_actualizacion": "19850620",
+      "archivo": "siv.md",
+      "fecha_version": "19850620",
+      "hash": "2a3583dea033cae1",
+      "version_futura": null
+    },
+    {
+      "id": "acuarentayuno",
+      "titulo": "Artículo cuarenta y uno",
+      "fecha_actualizacion": "20110129",
+      "archivo": "acuarentayuno.md",
+      "fecha_version": "20110129",
+      "hash": "a7a810e90d8cb114",
+      "version_futura": null
+    },
+    {
+      "id": "cv",
+      "titulo": "CAPÍTULO V",
+      "fecha_actualizacion": "19850620",
+      "archivo": "cv.md",
+      "fecha_version": "19850620",
+      "hash": "352873ffe2bdb21c",
+      "version_futura": null
+    },
+    {
+      "id": "acuarentaydos",
+      "titulo": "Artículo cuarenta y dos",
+      "fecha_actualizacion": "19940331",
+      "archivo": "acuarentaydos.md",
+      "fecha_version": "19940331",
+      "hash": "10169c0e2e42e2f5",
+      "version_futura": null
+    },
+    {
+      "id": "cvi",
+      "titulo": "CAPÍTULO VI",
+      "fecha_actualizacion": "19850620",
+      "archivo": "cvi.md",
+      "fecha_version": "19850620",
+      "hash": "b1dcc1cb64973b59",
+      "version_futura": null
+    },
+    {
+      "id": "si-3",
+      "titulo": "SECCIÓN I",
+      "fecha_actualizacion": "19850620",
+      "archivo": "si-3.md",
+      "fecha_version": "19850620",
+      "hash": "e616081efef6deb7",
+      "version_futura": null
+    },
+    {
+      "id": "acuarentaytres",
+      "titulo": "Artículo cuarenta y tres",
+      "fecha_actualizacion": "19850620",
+      "archivo": "acuarentaytres.md",
+      "fecha_version": "19850620",
+      "hash": "ab8850cbed0f79c1",
+      "version_futura": null
+    },
+    {
+      "id": "sii-3",
+      "titulo": "SECCIÓN II",
+      "fecha_actualizacion": "19850620",
+      "archivo": "sii-3.md",
+      "fecha_version": "19850620",
+      "hash": "498d6503456dedae",
+      "version_futura": null
+    },
+    {
+      "id": "acuarentaycuatro",
+      "titulo": "Artículo cuarenta y cuatro",
+      "fecha_actualizacion": "20110129",
+      "archivo": "acuarentaycuatro.md",
+      "fecha_version": "20100917",
+      "hash": "a4c4348a19f0652a",
+      "version_futura": null
+    },
+    {
+      "id": "acuarentaycuatrobis",
+      "titulo": "Artículo cuarenta y cuatro bis",
+      "fecha_actualizacion": "20240802",
+      "archivo": "acuarentaycuatrobis.md",
+      "fecha_version": "20240802",
+      "hash": "ef9b75f22c58657e",
+      "version_futura": null
+    },
+    {
+      "id": "acuarentaycinco",
+      "titulo": "Artículo cuarenta y cinco",
+      "fecha_actualizacion": "19850620",
+      "archivo": "acuarentaycinco.md",
+      "fecha_version": "19850620",
+      "hash": "c33d7601490781cb",
+      "version_futura": null
+    },
+    {
+      "id": "acuarentayseis",
+      "titulo": "Artículo cuarenta y seis",
+      "fecha_actualizacion": "20030311",
+      "archivo": "acuarentayseis.md",
+      "fecha_version": "20030311",
+      "hash": "d4f7286b636e7be5",
+      "version_futura": null
+    },
+    {
+      "id": "acuarentaysiete",
+      "titulo": "Artículo cuarenta y siete",
+      "fecha_actualizacion": "19850620",
+      "archivo": "acuarentaysiete.md",
+      "fecha_version": "19850620",
+      "hash": "b2f5bd331c21e5d4",
+      "version_futura": null
+    },
+    {
+      "id": "acuarentayocho",
+      "titulo": "Artículo cuarenta y ocho",
+      "fecha_actualizacion": "20070420",
+      "archivo": "acuarentayocho.md",
+      "fecha_version": "20070420",
+      "hash": "97e91dc405dd2fff",
+      "version_futura": null
+    },
+    {
+      "id": "siii-3",
+      "titulo": "SECCIÓN III",
+      "fecha_actualizacion": "19850620",
+      "archivo": "siii-3.md",
+      "fecha_version": "19850620",
+      "hash": "f94109b0b4fef3b6",
+      "version_futura": null
+    },
+    {
+      "id": "acuarentaynueve",
+      "titulo": "Artículo cuarenta y nueve",
+      "fecha_actualizacion": "20110129",
+      "archivo": "acuarentaynueve.md",
+      "fecha_version": "20110129",
+      "hash": "1cd470cf54276db9",
+      "version_futura": null
+    },
+    {
+      "id": "siv-2",
+      "titulo": "SECCIÓN IV",
+      "fecha_actualizacion": "19850620",
+      "archivo": "siv-2.md",
+      "fecha_version": "19850620",
+      "hash": "de97de1d7ead61a5",
+      "version_futura": null
+    },
+    {
+      "id": "acincuenta",
+      "titulo": "Artículo cincuenta",
+      "fecha_actualizacion": "20190306",
+      "archivo": "acincuenta.md",
+      "fecha_version": "20110328",
+      "hash": "4d06b7dcd382bbcd",
+      "version_futura": null
+    },
+    {
+      "id": "acincuentayuno",
+      "titulo": "Artículo cincuenta y uno",
+      "fecha_actualizacion": "19940331",
+      "archivo": "acincuentayuno.md",
+      "fecha_version": "19940331",
+      "hash": "5ec5bc9325c5a6fe",
+      "version_futura": null
+    },
+    {
+      "id": "acincuentaydos",
+      "titulo": "Artículo cincuenta y dos",
+      "fecha_actualizacion": "19850620",
+      "archivo": "acincuentaydos.md",
+      "fecha_version": "19850620",
+      "hash": "bf2e4033d2ac15eb",
+      "version_futura": null
+    },
+    {
+      "id": "sv",
+      "titulo": "SECCIÓN V",
+      "fecha_actualizacion": "19850620",
+      "archivo": "sv.md",
+      "fecha_version": "19850620",
+      "hash": "d71745455fe44c26",
+      "version_futura": null
+    },
+    {
+      "id": "acincuentaytres",
+      "titulo": "Artículo cincuenta y tres",
+      "fecha_actualizacion": "20190306",
+      "archivo": "acincuentaytres.md",
+      "fecha_version": "20190306",
+      "hash": "ae4a7209ed145473",
+      "version_futura": null
+    },
+    {
+      "id": "acincuentaycuatro",
+      "titulo": "Artículo cincuenta y cuatro",
+      "fecha_actualizacion": "20110129",
+      "archivo": "acincuentaycuatro.md",
+      "fecha_version": "20110129",
+      "hash": "8bc3fd1be72b7f2c",
+      "version_futura": null
+    },
+    {
+      "id": "acincuentaycinco",
+      "titulo": "Artículo cincuenta y cinco",
+      "fecha_actualizacion": "20110129",
+      "archivo": "acincuentaycinco.md",
+      "fecha_version": "20110129",
+      "hash": "c6bdb8d2f0c9b920",
+      "version_futura": null
+    },
+    {
+      "id": "acincuentayseis",
+      "titulo": "Artículo cincuenta y seis",
+      "fecha_actualizacion": "19940331",
+      "archivo": "acincuentayseis.md",
+      "fecha_version": "19940331",
+      "hash": "d664c4fe39851ca3",
+      "version_futura": null
+    },
+    {
+      "id": "acincuentaysiete",
+      "titulo": "Artículo cincuenta y siete",
+      "fecha_actualizacion": "19850620",
+      "archivo": "acincuentaysiete.md",
+      "fecha_version": "19850620",
+      "hash": "b4d90b7fae1c64f8",
+      "version_futura": null
+    },
+    {
+      "id": "acincuentayocho",
+      "titulo": "Artículo cincuenta y ocho",
+      "fecha_actualizacion": "19940331",
+      "archivo": "acincuentayocho.md",
+      "fecha_version": "19940331",
+      "hash": "f0273e855fbb2206",
+      "version_futura": null
+    },
+    {
+      "id": "ac",
+      "titulo": "Artículo cincuenta y ocho bis",
+      "fecha_actualizacion": "20190625",
+      "archivo": "ac.md",
+      "fecha_version": "20190625",
+      "hash": "128692e0e29097cd",
+      "version_futura": null
+    },
+    {
+      "id": "svi",
+      "titulo": "SECCIÓN VI",
+      "fecha_actualizacion": "20110129",
+      "archivo": "svi.md",
+      "fecha_version": "20110129",
+      "hash": "f2f7af2f77dcfeb4",
+      "version_futura": null
+    },
+    {
+      "id": "acincuentaynueve",
+      "titulo": "Artículo cincuenta y nueve",
+      "fecha_actualizacion": "20150331",
+      "archivo": "acincuentaynueve.md",
+      "fecha_version": "20150331",
+      "hash": "6fe3074b30efcc42",
+      "version_futura": null
+    },
+    {
+      "id": "asesenta",
+      "titulo": "Artículo sesenta",
+      "fecha_actualizacion": "20110129",
+      "archivo": "asesenta.md",
+      "fecha_version": "20110129",
+      "hash": "fd48c58a97c9ac53",
+      "version_futura": null
+    },
+    {
+      "id": "asesentayuno",
+      "titulo": "Artículo sesenta y uno",
+      "fecha_actualizacion": "19850620",
+      "archivo": "asesentayuno.md",
+      "fecha_version": "19850620",
+      "hash": "a4f2392931411ab1",
+      "version_futura": null
+    },
+    {
+      "id": "asesentaydos",
+      "titulo": "Artículo sesenta y dos",
+      "fecha_actualizacion": "19910314",
+      "archivo": "asesentaydos.md",
+      "fecha_version": "19910314",
+      "hash": "25cee3d5d56b820f",
+      "version_futura": null
+    },
+    {
+      "id": "asesentaytres",
+      "titulo": "Artículo sesenta y tres",
+      "fecha_actualizacion": "19870403",
+      "archivo": "asesentaytres.md",
+      "fecha_version": "19870403",
+      "hash": "45b8aa8c7f952535",
+      "version_futura": null
+    },
+    {
+      "id": "asesentaycuatro",
+      "titulo": "Artículo sesenta y cuatro",
+      "fecha_actualizacion": "19910314",
+      "archivo": "asesentaycuatro.md",
+      "fecha_version": "19910314",
+      "hash": "da6be7d6a1293d0e",
+      "version_futura": null
+    },
+    {
+      "id": "asesentaycinco",
+      "titulo": "Artículo sesenta y cinco",
+      "fecha_actualizacion": "19850620",
+      "archivo": "asesentaycinco.md",
+      "fecha_version": "19850620",
+      "hash": "746e9723acccc962",
+      "version_futura": null
+    },
+    {
+      "id": "asesentayseis",
+      "titulo": "Artículo sesenta y seis",
+      "fecha_actualizacion": "20110328",
+      "archivo": "asesentayseis.md",
+      "fecha_version": "20110328",
+      "hash": "eb68722b54dd41e6",
+      "version_futura": null
+    },
+    {
+      "id": "asesentaysiete",
+      "titulo": "Artículo sesenta y siete",
+      "fecha_actualizacion": "19850620",
+      "archivo": "asesentaysiete.md",
+      "fecha_version": "19850620",
+      "hash": "76c0e53958cf45c7",
+      "version_futura": null
+    },
+    {
+      "id": "svii",
+      "titulo": "SECCIÓN VII",
+      "fecha_actualizacion": "19850620",
+      "archivo": "svii.md",
+      "fecha_version": "19850620",
+      "hash": "7a6035bc76127249",
+      "version_futura": null
+    },
+    {
+      "id": "asesentayocho",
+      "titulo": "Artículo sesenta y ocho",
+      "fecha_actualizacion": "19850620",
+      "archivo": "asesentayocho.md",
+      "fecha_version": "19850620",
+      "hash": "7bd225925803fe80",
+      "version_futura": null
+    },
+    {
+      "id": "sviii",
+      "titulo": "SECCIÓN VIII",
+      "fecha_actualizacion": "19850620",
+      "archivo": "sviii.md",
+      "fecha_version": "19850620",
+      "hash": "a15875b4efe79d36",
+      "version_futura": null
+    },
+    {
+      "id": "asesentaynueve",
+      "titulo": "Artículo sesenta y nueve",
+      "fecha_actualizacion": "20240202",
+      "archivo": "asesentaynueve.md",
+      "fecha_version": "20240202",
+      "hash": "2f482404b3ba2adb",
+      "version_futura": null
+    },
+    {
+      "id": "six",
+      "titulo": "SECCIÓN IX",
+      "fecha_actualizacion": "19850620",
+      "archivo": "six.md",
+      "fecha_version": "19850620",
+      "hash": "ec48803e9dfbe096",
+      "version_futura": null
+    },
+    {
+      "id": "asetenta",
+      "titulo": "Artículo setenta",
+      "fecha_actualizacion": "20110129",
+      "archivo": "asetenta.md",
+      "fecha_version": "20110129",
+      "hash": "515886b7b4c9875e",
+      "version_futura": null
+    },
+    {
+      "id": "asetentayuno",
+      "titulo": "Artículo setenta y uno",
+      "fecha_actualizacion": "19850620",
+      "archivo": "asetentayuno.md",
+      "fecha_version": "19850620",
+      "hash": "d67d686da337a4d7",
+      "version_futura": null
+    },
+    {
+      "id": "sx",
+      "titulo": "SECCIÓN X",
+      "fecha_actualizacion": "19850620",
+      "archivo": "sx.md",
+      "fecha_version": "19850620",
+      "hash": "22d51cfcee5f3e99",
+      "version_futura": null
+    },
+    {
+      "id": "asetentaydos",
+      "titulo": "Artículo setenta y dos",
+      "fecha_actualizacion": "19921103",
+      "archivo": "asetentaydos.md",
+      "fecha_version": "19921103",
+      "hash": "de729eb840b45e67",
+      "version_futura": null
+    },
+    {
+      "id": "asetentaytres",
+      "titulo": "Artículo setenta y tres",
+      "fecha_actualizacion": "20230609",
+      "archivo": "asetentaytres.md",
+      "fecha_version": "20230609",
+      "hash": "7cebd67b348b33ed",
+      "version_futura": null
+    },
+    {
+      "id": "asetentaycuatro",
+      "titulo": "Artículo setenta y cuatro",
+      "fecha_actualizacion": "20071009",
+      "archivo": "asetentaycuatro.md",
+      "fecha_version": "20071009",
+      "hash": "f1f7b9c5ee060a68",
+      "version_futura": null
+    },
+    {
+      "id": "asetentaycinco",
+      "titulo": "Artículo setenta y cinco",
+      "fecha_actualizacion": "20221003",
+      "archivo": "asetentaycinco.md",
+      "fecha_version": "20120922",
+      "hash": "15bfc70cfe89b62e",
+      "version_futura": null
+    },
+    {
+      "id": "sxi",
+      "titulo": "SECCIÓN XI",
+      "fecha_actualizacion": "19850620",
+      "archivo": "sxi.md",
+      "fecha_version": "19850620",
+      "hash": "80a16472897fa82d",
+      "version_futura": null
+    },
+    {
+      "id": "asetentayseis",
+      "titulo": "Artículo setenta y seis",
+      "fecha_actualizacion": "19850620",
+      "archivo": "asetentayseis.md",
+      "fecha_version": "19850620",
+      "hash": "e371a0118d9b5b0a",
+      "version_futura": null
+    },
+    {
+      "id": "asetentaysiete",
+      "titulo": "Artículo setenta y siete",
+      "fecha_actualizacion": "19850620",
+      "archivo": "asetentaysiete.md",
+      "fecha_version": "19850620",
+      "hash": "f01f71143f1fcfa2",
+      "version_futura": null
+    },
+    {
+      "id": "asetentayocho",
+      "titulo": "Artículo setenta y ocho",
+      "fecha_actualizacion": "20030311",
+      "archivo": "asetentayocho.md",
+      "fecha_version": "20030311",
+      "hash": "de12f71b5ff7df53",
+      "version_futura": null
+    },
+    {
+      "id": "asetentaynueve",
+      "titulo": "Artículo setenta y nueve",
+      "fecha_actualizacion": "20190130",
+      "archivo": "asetentaynueve.md",
+      "fecha_version": "20190130",
+      "hash": "201f15c0d84eba9f",
+      "version_futura": null
+    },
+    {
+      "id": "sxii",
+      "titulo": "SECCIÓN XII",
+      "fecha_actualizacion": "19850620",
+      "archivo": "sxii.md",
+      "fecha_version": "19850620",
+      "hash": "37cb3a264ee41e5e",
+      "version_futura": null
+    },
+    {
+      "id": "aochenta",
+      "titulo": "Artículo ochenta",
+      "fecha_actualizacion": "19850620",
+      "archivo": "aochenta.md",
+      "fecha_version": "19850620",
+      "hash": "64e7cd7e8a6e89ca",
+      "version_futura": null
+    },
+    {
+      "id": "aochentayuno",
+      "titulo": "Artículo ochenta y uno",
+      "fecha_actualizacion": "19850620",
+      "archivo": "aochentayuno.md",
+      "fecha_version": "19850620",
+      "hash": "c57033ad6325df45",
+      "version_futura": null
+    },
+    {
+      "id": "aochentaydos",
+      "titulo": "Artículo ochenta y dos",
+      "fecha_actualizacion": "19850620",
+      "archivo": "aochentaydos.md",
+      "fecha_version": "19850620",
+      "hash": "422849abeedcc832",
+      "version_futura": null
+    },
+    {
+      "id": "aochentaytres",
+      "titulo": "Artículo ochenta y tres",
+      "fecha_actualizacion": "19910314",
+      "archivo": "aochentaytres.md",
+      "fecha_version": "19910314",
+      "hash": "b4c108ee10c96ecc",
+      "version_futura": null
+    },
+    {
+      "id": "sxiii",
+      "titulo": "SECCIÓN XIII",
+      "fecha_actualizacion": "19850620",
+      "archivo": "sxiii.md",
+      "fecha_version": "19850620",
+      "hash": "c5710adc46f32de1",
+      "version_futura": null
+    },
+    {
+      "id": "aochentaycuatro",
+      "titulo": "Artículo ochenta y cuatro",
+      "fecha_actualizacion": "19910314",
+      "archivo": "aochentaycuatro.md",
+      "fecha_version": "19910314",
+      "hash": "286c0bf92048ddfe",
+      "version_futura": null
+    },
+    {
+      "id": "aochentaycinco",
+      "titulo": "Artículo ochenta y cinco",
+      "fecha_actualizacion": "19970531",
+      "archivo": "aochentaycinco.md",
+      "fecha_version": "19970531",
+      "hash": "5bab36fc4491038d",
+      "version_futura": null
+    },
+    {
+      "id": "aochentayseis",
+      "titulo": "Artículo ochenta y seis",
+      "fecha_actualizacion": "20110129",
+      "archivo": "aochentayseis.md",
+      "fecha_version": "20110129",
+      "hash": "6d93749908921c4d",
+      "version_futura": null
+    },
+    {
+      "id": "aochentaysiete",
+      "titulo": "Artículo ochenta y siete",
+      "fecha_actualizacion": "20110129",
+      "archivo": "aochentaysiete.md",
+      "fecha_version": "20110129",
+      "hash": "938a15587ef007e1",
+      "version_futura": null
+    },
+    {
+      "id": "aochentayocho",
+      "titulo": "Artículo ochenta y ocho",
+      "fecha_actualizacion": "19850620",
+      "archivo": "aochentayocho.md",
+      "fecha_version": "19850620",
+      "hash": "b83f517748640a68",
+      "version_futura": null
+    },
+    {
+      "id": "aochentaynueve",
+      "titulo": "Artículo ochenta y nueve",
+      "fecha_actualizacion": "19850620",
+      "archivo": "aochentaynueve.md",
+      "fecha_version": "19850620",
+      "hash": "7d24b69e33cc970d",
+      "version_futura": null
+    },
+    {
+      "id": "anoventa",
+      "titulo": "Artículo noventa",
+      "fecha_actualizacion": "19850620",
+      "archivo": "anoventa.md",
+      "fecha_version": "19850620",
+      "hash": "f59e77b42f22b329",
+      "version_futura": null
+    },
+    {
+      "id": "anoventayuno",
+      "titulo": "Artículo noventa y uno",
+      "fecha_actualizacion": "19850620",
+      "archivo": "anoventayuno.md",
+      "fecha_version": "19850620",
+      "hash": "d3afe01cb51c34e1",
+      "version_futura": null
+    },
+    {
+      "id": "anoventaydos",
+      "titulo": "Artículo noventa y dos",
+      "fecha_actualizacion": "19850620",
+      "archivo": "anoventaydos.md",
+      "fecha_version": "19850620",
+      "hash": "9a6f11f17da38915",
+      "version_futura": null
+    },
+    {
+      "id": "anoventaytres",
+      "titulo": "Artículo noventa y tres",
+      "fecha_actualizacion": "19850620",
+      "archivo": "anoventaytres.md",
+      "fecha_version": "19850620",
+      "hash": "dd08524e8e5cea0b",
+      "version_futura": null
+    },
+    {
+      "id": "anoventaycuatro",
+      "titulo": "Artículo noventa y cuatro",
+      "fecha_actualizacion": "19850620",
+      "archivo": "anoventaycuatro.md",
+      "fecha_version": "19850620",
+      "hash": "d44659ded1342a04",
+      "version_futura": null
+    },
+    {
+      "id": "sxiv",
+      "titulo": "SECCIÓN XIV",
+      "fecha_actualizacion": "19850620",
+      "archivo": "sxiv.md",
+      "fecha_version": "19850620",
+      "hash": "1096e13d0ba87176",
+      "version_futura": null
+    },
+    {
+      "id": "anoventaycinco",
+      "titulo": "Artículo noventa y cinco",
+      "fecha_actualizacion": "19870403",
+      "archivo": "anoventaycinco.md",
+      "fecha_version": "19870403",
+      "hash": "44c8f73884450b57",
+      "version_futura": null
+    },
+    {
+      "id": "anoventayseis",
+      "titulo": "Artículo noventa y seis",
+      "fecha_actualizacion": "20110129",
+      "archivo": "anoventayseis.md",
+      "fecha_version": "20071102",
+      "hash": "eec530bc1a8ef877",
+      "version_futura": null
+    },
+    {
+      "id": "anoventaysiete",
+      "titulo": "Artículo noventa y siete",
+      "fecha_actualizacion": "19910314",
+      "archivo": "anoventaysiete.md",
+      "fecha_version": "19910314",
+      "hash": "f7f2cbc5c4ab3c90",
+      "version_futura": null
+    },
+    {
+      "id": "anoventayocho",
+      "titulo": "Artículo noventa y ocho",
+      "fecha_actualizacion": "19910314",
+      "archivo": "anoventayocho.md",
+      "fecha_version": "19910314",
+      "hash": "18975da4d79df051",
+      "version_futura": null
+    },
+    {
+      "id": "anoventaynueve",
+      "titulo": "Artículo noventa y nueve",
+      "fecha_actualizacion": "19910314",
+      "archivo": "anoventaynueve.md",
+      "fecha_version": "19910314",
+      "hash": "3483434d909ca163",
+      "version_futura": null
+    },
+    {
+      "id": "aciento",
+      "titulo": "Artículo ciento",
+      "fecha_actualizacion": "19910314",
+      "archivo": "aciento.md",
+      "fecha_version": "19910314",
+      "hash": "a8f7458dd64463a8",
+      "version_futura": null
+    },
+    {
+      "id": "acientouno",
+      "titulo": "Artículo ciento uno",
+      "fecha_actualizacion": "20250103",
+      "archivo": "acientouno.md",
+      "fecha_version": "20250103",
+      "hash": "6c80b837bf527554",
+      "version_futura": null
+    },
+    {
+      "id": "acientodos",
+      "titulo": "Artículo ciento dos",
+      "fecha_actualizacion": "19850620",
+      "archivo": "acientodos.md",
+      "fecha_version": "19850620",
+      "hash": "a341679bf8aff5f4",
+      "version_futura": null
+    },
+    {
+      "id": "sxv",
+      "titulo": "SECCIÓN XV",
+      "fecha_actualizacion": "19850620",
+      "archivo": "sxv.md",
+      "fecha_version": "19850620",
+      "hash": "5b720bcc6c357221",
+      "version_futura": null
+    },
+    {
+      "id": "acientotres",
+      "titulo": "Artículo ciento tres",
+      "fecha_actualizacion": "20221003",
+      "archivo": "acientotres.md",
+      "fecha_version": "20221003",
+      "hash": "3d40d2467920c99d",
+      "version_futura": null
+    },
+    {
+      "id": "acientocuatro",
+      "titulo": "Artículo ciento cuatro",
+      "fecha_actualizacion": "19910314",
+      "archivo": "acientocuatro.md",
+      "fecha_version": "19910314",
+      "hash": "4e3bfd3411f189b1",
+      "version_futura": null
+    },
+    {
+      "id": "acientocinco",
+      "titulo": "Artículo ciento cinco",
+      "fecha_actualizacion": "19910314",
+      "archivo": "acientocinco.md",
+      "fecha_version": "19910314",
+      "hash": "df11d654fdc469d5",
+      "version_futura": null
+    },
+    {
+      "id": "acientoseis",
+      "titulo": "Artículo ciento seis",
+      "fecha_actualizacion": "19910314",
+      "archivo": "acientoseis.md",
+      "fecha_version": "19910314",
+      "hash": "f012a3d6823a412c",
+      "version_futura": null
+    },
+    {
+      "id": "acientosiete",
+      "titulo": "Artículo ciento siete",
+      "fecha_actualizacion": "20221003",
+      "archivo": "acientosiete.md",
+      "fecha_version": "20221003",
+      "hash": "f06298754ba44c25",
+      "version_futura": null
+    },
+    {
+      "id": "acientoocho",
+      "titulo": "Artículo ciento ocho",
+      "fecha_actualizacion": "20110129",
+      "archivo": "acientoocho.md",
+      "fecha_version": "20110129",
+      "hash": "082434dd4711b3df",
+      "version_futura": null
+    },
+    {
+      "id": "sxvi",
+      "titulo": "SECCIÓN XVI",
+      "fecha_actualizacion": "19850620",
+      "archivo": "sxvi.md",
+      "fecha_version": "19850620",
+      "hash": "be41eccac2315e2b",
+      "version_futura": null
+    },
+    {
+      "id": "acientonueve",
+      "titulo": "Artículo ciento nueve",
+      "fecha_actualizacion": "19850620",
+      "archivo": "acientonueve.md",
+      "fecha_version": "19850620",
+      "hash": "fa7707b0ef1fa4fb",
+      "version_futura": null
+    },
+    {
+      "id": "acientodiez",
+      "titulo": "Artículo ciento diez",
+      "fecha_actualizacion": "19850620",
+      "archivo": "acientodiez.md",
+      "fecha_version": "19850620",
+      "hash": "dc7f6168e600cc09",
+      "version_futura": null
+    },
+    {
+      "id": "acientoonce",
+      "titulo": "Artículo ciento once",
+      "fecha_actualizacion": "19850620",
+      "archivo": "acientoonce.md",
+      "fecha_version": "19850620",
+      "hash": "3bc870e8dbaf5693",
+      "version_futura": null
+    },
+    {
+      "id": "acientodoce",
+      "titulo": "Artículo ciento doce",
+      "fecha_actualizacion": "19910314",
+      "archivo": "acientodoce.md",
+      "fecha_version": "19910314",
+      "hash": "516652431dffc1e3",
+      "version_futura": null
+    },
+    {
+      "id": "acientotrece",
+      "titulo": "Artículo ciento trece",
+      "fecha_actualizacion": "19910314",
+      "archivo": "acientotrece.md",
+      "fecha_version": "19910314",
+      "hash": "83e0388ed1afe6ba",
+      "version_futura": null
+    },
+    {
+      "id": "acientocatorce",
+      "titulo": "Artículo ciento catorce",
+      "fecha_actualizacion": "19910314",
+      "archivo": "acientocatorce.md",
+      "fecha_version": "19910314",
+      "hash": "9610bf92535700f9",
+      "version_futura": null
+    },
+    {
+      "id": "acientoquince",
+      "titulo": "Artículo ciento quince",
+      "fecha_actualizacion": "19850620",
+      "archivo": "acientoquince.md",
+      "fecha_version": "19850620",
+      "hash": "0211653c187f809d",
+      "version_futura": null
+    },
+    {
+      "id": "acientodieciseis",
+      "titulo": "Artículo ciento dieciséis",
+      "fecha_actualizacion": "19850620",
+      "archivo": "acientodieciseis.md",
+      "fecha_version": "19850620",
+      "hash": "ad4a660d235a3caf",
+      "version_futura": null
+    },
+    {
+      "id": "acientodiecisiete",
+      "titulo": "Artículo ciento diecisiete",
+      "fecha_actualizacion": "19850620",
+      "archivo": "acientodiecisiete.md",
+      "fecha_version": "19850620",
+      "hash": "695913adfb6dcd22",
+      "version_futura": null
+    },
+    {
+      "id": "sxvii",
+      "titulo": "SECCIÓN XVII",
+      "fecha_actualizacion": "19850620",
+      "archivo": "sxvii.md",
+      "fecha_version": "19850620",
+      "hash": "a4ff87ff24141532",
+      "version_futura": null
+    },
+    {
+      "id": "acientodieciocho",
+      "titulo": "Artículo ciento dieciocho",
+      "fecha_actualizacion": "19850620",
+      "archivo": "acientodieciocho.md",
+      "fecha_version": "19850620",
+      "hash": "de509617d5e790b7",
+      "version_futura": null
+    },
+    {
+      "id": "acientodiecinueve",
+      "titulo": "Artículo ciento diecinueve",
+      "fecha_actualizacion": "19850620",
+      "archivo": "acientodiecinueve.md",
+      "fecha_version": "19850620",
+      "hash": "d29b6366b0f8a941",
+      "version_futura": null
+    },
+    {
+      "id": "acientoveinte",
+      "titulo": "Artículo ciento veinte",
+      "fecha_actualizacion": "19850620",
+      "archivo": "acientoveinte.md",
+      "fecha_version": "19850620",
+      "hash": "cb4e2841025b9cab",
+      "version_futura": null
+    },
+    {
+      "id": "cvii",
+      "titulo": "CAPÍTULO VII",
+      "fecha_actualizacion": "19850620",
+      "archivo": "cvii.md",
+      "fecha_version": "19850620",
+      "hash": "5e5f41229d1d44ce",
+      "version_futura": null
+    },
+    {
+      "id": "si-4",
+      "titulo": "SECCIÓN I",
+      "fecha_actualizacion": "19850620",
+      "archivo": "si-4.md",
+      "fecha_version": "19850620",
+      "hash": "b20709baa12917a5",
+      "version_futura": null
+    },
+    {
+      "id": "acientoveintiuno",
+      "titulo": "Artículo ciento veintiuno",
+      "fecha_actualizacion": "19910314",
+      "archivo": "acientoveintiuno.md",
+      "fecha_version": "19910314",
+      "hash": "ed3abb971ddfdcba",
+      "version_futura": null
+    },
+    {
+      "id": "acientoveintidos",
+      "titulo": "Artículo ciento veintidós",
+      "fecha_actualizacion": "19910314",
+      "archivo": "acientoveintidos.md",
+      "fecha_version": "19910314",
+      "hash": "45366f36653d81f9",
+      "version_futura": null
+    },
+    {
+      "id": "acientoveintitres",
+      "titulo": "Artículo ciento veintitrés",
+      "fecha_actualizacion": "20030311",
+      "archivo": "acientoveintitres.md",
+      "fecha_version": "20030311",
+      "hash": "795b089f0df10ecd",
+      "version_futura": null
+    },
+    {
+      "id": "acientoveinticuatro",
+      "titulo": "Artículo ciento veinticuatro",
+      "fecha_actualizacion": "19850620",
+      "archivo": "acientoveinticuatro.md",
+      "fecha_version": "19850620",
+      "hash": "3d7d79b3ae621cff",
+      "version_futura": null
+    },
+    {
+      "id": "acientoveinticinco",
+      "titulo": "Artículo ciento veinticinco",
+      "fecha_actualizacion": "19850620",
+      "archivo": "acientoveinticinco.md",
+      "fecha_version": "19850620",
+      "hash": "03dda21493c4b358",
+      "version_futura": null
+    },
+    {
+      "id": "acientoveintiseis",
+      "titulo": "Artículo ciento veintiséis",
+      "fecha_actualizacion": "19850620",
+      "archivo": "acientoveintiseis.md",
+      "fecha_version": "19850620",
+      "hash": "b8b729bc05f9e544",
+      "version_futura": null
+    },
+    {
+      "id": "sii-4",
+      "titulo": "SECCIÓN II",
+      "fecha_actualizacion": "19850620",
+      "archivo": "sii-4.md",
+      "fecha_version": "19850620",
+      "hash": "c5a517a742115219",
+      "version_futura": null
+    },
+    {
+      "id": "acientoveintisiete",
+      "titulo": "Artículo ciento veintisiete",
+      "fecha_actualizacion": "20110129",
+      "archivo": "acientoveintisiete.md",
+      "fecha_version": "20110129",
+      "hash": "9e7f0806b29148e0",
+      "version_futura": null
+    },
+    {
+      "id": "acientoveintisietebis",
+      "titulo": "Artículo ciento veintisiete bis",
+      "fecha_actualizacion": "20030311",
+      "archivo": "acientoveintisietebis.md",
+      "fecha_version": "20030311",
+      "hash": "8344dee067c52160",
+      "version_futura": null
+    },
+    {
+      "id": "acientoveintiocho",
+      "titulo": "Artículo ciento veintiocho",
+      "fecha_actualizacion": "19870403",
+      "archivo": "acientoveintiocho.md",
+      "fecha_version": "19870403",
+      "hash": "90d30fd510dc2f20",
+      "version_futura": null
+    },
+    {
+      "id": "acientoveintinueve",
+      "titulo": "Artículo ciento veintinueve",
+      "fecha_actualizacion": "20110129",
+      "archivo": "acientoveintinueve.md",
+      "fecha_version": "20110129",
+      "hash": "a1264a3f7fc3dac4",
+      "version_futura": null
+    },
+    {
+      "id": "siii-4",
+      "titulo": "SECCIÓN III",
+      "fecha_actualizacion": "19850620",
+      "archivo": "siii-4.md",
+      "fecha_version": "19850620",
+      "hash": "ef5e4febad5fcc64",
+      "version_futura": null
+    },
+    {
+      "id": "acientotreinta",
+      "titulo": "Artículo ciento treinta",
+      "fecha_actualizacion": "19910314",
+      "archivo": "acientotreinta.md",
+      "fecha_version": "19910314",
+      "hash": "f8bb6f3e8c4091cb",
+      "version_futura": null
+    },
+    {
+      "id": "acientotreintayuno",
+      "titulo": "Artículo ciento treinta y uno",
+      "fecha_actualizacion": "20110129",
+      "archivo": "acientotreintayuno.md",
+      "fecha_version": "20110129",
+      "hash": "be3a8b5e15af4806",
+      "version_futura": null
+    },
+    {
+      "id": "siv-3",
+      "titulo": "SECCIÓN IV",
+      "fecha_actualizacion": "19850620",
+      "archivo": "siv-3.md",
+      "fecha_version": "19850620",
+      "hash": "263fd1bc558a2f9f",
+      "version_futura": null
+    },
+    {
+      "id": "acientotreintaydos",
+      "titulo": "Artículo ciento treinta y dos",
+      "fecha_actualizacion": "19940331",
+      "archivo": "acientotreintaydos.md",
+      "fecha_version": "19940331",
+      "hash": "5c9da2be2c597d7d",
+      "version_futura": null
+    },
+    {
+      "id": "acientotreintaytres",
+      "titulo": "Artículo ciento treinta y tres",
+      "fecha_actualizacion": "20110129",
+      "archivo": "acientotreintaytres.md",
+      "fecha_version": "20110129",
+      "hash": "4bae3997dba97925",
+      "version_futura": null
+    },
+    {
+      "id": "acientotreintaycuatro",
+      "titulo": "Artículo ciento treinta y cuatro",
+      "fecha_actualizacion": "20150331",
+      "archivo": "acientotreintaycuatro.md",
+      "fecha_version": "20150331",
+      "hash": "5bfbde35fe4be211",
+      "version_futura": null
+    },
+    {
+      "id": "cviii",
+      "titulo": "CAPÍTULO VIII",
+      "fecha_actualizacion": "19850620",
+      "archivo": "cviii.md",
+      "fecha_version": "19850620",
+      "hash": "79b9ff48ec6e05f5",
+      "version_futura": null
+    },
+    {
+      "id": "si-5",
+      "titulo": "SECCIÓN I",
+      "fecha_actualizacion": "19850620",
+      "archivo": "si-5.md",
+      "fecha_version": "19850620",
+      "hash": "488609c673706a7e",
+      "version_futura": null
+    },
+    {
+      "id": "acientotreintaycinco",
+      "titulo": "Artículo ciento treinta y cinco",
+      "fecha_actualizacion": "19850620",
+      "archivo": "acientotreintaycinco.md",
+      "fecha_version": "19850620",
+      "hash": "e695dc3815860c38",
+      "version_futura": null
+    },
+    {
+      "id": "acientotreintayseis",
+      "titulo": "Artículo ciento treinta y seis",
+      "fecha_actualizacion": "19850620",
+      "archivo": "acientotreintayseis.md",
+      "fecha_version": "19850620",
+      "hash": "88e8de9559b90494",
+      "version_futura": null
+    },
+    {
+      "id": "acientotreintaysiete",
+      "titulo": "Artículo ciento treinta y siete",
+      "fecha_actualizacion": "20210707",
+      "archivo": "acientotreintaysiete.md",
+      "fecha_version": "20210707",
+      "hash": "6efc79436cd04a3e",
+      "version_futura": null
+    },
+    {
+      "id": "acientotreintayocho",
+      "titulo": "Artículo ciento treinta y ocho",
+      "fecha_actualizacion": "19850620",
+      "archivo": "acientotreintayocho.md",
+      "fecha_version": "19850620",
+      "hash": "a1e1d1d45d2e46fb",
+      "version_futura": null
+    },
+    {
+      "id": "sii-5",
+      "titulo": "SECCIÓN II",
+      "fecha_actualizacion": "19850620",
+      "archivo": "sii-5.md",
+      "fecha_version": "19850620",
+      "hash": "43376509d95bd1f8",
+      "version_futura": null
+    },
+    {
+      "id": "acientotreintaynueve",
+      "titulo": "Artículo ciento treinta y nueve",
+      "fecha_actualizacion": "20110129",
+      "archivo": "acientotreintaynueve.md",
+      "fecha_version": "20110129",
+      "hash": "3991d190238ced3c",
+      "version_futura": null
+    },
+    {
+      "id": "acientocuarenta",
+      "titulo": "Artículo ciento cuarenta",
+      "fecha_actualizacion": "20110129",
+      "archivo": "acientocuarenta.md",
+      "fecha_version": "20110129",
+      "hash": "49e2aee23eb8899f",
+      "version_futura": null
+    },
+    {
+      "id": "acientocuarentayuno",
+      "titulo": "Artículo ciento cuarenta y uno",
+      "fecha_actualizacion": "20110129",
+      "archivo": "acientocuarentayuno.md",
+      "fecha_version": "20110129",
+      "hash": "c2f3f98cab8459db",
+      "version_futura": null
+    },
+    {
+      "id": "acientocuarentaydos",
+      "titulo": "Artículo ciento cuarenta y dos",
+      "fecha_actualizacion": "20110129",
+      "archivo": "acientocuarentaydos.md",
+      "fecha_version": "20110129",
+      "hash": "cd59cee3838878d0",
+      "version_futura": null
+    },
+    {
+      "id": "acientocuarentaytres",
+      "titulo": "Artículo ciento cuarenta y tres",
+      "fecha_actualizacion": "20110129",
+      "archivo": "acientocuarentaytres.md",
+      "fecha_version": "20110129",
+      "hash": "0627fa0a538975e8",
+      "version_futura": null
+    },
+    {
+      "id": "acientocuarentaycuatro",
+      "titulo": "Artículo ciento cuarenta y cuatro",
+      "fecha_actualizacion": "20110129",
+      "archivo": "acientocuarentaycuatro.md",
+      "fecha_version": "20110129",
+      "hash": "438b0514929bebec",
+      "version_futura": null
+    },
+    {
+      "id": "acientocuarentaycinco",
+      "titulo": "Artículo ciento cuarenta y cinco",
+      "fecha_actualizacion": "20110129",
+      "archivo": "acientocuarentaycinco.md",
+      "fecha_version": "20110129",
+      "hash": "c956994f40661b42",
+      "version_futura": null
+    },
+    {
+      "id": "acientocuarentayseis",
+      "titulo": "Artículo ciento cuarenta y seis",
+      "fecha_actualizacion": "20110129",
+      "archivo": "acientocuarentayseis.md",
+      "fecha_version": "20110129",
+      "hash": "90cc937330ec2906",
+      "version_futura": null
+    },
+    {
+      "id": "acientocuarentaysiete",
+      "titulo": "Artículo ciento cuarenta y siete",
+      "fecha_actualizacion": "20110129",
+      "archivo": "acientocuarentaysiete.md",
+      "fecha_version": "20110129",
+      "hash": "9c7424fb2f233f97",
+      "version_futura": null
+    },
+    {
+      "id": "acientocuarentayocho",
+      "titulo": "Artículo ciento cuarenta y ocho",
+      "fecha_actualizacion": "19850620",
+      "archivo": "acientocuarentayocho.md",
+      "fecha_version": "19850620",
+      "hash": "c83a9ab965f2e20c",
+      "version_futura": null
+    },
+    {
+      "id": "acientocuarentaynueve",
+      "titulo": "Artículo ciento cuarenta y nueve",
+      "fecha_actualizacion": "20110129",
+      "archivo": "acientocuarentaynueve.md",
+      "fecha_version": "20110129",
+      "hash": "e9abeb0883f8fbfc",
+      "version_futura": null
+    },
+    {
+      "id": "acientocincuenta",
+      "titulo": "Artículo ciento cincuenta",
+      "fecha_actualizacion": "20110129",
+      "archivo": "acientocincuenta.md",
+      "fecha_version": "20110129",
+      "hash": "96a95dd643e64f35",
+      "version_futura": null
+    },
+    {
+      "id": "siii-5",
+      "titulo": "SECCIÓN III",
+      "fecha_actualizacion": "19850620",
+      "archivo": "siii-5.md",
+      "fecha_version": "19850620",
+      "hash": "a14c5acc0623e3f6",
+      "version_futura": null
+    },
+    {
+      "id": "acientocincuentayuno",
+      "titulo": "Artículo ciento cincuenta y uno",
+      "fecha_actualizacion": "19850620",
+      "archivo": "acientocincuentayuno.md",
+      "fecha_version": "19850620",
+      "hash": "75cdc55e237dc8a4",
+      "version_futura": null
+    },
+    {
+      "id": "acientocincuentaydos",
+      "titulo": "Artículo ciento cincuenta y dos",
+      "fecha_actualizacion": "19850620",
+      "archivo": "acientocincuentaydos.md",
+      "fecha_version": "19850620",
+      "hash": "fb127103e0c3cbd3",
+      "version_futura": null
+    },
+    {
+      "id": "siv-4",
+      "titulo": "SECCIÓN IV",
+      "fecha_actualizacion": "19850620",
+      "archivo": "siv-4.md",
+      "fecha_version": "19850620",
+      "hash": "f69e914e9fdf4161",
+      "version_futura": null
+    },
+    {
+      "id": "acientocincuentaytres",
+      "titulo": "Artículo ciento cincuenta y tres",
+      "fecha_actualizacion": "20150331",
+      "archivo": "acientocincuentaytres.md",
+      "fecha_version": "20150331",
+      "hash": "d87420a723c6de19",
+      "version_futura": null
+    },
+    {
+      "id": "tii",
+      "titulo": "TÍTULO II",
+      "fecha_actualizacion": "19850620",
+      "archivo": "tii.md",
+      "fecha_version": "19850620",
+      "hash": "81662471da01f29f",
+      "version_futura": null
+    },
+    {
+      "id": "cprimero-2",
+      "titulo": "CAPÍTULO PRIMERO",
+      "fecha_actualizacion": "19850620",
+      "archivo": "cprimero-2.md",
+      "fecha_version": "19850620",
+      "hash": "88f001d2e6b8cd9f",
+      "version_futura": null
+    },
+    {
+      "id": "acientocincuentaycuatro",
+      "titulo": "Artículo ciento cincuenta y cuatro",
+      "fecha_actualizacion": "19850620",
+      "archivo": "acientocincuentaycuatro.md",
+      "fecha_version": "19850620",
+      "hash": "a4d75e54b0b7c493",
+      "version_futura": null
+    },
+    {
+      "id": "cii-2",
+      "titulo": "CAPÍTULO II",
+      "fecha_actualizacion": "19850620",
+      "archivo": "cii-2.md",
+      "fecha_version": "19850620",
+      "hash": "c9a738197c8f96b2",
+      "version_futura": null
+    },
+    {
+      "id": "acientocincuentaycinco",
+      "titulo": "Artículo ciento cincuenta y cinco",
+      "fecha_actualizacion": "20110129",
+      "archivo": "acientocincuentaycinco.md",
+      "fecha_version": "20110129",
+      "hash": "a2d7366ff32f1c32",
+      "version_futura": null
+    },
+    {
+      "id": "acientocincuentayseis",
+      "titulo": "Artículo ciento cincuenta y seis",
+      "fecha_actualizacion": "19850620",
+      "archivo": "acientocincuentayseis.md",
+      "fecha_version": "19850620",
+      "hash": "b3d621f9a8202ba7",
+      "version_futura": null
+    },
+    {
+      "id": "acientocincuentaysiete",
+      "titulo": "Artículo ciento cincuenta y siete",
+      "fecha_actualizacion": "19910314",
+      "archivo": "acientocincuentaysiete.md",
+      "fecha_version": "19910314",
+      "hash": "d69f7eea197da044",
+      "version_futura": null
+    },
+    {
+      "id": "acientocincuentayocho",
+      "titulo": "Artículo ciento cincuenta y ocho",
+      "fecha_actualizacion": "19850620",
+      "archivo": "acientocincuentayocho.md",
+      "fecha_version": "19850620",
+      "hash": "563524436d8809c3",
+      "version_futura": null
+    },
+    {
+      "id": "acientocincuentaynueve",
+      "titulo": "Artículo ciento cincuenta y nueve",
+      "fecha_actualizacion": "19910314",
+      "archivo": "acientocincuentaynueve.md",
+      "fecha_version": "19910314",
+      "hash": "66b47a3ae58ab010",
+      "version_futura": null
+    },
+    {
+      "id": "acientosesenta",
+      "titulo": "Artículo ciento sesenta",
+      "fecha_actualizacion": "20110716",
+      "archivo": "acientosesenta.md",
+      "fecha_version": "20110716",
+      "hash": "7f89ccc13a9da41b",
+      "version_futura": null
+    },
+    {
+      "id": "ciii-2",
+      "titulo": "CAPÍTULO III",
+      "fecha_actualizacion": "19850620",
+      "archivo": "ciii-2.md",
+      "fecha_version": "19850620",
+      "hash": "35aa3f541cace70f",
+      "version_futura": null
+    },
+    {
+      "id": "acientosesentayuno",
+      "titulo": "Artículo ciento sesenta y uno",
+      "fecha_actualizacion": "20260702",
+      "archivo": "acientosesentayuno.md",
+      "fecha_version": "20260702",
+      "hash": "394a032f7c9b7bdf",
+      "version_futura": null
+    },
+    {
+      "id": "acientosesentaydos",
+      "titulo": "Artículo ciento sesenta y dos",
+      "fecha_actualizacion": "19850620",
+      "archivo": "acientosesentaydos.md",
+      "fecha_version": "19850620",
+      "hash": "15b08348ad8a9a7c",
+      "version_futura": null
+    },
+    {
+      "id": "acientosesentaytres",
+      "titulo": "Artículo ciento sesenta y tres",
+      "fecha_actualizacion": "19850620",
+      "archivo": "acientosesentaytres.md",
+      "fecha_version": "19850620",
+      "hash": "4227f2494c5a0d38",
+      "version_futura": null
+    },
+    {
+      "id": "acientosesentaycuatro",
+      "titulo": "Artículo ciento sesenta y cuatro",
+      "fecha_actualizacion": "19850620",
+      "archivo": "acientosesentaycuatro.md",
+      "fecha_version": "19850620",
+      "hash": "64d09d89c6beb446",
+      "version_futura": null
+    },
+    {
+      "id": "acientosesentaycinco",
+      "titulo": "Artículo ciento sesenta y cinco",
+      "fecha_actualizacion": "20260702",
+      "archivo": "acientosesentaycinco.md",
+      "fecha_version": "20260702",
+      "hash": "c3ab25e200f51483",
+      "version_futura": null
+    },
+    {
+      "id": "acientosesentayseis",
+      "titulo": "Artículo ciento sesenta y seis",
+      "fecha_actualizacion": "19850620",
+      "archivo": "acientosesentayseis.md",
+      "fecha_version": "19850620",
+      "hash": "4abf3a039d3e368c",
+      "version_futura": null
+    },
+    {
+      "id": "civ-2",
+      "titulo": "CAPÍTULO IV",
+      "fecha_actualizacion": "19850620",
+      "archivo": "civ-2.md",
+      "fecha_version": "19850620",
+      "hash": "f558081ad10597d7",
+      "version_futura": null
+    },
+    {
+      "id": "acientosesentaysiete",
+      "titulo": "Artículo ciento sesenta y siete",
+      "fecha_actualizacion": "19850620",
+      "archivo": "acientosesentaysiete.md",
+      "fecha_version": "19850620",
+      "hash": "95201bc0b633d0c9",
+      "version_futura": null
+    },
+    {
+      "id": "cv-2",
+      "titulo": "CAPÍTULO V",
+      "fecha_actualizacion": "19850620",
+      "archivo": "cv-2.md",
+      "fecha_version": "19850620",
+      "hash": "5c3691b1cb73413f",
+      "version_futura": null
+    },
+    {
+      "id": "si-6",
+      "titulo": "SECCIÓN I",
+      "fecha_actualizacion": "19850620",
+      "archivo": "si-6.md",
+      "fecha_version": "19850620",
+      "hash": "e616081efef6deb7",
+      "version_futura": null
+    },
+    {
+      "id": "acientosesentayocho",
+      "titulo": "Artículo ciento sesenta y ocho",
+      "fecha_actualizacion": "19850620",
+      "archivo": "acientosesentayocho.md",
+      "fecha_version": "19850620",
+      "hash": "ac2e155d02c08ea9",
+      "version_futura": null
+    },
+    {
+      "id": "sii-6",
+      "titulo": "SECCIÓN II",
+      "fecha_actualizacion": "19850620",
+      "archivo": "sii-6.md",
+      "fecha_version": "19850620",
+      "hash": "498d6503456dedae",
+      "version_futura": null
+    },
+    {
+      "id": "acientosesentaynueve",
+      "titulo": "Artículo ciento sesenta y nueve",
+      "fecha_actualizacion": "20110129",
+      "archivo": "acientosesentaynueve.md",
+      "fecha_version": "20110129",
+      "hash": "27d691807194bc0c",
+      "version_futura": null
+    },
+    {
+      "id": "acientosetenta",
+      "titulo": "Artículo ciento setenta",
+      "fecha_actualizacion": "19850620",
+      "archivo": "acientosetenta.md",
+      "fecha_version": "19850620",
+      "hash": "cb483c5582ef394d",
+      "version_futura": null
+    },
+    {
+      "id": "acientosetentayuno",
+      "titulo": "Artículo ciento setenta y uno",
+      "fecha_actualizacion": "20101105",
+      "archivo": "acientosetentayuno.md",
+      "fecha_version": "20101105",
+      "hash": "428e2cc518552a8d",
+      "version_futura": null
+    },
+    {
+      "id": "siii-6",
+      "titulo": "SECCIÓN III",
+      "fecha_actualizacion": "19850620",
+      "archivo": "siii-6.md",
+      "fecha_version": "19850620",
+      "hash": "8ff164b7b5605f14",
+      "version_futura": null
+    },
+    {
+      "id": "acientosetentaydos",
+      "titulo": "Artículo ciento setenta y dos",
+      "fecha_actualizacion": "20101105",
+      "archivo": "acientosetentaydos.md",
+      "fecha_version": "20101105",
+      "hash": "9f6309d25999677c",
+      "version_futura": null
+    },
+    {
+      "id": "siv-5",
+      "titulo": "SECCIÓN IV",
+      "fecha_actualizacion": "19850620",
+      "archivo": "siv-5.md",
+      "fecha_version": "19850620",
+      "hash": "d48f9bfe931da3eb",
+      "version_futura": null
+    },
+    {
+      "id": "acientosetentaytres",
+      "titulo": "Artículo ciento setenta y tres",
+      "fecha_actualizacion": "19850620",
+      "archivo": "acientosetentaytres.md",
+      "fecha_version": "19850620",
+      "hash": "ff10a384b24c05cc",
+      "version_futura": null
+    },
+    {
+      "id": "cvi-2",
+      "titulo": "CAPÍTULO VI",
+      "fecha_actualizacion": "19850620",
+      "archivo": "cvi-2.md",
+      "fecha_version": "19850620",
+      "hash": "76adcf98bb6b01ab",
+      "version_futura": null
+    },
+    {
+      "id": "acientosetentaycuatro",
+      "titulo": "Artículo ciento setenta y cuatro",
+      "fecha_actualizacion": "19850620",
+      "archivo": "acientosetentaycuatro.md",
+      "fecha_version": "19850620",
+      "hash": "bcc76364c44b813b",
+      "version_futura": null
+    },
+    {
+      "id": "acientosetentaycinco",
+      "titulo": "Artículo ciento setenta y cinco",
+      "fecha_actualizacion": "20250103",
+      "archivo": "acientosetentaycinco.md",
+      "fecha_version": "20250103",
+      "hash": "f808a747a45b8a01",
+      "version_futura": null
+    },
+    {
+      "id": "tiii",
+      "titulo": "TÍTULO III",
+      "fecha_actualizacion": "19850620",
+      "archivo": "tiii.md",
+      "fecha_version": "19850620",
+      "hash": "154caf273ef21d66",
+      "version_futura": null
+    },
+    {
+      "id": "cprimero-3",
+      "titulo": "CAPÍTULO PRIMERO",
+      "fecha_actualizacion": "19850620",
+      "archivo": "cprimero-3.md",
+      "fecha_version": "19850620",
+      "hash": "4d78b3fb4624697b",
+      "version_futura": null
+    },
+    {
+      "id": "acientosetentayseis",
+      "titulo": "Artículo ciento setenta y seis",
+      "fecha_actualizacion": "19970531",
+      "archivo": "acientosetentayseis.md",
+      "fecha_version": "19970531",
+      "hash": "aa3525d03248b6e2",
+      "version_futura": null
+    },
+    {
+      "id": "cii-3",
+      "titulo": "CAPÍTULO II",
+      "fecha_actualizacion": "19850620",
+      "archivo": "cii-3.md",
+      "fecha_version": "19850620",
+      "hash": "93a140291024d593",
+      "version_futura": null
+    },
+    {
+      "id": "acientosetentaysiete",
+      "titulo": "Artículo ciento setenta y siete",
+      "fecha_actualizacion": "19970531",
+      "archivo": "acientosetentaysiete.md",
+      "fecha_version": "19970531",
+      "hash": "c0ac231d240da947",
+      "version_futura": null
+    },
+    {
+      "id": "ciii-3",
+      "titulo": "CAPÍTULO III",
+      "fecha_actualizacion": "19850620",
+      "archivo": "ciii-3.md",
+      "fecha_version": "19850620",
+      "hash": "d7a20294704de75b",
+      "version_futura": null
+    },
+    {
+      "id": "acientosetentayocho",
+      "titulo": "Artículo ciento setenta y ocho",
+      "fecha_actualizacion": "20110129",
+      "archivo": "acientosetentayocho.md",
+      "fecha_version": "20110129",
+      "hash": "90170b56587c391a",
+      "version_futura": null
+    },
+    {
+      "id": "civ-3",
+      "titulo": "CAPÍTULO IV",
+      "fecha_actualizacion": "19850620",
+      "archivo": "civ-3.md",
+      "fecha_version": "19850620",
+      "hash": "d4d7f69f68b9fa47",
+      "version_futura": null
+    },
+    {
+      "id": "acientosetentaynueve",
+      "titulo": "Artículo ciento setenta y nueve",
+      "fecha_actualizacion": "20110129",
+      "archivo": "acientosetentaynueve.md",
+      "fecha_version": "20110129",
+      "hash": "8a416c51542f4dfe",
+      "version_futura": null
+    },
+    {
+      "id": "acientoochenta",
+      "titulo": "Artículo ciento ochenta",
+      "fecha_actualizacion": "19850620",
+      "archivo": "acientoochenta.md",
+      "fecha_version": "19850620",
+      "hash": "491696824555ec24",
+      "version_futura": null
+    },
+    {
+      "id": "acientoochentayuno",
+      "titulo": "Artículo ciento ochenta y uno",
+      "fecha_actualizacion": "19910314",
+      "archivo": "acientoochentayuno.md",
+      "fecha_version": "19910314",
+      "hash": "6234953553803a24",
+      "version_futura": null
+    },
+    {
+      "id": "acientoochentaydos",
+      "titulo": "Artículo ciento ochenta y dos",
+      "fecha_actualizacion": "20110129",
+      "archivo": "acientoochentaydos.md",
+      "fecha_version": "20110129",
+      "hash": "cc8085670e0a4485",
+      "version_futura": null
+    },
+    {
+      "id": "acientoochentaytres",
+      "titulo": "Artículo ciento ochenta y tres",
+      "fecha_actualizacion": "20030311",
+      "archivo": "acientoochentaytres.md",
+      "fecha_version": "20030311",
+      "hash": "8c9bd080cefe2942",
+      "version_futura": null
+    },
+    {
+      "id": "acientoochentaycuatro",
+      "titulo": "Artículo ciento ochenta y cuatro",
+      "fecha_actualizacion": "20110129",
+      "archivo": "acientoochentaycuatro.md",
+      "fecha_version": "20110129",
+      "hash": "5842181c1612e4f3",
+      "version_futura": null
+    },
+    {
+      "id": "cv-3",
+      "titulo": "CAPÍTULO V",
+      "fecha_actualizacion": "19850620",
+      "archivo": "cv-3.md",
+      "fecha_version": "19850620",
+      "hash": "76a621c8ca076683",
+      "version_futura": null
+    },
+    {
+      "id": "acientoochentaycinco",
+      "titulo": "Artículo ciento ochenta y cinco",
+      "fecha_actualizacion": "19850620",
+      "archivo": "acientoochentaycinco.md",
+      "fecha_version": "19850620",
+      "hash": "11b8e90d63046bab",
+      "version_futura": null
+    },
+    {
+      "id": "cvi-3",
+      "titulo": "CAPÍTULO VI",
+      "fecha_actualizacion": "19850620",
+      "archivo": "cvi-3.md",
+      "fecha_version": "19850620",
+      "hash": "b1dcc1cb64973b59",
+      "version_futura": null
+    },
+    {
+      "id": "si-7",
+      "titulo": "SECCIÓN I",
+      "fecha_actualizacion": "19850620",
+      "archivo": "si-7.md",
+      "fecha_version": "19850620",
+      "hash": "ee8eddff60a0d3de",
+      "version_futura": null
+    },
+    {
+      "id": "acientoochentayseis",
+      "titulo": "Artículo ciento ochenta y seis",
+      "fecha_actualizacion": "19850620",
+      "archivo": "acientoochentayseis.md",
+      "fecha_version": "19850620",
+      "hash": "6f4b04dea3a66490",
+      "version_futura": null
+    },
+    {
+      "id": "sii-7",
+      "titulo": "SECCIÓN II",
+      "fecha_actualizacion": "19850620",
+      "archivo": "sii-7.md",
+      "fecha_version": "19850620",
+      "hash": "498d6503456dedae",
+      "version_futura": null
+    },
+    {
+      "id": "acientoochentaysiete",
+      "titulo": "Artículo ciento ochenta y siete",
+      "fecha_actualizacion": "20240802",
+      "archivo": "acientoochentaysiete.md",
+      "fecha_version": "20240802",
+      "hash": "61b5a7dc90087f81",
+      "version_futura": null
+    },
+    {
+      "id": "acientoochentaysietebis",
+      "titulo": "Artículo ciento ochenta y siete bis",
+      "fecha_actualizacion": "19970531",
+      "archivo": "acientoochentaysietebis.md",
+      "fecha_version": "19970531",
+      "hash": "f64c884e548ea97f",
+      "version_futura": null
+    },
+    {
+      "id": "siii-7",
+      "titulo": "SECCIÓN III",
+      "fecha_actualizacion": "19850620",
+      "archivo": "siii-7.md",
+      "fecha_version": "19850620",
+      "hash": "28b42cc9bfbf165a",
+      "version_futura": null
+    },
+    {
+      "id": "acientoochentayocho",
+      "titulo": "Artículo ciento ochenta y ocho",
+      "fecha_actualizacion": "19850620",
+      "archivo": "acientoochentayocho.md",
+      "fecha_version": "19850620",
+      "hash": "7e4b3803bd6a2d69",
+      "version_futura": null
+    },
+    {
+      "id": "siv-6",
+      "titulo": "SECCIÓN IV",
+      "fecha_actualizacion": "19850620",
+      "archivo": "siv-6.md",
+      "fecha_version": "19850620",
+      "hash": "d86fca5535e11c2b",
+      "version_futura": null
+    },
+    {
+      "id": "acientoochentaynueve",
+      "titulo": "Artículo ciento ochenta y nueve",
+      "fecha_actualizacion": "19850620",
+      "archivo": "acientoochentaynueve.md",
+      "fecha_version": "19850620",
+      "hash": "be57de8316d4be90",
+      "version_futura": null
+    },
+    {
+      "id": "sv-2",
+      "titulo": "SECCIÓN V",
+      "fecha_actualizacion": "19850620",
+      "archivo": "sv-2.md",
+      "fecha_version": "19850620",
+      "hash": "9eed26c2f367b392",
+      "version_futura": null
+    },
+    {
+      "id": "acientonoventa",
+      "titulo": "Artículo ciento noventa",
+      "fecha_actualizacion": "20110129",
+      "archivo": "acientonoventa.md",
+      "fecha_version": "20110129",
+      "hash": "ee808aa67e3852c3",
+      "version_futura": null
+    },
+    {
+      "id": "svi-2",
+      "titulo": "SECCIÓN VI",
+      "fecha_actualizacion": "19850620",
+      "archivo": "svi-2.md",
+      "fecha_version": "19850620",
+      "hash": "9115e1d456338d94",
+      "version_futura": null
+    },
+    {
+      "id": "acientonoventayuno",
+      "titulo": "Artículo ciento noventa y uno",
+      "fecha_actualizacion": "19850620",
+      "archivo": "acientonoventayuno.md",
+      "fecha_version": "19850620",
+      "hash": "250d4708d8d95c38",
+      "version_futura": null
+    },
+    {
+      "id": "cvii-2",
+      "titulo": "CAPÍTULO VII",
+      "fecha_actualizacion": "19850620",
+      "archivo": "cvii-2.md",
+      "fecha_version": "19850620",
+      "hash": "5e5f41229d1d44ce",
+      "version_futura": null
+    },
+    {
+      "id": "acientonoventaydos",
+      "titulo": "Artículo ciento noventa y dos",
+      "fecha_actualizacion": "19850620",
+      "archivo": "acientonoventaydos.md",
+      "fecha_version": "19850620",
+      "hash": "27f3e8ea49af8420",
+      "version_futura": null
+    },
+    {
+      "id": "acientonoventaytres",
+      "titulo": "Artículo ciento noventa y tres",
+      "fecha_actualizacion": "20150331",
+      "archivo": "acientonoventaytres.md",
+      "fecha_version": "20150331",
+      "hash": "252b1ed920222a71",
+      "version_futura": null
+    },
+    {
+      "id": "cviii-2",
+      "titulo": "CAPÍTULO VIII",
+      "fecha_actualizacion": "19850620",
+      "archivo": "cviii-2.md",
+      "fecha_version": "19850620",
+      "hash": "3d8a5043837f95ee",
+      "version_futura": null
+    },
+    {
+      "id": "acientonoventaycuatro",
+      "titulo": "Artículo ciento noventa y cuatro",
+      "fecha_actualizacion": "19910314",
+      "archivo": "acientonoventaycuatro.md",
+      "fecha_version": "19910314",
+      "hash": "19121132f06bf1c3",
+      "version_futura": null
+    },
+    {
+      "id": "acientonoventaycinco",
+      "titulo": "Artículo ciento noventa y cinco",
+      "fecha_actualizacion": "19850620",
+      "archivo": "acientonoventaycinco.md",
+      "fecha_version": "19850620",
+      "hash": "b925e3eeef2128d9",
+      "version_futura": null
+    },
+    {
+      "id": "cix",
+      "titulo": "CAPÍTULO IX",
+      "fecha_actualizacion": "19850620",
+      "archivo": "cix.md",
+      "fecha_version": "19850620",
+      "hash": "5d92c07ca454c490",
+      "version_futura": null
+    },
+    {
+      "id": "acientonoventayseis",
+      "titulo": "Artículo ciento noventa y seis",
+      "fecha_actualizacion": "19850620",
+      "archivo": "acientonoventayseis.md",
+      "fecha_version": "19850620",
+      "hash": "deecf4e9fe1464d3",
+      "version_futura": null
+    },
+    {
+      "id": "acientonoventaysiete",
+      "titulo": "Artículo ciento noventa y siete",
+      "fecha_actualizacion": "20250714",
+      "archivo": "acientonoventaysiete.md",
+      "fecha_version": "20250714",
+      "hash": "312f79ef333cfb95",
+      "version_futura": null
+    },
+    {
+      "id": "acientonoventaysietebis",
+      "titulo": "Artículo ciento noventa y siete bis",
+      "fecha_actualizacion": "19990422",
+      "archivo": "acientonoventaysietebis.md",
+      "fecha_version": "19990422",
+      "hash": "4669a4ebef25fefb",
+      "version_futura": null
+    },
+    {
+      "id": "acientonoventayocho",
+      "titulo": "Artículo ciento noventa y ocho",
+      "fecha_actualizacion": "19990422",
+      "archivo": "acientonoventayocho.md",
+      "fecha_version": "19990422",
+      "hash": "e89b8a99686f35e7",
+      "version_futura": null
+    },
+    {
+      "id": "acientonoventaynueve",
+      "titulo": "Artículo ciento noventa y nueve",
+      "fecha_actualizacion": "19850620",
+      "archivo": "acientonoventaynueve.md",
+      "fecha_version": "19850620",
+      "hash": "536bb35401e67da3",
+      "version_futura": null
+    },
+    {
+      "id": "adoscientos",
+      "titulo": "Artículo doscientos",
+      "fecha_actualizacion": "19850620",
+      "archivo": "adoscientos.md",
+      "fecha_version": "19850620",
+      "hash": "b11c7dee6739fb70",
+      "version_futura": null
+    },
+    {
+      "id": "tiv",
+      "titulo": "TÍTULO IV",
+      "fecha_actualizacion": "19850620",
+      "archivo": "tiv.md",
+      "fecha_version": "19850620",
+      "hash": "4e9ff5c83db218ce",
+      "version_futura": null
+    },
+    {
+      "id": "adoscientosuno",
+      "titulo": "Artículo doscientos uno",
+      "fecha_actualizacion": "20110129",
+      "archivo": "adoscientosuno.md",
+      "fecha_version": "20110129",
+      "hash": "c4e88384b3678e1e",
+      "version_futura": null
+    },
+    {
+      "id": "tv",
+      "titulo": "TÍTULO V",
+      "fecha_actualizacion": "19850620",
+      "archivo": "tv.md",
+      "fecha_version": "19850620",
+      "hash": "65a6cf113d53109b",
+      "version_futura": null
+    },
+    {
+      "id": "cprimero-4",
+      "titulo": "CAPÍTULO PRIMERO",
+      "fecha_actualizacion": "19850620",
+      "archivo": "cprimero-4.md",
+      "fecha_version": "19850620",
+      "hash": "88f001d2e6b8cd9f",
+      "version_futura": null
+    },
+    {
+      "id": "adoscientosdos",
+      "titulo": "Artículo doscientos dos",
+      "fecha_actualizacion": "19850620",
+      "archivo": "adoscientosdos.md",
+      "fecha_version": "19850620",
+      "hash": "69b231a91dd991a8",
+      "version_futura": null
+    },
+    {
+      "id": "cii-4",
+      "titulo": "CAPÍTULO II",
+      "fecha_actualizacion": "19850620",
+      "archivo": "cii-4.md",
+      "fecha_version": "19850620",
+      "hash": "c9a738197c8f96b2",
+      "version_futura": null
+    },
+    {
+      "id": "adoscientostres",
+      "titulo": "Artículo doscientos tres",
+      "fecha_actualizacion": "20110129",
+      "archivo": "adoscientostres.md",
+      "fecha_version": "20110129",
+      "hash": "5c6196770eee88c3",
+      "version_futura": null
+    },
+    {
+      "id": "ciii-4",
+      "titulo": "CAPÍTULO III",
+      "fecha_actualizacion": "19850620",
+      "archivo": "ciii-4.md",
+      "fecha_version": "19850620",
+      "hash": "a9ab5590bc25e77a",
+      "version_futura": null
+    },
+    {
+      "id": "adoscientoscuatro",
+      "titulo": "Artículo doscientos cuatro",
+      "fecha_actualizacion": "19850620",
+      "archivo": "adoscientoscuatro.md",
+      "fecha_version": "19850620",
+      "hash": "ed2eeece37bad949",
+      "version_futura": null
+    },
+    {
+      "id": "adoscientoscinco",
+      "titulo": "Artículo doscientos cinco",
+      "fecha_actualizacion": "20110129",
+      "archivo": "adoscientoscinco.md",
+      "fecha_version": "20070621",
+      "hash": "92f202dc9e1f224f",
+      "version_futura": null
+    },
+    {
+      "id": "adoscientosseis",
+      "titulo": "Artículo doscientos seis",
+      "fecha_actualizacion": "20240802",
+      "archivo": "adoscientosseis.md",
+      "fecha_version": "20240802",
+      "hash": "a8b7fe36c3f388ff",
+      "version_futura": null
+    },
+    {
+      "id": "adoscientossiete",
+      "titulo": "Artículo doscientos siete",
+      "fecha_actualizacion": "19990422",
+      "archivo": "adoscientossiete.md",
+      "fecha_version": "19990422",
+      "hash": "f495bbadab253336",
+      "version_futura": null
+    },
+    {
+      "id": "adoscientosocho",
+      "titulo": "Artículo doscientos ocho",
+      "fecha_actualizacion": "19850620",
+      "archivo": "adoscientosocho.md",
+      "fecha_version": "19850620",
+      "hash": "c6ab1a4524895e9b",
+      "version_futura": null
+    },
+    {
+      "id": "adoscientosnueve",
+      "titulo": "Artículo doscientos nueve",
+      "fecha_actualizacion": "20110129",
+      "archivo": "adoscientosnueve.md",
+      "fecha_version": "20110129",
+      "hash": "0ecff455f960ae15",
+      "version_futura": null
+    },
+    {
+      "id": "tvi",
+      "titulo": "TÍTULO VI",
+      "fecha_actualizacion": "19870403",
+      "archivo": "tvi.md",
+      "fecha_version": "19870403",
+      "hash": "239b9e4849c4b380",
+      "version_futura": null
+    },
+    {
+      "id": "ci",
+      "titulo": "CAPÍTULO I",
+      "fecha_actualizacion": "19940331",
+      "archivo": "ci.md",
+      "fecha_version": "19940331",
+      "hash": "0e4e4e6dadf8a8a0",
+      "version_futura": null
+    },
+    {
+      "id": "adoscientosdiez",
+      "titulo": "Artículo doscientos diez",
+      "fecha_actualizacion": "19940331",
+      "archivo": "adoscientosdiez.md",
+      "fecha_version": "19940331",
+      "hash": "259892b42fb82cff",
+      "version_futura": null
+    },
+    {
+      "id": "cii-5",
+      "titulo": "CAPÍTULO II",
+      "fecha_actualizacion": "19940331",
+      "archivo": "cii-5.md",
+      "fecha_version": "19940331",
+      "hash": "85f0626b436bab75",
+      "version_futura": null
+    },
+    {
+      "id": "adoscientosdiezbis",
+      "titulo": "Artículo doscientos diez bis",
+      "fecha_actualizacion": "19940331",
+      "archivo": "adoscientosdiezbis.md",
+      "fecha_version": "19940331",
+      "hash": "898f8bb31a1d2ad4",
+      "version_futura": null
+    },
+    {
+      "id": "cii-6",
+      "titulo": "CAPÍTULO II",
+      "fecha_actualizacion": "19870403",
+      "archivo": "cii-6.md",
+      "fecha_version": "19870403",
+      "hash": "9abc17c316956f71",
+      "version_futura": null
+    },
+    {
+      "id": "ciii-5",
+      "titulo": "CAPÍTULO III",
+      "fecha_actualizacion": "19940331",
+      "archivo": "ciii-5.md",
+      "fecha_version": "19940331",
+      "hash": "a7bd2a5771c40e5b",
+      "version_futura": null
+    },
+    {
+      "id": "adoscientosonce",
+      "titulo": "Artículo doscientos once",
+      "fecha_actualizacion": "20110129",
+      "archivo": "adoscientosonce.md",
+      "fecha_version": "20110129",
+      "hash": "c1131887bc7f9d1f",
+      "version_futura": null
+    },
+    {
+      "id": "adoscientosdoce",
+      "titulo": "Artículo doscientos doce",
+      "fecha_actualizacion": "19910314",
+      "archivo": "adoscientosdoce.md",
+      "fecha_version": "19910314",
+      "hash": "3bc6285584bc5c67",
+      "version_futura": null
+    },
+    {
+      "id": "adoscientostrece",
+      "titulo": "Artículo doscientos trece",
+      "fecha_actualizacion": "19910314",
+      "archivo": "adoscientostrece.md",
+      "fecha_version": "19910314",
+      "hash": "daa9693db04e2d30",
+      "version_futura": null
+    },
+    {
+      "id": "ciii-6",
+      "titulo": "CAPÍTULO III",
+      "fecha_actualizacion": "19870403",
+      "archivo": "ciii-6.md",
+      "fecha_version": "19870403",
+      "hash": "d6e4d1667ac22ad5",
+      "version_futura": null
+    },
+    {
+      "id": "civ-4",
+      "titulo": "CAPÍTULO IV",
+      "fecha_actualizacion": "19940331",
+      "archivo": "civ-4.md",
+      "fecha_version": "19940331",
+      "hash": "f3467944801c88a2",
+      "version_futura": null
+    },
+    {
+      "id": "adoscientoscatorce",
+      "titulo": "Artículo doscientos catorce",
+      "fecha_actualizacion": "19870403",
+      "archivo": "adoscientoscatorce.md",
+      "fecha_version": "19870403",
+      "hash": "a11ee9cb2893f2de",
+      "version_futura": null
+    },
+    {
+      "id": "adoscientosquince",
+      "titulo": "Artículo doscientos quince",
+      "fecha_actualizacion": "20031129",
+      "archivo": "adoscientosquince.md",
+      "fecha_version": "20031129",
+      "hash": "4ea62ff27af2ceb5",
+      "version_futura": null
+    },
+    {
+      "id": "adoscientosdieciseis",
+      "titulo": "Artículo doscientos dieciséis",
+      "fecha_actualizacion": "19870403",
+      "archivo": "adoscientosdieciseis.md",
+      "fecha_version": "19870403",
+      "hash": "f876a274645d13a9",
+      "version_futura": null
+    },
+    {
+      "id": "adoscientosdiecisiete",
+      "titulo": "Artículo doscientos diecisiete",
+      "fecha_actualizacion": "19870403",
+      "archivo": "adoscientosdiecisiete.md",
+      "fecha_version": "19870403",
+      "hash": "5beef3d03ecc5318",
+      "version_futura": null
+    },
+    {
+      "id": "civ-5",
+      "titulo": "CAPÍTULO IV",
+      "fecha_actualizacion": "19870403",
+      "archivo": "civ-5.md",
+      "fecha_version": "19870403",
+      "hash": "e3cf98a9708e2f5f",
+      "version_futura": null
+    },
+    {
+      "id": "cv-4",
+      "titulo": "CAPÍTULO V",
+      "fecha_actualizacion": "19940331",
+      "archivo": "cv-4.md",
+      "fecha_version": "19940331",
+      "hash": "b513158475143af8",
+      "version_futura": null
+    },
+    {
+      "id": "adoscientosdieciocho",
+      "titulo": "Artículo doscientos dieciocho",
+      "fecha_actualizacion": "19870403",
+      "archivo": "adoscientosdieciocho.md",
+      "fecha_version": "19870403",
+      "hash": "127dde834a592721",
+      "version_futura": null
+    },
+    {
+      "id": "cv-5",
+      "titulo": "CAPÍTULO V",
+      "fecha_actualizacion": "19870403",
+      "archivo": "cv-5.md",
+      "fecha_version": "19870403",
+      "hash": "94c964e19e6b3829",
+      "version_futura": null
+    },
+    {
+      "id": "cvi-4",
+      "titulo": "CAPÍTULO VI",
+      "fecha_actualizacion": "19940331",
+      "archivo": "cvi-4.md",
+      "fecha_version": "19940331",
+      "hash": "7a66d26354131b3a",
+      "version_futura": null
+    },
+    {
+      "id": "si-8",
+      "titulo": "SECCIÓN I",
+      "fecha_actualizacion": "19870403",
+      "archivo": "si-8.md",
+      "fecha_version": "19870403",
+      "hash": "419340d5eeece447",
+      "version_futura": null
+    },
+    {
+      "id": "adoscientosdiecinueve",
+      "titulo": "Artículo doscientos diecinueve",
+      "fecha_actualizacion": "19870403",
+      "archivo": "adoscientosdiecinueve.md",
+      "fecha_version": "19870403",
+      "hash": "d5a1f7a655dac49e",
+      "version_futura": null
+    },
+    {
+      "id": "sii-8",
+      "titulo": "SECCIÓN II",
+      "fecha_actualizacion": "19870403",
+      "archivo": "sii-8.md",
+      "fecha_version": "19870403",
+      "hash": "579943fecc68ea52",
+      "version_futura": null
+    },
+    {
+      "id": "adoscientosveinte",
+      "titulo": "Artículo doscientos veinte",
+      "fecha_actualizacion": "20031129",
+      "archivo": "adoscientosveinte.md",
+      "fecha_version": "20031129",
+      "hash": "03192b48e62a556c",
+      "version_futura": null
+    },
+    {
+      "id": "adoscientosveintebis",
+      "titulo": "Artículo doscientos veinte bis",
+      "fecha_actualizacion": "19940331",
+      "archivo": "adoscientosveintebis.md",
+      "fecha_version": "19940331",
+      "hash": "d042ef6b23bfc4ec",
+      "version_futura": null
+    },
+    {
+      "id": "siii-8",
+      "titulo": "SECCIÓN III",
+      "fecha_actualizacion": "19870403",
+      "archivo": "siii-8.md",
+      "fecha_version": "19870403",
+      "hash": "fada938dd5a116a3",
+      "version_futura": null
+    },
+    {
+      "id": "adoscientosveintiuno",
+      "titulo": "Artículo doscientos veintiuno",
+      "fecha_actualizacion": "19870403",
+      "archivo": "adoscientosveintiuno.md",
+      "fecha_version": "19870403",
+      "hash": "2136ec71282a71e1",
+      "version_futura": null
+    },
+    {
+      "id": "adoscientosveintidos",
+      "titulo": "Artículo doscientos veintidos",
+      "fecha_actualizacion": "19870403",
+      "archivo": "adoscientosveintidos.md",
+      "fecha_version": "19870403",
+      "hash": "44de53290232c2cb",
+      "version_futura": null
+    },
+    {
+      "id": "siv-7",
+      "titulo": "SECCIÓN IV",
+      "fecha_actualizacion": "19870403",
+      "archivo": "siv-7.md",
+      "fecha_version": "19870403",
+      "hash": "c3fb4cad54ad5d0e",
+      "version_futura": null
+    },
+    {
+      "id": "adoscientosveintitres",
+      "titulo": "Artículo doscientos veintitrés",
+      "fecha_actualizacion": "19870403",
+      "archivo": "adoscientosveintitres.md",
+      "fecha_version": "19870403",
+      "hash": "ff8027be873f2a69",
+      "version_futura": null
+    },
+    {
+      "id": "adoscientosveinticuatro",
+      "titulo": "Artículo doscientos veinticuatro",
+      "fecha_actualizacion": "19870403",
+      "archivo": "adoscientosveinticuatro.md",
+      "fecha_version": "19870403",
+      "hash": "257647bab8fb5566",
+      "version_futura": null
+    },
+    {
+      "id": "sv-3",
+      "titulo": "SECCIÓN V",
+      "fecha_actualizacion": "19870403",
+      "archivo": "sv-3.md",
+      "fecha_version": "19870403",
+      "hash": "e529a03686dc42f2",
+      "version_futura": null
+    },
+    {
+      "id": "adoscientosveinticinco",
+      "titulo": "Artículo doscientos veinticinco",
+      "fecha_actualizacion": "19870403",
+      "archivo": "adoscientosveinticinco.md",
+      "fecha_version": "19870403",
+      "hash": "5c3560d5e129a6c0",
+      "version_futura": null
+    },
+    {
+      "id": "cvi-5",
+      "titulo": "CAPÍTULO VI",
+      "fecha_actualizacion": "19870403",
+      "archivo": "cvi-5.md",
+      "fecha_version": "19870403",
+      "hash": "8e9e20e80a625c89",
+      "version_futura": null
+    },
+    {
+      "id": "cvii-3",
+      "titulo": "CAPÍTULO VII",
+      "fecha_actualizacion": "19940331",
+      "archivo": "cvii-3.md",
+      "fecha_version": "19940331",
+      "hash": "7333449eae6a50f8",
+      "version_futura": null
+    },
+    {
+      "id": "adoscientosveintiseis",
+      "titulo": "Artículo doscientos veintiséis",
+      "fecha_actualizacion": "19870403",
+      "archivo": "adoscientosveintiseis.md",
+      "fecha_version": "19870403",
+      "hash": "489f695a7aca3c17",
+      "version_futura": null
+    },
+    {
+      "id": "adoscientosveintisiete",
+      "titulo": "Artículo doscientos veintisiete",
+      "fecha_actualizacion": "20150331",
+      "archivo": "adoscientosveintisiete.md",
+      "fecha_version": "20150331",
+      "hash": "201b1285ea9c62ab",
+      "version_futura": null
+    },
+    {
+      "id": "primera",
+      "titulo": "Disposición adicional primera",
+      "fecha_actualizacion": "20110129",
+      "archivo": "primera.md",
+      "fecha_version": "20110129",
+      "hash": "a0f1b52cdd029f20",
+      "version_futura": null
+    },
+    {
+      "id": "segunda",
+      "titulo": "Disposición adicional segunda",
+      "fecha_actualizacion": "19850620",
+      "archivo": "segunda.md",
+      "fecha_version": "19850620",
+      "hash": "c52dfbccc51667af",
+      "version_futura": null
+    },
+    {
+      "id": "tercera",
+      "titulo": "Disposición adicional tercera",
+      "fecha_actualizacion": "19850620",
+      "archivo": "tercera.md",
+      "fecha_version": "19850620",
+      "hash": "244821778fc438a2",
+      "version_futura": null
+    },
+    {
+      "id": "cuarta",
+      "titulo": "Disposición adicional cuarta",
+      "fecha_actualizacion": "19850620",
+      "archivo": "cuarta.md",
+      "fecha_version": "19850620",
+      "hash": "2497f8aea9b72f40",
+      "version_futura": null
+    },
+    {
+      "id": "quinta",
+      "titulo": "Disposición adicional quinta",
+      "fecha_actualizacion": "19980616",
+      "archivo": "quinta.md",
+      "fecha_version": "19980616",
+      "hash": "fe4bd24813e6aafa",
+      "version_futura": null
+    },
+    {
+      "id": "sexta",
+      "titulo": "Disposición adicional sexta",
+      "fecha_actualizacion": "20030311",
+      "archivo": "sexta.md",
+      "fecha_version": "20030311",
+      "hash": "04e207d1552fb5f5",
+      "version_futura": null
+    },
+    {
+      "id": "septima-2",
+      "titulo": "Disposición adicional séptima",
+      "fecha_actualizacion": "20161101",
+      "archivo": "septima-2.md",
+      "fecha_version": "20161101",
+      "hash": "7772b665d6958c2e",
+      "version_futura": null
+    },
+    {
+      "id": "oc",
+      "titulo": "Disposición adicional octava",
+      "fecha_actualizacion": "20181206",
+      "archivo": "oc.md",
+      "fecha_version": "20181206",
+      "hash": "d6b3d8ac8d8dc9fc",
+      "version_futura": null
+    },
+    {
+      "id": "primera-2",
+      "titulo": "Disposición transitoria primera",
+      "fecha_actualizacion": "19850620",
+      "archivo": "primera-2.md",
+      "fecha_version": "19850620",
+      "hash": "be56868d4a44f0a1",
+      "version_futura": null
+    },
+    {
+      "id": "segunda-2",
+      "titulo": "Disposición transitoria segunda",
+      "fecha_actualizacion": "19850620",
+      "archivo": "segunda-2.md",
+      "fecha_version": "19850620",
+      "hash": "c722b271b72dbed0",
+      "version_futura": null
+    },
+    {
+      "id": "tercera-2",
+      "titulo": "Disposición transitoria tercera",
+      "fecha_actualizacion": "19850620",
+      "archivo": "tercera-2.md",
+      "fecha_version": "19850620",
+      "hash": "05929c6cf5ee9448",
+      "version_futura": null
+    },
+    {
+      "id": "cuarta-2",
+      "titulo": "Disposición transitoria cuarta",
+      "fecha_actualizacion": "19850620",
+      "archivo": "cuarta-2.md",
+      "fecha_version": "19850620",
+      "hash": "351f418cfffe411b",
+      "version_futura": null
+    },
+    {
+      "id": "quinta-2",
+      "titulo": "Disposición transitoria quinta",
+      "fecha_actualizacion": "19850620",
+      "archivo": "quinta-2.md",
+      "fecha_version": "19850620",
+      "hash": "ad3d1191908396af",
+      "version_futura": null
+    },
+    {
+      "id": "sexta-2",
+      "titulo": "Disposición transitoria sexta",
+      "fecha_actualizacion": "19870403",
+      "archivo": "sexta-2.md",
+      "fecha_version": "19870403",
+      "hash": "3c2cbe95df3762e4",
+      "version_futura": null
+    },
+    {
+      "id": "septima",
+      "titulo": "Disposición transitoria séptima",
+      "fecha_actualizacion": "20070323",
+      "archivo": "septima.md",
+      "fecha_version": "20070323",
+      "hash": "b44f61d70bf72899",
+      "version_futura": null
+    },
+    {
+      "id": "octava",
+      "titulo": "Disposición transitoria octava",
+      "fecha_actualizacion": "20110129",
+      "archivo": "octava.md",
+      "fecha_version": "20110129",
+      "hash": "a99526ef4c75c986",
+      "version_futura": null
+    },
+    {
+      "id": "dd",
+      "titulo": "Disposición derogatoria",
+      "fecha_actualizacion": "19850620",
+      "archivo": "dd.md",
+      "fecha_version": "19850620",
+      "hash": "a5b4e7c18b3ef168",
+      "version_futura": null
+    },
+    {
+      "id": "df",
+      "titulo": "Disposición final",
+      "fecha_actualizacion": "19850620",
+      "archivo": "df.md",
+      "fecha_version": "19850620",
+      "hash": "626f51c35354d436",
+      "version_futura": null
+    },
+    {
+      "id": "firma",
+      "titulo": "",
+      "fecha_actualizacion": "19850620",
+      "archivo": "firma.md",
+      "fecha_version": "19850620",
+      "hash": "4fb4d4e3c1ad0a85",
+      "version_futura": null
+    }
+  ]
+}

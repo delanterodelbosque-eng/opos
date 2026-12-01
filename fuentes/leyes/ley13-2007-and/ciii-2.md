@@ -1,0 +1,12 @@
+---
+norma: ley13-2007-and
+boe_id: BOE-A-2008-2493
+bloque: ciii-2
+titulo: CAPÍTULO III
+fecha_version: 20071218
+norma_modificadora: BOE-A-2008-2493
+url: https://www.boe.es/buscar/act.php?id=BOE-A-2008-2493#ciii-2
+---
+CAPÍTULO III
+
+Ámbito de la salud

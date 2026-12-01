@@ -1,0 +1,19 @@
+[
+  {
+    "id": "GEN-dipucadiz_admin-E28-020",
+    "alegacion": {
+      "motivo": "El art. 8.1.a) de la Ley 19/2013 dice que la publicación de los contratos menores «podrá realizarse trimestralmente». Es una facultad que fija un intervalo máximo, no una periodicidad obligatoria. Publicar mensualmente también está permitido, porque cumple con más holgura el mandato de publicidad activa. Con el enunciado «podrá realizarse», la opción a) (Mensualmente) es también defendible y hay dos respuestas válidas. La opción d) solo es la única correcta si se pregunta por el intervalo máximo que admite la ley.",
+      "opcion_alternativa": "a",
+      "reformulacion": {
+        "enunciado": "En materia de publicidad activa, según el artículo 8.1.a) de la Ley 19/2013, ¿cuál es el intervalo máximo que puede transcurrir entre las publicaciones de la información relativa a los contratos menores?",
+        "opciones": {
+          "a": "Un mes.",
+          "b": "Seis meses.",
+          "c": "Un año.",
+          "d": "Tres meses."
+        },
+        "correcta": "d"
+      }
+    }
+  }
+]

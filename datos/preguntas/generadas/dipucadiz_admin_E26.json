@@ -1,0 +1,1027 @@
+[
+  {
+    "id": "GEN-dipucadiz_admin-E26-001",
+    "origen": "generada",
+    "enunciado": "Conforme al Reglamento General de Protección de Datos, el responsable facilitará al interesado información relativa a sus actuaciones sobre una solicitud de ejercicio de los derechos de acceso, rectificación, supresión, limitación, portabilidad u oposición, en cualquier caso, en el plazo de:",
+    "opciones": {
+      "a": "Diez días hábiles a partir de la recepción de la solicitud, prorrogable otros diez días hábiles.",
+      "b": "Un mes a partir de la recepción de la solicitud, prorrogable otros dos meses en caso necesario.",
+      "c": "Un mes a partir de la recepción de la solicitud, prorrogable una sola vez por otro mes más si fuera necesario.",
+      "d": "Tres meses a partir de la recepción de la solicitud, sin posibilidad de prórroga alguna."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 12.3 RGPD fija el plazo de un mes a partir de la recepción de la solicitud, que «podrá prorrogarse otros dos meses en caso necesario, teniendo en cuenta la complejidad y el número de solicitudes». La prórroga debe comunicarse al interesado dentro del primer mes, indicando los motivos de la dilación.",
+    "explicacion_opciones": {
+      "a": "El RGPD no fija plazos en días hábiles: el plazo es de un mes, prorrogable otros dos meses (art. 12.3).",
+      "c": "La prórroga no es de un mes sino de otros dos meses (art. 12.3 RGPD).",
+      "d": "El plazo es de un mes, no de tres, y sí admite prórroga de otros dos meses (art. 12.3 RGPD)."
+    },
+    "referencias": [
+      {
+        "norma": "rgpd",
+        "articulo": "12",
+        "apartado": "3",
+        "version_boe": "20261130"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E26"
+      ],
+      "dipucadiz_aux_44": [
+        "E13"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "rgpd art. 12.3: un mes, prorrogable otros dos meses; c (un mes más) falso",
+      "texto_comprobado": "rgpd art. 12.3 (versión 20261130)",
+      "nivel": "normal",
+      "huella": "7fdd3525556c3422"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E26-002",
+    "origen": "generada",
+    "enunciado": "El 10 de marzo de 2026 un vecino ejerció ante la Diputación su derecho de acceso y fue atendido. El 2 de julio de 2026 vuelve a solicitar el acceso a los mismos datos sin alegar causa legítima alguna. Conforme al artículo 13.3 de la Ley Orgánica 3/2018, a efectos del artículo 12.5 del Reglamento (UE) 2016/679, la nueva solicitud:",
+    "opciones": {
+      "a": "Podrá considerarse repetitiva, al ejercerse el derecho en más de una ocasión durante el plazo de seis meses.",
+      "b": "No podrá considerarse repetitiva, pues solo lo es el ejercicio del derecho en más de dos ocasiones en el mismo año natural.",
+      "c": "No podrá considerarse repetitiva, puesto que han transcurrido más de tres meses desde la primera solicitud de acceso.",
+      "d": "Deberá atenderse en todo caso de forma gratuita, ya que la Ley Orgánica 3/2018 no admite excepciones a la gratuidad."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 13.3 LOPDGDD permite considerar repetitivo, a los efectos del art. 12.5 RGPD, el ejercicio del derecho de acceso «en más de una ocasión durante el plazo de seis meses, a menos que exista causa legítima para ello». Entre el 10 de marzo y el 2 de julio de 2026 no han transcurrido seis meses (se cumplirían el 10 de septiembre) y no se alega causa legítima, de modo que la solicitud puede considerarse repetitiva.",
+    "explicacion_opciones": {
+      "b": "La ley no habla de dos ocasiones en el año natural, sino de más de una ocasión durante el plazo de seis meses (art. 13.3 LOPDGDD).",
+      "c": "El plazo de referencia es de seis meses, no de tres (art. 13.3 LOPDGDD); el 2 de julio está dentro de ese plazo.",
+      "d": "La gratuidad del art. 12.7 LOPDGDD se establece «sin perjuicio» de los arts. 12.5 y 15.3 RGPD y 13.3 y 13.4 LOPDGDD, que sí permiten excepciones."
+    },
+    "referencias": [
+      {
+        "norma": "lopdgdd",
+        "articulo": "13",
+        "apartado": "3",
+        "version_boe": "20181206"
+      },
+      {
+        "norma": "rgpd",
+        "articulo": "12",
+        "apartado": "5",
+        "version_boe": "20261130"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E26"
+      ],
+      "dipucadiz_aux_44": [
+        "E13"
+      ]
+    },
+    "dificultad": 3,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "lopdgdd art. 13.3: repetitivo si más de una vez en seis meses salvo causa legítima; 10-mar a 2-jul = menos de 6 meses; rgpd 12.5 admite excepciones a gratuidad",
+      "texto_comprobado": "lopdgdd art. 13.3 (20181206); rgpd art. 12.5 (20261130)",
+      "nivel": "normal",
+      "huella": "c5ff049502e48e50"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E26-003",
+    "origen": "generada",
+    "enunciado": "Si el responsable obtiene los datos personales de una persona a través de un tercero, y no va a utilizarlos para comunicarse con ella ni a comunicarlos a otro destinatario, el RGPD le obliga a facilitarle la información sobre el tratamiento:",
+    "opciones": {
+      "a": "En el momento mismo en que se obtengan los datos personales, sin que quepa demorarla.",
+      "b": "Dentro de los diez días siguientes a la obtención de los datos personales del interesado.",
+      "c": "Dentro de un plazo razonable una vez obtenidos los datos, y a más tardar dentro de un mes.",
+      "d": "Dentro de un plazo razonable una vez obtenidos los datos, y a más tardar dentro de tres meses."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 14.3.a) RGPD dispone que la información se facilitará «dentro de un plazo razonable, una vez obtenidos los datos personales, y a más tardar dentro de un mes». Las letras b) y c) del mismo apartado (primera comunicación con el interesado o primera comunicación a otro destinatario) quedan excluidas por el enunciado.",
+    "explicacion_opciones": {
+      "a": "Informar «en el momento en que se obtengan» es la regla del art. 13.1 para los datos obtenidos del propio interesado, no la del art. 14.3.a).",
+      "b": "El art. 14.3.a) no fija diez días, sino un plazo razonable de, a más tardar, un mes.",
+      "d": "El límite máximo es de un mes, no de tres meses (art. 14.3.a RGPD)."
+    },
+    "referencias": [
+      {
+        "norma": "rgpd",
+        "articulo": "14",
+        "apartado": "3.a",
+        "version_boe": "20261130"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E26"
+      ],
+      "dipucadiz_aux_44": [
+        "E13"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "rgpd art. 14.3.a: plazo razonable y a más tardar un mes; las letras b y c del 14.3 no concurren por el enunciado",
+      "texto_comprobado": "rgpd art. 14.3 (20261130)",
+      "nivel": "normal",
+      "huella": "5ac1d938486caeef"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E26-004",
+    "origen": "generada",
+    "enunciado": "¿Cuál de las siguientes informaciones exige el RGPD únicamente cuando los datos personales se han obtenido de una fuente distinta del propio interesado?",
+    "opciones": {
+      "a": "La identidad y los datos de contacto del responsable y, en su caso, de su representante.",
+      "b": "El derecho a presentar una reclamación ante una autoridad de control.",
+      "c": "Los datos de contacto del delegado de protección de datos, en su caso.",
+      "d": "La fuente de la que proceden los datos personales y, en su caso, si son de acceso público."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 14.2.f) RGPD obliga a informar de «la fuente de la que proceden los datos personales y, en su caso, si proceden de fuentes de acceso público». El art. 13 no lo incluye, lógicamente, porque en ese caso los datos proceden del propio interesado.",
+    "explicacion_opciones": {
+      "a": "La identidad y datos de contacto del responsable figuran en ambos artículos: art. 13.1.a) y art. 14.1.a).",
+      "b": "El derecho a reclamar ante la autoridad de control figura en ambos: art. 13.2.d) y art. 14.2.e).",
+      "c": "Los datos de contacto del delegado de protección de datos figuran en ambos: art. 13.1.b) y art. 14.1.b)."
+    },
+    "referencias": [
+      {
+        "norma": "rgpd",
+        "articulo": "14",
+        "apartado": "2.f",
+        "version_boe": "20261130"
+      },
+      {
+        "norma": "rgpd",
+        "articulo": "13",
+        "version_boe": "20261130"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E26"
+      ],
+      "dipucadiz_aux_44": [
+        "E13"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "rgpd art. 14.2.f: fuente de los datos solo en art. 14; a, b y c figuran también en art. 13",
+      "texto_comprobado": "rgpd arts. 13 y 14 (20261130)",
+      "nivel": "normal",
+      "huella": "d5e1c873eadc90ad"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E26-005",
+    "origen": "generada",
+    "enunciado": "¿En cuál de las siguientes bases de licitud del RGPD queda excluido el tratamiento realizado por las autoridades públicas en el ejercicio de sus funciones?",
+    "opciones": {
+      "a": "Que el tratamiento sea necesario para el cumplimiento de una obligación legal aplicable al responsable.",
+      "b": "Que el tratamiento sea necesario para proteger intereses vitales del interesado o de otra persona física.",
+      "c": "Que el tratamiento sea necesario para la satisfacción de intereses legítimos del responsable o de un tercero.",
+      "d": "Que el tratamiento sea necesario para cumplir una misión realizada en interés público o en el ejercicio de poderes públicos."
+    },
+    "correcta": "c",
+    "explicacion": "El último párrafo del art. 6.1 RGPD establece que «lo dispuesto en la letra f) del párrafo primero no será de aplicación al tratamiento realizado por las autoridades públicas en el ejercicio de sus funciones». La letra f) es la del interés legítimo perseguido por el responsable o por un tercero.",
+    "explicacion_opciones": {
+      "a": "La obligación legal (art. 6.1.c) sí es una base válida para las autoridades públicas; la exclusión solo afecta a la letra f).",
+      "b": "La protección de intereses vitales (art. 6.1.d) no está excluida para las autoridades públicas; solo lo está la letra f).",
+      "d": "La misión de interés público o el ejercicio de poderes públicos (art. 6.1.e) es precisamente la base típica de las Administraciones; solo se excluye la letra f)."
+    },
+    "referencias": [
+      {
+        "norma": "rgpd",
+        "articulo": "6",
+        "apartado": "1.f",
+        "version_boe": "20261130"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E26"
+      ],
+      "dipucadiz_aux_44": [
+        "E13"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "rgpd art. 6.1 último párrafo: letra f) no aplicable a autoridades públicas en el ejercicio de sus funciones",
+      "texto_comprobado": "rgpd art. 6.1 (20261130)",
+      "nivel": "normal",
+      "huella": "3bc5208a8fe783e2"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E26-006",
+    "origen": "generada",
+    "enunciado": "Según el artículo 8.2 de la Ley Orgánica 3/2018, el tratamiento de datos personales solo podrá considerarse fundado en el cumplimiento de una misión realizada en interés público o en el ejercicio de poderes públicos conferidos al responsable cuando:",
+    "opciones": {
+      "a": "Así lo autorice previamente la Agencia Española de Protección de Datos o la autoridad autonómica.",
+      "b": "Derive de una competencia atribuida por una norma con rango de ley.",
+      "c": "Derive de una competencia atribuida por cualquier disposición general, incluidas las ordenanzas locales.",
+      "d": "Conste además el consentimiento expreso del afectado para cada una de las finalidades."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 8.2 LOPDGDD exige que ese tratamiento «derive de una competencia atribuida por una norma con rango de ley».",
+    "explicacion_opciones": {
+      "a": "El art. 8.2 no exige autorización previa de ninguna autoridad de protección de datos; exige una competencia atribuida por norma con rango de ley.",
+      "c": "No basta cualquier disposición general: la competencia debe atribuirla una norma con rango de ley (art. 8.2 LOPDGDD).",
+      "d": "La misión de interés público es una base de licitud distinta del consentimiento (art. 6.1 RGPD); el art. 8.2 no exige además consentimiento."
+    },
+    "referencias": [
+      {
+        "norma": "lopdgdd",
+        "articulo": "8",
+        "apartado": "2",
+        "version_boe": "20181206"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E26"
+      ],
+      "dipucadiz_aux_44": [
+        "E13"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "lopdgdd art. 8.2: competencia atribuida por norma con rango de ley",
+      "texto_comprobado": "lopdgdd art. 8.2 (20181206)",
+      "nivel": "normal",
+      "huella": "f641b172d53b624d"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E26-007",
+    "origen": "generada",
+    "enunciado": "En el ejercicio del derecho de acceso, el responsable facilitará al interesado una copia de los datos personales objeto de tratamiento. Por cualquier otra copia que este solicite, según el RGPD, el responsable:",
+    "opciones": {
+      "a": "No podrá cobrar cantidad alguna, porque toda actuación en materia de derechos es gratuita.",
+      "b": "Podrá percibir un canon razonable basado en los costes administrativos.",
+      "c": "Podrá exigir la tasa que fije la ordenanza fiscal de la entidad responsable.",
+      "d": "Deberá negarse a facilitarla, al tratarse de una solicitud excesiva por su reiteración."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 15.3 RGPD dispone que «el responsable del tratamiento facilitará una copia de los datos personales objeto de tratamiento» y que «podrá percibir por cualquier otra copia solicitada por el interesado un canon razonable basado en los costes administrativos».",
+    "explicacion_opciones": {
+      "a": "La gratuidad tiene excepciones: el propio art. 15.3 RGPD permite un canon razonable por las copias adicionales.",
+      "c": "El art. 15.3 RGPD habla de un canon razonable basado en los costes administrativos, no de una tasa fijada por ordenanza fiscal.",
+      "d": "El art. 15.3 RGPD no obliga a negarse; permite cobrar un canon razonable por cualquier otra copia."
+    },
+    "referencias": [
+      {
+        "norma": "rgpd",
+        "articulo": "15",
+        "apartado": "3",
+        "version_boe": "20261130"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E26"
+      ],
+      "dipucadiz_aux_44": [
+        "E13"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "rgpd art. 15.3: canon razonable por copias adicionales",
+      "texto_comprobado": "rgpd art. 15.3 (20261130)",
+      "nivel": "normal",
+      "huella": "919cbacfe037cb10"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E26-008",
+    "origen": "generada",
+    "enunciado": "El Reglamento General de Protección de Datos exceptúa del derecho de supresión el tratamiento que sea necesario:",
+    "opciones": {
+      "a": "Para ejercer el derecho a la libertad de expresión e información.",
+      "b": "Para el cumplimiento de una misión realizada en interés público o en el ejercicio de poderes públicos conferidos al responsable.",
+      "c": "Para la formulación, el ejercicio o la defensa de reclamaciones.",
+      "d": "Todas las respuestas anteriores son correctas."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 17.3 RGPD excluye la aplicación de los apartados 1 y 2 (supresión) cuando el tratamiento sea necesario, entre otros supuestos, para ejercer el derecho a la libertad de expresión e información (letra a), para el cumplimiento de una obligación legal o de una misión realizada en interés público o en el ejercicio de poderes públicos (letra b) y para la formulación, el ejercicio o la defensa de reclamaciones (letra e). Las tres opciones son correctas.",
+    "explicacion_opciones": {
+      "a": "Es correcta (art. 17.3.a RGPD), pero también lo son b) y c), por lo que la respuesta completa es d).",
+      "b": "Es correcta (art. 17.3.b RGPD), pero también lo son a) y c), por lo que la respuesta completa es d).",
+      "c": "Es correcta (art. 17.3.e RGPD), pero también lo son a) y b), por lo que la respuesta completa es d)."
+    },
+    "referencias": [
+      {
+        "norma": "rgpd",
+        "articulo": "17",
+        "apartado": "3",
+        "version_boe": "20261130"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E26"
+      ],
+      "dipucadiz_aux_44": [
+        "E13"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "rgpd art. 17.3.a, b y e: las tres opciones son excepciones literales; d (todas) correcta y es el único comodín",
+      "texto_comprobado": "rgpd art. 17.3 (20261130)",
+      "nivel": "normal",
+      "huella": "40a4a035a4bcfd60"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E26-009",
+    "origen": "generada",
+    "enunciado": "Una usuaria de un servicio de la Diputación impugna la exactitud de la dirección postal que consta en la base de datos del servicio. Según el RGPD, durante un plazo que permita al responsable verificar la exactitud de los datos, la interesada tendrá derecho a obtener:",
+    "opciones": {
+      "a": "La supresión de todos sus datos personales del fichero del servicio.",
+      "b": "La portabilidad de sus datos a otro responsable del tratamiento.",
+      "c": "La limitación del tratamiento de sus datos.",
+      "d": "La oposición al tratamiento por motivos de su situación particular."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 18.1.a) RGPD reconoce el derecho a obtener la limitación del tratamiento cuando «el interesado impugne la exactitud de los datos personales, durante un plazo que permita al responsable verificar la exactitud de los mismos».",
+    "explicacion_opciones": {
+      "a": "La supresión procede en los casos del art. 17.1 RGPD (datos innecesarios, tratamiento ilícito…); la impugnación de la exactitud da derecho a la limitación (art. 18.1.a).",
+      "b": "La portabilidad (art. 20 RGPD) permite recibir y transmitir los datos a otro responsable; no es la consecuencia de impugnar su exactitud.",
+      "d": "La oposición (art. 21 RGPD) se refiere a tratamientos basados en el art. 6.1.e) o f) o a la mercadotecnia; la impugnación de la exactitud da lugar a la limitación (art. 18.1.a)."
+    },
+    "referencias": [
+      {
+        "norma": "rgpd",
+        "articulo": "18",
+        "apartado": "1.a",
+        "version_boe": "20261130"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E26"
+      ],
+      "dipucadiz_aux_44": [
+        "E13"
+      ]
+    },
+    "dificultad": 3,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "rgpd art. 18.1.a: limitación mientras se verifica exactitud",
+      "texto_comprobado": "rgpd art. 18.1.a (20261130)",
+      "nivel": "normal",
+      "huella": "ce01ce8c4586a28f"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E26-010",
+    "origen": "generada",
+    "enunciado": "El interesado tendrá derecho a oponerse en cualquier momento, por motivos relacionados con su situación particular, a que sus datos personales sean objeto de un tratamiento basado en las siguientes letras del artículo 6.1 del RGPD:",
+    "opciones": {
+      "a": "Letras a) o b): consentimiento o ejecución de un contrato.",
+      "b": "Letras c) o d): obligación legal o intereses vitales.",
+      "c": "Letras e) o f): interés público o poderes públicos, o intereses legítimos.",
+      "d": "Letras b) o c): ejecución de un contrato u obligación legal."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 21.1 RGPD reconoce el derecho de oposición frente a un tratamiento «basado en lo dispuesto en el artículo 6, apartado 1, letras e) o f), incluida la elaboración de perfiles sobre la base de dichas disposiciones».",
+    "explicacion_opciones": {
+      "a": "El art. 21.1 RGPD se refiere a las letras e) o f) del art. 6.1, no a las letras a) o b).",
+      "b": "El art. 21.1 RGPD se refiere a las letras e) o f) del art. 6.1, no a las letras c) o d).",
+      "d": "El art. 21.1 RGPD se refiere a las letras e) o f) del art. 6.1, no a las letras b) o c)."
+    },
+    "referencias": [
+      {
+        "norma": "rgpd",
+        "articulo": "21",
+        "apartado": "1",
+        "version_boe": "20261130"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E26"
+      ],
+      "dipucadiz_aux_44": [
+        "E13"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "rgpd art. 21.1: oposición frente a tratamientos basados en 6.1 letras e) o f)",
+      "texto_comprobado": "rgpd art. 21.1 (20261130)",
+      "nivel": "normal",
+      "huella": "36761f4cac165221"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E26-011",
+    "origen": "generada",
+    "enunciado": "En las decisiones basadas únicamente en el tratamiento automatizado que sean necesarias para la celebración o ejecución de un contrato o que se basen en el consentimiento explícito del interesado, el RGPD obliga al responsable a garantizar, como mínimo, el derecho del interesado a:",
+    "opciones": {
+      "a": "Que la decisión sea revisada por la autoridad de control antes de ejecutarse.",
+      "b": "Que la decisión sea adoptada por el delegado de protección de datos del responsable.",
+      "c": "Obtener intervención humana por parte del responsable.",
+      "d": "Percibir una indemnización por el solo hecho de haber sido objeto de la decisión."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 22.3 RGPD dispone que, en los casos del apartado 2, letras a) y c), el responsable adoptará medidas adecuadas para salvaguardar los derechos del interesado, «como mínimo el derecho a obtener intervención humana por parte del responsable, a expresar su punto de vista y a impugnar la decisión».",
+    "explicacion_opciones": {
+      "a": "El art. 22.3 RGPD no prevé una revisión previa por la autoridad de control; la intervención humana es «por parte del responsable».",
+      "b": "El art. 22.3 RGPD no atribuye la decisión al delegado de protección de datos.",
+      "d": "El art. 22.3 RGPD no reconoce una indemnización automática por el hecho de ser objeto de la decisión."
+    },
+    "referencias": [
+      {
+        "norma": "rgpd",
+        "articulo": "22",
+        "apartado": "3",
+        "version_boe": "20261130"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E26"
+      ],
+      "dipucadiz_aux_44": [
+        "E13"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Reformulada: solo c (intervención humana por parte del responsable) figura en el art. 22.3 RGPD; a (revisión previa por la autoridad de control), b (decisión del DPD) y d (indemnización automática) no aparecen. Única respuesta defendible; se resuelve la duda de la versión anterior.",
+      "texto_comprobado": "rgpd art. 22.3 (versión 20261130)",
+      "nivel": "normal",
+      "huella": "0419efd29dfc0e44"
+    },
+    "alegaciones": [
+      {
+        "fecha": "2026-12-01",
+        "motivo": "El art. 22.3 RGPD dice que el responsable adoptará medidas adecuadas, 'como mínimo el derecho a obtener intervención humana por parte del responsable, a expresar su punto de vista y a impugnar la decisión'. El enunciado pregunta por lo que se debe garantizar 'como mínimo' y las opciones a) y b) reproducen cada una, por separado, un derecho mínimo del art. 22.3, por lo que ambas son correctas individualmente. La clave d) ('a) y b) son correctas') además deja fuera el tercer derecho del mismo listado y obliga al opositor a inferir una exclusividad que el texto no establece; quien marque a) o b) puede defender con el texto legal que su opción es cierta. La pregunta admite más de una respuesta defendible y debe anularse o reformularse.",
+        "opcion_alternativa": "a"
+      }
+    ],
+    "notas": "[2026-12-01] Alegación: El art. 22.3 RGPD dice que el responsable adoptará medidas adecuadas, 'como mínimo el derecho a obtener intervención humana por parte del responsable, a expresar su punto de vista y a impugnar la decisión'. El enunciado pregunta por lo que se debe garantizar 'como mínimo' y las opciones a) y b) reproducen cada una, por separado, un derecho mínimo del art. 22.3, por lo que ambas son correctas individualmente. La clave d) ('a) y b) son correctas') además deja fuera el tercer derecho del mismo listado y obliga al opositor a inferir una exclusividad que el texto no establece; quien marque a) o b) puede defender con el texto legal que su opción es cierta. La pregunta admite más de una respuesta defendible y debe anularse o reformularse."
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E26-012",
+    "origen": "generada",
+    "enunciado": "Una empresa que presta un servicio a un ayuntamiento como encargada del tratamiento utiliza los datos de los vecinos para sus propias finalidades comerciales. Según la Ley Orgánica 3/2018, esa empresa:",
+    "opciones": {
+      "a": "Tendrá la consideración de responsable del tratamiento.",
+      "b": "Seguirá teniendo la consideración de encargada, sin perjuicio de las sanciones que procedan.",
+      "c": "Tendrá la consideración de tercero y el ayuntamiento responderá en su lugar.",
+      "d": "Tendrá la consideración de destinataria de una comunicación de datos autorizada."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 33.2, párrafo segundo, LOPDGDD dispone que «tendrá asimismo la consideración de responsable del tratamiento quien figurando como encargado utilizase los datos para sus propias finalidades». En el mismo sentido, el art. 28.10 RGPD.",
+    "explicacion_opciones": {
+      "b": "Pierde la condición de encargada: quien figurando como encargado usa los datos para sus propias finalidades es considerado responsable (art. 33.2 LOPDGDD).",
+      "c": "La ley no la califica como tercero ni traslada su responsabilidad al ayuntamiento: la considera responsable del tratamiento (art. 33.2 LOPDGDD).",
+      "d": "No hay comunicación autorizada de datos: el uso para fines propios convierte al encargado en responsable (art. 33.2 LOPDGDD)."
+    },
+    "referencias": [
+      {
+        "norma": "lopdgdd",
+        "articulo": "33",
+        "apartado": "2",
+        "version_boe": "20181206"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E26"
+      ],
+      "dipucadiz_aux_44": [
+        "E13"
+      ]
+    },
+    "dificultad": 3,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "lopdgdd art. 33.2 párrafo 2: quien figurando como encargado use datos para sus propias finalidades es responsable",
+      "texto_comprobado": "lopdgdd art. 33.2 (20181206)",
+      "nivel": "normal",
+      "huella": "36000768e80ae31b"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E26-013",
+    "origen": "generada",
+    "enunciado": "Según el artículo 5.1.f) del RGPD, el principio de «integridad y confidencialidad» exige que los datos personales se traten de tal manera que se garantice, mediante medidas técnicas u organizativas apropiadas, su protección contra:",
+    "opciones": {
+      "a": "Su conservación durante más tiempo del necesario para los fines del tratamiento.",
+      "b": "El tratamiento no autorizado o ilícito y su pérdida, destrucción o daño accidental.",
+      "c": "Su tratamiento ulterior de manera incompatible con los fines para los que se recogieron.",
+      "d": "Su inexactitud o falta de actualización respecto de los fines para los que se tratan."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 5.1.f) RGPD exige tratar los datos garantizando una seguridad adecuada, «incluida la protección contra el tratamiento no autorizado o ilícito y contra su pérdida, destrucción o daño accidental, mediante la aplicación de medidas técnicas u organizativas apropiadas» («integridad y confidencialidad»).",
+    "explicacion_opciones": {
+      "a": "Evitar la conservación más tiempo del necesario es el principio de «limitación del plazo de conservación» (art. 5.1.e).",
+      "c": "Impedir el tratamiento ulterior incompatible es el principio de «limitación de la finalidad» (art. 5.1.b).",
+      "d": "La exigencia de datos exactos y actualizados es el principio de «exactitud» (art. 5.1.d)."
+    },
+    "referencias": [
+      {
+        "norma": "rgpd",
+        "articulo": "5",
+        "apartado": "1.f",
+        "version_boe": "20261130"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E26"
+      ],
+      "dipucadiz_aux_44": [
+        "E13"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "rgpd art. 5.1.f literal; a=5.1.e, c=5.1.b, d=5.1.d",
+      "texto_comprobado": "rgpd art. 5.1.f (20261130)",
+      "nivel": "normal",
+      "huella": "d34ab6a46e036255"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E26-014",
+    "origen": "generada",
+    "enunciado": "De acuerdo con el artículo 88.1 de la Ley Orgánica 3/2018, el derecho a la desconexión digital garantiza el respeto del tiempo de descanso, permisos y vacaciones, así como de la intimidad personal y familiar de los trabajadores y empleados públicos:",
+    "opciones": {
+      "a": "Únicamente durante los periodos de vacaciones y de permisos retribuidos.",
+      "b": "Fuera de la jornada fijada en el contrato individual, salvo para el personal directivo.",
+      "c": "Durante los fines de semana y los días festivos del calendario laboral.",
+      "d": "Fuera del tiempo de trabajo legal o convencionalmente establecido."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 88.1 LOPDGDD reconoce a los trabajadores y empleados públicos el derecho a la desconexión digital «a fin de garantizar, fuera del tiempo de trabajo legal o convencionalmente establecido, el respeto de su tiempo de descanso, permisos y vacaciones, así como de su intimidad personal y familiar».",
+    "explicacion_opciones": {
+      "a": "No se limita a vacaciones y permisos: rige fuera del tiempo de trabajo legal o convencionalmente establecido, e incluye el tiempo de descanso (art. 88.1).",
+      "b": "La referencia es el tiempo de trabajo legal o convencional, y no se excluye al personal directivo: el art. 88.3 lo incluye expresamente en la política interna.",
+      "c": "La ley no lo circunscribe a fines de semana y festivos, sino a todo el tiempo fuera del tiempo de trabajo legal o convencionalmente establecido (art. 88.1)."
+    },
+    "referencias": [
+      {
+        "norma": "lopdgdd",
+        "articulo": "88",
+        "apartado": "1",
+        "version_boe": "20181206"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E26"
+      ],
+      "dipucadiz_aux_44": [
+        "E13"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "lopdgdd art. 88.1: fuera del tiempo de trabajo legal o convencionalmente establecido",
+      "texto_comprobado": "lopdgdd art. 88.1 (20181206)",
+      "nivel": "normal",
+      "huella": "f57fec36762c8c18"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E26-015",
+    "origen": "generada",
+    "enunciado": "Conforme al artículo 9.1 de la Ley Orgánica 3/2018, la regla según la cual el solo consentimiento del afectado no basta para levantar la prohibición del tratamiento de datos cuya finalidad principal sea identificar su ideología, religión u origen racial o étnico:",
+    "opciones": {
+      "a": "Impide en todo caso el tratamiento de esos datos, cualquiera que sea su base jurídica.",
+      "b": "No impedirá su tratamiento al amparo de los restantes supuestos del artículo 9.2 del RGPD, cuando así proceda.",
+      "c": "Solo es aplicable a los tratamientos que realicen las Administraciones públicas.",
+      "d": "Se exceptúa cuando el consentimiento se preste por escrito y con firma electrónica."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 9.1, párrafo segundo, LOPDGDD dispone que lo dispuesto en el párrafo anterior «no impedirá el tratamiento de dichos datos al amparo de los restantes supuestos contemplados en el artículo 9.2 del Reglamento (UE) 2016/679, cuando así proceda».",
+    "explicacion_opciones": {
+      "a": "No lo impide en todo caso: cabe el tratamiento con base en los restantes supuestos del art. 9.2 RGPD (art. 9.1, párrafo segundo, LOPDGDD).",
+      "c": "El art. 9.1 LOPDGDD no limita la regla a las Administraciones públicas; se aplica a cualquier responsable «a fin de evitar situaciones discriminatorias».",
+      "d": "La ley no prevé esa excepción: el solo consentimiento no basta, se preste como se preste (art. 9.1 LOPDGDD)."
+    },
+    "referencias": [
+      {
+        "norma": "lopdgdd",
+        "articulo": "9",
+        "apartado": "1",
+        "version_boe": "20181206"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E26"
+      ],
+      "dipucadiz_aux_44": [
+        "E13"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "lopdgdd art. 9.1 párrafo 2: no impide el tratamiento al amparo de los restantes supuestos del art. 9.2 RGPD",
+      "texto_comprobado": "lopdgdd art. 9.1 (20181206)",
+      "nivel": "normal",
+      "huella": "301f182f76ed2a4b"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E26-016",
+    "origen": "generada",
+    "enunciado": "Según el artículo 7.1 de la Ley Orgánica 3/2018, la regla de que el tratamiento de los datos de un menor mayor de catorce años puede fundarse en su consentimiento tiene como excepción:",
+    "opciones": {
+      "a": "En los supuestos en que la ley exija la asistencia de los titulares de la patria potestad o tutela para el acto o negocio jurídico en cuyo contexto se recaba el consentimiento.",
+      "b": "Cuando el responsable del tratamiento sea una Administración pública o un organismo dependiente de ella.",
+      "c": "Cuando el menor no haya cumplido todavía los dieciséis años, en cuyo caso decidirán sus padres o tutores.",
+      "d": "Cuando los datos vayan a utilizarse para la prestación de servicios de la sociedad de la información a ese menor."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 7.1, párrafo segundo, LOPDGDD exceptúa de la regla general (consentimiento del mayor de catorce años) «los supuestos en que la ley exija la asistencia de los titulares de la patria potestad o tutela para la celebración del acto o negocio jurídico en cuyo contexto se recaba el consentimiento para el tratamiento».",
+    "explicacion_opciones": {
+      "b": "El art. 7 LOPDGDD no contiene ninguna excepción por razón de que el responsable sea una Administración pública.",
+      "c": "La edad que fija la ley española es catorce años, no dieciséis (art. 7.1 LOPDGDD).",
+      "d": "El art. 7 LOPDGDD no exceptúa los servicios de la sociedad de la información; la única excepción es la exigencia legal de asistencia de los titulares de la patria potestad o tutela."
+    },
+    "referencias": [
+      {
+        "norma": "lopdgdd",
+        "articulo": "7",
+        "apartado": "1",
+        "version_boe": "20181206"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E26"
+      ],
+      "dipucadiz_aux_44": [
+        "E13"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "lopdgdd art. 7.1 párrafo 2: excepción cuando la ley exija asistencia de titulares de patria potestad o tutela; c falso (umbral 14, no 16)",
+      "texto_comprobado": "lopdgdd art. 7.1 (20181206)",
+      "nivel": "normal",
+      "huella": "9c537d9eaee52bad"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E26-017",
+    "origen": "generada",
+    "enunciado": "En relación con el derecho a la limitación del tratamiento, el artículo 16.2 de la Ley Orgánica 3/2018 establece que el hecho de que el tratamiento de los datos personales esté limitado:",
+    "opciones": {
+      "a": "Deberá comunicarse en todo caso a la Agencia Española de Protección de Datos.",
+      "b": "Deberá publicarse en la sede electrónica del responsable mientras dure la limitación.",
+      "c": "Debe constar claramente en los sistemas de información del responsable.",
+      "d": "Obliga al responsable a suprimir los datos en el plazo máximo de un mes."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 16.2 LOPDGDD dispone que «el hecho de que el tratamiento de los datos personales esté limitado debe constar claramente en los sistemas de información del responsable». El apartado 1 remite el ejercicio del derecho al art. 18 RGPD.",
+    "explicacion_opciones": {
+      "a": "El art. 16 LOPDGDD no exige comunicar la limitación a la Agencia; exige que conste en los sistemas de información del responsable.",
+      "b": "No se exige publicación en sede electrónica, sino constancia clara en los sistemas de información del responsable (art. 16.2).",
+      "d": "La limitación no obliga a suprimir: los datos limitados se conservan y solo pueden tratarse en los casos del art. 18.2 RGPD."
+    },
+    "referencias": [
+      {
+        "norma": "lopdgdd",
+        "articulo": "16",
+        "apartado": "2",
+        "version_boe": "20181206"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E26"
+      ],
+      "dipucadiz_aux_44": [
+        "E13"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "lopdgdd art. 16.2 literal",
+      "texto_comprobado": "lopdgdd art. 16.2 (20181206)",
+      "nivel": "normal",
+      "huella": "5d06c31935d71c80"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E26-018",
+    "origen": "generada",
+    "enunciado": "Según la Ley Orgánica 3/2018, el deber de confidencialidad al que están sujetos los responsables y encargados del tratamiento y todas las personas que intervengan en cualquier fase de este:",
+    "opciones": {
+      "a": "Se extingue cuando finaliza la relación del obligado con el responsable o el encargado del tratamiento.",
+      "b": "Se mantiene durante los dos años siguientes a la finalización de la relación con el responsable o el encargado.",
+      "c": "Sustituye a los deberes de secreto profesional previstos en la normativa sectorial aplicable.",
+      "d": "Se mantiene aun cuando hubiese finalizado la relación del obligado con el responsable o el encargado."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 5.3 LOPDGDD dispone que las obligaciones de confidencialidad «se mantendrán aun cuando hubiese finalizado la relación del obligado con el responsable o encargado del tratamiento».",
+    "explicacion_opciones": {
+      "a": "Es lo contrario de lo que dice la ley: el deber se mantiene aunque haya finalizado la relación (art. 5.3 LOPDGDD).",
+      "b": "La ley no fija un plazo de dos años; el deber se mantiene tras la finalización de la relación sin límite temporal (art. 5.3 LOPDGDD).",
+      "c": "No sustituye, sino que es «complementaria de los deberes de secreto profesional» (art. 5.2 LOPDGDD)."
+    },
+    "referencias": [
+      {
+        "norma": "lopdgdd",
+        "articulo": "5",
+        "apartado": "3",
+        "version_boe": "20181206"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E26"
+      ],
+      "dipucadiz_aux_44": [
+        "E13"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "lopdgdd art. 5.3: la confidencialidad se mantiene tras finalizar la relación; 5.2 la hace complementaria, no sustitutiva, del secreto profesional",
+      "texto_comprobado": "lopdgdd art. 5 (20181206)",
+      "nivel": "normal",
+      "huella": "021fbd3c70458906"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E26-019",
+    "origen": "generada",
+    "enunciado": "Según el artículo 14 de la Ley Orgánica 3/2018, al ejercer el derecho de rectificación, el afectado deberá acompañar a su solicitud, cuando sea preciso:",
+    "opciones": {
+      "a": "Un informe del delegado de protección de datos del responsable que confirme la existencia del error.",
+      "b": "La documentación justificativa de la inexactitud o carácter incompleto de los datos objeto de tratamiento.",
+      "c": "Una declaración responsable de no haber ejercido el mismo derecho en los seis meses anteriores.",
+      "d": "Copia del registro de actividades de tratamiento en el que figuren los datos que deben corregirse."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 14 LOPDGDD exige que el afectado indique a qué datos se refiere y la corrección que haya de realizarse, y añade: «Deberá acompañar, cuando sea preciso, la documentación justificativa de la inexactitud o carácter incompleto de los datos objeto de tratamiento».",
+    "explicacion_opciones": {
+      "a": "La ley no exige informe alguno del delegado de protección de datos; exige, cuando sea preciso, documentación justificativa (art. 14).",
+      "c": "Esa declaración no se exige; el plazo de seis meses del art. 13.3 LOPDGDD se refiere al carácter repetitivo del derecho de acceso.",
+      "d": "No se exige copia del registro de actividades (art. 31 LOPDGDD), sino la documentación justificativa de la inexactitud cuando sea precisa (art. 14)."
+    },
+    "referencias": [
+      {
+        "norma": "lopdgdd",
+        "articulo": "14",
+        "version_boe": "20181206"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E26"
+      ],
+      "dipucadiz_aux_44": [
+        "E13"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "lopdgdd art. 14: documentación justificativa de la inexactitud o carácter incompleto, cuando sea preciso",
+      "texto_comprobado": "lopdgdd art. 14 (20181206)",
+      "nivel": "normal",
+      "huella": "636a643f65089717"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E26-020",
+    "origen": "generada",
+    "enunciado": "Las cámaras de seguridad de un edificio de la Diputación captaron el 3 de marzo de 2026 los daños causados en la puerta de acceso. El responsable del tratamiento tuvo conocimiento de la existencia de esa grabación el 5 de marzo de 2026 a las 9:00 horas. Conforme a la Ley Orgánica 3/2018, las imágenes deberán ponerse a disposición de la autoridad competente:",
+    "opciones": {
+      "a": "En un plazo máximo de setenta y dos horas desde que se tuviera conocimiento de la existencia de la grabación.",
+      "b": "En un plazo máximo de setenta y dos horas desde la captación de las imágenes.",
+      "c": "En el plazo máximo de un mes desde la captación de las imágenes.",
+      "d": "En el plazo de diez días hábiles desde que se tuviera conocimiento de la existencia de la grabación."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 22.3 LOPDGDD obliga a suprimir las imágenes en el plazo máximo de un mes, salvo que deban conservarse para acreditar actos que atenten contra la integridad de personas, bienes o instalaciones; en tal caso, «deberán ser puestas a disposición de la autoridad competente en un plazo máximo de setenta y dos horas desde que se tuviera conocimiento de la existencia de la grabación».",
+    "explicacion_opciones": {
+      "b": "Las setenta y dos horas no se cuentan desde la captación, sino desde que se tuviera conocimiento de la existencia de la grabación (art. 22.3 LOPDGDD).",
+      "c": "El mes es el plazo general de supresión de las imágenes; cuando hay que acreditar daños, rige el plazo de setenta y dos horas para ponerlas a disposición de la autoridad (art. 22.3).",
+      "d": "La ley no fija diez días hábiles, sino setenta y dos horas desde el conocimiento de la grabación (art. 22.3 LOPDGDD)."
+    },
+    "referencias": [
+      {
+        "norma": "lopdgdd",
+        "articulo": "22",
+        "apartado": "3",
+        "version_boe": "20181206"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E26"
+      ],
+      "dipucadiz_aux_44": [
+        "E13"
+      ]
+    },
+    "dificultad": 3,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Reformulada sin cómputo de fechas: art. 22.3 LOPDGDD, 72 horas desde que se tuviera conocimiento de la grabación (a). b cambia el dies a quo, c es el plazo general de supresión (un mes desde la captación) y d no existe en la ley. El enunciado conserva fechas del caso pero no se computan.",
+      "texto_comprobado": "lopdgdd art. 22.3 (versión 20181206)",
+      "nivel": "normal",
+      "huella": "2aae897426857fff"
+    },
+    "alegaciones": [
+      {
+        "fecha": "2026-12-01",
+        "motivo": "El art. 22.3 LOPDGDD fija 'un plazo máximo de setenta y dos horas desde que se tuviera conocimiento'. La LOPDGDD no regula el cómputo de horas, y el responsable es una Administración pública (Diputación). El art. 30.1 de la Ley 39/2015 dispone que, salvo que otra ley o el Derecho de la UE disponga otro cómputo, los plazos por horas son hábiles ('todas las horas del día que formen parte de un día hábil'). Conocida la grabación el jueves 5 de marzo de 2026 a las 9:00, el sábado 7 y el domingo 8 quedan excluidos y el vencimiento sería el martes 10 de marzo a las 9:00, no el domingo 8 de marzo a las 9:00 que indica la clave a). Además, la opción a) afirma un cómputo de 'setenta y dos horas' naturales que la ley no establece, mientras que ninguna otra opción es correcta. La clave depende de una norma de cómputo (Ley 39/2015, art. 30.1) distinta de la citada y el enunciado ('Conforme a la Ley Orgánica 3/2018') admite dos lecturas."
+      }
+    ],
+    "notas": "[2026-12-01] Alegación: El art. 22.3 LOPDGDD fija 'un plazo máximo de setenta y dos horas desde que se tuviera conocimiento'. La LOPDGDD no regula el cómputo de horas, y el responsable es una Administración pública (Diputación). El art. 30.1 de la Ley 39/2015 dispone que, salvo que otra ley o el Derecho de la UE disponga otro cómputo, los plazos por horas son hábiles ('todas las horas del día que formen parte de un día hábil'). Conocida la grabación el jueves 5 de marzo de 2026 a las 9:00, el sábado 7 y el domingo 8 quedan excluidos y el vencimiento sería el martes 10 de marzo a las 9:00, no el domingo 8 de marzo a las 9:00 que indica la clave a). Además, la opción a) afirma un cómputo de 'setenta y dos horas' naturales que la ley no establece, mientras que ninguna otra opción es correcta. La clave depende de una norma de cómputo (Ley 39/2015, art. 30.1) distinta de la citada y el enunciado ('Conforme a la Ley Orgánica 3/2018') admite dos lecturas. [2026-12-01] Alegación: el cómputo de 72 horas con fechas concretas es discutible (horas hábiles, art. 30.1 Ley 39/2015); se reformulan las opciones sin fechas"
+  }
+]

@@ -1,0 +1,335 @@
+[
+ {
+  "id": "OF-DIPU-ADM-2026-E1-A-R004",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: definición de URL (glosario o ayuda oficial); ofimatica-correo-internet solo usa el término en los atajos de Edge (s174), sin desarrollar las siglas.",
+   "texto_comprobado": "sin fuente",
+   "nivel": "experto"
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX21-2023-E1-A-026",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: archivística (definición de ordenación); falta un manual o norma oficial de archivos en fuentes/local.",
+   "texto_comprobado": "sin fuente",
+   "nivel": "experto"
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX21-2023-E1-A-034",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: bases de datos (jerarquía campo/registro/fichero); no hay documentación oficial en fuentes/local.",
+   "texto_comprobado": "sin fuente",
+   "nivel": "experto"
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX21-2023-E1-A-041",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: ofimatica-excel no tiene ninguna sección sobre el tamaño de celdas (ancho de columna y alto de fila); falta la ayuda de Microsoft «Cambiar el ancho de columna o el alto de fila».",
+   "texto_comprobado": "sin fuente",
+   "nivel": "experto"
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX21-2023-E1-A-047",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: informática general (estructuras de almacenamiento); no hay documentación oficial en fuentes/local.",
+   "texto_comprobado": "sin fuente",
+   "nivel": "experto"
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX-2026-E1-A-014",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: falta la ayuda oficial o la Guía de LibreOffice Calc (combinar celdas).",
+   "texto_comprobado": "sin fuente",
+   "nivel": "experto"
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX-2026-E1-A-023",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: faltan los atajos de LibreOffice Calc (Ctrl+1, Formato de celdas) de la ayuda oficial de LibreOffice.",
+   "texto_comprobado": "sin fuente",
+   "nivel": "experto"
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX-2026-E1-A-030",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: falta la ayuda oficial o la Guía de LibreOffice Writer (vistas del documento).",
+   "texto_comprobado": "sin fuente",
+   "nivel": "experto"
+  }
+ },
+ {
+  "id": "OF-JEREZ-ADM-2023-E1-027",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: falta el Decreto 18/2006, Reglamento de Bienes de las Entidades Locales de Andalucía (art. 74); rbel es el reglamento estatal.",
+   "texto_comprobado": "sin fuente",
+   "nivel": "experto"
+  }
+ },
+ {
+  "id": "OF-JEREZ-ADM-2023-E1-041",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: definición de procesador de texto; la ayuda local de Word no la contiene.",
+   "texto_comprobado": "sin fuente",
+   "nivel": "experto"
+  }
+ },
+ {
+  "id": "OF-JEREZ-ADM-2023-E1-077",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: falta el RD 1708/2011 (Sistema Español de Archivos), que cita el tribunal.",
+   "texto_comprobado": "sin fuente",
+   "nivel": "experto"
+  }
+ },
+ {
+  "id": "OF-JEREZ-ADM-2023-E1-079",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: hardware (componentes básicos); no hay documentación oficial en fuentes/local.",
+   "texto_comprobado": "sin fuente",
+   "nivel": "experto"
+  }
+ },
+ {
+  "id": "OF-JEREZ-ADM-2023-E1-080",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: concepto de software; no hay documentación oficial en fuentes/local.",
+   "texto_comprobado": "sin fuente",
+   "nivel": "experto"
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-031",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: concepto de sistema operativo; no hay documentación oficial en fuentes/local.",
+   "texto_comprobado": "sin fuente",
+   "nivel": "experto"
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-032",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: navegadores web y Ubuntu; no hay documentación oficial en fuentes/local.",
+   "texto_comprobado": "sin fuente",
+   "nivel": "experto"
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-033",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: redes (dirección MAC); no hay documentación oficial en fuentes/local.",
+   "texto_comprobado": "sin fuente",
+   "nivel": "experto"
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-034",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: licencias de Thunderbird, Mailspring y eM Client (dato que puede cambiar); faltan las páginas oficiales de licencia.",
+   "texto_comprobado": "sin fuente",
+   "nivel": "experto"
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-035",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: protocolos de correo (IMAP/POP/SMTP); ofimatica-correo-internet no menciona IMAP.",
+   "texto_comprobado": "sin fuente",
+   "nivel": "experto"
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-036",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: WYSIWYG; no hay documentación oficial en fuentes/local. Ojo: la opción b tiene una errata del examen.",
+   "texto_comprobado": "sin fuente",
+   "nivel": "experto"
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-058",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: funciones de los documentos administrativos; falta el Manual de documentos administrativos (MAP) u otra fuente oficial.",
+   "texto_comprobado": "sin fuente",
+   "nivel": "experto"
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-035",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: falta el Decreto 622/2019 de la Junta de Andalucía (Registro Electrónico Único).",
+   "texto_comprobado": "sin fuente",
+   "nivel": "experto"
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-069",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: malware (ransomware); falta un glosario oficial (INCIBE/CCN) en fuentes/local.",
+   "texto_comprobado": "sin fuente",
+   "nivel": "experto"
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-070",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: falta la ayuda oficial de LibreOffice Writer (vistas).",
+   "texto_comprobado": "sin fuente",
+   "nivel": "experto"
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-071",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: falta la documentación oficial de LibreOffice (Impress).",
+   "texto_comprobado": "sin fuente",
+   "nivel": "experto"
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-072",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: definición de navegador web; no hay documentación oficial en fuentes/local.",
+   "texto_comprobado": "sin fuente",
+   "nivel": "experto"
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-073",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: Moodle (licencia y lenguaje); falta la documentación oficial de Moodle.",
+   "texto_comprobado": "sin fuente",
+   "nivel": "experto"
+  }
+ },
+ {
+  "id": "OF-SAS-ADM-2025-E1-075",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: plataforma @ries de la Junta de Andalucía; falta la norma o documentación de la Junta.",
+   "texto_comprobado": "sin fuente",
+   "nivel": "experto"
+  }
+ },
+ {
+  "id": "OF-SAS-AUX-2025-E1-042",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: las opciones a y c proceden de la normativa andaluza específica sobre eliminación del lenguaje sexista en textos administrativos (Orden de la Junta de 24/11/1992 o similar), no descargada; el art. 9 de la Ley 12/2007 no las recoge.",
+   "texto_comprobado": "sin fuente",
+   "nivel": "experto"
+  }
+ },
+ {
+  "id": "OF-SAS-AUX-2025-E1-067",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: plazo de renovación del certificado FNMT de ciudadano; falta la documentación oficial de la FNMT (dato que puede cambiar).",
+   "texto_comprobado": "sin fuente",
+   "nivel": "experto"
+  }
+ },
+ {
+  "id": "OF-SAS-AUX-2025-E1-069",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: sistema Notific@ de la Junta de Andalucía; falta la norma o documentación de la Junta (Decreto 622/2019).",
+   "texto_comprobado": "sin fuente",
+   "nivel": "experto"
+  }
+ },
+ {
+  "id": "OF-SAS-AUX-2025-E1-070",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: malware (ransomware); falta un glosario oficial (INCIBE/CCN) en fuentes/local.",
+   "texto_comprobado": "sin fuente",
+   "nivel": "experto"
+  }
+ },
+ {
+  "id": "OF-SAS-AUX-2025-E1-071",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: cortafuegos (firewall); falta un glosario oficial (INCIBE/CCN) en fuentes/local.",
+   "texto_comprobado": "sin fuente",
+   "nivel": "experto"
+  }
+ },
+ {
+  "id": "OF-SAS-AUX-2025-E1-072",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: falta la ayuda oficial de LibreOffice Calc (revisión ortográfica automática).",
+   "texto_comprobado": "sin fuente",
+   "nivel": "experto"
+  }
+ },
+ {
+  "id": "OF-SAS-AUX-2025-E1-073",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: interfaz gráfica de usuario; no hay documentación oficial en fuentes/local.",
+   "texto_comprobado": "sin fuente",
+   "nivel": "experto"
+  }
+ },
+ {
+  "id": "OF-SAS-AUX-2025-E1-074",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: web 2.0; no hay documentación oficial en fuentes/local.",
+   "texto_comprobado": "sin fuente",
+   "nivel": "experto"
+  }
+ },
+ {
+  "id": "OF-SAS-AUX-2025-E1-075",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: wiki; no hay documentación oficial en fuentes/local.",
+   "texto_comprobado": "sin fuente",
+   "nivel": "experto"
+  }
+ },
+ {
+  "id": "OF-SAS-AUX-2025-E1-R151",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: falta el Decreto 622/2019 de la Junta de Andalucía (puntos de acceso electrónico).",
+   "texto_comprobado": "sin fuente",
+   "nivel": "experto"
+  }
+ }
+]

@@ -1,0 +1,12 @@
+{
+  "name": "Oposiciones Cádiz",
+  "short_name": "Oposiciones",
+  "description": "Estudio de oposiciones C1/C2 de administración local en Cádiz",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6fa",
+  "theme_color": "#1f4e8c",
+  "lang": "es",
+  "icons": [{ "src": "icono.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

@@ -1,0 +1,16 @@
+---
+norma: trlrhl
+boe_id: BOE-A-2004-4214
+bloque: ciii-2
+titulo: CAPÍTULO III
+fecha_version: 20040309
+norma_modificadora: BOE-A-2004-4214
+url: https://www.boe.es/buscar/act.php?id=BOE-A-2004-4214#ciii-2
+---
+CAPÍTULO III
+
+Cesión de recaudación de impuestos del Estado
+
+[Nota BOE] 
+
+El modelo de financiación de las entidades locales descrito en este capítulo entra en vigor el 1 de enero de 2004, según establece la disposición final única.

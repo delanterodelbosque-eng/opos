@@ -1,0 +1,998 @@
+[
+  {
+    "id": "GEN-dipucadiz_admin-E28-001",
+    "origen": "generada",
+    "enunciado": "Según su artículo 1, la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno, tiene por objeto, entre otros fines:",
+    "opciones": {
+      "a": "Regular la reutilización de la información del sector público y los formatos en que debe ofrecerse.",
+      "b": "Regular el derecho de los interesados a conocer el estado de tramitación de sus procedimientos y a obtener copia de sus documentos.",
+      "c": "Ampliar y reforzar la transparencia de la actividad pública y regular y garantizar el derecho de acceso a la información.",
+      "d": "Regular el régimen jurídico de los archivos administrativos y del patrimonio documental."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 1 de la Ley 19/2013 dice que tiene por objeto «ampliar y reforzar la transparencia de la actividad pública, regular y garantizar el derecho de acceso a la información relativa a aquella actividad y establecer las obligaciones de buen gobierno que deben cumplir los responsables públicos así como las consecuencias derivadas de su incumplimiento».",
+    "explicacion_opciones": {
+      "a": "La reutilización no está en el objeto del art. 1; la Ley 19/2013 solo la cita como principio técnico remitiéndose a la Ley 37/2007 (art. 11.c).",
+      "b": "El art. 1 se refiere al acceso a la información relativa a la actividad pública, no al derecho de los interesados a conocer el estado de sus procedimientos y obtener copias.",
+      "d": "El art. 1 no menciona el régimen de los archivos ni el patrimonio documental: habla de transparencia, derecho de acceso y buen gobierno."
+    },
+    "referencias": [
+      {
+        "norma": "ley19-2013",
+        "articulo": "1",
+        "version_boe": "20131210"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E28"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto; coincide con la clave, unica opcion defendible y distractores falsos segun el literal. Referencia y version correctas.",
+      "texto_comprobado": "ley19-2013 art. 1 (20131210)",
+      "nivel": "normal",
+      "huella": "660815255a18c287"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E28-002",
+    "origen": "generada",
+    "enunciado": "De acuerdo con el artículo 2.1 de la Ley 19/2013, de transparencia, acceso a la información pública y buen gobierno, las disposiciones de su título I se aplicarán a las sociedades mercantiles en cuyo capital social la participación, directa o indirecta, de las entidades previstas en dicho artículo sea:",
+    "opciones": {
+      "a": "Igual o superior al 25 por 100.",
+      "b": "Superior al 50 por 100.",
+      "c": "Igual o superior al 40 por 100.",
+      "d": "Superior al 75 por 100."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 2.1.g) de la Ley 19/2013 incluye a «las sociedades mercantiles en cuyo capital social la participación, directa o indirecta, de las entidades previstas en este artículo sea superior al 50 por 100».",
+    "explicacion_opciones": {
+      "a": "El umbral es una participación superior al 50 por 100, no del 25 por 100 (art. 2.1.g).",
+      "c": "El 40 % aparece en el art. 3.b) referido a los ingresos de entidades privadas por subvenciones, no al capital de sociedades mercantiles (art. 2.1.g).",
+      "d": "Basta una participación superior al 50 por 100; no se exige más del 75 por 100 (art. 2.1.g)."
+    },
+    "referencias": [
+      {
+        "norma": "ley19-2013",
+        "articulo": "2",
+        "apartado": "1.g",
+        "version_boe": "20131210"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E28"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto; coincide con la clave, unica opcion defendible y distractores falsos segun el literal. Referencia y version correctas.",
+      "texto_comprobado": "ley19-2013 art. 2.1.g (20131210)",
+      "nivel": "normal",
+      "huella": "66ebc6e9a2e5f8fc"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E28-003",
+    "origen": "generada",
+    "enunciado": "Según el artículo 2.2 de la Ley 19/2013, a los efectos de lo previsto en su título I, ¿cuál de las siguientes NO tiene la consideración de Administración Pública?",
+    "opciones": {
+      "a": "Las entidades que integran la Administración Local.",
+      "b": "Las entidades gestoras y los servicios comunes de la Seguridad Social y las mutuas colaboradoras.",
+      "c": "Las Universidades públicas.",
+      "d": "Las sociedades mercantiles con participación pública superior al 50 por 100."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 2.2 de la Ley 19/2013 dispone que «se entiende por Administraciones Públicas los organismos y entidades incluidos en las letras a) a d) del apartado anterior». Las sociedades mercantiles con participación pública superior al 50 por 100 están en la letra g) del art. 2.1: les aplica el título I, pero no son Administración Pública a estos efectos.",
+    "explicacion_opciones": {
+      "a": "Las entidades que integran la Administración Local figuran en la letra a) del art. 2.1, incluida en el concepto de Administración Pública del art. 2.2.",
+      "b": "Las entidades gestoras y servicios comunes de la Seguridad Social están en la letra b) del art. 2.1, que el art. 2.2 sí considera Administración Pública.",
+      "c": "Las Universidades públicas están en la letra d) del art. 2.1, comprendida en las letras a) a d) del art. 2.2."
+    },
+    "referencias": [
+      {
+        "norma": "ley19-2013",
+        "articulo": "2",
+        "apartado": "2",
+        "version_boe": "20131210"
+      },
+      {
+        "norma": "ley19-2013",
+        "articulo": "2",
+        "apartado": "1",
+        "version_boe": "20131210"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E28"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto; coincide con la clave, unica opcion defendible y distractores falsos segun el literal. Referencia y version correctas.",
+      "texto_comprobado": "ley19-2013 art. 2.1 y 2.2 (20131210)",
+      "nivel": "normal",
+      "huella": "8f725a602da41f55"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E28-004",
+    "origen": "generada",
+    "enunciado": "Conforme al artículo 3 de la Ley 19/2013, las disposiciones sobre publicidad activa serán también aplicables a las entidades privadas que perciban durante el período de un año ayudas o subvenciones públicas:",
+    "opciones": {
+      "a": "En cuantía superior a 100.000 euros, o cuando al menos el 40 % de sus ingresos anuales sean ayudas o subvenciones públicas, con un mínimo de 5.000 euros.",
+      "b": "En cuantía superior a 50.000 euros, o cuando al menos el 50 % de sus ingresos anuales sean ayudas o subvenciones públicas, con un mínimo de 5.000 euros.",
+      "c": "En cuantía superior a 100.000 euros, o cuando al menos el 50 % de sus ingresos anuales sean ayudas o subvenciones públicas, con un mínimo de 10.000 euros.",
+      "d": "En cuantía superior a 60.000 euros, o cuando al menos el 40 % de sus ingresos anuales sean ayudas o subvenciones públicas, sin cuantía mínima."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 3.b) de la Ley 19/2013 extiende el capítulo II (publicidad activa) a «las entidades privadas que perciban durante el período de un año ayudas o subvenciones públicas en una cuantía superior a 100.000 euros o cuando al menos el 40 % del total de sus ingresos anuales tengan carácter de ayuda o subvención pública, siempre que alcancen como mínimo la cantidad de 5.000 euros».",
+    "explicacion_opciones": {
+      "b": "La cuantía es superior a 100.000 euros, no a 50.000, y el porcentaje es el 40 %, no el 50 % (art. 3.b).",
+      "c": "El porcentaje es el 40 %, no el 50 %, y el mínimo es de 5.000 euros, no de 10.000 (art. 3.b).",
+      "d": "La cuantía es superior a 100.000 euros, no a 60.000, y sí se exige un mínimo de 5.000 euros (art. 3.b)."
+    },
+    "referencias": [
+      {
+        "norma": "ley19-2013",
+        "articulo": "3",
+        "apartado": "b",
+        "version_boe": "20131210"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E28"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto; coincide con la clave, unica opcion defendible y distractores falsos segun el literal. Referencia y version correctas.",
+      "texto_comprobado": "ley19-2013 art. 3.b (20131210)",
+      "nivel": "normal",
+      "huella": "cf654427a1d1e49f"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E28-005",
+    "origen": "generada",
+    "enunciado": "Según la Ley 1/2014, de 24 de junio, de Transparencia Pública de Andalucía, las personas físicas y jurídicas que presten servicios públicos están obligadas a suministrar a la Administración a la que se encuentren vinculadas, previo requerimiento, la información necesaria para el cumplimiento de las obligaciones de la ley en un plazo de:",
+    "opciones": {
+      "a": "Diez días, sin que las entidades locales puedan establecer otro plazo.",
+      "b": "Un mes, prorrogable por otro mes si la información es voluminosa.",
+      "c": "Quince días, sin perjuicio de los plazos que puedan establecer las entidades locales.",
+      "d": "Veinte días hábiles, sin perjuicio de los plazos que puedan establecer las entidades locales."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 4.1 de la Ley 1/2014 obliga a suministrar la información «previo requerimiento y en un plazo de quince días [...] sin perjuicio de los plazos que puedan establecer las entidades locales en ejercicio de su autonomía». La Ley 19/2013 (art. 4) recoge la misma obligación «previo requerimiento», pero sin fijar plazo.",
+    "explicacion_opciones": {
+      "a": "El plazo es de quince días, no de diez, y la ley deja a salvo los plazos que fijen las entidades locales (art. 4.1 Ley 1/2014).",
+      "b": "Un mes prorrogable por otro es el plazo para resolver las solicitudes de acceso del art. 20.1 de la Ley 19/2013; el de suministro es de quince días (art. 4.1 Ley 1/2014).",
+      "d": "Veinte días hábiles es el plazo de resolución en la Junta de Andalucía (art. 32); el de suministro es de quince días (art. 4.1 Ley 1/2014)."
+    },
+    "referencias": [
+      {
+        "norma": "ley1-2014-and",
+        "articulo": "4",
+        "apartado": "1",
+        "version_boe": "20140630"
+      },
+      {
+        "norma": "ley19-2013",
+        "articulo": "4",
+        "version_boe": "20131210"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E28"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto; coincide con la clave, unica opcion defendible y distractores falsos segun el literal. Referencia y version correctas.",
+      "texto_comprobado": "ley1-2014-and art. 4.1 (20140630)",
+      "nivel": "normal",
+      "huella": "3b8b4b9f7627521a"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E28-006",
+    "origen": "generada",
+    "enunciado": "De acuerdo con el artículo 4.4 de la Ley 1/2014, de Transparencia Pública de Andalucía, si en el contrato, subvención o instrumento que habilite para la prestación del servicio no figura una cuantía concreta, la multa coercitiva por no atender el requerimiento de información no podrá exceder de:",
+    "opciones": {
+      "a": "1.000 euros.",
+      "b": "3.000 euros.",
+      "c": "6.000 euros.",
+      "d": "10.000 euros."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 4.4 de la Ley 1/2014 fija multas coercitivas de 100 a 1.000 euros, reiteradas por períodos de quince días, cuyo total no puede exceder del 5 % del importe del contrato, subvención o instrumento; «si en dicho instrumento no figurara una cuantía concreta, la multa no excederá de 3.000 euros».",
+    "explicacion_opciones": {
+      "a": "1.000 euros es el importe máximo de cada multa, que se reitera cada quince días; sin cuantía en el instrumento, el total no excede de 3.000 euros (art. 4.4).",
+      "c": "El tope sin cuantía concreta es de 3.000 euros, no de 6.000 (art. 4.4).",
+      "d": "El tope sin cuantía concreta es de 3.000 euros, no de 10.000 (art. 4.4)."
+    },
+    "referencias": [
+      {
+        "norma": "ley1-2014-and",
+        "articulo": "4",
+        "apartado": "4",
+        "version_boe": "20140630"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E28"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto; coincide con la clave, unica opcion defendible y distractores falsos segun el literal. Referencia y version correctas.",
+      "texto_comprobado": "ley1-2014-and art. 4.4 (20140630)",
+      "nivel": "normal",
+      "huella": "cc376baf2c6dfec6"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E28-007",
+    "origen": "generada",
+    "enunciado": "Según el artículo 3 de la Ley 1/2014, de Transparencia Pública de Andalucía, ¿cuál de las siguientes instituciones está sujeta a la legislación básica del Estado y a esa ley solo en lo que afecta al ejercicio de sus funciones de carácter administrativo?",
+    "opciones": {
+      "a": "El Consejo Consultivo de Andalucía.",
+      "b": "La Cámara de Cuentas de Andalucía.",
+      "c": "El Consejo Audiovisual de Andalucía.",
+      "d": "El Consejo Económico y Social de Andalucía."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 3.2 de la Ley 1/2014 establece que «el Parlamento de Andalucía, el Defensor del Pueblo Andaluz y la Cámara de Cuentas de Andalucía estarán sujetos a la legislación básica del Estado en la materia y a las disposiciones de la presente ley en lo que afecta al ejercicio de sus funciones de carácter administrativo».",
+    "explicacion_opciones": {
+      "a": "El Consejo Consultivo de Andalucía está en el art. 3.1.b), sujeto a la ley sin esa limitación; la regla del art. 3.2 se refiere al Parlamento, al Defensor del Pueblo Andaluz y a la Cámara de Cuentas.",
+      "c": "El Consejo Audiovisual de Andalucía figura en el art. 3.1.b), no entre las instituciones del art. 3.2.",
+      "d": "El Consejo Económico y Social de Andalucía figura en el art. 3.1.b), no entre las instituciones del art. 3.2."
+    },
+    "referencias": [
+      {
+        "norma": "ley1-2014-and",
+        "articulo": "3",
+        "apartado": "2",
+        "version_boe": "20140630"
+      },
+      {
+        "norma": "ley1-2014-and",
+        "articulo": "3",
+        "apartado": "1.b",
+        "version_boe": "20140630"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E28"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto; coincide con la clave, unica opcion defendible y distractores falsos segun el literal. Referencia y version correctas.",
+      "texto_comprobado": "ley1-2014-and art. 3.1.b y 3.2 (20140630)",
+      "nivel": "normal",
+      "huella": "0841b34a8ddb6c88"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E28-008",
+    "origen": "generada",
+    "enunciado": "Conforme al artículo 34 de la Ley 1/2014, de Transparencia Pública de Andalucía, será gratuito:",
+    "opciones": {
+      "a": "El examen de la información solicitada en el sitio en que se encuentre.",
+      "b": "La entrega de información por medios electrónicos.",
+      "c": "La expedición de copias en papel de la información solicitada.",
+      "d": "Las respuestas a) y b) son correctas."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 34.2 de la Ley 1/2014 dispone: «Será gratuito el examen de la información solicitada en el sitio en que se encuentre, así como la entrega de información por medios electrónicos». Son ciertas a) y b).",
+    "explicacion_opciones": {
+      "a": "Es cierta, pero incompleta: el art. 34.2 declara gratuita también la entrega por medios electrónicos, por lo que la respuesta es d).",
+      "b": "Es cierta, pero incompleta: el art. 34.2 declara gratuito también el examen de la información en el sitio en que se encuentre, por lo que la respuesta es d).",
+      "c": "La expedición de copias puede dar lugar a exacciones (art. 6.g); el art. 34.2 solo declara gratuitos el examen in situ y la entrega electrónica."
+    },
+    "referencias": [
+      {
+        "norma": "ley1-2014-and",
+        "articulo": "34",
+        "apartado": "2",
+        "version_boe": "20140630"
+      },
+      {
+        "norma": "ley1-2014-and",
+        "articulo": "6",
+        "apartado": "g",
+        "version_boe": "20140630"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E28"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto; coincide con la clave, unica opcion defendible y distractores falsos segun el literal. Referencia y version correctas. Opcion comodin unica, valida (a y b ciertas).",
+      "texto_comprobado": "ley1-2014-and art. 34.2 (20140630)",
+      "nivel": "normal",
+      "huella": "e82f27f727c9d652"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E28-009",
+    "origen": "generada",
+    "enunciado": "Según el artículo 15 de la Ley 19/2013, si la información solicitada contuviera datos personales que revelen la afiliación sindical de una persona, el acceso únicamente se podrá autorizar:",
+    "opciones": {
+      "a": "Con el consentimiento expreso y por escrito del afectado, salvo que este hubiese hecho manifiestamente públicos los datos antes de la solicitud.",
+      "b": "Con el consentimiento expreso del afectado o si el acceso estuviera amparado por una norma con rango de ley.",
+      "c": "Previa ponderación suficientemente razonada del interés público en la divulgación y de los derechos de los afectados.",
+      "d": "Cuando el solicitante acredite la condición de investigador y motive el acceso en fines históricos o científicos."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 15.1, párrafo primero, de la Ley 19/2013 establece que, si la información contuviera datos que revelen «la ideología, afiliación sindical, religión o creencias, el acceso únicamente se podrá autorizar en caso de que se contase con el consentimiento expreso y por escrito del afectado, a menos que dicho afectado hubiese hecho manifiestamente públicos los datos con anterioridad a que se solicitase el acceso».",
+    "explicacion_opciones": {
+      "b": "Consentimiento expreso o norma con rango de ley es el régimen del párrafo segundo del art. 15.1 (origen racial, salud, vida sexual, datos genéticos o biométricos, infracciones), no el de la afiliación sindical.",
+      "c": "La ponderación del art. 15.3 solo se aplica cuando la información no contiene datos especialmente protegidos, y la afiliación sindical lo es (art. 15.1).",
+      "d": "La condición de investigador es uno de los criterios de ponderación del art. 15.3.b), que no se aplica a los datos especialmente protegidos del art. 15.1."
+    },
+    "referencias": [
+      {
+        "norma": "ley19-2013",
+        "articulo": "15",
+        "apartado": "1",
+        "version_boe": "20181206"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E28"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto; coincide con la clave, unica opcion defendible y distractores falsos segun el literal. Referencia y version correctas. La version del art. 15 (20181206) es la vigente y la redaccion del apartado 1 es la de LO 3/2018.",
+      "texto_comprobado": "ley19-2013 art. 15.1 p.1 (20181206, LO 3/2018)",
+      "nivel": "normal",
+      "huella": "391c4fa70161e804"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E28-010",
+    "origen": "generada",
+    "enunciado": "Según el artículo 14.1 de la Ley 19/2013, de transparencia, acceso a la información pública y buen gobierno, el derecho de acceso podrá ser limitado cuando acceder a la información suponga un perjuicio para:",
+    "opciones": {
+      "a": "La eficacia del funcionamiento de los servicios públicos.",
+      "b": "La reutilización de la información del sector público.",
+      "c": "La política económica y monetaria.",
+      "d": "La participación ciudadana en los asuntos públicos."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 14.1.i) de la Ley 19/2013 incluye entre los límites al derecho de acceso el perjuicio para «la política económica y monetaria».",
+    "explicacion_opciones": {
+      "a": "La eficacia de los servicios públicos no figura entre los límites del art. 14.1; la Ley 1/2014 la menciona como obligación de quien accede (art. 8.b), no como límite.",
+      "b": "La reutilización no es un límite del art. 14.1; es un principio técnico de la publicación de la información (art. 11.c).",
+      "d": "La participación ciudadana no figura entre los doce límites del art. 14.1."
+    },
+    "referencias": [
+      {
+        "norma": "ley19-2013",
+        "articulo": "14",
+        "apartado": "1.i",
+        "version_boe": "20131210"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E28"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto; coincide con la clave, unica opcion defendible y distractores falsos segun el literal. Referencia y version correctas.",
+      "texto_comprobado": "ley19-2013 art. 14.1.i (20131210)",
+      "nivel": "normal",
+      "huella": "ced59d7deabc6083"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E28-011",
+    "origen": "generada",
+    "enunciado": "De conformidad con el artículo 20.1 de la Ley 19/2013, la resolución en la que se conceda o deniegue el acceso a la información pública deberá notificarse:",
+    "opciones": {
+      "a": "Únicamente al solicitante, en el plazo máximo de un mes desde la presentación de la solicitud.",
+      "b": "Al solicitante y a todos los terceros cuyos datos figuren en la información solicitada.",
+      "c": "Al solicitante y a los terceros afectados que así lo hayan solicitado.",
+      "d": "Al solicitante y al Consejo de Transparencia y Buen Gobierno."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 20.1 de la Ley 19/2013 dispone que la resolución «deberá notificarse al solicitante y a los terceros afectados que así lo hayan solicitado en el plazo máximo de un mes desde la recepción de la solicitud por el órgano competente para resolver».",
+    "explicacion_opciones": {
+      "a": "También se notifica a los terceros afectados que lo hayan solicitado, y el mes se cuenta desde la recepción por el órgano competente, no desde la presentación (art. 20.1).",
+      "b": "No se notifica a todos los terceros cuyos datos aparezcan, sino a los terceros afectados que así lo hayan solicitado (art. 20.1).",
+      "d": "El art. 20.1 no prevé notificar la resolución al Consejo de Transparencia y Buen Gobierno, sino a los terceros afectados que lo hayan solicitado."
+    },
+    "referencias": [
+      {
+        "norma": "ley19-2013",
+        "articulo": "20",
+        "apartado": "1",
+        "version_boe": "20131210"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E28"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto; coincide con la clave, unica opcion defendible y distractores falsos segun el literal. Referencia y version correctas.",
+      "texto_comprobado": "ley19-2013 art. 20.1 (20131210)",
+      "nivel": "normal",
+      "huella": "dc23d2928fd0c957"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E28-012",
+    "origen": "generada",
+    "enunciado": "Conforme al artículo 17.3 de la Ley 19/2013, si el solicitante de información pública decide exponer los motivos por los que la solicita:",
+    "opciones": {
+      "a": "Esos motivos podrán ser tenidos en cuenta cuando se dicte la resolución.",
+      "b": "La Administración quedará vinculada por ellos al dictar la resolución que proceda.",
+      "c": "Deberá acreditar documentalmente el interés legítimo que alega.",
+      "d": "La solicitud se tramitará por el procedimiento de urgencia."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 17.3 de la Ley 19/2013 dice que el solicitante no está obligado a motivar su solicitud, pero «podrá exponer los motivos por los que solicita la información y que podrán ser tenidos en cuenta cuando se dicte la resolución». La ausencia de motivación no es por sí sola causa de rechazo.",
+    "explicacion_opciones": {
+      "b": "La ley dice que los motivos «podrán ser tenidos en cuenta», no que vinculen a la Administración (art. 17.3).",
+      "c": "El art. 17.3 no exige acreditar ningún interés; el derecho corresponde a todas las personas (art. 12).",
+      "d": "Exponer los motivos no cambia la tramitación: el art. 17.3 solo dice que podrán tenerse en cuenta al resolver."
+    },
+    "referencias": [
+      {
+        "norma": "ley19-2013",
+        "articulo": "17",
+        "apartado": "3",
+        "version_boe": "20131210"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E28"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto; coincide con la clave, unica opcion defendible y distractores falsos segun el literal. Referencia y version correctas.",
+      "texto_comprobado": "ley19-2013 art. 17.3 (20131210)",
+      "nivel": "normal",
+      "huella": "b666342f97c8fe48"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E28-013",
+    "origen": "generada",
+    "enunciado": "Según el artículo 18.1 de la Ley 19/2013, se inadmitirán a trámite, mediante resolución motivada, las solicitudes de acceso a la información pública:",
+    "opciones": {
+      "a": "Que no expongan los motivos por los que se solicita la información.",
+      "b": "Dirigidas a un órgano en cuyo poder no obre la información cuando se desconozca el competente.",
+      "c": "Que puedan afectar a derechos o intereses de terceros debidamente identificados.",
+      "d": "Que se refieran a información que contenga datos meramente identificativos."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 18.1.d) de la Ley 19/2013 incluye entre las causas de inadmisión las solicitudes «dirigidas a un órgano en cuyo poder no obre la información cuando se desconozca el competente». En ese caso, la resolución debe indicar el órgano que, a juicio de quien inadmite, es competente (art. 18.2).",
+    "explicacion_opciones": {
+      "a": "La falta de motivación no es por sí sola causa de rechazo de la solicitud (art. 17.3).",
+      "c": "Si la información puede afectar a terceros, no se inadmite: se les da un plazo de quince días para alegaciones (art. 19.3).",
+      "d": "Con carácter general, se concede el acceso a información con datos meramente identificativos relacionados con la actividad pública del órgano (art. 15.2)."
+    },
+    "referencias": [
+      {
+        "norma": "ley19-2013",
+        "articulo": "18",
+        "apartado": "1.d",
+        "version_boe": "20131210"
+      },
+      {
+        "norma": "ley19-2013",
+        "articulo": "18",
+        "apartado": "2",
+        "version_boe": "20131210"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E28"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto; coincide con la clave, unica opcion defendible y distractores falsos segun el literal. Referencia y version correctas.",
+      "texto_comprobado": "ley19-2013 art. 18.1.d (20131210)",
+      "nivel": "normal",
+      "huella": "63884cb121c13984"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E28-014",
+    "origen": "generada",
+    "enunciado": "En relación con las causas de inadmisión de las solicitudes de acceso, el artículo 30 de la Ley 1/2014, de Transparencia Pública de Andalucía, establece que:",
+    "opciones": {
+      "a": "Los informes preceptivos podrán considerarse información auxiliar o de apoyo cuando sean internos.",
+      "b": "Se considera reelaboración la información que deba obtenerse mediante un tratamiento informatizado de uso corriente.",
+      "c": "Si se inadmite por estar la información en curso de elaboración, se especificará el órgano que la elabora y el tiempo previsto para su conclusión.",
+      "d": "Si se inadmite por estar la información en curso de elaboración, bastará con indicar que podrá solicitarse de nuevo cuando se publique."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 30.a) de la Ley 1/2014 dispone que, si se inadmite la solicitud porque la información está en curso de elaboración o publicación general, «la denegación de información deberá especificar el órgano que elabora dicha información y el tiempo previsto para su conclusión y puesta a disposición».",
+    "explicacion_opciones": {
+      "a": "Es al revés: los informes preceptivos no podrán ser considerados información auxiliar o de apoyo para justificar la inadmisión (art. 30.b).",
+      "b": "Es al revés: no se estimará como reelaboración la información que pueda obtenerse mediante un tratamiento informatizado de uso corriente (art. 30.c).",
+      "d": "No basta esa indicación: la denegación debe especificar el órgano que elabora la información y el tiempo previsto para su conclusión y puesta a disposición (art. 30.a)."
+    },
+    "referencias": [
+      {
+        "norma": "ley1-2014-and",
+        "articulo": "30",
+        "version_boe": "20140630"
+      },
+      {
+        "norma": "ley19-2013",
+        "articulo": "18",
+        "apartado": "1",
+        "version_boe": "20131210"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E28"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto; coincide con la clave, unica opcion defendible y distractores falsos segun el literal. Referencia y version correctas.",
+      "texto_comprobado": "ley1-2014-and art. 30.a (20140630)",
+      "nivel": "normal",
+      "huella": "5a03ecd503e5d4c6"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E28-015",
+    "origen": "generada",
+    "enunciado": "Un vecino solicita a la Diputación Provincial de Cádiz información sobre un expediente que puede afectar a los derechos de una empresa debidamente identificada. Según el artículo 19.3 de la Ley 19/2013, la Diputación:",
+    "opciones": {
+      "a": "Concederá a la empresa un plazo de diez días para alegaciones, sin que se suspenda el plazo para resolver.",
+      "b": "Concederá a la empresa un plazo de quince días para alegaciones e informará al solicitante de ello y de la suspensión del plazo para resolver.",
+      "c": "Remitirá la solicitud a la empresa para que sea ella quien decida sobre el acceso a la información.",
+      "d": "Denegará el acceso salvo que la empresa preste su consentimiento expreso y por escrito."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 19.3 de la Ley 19/2013 dispone que, si la información pudiera afectar a derechos o intereses de terceros debidamente identificados, «se les concederá un plazo de quince días para que puedan realizar las alegaciones que estimen oportunas». El solicitante debe ser informado de ello y de la suspensión del plazo para resolver hasta que se reciban las alegaciones o transcurra el plazo para presentarlas.",
+    "explicacion_opciones": {
+      "a": "El plazo es de quince días, no de diez, y el plazo para resolver sí se suspende (art. 19.3).",
+      "c": "La remisión para que otro decida sobre el acceso procede cuando la información ha sido elaborada en su integridad o parte principal por otro sujeto (art. 19.4), no cuando afecta a terceros.",
+      "d": "El consentimiento expreso y por escrito se exige para ciertos datos especialmente protegidos (art. 15.1); cuando hay terceros afectados se les da audiencia (art. 19.3)."
+    },
+    "referencias": [
+      {
+        "norma": "ley19-2013",
+        "articulo": "19",
+        "apartado": "3",
+        "version_boe": "20131210"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E28"
+      ]
+    },
+    "dificultad": 3,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto; coincide con la clave, unica opcion defendible y distractores falsos segun el literal. Referencia y version correctas.",
+      "texto_comprobado": "ley19-2013 art. 19.3 (20131210)",
+      "nivel": "normal",
+      "huella": "5c999a699c866cd3"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E28-016",
+    "origen": "generada",
+    "enunciado": "Según el artículo 22.1 de la Ley 19/2013, cuando no pueda darse el acceso a la información en el momento de la notificación de la resolución, deberá otorgarse, en cualquier caso, en un plazo no superior a:",
+    "opciones": {
+      "a": "Diez días.",
+      "b": "Quince días.",
+      "c": "Un mes.",
+      "d": "Veinte días hábiles."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 22.1 de la Ley 19/2013 establece que el acceso se realizará preferentemente por vía electrónica y que, «cuando no pueda darse el acceso en el momento de la notificación de la resolución deberá otorgarse, en cualquier caso, en un plazo no superior a diez días».",
+    "explicacion_opciones": {
+      "b": "Quince días es el plazo de alegaciones de los terceros afectados (art. 19.3), no el de formalización del acceso, que es de diez días (art. 22.1).",
+      "c": "Un mes es el plazo para resolver la solicitud (art. 20.1); el acceso se formaliza en un plazo no superior a diez días (art. 22.1).",
+      "d": "Veinte días hábiles es el plazo de resolución en la Junta de Andalucía (art. 32 Ley 1/2014); el art. 22.1 fija diez días."
+    },
+    "referencias": [
+      {
+        "norma": "ley19-2013",
+        "articulo": "22",
+        "apartado": "1",
+        "version_boe": "20131210"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E28"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto; coincide con la clave, unica opcion defendible y distractores falsos segun el literal. Referencia y version correctas.",
+      "texto_comprobado": "ley19-2013 art. 22.1 (20131210)",
+      "nivel": "normal",
+      "huella": "b3d66a014ee7f814"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E28-017",
+    "origen": "generada",
+    "enunciado": "Conforme al artículo 32 de la Ley 1/2014, de Transparencia Pública de Andalucía, en el ámbito de la Administración de la Junta de Andalucía y sus entidades instrumentales, el plazo máximo para dictar y notificar la resolución de las solicitudes de acceso será de:",
+    "opciones": {
+      "a": "Un mes desde la recepción de la solicitud, ampliable por otro mes.",
+      "b": "Veinte días hábiles desde la recepción de la solicitud por el órgano competente, prorrogables por igual período.",
+      "c": "Quince días hábiles desde la presentación de la solicitud, prorrogables por diez días más.",
+      "d": "Veinte días naturales desde la presentación de la solicitud, sin posibilidad de prórroga."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 32 de la Ley 1/2014 dispone que, en el ámbito de la Junta de Andalucía y sus entidades instrumentales, «el plazo máximo para dictar y notificar la resolución será de 20 días hábiles desde la recepción de la solicitud por el órgano competente para resolver, prorrogables por igual período en el caso de que el volumen o la complejidad de la información solicitada lo requiera». La ampliación se notifica al solicitante.",
+    "explicacion_opciones": {
+      "a": "Un mes ampliable por otro es el plazo general del art. 20.1 de la Ley 19/2013; para la Junta de Andalucía el art. 32 fija veinte días hábiles.",
+      "c": "Son veinte días hábiles, no quince, desde la recepción por el órgano competente, prorrogables por igual período (art. 32).",
+      "d": "Los días son hábiles, no naturales, se cuentan desde la recepción por el órgano competente y admiten prórroga por igual período (art. 32)."
+    },
+    "referencias": [
+      {
+        "norma": "ley1-2014-and",
+        "articulo": "32",
+        "version_boe": "20140630"
+      },
+      {
+        "norma": "ley19-2013",
+        "articulo": "20",
+        "apartado": "1",
+        "version_boe": "20131210"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E28"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto; coincide con la clave, unica opcion defendible y distractores falsos segun el literal. Referencia y version correctas.",
+      "texto_comprobado": "ley1-2014-and art. 32 (20140630)",
+      "nivel": "normal",
+      "huella": "28b3f9214b93d554"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E28-018",
+    "origen": "generada",
+    "enunciado": "Entre los principios básicos del artículo 6 de la Ley 1/2014, de Transparencia Pública de Andalucía, ¿cuál es aquel en cuya virtud la información pública ha de ser cierta y exacta?",
+    "opciones": {
+      "a": "El principio de utilidad.",
+      "b": "El principio de responsabilidad.",
+      "c": "El principio de facilidad y comprensión.",
+      "d": "El principio de veracidad."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 6.e) de la Ley 1/2014 define el principio de veracidad: «la información pública ha de ser cierta y exacta, asegurando que procede de documentos respecto de los que se ha verificado su autenticidad, fiabilidad, integridad, disponibilidad y cadena de custodia».",
+    "explicacion_opciones": {
+      "a": "El principio de utilidad exige que la información sea adecuada a los fines para los que se solicite (art. 6.f), no que sea cierta y exacta.",
+      "b": "El principio de responsabilidad hace a las entidades sujetas responsables del cumplimiento de la ley (art. 6.c).",
+      "c": "El principio de facilidad y comprensión exige facilitar la información de la forma más simple e inteligible (art. 6.h)."
+    },
+    "referencias": [
+      {
+        "norma": "ley1-2014-and",
+        "articulo": "6",
+        "apartado": "e",
+        "version_boe": "20140630"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E28"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto; coincide con la clave, unica opcion defendible y distractores falsos segun el literal. Referencia y version correctas.",
+      "texto_comprobado": "ley1-2014-and art. 6.e (20140630)",
+      "nivel": "normal",
+      "huella": "cd7cb4f36c1e2d46"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E28-019",
+    "origen": "generada",
+    "enunciado": "Según el principio de interoperabilidad del artículo 11 de la Ley 19/2013, la información publicada en el Portal de la Transparencia será conforme a:",
+    "opciones": {
+      "a": "El Esquema Nacional de Interoperabilidad.",
+      "b": "Las normas técnicas de interoperabilidad.",
+      "c": "El Esquema Nacional de Seguridad.",
+      "d": "Las respuestas a) y b) son correctas."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 11.b) de la Ley 19/2013 dice: «Interoperabilidad: la información publicada será conforme al Esquema Nacional de Interoperabilidad, aprobado por el Real Decreto 4/2010, de 8 enero, así como a las normas técnicas de interoperabilidad». Son ciertas a) y b).",
+    "explicacion_opciones": {
+      "a": "Es cierta, pero incompleta: el art. 11.b) exige también la conformidad con las normas técnicas de interoperabilidad.",
+      "b": "Es cierta, pero incompleta: el art. 11.b) exige también la conformidad con el Esquema Nacional de Interoperabilidad.",
+      "c": "El art. 11.b) remite al Esquema Nacional de Interoperabilidad, no al de Seguridad."
+    },
+    "referencias": [
+      {
+        "norma": "ley19-2013",
+        "articulo": "11",
+        "apartado": "b",
+        "version_boe": "20131210"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E28"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto; coincide con la clave, unica opcion defendible y distractores falsos segun el literal. Referencia y version correctas. Opcion comodin unica, valida (a y b ciertas).",
+      "texto_comprobado": "ley19-2013 art. 11.b (20131210)",
+      "nivel": "normal",
+      "huella": "952039320080456a"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E28-020",
+    "origen": "generada",
+    "enunciado": "En materia de publicidad activa, según el artículo 8.1.a) de la Ley 19/2013, la publicación de la información relativa a los contratos menores podrá realizarse:",
+    "opciones": {
+      "a": "Mensualmente.",
+      "b": "Semestralmente.",
+      "c": "Anualmente.",
+      "d": "Trimestralmente."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 8.1.a) de la Ley 19/2013, en la redacción dada por la Ley 14/2022, dispone: «La publicación de la información relativa a los contratos menores podrá realizarse trimestralmente».",
+    "explicacion_opciones": {
+      "a": "El art. 8.1.a) permite publicar los contratos menores trimestralmente, no mensualmente.",
+      "b": "Semestral es la periodicidad de la información estadística sobre participación de pymes; para los contratos menores es trimestral (art. 8.1.a).",
+      "c": "El art. 8.1.a) permite publicar los contratos menores trimestralmente, no anualmente."
+    },
+    "referencias": [
+      {
+        "norma": "ley19-2013",
+        "articulo": "8",
+        "apartado": "1.a",
+        "version_boe": "20220709"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E28"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "rechazada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto; coincide con la clave, unica opcion defendible y distractores falsos segun el literal. Referencia y version correctas. Art. 8 en version 20220709 (Ley 14/2022 introduce trimestralmente en contratos menores).",
+      "texto_comprobado": "ley19-2013 art. 8.1.a (20220709, Ley 14/2022)",
+      "nivel": "normal",
+      "huella": "f48711947f9497f0"
+    },
+    "alegaciones": [
+      {
+        "fecha": "2026-12-01",
+        "motivo": "El art. 8.1.a) de la Ley 19/2013 dice que la publicación de los contratos menores «podrá realizarse trimestralmente». Es una facultad que fija un intervalo máximo, no una periodicidad obligatoria. Publicar mensualmente también está permitido, porque cumple con más holgura el mandato de publicidad activa. Con el enunciado «podrá realizarse», la opción a) (Mensualmente) es también defendible y hay dos respuestas válidas. La opción d) solo es la única correcta si se pregunta por el intervalo máximo que admite la ley.",
+        "opcion_alternativa": "a",
+        "reformulacion": {
+          "enunciado": "En materia de publicidad activa, según el artículo 8.1.a) de la Ley 19/2013, ¿cuál es el intervalo máximo que puede transcurrir entre las publicaciones de la información relativa a los contratos menores?",
+          "opciones": {
+            "a": "Un mes.",
+            "b": "Seis meses.",
+            "c": "Un año.",
+            "d": "Tres meses."
+          },
+          "correcta": "d"
+        }
+      }
+    ],
+    "notas": "[2026-12-01] Alegación: El art. 8.1.a) de la Ley 19/2013 dice que la publicación de los contratos menores «podrá realizarse trimestralmente». Es una facultad que fija un intervalo máximo, no una periodicidad obligatoria. Publicar mensualmente también está permitido, porque cumple con más holgura el mandato de publicidad activa. Con el enunciado «podrá realizarse», la opción a) (Mensualmente) es también defendible y hay dos respuestas válidas. La opción d) solo es la única correcta si se pregunta por el intervalo máximo que admite la ley. [2026-12-01] Alegación: «podrá realizarse trimestralmente» (art. 8.1.a Ley 19/2013) no excluye otras periodicidades más frecuentes; la reformulación como «intervalo máximo» tampoco es literal. Se descarta."
+  }
+]

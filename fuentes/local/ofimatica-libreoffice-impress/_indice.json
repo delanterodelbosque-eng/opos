@@ -1,0 +1,379 @@
+{
+  "clave": "ofimatica-libreoffice-impress",
+  "nombre": "LibreOffice Impress · ayuda oficial (español)",
+  "tipo": "local",
+  "url": null,
+  "autoridad": "The Document Foundation (help.libreoffice.org/latest/es)",
+  "fecha_actualizacion": "20261201",
+  "descargado": "2026-12-01T00:31:17",
+  "bloques": [
+    {
+      "id": "s001",
+      "titulo": "Apartado 1. Utilizar los atajos de teclado de LibreOffice Impress",
+      "archivo": "s001.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "758ff1b5a7a5fd7e"
+    },
+    {
+      "id": "s002",
+      "titulo": "Apartado 2. Seleccionar comodines",
+      "archivo": "s002.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "5360c9237cd53a0e"
+    },
+    {
+      "id": "s003",
+      "titulo": "Apartado 3. Para crear y editar un rectángulo",
+      "archivo": "s003.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "e489a49c5bfd0498"
+    },
+    {
+      "id": "s004",
+      "titulo": "Apartado 4. Para seleccionar un objeto",
+      "archivo": "s004.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "5bcef5a437832330"
+    },
+    {
+      "id": "s005",
+      "titulo": "Apartado 5. Durante un pase de diapositivas",
+      "archivo": "s005.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "e3b0c44298fc1c14"
+    },
+    {
+      "id": "s006",
+      "titulo": "Apartado 6. Para iniciar un pase de diapositivas",
+      "archivo": "s006.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "47491a7ac2e9aefa"
+    },
+    {
+      "id": "s007",
+      "titulo": "Apartado 7. Avanzar a la siguiente diapositiva o al siguiente efecto de animación",
+      "archivo": "s007.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "2dc70c2a3020d666"
+    },
+    {
+      "id": "s008",
+      "titulo": "Apartado 8. Avanzar a la siguiente diapositiva sin ejecutar los efectos de animación de objetos",
+      "archivo": "s008.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "bc7611fcf7e159cf"
+    },
+    {
+      "id": "s009",
+      "titulo": "Apartado 9. Volver a la diapositiva anterior",
+      "archivo": "s009.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "1b6cd545d68cddcd"
+    },
+    {
+      "id": "s010",
+      "titulo": "Apartado 10. Ir a una diapositiva específica",
+      "archivo": "s010.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "9dc91b20a7ff6c33"
+    },
+    {
+      "id": "s011",
+      "titulo": "Apartado 11. Detener la reproducción de la presentación",
+      "archivo": "s011.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "443b0c4cb53863a1"
+    },
+    {
+      "id": "s012",
+      "titulo": "Apartado 12. Clasificador de diapositivas",
+      "archivo": "s012.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "fb6d8d0eda215016"
+    },
+    {
+      "id": "s013",
+      "titulo": "Apartado 13. Seleccionar y deseleccionar diapositivas",
+      "archivo": "s013.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "09a7448efc64b611"
+    },
+    {
+      "id": "s014",
+      "titulo": "Apartado 14. Copiar una diapositiva:",
+      "archivo": "s014.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "34db5cc0a5b3f902"
+    },
+    {
+      "id": "s015",
+      "titulo": "Apartado 15. Mover una diapositiva:",
+      "archivo": "s015.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "d4dc60bedddc2ca5"
+    },
+    {
+      "id": "s016",
+      "titulo": "Apartado 16. Modificar y añadir un patrón de página",
+      "archivo": "s016.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "99cd3ce101d1a1b7"
+    },
+    {
+      "id": "s017",
+      "titulo": "Apartado 17. Para aplicar un patrón de diapositivapágina nuevo",
+      "archivo": "s017.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "4bbf2e28012cb213"
+    },
+    {
+      "id": "s018",
+      "titulo": "Apartado 18. Patrón",
+      "archivo": "s018.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "e3b0c44298fc1c14"
+    },
+    {
+      "id": "s019",
+      "titulo": "Apartado 19. Patrón",
+      "archivo": "s019.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "b55336ff9679e267"
+    },
+    {
+      "id": "s020",
+      "titulo": "Apartado 20. Patrón de diapositivas",
+      "archivo": "s020.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "357d53296a3a1116"
+    },
+    {
+      "id": "s021",
+      "titulo": "Apartado 21. Patrón de notas",
+      "archivo": "s021.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "4e6d419bf73362af"
+    },
+    {
+      "id": "s022",
+      "titulo": "Apartado 22. Elementos del patrón",
+      "archivo": "s022.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "baa5174492418c82"
+    },
+    {
+      "id": "s023",
+      "titulo": "Apartado 23. Cambiar el orden de las diapositivas",
+      "archivo": "s023.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "57a7655f7a8b2aa5"
+    },
+    {
+      "id": "s024",
+      "titulo": "Apartado 24. Cambiar el relleno del fondo de la diapositiva",
+      "archivo": "s024.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "e3b0c44298fc1c14"
+    },
+    {
+      "id": "s025",
+      "titulo": "Apartado 25. Cambiar el relleno de fondo de la diapositivapágina",
+      "archivo": "s025.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "6b557edc1d87beba"
+    },
+    {
+      "id": "s026",
+      "titulo": "Apartado 26. Para utilizar un color, un degradado o un motivo de trama como fondo de la diapositivapágina",
+      "archivo": "s026.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "84424104ac104568"
+    },
+    {
+      "id": "s027",
+      "titulo": "Apartado 27. Para utilizar una imagen como fondo de la diapositivapágina",
+      "archivo": "s027.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "b18ad3327b5b4c08"
+    },
+    {
+      "id": "s028",
+      "titulo": "Apartado 28. Para guardar un patrón de diapositivapágina nuevo como plantilla",
+      "archivo": "s028.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "1f0e446b2ff7be94"
+    },
+    {
+      "id": "s029",
+      "titulo": "Apartado 29. Añadir una cabecera o un pie a todas las diapositivas",
+      "archivo": "s029.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "9e1ab9f9335b1c90"
+    },
+    {
+      "id": "s030",
+      "titulo": "Apartado 30. Añadir objetos predefinidos de cabecera o pie",
+      "archivo": "s030.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "14eff085dc451d0b"
+    },
+    {
+      "id": "s031",
+      "titulo": "Apartado 31. Añadir objetos de texto como objetos de cabecera o de pie",
+      "archivo": "s031.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "e57b9966132dd51d"
+    },
+    {
+      "id": "s032",
+      "titulo": "Apartado 32. Muestra de un pase de diapositivas",
+      "archivo": "s032.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "76253c937e25e20b"
+    },
+    {
+      "id": "s033",
+      "titulo": "Apartado 33. Iniciar un pase de diapositivas",
+      "archivo": "s033.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "335d518c5184248d"
+    },
+    {
+      "id": "s034",
+      "titulo": "Apartado 34. Mostrar un pase de diapositivas automático (modo quiosco)",
+      "archivo": "s034.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "1d976cc733f49be8"
+    },
+    {
+      "id": "s035",
+      "titulo": "Apartado 35. Ejecutar un pase de diapositivas desde un archivo",
+      "archivo": "s035.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "abbc331b8a97d0a7"
+    },
+    {
+      "id": "s036",
+      "titulo": "Apartado 36. Animar transiciones de diapositivas",
+      "archivo": "s036.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "76a0a399a3b1a49f"
+    },
+    {
+      "id": "s037",
+      "titulo": "Apartado 37. Para aplicar un efecto de transición a una diapositiva:",
+      "archivo": "s037.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "a126e9f109d959cb"
+    },
+    {
+      "id": "s038",
+      "titulo": "Apartado 38. Para aplicar el mismo efecto de transición en más de una diapositiva:",
+      "archivo": "s038.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "6fdd88e4bea9b14b"
+    },
+    {
+      "id": "s039",
+      "titulo": "Apartado 39. Para anular un efecto de transición:",
+      "archivo": "s039.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "0cc2c94165e28d59"
+    },
+    {
+      "id": "s040",
+      "titulo": "Apartado 40. Incluir tablas y hojas de cálculo en diapositivas",
+      "archivo": "s040.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "20f474c8cc8be27b"
+    },
+    {
+      "id": "s041",
+      "titulo": "Apartado 41. Insertar una tabla nativa",
+      "archivo": "s041.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "f122b7ae0c6c0195"
+    },
+    {
+      "id": "s042",
+      "titulo": "Apartado 42. Insertar una nueva hoja de cálculo como un objeto OLE",
+      "archivo": "s042.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "a2eac06a2ad579d5"
+    },
+    {
+      "id": "s043",
+      "titulo": "Apartado 43. Insertar una hoja de cálculo desde un archivo",
+      "archivo": "s043.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "7d82aab19284c44e"
+    },
+    {
+      "id": "s044",
+      "titulo": "Apartado 44. Insertar diapositiva desde archivo",
+      "archivo": "s044.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "add157f294b8bb7d"
+    },
+    {
+      "id": "s045",
+      "titulo": "Apartado 45. Para insertar una diapositiva de otra presentación:",
+      "archivo": "s045.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "d17ed2fc136be15a"
+    },
+    {
+      "id": "s046",
+      "titulo": "Apartado 46. Para copiar y pegar diapositivas entre presentaciones:",
+      "archivo": "s046.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "03449365744a97f8"
+    }
+  ]
+}

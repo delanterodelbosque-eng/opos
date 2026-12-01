@@ -1,0 +1,3811 @@
+[
+  {
+    "id": "OF-UCA-AUX262-2023-E1-001",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 1,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "¿Cómo se denomina el Capítulo Primero del Título I de la Constitución Española?",
+    "opciones": {
+      "a": "de los españoles y los extranjeros",
+      "b": "de los principios rectores de la política social y económica",
+      "c": "derechos y libertades",
+      "d": "de los derechos y deberes de los ciudadanos"
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "11-13",
+        "version_boe": "19781229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C01"
+      ],
+      "dipucadiz_admin": [
+        "C01"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Referencia aproximada: el Capítulo I del Título I abarca los arts. 11 a 13.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ce, rúbrica del Capítulo Primero del Título I (versión 19781229)",
+      "nivel": "normal",
+      "huella": "5c894499404ba565"
+    },
+    "explicacion": "El Capítulo Primero del Título I de la Constitución (arts. 11 a 13) se titula «De los españoles y los extranjeros»."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-002",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 2,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 10.1 de la Constitución Española, la dignidad de la persona, los derechos inviolables que le son inherentes, el libre desarrollo de la personalidad, el respeto a la ley y a los derechos de los demás son fundamento:",
+    "opciones": {
+      "a": "de la seguridad jurídica",
+      "b": "del orden político y de la paz social",
+      "c": "de la política social y económica",
+      "d": "de las libertades públicas"
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "10",
+        "apartado": "1",
+        "version_boe": "19781229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C01"
+      ],
+      "dipucadiz_admin": [
+        "C01"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ce art. 10.1 (versión 19781229)",
+      "nivel": "normal",
+      "huella": "4f8e2c47beaf239b"
+    },
+    "explicacion": "Art. 10.1 CE: la dignidad de la persona, los derechos inviolables, el libre desarrollo de la personalidad y el respeto a la ley y a los derechos de los demás son fundamento del orden político y de la paz social."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-003",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 3,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 20.5 de la Constitución Española, sólo podrá acordarse el secuestro de publicaciones, grabaciones y otros medios de información en virtud de:",
+    "opciones": {
+      "a": "orden ministerial",
+      "b": "orden constitucional",
+      "c": "resolución judicial",
+      "d": "ley"
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "20",
+        "apartado": "5",
+        "version_boe": "19781229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C01"
+      ],
+      "dipucadiz_admin": [
+        "C01"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ce art. 20.5 (versión 19781229)",
+      "nivel": "normal",
+      "huella": "0f4f9b079fd6ebd0"
+    },
+    "explicacion": "Art. 20.5 CE: solo podrá acordarse el secuestro de publicaciones, grabaciones y otros medios de información en virtud de resolución judicial."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-004",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 4,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 37.1 de la Constitución Española, la ley garantizará:",
+    "opciones": {
+      "a": "el derecho a la negociación colectiva laboral entre los trabajadores y empresarios y la fuerza vinculante de los convenios",
+      "b": "el derecho a la negociación particular entre los trabajadores y sus representantes, así como la fuerza vinculante de los convenios",
+      "c": "el derecho a la negociación particular entre los trabajadores y empresarios y la fuerza vinculante de los convenios",
+      "d": "el derecho a la negociación colectiva laboral entre los representantes de los trabajadores y empresarios, así como la fuerza vinculante de los convenios"
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "37",
+        "apartado": "1",
+        "version_boe": "19781229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C01"
+      ],
+      "dipucadiz_admin": [
+        "C01"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ce art. 37.1 (versión 19781229)",
+      "nivel": "normal",
+      "huella": "81eeb1b9780f849f"
+    },
+    "explicacion": "Art. 37.1 CE: la ley garantizará el derecho a la negociación colectiva laboral entre los representantes de los trabajadores y empresarios, así como la fuerza vinculante de los convenios."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-005",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 5,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 44.2 de la Constitución Española, los poderes públicos promoverán la ciencia y la investigación científica y técnica en beneficio del interés:",
+    "opciones": {
+      "a": "económico",
+      "b": "general",
+      "c": "cultural",
+      "d": "particular"
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "44",
+        "apartado": "2",
+        "version_boe": "19781229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C01"
+      ],
+      "dipucadiz_admin": [
+        "C01"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ce art. 44.2 (versión 19781229)",
+      "nivel": "normal",
+      "huella": "1c0db179dc05dbd5"
+    },
+    "explicacion": "Art. 44.2 CE: los poderes públicos promoverán la ciencia y la investigación científica y técnica en beneficio del interés general."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-006",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 6,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 3.1 de la Ley de Régimen Jurídico del Sector Público, las Administraciones Públicas sirven con objetividad los intereses generales y actúan de acuerdo con los principios de:",
+    "opciones": {
+      "a": "eficacia, unidad, independencia, descentralización y coordinación, con sometimiento pleno a la Constitución, a la Ley y al Derecho",
+      "b": "eficiencia, jerarquía, unidad, descentralización y coordinación, con sometimiento pleno a la Constitución, a la Ley y al Derecho",
+      "c": "eficacia, jerarquía, descentralización, desconcentración y coordinación, con sometimiento pleno a la Constitución, a la Ley y al Derecho",
+      "d": "eficiencia, jerarquía, descentralización, desconcentración y organización, con sometimiento pleno a la Constitución, a la Ley y al Derecho"
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley40-2015",
+        "articulo": "3",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C03"
+      ],
+      "dipucadiz_admin": [
+        "C04",
+        "E12"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ley40-2015 art. 3.1 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "2d1736dea7d3ac4a"
+    },
+    "explicacion": "Art. 3.1 de la Ley 40/2015: eficacia, jerarquía, descentralización, desconcentración y coordinación, con sometimiento pleno a la Constitución, a la Ley y al Derecho."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-007",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 7,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 6.1 de la Ley de Régimen Jurídico del Sector Público, los órganos administrativos podrán dirigir las actividades de sus órganos jerárquicamente dependientes mediante:",
+    "opciones": {
+      "a": "instrucciones y circulares",
+      "b": "notificaciones y órdenes de servicio",
+      "c": "circulares y reglamentos internos",
+      "d": "instrucciones y órdenes de servicio"
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ley40-2015",
+        "articulo": "6",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C03"
+      ],
+      "dipucadiz_admin": [
+        "C04"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ley40-2015 art. 6.1 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "f71dde36b2dab6c8"
+    },
+    "explicacion": "Art. 6.1 de la Ley 40/2015: los órganos administrativos pueden dirigir la actividad de sus órganos jerárquicamente dependientes mediante instrucciones y órdenes de servicio."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-008",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 8,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 7 de la Ley de Régimen Jurídico del Sector Público, la Administración consultiva podrá articularse mediante órganos:",
+    "opciones": {
+      "a": "administrativos dotados de autonomía económica y funcional con respecto a la Administración activa, o a través de los servicios de esta última que prestan asistencia jurídica",
+      "b": "específicos dotados de autonomía orgánica y funcional con respecto a la Administración activa, o a través de los servicios de esta última que prestan asistencia jurídica",
+      "c": "inferiores dotados de autonomía económica y funcional con respecto a la Administración activa, o a través de los servicios de esta última que prestan asistencia administrativa",
+      "d": "superiores dotados de autonomía orgánica y funcional con respecto a la Administración activa, o a través de los servicios de esta última que prestan asistencia administrativa"
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley40-2015",
+        "articulo": "7",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C03"
+      ],
+      "dipucadiz_admin": [
+        "C04"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ley40-2015 art. 7 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "18c13117fb71ac56"
+    },
+    "explicacion": "Art. 7 de la Ley 40/2015: la Administración consultiva puede articularse mediante órganos específicos con autonomía orgánica y funcional respecto de la Administración activa, o a través de los servicios de esta que prestan asistencia jurídica."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-009",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 9,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 10.2 de la Ley de Régimen Jurídico del Sector Público, contra el acuerdo de avocación:",
+    "opciones": {
+      "a": "no cabrá recurso, aunque podrá impugnarse en el que, en su caso, se interponga contra la resolución del procedimiento",
+      "b": "cabrá recurso, aunque también podrá impugnarse en el que, en su caso, se interponga contra la resolución del procedimiento",
+      "c": "no cabrá recurso ni podrá impugnarse en el que se interponga contra la resolución del procedimiento",
+      "d": "cabrá recurso y podrá impugnarse en cualquier momento del procedimiento"
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley40-2015",
+        "articulo": "10",
+        "apartado": "2",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C03"
+      ],
+      "dipucadiz_admin": [
+        "C04"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ley40-2015 art. 10.2 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "8d2266ba20bd788e"
+    },
+    "explicacion": "Art. 10.2 de la Ley 40/2015: contra el acuerdo de avocación no cabe recurso, aunque podrá impugnarse en el que se interponga contra la resolución del procedimiento."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-010",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 10,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 12.2 de la Ley de Régimen Jurídico del Sector Público, la delegación de firma:",
+    "opciones": {
+      "a": "no alterará la competencia del órgano delegado y para su validez será necesaria su publicación",
+      "b": "alterará la competencia del órgano delegante y para su validez no será necesaria su publicación",
+      "c": "no alterará la competencia del órgano delegante y para su validez no será necesaria su publicación",
+      "d": "alterará la competencia del órgano delegado y para su validez será necesaria su publicación"
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley40-2015",
+        "articulo": "12",
+        "apartado": "2",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C03"
+      ],
+      "dipucadiz_admin": [
+        "C04"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ley40-2015 art. 12.2 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "d8845913e8916694"
+    },
+    "explicacion": "Art. 12.2 de la Ley 40/2015: la delegación de firma no altera la competencia del órgano delegante y para su validez no es necesaria su publicación."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-011",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 11,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 13.2 de la Ley de Régimen Jurídico del Sector Público, la suplencia:",
+    "opciones": {
+      "a": "implicará alteración de la competencia y para su validez no será necesaria su publicación",
+      "b": "no implicará alteración de la competencia y para su validez no será necesaria su publicación",
+      "c": "implicará alteración de la competencia y para su validez deberá ser publicado en el Boletín Oficial del Estado",
+      "d": "no implicará alteración de la competencia y para su validez deberá ser publicado en el Boletín Oficial del Estado, en el Boletín Oficial de la Comunidad Autónoma o en el de la Provincia"
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley40-2015",
+        "articulo": "13",
+        "apartado": "2",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C03"
+      ],
+      "dipucadiz_admin": [
+        "C04"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ley40-2015 art. 13.2 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "bc3b7886003ba7a9"
+    },
+    "explicacion": "Art. 13.2 de la Ley 40/2015: la suplencia no implica alteración de la competencia y para su validez no es necesaria su publicación."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-012",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 12,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "En cuanto a los órganos colegiados y según el artículo 17.2 de la Ley de Régimen Jurídico del Sector Público, para la válida constitución del órgano, a efectos de la celebración de sesiones, deliberaciones y toma de acuerdos, se requerirá la asistencia, presencial o a distancia:",
+    "opciones": {
+      "a": "del Presidente y Secretario o en su caso, de quienes les suplan, y la de todos sus miembros",
+      "b": "del Presidente y Secretario o en su caso, de quienes les suplan, y la de dos tercios de sus miembros",
+      "c": "del Presidente y Secretario o en su caso, de quienes les suplan, y la de tres quintos de sus miembros",
+      "d": "del Presidente y Secretario o en su caso, de quienes les suplan, y la de la mitad, al menos, de sus miembros"
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ley40-2015",
+        "articulo": "17",
+        "apartado": "2",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E07"
+      ],
+      "dipucadiz_admin": [
+        "E13"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ley40-2015 art. 17.2 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "315eb6df5b395091"
+    },
+    "explicacion": "Art. 17.2 de la Ley 40/2015: para la válida constitución del órgano colegiado se requiere la asistencia del Presidente y del Secretario (o quienes les suplan) y de la mitad, al menos, de sus miembros."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-013",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 13,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 24.4 de la Ley de Régimen Jurídico del Sector Público, si el recusado niega la causa de recusación, el superior resolverá:",
+    "opciones": {
+      "a": "en el plazo de un día, previos los informes y comprobaciones que considere oportunos",
+      "b": "en el plazo de dos días, previos los informes y comprobaciones que considere oportunos",
+      "c": "en el plazo de tres días, previos los informes y comprobaciones que considere oportunos",
+      "d": "en el plazo de siete días, previos los informes y comprobaciones que considere oportunos"
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley40-2015",
+        "articulo": "24",
+        "apartado": "4",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": [
+        "E21"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ley40-2015 art. 24.4 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "c55d1348fb3b33c6"
+    },
+    "explicacion": "Art. 24.4 de la Ley 40/2015: si el recusado niega la causa, el superior resuelve en el plazo de tres días, previos los informes y comprobaciones oportunos."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-014",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 14,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 38.4 de la Ley de Régimen Jurídico del Sector Público, las sedes electrónicas dispondrán de sistemas que permitan el establecimiento de:",
+    "opciones": {
+      "a": "comunicaciones seguras siempre que sean necesarias",
+      "b": "estándares abiertos de uso no generalizado por los ciudadanos",
+      "c": "formulaciones de sugerencias y reclamaciones",
+      "d": "comunicaciones seguras en todo caso"
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley40-2015",
+        "articulo": "38",
+        "apartado": "4",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E11"
+      ],
+      "dipucadiz_admin": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ley40-2015 art. 38.4 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "4ad1023b87aef81f"
+    },
+    "explicacion": "Art. 38.4 de la Ley 40/2015: las sedes electrónicas dispondrán de sistemas que permitan el establecimiento de comunicaciones seguras siempre que sean necesarias."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-015",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 15,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 41.1 de la Ley de Régimen Jurídico del Sector Público, se entiende por actuación administrativa automatizada, cualquier acto o actuación realizada íntegramente a través de medios electrónicos por una Administración Pública en el marco de un procedimiento administrativo y en la que no haya intervenido de forma directa:",
+    "opciones": {
+      "a": "un empleado público",
+      "b": "una Administración Pública",
+      "c": "un órgano administrativo",
+      "d": "un ciudadano"
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley40-2015",
+        "articulo": "41",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E11"
+      ],
+      "dipucadiz_admin": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ley40-2015 art. 41.1 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "e4564799c4c31c87"
+    },
+    "explicacion": "Art. 41.1 de la Ley 40/2015: actuación automatizada es la realizada íntegramente por medios electrónicos y en la que no haya intervenido de forma directa un empleado público."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-016",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 16,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 46.1 de la Ley de Régimen Jurídico del Sector Público, todos los documentos utilizados en las actuaciones administrativas:",
+    "opciones": {
+      "a": "se almacenarán por medios electrónicos, salvo cuando no sea posible",
+      "b": "se almacenarán por medios electrónicos y físicos, en los supuestos determinados por cada Administración Pública",
+      "c": "se almacenarán por medios electrónicos, en cualquier caso",
+      "d": "se almacenarán por medios electrónicos o físicos, en los supuestos determinados por cada Administración Pública"
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley40-2015",
+        "articulo": "46",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E11"
+      ],
+      "dipucadiz_admin": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ley40-2015 art. 46.1 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "46aea423df96bdcf"
+    },
+    "explicacion": "Art. 46.1 de la Ley 40/2015: todos los documentos de las actuaciones administrativas se almacenan por medios electrónicos, salvo cuando no sea posible."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-017",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 17,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "De acuerdo con el art. 5 de la Ley de Procedimiento Administrativo Común, deberá acreditarse la representación para:",
+    "opciones": {
+      "a": "actos de mero trámite",
+      "b": "renunciar a derechos y libertades públicas",
+      "c": "presentar declaraciones responsables o comunicaciones",
+      "d": "para gestiones de mero trámite"
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "5",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E11"
+      ],
+      "dipucadiz_admin": [
+        "E01"
+      ]
+    },
+    "estado": "revisar",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Doble respuesta defendible: la opción b («renunciar a derechos y libertades públicas») queda cubierta por el art. 5.3 de la Ley 39/2015 («renunciar a derechos»), además de la clave c. Plantilla no definitiva.",
+      "texto_comprobado": "ley/art. citados en el motivo",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-018",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 18,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el art. 14 de la Ley de Procedimiento Administrativo Común, en todo caso, estarán obligados a relacionarse con las Administraciones Públicas por medios electrónicos:",
+    "opciones": {
+      "a": "los empleados de las Administraciones Públicas para sus trámites personales",
+      "b": "quienes representen a un interesado que esté obligado a relacionarse electrónicamente con la Administración",
+      "c": "quienes ejerzan una actividad personal para la que se requiera colegiación obligatoria",
+      "d": "las personas físicas y jurídicas"
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "14",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E11"
+      ],
+      "dipucadiz_admin": [
+        "E05"
+      ]
+    },
+    "estado": "revisar",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Posible doble respuesta: la clave b es el art. 14.2.d, pero la opción c reproduce casi literalmente el art. 14.2.c («actividad personal» en lugar de «profesional»); si el término es una errata del tribunal habría dos correctas. Plantilla no definitiva.",
+      "texto_comprobado": "ley/art. citados en el motivo",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-019",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 19,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "El art. 24 de la Ley de Procedimiento Administrativo Común establece que el silencio administrativo tendrá efecto desestimatorio en los procedimientos:",
+    "opciones": {
+      "a": "de responsabilidad patrimonial de las Administraciones Públicas",
+      "b": "iniciados a solicitud del interesado, en cualquier caso",
+      "c": "procedimientos relativos al ejercicio del derecho de reunión (art.29 de la Constitución)",
+      "d": "el ejercicio de actividades que puedan dañar el patrimonio cultural"
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "24",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E08"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ley39-2015 art. 24.1 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "3224ee7092d4c7e1"
+    },
+    "explicacion": "Art. 24.1 de la Ley 39/2015: el silencio es desestimatorio, entre otros, en los procedimientos de responsabilidad patrimonial. El derecho de reunión no figura (el art. 29 CE es el derecho de petición) ni el patrimonio cultural (el texto habla de medio ambiente)."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-020",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 20,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "De acuerdo con el art. 30 de la Ley de Procedimiento Administrativo Común, cuando los plazos se señalen por horas:",
+    "opciones": {
+      "a": "se tendrá que indicar si se trata de horas hábiles o inhábiles",
+      "b": "se contarán de hora en hora y de minuto en minuto desde la hora siguiente en que tenga lugar la notificación",
+      "c": "son hábiles todas las horas del día que formen parte de un día hábil",
+      "d": "no podrán tener una duración inferior a veinticuatro horas"
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "30",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E03"
+      ],
+      "dipucadiz_admin": [
+        "E06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ley39-2015 art. 30.1 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "78bd27bec89be499"
+    },
+    "explicacion": "Art. 30.1 de la Ley 39/2015: cuando los plazos se señalan por horas se entienden hábiles, y son hábiles todas las horas del día que formen parte de un día hábil."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-021",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 21,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el art. 33 de la Ley de Procedimiento Administrativo Común, la tramitación de urgencia",
+    "opciones": {
+      "a": "se podrá acordar por razones de interés público o privado",
+      "b": "se podrá acordar de oficio o a petición del interesado",
+      "c": "no se podrá acordar a petición del interesado",
+      "d": "contra este acuerdo se podrá presentar el recurso pertinente"
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "33",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E03"
+      ],
+      "dipucadiz_admin": [
+        "E06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ley39-2015 art. 33 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "dd6dbab6b6cce2eb"
+    },
+    "explicacion": "Art. 33.1 de la Ley 39/2015: la tramitación de urgencia se acuerda por razones de interés público, de oficio o a petición del interesado. Según el art. 33.2, contra el acuerdo no cabe recurso."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-022",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 22,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Señale la respuesta INCORRECTA, según el art. 35 de la Ley de Procedimiento Administrativo Común serán motivados con sucinta referencia de hechos y fundamentos de derecho",
+    "opciones": {
+      "a": "los actos que limiten derechos subjetivos o intereses legítimos",
+      "b": "los que sigan el criterio repetido en actuaciones precedentes",
+      "c": "los acuerdos de suspensión de actos",
+      "d": "los acuerdos de aplicación de la tramitación de urgencia"
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "35",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E05"
+      ],
+      "dipucadiz_admin": [
+        "E02"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ley39-2015 art. 35.1 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "be6f857eeaaffe98"
+    },
+    "explicacion": "Art. 35.1 de la Ley 39/2015: se motivan los actos que se separen del criterio seguido en actuaciones precedentes, no los que lo sigan. Por eso la opción b es la incorrecta."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-023",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 23,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el art.40 de la Ley de Procedimiento Administrativo Común toda notificación deberá",
+    "opciones": {
+      "a": "ser cursada en el plazo de quince días a partir de la fecha en que el acto haya sido dictado",
+      "b": "ser cursada en el plazo de diez días naturales a partir de la fecha en que el acto haya sido dictado",
+      "c": "ser cursada en el plazo de diez días a partir del día siguiente en que el acto haya sido dictado",
+      "d": "contener el texto íntegro de la resolución"
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "40",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E05"
+      ],
+      "dipucadiz_admin": [
+        "E03"
+      ]
+    },
+    "estado": "revisar",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Posible doble respuesta: la clave d es correcta (art. 40.2), pero la opción c («diez días a partir del día siguiente») es defendible por el art. 30.3, que cuenta los plazos en días desde el día siguiente. Plantilla no definitiva.",
+      "texto_comprobado": "ley/art. citados en el motivo",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-024",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 24,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Señale la respuesta INCORRECTA, de acuerdo con el art. 47 de la Ley de Procedimiento Administrativo Común serán nulas de pleno derecho las disposiciones administrativas que",
+    "opciones": {
+      "a": "tengan un contenido imposible",
+      "b": "vulneren la Constitución",
+      "c": "regulen materias reservadas a la Ley",
+      "d": "establezcan la retroactividad de disposiciones sancionadoras no favorables o restrictivas de derechos individuales"
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "47",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E05"
+      ],
+      "dipucadiz_admin": [
+        "E04"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ley39-2015 art. 47.2 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "e1f1e1f36b96af53"
+    },
+    "explicacion": "Art. 47.2 de la Ley 39/2015: son nulas las disposiciones que vulneren la Constitución o las leyes, regulen materias reservadas a la Ley o establezcan retroactividad desfavorable. El «contenido imposible» es causa de nulidad de los actos (art. 47.1.c), no de las disposiciones."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-025",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 25,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "El art. 51 de la Ley de Procedimiento Administrativo Común establece que",
+    "opciones": {
+      "a": "el órgano que declare la nulidad o anule las actuaciones dispondrá siempre la conversión de aquellos actos y trámites cuyo contenido se hubiera mantenido igual de no haberse cometido la infracción",
+      "b": "el órgano que declare la nulidad o anule las actuaciones dispondrá siempre la conservación de aquellos actos y trámites cuyo contenido se hubiera mantenido igual de no haberse cometido la infracción",
+      "c": "el órgano que declare la nulidad o anule las actuaciones dispondrá siempre la convalidación de aquellos actos y trámites cuyo contenido se hubiera mantenido igual de no haberse cometido la infracción",
+      "d": "el órgano que declare la nulidad o anule las actuaciones dispondrá siempre la convalidación de aquellos actos y trámites cuyo contenido no se hubiera mantenido igual de no haberse cometido la infracción"
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "51",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E05"
+      ],
+      "dipucadiz_admin": [
+        "E04"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ley39-2015 art. 51 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "d1648f35fa289a9f"
+    },
+    "explicacion": "Art. 51 de la Ley 39/2015: el órgano que declare la nulidad o anule actuaciones dispondrá siempre la conservación de los actos y trámites cuyo contenido se hubiera mantenido igual de no haberse cometido la infracción."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-026",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 26,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el art. 69 de la Ley de Procedimiento Administrativo Común, el documento suscrito por el interesado en el que manifiesta que cumple con los requisitos establecidos en la normativa vigente, se denomina:",
+    "opciones": {
+      "a": "informe",
+      "b": "declaración responsable",
+      "c": "comunicación",
+      "d": "resolución"
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "69",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ley39-2015 art. 69.1 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "f87670bbc9129305"
+    },
+    "explicacion": "Art. 69.1 de la Ley 39/2015: declaración responsable es el documento suscrito por el interesado en el que manifiesta bajo su responsabilidad que cumple los requisitos exigidos."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-027",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 27,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "De acuerdo con el art. 76 de la Ley de Procedimiento Administrativo Común, los interesados podrán:",
+    "opciones": {
+      "a": "aducir alegaciones en cualquier momento del procedimiento anterior al trámite de audiencia",
+      "b": "aportar documentos en cualquier momento del procedimiento",
+      "c": "las alegaciones podrán no ser tenidas en cuenta por el órgano competente",
+      "d": "las alegaciones darán lugar a responsabilidad disciplinaria"
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "76",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E07"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ley39-2015 art. 76 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "a28773093d5b4a43"
+    },
+    "explicacion": "Art. 76.1 de la Ley 39/2015: los interesados pueden aducir alegaciones y aportar documentos en cualquier momento anterior al trámite de audiencia, y el órgano debe tenerlas en cuenta."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-028",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 28,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "En relación a la emisión de informes, el art. 80 de le Ley de Procedimiento Administrativo Común dispone",
+    "opciones": {
+      "a": "salvo disposición expresa en contrario, serán facultativos y vinculantes",
+      "b": "serán emitidos a través de medios electrónicos",
+      "c": "serán emitidos en el plazo de quince días hábiles",
+      "d": "podrán ser emitidos a través de medios electrónicos en el plazo de quince días"
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "80",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E07"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ley39-2015 art. 80.2 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "62ce60915708543b"
+    },
+    "explicacion": "Art. 80.2 de la Ley 39/2015: los informes se emiten por medios electrónicos en el plazo de diez días (salvo otro plazo). Según el art. 80.1 son, salvo disposición en contrario, facultativos y no vinculantes."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-029",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 29,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Señale la INCORRECTA, de acuerdo con el art. 84 de la Ley de Procedimiento Administrativo Común pone fin al procedimiento administrativo",
+    "opciones": {
+      "a": "la resolución",
+      "b": "el desistimiento",
+      "c": "la prescripción del derecho",
+      "d": "la declaración de caducidad"
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "84",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E08"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ley39-2015 art. 84 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "09fa2e5abcc2b26a"
+    },
+    "explicacion": "Art. 84 de la Ley 39/2015: ponen fin al procedimiento la resolución, el desistimiento, la renuncia, la declaración de caducidad y la imposibilidad material sobrevenida. La prescripción del derecho no figura."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-030",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 30,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "En relación al desistimiento y renuncia, el art. 94 de la Ley de Procedimiento Administrativo Común establece que",
+    "opciones": {
+      "a": "los interesados no podrán desistir de su solicitud ni renunciar a sus derechos",
+      "b": "el desistimiento afectará a todos los interesados en el procedimiento",
+      "c": "la renuncia podrá hacerse por cualquier medio que permita su constancia",
+      "d": "la Administración aceptará de plano el desistimiento pero no la renuncia"
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "94",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E08"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ley39-2015 art. 94.3 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "47ebbc2eec5a55a5"
+    },
+    "explicacion": "Art. 94.3 de la Ley 39/2015: el desistimiento y la renuncia pueden hacerse por cualquier medio que permita su constancia."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-031",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 31,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el art. 122 de la Ley de Procedimiento Administrativo Común, en relación con el recurso de alzada",
+    "opciones": {
+      "a": "el plazo para interponer el recurso será de dos meses",
+      "b": "el plazo para dictar y notificar la resolución será de tres meses",
+      "c": "el plazo para interponer el recurso será de tres meses",
+      "d": "el plazo para dictar y notificar la resolución será de dos meses"
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "122",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E06"
+      ],
+      "dipucadiz_admin": [
+        "E09"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ley39-2015 art. 122.2 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "299e83f5fcae218f"
+    },
+    "explicacion": "Art. 122 de la Ley 39/2015: el plazo para interponer la alzada es de un mes (acto expreso) y el plazo máximo para resolver y notificar es de tres meses."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-032",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 32,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "En relación con el recurso extraordinario de revisión, el art. 125 de la Ley de Procedimiento Administrativo Común establece que",
+    "opciones": {
+      "a": "se interpondrá contra actos que pongan fin a la vía administrativa",
+      "b": "se interpondrá contra actos firmes en vía administrativa",
+      "c": "se interpondrá ante el órgano superior jerárquico del que lo dictó",
+      "d": "se interpondrá ante la jurisdicción contencioso-administrativo"
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "125",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E06"
+      ],
+      "dipucadiz_admin": [
+        "E09"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ley39-2015 art. 125.1 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "6ad4160716634ec4"
+    },
+    "explicacion": "Art. 125.1 de la Ley 39/2015: el recurso extraordinario de revisión se interpone contra actos firmes en vía administrativa, ante el órgano que los dictó."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-033",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 33,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 57 del Texto Refundido de la Ley del Estatuto Básico del Empleado Público:",
+    "opciones": {
+      "a": "sólo las personas de nacionalidad española pueden acceder a la función pública",
+      "b": "los nacionales de los Estados miembros de la Unión Europea pueden acceder como personal funcionario a cualquier empleo público en igualdad de condiciones que los españoles",
+      "c": "por ley de la asamblea legislativa de una Comunidad Autónoma puede eximirse del requisito de la nacionalidad por razones de interés general para el acceso a la condición de personal funcionario",
+      "d": "los extranjeros con residencia legal en España pueden acceder al empleo público como personal funcionario en igualdad de condiciones que los nacionales de los Estados miembros de la Unión Europea"
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "57",
+        "version_boe": "20151031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E01"
+      ],
+      "dipucadiz_admin": [
+        "E16"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "trebep art. 57.5 (versión 20151031)",
+      "nivel": "normal",
+      "huella": "62dfdb20f1974d49"
+    },
+    "explicacion": "Art. 57.5 del TREBEP: solo por ley de las Cortes Generales o de las asambleas legislativas autonómicas puede eximirse del requisito de nacionalidad por razones de interés general para acceder como funcionario."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-034",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 34,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 59 del Texto Refundido de la Ley del Estatuto Básico del Empleado Público, en las ofertas de empleo público se reservará un cupo no inferior al:",
+    "opciones": {
+      "a": "siete por ciento de las vacantes para ser cubiertas entre personas con discapacidad, de manera que, al menos, el tres por ciento de las plazas ofertadas lo sea para ser cubiertas por personas que acrediten discapacidad intelectual",
+      "b": "siete por ciento de las vacantes para ser cubiertas entre personas con discapacidad, de manera que, al menos, el dos por ciento de las plazas ofertadas lo sea para ser cubiertas por personas que acrediten discapacidad intelectual",
+      "c": "seis por ciento de las vacantes para ser cubiertas entre personas con discapacidad, de manera que, al menos, el dos por ciento de las plazas ofertadas lo sea para ser cubiertas por personas que acrediten discapacidad intelectual",
+      "d": "seis por ciento de las vacantes para ser cubiertas entre personas con discapacidad, de manera que, al menos, el tres por ciento de las plazas ofertadas lo sea para ser cubiertas por personas que acrediten discapacidad intelectual"
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "59",
+        "apartado": "1",
+        "version_boe": "20151031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E01"
+      ],
+      "dipucadiz_admin": [
+        "E16"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "trebep art. 59.1 (versión 20151031)",
+      "nivel": "normal",
+      "huella": "73caefa412a9484a"
+    },
+    "explicacion": "Art. 59.1 del TREBEP: cupo no inferior al siete por ciento de las vacantes para personas con discapacidad, y al menos el dos por ciento de las plazas para discapacidad intelectual."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-035",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 35,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 61 del Texto Refundido de la Ley del Estatuto Básico del Empleado Público:",
+    "opciones": {
+      "a": "en ningún caso los órganos de selección podrán proponer el acceso a la condición de funcionario de un número superior de aprobados al de plazas convocadas",
+      "b": "los sistemas selectivos de personal laboral fijo serán los de oposición, concurso-oposición o, con carácter excepcional, el concurso de valoración de méritos",
+      "c": "siempre que los órganos de selección hayan propuesto el nombramiento de un número inferior de aspirantes que el de plazas convocadas, con el fin de asegurar la cobertura de las mismas, el órgano convocante podrá requerir del órgano de selección relación complementaria de los aspirantes que sigan a los propuestos, para su posible nombramiento como funcionarios de carrera",
+      "d": "los procesos selectivos pueden completarse con la exposición curricular por los candidatos"
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "61",
+        "version_boe": "20151031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E01"
+      ],
+      "dipucadiz_admin": [
+        "E16"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "trebep art. 61.5 (versión 20151031)",
+      "nivel": "normal",
+      "huella": "f7795e04207170f4"
+    },
+    "explicacion": "Art. 61.5 del TREBEP: los procesos selectivos pueden completarse con cursos, períodos de prácticas, exposición curricular, pruebas psicotécnicas o entrevistas."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-036",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 36,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 67 del Texto Refundido de la Ley del Estatuto Básico del Empleado Público:",
+    "opciones": {
+      "a": "la jubilación forzosa se declarará de oficio al cumplir el funcionario los sesenta y siete años de edad",
+      "b": "a petición del interesado, la Administración Pública aceptará la permanencia del funcionario en su puesto de trabajo hasta cumplir los setenta años de edad",
+      "c": "quedan excluidos de la edad general de jubilación forzosa de los funcionarios aquellos que estén sujetos a un régimen específico de jubilación, establecido por normas estatales o autonómicas",
+      "d": "la edad de la jubilación forzosa del personal funcionario incluido en el Régimen General de la Seguridad Social será en todo caso la que prevean las normas reguladoras de dicho régimen"
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "67",
+        "version_boe": "20151031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E02"
+      ],
+      "dipucadiz_admin": [
+        "E17"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "trebep art. 67.4 (versión 20151031)",
+      "nivel": "normal",
+      "huella": "06a4b558794e78ad"
+    },
+    "explicacion": "Art. 67.4 del TREBEP: la edad de jubilación forzosa del personal funcionario del Régimen General de la Seguridad Social es la que prevean las normas de dicho régimen. La edad general es 65 años (art. 67.3)."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-037",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 37,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 95.2 del Texto Refundido de la Ley del Estatuto Básico del Empleado Público constituye falta muy grave:",
+    "opciones": {
+      "a": "no hacerse cargo voluntariamente de las tareas o funciones que tienen encomendadas",
+      "b": "el abuso de autoridad en el ejercicio del cargo",
+      "c": "las conductas constitutivas de delito doloso relacionadas con el servicio o que causen daño a la Administración o a los administrado",
+      "d": "la tolerancia de los superiores respecto de la comisión de faltas muy graves de sus subordinados"
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "95",
+        "apartado": "2",
+        "version_boe": "20230301"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E02"
+      ],
+      "dipucadiz_admin": [
+        "E17"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "trebep art. 95.2 (versión 20230301)",
+      "nivel": "normal",
+      "huella": "e64723c6799ac428"
+    },
+    "explicacion": "Art. 95.2.c del TREBEP: es falta muy grave no hacerse cargo voluntariamente de las tareas o funciones encomendadas. Las otras opciones no figuran en la lista del art. 95.2."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-038",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 38,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 95.2 del Texto Refundido de la Ley del Estatuto Básico del Empleado Público constituye falta muy grave:",
+    "opciones": {
+      "a": "intervenir en un procedimiento administrativo cuando se dé alguna de las causas de abstención",
+      "b": "las acciones u omisiones dirigidas a impedir que sean detectados los incumplimientos injustificados de la jornada de trabajo",
+      "c": "la emisión de informes manifiestamente ilegales",
+      "d": "la publicación de la información a que hayan tenido acceso por razón de su cargo o función"
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "95",
+        "apartado": "2",
+        "version_boe": "20230301"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E02"
+      ],
+      "dipucadiz_admin": [
+        "E17"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "trebep art. 95.2 (versión 20230301)",
+      "nivel": "normal",
+      "huella": "5d9612a09a7b3106"
+    },
+    "explicacion": "Art. 95.2.e del TREBEP: es falta muy grave la publicación o utilización indebida de información a la que se tenga acceso por razón del cargo. Las demás conductas no figuran en el art. 95.2."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-039",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 39,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 96 del Texto Refundido de la Ley del Estatuto Básico del Empleado Público, por las faltas cometidas podrán imponerse las siguientes sanciones:",
+    "opciones": {
+      "a": "separación del servicio de los funcionarios, que sólo podrá sancionar la comisión de faltas graves y muy graves",
+      "b": "separación del servicio del personal laboral, que sólo podrá sancionar la comisión de faltas muy graves",
+      "c": "suspensión provisional de funciones, con una duración máxima de 6 años",
+      "d": "demérito"
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "96",
+        "version_boe": "20151031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E02"
+      ],
+      "dipucadiz_admin": [
+        "E17"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "trebep art. 96.1 (versión 20151031)",
+      "nivel": "normal",
+      "huella": "a493b312becb7951"
+    },
+    "explicacion": "Art. 96.1.e del TREBEP: entre las sanciones figura el demérito. La separación solo sanciona faltas muy graves y la suspensión de funciones, con máximo de 6 años, es firme (no provisional)."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-040",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 40,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 97 del Texto Refundido de la Ley del Estatuto Básico del Empleado Público:",
+    "opciones": {
+      "a": "las sanciones impuestas por faltas muy graves prescribirán a los dos años desde la notificación de la resolución sancionadora",
+      "b": "las sanciones impuestas por faltas leves prescribirán a los seis meses desde la emisión de la resolución sancionadora",
+      "c": "las infracciones leves prescribirán al año desde que se hubieran cometido, y desde el cese de su comisión cuando se trate de faltas continuadas",
+      "d": "las infracciones graves prescribirán a los dos años desde que se hubieran cometido, y desde el cese de su comisión cuando se trate de faltas continuadas"
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "97",
+        "version_boe": "20151031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E02"
+      ],
+      "dipucadiz_admin": [
+        "E17"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "trebep art. 97.1 (versión 20151031)",
+      "nivel": "normal",
+      "huella": "1b92563625e8d073"
+    },
+    "explicacion": "Art. 97 del TREBEP: las infracciones graves prescriben a los dos años, contados desde su comisión o desde el cese de la falta continuada."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-041",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 41,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 98 del Texto Refundido de la Ley del Estatuto Básico del Empleado Público:",
+    "opciones": {
+      "a": "el procedimiento disciplinario se estructurará atendiendo a los principios de eficacia, celeridad y seguridad jurídica",
+      "b": "el procedimiento disciplinario se estructurará atendiendo a los principios de eficacia, eficiencia y seguridad jurídica",
+      "c": "el procedimiento disciplinario se estructurará atendiendo a los principios de eficacia, proporcionalidad y presunción de inocencia",
+      "d": "en el procedimiento disciplinario existirá separación entre la fase instructora y sancionadora"
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "98",
+        "version_boe": "20151031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E02"
+      ],
+      "dipucadiz_admin": [
+        "E17"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "trebep art. 98.2 (versión 20151031)",
+      "nivel": "normal",
+      "huella": "005bb6a7951d01f3"
+    },
+    "explicacion": "Art. 98.2 del TREBEP: el procedimiento disciplinario se estructura por eficacia, celeridad y economía procesal, y separa la fase instructora y la sancionadora en órganos distintos."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-042",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 42,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 10 del Texto Refundido de la Ley del Estatuto Básico del Empleado Público, los funcionarios interinos son nombrados cuando se dé alguna de las siguientes circunstancias:",
+    "opciones": {
+      "a": "la existencia de plazas vacantes, cuando no sea posible su cobertura por funcionarios de carrera, por un máximo de cuatro años",
+      "b": "la sustitución transitoria de los titulares, durante el tiempo estrictamente necesario",
+      "c": "la ejecución de programas de carácter temporal que no podrán tener una duración superior a dos años, ampliables hasta doce meses más",
+      "d": "el exceso de tareas por un plazo máximo de nueve meses, dentro de un período de veinticuatro meses"
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "10",
+        "apartado": "1",
+        "version_boe": "20211229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E01"
+      ],
+      "dipucadiz_admin": [
+        "E16"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "TREBEP art. 10 (Ley 20/2021): versión vigente compatible con la clave b; verificador: comprobar.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto. Redacción de la Ley 20/2021 (20211229), anterior al examen de 2023.",
+      "texto_comprobado": "trebep art. 10.1 (versión 20211229)",
+      "nivel": "normal",
+      "huella": "0520506e98cfc7bc"
+    },
+    "explicacion": "Art. 10.1.b del TREBEP: se nombra funcionario interino para la sustitución transitoria de los titulares durante el tiempo estrictamente necesario. Los plazos de las demás opciones no coinciden con el art. 10.1 vigente (tres años, tres años ampliables doce meses y nueve meses en dieciocho)."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-043",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 43,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 12 del Texto Refundido de la Ley del Estatuto Básico del Empleado Público, ¿qué afirmación sobre el personal eventual es INCORRECTA?:",
+    "opciones": {
+      "a": "las Leyes de Función Pública determinarán los órganos de gobierno de las Administraciones Públicas que pueden disponer de personal eventual",
+      "b": "la condición de personal eventual no podrá constituir mérito para el acceso a la función pública, pero sí para la promoción interna del personal eventual que tenga la condición de funcionario",
+      "c": "el personal eventual sólo realiza funciones de confianza o asesoramiento especial",
+      "d": "al personal eventual le será aplicable, en lo que sea adecuado a la naturaleza de su condición, el régimen general de los funcionarios de carrera"
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "12",
+        "version_boe": "20151031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E01"
+      ],
+      "dipucadiz_admin": [
+        "E16"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "trebep art. 12 (versión 20151031)",
+      "nivel": "normal",
+      "huella": "68f2464a1d74947b"
+    },
+    "explicacion": "Art. 12.4 del TREBEP: la condición de personal eventual no puede constituir mérito para el acceso a la función pública ni para la promoción interna. La opción b es la incorrecta."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-044",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 44,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 14 del Texto Refundido de la Ley del Estatuto Básico del Empleado Público, los empleados públicos tienen los siguientes derechos de carácter individual:",
+    "opciones": {
+      "a": "a la actualización permanente de sus conocimientos y capacidades profesionales dentro de su horario laboral",
+      "b": "a realizar sus funciones en modalidad de teletrabajo, en los términos establecidos en el Real Decreto-ley 29/2020, de 29 de septiembre",
+      "c": "a la defensa jurídica y protección de la Administración Pública en los procedimientos que se sigan ante cualquier orden jurisdiccional como consecuencia del ejercicio legítimo de sus funciones o cargos públicos",
+      "d": "a la inamovilidad en el puesto de trabajo"
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "14",
+        "version_boe": "20230301"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E02"
+      ],
+      "dipucadiz_admin": [
+        "E16"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "La opción b cita el RDL 29/2020 (teletrabajo); el art. 14 vigente no recoge el teletrabajo como derecho individual. Clave c compatible.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "trebep art. 14.f (versión 20230301)",
+      "nivel": "normal",
+      "huella": "b62d067c813808c7"
+    },
+    "explicacion": "Art. 14.f del TREBEP: derecho a la defensa jurídica y protección de la Administración en los procedimientos judiciales derivados del ejercicio legítimo de las funciones. La formación es «preferentemente en horario laboral» (14.g) y la inamovilidad lo es en la condición de funcionario de carrera (14.a)."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-045",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 45,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 20 del Texto Refundido de la Ley del Estatuto Básico del Empleado Público:",
+    "opciones": {
+      "a": "la evaluación del desempeño está sujeta a los principios de transparencia, objetividad, imparcialidad y no discriminación",
+      "b": "la evaluación del desempeño es el procedimiento mediante el cual se mide la capacitación profesional y el rendimiento del empleado",
+      "c": "la continuidad en un puesto de trabajo obtenido por concurso no puede quedar vinculada a la superación de la evaluación del desempeño",
+      "d": "la percepción de retribuciones no puede quedar vinculada a la superación de la evaluación del desempeño"
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "20",
+        "version_boe": "20151031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E02"
+      ],
+      "dipucadiz_admin": [
+        "E16"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "trebep art. 20 (versión 20151031)",
+      "nivel": "normal",
+      "huella": "f4bba06042e5484d"
+    },
+    "explicacion": "Art. 20.2 del TREBEP: la evaluación del desempeño se adecua a criterios de transparencia, objetividad, imparcialidad y no discriminación."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-046",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 46,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 22 de Texto Refundido de la Ley del Estatuto Básico del Empleado Público:",
+    "opciones": {
+      "a": "las pagas extraordinarias del personal laboral serán tres al año, cada una por el importe de una mensualidad de retribuciones básicas y de la totalidad de las retribuciones complementarias",
+      "b": "el incremento anual de las retribuciones básicas de los funcionarios queda establecido por convenio colectivo y deberá reflejarse para cada ejercicio presupuestario en la correspondiente ley de presupuestos",
+      "c": "las retribuciones básicas retribuyen al funcionario según la adscripción de su cuerpo o escala a un determinado Subgrupo o Grupo de clasificación profesional, por la progresión alcanzada por el funcionario dentro del sistema de carrera administrativa y por su antigüedad",
+      "d": "no podrá percibirse participación en tributos o en cualquier otro ingreso de las Administraciones Públicas como contraprestación de cualquier servicio, participación o premio en multas impuestas"
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "22",
+        "version_boe": "20151031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E01"
+      ],
+      "dipucadiz_admin": [
+        "E16"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "trebep art. 22.5 (versión 20151031)",
+      "nivel": "normal",
+      "huella": "4501e4567e3e390f"
+    },
+    "explicacion": "Art. 22.5 del TREBEP: no puede percibirse participación en tributos o en otros ingresos de las Administraciones como contraprestación de un servicio, ni participación en multas."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-047",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 47,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 30, apartado 2, del Texto Refundido de la Ley del Estatuto Básico del Empleado Público, quienes ejerciten el derecho de huelga:",
+    "opciones": {
+      "a": "no devengarán ni percibirán las retribuciones correspondientes al tiempo en que hayan permanecido en esa situación, sin que la deducción de haberes afecte al régimen respectivo de sus prestaciones sociales",
+      "b": "podrán ver reducidas sus retribuciones en proporción al tiempo en que hayan permanecido en esa situación, quedando suspendida en este caso la obligación de cotizar",
+      "c": "podrán ver reducidas sus retribuciones en proporción al tiempo en que hayan permanecido en esa situación, sin que la reducción de haberes afecte a la obligación de cotizar",
+      "d": "podrán ver reducidas sus retribuciones en proporción al tiempo en que hayan permanecido en esa situación, sin que la reducción de haberes afecte al régimen respectivo de sus prestaciones sociales"
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "30",
+        "apartado": "2",
+        "version_boe": "20151031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E01"
+      ],
+      "dipucadiz_admin": [
+        "E16"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "trebep art. 30.2 (versión 20151031)",
+      "nivel": "normal",
+      "huella": "4692231153c1a6af"
+    },
+    "explicacion": "Art. 30.2 del TREBEP: quienes ejerciten el derecho de huelga no devengan ni perciben las retribuciones del tiempo de huelga, sin que la deducción afecte al régimen de sus prestaciones sociales."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-048",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 48,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 31 del Texto Refundido de la Ley del Estatuto Básico del Empleado Público:",
+    "opciones": {
+      "a": "por participación institucional se entiende el derecho de los empleados públicos a participar, a través de los representantes y órganos unitarios constituidos, en los órganos de control y seguimiento de las entidades u organismos que legalmente se determine",
+      "b": "por representación, a efectos de esta Ley, se entiende el derecho de los empleados públicos a estar representados a través de las organizaciones sindicales en los órganos de control y seguimiento de las entidades u organismos que legalmente se determine",
+      "c": "la negociación colectiva de los funcionarios públicos se regirá por la legislación laboral, sin perjuicio de los preceptos de este capítulo que expresamente les son de aplicación",
+      "d": "los procedimientos para determinar condiciones de trabajo en las Administraciones Públicas tendrán en cuenta las previsiones establecidas en los convenios y acuerdos de carácter internacional ratificados por España"
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "31",
+        "version_boe": "20151031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E02"
+      ],
+      "dipucadiz_admin": [
+        "E16"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "trebep art. 31.8 (versión 20151031)",
+      "nivel": "normal",
+      "huella": "865de548c6342787"
+    },
+    "explicacion": "Art. 31.8 del TREBEP: los procedimientos para determinar condiciones de trabajo tendrán en cuenta los convenios y acuerdos internacionales ratificados por España."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-049",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 49,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 39 del Texto Refundido de la Ley del Estatuto Básico del Empleado Público, se eligirá/n:",
+    "opciones": {
+      "a": "un Delegado de Personal en unidades electorales en que haya un mínimo de 6 y máximo de 30 funcionarios",
+      "b": "una Junta de Personal en unidades electorales en que el número de funcionarios sea igual o superior a 40",
+      "c": "tres Delegados de Personal en unidades electorales en que haya un mínimo de 30 y un máximo de 49 funcionarios",
+      "d": "tres Delegados de Personal en unidades electorales en que haya un mínimo de 31 y un máximo de 60 funcionarios"
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "39",
+        "apartado": "2",
+        "version_boe": "20151031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E02"
+      ],
+      "dipucadiz_admin": [
+        "E16"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "trebep art. 39.2 (versión 20151031)",
+      "nivel": "normal",
+      "huella": "4f8ef52c2e2220c6"
+    },
+    "explicacion": "Art. 39.2 del TREBEP: con 6 a 30 funcionarios se elige un Delegado de Personal; con 31 a 49, tres. Las Juntas de Personal exigen un censo mínimo de 50 (art. 39.3)."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-050",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 50,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 37 del Texto Refundido de la Ley del Estatuto Básico del Empleado Público, cuál de las siguientes materias puede quedar excluida de la negociación colectiva:",
+    "opciones": {
+      "a": "las que así se establezcan en la normativa de prevención de riesgos laborales",
+      "b": "los poderes de dirección y control propios de la relación jerárquica",
+      "c": "los criterios generales de acción social",
+      "d": "los criterios generales sobre la planificación estratégica de los recursos humanos"
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "37",
+        "apartado": "2",
+        "version_boe": "20151031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E02"
+      ],
+      "dipucadiz_admin": [
+        "E16"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "trebep art. 37.2 (versión 20151031)",
+      "nivel": "normal",
+      "huella": "1a1948ab05374f67"
+    },
+    "explicacion": "Art. 37.2.d del TREBEP: quedan excluidos de la obligatoriedad de negociación los poderes de dirección y control propios de la relación jerárquica. Las otras materias son negociables (art. 37.1)."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-051",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 51,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 47 bis del Texto Refundido de la Ley del Estatuto Básico del Empleado Público:",
+    "opciones": {
+      "a": "el personal laboral al servicio de las Administraciones Públicas se regirá, en materia de teletrabajo, por lo previsto en el Estatuto de los Trabajadores y por sus normas de desarrollo",
+      "b": "la modalidad de teletrabajo será objeto de negociación colectiva",
+      "c": "el empleado público que solicite la modalidad de teletrabajo debe garantizar que el lugar donde vaya a realizar la prestación de servicios cumple con los requisitos establecidos por la normativa de prevención de riesgos laborales",
+      "d": "los empleados que deseen optar a la modalidad de teletrabajo deben participar en una convocatoria realizada al efecto por la Administración Pública en que presten servicio"
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "47bis",
+        "version_boe": "20200930"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E02"
+      ],
+      "dipucadiz_admin": [
+        "E16"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Art. 47 bis TREBEP (bloque a4-2 local): verificador debe comprobar las opciones con el texto vigente.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto. Clave b algo imprecisa («la modalidad» frente a «las normas que la desarrollan»), pero es la única compatible con el art. 47 bis.2; las demás contradicen o no figuran en el artículo.",
+      "texto_comprobado": "trebep art. 47 bis (versión 20200930)",
+      "nivel": "normal",
+      "huella": "06676a6115394bf7"
+    },
+    "explicacion": "Art. 47 bis.2 del TREBEP: las normas de desarrollo del teletrabajo serán objeto de negociación colectiva. El personal laboral se rige por el TREBEP (47 bis.5), no por el Estatuto de los Trabajadores, y el artículo no exige convocatoria ni la garantía de prevención que citan las otras opciones."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-052",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 52,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 48 del Texto Refundido de la Ley del Estatuto Básico del Empleado Público, los funcionarios tendrán los siguientes permisos:",
+    "opciones": {
+      "a": "por cumplimiento de un deber inexcusable de carácter público o personal en los términos que se determine reglamentariamente",
+      "b": "por el tiempo indispensable para concurrir a exámenes finales y demás pruebas definitivas de aptitud",
+      "c": "por el tiempo tiempo indispensable para la realización de exámenes prenatales",
+      "d": "por intervención quirúrgica sin hospitalización que precise reposo domiciliario de un familiar dentro del segundo grado de consanguinidad o afinidad, tres días hábiles cuando el suceso se produzca en la misma localidad, y cinco días hábiles cuando sea en distinta localidad"
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "48",
+        "version_boe": "20261125"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E02"
+      ],
+      "dipucadiz_admin": [
+        "E16"
+      ]
+    },
+    "estado": "obsoleta",
+    "notas": "TREBEP art. 48 modificado después del examen (RDL 5/2023 de 28/06/2023, Ley 6/2024, RDL 42/2026): la clave c sigue siendo correcta, pero el verificador debe revisar las demás opciones con el texto vigente (deber inexcusable, hospitalización de 2º grado = 4 días). [2026-12-01] TREBEP art. 48 modificado tras el examen (RDL 5/2023, Ley 6/2024, RDL 42/2026): la clave ya no coincide con el texto vigente",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Art. 48 del TREBEP modificado tras el examen (RDL 5/2023, Ley 6/2024 y RDL 42/2026, versión 20261125). Varias opciones son defendibles con el texto vigente: a) deber inexcusable (48.j), b) exámenes finales (48.d, aunque ahora «durante los días de su celebración») y c) exámenes prenatales (48.e); d) ya no coincide (segundo grado: cuatro días). No se puede sostener la clave c como única.",
+      "texto_comprobado": "ley/art. citados en el motivo",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-053",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 53,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 2 de la Ley Orgánica de Universidades, la actividad de la Universidad, así como su autonomía, se fundamentan en:",
+    "opciones": {
+      "a": "el principio de libertad jurídica, que se manifiesta en las libertades de docencia, de investigación y de estudio",
+      "b": "el principio de libertad académica, que se manifiesta en las libertades de cátedra, de investigación y de estudio",
+      "c": "el principio de legalidad, que se manifiesta en las libertades de cátedra, de transferencia y de estudio",
+      "d": "el principio de libertad didáctica en la educación superior"
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {},
+    "estado": "obsoleta",
+    "notas": "Depende de la Ley Orgánica de Universidades (LO 6/2001), derogada por la LOSU (LO 2/2023, BOE 23/03/2023, en vigor el 24/03/2023), anterior a este examen. La clave oficial responde a la LOU; hay que reformular con la LOSU."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-054",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 54,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "De acuerdo con el artículo 4 de la Ley Orgánica de Universidades, la creación de Universidades públicas y el reconocimiento de las Universidades privadas se llevará a cabo por:",
+    "opciones": {
+      "a": "real decreto de la Asamblea Legislativa de la Comunidad Autónoma en cuyo territorio hayan de establecerse",
+      "b": "decreto legislativo de las Cortes Generales en cuyo ámbito territorial hayan de establecerse",
+      "c": "ley de la Asamblea Legislativa de la Comunidad Autónoma en cuyo ámbito territorial hayan de establecerse",
+      "d": "acuerdo del Consejo de Gobierno de la Comunidad Autónoma en cuyo ámbito territorial hayan de establecerse"
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {},
+    "estado": "obsoleta",
+    "notas": "Depende de la Ley Orgánica de Universidades (LO 6/2001), derogada por la LOSU (LO 2/2023, BOE 23/03/2023, en vigor el 24/03/2023), anterior a este examen. La clave oficial responde a la LOU; hay que reformular con la LOSU."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-055",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 55,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "De acuerdo con el artículo 6 de la Ley Orgánica de Universidades, las Universidades públicas se regirán, además de otras normas, por sus Estatutos que, una vez aprobados, entrarán en vigor:",
+    "opciones": {
+      "a": "a partir de su publicación en el Boletín Oficial de la Comunidad Autónoma",
+      "b": "a partir de su publicación en el Boletín Oficial del Estado",
+      "c": "a los quince días de su publicación en el Boletín Oficial de la Comunidad Autónoma",
+      "d": "al mes de su publicación en el Boletín Oficial de la Comunidad Autónoma"
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {},
+    "estado": "obsoleta",
+    "notas": "Depende de la Ley Orgánica de Universidades (LO 6/2001), derogada por la LOSU (LO 2/2023, BOE 23/03/2023, en vigor el 24/03/2023), anterior a este examen. La clave oficial responde a la LOU; hay que reformular con la LOSU."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-056",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 56,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según lo establecido en el artículo 6 de la Ley Orgánica de Universidades, en las Universidades públicas agotan la vía administrativa y serán impugnables directamente ante la jurisdicción contencioso-administrativa:",
+    "opciones": {
+      "a": "las resoluciones de los decanos y directores de Centros, del Rector, de los tribunales calificadores y los acuerdos del Consejo Social",
+      "b": "las resoluciones de los decanos de Centros, de los directores de departamento y los acuerdos del Consejo de Gobierno",
+      "c": "cualquier resolución emitida por un órgano de la universidad",
+      "d": "las resoluciones del Rector y los acuerdos del Consejo Social, del Consejo de Gobierno y del Claustro Universitario"
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {},
+    "estado": "obsoleta",
+    "notas": "Depende de la Ley Orgánica de Universidades (LO 6/2001), derogada por la LOSU (LO 2/2023, BOE 23/03/2023, en vigor el 24/03/2023), anterior a este examen. La clave oficial responde a la LOU; hay que reformular con la LOSU."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-057",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 57,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 9 de la Ley Orgánica de Universidades, la creación, modificación y supresión de los Departamentos:",
+    "opciones": {
+      "a": "corresponde a la Universidad, conforme a sus Estatutos",
+      "b": "corresponde a la Comunidad Autónoma previo acuerdo del Consejo de Gobierno de la Universidad",
+      "c": "corresponde al Consejo Social de la Universidad, previo informe favorable del Consejo de Gobierno",
+      "d": "corresponde a la Conferencia General de Política Universitaria"
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {},
+    "estado": "obsoleta",
+    "notas": "Depende de la Ley Orgánica de Universidades (LO 6/2001), derogada por la LOSU (LO 2/2023, BOE 23/03/2023, en vigor el 24/03/2023), anterior a este examen. La clave oficial responde a la LOU; hay que reformular con la LOSU."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-058",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 58,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 11 de la Ley Orgánica de Universidades, la adscripción mediante convenio a una universidad pública de centros docentes de titularidad pública o privada para impartir estudios conducentes a la obtención de títulos de carácter oficial y validez en todo el territorio nacional:",
+    "opciones": {
+      "a": "requerirá la aprobación de la Comunidad Autónoma, previo informe no vinculante de su Consejo Social",
+      "b": "requerirá la aprobación de la Comunidad Autónoma, a propuesta del Consejo de Gobierno de la universidad, previo informe favorable de su Consejo Social",
+      "c": "requerirá la aprobación de la Comunidad Autónoma, a propuesta de la Universidad",
+      "d": "requerirá informe preceptivo de la Conferencia General de Política Universitaria"
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {},
+    "estado": "obsoleta",
+    "notas": "Depende de la Ley Orgánica de Universidades (LO 6/2001), derogada por la LOSU (LO 2/2023, BOE 23/03/2023, en vigor el 24/03/2023), anterior a este examen. La clave oficial responde a la LOU; hay que reformular con la LOSU."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-059",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 59,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Conforme al artículo 15 de la Ley Orgánica de Universidades, el Consejo de Gobierno de la Universidad estará constituido por:",
+    "opciones": {
+      "a": "el Rector, que lo presidirá, el Secretario Académico y el Gerente, y por un máximo de 40 miembros. Del mismo formarán parte los Vicerrectores, una representación de la comunidad universitaria, reflejando la composición de los distintos sectores en el Claustro, según establezcan los Estatutos",
+      "b": "el Rector, que lo presidirá, el Secretario General y el Gerente, y por un máximo de 55 miembros. Del mismo formarán parte los Vicerrectores, una representación de la comunidad universitaria, reflejando la composición de los distintos sectores en el Claustro, y una representación de Decanos y Directores, según establezcan los Estatutos",
+      "c": "el Rector, que lo presidirá, el Secretario General y el Gerente, y por un máximo de 50 miembros. Del mismo formarán parte los Vicerrectores, una representación de la comunidad universitaria, reflejando la composición de los distintos sectores en el Claustro, y una representación de Decanos y Directores, según establezcan los Estatutos",
+      "d": "el Rector, que lo presidirá, el Secretario General y el Gerente, y por un máximo de 50 miembros. Del mismo formarán parte los Vicerrectores, una representación de la comunidad universitaria, según se establezca por el desarrollo de esta Ley orgánica"
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {},
+    "estado": "obsoleta",
+    "notas": "Depende de la Ley Orgánica de Universidades (LO 6/2001), derogada por la LOSU (LO 2/2023, BOE 23/03/2023, en vigor el 24/03/2023), anterior a este examen. La clave oficial responde a la LOU; hay que reformular con la LOSU."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-060",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 60,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Conforme al artículo 16 de la Ley Orgánica de Universidades, la duración del mandato del Claustro:",
+    "opciones": {
+      "a": "será de cuatro años",
+      "b": "será de dos años para los representantes del alumnado y cuatro años para el resto de los componentes",
+      "c": "se regulará en los Estatutos",
+      "d": "se regulará en el Reglamento de régimen interno del Claustro"
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {},
+    "estado": "obsoleta",
+    "notas": "Depende de la Ley Orgánica de Universidades (LO 6/2001), derogada por la LOSU (LO 2/2023, BOE 23/03/2023, en vigor el 24/03/2023), anterior a este examen. La clave oficial responde a la LOU; hay que reformular con la LOSU."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-061",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 61,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 18 de la Ley Orgánica de Universidades, la Junta de Facultad o Escuela:",
+    "opciones": {
+      "a": "es el órgano de Gobierno de ésta, presidida por el Secretario Académico del Centro, y su composición y procedimiento de elección de sus miembros serán determinados por la Junta Electoral General",
+      "b": "es el órgano de Gobierno de ésta, presidida por el Decano o Director del Centro, y su composición y procedimiento de elección de sus miembros serán determinados por la Junta Electoral General",
+      "c": "es el órgano de Gobierno de ésta, presidida por el Decano o Director del Centro, y su composición y procedimiento de elección de sus miembros serán determinados por los Estatutos",
+      "d": "es el órgano de Gobierno de ésta, presidida por el Decano o Director del Centro, y su composición y procedimiento de elección de sus miembros serán determinados por el Claustro"
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {},
+    "estado": "obsoleta",
+    "notas": "Depende de la Ley Orgánica de Universidades (LO 6/2001), derogada por la LOSU (LO 2/2023, BOE 23/03/2023, en vigor el 24/03/2023), anterior a este examen. La clave oficial responde a la LOU; hay que reformular con la LOSU."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-062",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 62,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "De acuerdo con el artículo 19 de la Ley Orgánica de Universidades, el Consejo de Departamento:",
+    "opciones": {
+      "a": "es el órgano de gobierno del Departamento, estará presidido por su Director y estará integrado exclusivamente por los doctores miembros del Departamento",
+      "b": "presidido por su Director, estará integrado por todos los doctores y no doctores del mismo, así como de una representación del personal de administración y servicios en la forma que determinen los Estatutos",
+      "c": "es el órgano de gobierno del mismo que, presidido por su Director, estará integrado por los miembros que determine su Reglamento de régimen interno",
+      "d": "estará integrado por los doctores miembros del Departamento, así como por una representación del resto de personal docente e investigador no doctor en la forma que determinen los Estatutos"
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {},
+    "estado": "obsoleta",
+    "notas": "Depende de la Ley Orgánica de Universidades (LO 6/2001), derogada por la LOSU (LO 2/2023, BOE 23/03/2023, en vigor el 24/03/2023), anterior a este examen. La clave oficial responde a la LOU; hay que reformular con la LOSU."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-063",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 63,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "De acuerdo con el artículo 20 de la Ley Orgánica de Universidades, el Rector será elegido por:",
+    "opciones": {
+      "a": "el Claustro, o por la comunidad universitaria mediante elección directa y sufragio universal, según indiquen los Estatutos de cada universidad, entre funcionarios en activo del cuerpo de Catedráticos de Universidad que presten servicios en ella",
+      "b": "elección directa y sufragio universal, según indiquen los Estatutos de cada universidad y será nombrado por la asamblea legislativa correspondiente. Los Estatutos regularán también la duración de su mandato y supuestos de sustitución",
+      "c": "más de la mitad de los votos a candidaturas emitidos válidamente, en el caso de que la elección corresponda a la comunidad universitaria. Si ningún candidato la alcanza, se procederá a una segunda votación a la que sólo podrán concurrir dos candidatos",
+      "d": "el Claustro Universitario y su mandato será de cuatro años, con posibilidad de reelección por otros cuatro años"
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {},
+    "estado": "obsoleta",
+    "notas": "Depende de la Ley Orgánica de Universidades (LO 6/2001), derogada por la LOSU (LO 2/2023, BOE 23/03/2023, en vigor el 24/03/2023), anterior a este examen. La clave oficial responde a la LOU; hay que reformular con la LOSU."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-064",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 64,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 46 de la Ley Orgánica de Universidades:",
+    "opciones": {
+      "a": "en las Universidades privadas, previo informe del Consejo de Universidades, será el Consejo Social el que apruebe las normas de progreso y permanencia en la Universidad de los estudiantes, de acuerdo con las características de los respectivos estudios",
+      "b": "en las Universidades públicas, previo informe favorable del Consejo de Universidades, será el Claustro el que apruebe las normas de progreso y permanencia de los estudiantes, de acuerdo con las características de los respectivos estudios",
+      "c": "en las Universidades públicas, previo informe del Consejo de Universidades, el Consejo Social aprobará las normas que regulen el progreso y la permanencia en la Universidad de los estudiantes, de acuerdo con las características de los respectivos estudios",
+      "d": "corresponde al Consejo de Coordinación Universitaria aprobar las normas que regulen el progreso y la permanencia en la Universidad de los estudiantes"
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {},
+    "estado": "obsoleta",
+    "notas": "Depende de la Ley Orgánica de Universidades (LO 6/2001), derogada por la LOSU (LO 2/2023, BOE 23/03/2023, en vigor el 24/03/2023), anterior a este examen. La clave oficial responde a la LOU; hay que reformular con la LOSU."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-065",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 65,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 48 de la Ley Orgánica de Universidades, las modalidades de contratación laboral específicas del ámbito universitario son:",
+    "opciones": {
+      "a": "profesores Titulares de Universidad y Catedráticos de Universidad",
+      "b": "las que se corresponden con las figuras de Profesor Contratado Interino y Profesor Emérito",
+      "c": "las figuras de Ayudante Doctor interino, Doctor interino y Profesor Asociado",
+      "d": "las figuras de Ayudante, Profesor Ayudante Doctor, Profesor Contratado Doctor, Profesor Asociado y Profesor Visitante"
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {},
+    "estado": "obsoleta",
+    "notas": "Depende de la Ley Orgánica de Universidades (LO 6/2001), derogada por la LOSU (LO 2/2023, BOE 23/03/2023, en vigor el 24/03/2023), anterior a este examen. La clave oficial responde a la LOU; hay que reformular con la LOSU."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-066",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 66,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 48 de la Ley Orgánica de Universidades,",
+    "opciones": {
+      "a": "el personal docente e investigador con contrato laboral temporal no podrá superar el 30 por ciento de la plantilla docente",
+      "b": "el personal docente e investigador con contrato laboral temporal no podrá superar el 40 por ciento de la plantilla docente",
+      "c": "el personal docente e investigador contratado, computado en equivalencias a tiempo completo, no podrá superar el 39 por ciento del total de personal docente e investigador de la universidad",
+      "d": "se computará como profesorado contratado a quienes no impartan docencia en las enseñanzas conducentes a la obtención de los Títulos oficiales"
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {},
+    "estado": "obsoleta",
+    "notas": "Depende de la Ley Orgánica de Universidades (LO 6/2001), derogada por la LOSU (LO 2/2023, BOE 23/03/2023, en vigor el 24/03/2023), anterior a este examen. La clave oficial responde a la LOU; hay que reformular con la LOSU."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-067",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 67,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 53 de la Ley Orgánica de Universidades, la contratación de Profesoras y Profesores Asociados se ajustará a las siguientes reglas:",
+    "opciones": {
+      "a": "el contrato se podrá celebrar con especialistas de reconocida competencia sin ser necesario acreditar su actividad profesional fuera del ámbito académico universitario",
+      "b": "la duración del contrato será indefinido",
+      "c": "la duración del contrato será de carácter temporal y con dedicación a tiempo completo",
+      "d": "el contrato será de carácter temporal y con dedicación a tiempo parcial"
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {},
+    "estado": "obsoleta",
+    "notas": "Depende de la Ley Orgánica de Universidades (LO 6/2001), derogada por la LOSU (LO 2/2023, BOE 23/03/2023, en vigor el 24/03/2023), anterior a este examen. La clave oficial responde a la LOU; hay que reformular con la LOSU."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-068",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 68,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "El artículo 55 de la Ley Orgánica de Universidades establece respecto a las retribuciones del personal docente e investigador contratado que:",
+    "opciones": {
+      "a": "en las Universidades públicas se regularán por el Consejo de Gobierno de las mismas",
+      "b": "las Comunidades Autónomas no regularán el régimen retributivo del personal docente e investigador contratado en las Universidades públicas",
+      "c": "las Comunidades Autónomas podrán, asimismo, establecer retribuciones adicionales ligadas a méritos individuales",
+      "d": "en las Universidades públicas se regularán a propuesta del Consejo Social de cada Universidad"
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {},
+    "estado": "obsoleta",
+    "notas": "Depende de la Ley Orgánica de Universidades (LO 6/2001), derogada por la LOSU (LO 2/2023, BOE 23/03/2023, en vigor el 24/03/2023), anterior a este examen. La clave oficial responde a la LOU; hay que reformular con la LOSU."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-069",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 69,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Conforme al artículo 62 de la Ley Orgánica de Universidades, las universidades convocarán concursos para el acceso a plazas de los cuerpos docentes universitarios que estén dotadas en el estado de gastos de su presupuesto y la convocatoria deberá ser:",
+    "opciones": {
+      "a": "publicada en el Boletín Oficial del Estado y en el Boletín Oficial de la Universidad",
+      "b": "publicada tan solo en el Boletín Oficial de la Comunidad Autónoma",
+      "c": "publicada en la página Web de la Universidad",
+      "d": "publicada en el Boletín Oficial del Estado y en el de la Comunidad Autónoma"
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {},
+    "estado": "obsoleta",
+    "notas": "Depende de la Ley Orgánica de Universidades (LO 6/2001), derogada por la LOSU (LO 2/2023, BOE 23/03/2023, en vigor el 24/03/2023), anterior a este examen. La clave oficial responde a la LOU; hay que reformular con la LOSU."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-070",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 70,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 68 de la Ley Orgánica de Universidades, el profesorado de las universidades públicas ejercerá sus funciones preferentemente:",
+    "opciones": {
+      "a": "en régimen de dedicación a tiempo completo, o bien a tiempo parcial. La dedicación será, en todo caso, compatible con la realización de trabajos científicos, técnicos o artísticos",
+      "b": "en régimen de dedicación a tiempo completo, o bien a tiempo parcial. La dedicación será, en ningún caso, compatible con la realización de trabajos científicos, técnicos o artísticos",
+      "c": "en régimen de dedicación a tiempo completo y no será un requisito necesario para el desempeño de órganos unipersonales de gobierno",
+      "d": "en régimen de dedicación a tiempo completo y deberán dedicar a la actividad docente la parte de la jornada necesaria para impartir en cada curso un total de 36 créditos ECTS"
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {},
+    "estado": "obsoleta",
+    "notas": "Depende de la Ley Orgánica de Universidades (LO 6/2001), derogada por la LOSU (LO 2/2023, BOE 23/03/2023, en vigor el 24/03/2023), anterior a este examen. La clave oficial responde a la LOU; hay que reformular con la LOSU."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-071",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 71,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 73 de la Ley Orgánica de Universidades, el personal funcionario de administración y servicios se regirá por:",
+    "opciones": {
+      "a": "la Ley Orgánica de Universidades y sus disposiciones de desarrollo, por la legislación general de funcionarios, y por las disposiciones de desarrollo de ésta que elaboren las Comunidades Autónomas, y por los Estatutos de su Universidad",
+      "b": "la Ley Orgánica de Universidades y sus normas de desarrollo y de los Estatutos de su Universidad, y además por la legislación laboral y los convenios colectivos aplicables",
+      "c": "la Ley de la Ciencia, la Tecnología y la Innovación y sus disposiciones de desarrollo, por la legislación general de funcionarios, y por las disposiciones de desarrollo de ésta que elaboren las Comunidades Autónomas, y por los Estatutos de su Universidad",
+      "d": "los Estatutos de su Universidad bajo la dirección de la Gerencia"
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {},
+    "estado": "obsoleta",
+    "notas": "Depende de la Ley Orgánica de Universidades (LO 6/2001), derogada por la LOSU (LO 2/2023, BOE 23/03/2023, en vigor el 24/03/2023), anterior a este examen. La clave oficial responde a la LOU; hay que reformular con la LOSU."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-072",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 72,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 77 de la Ley Orgánica de Universidades respecto a las situaciones del personal de administración y servicios de las universidades públicas:",
+    "opciones": {
+      "a": "corresponde a la Gerente de la Universidad adoptar las decisiones relativas a las situaciones administrativas y régimen disciplinario para los funcionarios de administración y servicios que desempeñen funciones en las mismas, con excepción de la separación del servicio, que será acordada por el órgano competente según la legislación de funcionarios",
+      "b": "corresponde a la Gerente de la Universidad adoptar las decisiones relativas a las situaciones administrativas y régimen disciplinario para el personal laboral de administración y servicios que desempeñen funciones en las mismas, con excepción de la separación del servicio, que será acordada por el órgano competente según la legislación de funcionarios",
+      "c": "corresponde al Rector de la Universidad adoptar las decisiones relativas a las situaciones administrativas y régimen disciplinario para los funcionarios de administración y servicios que desempeñen funciones en las mismas, con excepción de la separación del servicio, que será acordada por el órgano competente según la legislación de funcionarios",
+      "d": "corresponde al Rector de la Universidad adoptar las decisiones relativas a las situaciones administrativas y régimen disciplinario para los funcionarios de administración y servicios que desempeñen funciones en las mismas, incluyendo la separación del servicio"
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {},
+    "estado": "obsoleta",
+    "notas": "Depende de la Ley Orgánica de Universidades (LO 6/2001), derogada por la LOSU (LO 2/2023, BOE 23/03/2023, en vigor el 24/03/2023), anterior a este examen. La clave oficial responde a la LOU; hay que reformular con la LOSU."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-073",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 73,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 2.10 de los Estatutos de la Universidad de Cádiz, uno de los fines de la Universidad es:",
+    "opciones": {
+      "a": "proponer y coordinar la creación de nuevas titulaciones con validez en todo el territorio nacional",
+      "b": "impulsar la renovación pedagógica, científica y, en su caso, técnica o artística",
+      "c": "fomentar la calidad y excelencia en sus actividades, estableciendo sistemas de control y evaluación",
+      "d": "acoger, defender y promover los principios de legalidad, eficacia, eficiencia, transparencia y mejor servicio a la sociedad"
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "Estatutos de la UCA: sin clave en config/leyes.yaml; referencias vacías.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Estatutos de la Universidad de Cádiz no están en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-074",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 74,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 4 de los Estatutos de la Universidad de Cádiz, la Universidad de Cádiz:",
+    "opciones": {
+      "a": "es una Institución de Derecho Público dotada de personalidad jurídica y patrimonio que goza de autonomía en el marco de los dispuesto en sus Estatutos",
+      "b": "en el ámbito territorial desempeñará sus actividades preferentemente en Cádiz, a fin de proyectar su influencia en Andalucía, en España y en el resto de Europa",
+      "c": "defenderá y promoverá el conocimiento y la cultura a través de la extensión universitaria y la formación a lo largo de toda la vida, impulsando el acercamiento entre las culturas humanísticas y científica",
+      "d": "a través de sus Órganos de Gobierno y Gestión, establecerá el control adecuado y la evaluación periódica de sus actividades y del cumplimiento de las obligaciones de todos sus miembros, así como de la consecución de sus fines y objetivos"
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "Estatutos de la UCA: sin clave en config/leyes.yaml; referencias vacías.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Estatutos de la Universidad de Cádiz no están en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-075",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 75,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 3.1 de los Estatutos de la Universidad de Cádiz, y en relación a sus Principios, la Universidad:",
+    "opciones": {
+      "a": "en la realización de sus actividades, la Universidad estará sometida a los principios de legalidad, eficacia, eficiencia, transparencia, calidad y mejor servicio a la sociedad",
+      "b": "difundirá el conocimiento, la cultura y la formación a lo largo de toda la vida, promoviendo el acercamiento entre las culturas y las sociedades",
+      "c": "atenderá y apoyará los aspectos relativos al desarrollo de la Comunidad Autónoma de Andalucía, y en especial los vinculados a la Universidad",
+      "d": "impulsará los estudios avanzados y la formación de doctores y predoctorales, así como la actualización permanente de conocimientos"
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "Estatutos de la UCA: sin clave en config/leyes.yaml; referencias vacías.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Estatutos de la Universidad de Cádiz no están en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-076",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 76,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 218.1 de los Estatutos de la Universidad de Cádiz, el patrimonio de la Universidad de Cádiz:",
+    "opciones": {
+      "a": "está constituido por el conjunto de bienes, derechos, obligaciones y donaciones cuya titularidad ostente y cuantos otros pueda adquirir o le sean atribuidos por el gobierno central",
+      "b": "está constituido por el conjunto de bienes, derechos, obligaciones, material inventariable y bibliográfico y cuantos otros pueda adquirir o le sean atribuidos",
+      "c": "está constituido por el conjunto de bienes, derechos y obligaciones cuya titularidad ostente y cuantos otros pueda adquirir o le sean atribuidos por el ordenamiento jurídico",
+      "d": "está constituido por el conjunto de bienes, derechos, obligaciones y todos los recursos necesarios para el desempeño de sus funciones"
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "Estatutos de la UCA: sin clave en config/leyes.yaml; referencias vacías.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Estatutos de la Universidad de Cádiz no están en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-077",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 77,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Señale la respuesta INCORRECTA. En la elaboración y aprobación del presupuesto, según el artículo 222 de los Estatutos de la Universidad de Cádiz:",
+    "opciones": {
+      "a": "a iniciativa del Rector, el Consejo de Gobierno confeccionará y propondrá al Consejo Social, para su aprobación, los presupuestos plurianuales, para lo cual será necesaria la aprobación previa de planes estratégicos para la Universidad de Cádiz",
+      "b": "el anteproyecto de presupuestos será presentado por el Rector al Consejo de Gobierno antes del uno de diciembre del año anterior al que corresponda; una vez informado favorablemente, los remitirá al Consejo Social para su aprobación definitiva.",
+      "c": "el presupuesto de la Universidad de Cádiz será único, tendrá carácter público y habrá de ser equilibrado y comprenderá la totalidad de sus ingresos y gastos",
+      "d": "el Consejo de Gobierno, a propuesta del Gerente, confeccionará el anteproyecto de presupuesto, el cual debe incluir la financiación básica destinada a garantizar la prestación del servicio"
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "Estatutos de la UCA: sin clave en config/leyes.yaml; referencias vacías.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Estatutos de la Universidad de Cádiz no están en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-078",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 78,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 219 de los Estatutos de la Universidad de Cádiz, los actos de disposición de bienes inmuebles de titularidad universitaria, así como de los muebles cuyo valor exceda de la cuantía que se establezca en las normas que al respecto determine la Comunidad Autónoma de Andalucía:",
+    "opciones": {
+      "a": "serán acordados por el Consejo Social, con la aprobación del Consejo de Gobierno",
+      "b": "serán acordados por el Consejo de Gobierno, con la aprobación del Consejo Social",
+      "c": "serán acordados por el Consejo de Gobierno, oído el Consejo Social",
+      "d": "serán acordados por el Consejo Social, oído el Consejo de Gobierno"
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "Estatutos de la UCA: sin clave en config/leyes.yaml; referencias vacías.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Estatutos de la Universidad de Cádiz no están en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-079",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 79,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 225 de los Estatutos de la Universidad de Cádiz, las operaciones de endeudamiento de la Universidad de Cádiz requerirán la autorización:",
+    "opciones": {
+      "a": "del Consejo Social de acuerdo con lo previsto en la Ley Orgánica de Universidades",
+      "b": "de la Comunidad Autónoma Andaluza de acuerdo con lo previsto en las Normas de Ejecución del Presupuesto de la Universidad",
+      "c": "del Consejo Social previa autorización de la Comunidad Autónoma Andaluza",
+      "d": "de la Comunidad Autónoma Andaluza de acuerdo con lo previsto en la Ley Orgánica de Universidades"
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "Estatutos de la UCA: sin clave en config/leyes.yaml; referencias vacías.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Estatutos de la Universidad de Cádiz no están en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-080",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 80,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 227.2 de los Estatutos de la Universidad de Cádiz, en las Cuentas Anuales de la Universidad de Cádiz deberán aparecer, entre otras cuestiones:",
+    "opciones": {
+      "a": "la liquidación definitiva del presupuesto, el estado de la situación patrimonial al fin del año correspondiente, la liquidación definitiva de las unidades de gasto y el informe de auditoría",
+      "b": "la liquidación definitiva del presupuesto, el estado de la situación patrimonial al fin del año correspondiente, el informe detallado sobre la gestión de los recursos económicos y el informe de auditoría",
+      "c": "la liquidación provisional del presupuesto, el estado de la situación patrimonial al fin del año correspondiente, el informe detallado sobre la gestión de los recursos económicos y el informe de auditoría interna",
+      "d": "con la liquidación definitiva del presupuesto será suficiente"
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "Estatutos de la UCA: sin clave en config/leyes.yaml; referencias vacías.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Estatutos de la Universidad de Cádiz no están en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-081",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 81,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 230.3 de los Estatutos de la Universidad de Cádiz y en relación a la Contratación Administrativa, fijará la composición y funciones de la mesa de contratación:",
+    "opciones": {
+      "a": "el Rector, oído el Consejo de Gobierno",
+      "b": "el Rector, oído el Claustro Universitario",
+      "c": "el Consejo de Gobierno, oído el Gerente",
+      "d": "el Gerente, previo informe del Consejo de Gobierno"
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "Estatutos de la UCA: sin clave en config/leyes.yaml; referencias vacías.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Estatutos de la Universidad de Cádiz no están en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-082",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 82,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 220.2 de los Estatutos de la Universidad de Cádiz, el inventario general de bienes, derechos y obligaciones que integran el patrimonio de la Universidad de Cádiz deberá ser elaborado y actualizado anualmente:",
+    "opciones": {
+      "a": "por las Administraciones de cada uno de los Campus",
+      "b": "por la Gerencia",
+      "c": "por el Área de Economía",
+      "d": "por el Consejo Social"
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "Estatutos de la UCA: sin clave en config/leyes.yaml; referencias vacías.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Estatutos de la Universidad de Cádiz no están en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-083",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 83,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según se establece en el artículo 6 de las Normas de Ejecución del Presupuesto de la Universidad de Cádiz para el ejercicio 2023, el Presupuesto de la Universidad de Cádiz constituye:",
+    "opciones": {
+      "a": "la expresión no cifrada, conjunta y sistemática de las obligaciones que puede reconocer la Universidad y de los derechos que prevea liquidar durante el correspondiente ejercicio",
+      "b": "la expresión no cifrada, conjunta, equilibrada y sistemática de las obligaciones que, como máximo, puede reconocer la Universidad y que prevea liquidar durante el correspondiente ejercicio",
+      "c": "la expresión cifrada, conjunta y sistemática de las obligaciones que, como máximo, puede reconocer la Universidad y de los derechos que prevea liquidar durante el correspondiente ejercicio",
+      "d": "la expresión cifrada, conjunta y automática de las obligaciones y de los derechos que, como máximo, puede reconocer la Universidad durante el correspondiente ejercicio"
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "NEPUCA 2023 (Normas de Ejecución del Presupuesto de la UCA): sin clave en config/leyes.yaml; referencias vacías. Vigencia limitada al ejercicio 2023.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Normas de Ejecución del Presupuesto de la UCA 2023 no está en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-084",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 84,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según se establece en el artículo 8.3 de las Normas de Ejecución del Presupuesto de la Universidad de Cádiz para el ejercicio 2023:",
+    "opciones": {
+      "a": "el estado de gastos aplica la clasificación orgánica y económica. El estado de ingresos aplica la clasificación orgánica, funcional y económica",
+      "b": "el estado de gastos aplica la clasificación orgánica, funcional y económica. El estado de ingresos aplica la clasificación orgánica, funcional y económica",
+      "c": "el estado de gastos aplica la clasificación orgánica y funcional. El estado de ingresos aplica la clasificación orgánica y económica",
+      "d": "el estado de gastos aplica la clasificación orgánica, funcional y económica. El estado de ingresos aplica la clasificación orgánica y económica"
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "NEPUCA 2023 (Normas de Ejecución del Presupuesto de la UCA): sin clave en config/leyes.yaml; referencias vacías. Vigencia limitada al ejercicio 2023.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Normas de Ejecución del Presupuesto de la UCA 2023 no está en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-085",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 85,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según se establece en el artículo 39.1 de las Normas de Ejecución del Presupuesto de la Universidad de Cádiz para el ejercicio 2023, las modificaciones presupuestarias se tramitarán mediante expediente elaborado:",
+    "opciones": {
+      "a": "por la Administración (Unidad Tramitadora) encargada de llevar a cabo la tramitación administrativa",
+      "b": "por el Área de Economía (Servicio de Asuntos Económicos) de la Universidad de Cádiz",
+      "c": "por el responsable de la Unidad de Gasto",
+      "d": "por la Gerencia"
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "NEPUCA 2023 (Normas de Ejecución del Presupuesto de la UCA): sin clave en config/leyes.yaml; referencias vacías. Vigencia limitada al ejercicio 2023.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Normas de Ejecución del Presupuesto de la UCA 2023 no está en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-086",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 86,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según se establece en el artículo 43.1 de las Normas de Ejecución del Presupuesto de la Universidad de Cádiz para el ejercicio 2023, la competencia para la aprobación de expedientes de transferencias de crédito, siempre que su importe no supere los 600.000 euros, corresponde:",
+    "opciones": {
+      "a": "a la Gerente, debiendo informar posteriormente al Consejo de Gobierno y Consejo Social",
+      "b": "al Rector, debiendo informar posteriormente al Consejo de Gobierno y Consejo Social",
+      "c": "al Consejo Social, previo informe del Consejo de Gobierno",
+      "d": "al Consejo de Gobierno, previo informe del Consejo Social"
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "NEPUCA 2023 (Normas de Ejecución del Presupuesto de la UCA): sin clave en config/leyes.yaml; referencias vacías. Vigencia limitada al ejercicio 2023.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Normas de Ejecución del Presupuesto de la UCA 2023 no está en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-087",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 87,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según se establece en el artículo 73.2 de las Normas de Ejecución del Presupuesto de la Universidad de Cádiz para el ejercicio 2023, estarán obligadas al uso de la factura electrónica y a su presentación a través del punto general de entrada que corresponda, las entidades siguientes:",
+    "opciones": {
+      "a": "sociedades de responsabilidad ilimitada",
+      "b": "entidades con personalidad jurídica que carezcan de nacionalidad española",
+      "c": "sociedades anónimas",
+      "d": "sucursales de entidades residentes en territorio español"
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "NEPUCA 2023 (Normas de Ejecución del Presupuesto de la UCA): sin clave en config/leyes.yaml; referencias vacías. Vigencia limitada al ejercicio 2023.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Normas de Ejecución del Presupuesto de la UCA 2023 no está en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-088",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 88,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el III Plan Estratégico de la Universidad de Cádiz, qué valores están enfocados en el Ámbito de la organización y su funcionamiento:",
+    "opciones": {
+      "a": "igualdad, justicia y equidad",
+      "b": "integridad, ejemplaridad, transparencia interna y externa, mejora continua, eficacia y eficiencia, sostenibilidad, resiliencia",
+      "c": "esfuerzo, responsabilidad, honestidad y profesionalidad",
+      "d": "participación, pluralidad, inclusión, diversidad, integración, respeto a las personas y las ideas y solidaridad"
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "III Plan Estratégico de la UCA: sin clave en config/leyes.yaml; referencias vacías.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: III Plan Estratégico de la Universidad de Cádiz no está en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-089",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 89,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el III Plan Estratégico de la Universidad de Cádiz, el objetivo “Conseguir que la transparencia sea un valor distintivo y relevante en la UCA” pertenece a la:",
+    "opciones": {
+      "a": "dimensión Personas",
+      "b": "dimensión Buen Gobierno",
+      "c": "dimensión Enseñanza y Aprendizaje",
+      "d": "dimensión Proyección Social"
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "III Plan Estratégico de la UCA: sin clave en config/leyes.yaml; referencias vacías.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: III Plan Estratégico de la Universidad de Cádiz no está en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E1-090",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 90,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf",
+      "archivo": "uca_aux-rec262_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "En el III Plan Estratégico de la Universidad de Cádiz, cuántas Dimensiones se presentan:",
+    "opciones": {
+      "a": "tres",
+      "b": "cuatro",
+      "c": "cinco",
+      "d": "seis"
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "III Plan Estratégico de la UCA: sin clave en config/leyes.yaml; referencias vacías. Se eliminó del final de la opción d el texto de cabecera 'NO DÉ LA VUELTA AL EJERCICIO…' (artefacto del PDF).",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: III Plan Estratégico de la Universidad de Cádiz no está en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  }
+]

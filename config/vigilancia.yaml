@@ -1,0 +1,46 @@
+# Vigilancia diaria del sumario del BOE (scripts/vigilar_boe.py).
+# Todas las convocatorias de entidades locales se anuncian en el BOE, sección II.B (Oposiciones y concursos).
+dias_atras_primera_vez: 30
+secciones: ["2B"]                     # II.B Oposiciones y concursos
+departamentos: ["ADMINISTRACIÓN LOCAL", "COMUNIDAD AUTÓNOMA DE ANDALUCÍA", "UNIVERSIDADES"]
+# Se avisa si el título contiene alguno de estos organismos:
+organismos:
+  prioridad_alta: ["Chiclana de la Frontera", "Diputación Provincial de Cádiz"]
+  provincia: ["(Cádiz)"]               # cualquier ayuntamiento de la provincia
+  otros: ["Universidad de Cádiz"]
+# Si el texto del anuncio contiene alguna de estas palabras, se marca como relevante:
+plazas: ["Auxiliar Administrativ", "Administrativo", "Administrativa", "Auxiliar de Administración General",
+         "Administración General, subescala Auxiliar", "Administración General, subescala Administrativa"]
+
+# ------------------------------------------------------------------------------------------------
+# Páginas que el BOE no cubre (scripts/vigilar_paginas.py). Lo primero que sale de tus plazas
+# (listas de admitidos, tribunal, FECHA DEL EXAMEN, plantillas) se publica aquí, no en el BOE.
+# tipo: enlaces (avisa de enlaces nuevos) | rss | cambios (avisa si cambia el texto de la página)
+# filtro: palabras que deben aparecer en el texto o la URL del enlace (si se omite, se usan las de 'plazas')
+# Las url: null son TAREA del investigador-web (buscar la página oficial y comprobar que funciona con --probar).
+paginas:
+  - nombre: Diputación de Cádiz · procesos selectivos en trámite
+    url: null   # página de Función Pública con «procesos en trámite» (los PDF cuelgan de .../ope/procesosentramite/)
+    tipo: enlaces
+    prioridad: alta
+    filtro: ["auxiliar", "administrativ", "aux_adm"]
+  - nombre: BOP de Cádiz · sumario
+    url: null   # sumario diario del BOP (si tiene RSS, mejor tipo: rss)
+    tipo: enlaces
+    prioridad: alta
+    filtro: ["Chiclana", "Diputación", "auxiliar administrativ", "administrativo"]
+  - nombre: Ayuntamiento de Chiclana · convocatorias de personal funcionario (sede electrónica)
+    url: null
+    tipo: enlaces
+    prioridad: alta
+    filtro: ["auxiliar", "administrativ"]
+  - nombre: Ayuntamiento de Chiclana · tablón de anuncios
+    url: null
+    tipo: enlaces
+    prioridad: media
+    filtro: ["auxiliar", "administrativ", "oferta de empleo"]
+  - nombre: BOJA · anuncios de administración local (extractos de bases)
+    url: null
+    tipo: enlaces
+    prioridad: media
+    filtro: ["Chiclana", "Diputación Provincial de Cádiz"]

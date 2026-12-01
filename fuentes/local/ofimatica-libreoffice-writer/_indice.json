@@ -1,0 +1,483 @@
+{
+  "clave": "ofimatica-libreoffice-writer",
+  "nombre": "LibreOffice Writer · ayuda oficial (español)",
+  "tipo": "local",
+  "url": null,
+  "autoridad": "The Document Foundation (help.libreoffice.org/latest/es)",
+  "fecha_actualizacion": "20261201",
+  "descargado": "2026-12-01T00:31:16",
+  "bloques": [
+    {
+      "id": "s001",
+      "titulo": "Apartado 1. Combinaciones de teclas para LibreOffice Writer",
+      "archivo": "s001.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "c80c302556cc7aee"
+    },
+    {
+      "id": "s002",
+      "titulo": "Apartado 2. Teclas de función para LibreOffice Writer",
+      "archivo": "s002.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "4da1e48ce32d6c13"
+    },
+    {
+      "id": "s003",
+      "titulo": "Apartado 3. Edición avanzada",
+      "archivo": "s003.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "e128baf7b1f5637b"
+    },
+    {
+      "id": "s004",
+      "titulo": "Apartado 4. Atajos de teclado para el movimiento del cursor",
+      "archivo": "s004.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "30a89b1589bf04b3"
+    },
+    {
+      "id": "s005",
+      "titulo": "Apartado 5. Atajos de teclado para insertar texto",
+      "archivo": "s005.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "5cdc77063ba4277d"
+    },
+    {
+      "id": "s006",
+      "titulo": "Apartado 6. Atajos de teclado para \"Saltos\"",
+      "archivo": "s006.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "eca6c7b761a37feb"
+    },
+    {
+      "id": "s007",
+      "titulo": "Apartado 7. Atajos de teclado para eliminar texto",
+      "archivo": "s007.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "42bc62917f08e934"
+    },
+    {
+      "id": "s008",
+      "titulo": "Apartado 8. Atajos de teclado generales en LibreOffice",
+      "archivo": "s008.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "4fdddc88489f654e"
+    },
+    {
+      "id": "s009",
+      "titulo": "Apartado 9. Utilizar combinaciones de teclas",
+      "archivo": "s009.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "07a2bdc4d92d5358"
+    },
+    {
+      "id": "s010",
+      "titulo": "Apartado 10. Activar menús a través de teclas de acceso",
+      "archivo": "s010.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "dc2d580466c54370"
+    },
+    {
+      "id": "s011",
+      "titulo": "Apartado 11. Introducir caracteres Unicode",
+      "archivo": "s011.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "e32d8c8dfbbb74ad"
+    },
+    {
+      "id": "s012",
+      "titulo": "Apartado 12. Control de diálogos con combinaciones de teclas",
+      "archivo": "s012.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "965e37a3beb1e040"
+    },
+    {
+      "id": "s013",
+      "titulo": "Apartado 13. Teclas asociadas a la acción del ratón",
+      "archivo": "s013.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "da75b92a5417d49f"
+    },
+    {
+      "id": "s014",
+      "titulo": "Apartado 14. Campos de introducción de texto de fácil uso",
+      "archivo": "s014.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "6c9da17f6701e161"
+    },
+    {
+      "id": "s015",
+      "titulo": "Apartado 15. Interrumpir macros",
+      "archivo": "s015.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "b165b6986a84eedb"
+    },
+    {
+      "id": "s016",
+      "titulo": "Apartado 16. Lista de las combinaciones de teclas habituales en LibreOffice",
+      "archivo": "s016.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "b9dd97b0a029cfdf"
+    },
+    {
+      "id": "s017",
+      "titulo": "Apartado 17. Atajos de teclado para controlar diálogos",
+      "archivo": "s017.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "68fe05211c6f71dc"
+    },
+    {
+      "id": "s018",
+      "titulo": "Apartado 18. Atajos de teclado para controlar documentos y ventanas",
+      "archivo": "s018.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "3d18e04b592de7ce"
+    },
+    {
+      "id": "s019",
+      "titulo": "Apartado 19. Atajos de teclado para editar o dar formato a documentos",
+      "archivo": "s019.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "9822326ac7a8f76e"
+    },
+    {
+      "id": "s020",
+      "titulo": "Apartado 20. Combinaciones de teclas de la Galería",
+      "archivo": "s020.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "2d87c967fc3159d3"
+    },
+    {
+      "id": "s021",
+      "titulo": "Apartado 21. Atajos de teclado en el apartado Tema nuevo de la Galería:",
+      "archivo": "s021.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "6c5a07f3757d5d1f"
+    },
+    {
+      "id": "s022",
+      "titulo": "Apartado 22. Atajos de teclado en el área Previsualización de la Galería:",
+      "archivo": "s022.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "0ac6f6f5a789eba0"
+    },
+    {
+      "id": "s023",
+      "titulo": "Apartado 23. Seleccionar filas y columnas en una tabla de base de datos (abierta mediante ⌘⇧F4Ctrl + Mayús + F4)",
+      "archivo": "s023.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "2bce953c7ee9f2e0"
+    },
+    {
+      "id": "s024",
+      "titulo": "Apartado 24. Combinación de teclas para los objetos de dibujo",
+      "archivo": "s024.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "440f918c2b77696d"
+    },
+    {
+      "id": "s025",
+      "titulo": "Apartado 25. Crear una carta modelo",
+      "archivo": "s025.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "a0bbd4a8d96c4e0c"
+    },
+    {
+      "id": "s026",
+      "titulo": "Apartado 26. Para crear una carta modelo",
+      "archivo": "s026.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "cdecf3d3302b90de"
+    },
+    {
+      "id": "s027",
+      "titulo": "Apartado 27. Asistente para combinar correspondencia",
+      "archivo": "s027.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "e3b0c44298fc1c14"
+    },
+    {
+      "id": "s028",
+      "titulo": "Apartado 28. Asistente para combinar correspondencia",
+      "archivo": "s028.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "4f62ac926775364e"
+    },
+    {
+      "id": "s029",
+      "titulo": "Apartado 29. Asistente para combinar correspondencia: selección de documento inicial",
+      "archivo": "s029.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "d45ac87c3933e2be"
+    },
+    {
+      "id": "s030",
+      "titulo": "Apartado 30. Asistente para combinar correspondencia: selección de tipo de documento",
+      "archivo": "s030.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "5de0c84689fa07b4"
+    },
+    {
+      "id": "s031",
+      "titulo": "Apartado 31. Asistente para combinar correspondencia. Direcciones",
+      "archivo": "s031.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "94234de513041141"
+    },
+    {
+      "id": "s032",
+      "titulo": "Apartado 32. Asistente para combinar correspondencia: creación de saludo",
+      "archivo": "s032.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "071d390a13dce504"
+    },
+    {
+      "id": "s033",
+      "titulo": "Apartado 33. Asistente para combinar correspondencia: ajuste de disposición",
+      "archivo": "s033.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "b6994bdd14cb5c06"
+    },
+    {
+      "id": "s034",
+      "titulo": "Apartado 34. Cancelar",
+      "archivo": "s034.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "d98b2e8c0940e91d"
+    },
+    {
+      "id": "s035",
+      "titulo": "Apartado 35. Anterior",
+      "archivo": "s035.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "d0407d46f6fe9d96"
+    },
+    {
+      "id": "s036",
+      "titulo": "Apartado 36. Siguiente",
+      "archivo": "s036.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "806ab878ed96207b"
+    },
+    {
+      "id": "s037",
+      "titulo": "Apartado 37. Plantillas y estilos",
+      "archivo": "s037.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "8da22ecff7f2c92c"
+    },
+    {
+      "id": "s038",
+      "titulo": "Apartado 38. Insertar tablas",
+      "archivo": "s038.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "f868923afe953424"
+    },
+    {
+      "id": "s039",
+      "titulo": "Apartado 39. Para insertar una tabla desde una barra de herramientas",
+      "archivo": "s039.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "661afbefe9d350db"
+    },
+    {
+      "id": "s040",
+      "titulo": "Apartado 40. Para insertar una tabla con una orden de menú",
+      "archivo": "s040.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "d234f4f616cf6009"
+    },
+    {
+      "id": "s041",
+      "titulo": "Apartado 41. Para insertar una tabla de una hoja de cálculo de Calc",
+      "archivo": "s041.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "87bddd57656dbb83"
+    },
+    {
+      "id": "s042",
+      "titulo": "Apartado 42. Arrastrar y colocar un área de celdas de una hoja de cálculo",
+      "archivo": "s042.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "65996802ac3e6667"
+    },
+    {
+      "id": "s043",
+      "titulo": "Apartado 43. Cambiar el tamaño de filas y columnas en una tabla de texto",
+      "archivo": "s043.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "ff077921206eb752"
+    },
+    {
+      "id": "s044",
+      "titulo": "Apartado 44. Cambiar la anchura de las columnas y las celdas",
+      "archivo": "s044.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "e3b0c44298fc1c14"
+    },
+    {
+      "id": "s045",
+      "titulo": "Apartado 45. Para cambiar la anchura de una columna",
+      "archivo": "s045.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "9d88860a0d4416fb"
+    },
+    {
+      "id": "s046",
+      "titulo": "Apartado 46. Para cambiar la anchura de una celda",
+      "archivo": "s046.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "137e401bc404ef25"
+    },
+    {
+      "id": "s047",
+      "titulo": "Apartado 47. Cambiar la altura de una fila",
+      "archivo": "s047.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "9dffe358cb11647e"
+    },
+    {
+      "id": "s048",
+      "titulo": "Apartado 48. Redimensionar una tabla completa",
+      "archivo": "s048.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "1425594b70f942e2"
+    },
+    {
+      "id": "s049",
+      "titulo": "Apartado 49. Combinar y dividir celdas",
+      "archivo": "s049.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "8bd9e45ddb2f1218"
+    },
+    {
+      "id": "s050",
+      "titulo": "Apartado 50. Para combinar celdas",
+      "archivo": "s050.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "fa952a55354cbffe"
+    },
+    {
+      "id": "s051",
+      "titulo": "Apartado 51. Para dividir celdas",
+      "archivo": "s051.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "08727c773642edfd"
+    },
+    {
+      "id": "s052",
+      "titulo": "Apartado 52. Crear y aplicar estilos de página",
+      "archivo": "s052.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "720f9be7bfce7d92"
+    },
+    {
+      "id": "s053",
+      "titulo": "Apartado 53. Para definir un estilo de página nuevo",
+      "archivo": "s053.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "ea7c885d79399eff"
+    },
+    {
+      "id": "s054",
+      "titulo": "Apartado 54. Para aplicar un estilo de página",
+      "archivo": "s054.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "45a31e9f0d36a3c3"
+    },
+    {
+      "id": "s055",
+      "titulo": "Apartado 55. Para anular manualmente el «Estilo siguiente» de un estilo de página",
+      "archivo": "s055.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "2a0179bcd98f473d"
+    },
+    {
+      "id": "s056",
+      "titulo": "Apartado 56. Para aplicar un estilo de página a una página nueva",
+      "archivo": "s056.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "414c0850370259bd"
+    },
+    {
+      "id": "s057",
+      "titulo": "Apartado 57. Crear un sumario",
+      "archivo": "s057.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "d01aa51de42f707a"
+    },
+    {
+      "id": "s058",
+      "titulo": "Apartado 58. Para insertar un sumario",
+      "archivo": "s058.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "f94569b1fed0ce50"
+    },
+    {
+      "id": "s059",
+      "titulo": "Apartado 59. Para actualizar un sumario",
+      "archivo": "s059.md",
+      "fecha_version": "20261201",
+      "fecha_actualizacion": "20261201",
+      "hash": "43327b1f17d81faf"
+    }
+  ]
+}

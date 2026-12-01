@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 scripts/*)",
+      "Bash(python scripts/*)",
+      "Bash(python3 -m pytest *)",
+      "Bash(python -m pytest *)",
+      "Bash(python3 app/tests/e2e.py*)",
+      "Bash(node --test *)",
+      "Bash(node --check *)",
+      "Bash(npm test*)",
+      "Bash(cd app && node --test *)",
+      "Bash(python3 -m http.server *)",
+      "WebFetch(domain:boe.es)",
+      "WebFetch(domain:www.boe.es)"
+    ],
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Read(~/.oposiciones_cadiz/**)"
+    ]
+  },
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/hook_validar.py\""
+          }
+        ]
+      }
+    ]
+  }
+}

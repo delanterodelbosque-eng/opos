@@ -1,0 +1,74 @@
+[
+ {
+  "id": "OF-CADIZ-AUX9-2025-E1-039",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial coincide con el texto vigente. Art. 3.3.a: violencia física, acto no accidental con uso deliberado de la fuerza. Referencia sugerida: ley13-2007-and art. 3.3.a.",
+   "texto_comprobado": "ley13-2007-and art. 3.3.a (20180801)"
+  },
+  "explicacion": "Art. 3.3.a: violencia física, acto no accidental con uso deliberado de la fuerza. Referencia sugerida: ley13-2007-and art. 3.3.a."
+ },
+ {
+  "id": "OF-CADIZ-AUX9-2025-E1-069",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial coincide con el texto vigente. Título III del RD 203/2021, de 30 de marzo: Expediente administrativo electrónico. Referencia sugerida: rd203-2021 Título III.",
+   "texto_comprobado": "rd203-2021 titulo III (20210331)"
+  },
+  "explicacion": "Título III del RD 203/2021, de 30 de marzo: Expediente administrativo electrónico. Referencia sugerida: rd203-2021 Título III."
+ },
+ {
+  "id": "OF-CADIZ-AUX9-2025-E1-095",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial coincide con el texto vigente. Referencia errónea (ce 124): el art. 124.3 de la Ley 39/2015 prohíbe reiterar el recurso de reposición. Referencia sugerida: ley39-2015 art. 124.3.",
+   "texto_comprobado": "ley39-2015 art. 124.3 (20151002)"
+  },
+  "explicacion": "Referencia errónea (ce 124): el art. 124.3 de la Ley 39/2015 prohíbe reiterar el recurso de reposición. Referencia sugerida: ley39-2015 art. 124.3."
+ },
+ {
+  "id": "OF-CADIZ-AUX9-2025-E2-118",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial coincide con el texto vigente. Con representante se entienden las actuaciones (5.1) y la representante pidió notificación electrónica. Referencia sugerida: art. 5.1 y 41.3 (el 5.7 trata de habilitación).",
+   "texto_comprobado": "ley39-2015 art. 5.1 y 41.3 (20151002)"
+  },
+  "explicacion": "Con representante se entienden las actuaciones (5.1) y la representante pidió notificación electrónica. Referencia sugerida: art. 5.1 y 41.3 (el 5.7 trata de habilitación)."
+ },
+ {
+  "id": "OF-CADIZ-AUX9-2025-E2-129",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial coincide con el texto vigente. Art. 167.1-2: naturaleza económica de ingresos y gastos, finalidades de los gastos y estructura propia.",
+   "texto_comprobado": "trlrhl art. 167.1-2 (20130627)"
+  },
+  "explicacion": "Art. 167.1-2: naturaleza económica de ingresos y gastos, finalidades de los gastos y estructura propia."
+ },
+ {
+  "id": "OF-CADIZ-AUX9-2025-E2-130",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial coincide con el texto vigente. Grupo de programa o programa y concepto o subconcepto. Referencia sugerida: trlrhl 167.4 / orden-eha3565-2008 art. 6 (rd500-1990 art. 9 trata de bases de ejecución).",
+   "texto_comprobado": "trlrhl art. 167.4 (20130627); orden-eha3565-2008 art. 6"
+  },
+  "explicacion": "Grupo de programa o programa y concepto o subconcepto. Referencia sugerida: trlrhl 167.4 / orden-eha3565-2008 art. 6 (rd500-1990 art. 9 trata de bases de ejecución)."
+ },
+ {
+  "id": "OF-CADIZ-AUX9-2025-E2-131",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial coincide con el texto vigente. Control contable sobre la aplicación presupuestaria. Referencia sugerida: trlrhl 167.4.",
+   "texto_comprobado": "trlrhl art. 167.4 (20130627)"
+  },
+  "explicacion": "Control contable sobre la aplicación presupuestaria. Referencia sugerida: trlrhl 167.4."
+ },
+ {
+  "id": "OF-CADIZ-AUX9-2025-E2-132",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial coincide con el texto vigente. Control fiscal sobre el nivel de vinculación (art. 172). Referencia sugerida: trlrhl 167.4.",
+   "texto_comprobado": "trlrhl art. 167.4 (20130627)"
+  },
+  "explicacion": "Control fiscal sobre el nivel de vinculación (art. 172). Referencia sugerida: trlrhl 167.4."
+ }
+]

@@ -1,0 +1,28 @@
+[
+ {
+  "id": "OF-CADIZ-AUX3E-2024-E1-033",
+  "clasificacion": {
+   "referencias": [
+    {
+     "norma": "lo1-2004",
+     "articulo": "1"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-CADIZ-AUX3E-2024-E1-042",
+  "clasificacion": {
+   "referencias": [
+    {
+     "norma": "ce",
+     "articulo": "167-169"
+    },
+    {
+     "norma": "ce",
+     "articulo": "49"
+    }
+   ]
+  }
+ }
+]

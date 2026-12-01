@@ -1,0 +1,811 @@
+{
+  "clave": "rgpd",
+  "nombre": "Reglamento (UE) 2016/679, General de Protección de Datos",
+  "tipo": "local",
+  "url": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807",
+  "autoridad": "Diario Oficial de la Unión Europea (EUR-Lex)",
+  "fecha_actualizacion": "20261130",
+  "descargado": "2026-11-30T14:41:26",
+  "bloques": [
+    {
+      "id": "pr",
+      "titulo": "Preámbulo y disposiciones iniciales",
+      "archivo": "pr.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "3dd021b89a3aa1d4"
+    },
+    {
+      "id": "a1",
+      "titulo": "Artículo 1. Objeto.",
+      "archivo": "a1.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "dcc1c862ffd284dc"
+    },
+    {
+      "id": "a2",
+      "titulo": "Artículo 2. Ámbito de aplicación material.",
+      "archivo": "a2.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "3cf57424cc0c6859"
+    },
+    {
+      "id": "a3",
+      "titulo": "Artículo 3. Ámbito territorial.",
+      "archivo": "a3.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "e95915393a138208"
+    },
+    {
+      "id": "a4",
+      "titulo": "Artículo 4. Definiciones.",
+      "archivo": "a4.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "83f5c7013c7f6de6"
+    },
+    {
+      "id": "a5",
+      "titulo": "Artículo 5. Principios relativos al tratamiento.",
+      "archivo": "a5.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "ba4c2ee32273d8f1"
+    },
+    {
+      "id": "a6",
+      "titulo": "Artículo 6. Licitud del tratamiento.",
+      "archivo": "a6.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "8aafdf34bba7aa71"
+    },
+    {
+      "id": "a7",
+      "titulo": "Artículo 7. Condiciones para el consentimiento.",
+      "archivo": "a7.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "6e4a632f5c68dfcf"
+    },
+    {
+      "id": "a8",
+      "titulo": "Artículo 8. Condiciones aplicables al consentimiento del niño en relación con los servicios de la sociedad de la información.",
+      "archivo": "a8.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "3cf3de450e17daa4"
+    },
+    {
+      "id": "a9",
+      "titulo": "Artículo 9. Tratamiento de categorías especiales de datos personales.",
+      "archivo": "a9.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "bfe16b4dee392b1f"
+    },
+    {
+      "id": "a10",
+      "titulo": "Artículo 10. Tratamiento de datos personales relativos a condenas e infracciones penales.",
+      "archivo": "a10.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "72f8262fb144ec42"
+    },
+    {
+      "id": "a11",
+      "titulo": "Artículo 11. Tratamiento que no requiere identificación.",
+      "archivo": "a11.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "2a5ff3303299ceca"
+    },
+    {
+      "id": "a12",
+      "titulo": "Artículo 12. Transparencia de la información, comunicación y modalidades de ejercicio de los derechos del interesado.",
+      "archivo": "a12.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "514f9cb0a9f6cb09"
+    },
+    {
+      "id": "a13",
+      "titulo": "Artículo 13. Información que deberá facilitarse cuando los datos personales se obtengan del interesado.",
+      "archivo": "a13.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "24d88ab451994ea0"
+    },
+    {
+      "id": "a14",
+      "titulo": "Artículo 14. Información que deberá facilitarse cuando los datos personales no se hayan obtenido del interesado.",
+      "archivo": "a14.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "26dc211b76ab82c0"
+    },
+    {
+      "id": "a15",
+      "titulo": "Artículo 15. Derecho de acceso del interesado.",
+      "archivo": "a15.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "031a227bf879a4bb"
+    },
+    {
+      "id": "a16",
+      "titulo": "Artículo 16. Derecho de rectificación.",
+      "archivo": "a16.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "e43dfa661cf2e23e"
+    },
+    {
+      "id": "a17",
+      "titulo": "Artículo 17. Derecho de supresión («el derecho al olvido»).",
+      "archivo": "a17.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "5f53e3370c11f7c1"
+    },
+    {
+      "id": "a18",
+      "titulo": "Artículo 18. Derecho a la limitación del tratamiento.",
+      "archivo": "a18.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "0f33d46fedf7f9ce"
+    },
+    {
+      "id": "a19",
+      "titulo": "Artículo 19. Obligación de notificación relativa a la rectificación o supresión de datos personales o la limitación del tratamiento.",
+      "archivo": "a19.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "6e1b7bf667470fbe"
+    },
+    {
+      "id": "a20",
+      "titulo": "Artículo 20. Derecho a la portabilidad de los datos.",
+      "archivo": "a20.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "120a89fbb9538640"
+    },
+    {
+      "id": "a21",
+      "titulo": "Artículo 21. Derecho de oposición.",
+      "archivo": "a21.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "27ed3f6681c50bed"
+    },
+    {
+      "id": "a22",
+      "titulo": "Artículo 22. Decisiones individuales automatizadas, incluida la elaboración de perfiles.",
+      "archivo": "a22.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "787fb0766b0518e2"
+    },
+    {
+      "id": "a23",
+      "titulo": "Artículo 23. Limitaciones.",
+      "archivo": "a23.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "f2643546348e2c6f"
+    },
+    {
+      "id": "a24",
+      "titulo": "Artículo 24. Responsabilidad del responsable del tratamiento.",
+      "archivo": "a24.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "2fb4b882736c497f"
+    },
+    {
+      "id": "a25",
+      "titulo": "Artículo 25. Protección de datos desde el diseño y por defecto.",
+      "archivo": "a25.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "dc205d9528cb3ff7"
+    },
+    {
+      "id": "a26",
+      "titulo": "Artículo 26. Corresponsables del tratamiento.",
+      "archivo": "a26.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "12a4607a28e40149"
+    },
+    {
+      "id": "a27",
+      "titulo": "Artículo 27. Representantes de responsables o encargados del tratamiento no establecidos en la Unión.",
+      "archivo": "a27.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "5e4ae9c3b6d5c5d4"
+    },
+    {
+      "id": "a28",
+      "titulo": "Artículo 28. Encargado del tratamiento.",
+      "archivo": "a28.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "10de49dc24c43bbe"
+    },
+    {
+      "id": "a29",
+      "titulo": "Artículo 29. Tratamiento bajo la autoridad del responsable o del encargado del tratamiento.",
+      "archivo": "a29.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "7cfbd8802da638bb"
+    },
+    {
+      "id": "a30",
+      "titulo": "Artículo 30. Registro de las actividades de tratamiento.",
+      "archivo": "a30.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "faeb6eedcc5409d2"
+    },
+    {
+      "id": "a31",
+      "titulo": "Artículo 31. Cooperación con la autoridad de control.",
+      "archivo": "a31.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "9088cfa45ca4fdd0"
+    },
+    {
+      "id": "a32",
+      "titulo": "Artículo 32. Seguridad del tratamiento.",
+      "archivo": "a32.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "708257a7056225fc"
+    },
+    {
+      "id": "a33",
+      "titulo": "Artículo 33. Notificación de una violación de la seguridad de los datos personales a la autoridad de control.",
+      "archivo": "a33.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "3e308329a128635d"
+    },
+    {
+      "id": "a34",
+      "titulo": "Artículo 34. Comunicación de una violación de la seguridad de los datos personales al interesado.",
+      "archivo": "a34.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "9a94a3f50fd6bbd0"
+    },
+    {
+      "id": "a35",
+      "titulo": "Artículo 35. Evaluación de impacto relativa a la protección de datos.",
+      "archivo": "a35.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "7a432f16e8989922"
+    },
+    {
+      "id": "a36",
+      "titulo": "Artículo 36. Consulta previa.",
+      "archivo": "a36.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "74b2e83567a5dc5a"
+    },
+    {
+      "id": "a37",
+      "titulo": "Artículo 37. Designación del delegado de protección de datos.",
+      "archivo": "a37.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "df30de90a5aa4fff"
+    },
+    {
+      "id": "a38",
+      "titulo": "Artículo 38. Posición del delegado de protección de datos.",
+      "archivo": "a38.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "bb4867debcf58697"
+    },
+    {
+      "id": "a39",
+      "titulo": "Artículo 39. Funciones del delegado de protección de datos.",
+      "archivo": "a39.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "e084b082f8f66ad7"
+    },
+    {
+      "id": "a40",
+      "titulo": "Artículo 40. Códigos de conducta.",
+      "archivo": "a40.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "14204369dadcaa2c"
+    },
+    {
+      "id": "a41",
+      "titulo": "Artículo 41. Supervisión de códigos de conducta aprobados.",
+      "archivo": "a41.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "aea2c1c8176f59c6"
+    },
+    {
+      "id": "a42",
+      "titulo": "Artículo 42. Certificación.",
+      "archivo": "a42.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "48416bb6687a23ed"
+    },
+    {
+      "id": "a43",
+      "titulo": "Artículo 43. Organismo de certificación.",
+      "archivo": "a43.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "50ed4c2ae81d0923"
+    },
+    {
+      "id": "a44",
+      "titulo": "Artículo 44. Principio general de las transferencias.",
+      "archivo": "a44.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "c7ade8f773f96146"
+    },
+    {
+      "id": "a45",
+      "titulo": "Artículo 45. Transferencias basadas en una decisión de adecuación.",
+      "archivo": "a45.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "dc043d862aee0298"
+    },
+    {
+      "id": "a46",
+      "titulo": "Artículo 46. Transferencias mediante garantías adecuadas.",
+      "archivo": "a46.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "917e6fe25d86a8cb"
+    },
+    {
+      "id": "a47",
+      "titulo": "Artículo 47. Normas corporativas vinculantes.",
+      "archivo": "a47.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "a0daceea5203b073"
+    },
+    {
+      "id": "a48",
+      "titulo": "Artículo 48. Transferencias o comunicaciones no autorizadas por el Derecho de la Unión.",
+      "archivo": "a48.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "b643a47d2ea889b6"
+    },
+    {
+      "id": "a49",
+      "titulo": "Artículo 49. Excepciones para situaciones específicas.",
+      "archivo": "a49.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "2aed078cb61b5c49"
+    },
+    {
+      "id": "a50",
+      "titulo": "Artículo 50. Cooperación internacional en el ámbito de la protección de datos personales.",
+      "archivo": "a50.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "ef62d99ad881aa52"
+    },
+    {
+      "id": "a51",
+      "titulo": "Artículo 51. Autoridad de control.",
+      "archivo": "a51.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "8dea5058074bc6f4"
+    },
+    {
+      "id": "a52",
+      "titulo": "Artículo 52. Independencia.",
+      "archivo": "a52.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "5a8877815b291b9a"
+    },
+    {
+      "id": "a53",
+      "titulo": "Artículo 53. Condiciones generales aplicables a los miembros de la autoridad de control.",
+      "archivo": "a53.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "35d8e2f6e046c4ef"
+    },
+    {
+      "id": "a54",
+      "titulo": "Artículo 54. Normas relativas al establecimiento de la autoridad de control.",
+      "archivo": "a54.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "a1128add3c8d7dd7"
+    },
+    {
+      "id": "a55",
+      "titulo": "Artículo 55. Competencia.",
+      "archivo": "a55.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "264862cc22d6b16c"
+    },
+    {
+      "id": "a56",
+      "titulo": "Artículo 56. Competencia de la autoridad de control principal.",
+      "archivo": "a56.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "fd153cb9fcedb2fc"
+    },
+    {
+      "id": "a57",
+      "titulo": "Artículo 57. Funciones.",
+      "archivo": "a57.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "00c3d3bc59e46c72"
+    },
+    {
+      "id": "a58",
+      "titulo": "Artículo 58. Poderes.",
+      "archivo": "a58.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "bd81fb04cd937590"
+    },
+    {
+      "id": "a59",
+      "titulo": "Artículo 59. Informe de actividad.",
+      "archivo": "a59.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "9ae28e3df028298d"
+    },
+    {
+      "id": "a60",
+      "titulo": "Artículo 60. Cooperación entre la autoridad de control principal y las demás autoridades de control interesadas.",
+      "archivo": "a60.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "3875198b9a432c23"
+    },
+    {
+      "id": "a61",
+      "titulo": "Artículo 61. Asistencia mutua.",
+      "archivo": "a61.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "2820c7581f2cdbd3"
+    },
+    {
+      "id": "a62",
+      "titulo": "Artículo 62. Operaciones conjuntas de las autoridades de control.",
+      "archivo": "a62.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "619f1f9bcef8cb83"
+    },
+    {
+      "id": "a63",
+      "titulo": "Artículo 63. Mecanismo de coherencia.",
+      "archivo": "a63.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "ea62e3b7c3ff4b2a"
+    },
+    {
+      "id": "a64",
+      "titulo": "Artículo 64. Dictamen del Comité.",
+      "archivo": "a64.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "77f5b47616e39858"
+    },
+    {
+      "id": "a65",
+      "titulo": "Artículo 65. Resolución de conflictos por el Comité.",
+      "archivo": "a65.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "b809bbffcddfd2b3"
+    },
+    {
+      "id": "a66",
+      "titulo": "Artículo 66. Procedimiento de urgencia.",
+      "archivo": "a66.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "2e2cd20cc00e9663"
+    },
+    {
+      "id": "a67",
+      "titulo": "Artículo 67. Intercambio de información.",
+      "archivo": "a67.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "a1d74d341e8f0391"
+    },
+    {
+      "id": "a68",
+      "titulo": "Artículo 68. Comité Europeo de Protección de Datos.",
+      "archivo": "a68.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "ebc56a8629e42dec"
+    },
+    {
+      "id": "a69",
+      "titulo": "Artículo 69. Independencia.",
+      "archivo": "a69.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "7b544fc1809ea69f"
+    },
+    {
+      "id": "a70",
+      "titulo": "Artículo 70. Funciones del Comité.",
+      "archivo": "a70.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "58c65c7c1683fe7e"
+    },
+    {
+      "id": "a71",
+      "titulo": "Artículo 71. Informes.",
+      "archivo": "a71.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "37d5abf87bbb7528"
+    },
+    {
+      "id": "a72",
+      "titulo": "Artículo 72. Procedimiento.",
+      "archivo": "a72.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "3bfc25e5ddba8572"
+    },
+    {
+      "id": "a73",
+      "titulo": "Artículo 73. Presidencia.",
+      "archivo": "a73.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "a64e8d7905343f22"
+    },
+    {
+      "id": "a74",
+      "titulo": "Artículo 74. Funciones del presidente.",
+      "archivo": "a74.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "564dfde6a22edbd8"
+    },
+    {
+      "id": "a75",
+      "titulo": "Artículo 75. Secretaría.",
+      "archivo": "a75.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "7cf7687ce816e8ac"
+    },
+    {
+      "id": "a76",
+      "titulo": "Artículo 76. Confidencialidad.",
+      "archivo": "a76.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "941592d74b3e7bea"
+    },
+    {
+      "id": "a77",
+      "titulo": "Artículo 77. Derecho a presentar una reclamación ante una autoridad de control.",
+      "archivo": "a77.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "6e3d66f1f40ff9ad"
+    },
+    {
+      "id": "a78",
+      "titulo": "Artículo 78. Derecho a la tutela judicial efectiva contra una autoridad de control.",
+      "archivo": "a78.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "f09acddd4daacfbe"
+    },
+    {
+      "id": "a79",
+      "titulo": "Artículo 79. Derecho a la tutela judicial efectiva contra un responsable o encargado del tratamiento.",
+      "archivo": "a79.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "a80de864e60e5932"
+    },
+    {
+      "id": "a80",
+      "titulo": "Artículo 80. Representación de los interesados.",
+      "archivo": "a80.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "37c0da60e9119bda"
+    },
+    {
+      "id": "a81",
+      "titulo": "Artículo 81. Suspensión de los procedimientos.",
+      "archivo": "a81.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "23b60080f1c64dc3"
+    },
+    {
+      "id": "a82",
+      "titulo": "Artículo 82. Derecho a indemnización y responsabilidad.",
+      "archivo": "a82.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "d8caa034c0fe07d4"
+    },
+    {
+      "id": "a83",
+      "titulo": "Artículo 83. Condiciones generales para la imposición de multas administrativas.",
+      "archivo": "a83.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "c6010a2e4d59d13a"
+    },
+    {
+      "id": "a84",
+      "titulo": "Artículo 84. Sanciones.",
+      "archivo": "a84.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "8e6cc7f19a6949dd"
+    },
+    {
+      "id": "a85",
+      "titulo": "Artículo 85. Tratamiento y libertad de expresión y de información.",
+      "archivo": "a85.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "44b3fa75c01ff612"
+    },
+    {
+      "id": "a86",
+      "titulo": "Artículo 86. Tratamiento y acceso del público a documentos oficiales.",
+      "archivo": "a86.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "8e18fa60b624f1d4"
+    },
+    {
+      "id": "a87",
+      "titulo": "Artículo 87. Tratamiento del número nacional de identificación.",
+      "archivo": "a87.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "ccb22e0fa1270c62"
+    },
+    {
+      "id": "a88",
+      "titulo": "Artículo 88. Tratamiento en el ámbito laboral.",
+      "archivo": "a88.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "b7a2207422d64b68"
+    },
+    {
+      "id": "a89",
+      "titulo": "Artículo 89. Garantías y excepciones aplicables al tratamiento con fines de archivo en interés público, fines de investigación científica o histórica o fines es",
+      "archivo": "a89.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "473103020e7f434f"
+    },
+    {
+      "id": "a90",
+      "titulo": "Artículo 90. Obligaciones de secreto.",
+      "archivo": "a90.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "1fd6dfc644e0ad4e"
+    },
+    {
+      "id": "a91",
+      "titulo": "Artículo 91. Normas vigentes sobre protección de datos de las iglesias y asociaciones religiosas.",
+      "archivo": "a91.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "98e6ff369f928c78"
+    },
+    {
+      "id": "a92",
+      "titulo": "Artículo 92. Ejercicio de la delegación.",
+      "archivo": "a92.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "12f10226b9ee873a"
+    },
+    {
+      "id": "a93",
+      "titulo": "Artículo 93. Procedimiento de comité.",
+      "archivo": "a93.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "f2eee1b632fcd8df"
+    },
+    {
+      "id": "a94",
+      "titulo": "Artículo 94. Derogación de la Directiva 95/46/CE.",
+      "archivo": "a94.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "a3aff9f632df3e96"
+    },
+    {
+      "id": "a95",
+      "titulo": "Artículo 95. Relación con la Directiva 2002/58/CE.",
+      "archivo": "a95.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "e81c5d64022eca0a"
+    },
+    {
+      "id": "a96",
+      "titulo": "Artículo 96. Relación con acuerdos celebrados anteriormente.",
+      "archivo": "a96.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "e0587f333d1dade8"
+    },
+    {
+      "id": "a97",
+      "titulo": "Artículo 97. Informes de la Comisión.",
+      "archivo": "a97.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "ce97f58e5871c610"
+    },
+    {
+      "id": "a98",
+      "titulo": "Artículo 98. Revisión de otros actos jurídicos de la Unión en materia de protección de datos.",
+      "archivo": "a98.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "0d3b063850540beb"
+    },
+    {
+      "id": "a99",
+      "titulo": "Artículo 99. Entrada en vigor y aplicación.",
+      "archivo": "a99.md",
+      "fecha_version": "20261130",
+      "fecha_actualizacion": "20261130",
+      "hash": "59c67c253a9ebf4b"
+    }
+  ]
+}

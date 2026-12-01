@@ -1,0 +1,449 @@
+[
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-001",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: la aprobación por sesiones separadas del mismo día (31/10/1978) es un dato histórico no incluido en el texto consolidado de fuentes/leyes; plantilla provisional",
+   "texto_comprobado": "sin fuente"
+  }
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-002",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: la ausencia de fuerza jurídica del Preámbulo es doctrina constitucional (TC), no texto legal; plantilla provisional",
+   "texto_comprobado": "sin fuente"
+  }
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-003",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: parte dogmática/orgánica es clasificación doctrinal, no figura en el texto de la CE",
+   "texto_comprobado": "sin fuente"
+  }
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-004",
+  "clasificacion": {
+   "referencias": [
+    {
+     "norma": "ce",
+     "articulo": "15",
+     "version_boe": "19781229"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-004",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "ce estructura del Título I (Capítulo segundo, Secciones 1.ª y 2.ª; art. 15 y ss.) (versión 19781229)"
+  },
+  "explicacion": "En el Título I de la Constitución, solo el Capítulo segundo («Derechos y libertades») se subdivide en Secciones: la 1.ª, de los derechos fundamentales y libertades públicas, y la 2.ª, de los derechos y deberes de los ciudadanos."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-005",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "ce art. 56 y rúbrica del Título II (versión 19781229)"
+  },
+  "explicacion": "La Corona se regula en el Título II de la Constitución, «De la Corona», arts. 56 a 65. El Título preliminar abarca los arts. 1 a 9 y el Título I los arts. 10 a 55."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-006",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "a) reproduce literalmente parte del art. 56.1 CE y es defendible junto con b); doble respuesta posible; plantilla provisional",
+   "texto_comprobado": "ce art. 56.1 / 148.1 (versión 19781229)"
+  }
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-007",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "ce art. 56.1 (versión 19781229)"
+  },
+  "explicacion": "Según el art. 56.1 CE el Rey ejerce las funciones que le atribuyen expresamente la Constitución y las leyes; no puede asumir otras que le encomiende el Gobierno, su Presidente o el Congreso."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-008",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "ce art. 122.3 (versión 19781229)"
+  },
+  "explicacion": "El art. 122.3 CE dispone que el CGPJ está integrado por el Presidente del Tribunal Supremo, que lo preside, y por veinte miembros nombrados por el Rey por un período de cinco años."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-009",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "ce art. 122.3 (versión 19781229)"
+  },
+  "explicacion": "El art. 122.3 CE: doce miembros entre Jueces y Magistrados de todas las categorías judiciales, y ocho (cuatro a propuesta del Congreso y cuatro del Senado) entre abogados y otros juristas de reconocida competencia con más de quince años de ejercicio."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-010",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "ce art. 66.1 (versión 19781229)"
+  },
+  "explicacion": "Según el art. 66.1 CE, las Cortes Generales representan al pueblo español y están formadas por el Congreso de los Diputados y el Senado."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-011",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "ce art. 73.1 (versión 19781229)"
+  },
+  "explicacion": "El art. 73.1 CE fija dos períodos ordinarios de sesiones al año: el primero de septiembre a diciembre y el segundo de febrero a junio."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-012",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "ley50-1997 art. 1.2 (versión 19971128)"
+  },
+  "explicacion": "El art. 1.2 de la Ley 50/1997 establece que el Gobierno se compone del Presidente, del Vicepresidente o Vicepresidentes, en su caso, y de los Ministros."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-013",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "ce art. 101.1 (versión 19781229)"
+  },
+  "explicacion": "El art. 101.1 CE señala que el Gobierno cesa tras la celebración de elecciones generales, en los casos de pérdida de la confianza parlamentaria o por dimisión o fallecimiento de su Presidente."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-014",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "lbrl art. 3.1 (versión 20131230)"
+  },
+  "explicacion": "El art. 3.1 LBRL declara entidades locales territoriales el Municipio, la Provincia y la Isla en los archipiélagos balear y canario."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-015",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "lbrl art. 11.2 (versión 19850403)"
+  },
+  "explicacion": "El art. 11.2 LBRL establece que son elementos del Municipio el territorio, la población y la organización."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-016",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "lbrl art. 11.1 (versión 19850403)"
+  },
+  "explicacion": "El art. 11.1 LBRL define el Municipio como entidad local básica de la organización territorial del Estado, con personalidad jurídica y plena capacidad para el cumplimiento de sus fines."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-017",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "ley39-2015 art. 67.1 (versión 20151002)"
+  },
+  "explicacion": "El art. 67.1 de la Ley 39/2015 fija en un año el plazo para reclamar desde el hecho lesivo o su manifestación; en daños físicos o psíquicos, desde la curación o la determinación del alcance de las secuelas."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-018",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "lbrl art. 12.1 (versión 20031217)"
+  },
+  "explicacion": "El art. 12.1 LBRL define el término municipal como el territorio en que el ayuntamiento ejerce sus competencias."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-019",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "lbrl art. 14.1 (versión 19850403)"
+  },
+  "explicacion": "Según el art. 14.1 LBRL, el cambio de denominación de un municipio solo es oficial cuando, tras anotarse en el Registro estatal de entidades locales, se publica en el BOE."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-020",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "lbrl art. 20.1.a (versión 20031217)"
+  },
+  "explicacion": "El art. 20.1.a LBRL establece que el Alcalde, los Tenientes de Alcalde y el Pleno existen en todos los ayuntamientos."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-021",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "lbrl art. 22.2.d (versión 20151031)"
+  },
+  "explicacion": "El art. 22.2.d LBRL atribuye en todo caso al Pleno la aprobación del reglamento orgánico y de las ordenanzas. Las demás funciones corresponden al Alcalde."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-024",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "ce art. 141.1 (versión 19781229)"
+  },
+  "explicacion": "El art. 141.1 CE define la provincia como entidad local con personalidad jurídica propia, determinada por la agrupación de municipios y división territorial para el cumplimiento de las actividades del Estado."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-025",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "lbrl art. 31.2 (versión 19850403)"
+  },
+  "explicacion": "El art. 31.2 LBRL señala como fines propios de la Provincia garantizar los principios de solidaridad y equilibrio intermunicipales y asegurar la prestación integral y adecuada de los servicios de competencia municipal."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-026",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "lbrl art. 32.1.a (versión 20031217)"
+  },
+  "explicacion": "El art. 32.1.a LBRL establece que el Presidente, los Vicepresidentes, la Junta de Gobierno y el Pleno existen en todas las Diputaciones."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-027",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "ley40-2015 art. 2.1 (versión 20151002)"
+  },
+  "explicacion": "El art. 2.1 de la Ley 40/2015 incluye en el sector público la AGE, las Administraciones de las Comunidades Autónomas, las entidades de la Administración Local y el sector público institucional."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-028",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "lbrl art. 3.1 (versión 20131230)"
+  },
+  "explicacion": "El art. 3.1 LBRL declara entidades locales territoriales el Municipio, la Provincia y la Isla en los archipiélagos balear y canario."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-029",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "ley40-2015 art. 84.1 (versión 20201231)"
+  },
+  "explicacion": "El art. 84.1.a de la Ley 40/2015 incluye entre los organismos públicos del sector público institucional estatal los organismos autónomos, las entidades públicas empresariales y las agencias estatales."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-030",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "ce art. 147.1 (versión 19781229)"
+  },
+  "explicacion": "El art. 147.1 CE configura los Estatutos de Autonomía como norma institucional básica de cada Comunidad Autónoma, reconocida y amparada por el Estado como parte de su ordenamiento."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-031",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "d) «la pesca» es defendible parcialmente (art. 148.1.11.ª pesca en aguas interiores) aunque con redacción alterada «ordenación específica»; riesgo de doble respuesta; plantilla provisional",
+   "texto_comprobado": "ce art. 56.1 / 148.1 (versión 19781229)"
+  }
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-032",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "eaa art. 42.1 (versión 20070320)"
+  },
+  "explicacion": "El art. 42.1 del Estatuto de Andalucía atribuye a la Comunidad competencias exclusivas, compartidas y ejecutivas."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-033",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "eaa art. 42.2.2.º (versión 20070320)"
+  },
+  "explicacion": "El art. 42.2.2.º EAA define las competencias compartidas: potestad legislativa, reglamentaria y función ejecutiva, en el marco de las bases que fije el Estado en normas con rango de ley."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-034",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: relación jerárquica Estatutos/leyes es doctrina, no texto legal de fuentes",
+   "texto_comprobado": "sin fuente"
+  }
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-036",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "ce art. 9.3 (versión 19781229)"
+  },
+  "explicacion": "El art. 9.3 CE garantiza el principio de legalidad y la jerarquía normativa, entre otros."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-037",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "ce art. 97 (versión 19781229)"
+  },
+  "explicacion": "El art. 97 CE atribuye al Gobierno la función ejecutiva y la potestad reglamentaria."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-038",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "ce arts. 140 a 142 (versión 19781229)"
+  },
+  "explicacion": "La Administración Local se regula en el Capítulo segundo del Título VIII de la Constitución, arts. 140, 141 y 142."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-039",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "ce art. 140 (versión 19781229)"
+  },
+  "explicacion": "El art. 140 CE garantiza la autonomía de los municipios, que gozan de personalidad jurídica plena; su gobierno y administración corresponde a los Ayuntamientos, integrados por Alcaldes y Concejales."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-040",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "lbrl art. 34.1 (versión 20071031)"
+  },
+  "explicacion": "El art. 34.1 LBRL atribuye al Presidente de la Diputación convocar y presidir las sesiones del Pleno y de la Junta de Gobierno y decidir los empates con voto de calidad."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-041",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "trlrhl art. 2.1 (versión 20040309)"
+  },
+  "explicacion": "El art. 2.1 TRLRHL incluye entre los recursos de las entidades locales el producto de las multas y sanciones en el ámbito de sus competencias."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-042",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "trlrhl art. 17.2 (versión 20040309)"
+  },
+  "explicacion": "El art. 17.2 TRLRHL exige exponer los acuerdos provisionales de ordenanzas fiscales en el tablón durante treinta días como mínimo, para examinar el expediente y presentar reclamaciones."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-043",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "lprl art. 16.2 (versión 20091223)"
+  },
+  "explicacion": "Según el art. 16.2 LPRL, la planificación de la actividad preventiva se hace a partir de la evaluación inicial de los riesgos para la seguridad y la salud de los trabajadores."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-044",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "lprl art. 4.1 (versión 19951110)"
+  },
+  "explicacion": "El art. 4.1 LPRL define «prevención» como el conjunto de actividades o medidas adoptadas o previstas en todas las fases de actividad de la empresa para evitar o disminuir los riesgos derivados del trabajo."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-045",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "lprl art. 21.2 (versión 19951110)"
+  },
+  "explicacion": "El art. 21.2 LPRL reconoce al trabajador el derecho a interrumpir su actividad y abandonar el lugar de trabajo, en caso necesario, ante un riesgo grave e inminente para su vida o su salud."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-046",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "lopdgdd art. 7.1 (versión 20181206)"
+  },
+  "explicacion": "El art. 7.1 LOPDGDD permite fundar el tratamiento de datos de un menor en su consentimiento cuando sea mayor de catorce años."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-047",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "lopdgdd art. 88.1 (versión 20181206)"
+  },
+  "explicacion": "El art. 88.1 LOPDGDD reconoce el derecho a la desconexión digital a trabajadores y empleados públicos, para respetar fuera del tiempo de trabajo su descanso, permisos, vacaciones e intimidad personal y familiar."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-048",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "ley12-2007-and art. 9.1 (versión 20181015)"
+  },
+  "explicacion": "El art. 9.1 de la Ley 12/2007 obliga a las Administraciones públicas de Andalucía a garantizar un uso no sexista del lenguaje y un tratamiento igualitario en contenidos e imágenes de sus documentos y soportes."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-049",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "ley12-2007-and art. 3.6 (versión 20181015)"
+  },
+  "explicacion": "El art. 3.6 de la Ley 12/2007 define el acoso sexual como comportamiento verbal, no verbal o físico de índole sexual que atenta contra la dignidad o crea un entorno intimidatorio, hostil, degradante, humillante u ofensivo, en cualquier ámbito, incluido el laboral."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-050",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "ley12-2007-and art. 8 (versión 20240216, modificada por Decreto-ley 3/2024)"
+  },
+  "explicacion": "El art. 8 de la Ley 12/2007 encarga a la Consejería competente en presupuestos, en coordinación con las demás y con participación del Instituto Andaluz de la Mujer, el informe de impacto de género del proyecto de Ley del Presupuesto de cada ejercicio."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-051",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "ley13-2007-and art. 1 bis (versión 20180801)"
+  },
+  "explicacion": "El art. 1 bis de la Ley 13/2007 reconoce como víctimas, sin necesidad de denuncia, a la mujer, sus hijas e hijos, ciertas personas dependientes que convivan en el entorno violento y las madres cuyos hijos hayan sido asesinados."
+ },
+ {
+  "id": "OF-ALGEC-AUX-2026-E1-052",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave coincide con el texto vigente; plantilla provisional sin cambios tras reclamaciones.",
+   "texto_comprobado": "ley13-2007-and art. 26.1 (versión 20180801)"
+  },
+  "explicacion": "El art. 26.1 de la Ley 13/2007 garantiza a las víctimas recibir en cualquier momento información, asesoramiento y atención adecuados, e información sobre centros, recursos y servicios de Andalucía; sin condicionarlo a un procedimiento judicial."
+ }
+]

@@ -1,0 +1,445 @@
+[
+ {
+  "id": "OF-DIPU-AUX21-2023-E1-A-R004",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: trrl art. 52.2 (versión 19860422)",
+   "explicacion": "Art. 52.2 TRRL: no son válidos los acuerdos no reflejados en el correspondiente libro de actas.",
+   "texto_comprobado": "trrl art. 52.2 (versión 19860422)"
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX21-2023-E1-A-R005",
+  "verificacion": {
+   "resultado": "rechazada",
+   "motivo": "Premisa errónea: el personal eventual se regula en el art. 12 TREBEP, no en el 13 (personal directivo). Con el art. 12 las opciones a), b) y c) son correctas (12.1, 12.3 y 12.4), de modo que la clave d) solo se sostiene por la errata. Pregunta ambigua.",
+   "texto_comprobado": "trebep arts. 12 y 13 (versión 20151031)"
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX21-2023-E1-A-R006",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: lprl art. 4.5",
+   "explicacion": "Art. 4.5.º LPRL: son procesos, actividades, operaciones, equipos o productos potencialmente peligrosos los que, en ausencia de medidas preventivas específicas, originen riesgos para la seguridad y salud de los trabajadores que los desarrollan o utilizan. La a) añade «en beneficio propio», que no figura en la ley.",
+   "texto_comprobado": "lprl art. 4.5"
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX21-2023-E1-A-R007",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: lbrl art. 20.1 (versión 20031217)",
+   "explicacion": "Art. 20.1 LBRL: los órganos colegiados municipales de la organización básica son el Pleno, la Junta de Gobierno Local y las Comisiones Informativas (además de la Comisión Especial de Cuentas). El Alcalde es órgano unipersonal, por lo que las opciones a) y d) son falsas.",
+   "texto_comprobado": "lbrl art. 20.1 (versión 20031217)"
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX21-2023-E1-A-R009",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: ley39-2015 art. 86",
+   "explicacion": "Art. 86.1 LPAC: las Administraciones pueden celebrar acuerdos, pactos, convenios o contratos con personas de Derecho público o privado, siempre que tengan por objeto satisfacer el interés público que tienen encomendado. La finalidad de la terminación convencional es esa, no reducir plazos.",
+   "texto_comprobado": "ley39-2015 art. 86"
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-001",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: ce art. 1.2",
+   "explicacion": "Art. 1.2 CE: la soberanía nacional reside en el pueblo español, del que emanan los poderes del Estado.",
+   "texto_comprobado": "ce art. 1.2"
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-002",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: ce art. 1.2",
+   "explicacion": "Art. 1.2 CE: los poderes del Estado emanan del pueblo español.",
+   "texto_comprobado": "ce art. 1.2"
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-003",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: ce art. 1.3",
+   "explicacion": "Art. 1.3 CE: la forma política del Estado español es la Monarquía parlamentaria.",
+   "texto_comprobado": "ce art. 1.3"
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-006",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: ce art. 137",
+   "explicacion": "Art. 137 CE: el Estado se organiza territorialmente en municipios, en provincias y en las Comunidades Autónomas que se constituyan. Diputaciones y mancomunidades no son entidades de esa enumeración.",
+   "texto_comprobado": "ce art. 137"
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-007",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: lbrl art. 11.2",
+   "explicacion": "Art. 11.2 LBRL: son elementos del Municipio el territorio, la población y la organización.",
+   "texto_comprobado": "lbrl art. 11.2"
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-008",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: lbrl art. 20.1.a (versión 20031217)",
+   "explicacion": "Art. 20.1.a LBRL: el Alcalde, los Tenientes de Alcalde y el Pleno existen en todos los ayuntamientos, sin importar su población. (Enunciado incompleto en el original, pero solo la c) es cierta.)",
+   "texto_comprobado": "lbrl art. 20.1.a (versión 20031217)"
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-009",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: lbrl art. 11.1",
+   "explicacion": "Art. 11.1 LBRL (municipio) y art. 31 (provincia): tienen personalidad jurídica propia y plena capacidad para el cumplimiento de sus fines, sin tutela autonómica.",
+   "texto_comprobado": "lbrl art. 11.1"
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-010",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: lbrl art. 23.1",
+   "explicacion": "Art. 23.1 LBRL: la Junta de Gobierno Local se integra por el Alcalde y un número de Concejales no superior al tercio del número legal de los mismos.",
+   "texto_comprobado": "lbrl art. 23.1"
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-011",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: lbrl art. 46.2.a",
+   "explicacion": "Art. 46.2.a LBRL: el Pleno celebra sesión extraordinaria cuando lo solicite la cuarta parte del número legal de miembros, y ningún Concejal puede solicitar más de tres al año.",
+   "texto_comprobado": "lbrl art. 46.2.a"
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-012",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: lbrl art. 47.1",
+   "explicacion": "Art. 47.1 LBRL: los acuerdos de las Corporaciones locales se adoptan, como regla general, por mayoría simple de los miembros presentes.",
+   "texto_comprobado": "lbrl art. 47.1"
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-015",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: lbrl art. 49; ley39-2015 art. 30.2",
+   "explicacion": "Art. 49.b LBRL: las ordenanzas se someten a información pública y audiencia por plazo mínimo de treinta días. Al no indicar otra cosa la norma, los plazos por días son hábiles (art. 30.2 LPAC).",
+   "texto_comprobado": "lbrl art. 49; ley39-2015 art. 30.2"
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-016",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: ley39-2015 art. 41.1",
+   "explicacion": "Art. 41.1 LPAC: las notificaciones se practicarán preferentemente por medios electrónicos y, en todo caso, cuando el interesado esté obligado a recibirlas por esa vía.",
+   "texto_comprobado": "ley39-2015 art. 41.1"
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-017",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: ley39-2015 art. 40.2",
+   "explicacion": "Art. 40.2 LPAC: toda notificación deberá ser cursada dentro del plazo de diez días a partir de la fecha en que el acto haya sido dictado.",
+   "texto_comprobado": "ley39-2015 art. 40.2"
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-018",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: ley39-2015 art. 74",
+   "explicacion": "Art. 74 LPAC: las cuestiones incidentales, incluso la nulidad de actuaciones, no suspenden la tramitación del procedimiento, salvo la recusación.",
+   "texto_comprobado": "ley39-2015 art. 74"
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-019",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: ley19-2013 art. 26.2",
+   "explicacion": "Art. 26.2 Ley 19/2013: los principios generales de buen gobierno incluyen la transparencia, eficacia y eficiencia en favor del interés general, la dedicación al servicio público, la imparcialidad y la asunción de responsabilidad. Las opciones a) y b) son ciertas, luego procede «todas».",
+   "texto_comprobado": "ley19-2013 art. 26.2"
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-020",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: lopdgdd art. 2 (versión 20181206)",
+   "explicacion": "Art. 2.1 LOPDGDD: la ley (y el RGPD) se aplica a los tratamientos automatizados y también a los no automatizados de datos contenidos o destinados a un fichero. Quedan fuera las materias clasificadas y los datos de personas fallecidas (art. 2.2 y art. 3).",
+   "texto_comprobado": "lopdgdd art. 2 (versión 20181206)"
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-021",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: rgpd art. 9.1",
+   "explicacion": "Art. 9.1 RGPD: son categorías especiales de datos, entre otras, las que revelan opiniones políticas, convicciones religiosas o filosóficas y la afiliación sindical. El nombre y los datos de localización no lo son.",
+   "texto_comprobado": "rgpd art. 9.1"
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-022",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: lo3-2007 art. 6.2",
+   "explicacion": "Art. 6.2 LO 3/2007: se considera discriminación indirecta la situación en que una disposición, criterio o práctica aparentemente neutros pone a personas de un sexo en desventaja particular respecto a las del otro. La b) describe la discriminación directa.",
+   "texto_comprobado": "lo3-2007 art. 6.2"
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-024",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: lo3-2007 art. 23",
+   "explicacion": "Art. 23 LO 3/2007: «La educación para la igualdad de mujeres y hombres».",
+   "texto_comprobado": "lo3-2007 art. 23"
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-025",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: lprl art. 4.2",
+   "explicacion": "Art. 4.2 LPRL: «riesgo laboral» es la posibilidad de que un trabajador sufra un determinado daño derivado del trabajo. La opción c) describe el riesgo grave e inminente (art. 4.4).",
+   "texto_comprobado": "lprl art. 4.2"
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-026",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: lprl art. 14.2",
+   "explicacion": "Art. 14.2 LPRL: el empresario desarrolla una acción permanente de seguimiento de la actividad preventiva, con el fin de perfeccionar de manera continua las actividades de identificación, evaluación y control de riesgos.",
+   "texto_comprobado": "lprl art. 14.2"
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-028",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: ce art. 105.b",
+   "explicacion": "Art. 105.b CE: la ley regulará el acceso de los ciudadanos a los archivos y registros administrativos, salvo en lo que afecte a la seguridad y defensa del Estado, la averiguación de delitos y la intimidad de las personas.",
+   "texto_comprobado": "ce art. 105.b"
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-029",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: ley39-2015 art. 17.1",
+   "explicacion": "Art. 17.1 LPAC: cada Administración mantendrá un archivo electrónico único de los documentos electrónicos que correspondan a procedimientos finalizados.",
+   "texto_comprobado": "ley39-2015 art. 17.1"
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-030",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: ley39-2015 art. 13.d",
+   "explicacion": "Art. 13.d LPAC: derecho de acceso a la información pública, archivos y registros, de acuerdo con la Ley 19/2013 de transparencia y el resto del ordenamiento jurídico.",
+   "texto_comprobado": "ley39-2015 art. 13.d"
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-031",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: informática (sistema operativo), sin documento en fuentes/local y sin referencias.",
+   "texto_comprobado": ""
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-032",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: informática (navegadores), sin documento en fuentes/local y sin referencias.",
+   "texto_comprobado": ""
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-033",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: informática (redes, dirección MAC), sin documento en fuentes/local y sin referencias.",
+   "texto_comprobado": ""
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-034",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: informática (software de correo y licencias), dato mutable sin documento oficial en fuentes/local.",
+   "texto_comprobado": ""
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-035",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: protocolos de correo; fuentes/local/ofimatica-correo-internet existe pero la pregunta no tiene referencias; comprobar y asignar referencia.",
+   "texto_comprobado": ""
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-036",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "sin fuente: ofimática (WYSIWYG), sin referencias; la nota señala además errata en la opción b.",
+   "texto_comprobado": ""
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-037",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: ley39-2015 art. 56.3",
+   "explicacion": "Art. 56.3 LPAC: entre las medidas provisionales figura el depósito, retención o inmovilización de cosa MUEBLE, no inmueble. Suspensión temporal de actividades y prestación de fianzas sí están previstas.",
+   "texto_comprobado": "ley39-2015 art. 56.3"
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-038",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: ley39-2015 art. 68.2",
+   "explicacion": "Art. 68.2 LPAC: el plazo de subsanación puede ampliarse prudencialmente hasta cinco días, salvo en procedimientos selectivos o de concurrencia competitiva, si la aportación presenta dificultades especiales.",
+   "texto_comprobado": "ley39-2015 art. 68.2"
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-039",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: ley39-2015 art. 21.3",
+   "explicacion": "Art. 21.3 LPAC: si la norma del procedimiento no fija plazo máximo para resolver y notificar, este será de tres meses.",
+   "texto_comprobado": "ley39-2015 art. 21.3"
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-040",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: ley39-2015 art. 106.1",
+   "explicacion": "Art. 106.1 LPAC: la revisión de oficio de actos nulos requiere previo dictamen FAVORABLE del Consejo de Estado u órgano consultivo autonómico equivalente. Las opciones b) y c) lo presentan como no vinculante, lo cual es falso.",
+   "texto_comprobado": "ley39-2015 art. 106.1"
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-041",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: ley39-2015 art. 112.2",
+   "explicacion": "Art. 112.2 LPAC: las leyes pueden sustituir tanto el recurso de alzada como el de reposición (este respetando su carácter potestativo) por otros procedimientos de impugnación, reclamación, conciliación, mediación y arbitraje.",
+   "texto_comprobado": "ley39-2015 art. 112.2"
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-042",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: ley39-2015 art. 112.3",
+   "explicacion": "Art. 112.3 LPAC: contra las disposiciones administrativas de carácter general no cabe recurso en vía administrativa.",
+   "texto_comprobado": "ley39-2015 art. 112.3"
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-043",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: trebep art. 9.1",
+   "explicacion": "Art. 9.1 TREBEP: son funcionarios de carrera quienes, en virtud de nombramiento legal, están vinculados a una Administración por una relación estatutaria regulada por el Derecho Administrativo para el desempeño de servicios profesionales retribuidos de carácter permanente.",
+   "texto_comprobado": "trebep art. 9.1"
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-044",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: trebep art. 78.1",
+   "explicacion": "Art. 78.1 TREBEP: la provisión de puestos de trabajo se lleva a cabo por los procedimientos de concurso y de libre designación con convocatoria pública. La oposición es sistema de acceso, no de provisión.",
+   "texto_comprobado": "trebep art. 78.1"
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-045",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: trebep art. 80.4",
+   "explicacion": "Art. 80.4 TREBEP: los titulares de puestos provistos por libre designación con convocatoria pública podrán ser cesados discrecionalmente.",
+   "texto_comprobado": "trebep art. 80.4"
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-046",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: trebep arts. 16.1 y 19 (versión 20151031)",
+   "explicacion": "Arts. 16.1 y 19 TREBEP: tienen derecho a la promoción y carrera profesional los funcionarios de carrera (art. 16) y el personal laboral (art. 19, a través del Estatuto de los Trabajadores o del convenio). La c) es incompleta y la b) incluye al personal eventual, que no la tiene.",
+   "texto_comprobado": "trebep arts. 16.1 y 19 (versión 20151031)"
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-047",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: trebep art. 22.2",
+   "explicacion": "Art. 22.2 TREBEP: las retribuciones básicas comprenden el sueldo y los trienios (más las pagas extraordinarias). El complemento específico y el de destino son retribuciones complementarias (art. 24).",
+   "texto_comprobado": "trebep art. 22.2"
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-048",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: trebep art. 97",
+   "explicacion": "Art. 97 TREBEP: las infracciones leves prescriben a los seis meses, las graves a los dos años y las muy graves a los tres.",
+   "texto_comprobado": "trebep art. 97"
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-049",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: trlrhl art. 59 (versión 20040309)",
+   "explicacion": "Art. 59.1 TRLRHL: los ayuntamientos exigirán obligatoriamente IBI, IAE e IVTM. El ICIO y el impuesto sobre incremento de valor de los terrenos son potestativos (art. 59.2).",
+   "texto_comprobado": "trlrhl art. 59 (versión 20040309)"
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-050",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: trlrhl art. 16",
+   "explicacion": "Art. 16 TRLRHL: los acuerdos de aprobación de las ordenanzas fiscales deben adoptarse simultáneamente a los de imposición de los respectivos tributos.",
+   "texto_comprobado": "trlrhl art. 16"
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-051",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave oficial confirmada con el texto vigente: ce art. 133.1",
+   "explicacion": "Art. 133.1 CE: la potestad originaria para establecer tributos corresponde exclusivamente al Estado, mediante ley. Comunidades y Entidades locales tienen potestad derivada (133.2).",
+   "texto_comprobado": "ce art. 133.1"
+  }
+ }
+]

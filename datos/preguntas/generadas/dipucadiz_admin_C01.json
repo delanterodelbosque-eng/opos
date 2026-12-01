@@ -1,0 +1,1026 @@
+[
+  {
+    "id": "GEN-dipucadiz_admin-C01-001",
+    "origen": "generada",
+    "enunciado": "Según el artículo 17.3 de la Constitución Española, toda persona detenida debe ser informada de sus derechos y de las razones de su detención:",
+    "opciones": {
+      "a": "En el plazo máximo de veinticuatro horas desde su detención.",
+      "b": "De forma inmediata, y de modo que le sea comprensible.",
+      "c": "En el plazo máximo de setenta y dos horas desde su detención.",
+      "d": "En el momento de ser puesta a disposición de la autoridad judicial."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 17.3 CE dispone que toda persona detenida debe ser informada «de forma inmediata, y de modo que le sea comprensible, de sus derechos y de las razones de su detención».",
+    "explicacion_opciones": {
+      "a": "La CE no fija un plazo de veinticuatro horas: exige que la información sea inmediata (art. 17.3).",
+      "c": "Las setenta y dos horas son el plazo máximo de la detención preventiva (art. 17.2), no el de la información al detenido, que es inmediata (art. 17.3).",
+      "d": "La información no se demora hasta la puesta a disposición judicial: debe ser inmediata (art. 17.3)."
+    },
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "17",
+        "apartado": "3",
+        "version_boe": "19781229"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C01"
+      ],
+      "dipucadiz_aux_44": [
+        "C01"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave; los distractores contradicen el texto literal; referencia y explicaciones exactas.",
+      "texto_comprobado": "ce art. 17.3 (versión 19781229)",
+      "nivel": "normal",
+      "huella": "5f8cbee9f54fbd70"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C01-002",
+    "origen": "generada",
+    "enunciado": "De conformidad con el artículo 10.2 de la Constitución Española, las normas relativas a los derechos fundamentales y a las libertades que la Constitución reconoce se interpretarán de conformidad con:",
+    "opciones": {
+      "a": "La jurisprudencia del Tribunal Constitucional y las leyes orgánicas que las desarrollen.",
+      "b": "La Carta de los Derechos Fundamentales de la Unión Europea y el Derecho de la Unión.",
+      "c": "La Declaración Universal de Derechos Humanos y los tratados y acuerdos internacionales sobre las mismas materias ratificados por España.",
+      "d": "El Convenio Europeo para la Protección de los Derechos Humanos y la doctrina del Tribunal Supremo."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 10.2 CE ordena interpretar esas normas «de conformidad con la Declaración Universal de Derechos Humanos y los tratados y acuerdos internacionales sobre las mismas materias ratificados por España».",
+    "explicacion_opciones": {
+      "a": "El art. 10.2 no remite a la jurisprudencia constitucional ni a las leyes orgánicas, sino a la Declaración Universal y a los tratados ratificados por España.",
+      "b": "El art. 10.2 no menciona la Carta de la Unión Europea: cita la Declaración Universal de Derechos Humanos y los tratados ratificados por España.",
+      "d": "El art. 10.2 no cita expresamente el Convenio Europeo ni la doctrina del Tribunal Supremo; habla de la Declaración Universal y de los tratados y acuerdos internacionales ratificados por España."
+    },
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "10",
+        "apartado": "2",
+        "version_boe": "19781229"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C01"
+      ],
+      "dipucadiz_aux_44": [
+        "C01"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave; los distractores contradicen el texto literal; referencia y explicaciones exactas.",
+      "texto_comprobado": "ce art. 10.2 (versión 19781229)",
+      "nivel": "normal",
+      "huella": "2d5e8c06bb6b088a"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C01-003",
+    "origen": "generada",
+    "enunciado": "Según el artículo 10.1 de la Constitución Española, ¿cuál de los siguientes NO se menciona como fundamento del orden político y de la paz social?",
+    "opciones": {
+      "a": "La dignidad de la persona.",
+      "b": "El libre desarrollo de la personalidad.",
+      "c": "El respeto a la ley y a los derechos de los demás.",
+      "d": "El pluralismo político."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 10.1 CE enumera como fundamento del orden político y de la paz social la dignidad de la persona, los derechos inviolables que le son inherentes, el libre desarrollo de la personalidad y el respeto a la ley y a los derechos de los demás. El pluralismo político no figura ahí: es uno de los valores superiores del ordenamiento del art. 1.1.",
+    "explicacion_opciones": {
+      "a": "La dignidad de la persona sí aparece en el art. 10.1 como fundamento del orden político y de la paz social.",
+      "b": "El libre desarrollo de la personalidad sí figura en el art. 10.1.",
+      "c": "El respeto a la ley y a los derechos de los demás sí figura en el art. 10.1."
+    },
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "10",
+        "apartado": "1",
+        "version_boe": "19781229"
+      },
+      {
+        "norma": "ce",
+        "articulo": "1",
+        "apartado": "1",
+        "version_boe": "19781229"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C01"
+      ],
+      "dipucadiz_aux_44": [
+        "C01"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave; los distractores contradicen el texto literal; referencia y explicaciones exactas.",
+      "texto_comprobado": "ce art. 10.1 (versión 19781229); ce art. 1.1 (versión 19781229)",
+      "nivel": "normal",
+      "huella": "2b8db967f46189d4"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C01-004",
+    "origen": "generada",
+    "enunciado": "Según la Constitución Española, los españoles son mayores de edad:",
+    "opciones": {
+      "a": "A los dieciséis años.",
+      "b": "A los dieciocho años.",
+      "c": "A los veintiún años.",
+      "d": "Ninguna de las anteriores es correcta."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 12 CE establece literalmente: «Los españoles son mayores de edad a los dieciocho años».",
+    "explicacion_opciones": {
+      "a": "Dieciséis años no es la mayoría de edad constitucional: son dieciocho (art. 12).",
+      "c": "La CE fija la mayoría de edad en dieciocho años, no en veintiuno (art. 12).",
+      "d": "La opción b es correcta: el art. 12 fija la mayoría de edad en los dieciocho años."
+    },
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "12",
+        "version_boe": "19781229"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C01"
+      ],
+      "dipucadiz_aux_44": [
+        "C01"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave; los distractores contradicen el texto literal; referencia y explicaciones exactas.",
+      "texto_comprobado": "ce art. 12 (versión 19781229)",
+      "nivel": "normal",
+      "huella": "3e929501b48623b5"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C01-005",
+    "origen": "generada",
+    "enunciado": "Según el artículo 13.2 de la Constitución Española, solamente los españoles serán titulares de los derechos reconocidos en el artículo 23, salvo lo que, atendiendo a criterios de reciprocidad, pueda establecerse por tratado o ley para:",
+    "opciones": {
+      "a": "El derecho de sufragio activo y pasivo en las elecciones a Cortes Generales.",
+      "b": "El derecho de sufragio activo y pasivo en las elecciones municipales.",
+      "c": "El derecho de sufragio activo y pasivo en las elecciones municipales y autonómicas.",
+      "d": "El derecho a acceder en condiciones de igualdad a las funciones y cargos públicos."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 13.2 CE, en la redacción dada por la reforma de 27 de agosto de 1992, admite que por tratado o ley, atendiendo a criterios de reciprocidad, se establezca para los extranjeros «el derecho de sufragio activo y pasivo en las elecciones municipales».",
+    "explicacion_opciones": {
+      "a": "El art. 13.2 solo permite extender a los extranjeros el sufragio activo y pasivo en las elecciones municipales, no en las elecciones a Cortes Generales.",
+      "c": "El art. 13.2 se limita a las elecciones municipales; no menciona las autonómicas.",
+      "d": "La excepción del art. 13.2 se refiere solo al sufragio activo y pasivo en elecciones municipales, no al acceso a funciones y cargos públicos del art. 23.2."
+    },
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "13",
+        "apartado": "2",
+        "version_boe": "19920828"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C01"
+      ],
+      "dipucadiz_aux_44": [
+        "C01"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Reverificada tras reescribir la opcion a. Art. 13.2 CE: la excepcion por reciprocidad se limita al sufragio activo y pasivo en elecciones municipales. Clave b correcta; a (Cortes Generales), c (anade autonomicas) y d (acceso a funciones y cargos publicos, art. 23.2) contradicen el texto. Explicaciones coherentes con la nueva redaccion.",
+      "texto_comprobado": "ce art. 13.2 (version 19920828)",
+      "nivel": "normal",
+      "huella": "347c1ae1cdf0e567"
+    },
+    "alegaciones": [
+      {
+        "fecha": "2026-12-01",
+        "motivo": "El art. 13.2 CE permite que tratado o ley, por reciprocidad, extienda a extranjeros 'el derecho de sufragio activo y pasivo en las elecciones municipales'. La opcion a) 'El derecho de sufragio activo en las elecciones municipales' no es falsa en sentido estricto: el sufragio activo municipal esta comprendido en la excepcion y, de hecho, puede reconocerse solo ese (tratado o ley pueden limitarse al activo). El enunciado pregunta 'para' que derecho cabe la salvedad, no 'para que derechos exactamente y en conjunto', por lo que a) y b) son ambas defendibles; la correcta solo lo es por ser mas completa. Defecto de redaccion, no de fondo: basta reformular, no rechazar. Propuesta: sustituir la opcion a) por 'El derecho de sufragio activo en las elecciones autonomicas.' (falsa: el art. 13.2 solo habla de elecciones municipales), manteniendo b) como correcta y c) y d) como estan. Alternativa equivalente: mantener las opciones y cambiar el cierre del enunciado a '...pueda establecerse por tratado o ley, para el derecho de sufragio en las elecciones municipales, en la modalidad de:' con a) solo activo, b) activo y pasivo (sigue siendo ambigua), por lo que se descarta; la primera propuesta es la recomendada.",
+        "opcion_alternativa": "a"
+      }
+    ],
+    "notas": "[2026-12-01] Alegación: El art. 13.2 CE permite que tratado o ley, por reciprocidad, extienda a extranjeros 'el derecho de sufragio activo y pasivo en las elecciones municipales'. La opcion a) 'El derecho de sufragio activo en las elecciones municipales' no es falsa en sentido estricto: el sufragio activo municipal esta comprendido en la excepcion y, de hecho, puede reconocerse solo ese (tratado o ley pueden limitarse al activo). El enunciado pregunta 'para' que derecho cabe la salvedad, no 'para que derechos exactamente y en conjunto', por lo que a) y b) son ambas defendibles; la correcta solo lo es por ser mas completa. Defecto de redaccion, no de fondo: basta reformular, no rechazar. Propuesta: sustituir la opcion a) por 'El derecho de sufragio activo en las elecciones autonomicas.' (falsa: el art. 13.2 solo habla de elecciones municipales), manteniendo b) como correcta y c) y d) como estan. Alternativa equivalente: mantener las opciones y cambiar el cierre del enunciado a '...pueda establecerse por tratado o ley, para el derecho de sufragio en las elecciones municipales, en la modalidad de:' con a) solo activo, b) activo y pasivo (sigue siendo ambigua), por lo que se descarta; la primera propuesta es la recomendada."
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C01-006",
+    "origen": "generada",
+    "enunciado": "De acuerdo con el artículo 13.3 de la Constitución Española, quedan excluidos de la extradición:",
+    "opciones": {
+      "a": "Los delitos políticos, no considerándose como tales los actos de terrorismo.",
+      "b": "Los delitos políticos, incluidos los actos de terrorismo.",
+      "c": "Los delitos cometidos por españoles de origen.",
+      "d": "Los delitos contra la seguridad del Estado."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 13.3 CE dispone: «Quedan excluidos de la extradición los delitos políticos, no considerándose como tales los actos de terrorismo».",
+    "explicacion_opciones": {
+      "b": "Es al revés: el art. 13.3 aclara que los actos de terrorismo no se consideran delitos políticos a efectos de extradición.",
+      "c": "El art. 13.3 no excluye de la extradición a los españoles de origen; la exclusión se refiere a los delitos políticos.",
+      "d": "El art. 13.3 solo excluye los delitos políticos (no los actos de terrorismo); no menciona los delitos contra la seguridad del Estado."
+    },
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "13",
+        "apartado": "3",
+        "version_boe": "19920828"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C01"
+      ],
+      "dipucadiz_aux_44": [
+        "C01"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave; los distractores contradicen el texto literal; referencia y explicaciones exactas.",
+      "texto_comprobado": "ce art. 13.3 (versión 19920828)",
+      "nivel": "normal",
+      "huella": "9086f5ba8e88c17f"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C01-007",
+    "origen": "generada",
+    "enunciado": "Según el artículo 20 de la Constitución Española, ¿qué medida sólo podrá acordarse en virtud de resolución judicial?",
+    "opciones": {
+      "a": "La censura previa de publicaciones y grabaciones.",
+      "b": "La regulación de la cláusula de conciencia de los periodistas.",
+      "c": "El secuestro de publicaciones, grabaciones y otros medios de información.",
+      "d": "El control de los medios de comunicación social dependientes del Estado."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 20.5 CE establece que «sólo podrá acordarse el secuestro de publicaciones, grabaciones y otros medios de información en virtud de resolución judicial».",
+    "explicacion_opciones": {
+      "a": "La censura previa no puede acordarse ni siquiera por resolución judicial: el art. 20.2 prohíbe restringir estos derechos mediante ningún tipo de censura previa.",
+      "b": "La cláusula de conciencia la regula la ley (art. 20.1.d), no una resolución judicial.",
+      "d": "El control de los medios dependientes del Estado es parlamentario y su organización la regula la ley (art. 20.3); no lo acuerda una resolución judicial."
+    },
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "20",
+        "apartado": "5",
+        "version_boe": "19781229"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C01"
+      ],
+      "dipucadiz_aux_44": [
+        "C01"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave; los distractores contradicen el texto literal; referencia y explicaciones exactas.",
+      "texto_comprobado": "ce art. 20.5 (versión 19781229)",
+      "nivel": "normal",
+      "huella": "f11a583d6a577349"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C01-008",
+    "origen": "generada",
+    "enunciado": "¿Cuál de los siguientes derechos NO está reconocido en el artículo 20.1 de la Constitución Española?",
+    "opciones": {
+      "a": "La libertad ideológica, religiosa y de culto.",
+      "b": "La libertad de cátedra.",
+      "c": "La producción y creación literaria, artística, científica y técnica.",
+      "d": "Comunicar o recibir libremente información veraz por cualquier medio de difusión."
+    },
+    "correcta": "a",
+    "explicacion": "La libertad ideológica, religiosa y de culto se garantiza en el art. 16.1 CE, no en el art. 20.1, que recoge la libertad de expresión, la producción y creación literaria, artística, científica y técnica, la libertad de cátedra y el derecho a comunicar o recibir información veraz.",
+    "explicacion_opciones": {
+      "b": "La libertad de cátedra sí se reconoce en el art. 20.1.c.",
+      "c": "La producción y creación literaria, artística, científica y técnica sí se reconoce en el art. 20.1.b.",
+      "d": "El derecho a comunicar o recibir libremente información veraz sí se reconoce en el art. 20.1.d."
+    },
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "20",
+        "apartado": "1",
+        "version_boe": "19781229"
+      },
+      {
+        "norma": "ce",
+        "articulo": "16",
+        "apartado": "1",
+        "version_boe": "19781229"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C01"
+      ],
+      "dipucadiz_aux_44": [
+        "C01"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave; los distractores contradicen el texto literal; referencia y explicaciones exactas.",
+      "texto_comprobado": "ce art. 20.1 (versión 19781229); ce art. 16.1 (versión 19781229)",
+      "nivel": "normal",
+      "huella": "511b9b018d6d1ecb"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C01-009",
+    "origen": "generada",
+    "enunciado": "Según el artículo 24.1 de la Constitución Española, todas las personas tienen derecho a obtener la tutela efectiva de los jueces y tribunales:",
+    "opciones": {
+      "a": "En el ejercicio de sus derechos fundamentales y libertades públicas, mediante un procedimiento basado en los principios de preferencia y sumariedad.",
+      "b": "En el ejercicio de sus derechos subjetivos, salvo en los casos de indefensión que la ley determine.",
+      "c": "En el ejercicio de sus derechos e intereses legítimos, sin que, en ningún caso, pueda producirse indefensión.",
+      "d": "En el ejercicio de sus derechos e intereses legítimos, a través del recurso de amparo ante el Tribunal Constitucional."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 24.1 CE reconoce a todas las personas el derecho a obtener la tutela efectiva de los jueces y tribunales «en el ejercicio de sus derechos e intereses legítimos, sin que, en ningún caso, pueda producirse indefensión».",
+    "explicacion_opciones": {
+      "a": "El procedimiento basado en los principios de preferencia y sumariedad es el del art. 53.2 para tutelar el art. 14 y la Sección primera; el art. 24.1 habla de derechos e intereses legítimos sin indefensión.",
+      "b": "El art. 24.1 no admite excepciones: dice que «en ningún caso» puede producirse indefensión, y se refiere a derechos e intereses legítimos.",
+      "d": "El recurso de amparo está previsto en el art. 53.2; el art. 24.1 se refiere a la tutela de jueces y tribunales sin que pueda producirse indefensión."
+    },
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "24",
+        "apartado": "1",
+        "version_boe": "19781229"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C01"
+      ],
+      "dipucadiz_aux_44": [
+        "C01"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave; los distractores contradicen el texto literal; referencia y explicaciones exactas.",
+      "texto_comprobado": "ce art. 24.1 (versión 19781229)",
+      "nivel": "normal",
+      "huella": "aa51c136b7c0ee1f"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C01-010",
+    "origen": "generada",
+    "enunciado": "Conforme al artículo 49.2 de la Constitución Española, en su redacción vigente, se atenderán particularmente las necesidades específicas de:",
+    "opciones": {
+      "a": "Las personas mayores y los menores con discapacidad.",
+      "b": "Las personas con discapacidad intelectual y sus familias.",
+      "c": "Los disminuidos físicos, sensoriales y psíquicos.",
+      "d": "Las mujeres y los menores con discapacidad."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 49.2 CE, en la redacción dada por la reforma de 15 de febrero de 2024, termina así: «Se atenderán particularmente las necesidades específicas de las mujeres y los menores con discapacidad».",
+    "explicacion_opciones": {
+      "a": "El art. 49.2 menciona a las mujeres y los menores con discapacidad, no a las personas mayores.",
+      "b": "El art. 49.2 no se refiere a las personas con discapacidad intelectual y sus familias, sino a las mujeres y los menores con discapacidad.",
+      "c": "La expresión «disminuidos físicos, sensoriales y psíquicos» pertenece a la redacción anterior del art. 49, sustituida por la reforma de 15 de febrero de 2024."
+    },
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "49",
+        "apartado": "2",
+        "version_boe": "20240217"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C01"
+      ],
+      "dipucadiz_aux_44": [
+        "C01"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave; los distractores contradicen el texto literal; referencia y explicaciones exactas.",
+      "texto_comprobado": "ce art. 49.2 (versión 20240217)",
+      "nivel": "normal",
+      "huella": "24d09256a8a4f793"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C01-011",
+    "origen": "generada",
+    "enunciado": "Según el artículo 49.1 de la Constitución Española, tras la reforma de 2024, las personas con discapacidad ejercen los derechos previstos en el Título I:",
+    "opciones": {
+      "a": "En condiciones de libertad e igualdad reales y efectivas.",
+      "b": "En condiciones de igualdad ante la ley y no discriminación.",
+      "c": "Con la protección especial que determine el Gobierno mediante real decreto.",
+      "d": "Bajo el amparo especial de los poderes públicos para su previsión, tratamiento y rehabilitación."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 49.1 CE dispone que «las personas con discapacidad ejercen los derechos previstos en este Título en condiciones de libertad e igualdad reales y efectivas», y añade que «se regulará por ley la protección especial que sea necesaria para dicho ejercicio».",
+    "explicacion_opciones": {
+      "b": "El art. 49.1 no utiliza esa fórmula: habla de condiciones de libertad e igualdad reales y efectivas.",
+      "c": "La protección especial se regula por ley, no por real decreto del Gobierno (art. 49.1).",
+      "d": "La previsión, tratamiento y rehabilitación y el «amparo especial» corresponden a la redacción anterior del art. 49, sustituida por la reforma de 15 de febrero de 2024."
+    },
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "49",
+        "apartado": "1",
+        "version_boe": "20240217"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C01"
+      ],
+      "dipucadiz_aux_44": [
+        "C01"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave; los distractores contradicen el texto literal; referencia y explicaciones exactas.",
+      "texto_comprobado": "ce art. 49.1 (versión 20240217)",
+      "nivel": "normal",
+      "huella": "70dd12a968c4ecd2"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C01-012",
+    "origen": "generada",
+    "enunciado": "Según el artículo 53.2 de la Constitución Española, además de a los derechos del artículo 14 y de la Sección primera del Capítulo segundo, el recurso de amparo ante el Tribunal Constitucional será aplicable a:",
+    "opciones": {
+      "a": "El derecho a la propiedad privada y a la herencia del artículo 33.",
+      "b": "La objeción de conciencia reconocida en el artículo 30.",
+      "c": "El derecho al trabajo y a la libre elección de profesión del artículo 35.",
+      "d": "Los principios reconocidos en el Capítulo tercero del Título I."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 53.2 CE, tras referirse a la tutela del art. 14 y de la Sección primera del Capítulo segundo, añade: «Este último recurso será aplicable a la objeción de conciencia reconocida en el artículo 30».",
+    "explicacion_opciones": {
+      "a": "El art. 33 está en la Sección segunda del Capítulo segundo; el art. 53.2 solo extiende el amparo a la objeción de conciencia del art. 30.",
+      "c": "El art. 35 está en la Sección segunda del Capítulo segundo; el amparo solo se extiende a la objeción de conciencia del art. 30 (art. 53.2).",
+      "d": "Los principios del Capítulo tercero solo pueden alegarse ante la Jurisdicción ordinaria según las leyes que los desarrollen (art. 53.3), no en amparo."
+    },
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "53",
+        "apartado": "2",
+        "version_boe": "19781229"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C01"
+      ],
+      "dipucadiz_aux_44": [
+        "C01"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave; los distractores contradicen el texto literal; referencia y explicaciones exactas.",
+      "texto_comprobado": "ce art. 53.2 (versión 19781229)",
+      "nivel": "normal",
+      "huella": "3d8f9fed8e6616b3"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C01-013",
+    "origen": "generada",
+    "enunciado": "De acuerdo con el artículo 53.3 de la Constitución Española, los principios reconocidos en el Capítulo tercero del Título I:",
+    "opciones": {
+      "a": "Vinculan a todos los poderes públicos y su ejercicio sólo puede regularse por ley que respete su contenido esencial.",
+      "b": "Pueden alegarse directamente ante los Tribunales ordinarios por un procedimiento basado en los principios de preferencia y sumariedad.",
+      "c": "Sólo podrán ser alegados ante la Jurisdicción ordinaria de acuerdo con lo que dispongan las leyes que los desarrollen.",
+      "d": "Pueden ser alegados ante el Tribunal Constitucional a través del recurso de amparo."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 53.3 CE establece que los principios del Capítulo tercero informarán la legislación positiva, la práctica judicial y la actuación de los poderes públicos y que «sólo podrán ser alegados ante la Jurisdicción ordinaria de acuerdo con lo que dispongan las leyes que los desarrollen».",
+    "explicacion_opciones": {
+      "a": "La vinculación a todos los poderes públicos y la reserva de ley con respeto al contenido esencial se predican de los derechos del Capítulo segundo (art. 53.1).",
+      "b": "El procedimiento de preferencia y sumariedad es para el art. 14 y la Sección primera del Capítulo segundo (art. 53.2), no para los principios rectores.",
+      "d": "El amparo se reserva al art. 14, la Sección primera del Capítulo segundo y la objeción de conciencia del art. 30 (art. 53.2)."
+    },
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "53",
+        "apartado": "3",
+        "version_boe": "19781229"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C01"
+      ],
+      "dipucadiz_aux_44": [
+        "C01"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave; los distractores contradicen el texto literal; referencia y explicaciones exactas.",
+      "texto_comprobado": "ce art. 53.3 (versión 19781229)",
+      "nivel": "normal",
+      "huella": "e2249b7a9a07c09c"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C01-014",
+    "origen": "generada",
+    "enunciado": "Según el artículo 55.1 de la Constitución Española, en el supuesto de declaración del estado de excepción NO podrá suspenderse:",
+    "opciones": {
+      "a": "El plazo máximo de setenta y dos horas de la detención preventiva (artículo 17.2).",
+      "b": "El derecho del detenido a ser informado de sus derechos y a la asistencia de abogado (artículo 17.3).",
+      "c": "La inviolabilidad del domicilio (artículo 18.2).",
+      "d": "El derecho de reunión pacífica y sin armas (artículo 21)."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 55.1 CE permite suspender, en los estados de excepción o de sitio, entre otros, los arts. 17, 18.2 y 3, 19 y 21, pero «se exceptúa de lo establecido anteriormente el apartado 3 del artículo 17 para el supuesto de declaración de estado de excepción». Por tanto, el art. 17.3 no puede suspenderse en el estado de excepción.",
+    "explicacion_opciones": {
+      "a": "El art. 17 (incluido su apartado 2) figura entre los derechos suspendibles del art. 55.1; solo se exceptúa el apartado 3 en el estado de excepción.",
+      "c": "El art. 18.2 está entre los derechos que pueden suspenderse en los estados de excepción o de sitio (art. 55.1).",
+      "d": "El art. 21 está entre los derechos que pueden suspenderse en los estados de excepción o de sitio (art. 55.1)."
+    },
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "55",
+        "apartado": "1",
+        "version_boe": "19781229"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C01"
+      ],
+      "dipucadiz_aux_44": [
+        "C01"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave; los distractores contradicen el texto literal; referencia y explicaciones exactas.",
+      "texto_comprobado": "ce art. 55.1 (versión 19781229)",
+      "nivel": "normal",
+      "huella": "8b97204e1e380917"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C01-015",
+    "origen": "generada",
+    "enunciado": "¿Cuál de las siguientes reformas parciales de la Constitución exigiría seguir el procedimiento del artículo 168?",
+    "opciones": {
+      "a": "La modificación del artículo 49, sobre las personas con discapacidad.",
+      "b": "La modificación del artículo 31, sobre el sistema tributario.",
+      "c": "La modificación del artículo 27, sobre el derecho a la educación.",
+      "d": "La modificación del artículo 135, sobre la estabilidad presupuestaria."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 168.1 CE exige el procedimiento agravado para la revisión total o la parcial que afecte al Título preliminar, al Capítulo segundo, Sección primera del Título I (arts. 15 a 29) o al Título II. El art. 27 pertenece a esa Sección primera.",
+    "explicacion_opciones": {
+      "a": "El art. 49 está en el Capítulo tercero del Título I, que no figura en el art. 168.1; su reforma sigue el art. 167.",
+      "b": "El art. 31 está en la Sección segunda del Capítulo segundo, no en la Sección primera que protege el art. 168.1.",
+      "d": "El art. 135 está en el Título VII, que no figura entre las materias del art. 168.1."
+    },
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "168",
+        "apartado": "1",
+        "version_boe": "19781229"
+      },
+      {
+        "norma": "ce",
+        "articulo": "27",
+        "version_boe": "19781229"
+      }
+    ],
+    "dificultad": 3,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C01"
+      ],
+      "dipucadiz_aux_44": [
+        "C01"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave; los distractores contradicen el texto literal; referencia y explicaciones exactas.",
+      "texto_comprobado": "ce art. 168.1 (versión 19781229); ce art. 27 (versión 19781229)",
+      "nivel": "normal",
+      "huella": "01dd6b0e60c30c42"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C01-016",
+    "origen": "generada",
+    "enunciado": "Según el artículo 29.2 de la Constitución Española, los miembros de las Fuerzas o Institutos armados o de los Cuerpos sometidos a disciplina militar podrán ejercer el derecho de petición:",
+    "opciones": {
+      "a": "Individual y colectivamente, por escrito, en la forma que determine la ley.",
+      "b": "Sólo colectivamente y a través de sus mandos naturales.",
+      "c": "En ningún caso, mientras se encuentren en servicio activo.",
+      "d": "Sólo individualmente y con arreglo a lo dispuesto en su legislación específica."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 29.2 CE dispone que estos colectivos «podrán ejercer este derecho sólo individualmente y con arreglo a lo dispuesto en su legislación específica».",
+    "explicacion_opciones": {
+      "a": "La petición individual y colectiva es la regla general para todos los españoles (art. 29.1); para los militares el art. 29.2 la limita a la forma individual.",
+      "b": "El art. 29.2 permite solo el ejercicio individual, no el colectivo.",
+      "c": "El art. 29.2 no prohíbe el derecho de petición a estos colectivos; solo lo limita al ejercicio individual."
+    },
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "29",
+        "apartado": "2",
+        "version_boe": "19781229"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C01"
+      ],
+      "dipucadiz_aux_44": [
+        "C01"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave; los distractores contradicen el texto literal; referencia y explicaciones exactas.",
+      "texto_comprobado": "ce art. 29.2 (versión 19781229)",
+      "nivel": "normal",
+      "huella": "91f4f712419a1de0"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C01-017",
+    "origen": "generada",
+    "enunciado": "Aprobada una reforma constitucional por el procedimiento del artículo 167, será sometida a referéndum para su ratificación cuando así lo soliciten, dentro de los quince días siguientes a su aprobación:",
+    "opciones": {
+      "a": "Una décima parte de los miembros de cualquiera de las Cámaras.",
+      "b": "Una quinta parte de los miembros del Congreso de los Diputados.",
+      "c": "Una décima parte de los miembros de ambas Cámaras.",
+      "d": "La mayoría absoluta del Senado."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 167.3 CE prevé el referéndum «cuando así lo soliciten, dentro de los quince días siguientes a su aprobación, una décima parte de los miembros de cualquiera de las Cámaras».",
+    "explicacion_opciones": {
+      "b": "No es una quinta parte del Congreso: basta una décima parte de los miembros de cualquiera de las Cámaras (art. 167.3).",
+      "c": "No se exige una décima parte de ambas Cámaras, sino de cualquiera de ellas (art. 167.3).",
+      "d": "La mayoría absoluta del Senado es un requisito del art. 167.2 para que el Congreso apruebe la reforma por dos tercios, no para pedir el referéndum."
+    },
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "167",
+        "apartado": "3",
+        "version_boe": "19781229"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C01"
+      ],
+      "dipucadiz_aux_44": [
+        "C01"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave; los distractores contradicen el texto literal; referencia y explicaciones exactas.",
+      "texto_comprobado": "ce art. 167.3 (versión 19781229)",
+      "nivel": "normal",
+      "huella": "f2266f7e7093036b"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C01-018",
+    "origen": "generada",
+    "enunciado": "Según el artículo 21.2 de la Constitución Española, en los casos de reuniones en lugares de tránsito público y manifestaciones:",
+    "opciones": {
+      "a": "Será necesaria autorización previa de la autoridad, que podrá denegarla por razones fundadas de alteración del orden público.",
+      "b": "Se dará comunicación previa a la autoridad, que sólo podrá prohibirlas cuando existan razones fundadas de alteración del orden público, con peligro para personas o bienes.",
+      "c": "Se dará comunicación previa a la autoridad, que podrá prohibirlas cuando lo considere oportuno por razones de seguridad ciudadana.",
+      "d": "Se dará comunicación previa a la autoridad judicial, que sólo podrá prohibirlas mediante resolución motivada."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 21.2 CE dispone que «en los casos de reuniones en lugares de tránsito público y manifestaciones se dará comunicación previa a la autoridad, que sólo podrá prohibirlas cuando existan razones fundadas de alteración del orden público, con peligro para personas o bienes».",
+    "explicacion_opciones": {
+      "a": "El derecho de reunión no necesita autorización previa (art. 21.1); para reuniones en lugares de tránsito público basta la comunicación previa (art. 21.2).",
+      "c": "La autoridad no puede prohibirlas cuando lo considere oportuno: solo cuando existan razones fundadas de alteración del orden público, con peligro para personas o bienes (art. 21.2).",
+      "d": "La comunicación se dirige a la autoridad, no a la autoridad judicial, y la prohibición solo cabe por alteración del orden público con peligro para personas o bienes (art. 21.2)."
+    },
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "21",
+        "apartado": "2",
+        "version_boe": "19781229"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C01"
+      ],
+      "dipucadiz_aux_44": [
+        "C01"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave; los distractores contradicen el texto literal; referencia y explicaciones exactas.",
+      "texto_comprobado": "ce art. 21.2 (versión 19781229)",
+      "nivel": "normal",
+      "huella": "458514860aacb5f1"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C01-019",
+    "origen": "generada",
+    "enunciado": "Respecto al derecho de asociación regulado en el artículo 22 de la Constitución Española, señale la respuesta INCORRECTA:",
+    "opciones": {
+      "a": "Las asociaciones constituidas al amparo de este artículo deberán inscribirse en un registro a los solos efectos de publicidad.",
+      "b": "Se prohíben las asociaciones secretas y las de carácter paramilitar.",
+      "c": "Las asociaciones podrán ser disueltas o suspendidas en sus actividades en virtud de resolución administrativa motivada.",
+      "d": "Las asociaciones que persigan fines o utilicen medios tipificados como delito son ilegales."
+    },
+    "correcta": "c",
+    "explicacion": "Es incorrecta porque el art. 22.4 CE dispone que las asociaciones «sólo podrán ser disueltas o suspendidas en sus actividades en virtud de resolución judicial motivada», no administrativa.",
+    "explicacion_opciones": {
+      "a": "Es correcta: lo dice literalmente el art. 22.3.",
+      "b": "Es correcta: lo dice literalmente el art. 22.5.",
+      "d": "Es correcta: lo dice literalmente el art. 22.2."
+    },
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "22",
+        "apartado": "4",
+        "version_boe": "19781229"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C01"
+      ],
+      "dipucadiz_aux_44": [
+        "C01"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave; los distractores contradicen el texto literal; referencia y explicaciones exactas.",
+      "texto_comprobado": "ce art. 22.4 (versión 19781229)",
+      "nivel": "normal",
+      "huella": "49ca614c24b8a60d"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C01-020",
+    "origen": "generada",
+    "enunciado": "Según el artículo 28.1 de la Constitución Española, la libertad sindical comprende:",
+    "opciones": {
+      "a": "El derecho a fundar sindicatos y a afiliarse al de su elección.",
+      "b": "El derecho de los sindicatos a formar confederaciones.",
+      "c": "El derecho de los sindicatos a fundar organizaciones sindicales internacionales o a afiliarse a las mismas.",
+      "d": "Todas las anteriores son correctas."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 28.1 CE dispone que «la libertad sindical comprende el derecho a fundar sindicatos y a afiliarse al de su elección, así como el derecho de los sindicatos a formar confederaciones y a fundar organizaciones sindicales internacionales o a afiliarse a las mismas». Las tres opciones son correctas.",
+    "explicacion_opciones": {
+      "a": "Es correcta, pero no es la única: el art. 28.1 incluye también los derechos de las opciones b y c.",
+      "b": "Es correcta, pero no es la única: el art. 28.1 incluye también los derechos de las opciones a y c.",
+      "c": "Es correcta, pero no es la única: el art. 28.1 incluye también los derechos de las opciones a y b."
+    },
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "28",
+        "apartado": "1",
+        "version_boe": "19781229"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C01"
+      ],
+      "dipucadiz_aux_44": [
+        "C01"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave; los distractores contradicen el texto literal; referencia y explicaciones exactas.",
+      "texto_comprobado": "ce art. 28.1 (versión 19781229)",
+      "nivel": "normal",
+      "huella": "bec73e106e188670"
+    }
+  }
+]

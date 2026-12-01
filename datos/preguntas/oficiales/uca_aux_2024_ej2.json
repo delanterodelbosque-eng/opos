@@ -1,0 +1,1160 @@
+[
+  {
+    "id": "OF-UCA-AUX-2024-E2-001",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 1,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/CUADERNILLO-PREGUNTAS-2DO-EJERCICIO-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El Sr. Federico Sánchez, residente en la localidad de San Fernando, es profesor titular de la Universidad de Cádiz, del Departamento de Historia, Geografía y Filosofía, con destino en la Facultad de Filosofía y Letras de Cádiz. Como consecuencia de una multa de tráfico que no ha pagado, ha recibido una notificación de la Agencia Tributaria con una providencia de apremio y una liquidación con el recargo del período ejecutivo, por lo que debe pagar 120 euros. Contra dicho acuerdo se le indica que optativamente puede presentar un recurso de reposición o una reclamación económico-administrativa. Si decide presentar un recurso de reposición, ¿de cuánto tiempo dispone para presentarlo? (Arts. 124 y 30.4 de la Ley 39/2015 del Procedimiento Administrativo Común de las AAPP)",
+    "opciones": {
+      "a": "Un mes contado desde el día 1 del mes siguiente al día de recepción del documento.",
+      "b": "Un mes contado desde el día siguiente al de recepción del documento.",
+      "c": "Tres meses a contar desde el conocimiento del documento.",
+      "d": "Cuatro años siguientes a la fecha de la notificación."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "124",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E06"
+      ],
+      "dipucadiz_admin": [
+        "E09"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Enunciado incluye el texto del supuesto práctico. Art. 30.4 Ley 39/2015 también citado.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ley39-2015 arts. 124.1 y 30.4",
+      "texto_comprobado": "ley39-2015 arts. 124.1 y 30.4",
+      "nivel": "normal",
+      "huella": "b50c6d9637219812"
+    },
+    "explicacion": "Art. 124.1 LPAC: el recurso potestativo de reposición se interpone en el plazo de un mes. Según el art. 30.4, se cuenta desde el día siguiente a la notificación y vence el mismo día del mes siguiente."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E2-002",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 2,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/CUADERNILLO-PREGUNTAS-2DO-EJERCICIO-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Si el profesor Federico Sánchez presenta el recurso potestativo de reposición en plazo, ¿de cuánto tiempo dispone la Agencia Tributaria para dictar y notificar la resolución de dicho recurso? (Art. 124 de la Ley 39/2015 del Procedimiento Administrativo Común de las AAPP)",
+    "opciones": {
+      "a": "De un mes.",
+      "b": "De tres meses.",
+      "c": "De seis meses.",
+      "d": "De dos meses."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "124",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E06"
+      ],
+      "dipucadiz_admin": [
+        "E09"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ley39-2015 art. 124.2",
+      "texto_comprobado": "ley39-2015 art. 124.2",
+      "nivel": "normal",
+      "huella": "1dcade360bffc40b"
+    },
+    "explicacion": "Art. 124.2 LPAC: el plazo máximo para dictar y notificar la resolución del recurso de reposición es de un mes."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E2-003",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 3,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/CUADERNILLO-PREGUNTAS-2DO-EJERCICIO-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Finalmente, el Sr. Sánchez no presenta, en plazo, el recurso potestativo de reposición o la reclamación económico-administrativa, pero no está conforme con el acuerdo dictado por la Agencia Tributaria. En ese caso, podrá interponer, dentro de los plazos establecidos: (Art. 124 de la Ley 39/2015 del Procedimiento Administrativo Común de las AAPP)",
+    "opciones": {
+      "a": "Recurso potestativo de reposición ante el Ayuntamiento, ya que se trata de la administración en la que se encuentra el órgano que inició el procedimiento.",
+      "b": "Recurso extraordinario de revisión ante el Ayuntamiento, ya que se trata de la administración en la que se encuentra el órgano que inició el procedimiento.",
+      "c": "Recurso de alzada ante la Agencia Tributaria, dado que es la que toma el acuerdo de apremio y liquidación con el recargo del período ejecutivo.",
+      "d": "Recurso contencioso administrativo, sin perjuicio, en su caso, de la procedencia del recurso extraordinario de revisión."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "124",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E06"
+      ],
+      "dipucadiz_admin": [
+        "E09"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ley39-2015 art. 124",
+      "texto_comprobado": "ley39-2015 art. 124",
+      "nivel": "normal",
+      "huella": "91c5fbf6fd94b7d6"
+    },
+    "explicacion": "Art. 124.1 LPAC: contra las resoluciones que ponen fin a la vía administrativa cabe, potestativamente, el recurso de reposición o, directamente, el recurso contencioso-administrativo. Si no se recurre en reposición, el interesado conserva la vía contencioso-administrativa en su plazo y, en su caso, el recurso extraordinario de revisión."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E2-004",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 4,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/CUADERNILLO-PREGUNTAS-2DO-EJERCICIO-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El Sr. Sánchez se plantea solicitar la prestación de su servicio como profesor titular universitario mediante teletrabajo. Según lo establecido en el Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, ¿qué debe tener en cuenta si decide solicitarlo? (Art. 47 bis del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público)",
+    "opciones": {
+      "a": "Que la prestación del servicio mediante teletrabajo habrá de ser expresamente autorizada y no será compatible con la modalidad presencial.",
+      "b": "Que, en todo caso, tendrá carácter voluntario y reversible salvo en supuestos excepcionales debidamente justificados.",
+      "c": "Que el personal que preste sus servicios mediante teletrabajo no tendrá los mismos deberes y derechos que el resto del personal que preste sus servicios en modalidad presencial.",
+      "d": "Que el personal que preste sus servicios mediante teletrabajo será el encargado de proporcionarse los medios tecnológicos necesarios para su actividad."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "47bis"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Art. 47 bis TREBEP (bloque a4-2 en fuentes/leyes/trebep); redacción vigente coincide."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E2-005",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 5,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/CUADERNILLO-PREGUNTAS-2DO-EJERCICIO-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "La esposa del Sr. Sánchez tiene que ingresar en el hospital Puerta del Mar, en Cádiz, para someterse a una intervención quirúrgica. Dicha intervención, previsiblemente, no requerirá de hospitalización pero sí de reposo domiciliario. ¿De cuántos días dispondrá el Sr. Sánchez para el cuidado efectivo de su esposa? (Art. 48. del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público)",
+    "opciones": {
+      "a": "Tres días hábiles.",
+      "b": "Cinco días naturales.",
+      "c": "Cinco días hábiles.",
+      "d": "Tres días naturales."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "48"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Art. 48.1.a TREBEP: la versión local es posterior (RDL 42/2026, de 24/11/2026). El apartado a) vigente sigue estableciendo cinco días hábiles para cónyuge. Verificador: confirmar la redacción vigente en la fecha de la convocatoria."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E2-006",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 6,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/CUADERNILLO-PREGUNTAS-2DO-EJERCICIO-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Tras una fuerte discusión con el director de su Departamento, al Sr. Sánchez se le abre expediente disciplinario y éste, ocho días después, presenta la renuncia a su condición de funcionario para empezar una nueva etapa en su vida laboral. La Universidad de Cádiz no acepta su renuncia, ¿por qué? (Art. 64 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público)",
+    "opciones": {
+      "a": "Por manifestar su renuncia voluntaria por escrito.",
+      "b": "Por haber superado el plazo legalmente establecido para su presentación.",
+      "c": "Porque es el director del Departamento quien tiene que solicitar la renuncia al profesor Sánchez.",
+      "d": "Porque la renuncia voluntaria no puede ser aceptada cuando el funcionario está sujeto a expediente disciplinario."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "64"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente"
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E2-007",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 7,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/CUADERNILLO-PREGUNTAS-2DO-EJERCICIO-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Al no haber sido aceptada su renuncia, el Sr. Sánchez decide seguir con su actividad docente pero, para protestar por su actual situación, se limita a asistir a las clases a leer el periódico en silencio. Este hecho constituye un notorio incumplimiento de las funciones esenciales inherentes a su puesto de trabajo. Según el texto refundido de la Ley del Estatuto Básico del Empleado Público, ¿qué tipo de falta disciplinaria constituye dicho incumplimiento? (Art.95. del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público)",
+    "opciones": {
+      "a": "Falta grave.",
+      "b": "Falta leve.",
+      "c": "No constituye falta, pues está ejerciendo su derecho de huelga según lo establecido en el art. 15 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público.",
+      "d": "Falta muy grave."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "95",
+        "version_boe": "20230301"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E02"
+      ],
+      "dipucadiz_admin": [
+        "E17"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: trebep art. 95.2.g",
+      "texto_comprobado": "trebep art. 95.2.g",
+      "nivel": "normal",
+      "huella": "debfb107e349340d"
+    },
+    "explicacion": "Art. 95.2.g TREBEP: es falta muy grave el notorio incumplimiento de las funciones esenciales inherentes al puesto de trabajo o de las funciones encomendadas. Leer el periódico en lugar de impartir clase no es ejercicio del derecho de huelga."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E2-008",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 8,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/CUADERNILLO-PREGUNTAS-2DO-EJERCICIO-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "La hija del profesor, Clara Sánchez, acaba de terminar el Grado en Derecho de la Universidad de Cádiz con un expediente académico brillante. El Ayuntamiento de la ciudad en la que reside la familia Sánchez publica una convocatoria anual en régimen de concurrencia competitiva de premios a la excelencia académica para egresados universitarios a la que Clara quiere concurrir. Estará obligada a presentar la solicitud para participar en dicha convocatoria a través de la sede electrónica del Ayuntamiento: (Art. 14.3 de la Ley 39/2015 del Procedimiento Administrativo Común de las AAPP)",
+    "opciones": {
+      "a": "Por ser hija de un empleado público, ya que éstos están obligados a relacionarse con las Administraciones Públicas por medios electrónicos.",
+      "b": "Por no tratarse de una persona jurídica.",
+      "c": "Sólo si reglamentariamente el Ayuntamiento lo establece así para este procedimiento y para el colectivo de egresados universitarios al que va destinado.",
+      "d": "Por haber estudiado un Grado en el que tendrá que colegiarse para poder ejercer su actividad profesional."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "14",
+        "apartado": "3",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E11"
+      ],
+      "dipucadiz_admin": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ley39-2015 art. 14.3",
+      "texto_comprobado": "ley39-2015 art. 14.3",
+      "nivel": "normal",
+      "huella": "d99aeb948fa40d0d"
+    },
+    "explicacion": "Art. 14.3 LPAC: reglamentariamente, las Administraciones pueden establecer la obligación de relacionarse electrónicamente para determinados procedimientos y colectivos de personas físicas con acceso y disponibilidad de medios. No es obligatorio por ser hija de empleado público ni por no ser persona jurídica."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E2-009",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 9,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/CUADERNILLO-PREGUNTAS-2DO-EJERCICIO-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Clara presenta la solicitud en plazo, indicando en la misma, entre otros datos, la nota media de su expediente, pero no puede aportar junto con la solicitud su expediente académico, pues aún no dispone de él y tiene que solicitarlo a la Secretaría de su centro. El Ayuntamiento le requiere a Clara que incorpore junto a la solicitud dicho documento, ya que así se establece en las bases de la convocatoria. El plazo para aportarlo será de: (Art. 68 de la Ley 39/2015 del Procedimiento Administrativo Común de las AAPP)",
+    "opciones": {
+      "a": "No hay un plazo concreto de días siempre que lo aporte antes de la publicación de la resolución definitiva de la convocatoria.",
+      "b": "Cinco días.",
+      "c": "Veinte días.",
+      "d": "Diez días."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "68",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ley39-2015 art. 68.1",
+      "texto_comprobado": "ley39-2015 art. 68.1",
+      "nivel": "normal",
+      "huella": "c690a54cbba63b9c"
+    },
+    "explicacion": "Art. 68.1 LPAC: si la solicitud no reúne los requisitos, se requiere al interesado para subsanar en un plazo de diez días."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E2-010",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 10,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/CUADERNILLO-PREGUNTAS-2DO-EJERCICIO-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "En el caso en el que Clara no disponga del expediente académico en el plazo de subsanación y mejora de la solicitud, la interesada podría solicitar una ampliación de dicho plazo: (Art. 68 de la Ley 39/2015 del Procedimiento Administrativo Común de las AAPP)",
+    "opciones": {
+      "a": "No sería posible, dado que se trata de una convocatoria en régimen de concurrencia competitiva.",
+      "b": "De diez días, dado que se trata de un documento que presenta una dificultad especial.",
+      "c": "De cinco días, dado que se trata de un documento que presenta una dificultad especial.",
+      "d": "Clara no podría solicitar la ampliación, pero sí podría hacerlo el Ayuntamiento de oficio por el plazo que estimase conveniente, siempre que no excediese de cinco días."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "68",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ley39-2015 art. 68.2",
+      "texto_comprobado": "ley39-2015 art. 68.2",
+      "nivel": "normal",
+      "huella": "e4866d14cd7bc923"
+    },
+    "explicacion": "Art. 68.2 LPAC: la ampliación de hasta cinco días por dificultades especiales no cabe en procedimientos selectivos o de concurrencia competitiva, como esta convocatoria."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E2-011",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 11,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/CUADERNILLO-PREGUNTAS-2DO-EJERCICIO-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "A última hora, Clara Sánchez consigue subsanar su solicitud. Luisa Sánchez, hermana de Federico Sánchez, es funcionaria del Ayuntamiento y ha sido nombrada miembro del tribunal calificador de la convocatoria para la que Clara ha presentado la solicitud. En ese caso, Luisa: (Art. 23 de la Ley 40/2015 de Régimen Jurídico del Sector Público)",
+    "opciones": {
+      "a": "Tendrá que abstenerse de participar en dicho tribunal por el grado de parentesco por consanguineidad que guarda con su sobrina.",
+      "b": "Podrá participar como miembro del tribunal ya que apenas tiene relación con su hermano y su sobrina.",
+      "c": "Tendrá que abstenerse de participar en dicho tribunal por tener un parentesco por consanguineidad dentro del segundo grado.",
+      "d": "Tendrá que abstenerse de participar en dicho tribunal por tener un parentesco por afinidad dentro del cuarto grado."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley40-2015",
+        "articulo": "23",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": [
+        "E21"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ley40-2015 art. 23.2.b",
+      "texto_comprobado": "ley40-2015 art. 23.2.b",
+      "nivel": "normal",
+      "huella": "6d57bc7911e5fab3"
+    },
+    "explicacion": "Art. 23.2.b Ley 40/2015: debe abstenerse quien tenga parentesco de consanguinidad dentro del cuarto grado o de afinidad dentro del segundo con cualquiera de los interesados. Tía y sobrina son parientes en tercer grado de consanguinidad, no en segundo; por tanto es la a) y no la c)."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E2-012",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 12,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/CUADERNILLO-PREGUNTAS-2DO-EJERCICIO-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Finalmente, se constituye el tribunal calificador de la convocatoria anual de premios a la excelencia académica para egresados universitarios, formado por seis miembros: el presidente, el secretario y cuatro vocales. Con posterioridad, se convoca una reunión del tribunal para valorar las solicitudes que se celebra por videoconferencia, a la que asisten el presidente, el secretario y dos vocales. ¿Se consideraría válida la constitución del órgano y el desarrollo de esta reunión? (Art. 17 de la Ley 40/2015 de Régimen Jurídico del Sector Público)",
+    "opciones": {
+      "a": "No, porque los miembros de un tribunal calificador están obligados a celebrar las reuniones de manera presencial.",
+      "b": "No, porque para que sea válida la constitución del tribunal calificador en una reunión deben asistir todos los miembros que lo componen.",
+      "c": "Sí, siempre que se garantice entre otros la identidad de sus miembros y el contenido de sus manifestaciones.",
+      "d": "Sí, siempre que asista el presidente y el secretario se considera que el órgano está válidamente constituido, aunque sea por videoconferencia."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley40-2015",
+        "articulo": "17",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E07"
+      ],
+      "dipucadiz_admin": [
+        "E13"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ley40-2015 art. 17",
+      "texto_comprobado": "ley40-2015 art. 17",
+      "nivel": "normal",
+      "huella": "31ed3e28d26e040a"
+    },
+    "explicacion": "Art. 17.1 y 17.2 Ley 40/2015: las sesiones pueden celebrarse a distancia si se asegura la identidad de los miembros y el contenido de sus manifestaciones. Para constituirse basta Presidente, Secretario y la mitad de los miembros: aquí asisten 4 de 6."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E2-013",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 13,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/CUADERNILLO-PREGUNTAS-2DO-EJERCICIO-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Se publica la resolución provisional de la mencionada convocatoria, y a Clara Sánchez le llega una notificación expresando este hecho en la sede electrónica, ya que ella así lo especificó expresamente en la solicitud. La notificación se pone a disposición en la sede electrónica el 11 de mayo, pero Clara está muy ocupada y no puede acceder a la misma hasta el día 23 de mayo. En ese caso, la notificación se entenderá: (Art. 43 de la Ley 39/2015 del Procedimiento Administrativo Común de las AAPP)",
+    "opciones": {
+      "a": "Rechazada, ya que han transcurrido más de diez días naturales desde la puesta a disposición sin que se acceda a su contenido.",
+      "b": "Aceptada, ya que Clara accede dentro del plazo de diez días hábiles al contenido de la misma.",
+      "c": "Aceptada, pues Clara puede acceder al contenido de la notificación mientras el procedimiento no haya finalizado.",
+      "d": "Aceptada, ya que Clara accede dentro del plazo de veinte días hábiles al contenido de la misma."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "43",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E05"
+      ],
+      "dipucadiz_admin": [
+        "E03"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ley39-2015 art. 43.2",
+      "texto_comprobado": "ley39-2015 art. 43.2",
+      "nivel": "normal",
+      "huella": "15622ace7ab42b77"
+    },
+    "explicacion": "Art. 43.2 LPAC: la notificación electrónica obligatoria o elegida se entiende rechazada al pasar diez días naturales desde su puesta a disposición sin acceso. Del 11 al 23 de mayo pasan doce días."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E2-014",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 14,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/CUADERNILLO-PREGUNTAS-2DO-EJERCICIO-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El procedimiento concluye con la publicación de la resolución definitiva de la convocatoria anual de premios a la excelencia académica para egresados universitarios en el diario oficial correspondiente. Sin embargo, en las bases de dicha convocatoria, se especificaba que esta resolución se publicaría en el tablón de edictos del Ayuntamiento. ¿Se consideraría válida entonces la publicación realizada en el diario oficial? (Art. 45 de la Ley 39/2015 del Procedimiento Administrativo Común de las AAPP)",
+    "opciones": {
+      "a": "No, puesto que carecen de validez las publicaciones que se lleven a cabo en lugares distintos a los indicados en las bases de la convocatoria.",
+      "b": "No. Las resoluciones de los procedimientos de concurrencia competitiva siempre han de comunicarse de forma privada, en base a la Ley de Protección de Datos Personales y Garantía de los Derechos Digitales.",
+      "c": "Sí, dado que la publicación de la resolución definitiva en el tablón de edictos del Ayuntamiento se entenderá cumplida por su publicación en el diario oficial correspondiente.",
+      "d": "Sí, siempre y cuando se publique también el tablón de edictos del Ayuntamiento."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "45"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E05"
+      ],
+      "dipucadiz_admin": [
+        "E03"
+      ]
+    },
+    "estado": "rechazada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "rechazada",
+      "motivo": "Clave incorrecta: el art. 45.1.b LPAC dispone que en los procedimientos de concurrencia competitiva la convocatoria indica el medio de las publicaciones, careciendo de validez las realizadas en lugares distintos. La respuesta defendible es la a); la clave c) (la publicación en diario oficial se entiende cumplida) no tiene apoyo en el texto.",
+      "texto_comprobado": "ley39-2015 art. 45.1.b (versión 20151002)",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E2-015",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 15,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/CUADERNILLO-PREGUNTAS-2DO-EJERCICIO-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "La convocatoria anual de premios a la excelencia académica para egresados universitarios se ha resuelto en cuatro meses. ¿Estaría dentro del plazo máximo en el que debe notificarse la resolución expresa? (Art. 21 de la Ley 39/2015 del Procedimiento Administrativo Común de las AAPP)",
+    "opciones": {
+      "a": "No, ya que este plazo no podrá exceder de tres meses, salvo que una norma con rango de Ley establezca uno mayor o así venga previsto en el Derecho de la Unión Europea, que no es el caso.",
+      "b": "No. El plazo deberá venir fijado en las bases de la convocatoria, pero éste no podrá exceder de tres meses.",
+      "c": "Sí, siempre que esté dentro del plazo que venga fijado en las bases de la convocatoria.",
+      "d": "Sí, ya que el plazo establecido para resolver los procedimientos administrativos es de seis meses, independientemente de que éste se indique o no expresamente en las bases de la convocatoria."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "21",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E08"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Se eliminó del texto de la opción d el rótulo \"SEGUNDO SUPUESTO PRÁCTICO\" que el parser arrastró del PDF.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ley39-2015 art. 21",
+      "texto_comprobado": "ley39-2015 art. 21",
+      "nivel": "normal",
+      "huella": "7a373970568a663c"
+    },
+    "explicacion": "Art. 21.2 LPAC: el plazo máximo para notificar es el fijado por la norma del procedimiento (aquí, las bases), que no puede exceder de seis meses salvo ley o Derecho de la UE. Los tres meses (opción a) son el plazo supletorio del art. 21.3, no el máximo."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E2-016",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 16,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/CUADERNILLO-PREGUNTAS-2DO-EJERCICIO-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Trinidad Fernández es funcionaria perteneciente al personal técnico, de gestión y de administración y servicios, PTGAS, de la Universidad de Cádiz (o personal de administración y servicios, PAS, según los vigentes Estatutos de la UCA). Es licenciada en Ciencias Empresariales. Pertenece a la escala de Gestión Universitaria de la Universidad de Cádiz, grupo C1, y ocupa el puesto de Técnico en el Área de Economía. Es licenciada en Empresariales por la Universidad de Málaga. Tiene una antigüedad de 11 meses en la Universidad de Cádiz. Se han convocado elecciones a claustrales de la Universidad de Cádiz y Trinidad quiere presentarse. ¿Puede hacerlo? (Estatutos UCA, art. 146.1.a)",
+    "opciones": {
+      "a": "No, pues es requisito tener una antigüedad en la UCA de, al menos, 1 año.",
+      "b": "No, pues el PAS no puede ser claustral.",
+      "c": "a) y b) son correctas.",
+      "d": "Sí."
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Segundo supuesto, pregunta de normativa universitaria (LOSU / Estatutos UCA / Normas de Ejecución del Presupuesto UCA 2023) sin fuente local; sin referencia. Verificador: comprobar contra la fuente oficial."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E2-017",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 17,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/CUADERNILLO-PREGUNTAS-2DO-EJERCICIO-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El puesto de trabajo que ocupa Trinidad Fernández está en la Relación de Puestos de Trabajo del Personal de Administración y Servicios de la Universidad de Cádiz. La misma será aprobada: (Estatutos UCA, art. 144)",
+    "opciones": {
+      "a": "Por el Consejo de Gobierno, a propuesta del Rector, previa negociación con los órganos de representación del personal.",
+      "b": "Por el Consejo Social, a propuesta del Rector, previa negociación con los órganos de representación del personal.",
+      "c": "Por el Consejo de Gobierno, a propuesta del Gerente, previa negociación con los órganos de representación del personal.",
+      "d": "Por el Claustro Universitario, a propuesta del Rector, previa negociación con los órganos de representación del personal."
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Segundo supuesto, pregunta de normativa universitaria (LOSU / Estatutos UCA / Normas de Ejecución del Presupuesto UCA 2023) sin fuente local; sin referencia. Verificador: comprobar contra la fuente oficial."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E2-018",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 18,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/CUADERNILLO-PREGUNTAS-2DO-EJERCICIO-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El Rector de la Universidad de Cádiz desea nombrar a Trinidad Fernández Secretaria General de la Universidad. ¿Podrá hacerlo? (Estatutos UCA, art. 61)",
+    "opciones": {
+      "a": "No, porque Trinidad no es licenciada en Derecho.",
+      "b": "No, porque es un cargo reservado a Personal Docente e Investigador.",
+      "c": "No, porque para el ingreso en la escala C1 no se exige estar en posesión del título de Doctor, Licenciado, Ingeniero, Arquitecto o equivalente.",
+      "d": "Las tres respuestas anteriores son correctas."
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Segundo supuesto, pregunta de normativa universitaria (LOSU / Estatutos UCA / Normas de Ejecución del Presupuesto UCA 2023) sin fuente local; sin referencia. Verificador: comprobar contra la fuente oficial."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E2-019",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 19,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/CUADERNILLO-PREGUNTAS-2DO-EJERCICIO-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Puede Trinidad Fernández disfrutar de incentivos económicos vinculados a sus méritos individuales y a su contribución en la mejora de la actividad que desempeña en relación con la docencia, la investigación, la transferencia e intercambio del conocimiento o la gestión y prestación de servicios especializados? (LOSU, art. 93.3)",
+    "opciones": {
+      "a": "Sí, los mismos serán fijados por el Gobierno, las Comunidades Autónomas y las universidades.",
+      "b": "No, sólo puede disfrutar de los incentivos económicos fijados en el texto refundido de la Ley del Estatuto Básico del Empleado Público.",
+      "c": "Sí, siempre y cuando sean fijados exclusivamente por el Gobierno.",
+      "d": "Sí, siempre y cuando sean fijados exclusivamente por las Comunidades Autónomas."
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Segundo supuesto, pregunta de normativa universitaria (LOSU / Estatutos UCA / Normas de Ejecución del Presupuesto UCA 2023) sin fuente local; sin referencia. Verificador: comprobar contra la fuente oficial."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E2-020",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 20,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/CUADERNILLO-PREGUNTAS-2DO-EJERCICIO-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿De qué órgano u órganos dispone la funcionaria Trinidad Fernández para que la represente? (Estatutos UCA, art. 40.2)",
+    "opciones": {
+      "a": "La Junta del Personal de Administración y Servicios.",
+      "b": "La Junta del Personal de Administración y Servicios y las Secciones Sindicales.",
+      "c": "El Comité de Empresa.",
+      "d": "El Comité de Empresa y las Secciones Sindicales."
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Segundo supuesto, pregunta de normativa universitaria (LOSU / Estatutos UCA / Normas de Ejecución del Presupuesto UCA 2023) sin fuente local; sin referencia. Verificador: comprobar contra la fuente oficial."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E2-021",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 21,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/CUADERNILLO-PREGUNTAS-2DO-EJERCICIO-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Se va a renovar el Consejo de Gobierno de la Universidad de Cádiz y Trinidad Fernández quiere formar parte de este órgano colegiado. Indica cuál de las opciones es correcta, teniendo en cuenta lo que establecen sus Estatutos (Estatutos UCA, art. 45.1.e):",
+    "opciones": {
+      "a": "Podrá ser miembro del Consejo de Gobierno si ha sido elegida como Claustral, ya que es un requisito imprescindible.",
+      "b": "Podrá ser miembro del Consejo de Gobierno en representación del grupo de los cuatro claustrales que, como máximo, serán elegidos por todas las personas que formen parte del colectivo del personal de administración y servicios.",
+      "c": "No podrá formar parte del Consejo de Gobierno en representación de los miembros elegidos por el Consejo Social que no pertenecen a la comunidad universitaria.",
+      "d": "Podrá ser miembro del Consejo Gobierno en representación de las veinte personas que, como máximo, puede designar el Rector, incluyendo a los Vicerrectores."
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Segundo supuesto, pregunta de normativa universitaria (LOSU / Estatutos UCA / Normas de Ejecución del Presupuesto UCA 2023) sin fuente local; sin referencia. Verificador: comprobar contra la fuente oficial."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E2-022",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 22,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/CUADERNILLO-PREGUNTAS-2DO-EJERCICIO-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El hijo de Trinidad Fernández, Álvaro, es un amante de los animales y tiene intención de estudiar en la nueva Facultad de Veterinaria de la Universidad de Cádiz, cuya creación ha sido autorizada tras cumplir con todos los trámites establecidos en la normativa vigente. Señala a quién le corresponde la aprobación del Reglamento de Régimen Interno de este nuevo Centro (Estatutos UCA, art. 69.2):",
+    "opciones": {
+      "a": "Al Consejo de Gobierno, a propuesta de la Junta de Facultad.",
+      "b": "A la Junta de Facultad, a propuesta del Decano.",
+      "c": "Al Claustro Universitario, previa aprobación del Consejo de Gobierno.",
+      "d": "Al Consejo Social, a propuesta de la Junta de Facultad."
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Segundo supuesto, pregunta de normativa universitaria (LOSU / Estatutos UCA / Normas de Ejecución del Presupuesto UCA 2023) sin fuente local; sin referencia. Verificador: comprobar contra la fuente oficial."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E2-023",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 23,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/CUADERNILLO-PREGUNTAS-2DO-EJERCICIO-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El hijo de Trinidad Fernández, Álvaro, se matricula en la titulación que pretendía. Señala la respuesta correcta, teniendo en cuenta los derechos del estudiantado del Sistema Universitario que establecen los art. 33.c) y 34.3 de la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario:",
+    "opciones": {
+      "a": "Una de las asignaturas del plan docente que ha elegido se imparte en una lengua que Álvaro no conoce, por lo que manifiesta su desacuerdo con ello y le indican en la Facultad que la Universidad no tiene por qué informarle en ningún momento de la lengua de impartición de las asignaturas.",
+      "b": "Álvaro podrá ser miembro de los órganos de gobierno y representación de la universidad cuando lleve, al menos, dos cursos académicos matriculado.",
+      "c": "Álvaro podrá participar en los procesos de elección de representantes de estudiantes en el Consejo de Estudiantes Universitario del Estado, una vez superados dos cursos académicos en los estudios en los que se encuentre matriculado.",
+      "d": "Ninguna de las anteriores es correcta."
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Segundo supuesto, pregunta de normativa universitaria (LOSU / Estatutos UCA / Normas de Ejecución del Presupuesto UCA 2023) sin fuente local; sin referencia. Verificador: comprobar contra la fuente oficial."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E2-024",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 24,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/CUADERNILLO-PREGUNTAS-2DO-EJERCICIO-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Un amigo de Álvaro, matriculado en la Facultad de Ciencias del Mar y Ambientales de la Universidad de Cádiz, se interesa por varias cuestiones relativas al funcionamiento interno de la Universidad. Dada la experiencia de la madre de Álvaro, Trinidad Fernández, le responde gustosamente a sus dudas. Indica si Trinidad está en lo cierto en todo lo que le dice al amigo de su hijo o si únicamente acierta en una de las respuestas ofrecidas (indica cuál): (Estatutos UCA, art. 49.3, art. 64.1 y art. 14.1)",
+    "opciones": {
+      "a": "El Claustro de la Universidad de Cádiz elegirá a los miembros del Consejo de Gobierno en su representación, por y entre los propios miembros del sector representado.",
+      "b": "El Gerente de la Universidad de Cádiz es propuesto y nombrado por el Consejo Social.",
+      "c": "La creación de un nuevo Departamento en la Facultad de Ciencias del Mar y Ambientales deberá ser aprobada por el Claustro de la Universidad de Cádiz, de acuerdo con el procedimiento establecido en los Estatutos de la UCA.",
+      "d": "Todas las respuestas son correctas."
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Segundo supuesto, pregunta de normativa universitaria (LOSU / Estatutos UCA / Normas de Ejecución del Presupuesto UCA 2023) sin fuente local; sin referencia. Verificador: comprobar contra la fuente oficial."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E2-025",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 25,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/CUADERNILLO-PREGUNTAS-2DO-EJERCICIO-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Gonzalo López Benítez, esposo de Trinidad Fernández, ha estado contratado en la Universidad de Extremadura como Profesor Ayudante Doctor por un período de 2 años y se incorpora a la Universidad de Cádiz con un contrato de la misma categoría. Señala la opción correcta, de acuerdo con lo que establece el art. 78.a) de la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario:",
+    "opciones": {
+      "a": "Podrá estar contratado en la UCA en esa misma categoría por un período máximo de 3 años.",
+      "b": "No podrá ser contratado en la UCA con esa categoría, al haber estado con la misma categoría en otra Universidad.",
+      "c": "Podrá ser contratado en la UCA en esa misma categoría por un período máximo de 4 años.",
+      "d": "No podrá ser contratado en la UCA, al haber cumplido ya el período máximo establecido para esta categoría."
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Segundo supuesto, pregunta de normativa universitaria (LOSU / Estatutos UCA / Normas de Ejecución del Presupuesto UCA 2023) sin fuente local; sin referencia. Verificador: comprobar contra la fuente oficial."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E2-026",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 26,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/CUADERNILLO-PREGUNTAS-2DO-EJERCICIO-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El hermano mayor de Trinidad, Jesús Fernández, tiene el título de Licenciado en Historia por la Universidad de La Rioja y actualmente está realizando su tesis doctoral en dicha Universidad. Debido a importantes cambios personales y laborales que ha tenido en su vida recientemente, está muy interesado en conocer algunos procedimientos, para valorar si puede acceder a los cuerpos docentes universitarios. Señala la respuesta correcta, teniendo en cuenta lo que establece el art. 69.1 de la Ley Orgánica 2/2023, de 22 de marzo, del Sistema Universitario:",
+    "opciones": {
+      "a": "Puede acceder a los cuerpos docentes universitarios, dado que, para ello, es suficiente con estar en posesión del título de Grado, Arquitectura técnica, Ingeniería técnica, Diplomatura universitaria o titulación equivalente.",
+      "b": "Podrá acceder a los cuerpos docentes universitarios una vez que obtenga el título de Doctor, ya que es el único requisito exigible para el acceso.",
+      "c": "Para poder acceder a los cuerpos docentes universitarios será necesario que tenga el título de Doctor y haya obtenido previamente una acreditación por parte de la ANECA.",
+      "d": "Ninguna de las respuestas anteriores es correcta."
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Segundo supuesto, pregunta de normativa universitaria (LOSU / Estatutos UCA / Normas de Ejecución del Presupuesto UCA 2023) sin fuente local; sin referencia. Verificador: comprobar contra la fuente oficial."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E2-027",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 27,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/CUADERNILLO-PREGUNTAS-2DO-EJERCICIO-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Para gestionar un expediente de contrato menor para el suministro e instalación de aparcamiento, recarga y gestión de patinetes eléctricos en la Facultad de Filosofía y Letras, Trinidad Fernández dispone de varios presupuestos que oscilan entre 11.500 euros (IVA excluido) y 13.600 euros (IVA excluido). Trinidad Fernández sabe que la petición debe incorporar un informe del responsable de la Unidad de Gasto, motivando de forma suficiente y concreta la necesidad del contrato de obra, suministro o servicio, y la aprobación del gasto según modelo establecido al efecto. Y además deberá incorporar: (Normas Ejecución Presupuesto 2023, artº 101.6.3)",
+    "opciones": {
+      "a": "Un presupuesto de empresa capacitada en el que figure el NIF de la empresa, nombre, descripción suficiente, importe reflejando la partida de IVA, garantía y plazo de entrega, e informe de viabilidad emitido por la Gerencia de la Universidad de Cádiz.",
+      "b": "Tres presupuestos de empresas capacitadas en los que figure el NIF de la empresa, nombre, descripción suficiente, importe reflejando la partida de IVA, garantía y plazo de entrega, e informe de viabilidad emitido por la Gerencia de la Universidad de Cádiz.",
+      "c": "Dos presupuestos de empresas capacitadas en los que figure el NIF de la empresa, nombre, descripción suficiente, importe reflejando la partida de IVA, garantía y plazo de entrega, e informe de viabilidad emitido por la Gerencia de la Universidad de Cádiz.",
+      "d": "Tres presupuestos de empresas capacitadas en los que figure el NIF de la empresa, nombre, descripción suficiente, importe reflejando la partida de IVA, garantía y plazo de entrega."
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Segundo supuesto, pregunta de normativa universitaria (LOSU / Estatutos UCA / Normas de Ejecución del Presupuesto UCA 2023) sin fuente local; sin referencia. Verificador: comprobar contra la fuente oficial."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E2-028",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 28,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/CUADERNILLO-PREGUNTAS-2DO-EJERCICIO-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El Decano de la Facultad de Filosofía y Letras, preocupado por las responsabilidades de la gestión económica del presupuesto del centro, remite una consulta a la Sección de Trinidad Fernández, en la que le pregunta cómo realiza la UCA el control interno y externo de las cuentas. Trinidad Fernández le responde indicándole que: (Estatutos de la UCA, artº 226 y artº 229)",
+    "opciones": {
+      "a": "El control interno será realizado por una unidad administrativa que desarrollará sus funciones, preferentemente con técnicas de auditoría, con dependencia directa del Gerente, tanto orgánica como funcional. Y en cuanto al control externo, la Universidad de Cádiz está obligada a rendir cuentas de su actividad ante los órganos de fiscalización previstos en la legislación vigente.",
+      "b": "El control interno será realizado por una unidad administrativa que desarrollará sus funciones, preferentemente con técnicas de auditoría, con dependencia directa del Rector, tanto orgánica como funcional. Y en cuanto al control externo, la Universidad de Cádiz está obligada a rendir cuentas de su actividad ante los órganos de fiscalización previstos en la legislación vigente.",
+      "c": "El control interno será realizado por una unidad administrativa que desarrollará sus funciones, preferentemente con técnicas de auditoría, con dependencia directa del Rector, tanto orgánica como funcional. Y en cuanto al control externo, la Universidad de Cádiz no está obligada a rendir cuentas de su actividad ante los órganos de fiscalización previstos en la legislación vigente.",
+      "d": "El control interno será realizado por una unidad administrativa que desarrollará sus funciones, preferentemente con técnicas de auditoría, con dependencia directa del Vicerrector con competencias en materia económica, tanto orgánica como funcional. Y en cuanto al control externo, la Universidad de Cádiz está obligada a rendir cuentas de su actividad ante los órganos de fiscalización previstos en la legislación vigente."
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Segundo supuesto, pregunta de normativa universitaria (LOSU / Estatutos UCA / Normas de Ejecución del Presupuesto UCA 2023) sin fuente local; sin referencia. Verificador: comprobar contra la fuente oficial."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E2-029",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 29,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/CUADERNILLO-PREGUNTAS-2DO-EJERCICIO-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El Vicerrector de Internacionalización va a presentar al pago una factura con motivo del acto de bienvenida de los alumnos Erasmus y Visitantes en el Campus de Cádiz. ¿Qué debe tener en cuenta Trinidad Fernández en los gastos de atenciones protocolarias y representativas?: (Normas Ejecución Presupuesto 2023, artº 116):",
+    "opciones": {
+      "a": "Que las facturas de gastos de representación y/o protocolarios, como comidas, recepciones, etc., serían compatibles con la percepción de indemnizaciones por dietas de manutención.",
+      "b": "Que las facturas de gastos de representación y/o protocolarios, como comidas, recepciones, etc., serían incompatibles con la percepción de indemnizaciones por dietas de manutención.",
+      "c": "Que en este tipo de gastos quedan incluidos los obsequios que estén motivados por actos de reconocimiento a personas de la Universidad de Cádiz, tales como jubilación, maternidad, fallecimiento u otros gastos de naturaleza similar.",
+      "d": "Que se pueden atender como gastos de atenciones protocolarias y representativas, los que de algún modo representen retribuciones al personal."
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Segundo supuesto, pregunta de normativa universitaria (LOSU / Estatutos UCA / Normas de Ejecución del Presupuesto UCA 2023) sin fuente local; sin referencia. Verificador: comprobar contra la fuente oficial."
+  },
+  {
+    "id": "OF-UCA-AUX-2024-E2-030",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo (UCA/REC233GER/2023, C2)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 30,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2025/01/CUADERNILLO-PREGUNTAS-2DO-EJERCICIO-UCA_REC233GER_2023.pdf",
+      "archivo": "uca_aux-rec233_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "La funcionaria Trinidad Fernández ha venido realizando una serie de conductas como llevarse material de oficina a su casa para su hijo o acudir al puesto de trabajo con retraso en varias ocasiones. ¿Qué órgano de la UCA tiene las competencias para adoptar las decisiones disciplinarias en relación a dichas conductas? (Estatutos de la UCA, art. 57.18)",
+    "opciones": {
+      "a": "La Inspección General de Servicios.",
+      "b": "El Gerente.",
+      "c": "El Rector.",
+      "d": "El Defensor Universitario."
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Segundo supuesto, pregunta de normativa universitaria (LOSU / Estatutos UCA / Normas de Ejecución del Presupuesto UCA 2023) sin fuente local; sin referencia. Verificador: comprobar contra la fuente oficial."
+  }
+]

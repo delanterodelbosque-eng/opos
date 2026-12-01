@@ -1,0 +1,162 @@
+[
+ {
+  "id": "GEN-dipucadiz_admin-E24-001",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Resuelta de forma independiente: art. 2.1.a exige entrega sin contraprestacion directa; b, c y d no son requisito.",
+   "texto_comprobado": "lgs art. 2.1.a (version 20261003)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E24-002",
+  "verificacion": {
+   "resultado": "rechazada",
+   "motivo": "Doble negacion en el enunciado ('NO figura entre los que... no tienen caracter de subvenciones'), prohibida por la guia de estilo. La clave d seria correcta (art. 2.4.h excluye el credito oficial salvo subvencion de intereses) y a, b, c figuran en 2.4.g, f, j, pero hay que reformular en positivo.",
+   "texto_comprobado": "lgs art. 2.4 (version 20261003; letra j anadida por Ley 4/2026)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E24-003",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 2.3: las cuotas ordinarias y extraordinarias a asociaciones de la DA 5 LBRL quedan fuera del ambito de la ley. c es falsa (tambien las extraordinarias); a y d inventadas.",
+   "texto_comprobado": "lgs art. 2.3 (version 20261003)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E24-004",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 22.1 par. 2: propuesta de concesion formulada por un organo colegiado a traves del organo instructor. Distractores falsos.",
+   "texto_comprobado": "lgs art. 22.1 (version 20121228)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E24-005",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 22.2.a, b y c recogen literalmente las tres opciones; 'todas las anteriores' es la unica correcta (un solo comodin).",
+   "texto_comprobado": "lgs art. 22.2 (version 20121228)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E24-006",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "Contenido correcto (art. 23.2: BDNS y extracto en BOE) y unica respuesta a. Pero el apartado 23.2 remite a la Ley 30/1992 derogada y la redaccion vigente solo aplica a convocatorias desde 1/1/2016 (DT 10 Ley 15/2014); se escala segun criterio de remision a la Ley 30/1992.",
+   "texto_comprobado": "lgs art. 23.2 (version 20140917)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E24-007",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 23.4: requerir documentacion acreditativa en plazo no superior a 15 dias; el apartado no remite a la Ley 30/1992. Distractores 10, 1 mes y 20 dias falsos.",
+   "texto_comprobado": "lgs art. 23.4 (version 20140917)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E24-008",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "Contenido coincide con 23.5 (10 dias maximo e improrrogable, desistimiento; clave b unica). Pero el apartado remite al art. 71 de la Ley 30/1992 derogada; se escala por ese motivo. Caso coherente.",
+   "texto_comprobado": "lgs art. 23.5 (version 20140917)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E24-009",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 24.3.a: 10 dias, ampliable sin exceder de dos meses. Unica opcion exacta es b.",
+   "texto_comprobado": "lgs art. 24.3.a (version 20031118)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E24-010",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 24.4 par. 3: si se prescinde de audiencia la propuesta tiene caracter de definitiva. b, c, d inventados.",
+   "texto_comprobado": "lgs art. 24.4 (version 20031118)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E24-011",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 24.6: no crean derecho mientras no se haya notificado la resolucion de concesion. Unica correcta c.",
+   "texto_comprobado": "lgs art. 24.6 (version 20031118)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E24-012",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Caso: publicacion 15/03/2026, plazo maximo 6 meses desde publicacion (25.4), vencimiento legitima para entender desestimada por silencio (25.5). Solicitud el 2/4 irrelevante (distractores b y d lo usan). El apartado 25.4-5 no remite a la Ley 30/1992 (si lo hace 25.1, no evaluado). Respuesta c unica.",
+   "texto_comprobado": "lgs art. 25.4 y 25.5 (version 20031118)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E24-013",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 27.1: se puede instar la reformulacion si asi se ha previsto en bases y cuando el importe de la propuesta provisional es inferior al solicitado. a, b y c falsos (27.1 y 27.3).",
+   "texto_comprobado": "lgs art. 27.1 (version 20031118)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E24-014",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 36.1.b: carencia o insuficiencia de credito es causa de nulidad. El apartado tratado no remite a la Ley 30/1992 (si lo hacen 36.1.a, 2 y 3).",
+   "texto_comprobado": "lgs art. 36.1.b (version 20031118)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E24-015",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 37.1.e: resistencia, excusa, obstruccion o negativa a comprobacion y control financiero es causa de reintegro. Distractores no son causas. Espejo de la oficial E1-A-008 pero con otra respuesta y enunciado distinto; aceptable.",
+   "texto_comprobado": "lgs art. 37.1.e (version 20170628)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E24-016",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 37.1: interes de demora desde el pago hasta el acuerdo de procedencia del reintegro o, si es anterior, hasta el ingreso. Unica correcta d.",
+   "texto_comprobado": "lgs art. 37.1 (version 20170628)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E24-017",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 38.2: interes legal incrementado en 25 por ciento salvo que la LPGE disponga otro. Las notas del BOE sobre tipos temporales no afectan a la formula.",
+   "texto_comprobado": "lgs art. 38.2 (version 20221224)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E24-018",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 39.3.b: la interposicion de recursos de cualquier clase interrumpe la prescripcion. a es falsa (exige conocimiento formal, 39.3.a), b falsa ('unicamente'), d falsa porque c es correcta.",
+   "texto_comprobado": "lgs art. 39.3 (version 20031118)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E24-019",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Caso coherente: sociedad mercantil, administrador que adopta acuerdos que hacen posible el incumplimiento responde subsidiariamente (art. 40.3). Solidaria es para otros supuestos (40.2, 40.4).",
+   "texto_comprobado": "lgs art. 40.3 (version 20031118)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E24-020",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "Contenido correcto (art. 42.4: 12 meses desde el acuerdo de iniciacion, caducidad; clave b). Pero el apartado remite a la Ley 30/1992 derogada (suspension y ampliacion, art. 42.5 y 6); se escala por ese motivo.",
+   "texto_comprobado": "lgs art. 42.4 (version 20031118)"
+  }
+ }
+]

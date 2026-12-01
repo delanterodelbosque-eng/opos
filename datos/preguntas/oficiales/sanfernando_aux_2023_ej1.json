@@ -1,0 +1,2582 @@
+[
+  {
+    "id": "OF-SANFER-AUX-2023-E1-001",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 1,
+      "reserva": false,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Cuándo es necesaria la autorización judicial, según el artículo 100 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas?",
+    "opciones": {
+      "a": "Para la ejecución subsidiaria.",
+      "b": "Para el apremio sobre el patrimonio.",
+      "c": "Para entrar en el domicilio del afectado u otros lugares que requieran la autorización de su titular, salvo que se obtenga el consentimiento del mismo.",
+      "d": "Única y exclusivamente para la entrada en el domicilio del afectado."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "100",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": [
+        "E10"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave oficial (plantilla definitiva) confirmada con el texto vigente: ley39-2015 art. 100.3 (versión 20151002)",
+      "texto_comprobado": "ley39-2015 art. 100.3 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "fe4aa21747c17b8e"
+    },
+    "explicacion": "Art. 100.3 LPAC: si hace falta entrar en el domicilio del afectado o en otros lugares que requieran autorización de su titular, la Administración debe obtener su consentimiento o, en su defecto, autorización judicial. La d) es errónea por el «única y exclusivamente»."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-002",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 2,
+      "reserva": false,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 46 del Estatuto de Autonomía de Andalucía, es competencia exclusiva de la Comunidad Autónoma de Andalucía",
+    "opciones": {
+      "a": "El régimen jurídico de la Administración de la Comunidad Autónoma de Andalucía.",
+      "b": "Los contratos y concesiones administrativas de la Comunidad Autónoma de Andalucía.",
+      "c": "La organización y estructura de sus instituciones de autogobierno.",
+      "d": "El procedimiento administrativo común."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "eaa",
+        "articulo": "46",
+        "version_boe": "20070320"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C04"
+      ],
+      "dipucadiz_admin": [
+        "C05"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave oficial (plantilla definitiva) confirmada con el texto vigente: eaa art. 46 (versión 20070320)",
+      "texto_comprobado": "eaa art. 46 (versión 20070320)",
+      "nivel": "normal",
+      "huella": "2ec20a33c08c53ed"
+    },
+    "explicacion": "Art. 46.1.ª del Estatuto de Autonomía de Andalucía: es competencia exclusiva de la Comunidad la organización y estructura de sus instituciones de autogobierno. El procedimiento administrativo común es competencia estatal."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-003",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 3,
+      "reserva": false,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 22 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, es competencia del Pleno:",
+    "opciones": {
+      "a": "La aprobación de los proyectos de obras y servicios aun cuando no sea competente para su contratación o concesión.",
+      "b": "La aprobación de los proyectos de obras y servicios cuando estén previstos en los presupuestos.",
+      "c": "El planteamiento de conflictos de competencias a la Unión Europea en aquellos asuntos que afecten al municipio.",
+      "d": "La creación de órganos desconcentrados."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "22",
+        "version_boe": "20151031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C07"
+      ],
+      "dipucadiz_admin": [
+        "C08"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave oficial (plantilla definitiva) confirmada con el texto vigente: lbrl art. 22.2.b (versión 20151031)",
+      "texto_comprobado": "lbrl art. 22.2.b (versión 20151031)",
+      "nivel": "normal",
+      "huella": "1307ca3c70928450"
+    },
+    "explicacion": "Art. 22.2.b LBRL: corresponde al Pleno la creación de órganos desconcentrados. Los proyectos de obras y servicios solo son del Pleno cuando sea competente para su contratación y no estén previstos en el presupuesto (22.2.ñ), y el conflicto de competencias es con otras entidades locales y Administraciones, no con la Unión Europea (22.2.h)."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-004",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 4,
+      "reserva": false,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Conforme al artículo 19.1 de la Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales, el Ayuntamiento como empresario deberá garantizar que cada trabajador/a reciba una formación suficiente y adecuada en materia preventiva:",
+    "opciones": {
+      "a": "En cumplimiento del deber de protección.",
+      "b": "En cumplimiento del deber de información.",
+      "c": "En cumplimiento del deber de prevención.",
+      "d": "En cumplimiento del deber de formación."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "lprl",
+        "articulo": "19",
+        "apartado": "1",
+        "version_boe": "19951110"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C09"
+      ],
+      "dipucadiz_admin": [
+        "C11"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Alegaciones desestimadas (fuera de temario / clave): se mantiene a), art. 19.1 LPRL.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave oficial (plantilla definitiva) confirmada con el texto vigente: lprl art. 19.1 (versión 19951110)",
+      "texto_comprobado": "lprl art. 19.1 (versión 19951110)",
+      "nivel": "normal",
+      "huella": "03440b768e4c06e7"
+    },
+    "explicacion": "Art. 19.1 LPRL: «En cumplimiento del deber de protección, el empresario deberá garantizar que cada trabajador reciba una formación teórica y práctica, suficiente y adecuada, en materia preventiva»."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-005",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 5,
+      "reserva": false,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Por cuál de los siguientes servicios no podrán las Entidades Locales exigir tasas de acuerdo con lo establecido en el artículo 21 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el Texto Refundido de la Ley Reguladora de las Haciendas Locales?",
+    "opciones": {
+      "a": "Abastecimiento de aguas en fuentes públicas.",
+      "b": "Cementerios locales",
+      "c": "Servicios de prevención y extinción de incendios",
+      "d": "Servicios de alcantarillado."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "trlrhl",
+        "articulo": "21",
+        "apartado": "1",
+        "version_boe": "20040309"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E09"
+      ],
+      "dipucadiz_admin": [
+        "E23"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave oficial (plantilla definitiva) confirmada con el texto vigente: trlrhl art. 21.1 (versión 20040309)",
+      "texto_comprobado": "trlrhl art. 21.1 (versión 20040309)",
+      "nivel": "normal",
+      "huella": "82e6c343ad05a703"
+    },
+    "explicacion": "Art. 21.1 TRLRHL: las entidades locales no podrán exigir tasas por abastecimiento de aguas en fuentes públicas, alumbrado de vías públicas, vigilancia pública en general, protección civil, limpieza de la vía pública ni enseñanza obligatoria. Cementerios, extinción de incendios y alcantarillado sí pueden dar lugar a tasa."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-006",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 6,
+      "reserva": false,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Conforme al artículo 35.2 de la Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales, si el Ayuntamiento tiene de 101 a 500 empleados/as ¿cuántos Delegados de Prevención debe designar?:",
+    "opciones": {
+      "a": "Cuatro.",
+      "b": "Tres.",
+      "c": "Dos.",
+      "d": "Cinco."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "lprl",
+        "articulo": "35",
+        "apartado": "2",
+        "version_boe": "19951110"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C09"
+      ],
+      "dipucadiz_admin": [
+        "C11"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave oficial (plantilla definitiva) confirmada con el texto vigente: lprl art. 35.2 (versión 19951110)",
+      "texto_comprobado": "lprl art. 35.2 (versión 19951110)",
+      "nivel": "normal",
+      "huella": "4990c62913dd6f30"
+    },
+    "explicacion": "Art. 35.2 LPRL: de 101 a 500 trabajadores corresponden 3 Delegados de Prevención (2 hasta 100, 4 de 501 a 1.000, 5 de 1.001 a 2.000)."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-007",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 7,
+      "reserva": false,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 32 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases de Régimen Local, los órganos complementarios de las Diputaciones:",
+    "opciones": {
+      "a": "Existen en todas las Diputaciones y son únicamente los que establece la Ley 7/1985, de 2 de abril.",
+      "b": "Existen en las Diputaciones si éstas los crean y regulan en sus reglamentos orgánicos.",
+      "c": "Existen en todas las Diputaciones y son únicamente los que establece la legislación autonómica.",
+      "d": "Todos los grupos políticos integrantes de la corporación tendrán derecho a participar en dichos órganos."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "32"
+      }
+    ],
+    "temas": {},
+    "estado": "anulada",
+    "notas": "Anulada por el tribunal al estimar alegaciones (plantilla definitiva 22/01/2024; sustituida por la reserva 1). La plantilla provisional daba como correcta la opcion d). No se usa en el banco de estudio."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-008",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 8,
+      "reserva": false,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "La adquisición de la condición de funcionario se produce:",
+    "opciones": {
+      "a": "En el momento del nombramiento.",
+      "b": "En el momento de la toma de posesión.",
+      "c": "En el momento de la publicación de la lista de aprobados en el boletín oficial correspondiente",
+      "d": "En el momento de superación del último ejercicio en qué consistían las pruebas"
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "62",
+        "version_boe": "20151031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E02"
+      ],
+      "dipucadiz_admin": [
+        "E16"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave oficial (plantilla definitiva) confirmada con el texto vigente: trebep art. 62.1 (versión 20151031)",
+      "texto_comprobado": "trebep art. 62.1 (versión 20151031)",
+      "nivel": "normal",
+      "huella": "bbcdeee7d93d60e9"
+    },
+    "explicacion": "Art. 62.1 TREBEP: la condición de funcionario de carrera se adquiere por el cumplimiento sucesivo de superación del proceso selectivo, nombramiento, acatamiento de la Constitución y toma de posesión; esta última es el requisito que la perfecciona."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-009",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 9,
+      "reserva": false,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El complemento específico es:",
+    "opciones": {
+      "a": "El encargado de retribuir el nivel del funcionario.",
+      "b": "El complemento que premia la labor del funcionario fuera de su jornada habitual de trabajo.",
+      "c": "El que retribuye un especial rendimiento en la función pública.",
+      "d": "Tiene como objetivo retribuir las condiciones particulares de algunos puestos de trabajo."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "24",
+        "version_boe": "20151031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E01"
+      ],
+      "dipucadiz_admin": []
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave oficial (plantilla definitiva) confirmada con el texto vigente: trebep art. 24.b (versión 20151031)",
+      "texto_comprobado": "trebep art. 24.b (versión 20151031)",
+      "nivel": "normal",
+      "huella": "829fa9f552ab1e67"
+    },
+    "explicacion": "Art. 24.b TREBEP: las retribuciones complementarias atienden a la especial dificultad técnica, responsabilidad, dedicación, incompatibilidad o condiciones en que se desarrolla el trabajo en determinados puestos; es la función del complemento específico. El nivel corresponde al complemento de destino y el rendimiento, a la productividad."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-010",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 10,
+      "reserva": false,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 33 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases de Régimen Local, a qué órgano corresponde la votación de censura al Presidente de la Diputación:",
+    "opciones": {
+      "a": "Al Pleno y es una atribución indelegable.",
+      "b": "A la Junta de Gobierno.",
+      "c": "Al Pleno, pudiendo delegar esta atribución.",
+      "d": "A un número de Diputados no inferior a las 3/5 partes del total de los existentes."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "33",
+        "version_boe": "20071031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C06"
+      ],
+      "dipucadiz_admin": [
+        "C07"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "El enunciado dice 'votacion de censura' en lugar de 'mocion de censura' (errata; alegacion desestimada, clave a).",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave oficial (plantilla definitiva) confirmada con el texto vigente: lbrl art. 33.3 y 33.4 (versión 20071031)",
+      "texto_comprobado": "lbrl art. 33.3 y 33.4 (versión 20071031)",
+      "nivel": "normal",
+      "huella": "40f43c38326f5401"
+    },
+    "explicacion": "Art. 33.3 LBRL: corresponde al Pleno de la Diputación la votación de la moción de censura al Presidente, y el art. 33.4 excluye ese apartado de las atribuciones delegables, por lo que es indelegable."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-011",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 11,
+      "reserva": false,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Podrá hacerse valer como mérito para el ingreso en la función pública los servicios prestados como personal eventual al servicio de la Administración Pública?",
+    "opciones": {
+      "a": "Sí, constituyendo mérito para los concursos y concursos-oposición convocados por la misma Administración Pública.",
+      "b": "Sí, constituyendo mérito para los concursos y concursos-oposición convocados por cualquier Administración Pública.",
+      "c": "Sí, constituyendo mérito para los concursos convocados por cualquier Administración Pública.",
+      "d": "No, nunca."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "12",
+        "apartado": "4",
+        "version_boe": "20151031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E01"
+      ],
+      "dipucadiz_admin": [
+        "E16"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave oficial (plantilla definitiva) confirmada con el texto vigente: trebep art. 12.4 (versión 20151031)",
+      "texto_comprobado": "trebep art. 12.4 (versión 20151031)",
+      "nivel": "normal",
+      "huella": "023edc62cdecb29f"
+    },
+    "explicacion": "Art. 12.4 TREBEP: la condición de personal eventual no podrá constituir mérito para el acceso a la función pública o para la promoción interna; por tanto, nunca."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-012",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 12,
+      "reserva": false,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Para poder acogerse a la excedencia voluntaria por causa de interés particular, según el Texto Refundido de la Ley del Estatuto básico del Empleado Público (TREBEP).",
+    "opciones": {
+      "a": "Debe haber prestado, al menos tres años de servicios efectivos en cualquier administración pública.",
+      "b": "No requiere previamente haber prestado servicios en la administración",
+      "c": "El TREBEP no contempla dicha excedencia.",
+      "d": "Debe haber prestado, al menos cinco años de servicios efectivos en cualquier Administración pública."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "89",
+        "apartado": "2",
+        "version_boe": "20240802"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E02"
+      ],
+      "dipucadiz_admin": [
+        "E17"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave oficial (plantilla definitiva) confirmada con el texto vigente: trebep art. 89.2 (versión 20240802)",
+      "texto_comprobado": "trebep art. 89.2 (versión 20240802)",
+      "nivel": "normal",
+      "huella": "9ceab53270cd6124"
+    },
+    "explicacion": "Art. 89.2 TREBEP: la excedencia voluntaria por interés particular exige haber prestado servicios efectivos en cualquier Administración Pública durante un mínimo de cinco años inmediatamente anteriores (las leyes de función pública pueden reducirlo)."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-013",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 13,
+      "reserva": false,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "De acuerdo con lo establecido en el artículo 93.3 de la ley de 33/2023, de 3 de noviembre, de Patrimonio de las Administraciones Públicas, el plazo máximo de duración, incluidas las prórrogas, de las concesiones demaniales no podrán exceder de:",
+    "opciones": {
+      "a": "de 50 años, salvo que se establezca otro menor en las normas especiales que sean de aplicación",
+      "b": "de 75 años, salvo que se establezca otro menor en las normas especiales que sean de aplicación",
+      "c": "de 99 años, salvo que se establezca otro menor en las normas especiales que sean de aplicación.",
+      "d": "no está sujeta a límites y dependerá de lo establecido en el acto administrativo de otorgamiento."
+    },
+    "referencias": [],
+    "temas": {},
+    "estado": "anulada",
+    "notas": "Anulada por el tribunal al estimar alegaciones (plantilla definitiva 22/01/2024; sustituida por la reserva 2). El enunciado cita 'ley de 33/2023' en lugar de Ley 33/2003 (errata). La plantilla provisional daba como correcta la opcion b). No se usa en el banco de estudio."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-014",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 14,
+      "reserva": false,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Conforme a la Disposición adicional séptima de la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, cuando sea necesaria la notificación de un acto administrativo por medio de anuncios se identificará al afectado:",
+    "opciones": {
+      "a": "Exclusivamente mediante el número completo de su documento nacional de identidad, número de identidad de extranjero, pasaporte o documento equivalente.",
+      "b": "Exclusivamente mediante su nombre y apellidos.",
+      "c": "Mediante su nombre y apellidos y número completo de su documento nacional de identidad, número de identidad de extranjero, pasaporte o documento equivalente.",
+      "d": "Exclusivamente mediante cuatro cifras numéricas aleatorias de su documento nacional de identidad, número de identidad de extranjero, pasaporte o documento equivalente."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "lopdgdd",
+        "articulo": "da7",
+        "apartado": "1",
+        "version_boe": "20181206"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E13"
+      ],
+      "dipucadiz_admin": [
+        "E26"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave oficial (plantilla definitiva) confirmada con el texto vigente: lopdgdd disp. adic. 7.ª.1 (versión 20181206)",
+      "texto_comprobado": "lopdgdd disp. adic. 7.ª.1 (versión 20181206)",
+      "nivel": "normal",
+      "huella": "0809e069646b79b0"
+    },
+    "explicacion": "D.A. 7.ª.1, párrafo segundo, LOPDGDD: en la notificación por medio de anuncios (art. 44 LPAC) se identifica al afectado exclusivamente mediante el número completo de su DNI, NIE, pasaporte o documento equivalente. En ningún caso se publican juntos nombre y apellidos y número completo."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-015",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 15,
+      "reserva": false,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Respecto a la excedencia voluntaria por razón de violencia de género cual es la respuesta correcta:",
+    "opciones": {
+      "a": "Las funcionarias deberán tener una antigüedad mínima de 2 años en la administración para solicitarla",
+      "b": "Las funcionarias podrán disfrutarla un máximo de 2 años.",
+      "c": "Las funcionarias tendrán derecho a percibir sus retribuciones integras durante los dos primeros meses.",
+      "d": "Se les reserva el puesto de trabajo, pero no se computa el tiempo que dure esta situación a efectos de la carrera administrativa."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "89",
+        "apartado": "5",
+        "version_boe": "20240802"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E02"
+      ],
+      "dipucadiz_admin": [
+        "E17"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave oficial (plantilla definitiva) confirmada con el texto vigente: trebep art. 89.5 (versión 20240802)",
+      "texto_comprobado": "trebep art. 89.5 (versión 20240802)",
+      "nivel": "normal",
+      "huella": "64559b9802bf1e54"
+    },
+    "explicacion": "Art. 89.5 TREBEP: durante los dos primeros meses de la excedencia por violencia de género las funcionarias tienen derecho a percibir las retribuciones íntegras. No se exige tiempo previo de servicios, el puesto se reserva seis meses (prorrogables hasta 18) y ese periodo computa para antigüedad y carrera."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-016",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 16,
+      "reserva": false,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Cuando se produce automáticamente la alteración de la calificación jurídica de los bienes de las Entidades Locales:",
+    "opciones": {
+      "a": "En ningún caso puede producirse automáticamente.",
+      "b": "En la adscripción de bienes patrimoniales por más de 25 años a un uso o servicio público.",
+      "c": "En la adscripción de bienes patrimoniales por más de 10 años a un uso o servicio público.",
+      "d": "En la adscripción de bienes patrimoniales por más de 15 años a un uso o servicio público."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "rbel",
+        "articulo": "8",
+        "apartado": "4",
+        "version_boe": "19860707"
+      },
+      {
+        "norma": "ley7-1999-and",
+        "articulo": "5",
+        "apartado": "2",
+        "version_boe": "19991026"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E10"
+      ],
+      "dipucadiz_admin": [
+        "E15"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave oficial (plantilla definitiva) confirmada con el texto vigente: rbel art. 8.4.b (versión 19860707); ley7-1999-and art. 5.2.b (versión 19991026)",
+      "texto_comprobado": "rbel art. 8.4.b (versión 19860707); ley7-1999-and art. 5.2.b (versión 19991026)",
+      "nivel": "normal",
+      "huella": "1c30ad50983f404d"
+    },
+    "explicacion": "Art. 8.4.b RBEL y art. 5.2.b Ley 7/1999 de Andalucía: la alteración de la calificación jurídica es automática en la adscripción de bienes patrimoniales por más de veinticinco años a un uso o servicio público o comunal."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-017",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 17,
+      "reserva": false,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "En un Estado descentralizado como es el que resulta de la Constitución Español de 1978:",
+    "opciones": {
+      "a": "Existe una única Administración Pública compuesta por la Administración Central, de las Comunidades Autónomas y las Locales.",
+      "b": "Existe una pluralidad de Administraciones Públicas que se relacionan entre ellas, entre otros medios, mediante la coordinación o cooperación.",
+      "c": "Existe una Administración del Estado que puede intervenir, siempre que quiera, incluso en aquellos ámbitos exclusivos de las Administraciones autonómicas por razón del principio de unidad.",
+      "d": "Todas las respuestas son falsas."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley40-2015",
+        "articulo": "3",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C03"
+      ],
+      "dipucadiz_admin": [
+        "C04"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave oficial (plantilla definitiva) confirmada con el texto vigente: ley40-2015 art. 3.1.k (versión 20151002)",
+      "texto_comprobado": "ley40-2015 art. 3.1.k (versión 20151002)",
+      "nivel": "normal",
+      "huella": "77938c4c372999bf"
+    },
+    "explicacion": "Art. 3.1.k Ley 40/2015: entre los principios de las Administraciones figura la cooperación, colaboración y coordinación entre ellas. Cada Administración actúa con personalidad jurídica única (art. 3.4), por lo que existe pluralidad de Administraciones y no una sola."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-018",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 18,
+      "reserva": false,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Un Ministerio, ¿Tiene personalidad Jurídica propia?",
+    "opciones": {
+      "a": "Si, ya que se trata de un órgano administrativo.",
+      "b": "Si, dado que es titular de derechos y obligaciones.",
+      "c": "No, dado que la ostenta la Administración General del Estado.",
+      "d": "Sólo en los casos en que no actúa por delegación."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley40-2015",
+        "articulo": "3",
+        "apartado": "4",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C03"
+      ],
+      "dipucadiz_admin": [
+        "C04"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave oficial (plantilla definitiva) confirmada con el texto vigente: ley40-2015 art. 3.4 (versión 20151002)",
+      "texto_comprobado": "ley40-2015 art. 3.4 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "00943c690a846f03"
+    },
+    "explicacion": "Art. 3.4 Ley 40/2015: cada Administración Pública actúa con personalidad jurídica única. Un Ministerio es un órgano y carece de personalidad propia; la ostenta la Administración General del Estado."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-019",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 19,
+      "reserva": false,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Deberán las empresas elaborar y aplicar un plan de igualdad",
+    "opciones": {
+      "a": "Con 50 trabajadores o más.",
+      "b": "Con 100 trabajadores o más.",
+      "c": "Con 150 trabajadores o más.",
+      "d": "Con 250 trabajadores o más."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "lo3-2007",
+        "articulo": "45",
+        "version_boe": "20190307"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C10"
+      ],
+      "dipucadiz_admin": [
+        "C12"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave oficial (plantilla definitiva) confirmada con el texto vigente: lo3-2007 art. 45.2 (versión 20190307)",
+      "texto_comprobado": "lo3-2007 art. 45.2 (versión 20190307)",
+      "nivel": "normal",
+      "huella": "18075d74920c29ea"
+    },
+    "explicacion": "Art. 45.2 LO 3/2007: las empresas de cincuenta o más trabajadores deben elaborar y aplicar un plan de igualdad (aplicación paulatina según la D.T. 12.ª, ya completada en marzo de 2022)."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-020",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 20,
+      "reserva": false,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Como regla general, la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, ordena que:",
+    "opciones": {
+      "a": "Todas las Administraciones Públicas no territoriales deben establecer un sistema de supervisión continua de sus entidades independientes",
+      "b": "Todas las Administraciones Especializadas deben establecer un sistema de supervisión continua de sus entidades independientes",
+      "c": "Todas las Sociedades mercantiles del sector público deben establecer un sistema de supervisión continua de sus entidades dependientes",
+      "d": "Todas las Administraciones Públicas deben establecer un sistema de supervisión continua de sus entidades dependientes"
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ley40-2015",
+        "articulo": "81",
+        "apartado": "2",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C03"
+      ],
+      "dipucadiz_admin": [
+        "C04"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave oficial (plantilla definitiva) confirmada con el texto vigente: ley40-2015 art. 81.2 (versión 20151002)",
+      "texto_comprobado": "ley40-2015 art. 81.2 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "dab62382c28fa878"
+    },
+    "explicacion": "Art. 81.2 Ley 40/2015: todas las Administraciones Públicas deben establecer un sistema de supervisión continua de sus entidades dependientes. Las demás opciones restringen el sujeto o cambian «dependientes» por «independientes»."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-021",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 21,
+      "reserva": false,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Los planes de igualdad de las empresas son un:",
+    "opciones": {
+      "a": "Un conjunto ordenado de medidas, adoptadas sin un diagnóstico previo de situación, tendentes a alcanzar en la empresa la igualdad de trato y de oportunidades entre mujeres y hombres y a eliminar la discriminación por razón de sexo.",
+      "b": "Un diagnóstico de la situación de la empresa a fin de alcanzar la igualdad de trato y de oportunidades entre mujeres y hombres y a eliminar la discriminación por razón de sexo.",
+      "c": "Medidas que deberán negociarse con los representantes de los trabajadores, tales como la elaboración y difusión de códigos de buenas prácticas, la realización de campañas informativas o acciones de formación.",
+      "d": "Un conjunto ordenado de medidas, adoptadas después de realizar un diagnóstico de situación, tendentes a alcanzar en la empresa la igualdad de trato y de oportunidades entre mujeres y hombres y a eliminar la discriminación por razón de sexo."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "lo3-2007",
+        "articulo": "46",
+        "version_boe": "20190307"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C10"
+      ],
+      "dipucadiz_admin": [
+        "C12"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave oficial (plantilla definitiva) confirmada con el texto vigente: lo3-2007 art. 46.1 (versión 20190307)",
+      "texto_comprobado": "lo3-2007 art. 46.1 (versión 20190307)",
+      "nivel": "normal",
+      "huella": "424d89b8c1cc8e3d"
+    },
+    "explicacion": "Art. 46.1 LO 3/2007: los planes de igualdad son un conjunto ordenado de medidas, adoptadas después de realizar un diagnóstico de situación, tendentes a alcanzar la igualdad de trato y oportunidades y eliminar la discriminación por razón de sexo."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-022",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 22,
+      "reserva": false,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Qué plazo establece la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, para la interposición del recurso de alzada?",
+    "opciones": {
+      "a": "Un mes, si el acto fuera expreso.",
+      "b": "Tres meses, si el acto fuera expreso.",
+      "c": "15 días, si el acto fuera expreso.",
+      "d": "Todas las anteriores son falsas."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "122",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E06"
+      ],
+      "dipucadiz_admin": [
+        "E09"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave oficial (plantilla definitiva) confirmada con el texto vigente: ley39-2015 art. 122.1 (versión 20151002)",
+      "texto_comprobado": "ley39-2015 art. 122.1 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "3999eba28c4cea93"
+    },
+    "explicacion": "Art. 122.1 LPAC: el plazo para interponer el recurso de alzada es de un mes si el acto es expreso. Si no lo es, puede interponerse en cualquier momento tras producirse los efectos del silencio."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-023",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 23,
+      "reserva": false,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El medio elegido por la persona para comunicarse con las Administraciones Públicas:",
+    "opciones": {
+      "a": "Podrá ser modificado por aquella en cualquier momento",
+      "b": "No podrá ser modificado con posterioridad al trámite de audiencia.",
+      "c": "Únicamente podrá ser modificado cuando de no hacerlo se corra riesgo de no alcanzarse las pretensiones del interesado",
+      "d": "No podrá ser modificado de manera unilateral por el interesado."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "14",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E11"
+      ],
+      "dipucadiz_admin": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave oficial (plantilla definitiva) confirmada con el texto vigente: ley39-2015 art. 14.1 (versión 20151002)",
+      "texto_comprobado": "ley39-2015 art. 14.1 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "dcca518073d13f62"
+    },
+    "explicacion": "Art. 14.1 LPAC: el medio elegido por la persona para comunicarse con las Administraciones podrá ser modificado por ella en cualquier momento."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-024",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 24,
+      "reserva": false,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Están sujetos a regulación armonizada los contratos de las entidades locales:",
+    "opciones": {
+      "a": "De obras cuyo valor estimado se igual o superior a 5.382.000 euros.",
+      "b": "De suministro cuyo valor estimado sea igual o inferior a 80.000 euros.",
+      "c": "De servicios cuyo presupuesto sea igual o superior a 221.000 euros.",
+      "d": "De suministro cuyo presupuesto sea igual o inferior a 214.000 euros."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "lcsp",
+        "articulo": "20"
+      },
+      {
+        "norma": "lcsp",
+        "articulo": "21"
+      },
+      {
+        "norma": "lcsp",
+        "articulo": "22"
+      }
+    ],
+    "temas": {},
+    "estado": "obsoleta",
+    "notas": "Obsoleta: los umbrales de regulacion armonizada (arts. 20 a 22 LCSP) estan actualizados por ordenes ministeriales posteriores; el texto vigente en fuentes/leyes/lcsp fija 216.000 euros para suministros y servicios, no 221.000/214.000. Clave oficial: a). Ademas el enunciado contiene errata ('se igual'). Tribunal: pregunta no impugnada."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-025",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 25,
+      "reserva": false,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Qué tipo de intereses legítimos pueden ser defendidos por los interesados en el procedimiento administrativo?",
+    "opciones": {
+      "a": "Individuales o colectivos.",
+      "b": "Económicos o sociales.",
+      "c": "Públicos o privados.",
+      "d": "Ninguna de las anteriores es correcta."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "4",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C08",
+        "E11"
+      ],
+      "dipucadiz_admin": [
+        "E01"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave oficial (plantilla definitiva) confirmada con el texto vigente: ley39-2015 art. 4.1 (versión 20151002)",
+      "texto_comprobado": "ley39-2015 art. 4.1 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "223a2596753dbb66"
+    },
+    "explicacion": "Art. 4.1 LPAC: son interesados quienes promueven el procedimiento como titulares de derechos o intereses legítimos individuales o colectivos (y los demás supuestos de las letras b y c, también individuales o colectivos)."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-026",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 26,
+      "reserva": false,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Qué obligación tiene un determinado órgano cuando se interponga ante él un recurso de alzada contra una resolución dictada por él mismo?",
+    "opciones": {
+      "a": "Resolver el recurso",
+      "b": "Rechazarlo, perdiendo todo el derecho el recurrente",
+      "c": "Deberá remitirlo al órgano competente en 10 días",
+      "d": "Ninguna de las anteriores."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "121",
+        "apartado": "2",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E06"
+      ],
+      "dipucadiz_admin": [
+        "E09"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave oficial (plantilla definitiva) confirmada con el texto vigente: ley39-2015 art. 121.2 (versión 20151002)",
+      "texto_comprobado": "ley39-2015 art. 121.2 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "80c4928cf08468b6"
+    },
+    "explicacion": "Art. 121.2 LPAC: si el recurso de alzada se interpone ante el órgano que dictó el acto, este debe remitirlo al competente en el plazo de diez días, con su informe y copia completa del expediente."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-027",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 27,
+      "reserva": false,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Conforme al artículo 29 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, con carácter general, los contratos de suministros y de servicios de prestación sucesiva tendrán incluyendo las posibles prórrogas un plazo máximo de duración de:",
+    "opciones": {
+      "a": "Tres años.",
+      "b": "Cuatro años.",
+      "c": "Cinco años.",
+      "d": "Seis años."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "lcsp",
+        "articulo": "29",
+        "apartado": "4",
+        "version_boe": "20221224"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E08"
+      ],
+      "dipucadiz_admin": []
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave oficial (plantilla definitiva) confirmada con el texto vigente: lcsp art. 29.4 (versión 20221224)",
+      "texto_comprobado": "lcsp art. 29.4 (versión 20221224)",
+      "nivel": "normal",
+      "huella": "0fe4e61ae34f317c"
+    },
+    "explicacion": "Art. 29.4 LCSP: los contratos de suministros y de servicios de prestación sucesiva tienen un plazo máximo de duración de cinco años, incluidas las posibles prórrogas."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-028",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 28,
+      "reserva": false,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Puede la Administración declarar de oficio la nulidad de un acto administrativo que haya puesto fin a la vía administrativa o no haya sido recurrido en plazo?",
+    "opciones": {
+      "a": "Si, en cualquier momento, solamente a iniciativa propia, y previo dictamen favorable del Consejo de estado u órgano consultivo equivalente de la comunidad autónoma, si lo hubiera.",
+      "b": "Si, en cualquier momento, solamente a solicitud del interesado, y previo dictamen favorable del Consejo de estado u órgano consultivo equivalente de la comunidad autónoma, si lo hubiera.",
+      "c": "Si, en cualquier momento, por iniciativa propia, o a solicitud del interesado y previo dictamen favorable del Consejo de estado u órgano consultivo equivalente de la comunidad autónoma, si lo hubiera.",
+      "d": "No está admitida en el ordenamiento español la Revisión de oficio."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "106",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E06"
+      ],
+      "dipucadiz_admin": [
+        "E04"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave oficial (plantilla definitiva) confirmada con el texto vigente: ley39-2015 art. 106.1 (versión 20151002)",
+      "texto_comprobado": "ley39-2015 art. 106.1 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "4570aa465961edc1"
+    },
+    "explicacion": "Art. 106.1 LPAC: en cualquier momento, por iniciativa propia o a solicitud del interesado, y previo dictamen favorable del Consejo de Estado u órgano consultivo autonómico equivalente, se declara de oficio la nulidad de actos que pusieron fin a la vía administrativa o no fueron recurridos en plazo."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-029",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 29,
+      "reserva": false,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según lo establecido en el artículo 11 de la Constitución Española:",
+    "opciones": {
+      "a": "La nacionalidad española se adquiere a los dieciocho años.",
+      "b": "Ningún español de origen podrá ser privado de su nacionalidad.",
+      "c": "Los españoles de origen podrán ser privados de su nacionalidad en los supuestos establecidos en la Constitución que han de ser regulados mediante ley orgánica.",
+      "d": "Los españoles de origen podrán ser privados de su nacionalidad únicamente mediante sentencia judicial firme."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "11",
+        "version_boe": "19781229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C01"
+      ],
+      "dipucadiz_admin": [
+        "C01"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave oficial (plantilla definitiva) confirmada con el texto vigente: ce art. 11 (versión 19781229)",
+      "texto_comprobado": "ce art. 11 (versión 19781229)",
+      "nivel": "normal",
+      "huella": "835970dcb45fc0c3"
+    },
+    "explicacion": "Art. 11.2 CE: ningún español de origen podrá ser privado de su nacionalidad. La nacionalidad se adquiere según la ley (art. 11.1), no a los dieciocho años."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-030",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 30,
+      "reserva": false,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Conforme al artículo 24.3 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas en los casos de estimación por silencio administrativo, la resolución expresa del Ayuntamiento posterior a la producción del acto sólo podrá dictarse:",
+    "opciones": {
+      "a": "De ser desestimatoria del mismo.",
+      "b": "De ser confirmatoria del mismo.",
+      "c": "Sin vinculación alguna al sentido del silencio.",
+      "d": "En cualquier caso."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "24",
+        "apartado": "3",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E08"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave oficial (plantilla definitiva) confirmada con el texto vigente: ley39-2015 art. 24.3.a (versión 20151002)",
+      "texto_comprobado": "ley39-2015 art. 24.3.a (versión 20151002)",
+      "nivel": "normal",
+      "huella": "656c32078ce00598"
+    },
+    "explicacion": "Art. 24.3.a LPAC: en la estimación por silencio, la resolución expresa posterior a la producción del acto solo podrá dictarse de ser confirmatoria del mismo."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-031",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 31,
+      "reserva": false,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El Real Decreto Legislativo 5/2015 por el que se aprueba el Texto Refundido de la Ley del Estatuto básico del Empleado Público, reconoce el derecho a la inamovilidad de los:",
+    "opciones": {
+      "a": "Empleados públicos.",
+      "b": "Funcionarios públicos.",
+      "c": "Funcionarios de carrera y personal laboral fijo.",
+      "d": "Funcionarios de carrera."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "14",
+        "version_boe": "20230301"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E02"
+      ],
+      "dipucadiz_admin": [
+        "E16"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave oficial (plantilla definitiva) confirmada con el texto vigente: trebep art. 14.a (versión 20230301)",
+      "texto_comprobado": "trebep art. 14.a (versión 20230301)",
+      "nivel": "normal",
+      "huella": "5e08e369627fdf21"
+    },
+    "explicacion": "Art. 14.a TREBEP: los empleados públicos tienen derecho a la inamovilidad en la condición de funcionario de carrera; no se reconoce al personal laboral ni al resto de empleados."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-032",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 32,
+      "reserva": false,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿A que órgano corresponde el reconocimiento y liquidación de las obligaciones derivadas de compromisos de gastos legalmente adquiridos, según lo establecido en el artículo 185.2 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el Texto Refundido de la Ley Reguladora de las Haciendas Locales?",
+    "opciones": {
+      "a": "Al Pleno de la Corporación, si bien la competencia puede delegarse o desconcentrarse.",
+      "b": "Al Pleno de la Corporación, como competencias indelegables.",
+      "c": "Al Presidente de la Corporación.",
+      "d": "Al Interventor General de la Corporación."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "trlrhl",
+        "articulo": "185",
+        "apartado": "2",
+        "version_boe": "20040309"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E09"
+      ],
+      "dipucadiz_admin": [
+        "E22"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Errata de redacción en el modelo A ('A que órgano' sin tilde); el modelo B dice 'A qué órgano' con tilde. Misma pregunta en ambos modelos.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave oficial (plantilla definitiva) confirmada con el texto vigente: trlrhl art. 185.2 (versión 20040309)",
+      "texto_comprobado": "trlrhl art. 185.2 (versión 20040309)",
+      "nivel": "normal",
+      "huella": "786ce69ff1be3a27"
+    },
+    "explicacion": "Art. 185.2 TRLRHL: corresponde al presidente de la corporación el reconocimiento y liquidación de las obligaciones derivadas de compromisos de gastos legalmente adquiridos."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-033",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 33,
+      "reserva": false,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "La falta de práctica por el Ayuntamiento de aviso electrónico a la persona interesada de puesta a disposición de notificación administrativa:",
+    "opciones": {
+      "a": "Impide que la notificación sea considerada plenamente válida.",
+      "b": "No impide que la notificación sea considerada plenamente válida.",
+      "c": "Anula el procedimiento de notificación.",
+      "d": "Invalida el procedimiento de notificación."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "41",
+        "apartado": "6",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E05"
+      ],
+      "dipucadiz_admin": [
+        "E03"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave oficial (plantilla definitiva) confirmada con el texto vigente: ley39-2015 art. 41.6 (versión 20151002)",
+      "texto_comprobado": "ley39-2015 art. 41.6 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "91374f5bc45f573b"
+    },
+    "explicacion": "Art. 41.6 LPAC: la falta de práctica del aviso al dispositivo o correo electrónico del interesado no impedirá que la notificación sea considerada plenamente válida."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-034",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 34,
+      "reserva": false,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "De acuerdo con lo establecido en el artículo 55.1 de la Constitución Española, ¿cuál de los siguientes derechos no es susceptible de suspensión, cuando se acuerde la declaración del estado de excepción o de sitio en los términos previstos en la Constitución?:",
+    "opciones": {
+      "a": "El derecho a la libertad y a la seguridad reconocido en el artículo 17.",
+      "b": "El derecho a elegir libremente la residencia y a circular por el territorio nacional reconocido en el artículo 19.",
+      "c": "El derecho de asociación reconocido en el artículo 22.",
+      "d": "El derecho a la reunión pacífica y sin armas reconocido en el artículo 21."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "55",
+        "apartado": "1",
+        "version_boe": "19781229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C01"
+      ],
+      "dipucadiz_admin": [
+        "C01"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave oficial (plantilla definitiva) confirmada con el texto vigente: ce art. 55.1 (versión 19781229)",
+      "texto_comprobado": "ce art. 55.1 (versión 19781229)",
+      "nivel": "normal",
+      "huella": "c3e7fcb7c8c92c27"
+    },
+    "explicacion": "Art. 55.1 CE: pueden suspenderse los derechos de los arts. 17, 18.2 y 18.3, 19, 20.1.a y d y 20.5, 21, 28.2 y 37.2. El derecho de asociación (art. 22) no figura y no es suspendible."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-035",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 35,
+      "reserva": false,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 1 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases de Régimen Local, la autonomía del municipio",
+    "opciones": {
+      "a": "Es superior a la de las provincias e islas.",
+      "b": "Depende de lo que dispongan los Estatutos de las Comunidades Autónomas.",
+      "c": "Es idéntica a la de las provincias e islas.",
+      "d": "No está garantizada por la Constitución, pero sí por la Ley 7/1985, de 2 de abril, Reguladora de las Bases de Régimen Local."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "1",
+        "version_boe": "19850403"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C05"
+      ],
+      "dipucadiz_admin": [
+        "C06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave oficial (plantilla definitiva) confirmada con el texto vigente: lbrl art. 1.2 (versión 19850403)",
+      "texto_comprobado": "lbrl art. 1.2 (versión 19850403)",
+      "nivel": "normal",
+      "huella": "5846ee8be225f3ec"
+    },
+    "explicacion": "Art. 1.2 LBRL: la Provincia y, en su caso, la Isla gozan de idéntica autonomía que el Municipio para la gestión de los intereses respectivos. La autonomía local está además garantizada por la Constitución (arts. 137 y 140)."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-036",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 36,
+      "reserva": false,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Conforme al artículo 44 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, cuando las personas interesadas en un procedimiento tramitado por el Ayuntamiento de San Fernando sean desconocidas, la notificación se hará en todo caso por medio de un anuncio publicado en:",
+    "opciones": {
+      "a": "El Boletín Oficial de la Junta de Andalucía.",
+      "b": "El tablón electrónico de anuncios del Ayuntamiento.",
+      "c": "El Boletín Oficial del Estado.",
+      "d": "El Boletín Oficial de la Provincia de Cádiz."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "44",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E05"
+      ],
+      "dipucadiz_admin": [
+        "E03"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave oficial (plantilla definitiva) confirmada con el texto vigente: ley39-2015 art. 44 (versión 20151002)",
+      "texto_comprobado": "ley39-2015 art. 44 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "d6afc0e6dc1aae93"
+    },
+    "explicacion": "Art. 44 LPAC: si los interesados son desconocidos, se ignora el lugar de notificación o no pudo practicarse, la notificación se hace por anuncio en el Boletín Oficial del Estado. La publicación previa en otros boletines o tablones es facultativa."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-037",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 37,
+      "reserva": false,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según lo establecido en el artículo 123.2 de la Constitución Española, el Presidente del Tribunal Supremo:",
+    "opciones": {
+      "a": "Será nombrado por el Presidente del Gobierno, a propuesta de las Cortes Generales.",
+      "b": "Será nombrado por el Rey, a propuesta del Consejo General del Poder Judicial, en la forma que determine la ley.",
+      "c": "Será nombrado por el Rey, a propuesta de las Cortes Generales.",
+      "d": "Será nombrado por el Presidente de los Diputados, a propuesta de las Cortes Generales."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "123",
+        "apartado": "2",
+        "version_boe": "19781229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C02"
+      ],
+      "dipucadiz_admin": [
+        "C03"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave oficial (plantilla definitiva) confirmada con el texto vigente: ce art. 123.2 (versión 19781229)",
+      "texto_comprobado": "ce art. 123.2 (versión 19781229)",
+      "nivel": "normal",
+      "huella": "ac0912759c695247"
+    },
+    "explicacion": "Art. 123.2 CE: el Presidente del Tribunal Supremo será nombrado por el Rey, a propuesta del Consejo General del Poder Judicial, en la forma que determine la ley."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-038",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 38,
+      "reserva": false,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Conforme a lo establecido en el artículo 140 de la Constitución Española, el gobierno y administración de los municipios corresponde:",
+    "opciones": {
+      "a": "Al Alcalde.",
+      "b": "Al Pleno de los Ayuntamientos integrado por los Concejales.",
+      "c": "A sus respectivos Ayuntamientos, integrados por los Alcaldes y los Concejales.",
+      "d": "A las Diputaciones Provinciales."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "140",
+        "version_boe": "19781229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C05"
+      ],
+      "dipucadiz_admin": [
+        "C06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave oficial (plantilla definitiva) confirmada con el texto vigente: ce art. 140 (versión 19781229)",
+      "texto_comprobado": "ce art. 140 (versión 19781229)",
+      "nivel": "normal",
+      "huella": "b6d3170d9240b1d0"
+    },
+    "explicacion": "Art. 140 CE: el gobierno y administración de los municipios corresponde a sus respectivos Ayuntamientos, integrados por los Alcaldes y los Concejales."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-039",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 39,
+      "reserva": false,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Conforme al artículo 107.2 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, la declaración de lesividad de los actos anulables no podrá adoptarse:",
+    "opciones": {
+      "a": "Una vez transcurrido un año desde que se dictó el acto administrativo.",
+      "b": "Una vez transcurridos tres años desde que se dictó el acto administrativo.",
+      "c": "Una vez transcurridos cuatro años desde que se dictó el acto administrativo.",
+      "d": "Una vez transcurridos tres años desde que se dictó el acto administrativo."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "107",
+        "apartado": "2"
+      }
+    ],
+    "temas": {},
+    "estado": "anulada",
+    "notas": "Anulada por el tribunal al estimar alegaciones (plantilla definitiva 22/01/2024; sustituida por la reserva 3): las opciones b) y d) son identicas. La plantilla provisional daba como correcta la opcion c). El art. 107.2 de la Ley 39/2015 fija cuatro anos. No se usa en el banco de estudio."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-040",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 40,
+      "reserva": false,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "De acuerdo con lo establecido en el artículo 108 de la Constitución Española, el Gobierno responde solidariamente en su gestión política:",
+    "opciones": {
+      "a": "Ante el Congreso de los Diputados.",
+      "b": "Ante el Tribunal Constitucional.",
+      "c": "Ante el Senado y los Parlamentos autonómicos.",
+      "d": "Ante el Tribunal de Cuentas"
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "108",
+        "version_boe": "19781229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C02"
+      ],
+      "dipucadiz_admin": [
+        "C03"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave oficial (plantilla definitiva) confirmada con el texto vigente: ce art. 108 (versión 19781229)",
+      "texto_comprobado": "ce art. 108 (versión 19781229)",
+      "nivel": "normal",
+      "huella": "c6aef638c0094e17"
+    },
+    "explicacion": "Art. 108 CE: el Gobierno responde solidariamente en su gestión política ante el Congreso de los Diputados."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-041",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 41,
+      "reserva": false,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Conforme al artículo 122.2 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, el plazo máximo para dictar y notificar la resolución del recurso de alzada será:",
+    "opciones": {
+      "a": "De un mes",
+      "b": "De cuatro meses.",
+      "c": "De tres meses",
+      "d": "De dos meses."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "122",
+        "apartado": "2",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E06"
+      ],
+      "dipucadiz_admin": [
+        "E09"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave oficial (plantilla definitiva) confirmada con el texto vigente: ley39-2015 art. 122.2 (versión 20151002)",
+      "texto_comprobado": "ley39-2015 art. 122.2 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "6fa9bf0a77376ce0"
+    },
+    "explicacion": "Art. 122.2 LPAC: el plazo máximo para dictar y notificar la resolución del recurso de alzada es de tres meses; transcurrido sin resolución, se puede entender desestimado."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-042",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 42,
+      "reserva": false,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "En el artículo 25.2 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Locales, entre las materias citadas por el referido precepto en las que el Municipio ejercerá, en todo caso, como competencias propias en los términos de la legislación del Estado y de las Comunidades Autónomas, no aparece:",
+    "opciones": {
+      "a": "Promoción de la cultura y equipamientos culturales.",
+      "b": "Información y promoción de la actividad turística de interés y ámbito local.",
+      "c": "Protección de la salubridad pública.",
+      "d": "Políticas de integración de inmigrantes."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "25",
+        "apartado": "2",
+        "version_boe": "20261003"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C07"
+      ],
+      "dipucadiz_admin": [
+        "C08"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Errata de redaccion en el enunciado ('Regimen Locales'). La clave (d) sigue siendo correcta con la redaccion vigente del art. 25.2 LBRL (modificado por BOE-A-2026-20528, que anade materias p y q), por eso no se marca obsoleta; revisar en el verificador.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave oficial (plantilla definitiva) confirmada con el texto vigente: lbrl art. 25.2 (versión 20261003; las nuevas letras p y q no afectan; las letras a, h, j y m ya existían en la redacción vigente en 2023)",
+      "texto_comprobado": "lbrl art. 25.2 (versión 20261003; las nuevas letras p y q no afectan; las letras a, h, j y m ya existían en la redacción vigente en 2023)",
+      "nivel": "normal",
+      "huella": "aecab65945e507e2"
+    },
+    "explicacion": "Art. 25.2 LBRL: figuran la cultura y equipamientos culturales (letra m), la información y promoción turística (h) y la salubridad pública (j). Las políticas de integración de inmigrantes no se enumeran, por lo que no aparecen en el precepto. La reforma de 2026 solo añadió las letras p y q."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-043",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 43,
+      "reserva": false,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según se establece en el artículo 46.2.a) de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local:",
+    "opciones": {
+      "a": "El Pleno celebra sesión extraordinaria cuando así lo decida el Presidente o lo solicite la cuarta parte, al menos, del número legal de miembros de la Corporación, sin que ningún concejal pueda solicitar más de tres anualmente.",
+      "b": "El Pleno celebra sesión extraordinaria cuando así lo decida el Presidente o lo solicite la tercera parte, al menos, del número legal de miembros de la Corporación, sin que ningún concejal pueda solicitar más de tres anualmente.",
+      "c": "El Pleno celebra sesión extraordinaria cuando así lo decida el Presidente o lo solicite la tercera parte, al menos, del número legal de miembros de la Corporación, sin que ningún concejal pueda solicitar más de seis anualmente.",
+      "d": "El Pleno celebra sesión extraordinaria cuando así lo decida el Presidente o lo solicite la tercera parte, al menos, del número legal de miembros de la Corporación, sin que ningún concejal pueda solicitar más de tres en los cuatro años de mandato."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "46",
+        "apartado": "2",
+        "version_boe": "20200401"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E07"
+      ],
+      "dipucadiz_admin": [
+        "E13"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave oficial (plantilla definitiva) confirmada con el texto vigente: lbrl art. 46.2.a (versión 20200401)",
+      "texto_comprobado": "lbrl art. 46.2.a (versión 20200401)",
+      "nivel": "normal",
+      "huella": "d91b608dcacc0757"
+    },
+    "explicacion": "Art. 46.2.a LBRL: el Pleno celebra sesión extraordinaria cuando lo decida el Presidente o lo solicite la cuarta parte, al menos, del número legal de miembros, sin que ningún concejal pueda solicitar más de tres anualmente."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-044",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 44,
+      "reserva": false,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Conforme al artículo 125.1 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, el órgano competente para la resolución del recurso extraordinario de revisión será:",
+    "opciones": {
+      "a": "El órgano administrativo que dictó el acto recurrido.",
+      "b": "El órgano administrativo superior jerárquico del que dictó el acto recurrido.",
+      "c": "El órgano administrativo designado reglamentariamente como competente para la resolución.",
+      "d": "El órgano competente del orden jurisdiccional administrativo."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "125",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E06"
+      ],
+      "dipucadiz_admin": [
+        "E09"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave oficial (plantilla definitiva) confirmada con el texto vigente: ley39-2015 art. 125.1 (versión 20151002)",
+      "texto_comprobado": "ley39-2015 art. 125.1 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "3572b52b9b49bf9b"
+    },
+    "explicacion": "Art. 125.1 LPAC: el recurso extraordinario de revisión se interpone ante el órgano administrativo que dictó el acto, que también es el competente para resolverlo."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-045",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 45,
+      "reserva": false,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Conforme al artículo 95.1 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, en un procedimiento iniciado a solicitud de una persona interesada, cuando su paralización se produzca por causa imputable a la misma, la Administración le advertirá que se producirá la caducidad de dicho procedimiento:",
+    "opciones": {
+      "a": "Transcurridos dos meses.",
+      "b": "Transcurrido un mes.",
+      "c": "Transcurridos tres meses.",
+      "d": "Transcurridos 15 días."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "95",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E08"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave oficial (plantilla definitiva) confirmada con el texto vigente: ley39-2015 art. 95.1 (versión 20151002)",
+      "texto_comprobado": "ley39-2015 art. 95.1 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "35fab395d900a389"
+    },
+    "explicacion": "Art. 95.1 LPAC: si el procedimiento iniciado a solicitud del interesado se paraliza por causa imputable a él, la Administración le advertirá de que, transcurridos tres meses, se producirá la caducidad."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-046",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 46,
+      "reserva": false,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "De acuerdo con las reglas establecidas en el artículo 46.2 de la Ley 7/1985 de 2 de abril a las que deberá ajustarse el funcionamiento del Pleno, indique cuál de las siguientes afirmaciones no es cierta:",
+    "opciones": {
+      "a": "La ausencia de uno o varios Concejales o Diputados, una vez iniciada la deliberación del asunto, equivale, a efectos de la votación correspondiente, al voto en contra.",
+      "b": "En el caso de votaciones con resultado de empate, se efectuará una nueva votación, y si persistiera el empate, decidiría el voto de calidad del Presidente.",
+      "c": "En todo caso, se requiere la asistencia del Presidente y del Secretario de la Corporación o de quienes legalmente les sustituyan.",
+      "d": "La adopción de acuerdos se produce mediante votación ordinaria, salvo que el Pleno acuerde, para un caso concreto, la votación nominal."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "46",
+        "apartado": "2",
+        "version_boe": "20200401"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E07"
+      ],
+      "dipucadiz_admin": [
+        "E13"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave oficial (plantilla definitiva) confirmada con el texto vigente: lbrl art. 46.2.c y d (versión 20200401)",
+      "texto_comprobado": "lbrl art. 46.2.c y d (versión 20200401)",
+      "nivel": "normal",
+      "huella": "07a927ee374ebd88"
+    },
+    "explicacion": "Art. 46.2.d LBRL: la ausencia de concejales una vez iniciada la deliberación equivale, a efectos de la votación, a la abstención, no al voto en contra. Las demás afirmaciones son literales de los arts. 46.2.c y 46.2.d."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-047",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 47,
+      "reserva": false,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "La Junta de Gobierno Local se integra:",
+    "opciones": {
+      "a": "Por el Alcalde y un número de concejales no superior al tercio del número legal de miembros, nombrados y separados libremente por aquél.",
+      "b": "Por el Alcalde y un número de concejales no superior al tercio del número legal, nombrados y separados libremente por el Pleno.",
+      "c": "Por el Alcalde y un número de concejales no superior al tercio del número legal de miembros designados por el Pleno respetando la proporcionalidad de los grupos municipales.",
+      "d": "Por el Alcalde y un número de concejales que podrá ser superior al tercio del número legal de miembros que son designados por el Pleno."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "23",
+        "version_boe": "20031217"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C07"
+      ],
+      "dipucadiz_admin": [
+        "C08"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave oficial (plantilla definitiva) confirmada con el texto vigente: lbrl art. 23.1 (versión 20031217)",
+      "texto_comprobado": "lbrl art. 23.1 (versión 20031217)",
+      "nivel": "normal",
+      "huella": "ed6470917e7bb74f"
+    },
+    "explicacion": "Art. 23.1 LBRL: la Junta de Gobierno Local se integra por el Alcalde y un número de concejales no superior al tercio del número legal, nombrados y separados libremente por aquel, dando cuenta al Pleno."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-048",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 48,
+      "reserva": false,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "No es un derecho de las personas en materia de protección de datos previsto en la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales:",
+    "opciones": {
+      "a": "Derecho a la limitación del tratamiento.",
+      "b": "Derecho a la portabilidad.",
+      "c": "Derecho a la conexión electrónica.",
+      "d": "Derecho de rectificación."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "lopdgdd",
+        "articulo": "14",
+        "version_boe": "20181206"
+      },
+      {
+        "norma": "lopdgdd",
+        "articulo": "16",
+        "version_boe": "20181206"
+      },
+      {
+        "norma": "lopdgdd",
+        "articulo": "17",
+        "version_boe": "20181206"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E13"
+      ],
+      "dipucadiz_admin": [
+        "E26"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave oficial (plantilla definitiva) confirmada con el texto vigente: lopdgdd arts. 14, 16 y 17 (versión 20181206); no existe derecho a la conexión electrónica",
+      "texto_comprobado": "lopdgdd arts. 14, 16 y 17 (versión 20181206); no existe derecho a la conexión electrónica",
+      "nivel": "normal",
+      "huella": "1a34f6f5d4c6df4e"
+    },
+    "explicacion": "Los derechos de rectificación (art. 14), limitación del tratamiento (art. 16) y portabilidad (art. 17) están regulados en el Título III de la LOPDGDD. La ley no reconoce un «derecho a la conexión electrónica» entre los derechos de protección de datos."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-049",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 49,
+      "reserva": false,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 44 del Estatuto de Autonomía de Andalucía, todas las actuaciones de las Administraciones andaluzas en materia competencial se regirán por los principios de:",
+    "opciones": {
+      "a": "Sometimiento pleno a la ley y el derecho.",
+      "b": "Transparencia.",
+      "c": "Servir con objetividad el interés general.",
+      "d": "Eficacia, proximidad y coordinación entre las Administraciones responsables."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "eaa",
+        "articulo": "44",
+        "version_boe": "20070320"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C04"
+      ],
+      "dipucadiz_admin": [
+        "C05"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave oficial (plantilla definitiva) confirmada con el texto vigente: eaa art. 44 (versión 20070320)",
+      "texto_comprobado": "eaa art. 44 (versión 20070320)",
+      "nivel": "normal",
+      "huella": "be43f5892a3a8242"
+    },
+    "explicacion": "Art. 44 Estatuto de Autonomía de Andalucía: las actuaciones de las Administraciones andaluzas en materia competencial se rigen por los principios de eficacia, proximidad y coordinación entre las Administraciones responsables."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-050",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 50,
+      "reserva": false,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Cuál de estos derechos tiene el interesado, según el artículo 53 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas?",
+    "opciones": {
+      "a": "A interponer recursos ante la Comunidad Autónoma en caso de silencio de la Administración municipal a la que se haya dirigido.",
+      "b": "A que los actos administrativos no se ejecuten mediante compulsión directa sobre la persona.",
+      "c": "A abonar en metálico el importe de las sanciones impuestas.",
+      "d": "A actuar asistidos de asesor cuando lo consideren conveniente en defensa de sus intereses."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "53",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C08",
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave oficial (plantilla definitiva) confirmada con el texto vigente: ley39-2015 art. 53.1.g (versión 20151002)",
+      "texto_comprobado": "ley39-2015 art. 53.1.g (versión 20151002)",
+      "nivel": "normal",
+      "huella": "16762142c7a953d0"
+    },
+    "explicacion": "Art. 53.1.g LPAC: el interesado tiene derecho a actuar asistido de asesor cuando lo considere conveniente en defensa de sus intereses."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-R001",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 1,
+      "reserva": true,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Qué derechos tienen las personas en sus relaciones con las Administraciones Públicas, según el artículo 13 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas?",
+    "opciones": {
+      "a": "Cualquier derecho que se reconozca a una persona con capacidad jurídica.",
+      "b": "A ser asistidos en el uso de medios electrónicos en sus relaciones con entidades privadas.",
+      "c": "A no abonar ninguna tasa o precio excesivo por la prestación de servicios.",
+      "d": "A comunicarse con las Administraciones Públicas a través de un Punto de Acceso General electrónico de la Administración."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "13",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C08"
+      ],
+      "dipucadiz_admin": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Reserva 1: el tribunal la incorporo como ordinaria evaluable en sustitucion de la pregunta 7 anulada.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave oficial (plantilla definitiva) confirmada con el texto vigente: ley39-2015 art. 13.a (versión 20151002)",
+      "texto_comprobado": "ley39-2015 art. 13.a (versión 20151002)",
+      "nivel": "normal",
+      "huella": "44eff2eaf97e3824"
+    },
+    "explicacion": "Art. 13.a LPAC: las personas tienen derecho a comunicarse con las Administraciones a través de un Punto de Acceso General electrónico. La asistencia en medios electrónicos se refiere a las Administraciones (13.b), no a entidades privadas."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-R002",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 2,
+      "reserva": true,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Un cementerio es:",
+    "opciones": {
+      "a": "Bien comunal.",
+      "b": "Bien de dominio público, uso público.",
+      "c": "Bien de dominio público, servicio público.",
+      "d": "Bien patrimonial."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "rbel",
+        "articulo": "4",
+        "version_boe": "19860707"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E10"
+      ],
+      "dipucadiz_admin": [
+        "E15"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Reserva 2: el tribunal la incorporo como ordinaria evaluable en sustitucion de la pregunta 13 anulada.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave oficial (plantilla definitiva) confirmada con el texto vigente: rbel art. 4 (versión 19860707)",
+      "texto_comprobado": "rbel art. 4 (versión 19860707)",
+      "nivel": "normal",
+      "huella": "43d8dfc4c67bddd2"
+    },
+    "explicacion": "Art. 4 RBEL: son bienes de servicio público los destinados directamente al cumplimiento de fines públicos de las Entidades locales, como mataderos, mercados, hospitales, escuelas o cementerios; son bienes de dominio público, servicio público."
+  },
+  {
+    "id": "OF-SANFER-AUX-2023-E1-R003",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de San Fernando",
+      "plaza": "Auxiliar Administrativo (12 plazas)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "A",
+      "numero": 3,
+      "reserva": true,
+      "url": "https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf",
+      "archivo": "sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Conforme al artículo 28.6 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, las copias que aporten las personas interesadas al procedimiento administrativo tendrán eficacia:",
+    "opciones": {
+      "a": "Exclusivamente en el ámbito de la actividad de las Administraciones Públicas.",
+      "b": "Exclusivamente en el ámbito de la actividad del sector público.",
+      "c": "Exclusivamente en el ámbito de la actividad de las Corporaciones de Derecho Público.",
+      "d": "Exclusivamente en el ámbito de la actividad de cualesquiera organismos públicos y entidades de derecho público vinculados o dependientes de las Administraciones Públicas."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "28",
+        "apartado": "6",
+        "version_boe": "20181206"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E03"
+      ],
+      "dipucadiz_admin": [
+        "E06"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Reserva 3: el tribunal la incorporo como ordinaria evaluable en sustitucion de la pregunta 39 anulada.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave oficial (plantilla definitiva) confirmada con el texto vigente: ley39-2015 art. 28.6 (versión 20181206)",
+      "texto_comprobado": "ley39-2015 art. 28.6 (versión 20181206)",
+      "nivel": "normal",
+      "huella": "5ad14541902c5b2d"
+    },
+    "explicacion": "Art. 28.6 LPAC: las copias que aporten los interesados tendrán eficacia exclusivamente en el ámbito de la actividad de las Administraciones Públicas."
+  }
+]

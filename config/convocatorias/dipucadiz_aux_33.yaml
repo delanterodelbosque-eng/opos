@@ -1,0 +1,27 @@
+# Convocatoria anterior (examen realizado el 06/06/2026). Sirve como referencia de estilo y formato.
+id: dipucadiz_aux_33
+organismo: Diputación Provincial de Cádiz
+plaza: Auxiliar Administrativo/a
+grupo: C2
+plazas: 33   # OEP 2020 (9), 2021 (6), 2022 (18)
+estado: en trámite (1er ejercicio realizado el 06/06/2026)
+bases:
+  url: https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/01.-Convocatoria-de-plazas-y-bases-especificas.pdf
+verificado_contra_bases: false
+
+normativa:
+  criterio: vigente_examen        # VERIFICAR en las bases
+  fecha_examen: null
+  cita_bases: null
+ejercicios:
+  - id: 1
+    tipo: test
+    preguntas: 50
+    reserva: 10
+    opciones: 4
+    minutos: 60
+    temas: todos
+    puntuacion: {acierto: 0.20, error: -0.05, blanco: 0}   # según el edicto de diseño y metodología del 1er ejercicio
+    nota_minima: 5
+    escala: [0, 10]
+temas: pendiente   # extraer del anexo de sus bases si se quiere simular esta convocatoria

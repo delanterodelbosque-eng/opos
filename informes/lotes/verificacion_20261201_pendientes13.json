@@ -1,0 +1,165 @@
+[
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-067",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Resuelta desde el texto: la irretroactividad esta en el art. 26 Ley 40/2015 (art. 25 legalidad, 27 tipicidad, 28 responsabilidad). Coincide con la clave b.",
+   "texto_comprobado": "ley40-2015 art. 26 (version 20151002)"
+  },
+  "explicacion": "El principio de irretroactividad de la potestad sancionadora se recoge en el art. 26 de la Ley 40/2015.",
+  "explicacion_opciones": {
+   "a": "El art. 25 regula el principio de legalidad, no la irretroactividad.",
+   "c": "El art. 27 regula el principio de tipicidad.",
+   "d": "El art. 28 regula la responsabilidad."
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-068",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 30.3 Ley 40/2015: la prescripcion de sanciones se cuenta desde el dia siguiente a aquel en que sea ejecutable la resolucion o haya transcurrido el plazo para recurrirla. Coincide con la clave b.",
+   "texto_comprobado": "ley40-2015 art. 30.3 (version 20151002)"
+  },
+  "explicacion": "Segun el art. 30.3 de la Ley 40/2015, el plazo de prescripcion de las sanciones comienza desde el dia siguiente a aquel en que sea ejecutable la resolucion sancionadora o haya transcurrido el plazo para recurrirla.",
+  "explicacion_opciones": {
+   "a": "Falta 'siguiente': el computo empieza el dia siguiente, no el mismo dia (art. 30.3).",
+   "c": "La ley no habla de 'primer dia habil siguiente' sino del dia siguiente (art. 30.3).",
+   "d": "Hay una respuesta correcta: la b) reproduce el art. 30.3."
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-088",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 52 TREBEP: el Codigo de Conducta esta 'configurado por los principios eticos y de conducta regulados en los articulos siguientes'. Coincide con la clave b.",
+   "texto_comprobado": "trebep art. 52 (version 20151031)"
+  },
+  "explicacion": "El art. 52 TREBEP dice que el Codigo de Conducta de los empleados publicos esta configurado por los principios eticos y de conducta regulados en los articulos siguientes (arts. 53 y 54).",
+  "explicacion_opciones": {
+   "a": "Velar por los intereses generales es un deber del empleado publico, no lo que configura el Codigo de Conducta (art. 52).",
+   "c": "La buena fe y la confianza legitima no aparecen en el art. 52 como lo que configura el Codigo.",
+   "d": "La actuacion administrativa no es lo que configura el Codigo de Conducta segun el art. 52."
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-096",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 63 TREBEP: la jubilacion total es causa de perdida (letra c). La separacion del servicio y la inhabilitacion solo lo son si tienen caracter firme; la excedencia voluntaria no figura. Clave c correcta y unica.",
+   "texto_comprobado": "trebep art. 63 (version 20151031)"
+  },
+  "explicacion": "El art. 63 TREBEP incluye entre las causas de perdida de la condicion de funcionario de carrera la jubilacion total del funcionario (letra c).",
+  "explicacion_opciones": {
+   "a": "La separacion del servicio solo causa perdida si la sancion tiene caracter firme (art. 63.d).",
+   "b": "La inhabilitacion absoluta o especial solo causa perdida si tiene caracter firme (art. 63.e).",
+   "d": "La excedencia voluntaria por interes particular es una situacion administrativa, no causa de perdida (art. 63)."
+  }
+ },
+ {
+  "id": "OF-JEREZ-ADMINT-2021-E1-R043",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 61.6 TREBEP: solo en virtud de ley podra aplicarse, con caracter excepcional, el sistema de concurso. Clave a correcta.",
+   "texto_comprobado": "trebep art. 61.6 (version 20151031)"
+  },
+  "explicacion": "Segun el art. 61.6 TREBEP, los sistemas selectivos de funcionarios de carrera son la oposicion y el concurso-oposicion; solo en virtud de ley puede aplicarse, con caracter excepcional, el concurso.",
+  "explicacion_opciones": {
+   "b": "La oposicion es sistema ordinario y no requiere ley (art. 61.6).",
+   "c": "El concurso-oposicion es sistema ordinario y no requiere ley (art. 61.6)."
+  }
+ },
+ {
+  "id": "OF-JEREZ-ADMINT-2021-E1-R044",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 32 bis.2.b LPRL: recursos preventivos incluyen miembros del servicio de prevencion propio. Clave b correcta. Nota: la referencia indica apartado 4, pero el contenido esta en el apartado 2; conviene corregir la referencia.",
+   "texto_comprobado": "lprl art. 32 bis.2 (version 20031213)"
+  },
+  "explicacion": "El art. 32 bis.2.b LPRL considera recursos preventivos a uno o varios miembros del servicio de prevencion propio de la empresa.",
+  "explicacion_opciones": {
+   "a": "No existe 'servicio de proteccion propio' en la LPRL; son servicios de prevencion (art. 32 bis.2).",
+   "c": "La ley habla de servicios de prevencion ajenos concertados, no de 'proteccion externo' (art. 32 bis.2.c)."
+  }
+ },
+ {
+  "id": "OF-JEREZ-ADM-2023-E1-029",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 9.1.5.a RSCL: licencias para actividades personales se otorgan o deniegan en el plazo de un mes (dos meses para nueva construccion, grandes establecimientos). Clave c correcta. Archivo local version 19550715.",
+   "texto_comprobado": "rscl art. 9.1.5 (version 19550715)"
+  },
+  "explicacion": "Segun el art. 9.1, regla 5.a, RSCL, las licencias para el ejercicio de actividades personales habran de otorgarse o denegarse en el plazo de un mes.",
+  "explicacion_opciones": {
+   "a": "Dos meses es el plazo para licencias de nueva construccion o reforma de edificios, grandes establecimientos, etc. (art. 9.1.5.a).",
+   "b": "Veinte dias no es plazo previsto en el art. 9.1.5.a."
+  }
+ },
+ {
+  "id": "OF-JEREZ-ADM-2023-E1-030",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 85 bis.1.a LBRL: creacion, modificacion, refundicion y supresion de OOAA y EPE locales corresponde al Pleno. Clave b correcta.",
+   "texto_comprobado": "lbrl art. 85 bis.1.a (version 20031217)"
+  },
+  "explicacion": "El art. 85 bis.1.a LBRL atribuye al Pleno la creacion, modificacion, refundicion y supresion de organismos autonomos locales y entidades publicas empresariales locales, y la aprobacion de sus estatutos.",
+  "explicacion_opciones": {
+   "a": "La Junta de Gobierno no tiene esta competencia; es del Pleno (art. 85 bis.1.a).",
+   "c": "El Presidente (Alcalde) no es el competente; lo es el Pleno (art. 85 bis.1.a)."
+  }
+ },
+ {
+  "id": "OF-JEREZ-ADM-2023-E1-061",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 25.2 Ley 40/2015: el ejercicio de la potestad sancionadora corresponde a los organos que la tengan expresamente atribuida por disposicion de rango legal o reglamentario. a) contradice art. 26.2; c) contradice art. 25.1 y 27 (rango de Ley). Clave b correcta.",
+   "texto_comprobado": "ley40-2015 art. 25.2 (version 20151002)"
+  },
+  "explicacion": "El art. 25.2 de la Ley 40/2015 dice que el ejercicio de la potestad sancionadora corresponde a los organos administrativos que la tengan expresamente atribuida por disposicion de rango legal o reglamentario.",
+  "explicacion_opciones": {
+   "a": "Las disposiciones sancionadoras favorables si tienen efecto retroactivo (art. 26.2).",
+   "c": "Las infracciones se tipifican por norma con rango de ley, no reglamentaria (arts. 25.1 y 27.1)."
+  }
+ },
+ {
+  "id": "OF-JEREZ-ADM-2023-E2-002",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Resuelta del texto: art. 59.1 TREBEP, cupo no inferior al siete por ciento. La mencion a 2018 no altera la respuesta (se pregunta por el cupo que fija el Estatuto). Clave b correcta.",
+   "texto_comprobado": "trebep art. 59.1 (version 20151031)"
+  },
+  "explicacion": "El art. 59.1 TREBEP reserva en las ofertas de empleo publico un cupo no inferior al siete por ciento de las vacantes para personas con discapacidad.",
+  "explicacion_opciones": {
+   "a": "El 2 % es el objetivo de efectivos totales y la reserva para discapacidad intelectual, no el cupo (art. 59.1).",
+   "c": "El cupo minimo es el 7 %, no el 5 % (art. 59.1)."
+  }
+ },
+ {
+  "id": "OF-JEREZ-ADM-2023-E2-006",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 35.2 LPRL: de 1.001 a 2.000 trabajadores, 5 Delegados de Prevencion; 1.600 entra en ese tramo. Clave b correcta.",
+   "texto_comprobado": "lprl art. 35.2 (version 19951110)"
+  },
+  "explicacion": "Con 1.600 trabajadores se aplica el tramo de 1.001 a 2.000 del art. 35.2 LPRL: 5 Delegados de Prevencion.",
+  "explicacion_opciones": {
+   "a": "4 Delegados corresponde al tramo de 501 a 1.000 trabajadores.",
+   "c": "6 Delegados corresponde al tramo de 2.001 a 3.000 trabajadores."
+  }
+ },
+ {
+  "id": "OF-JEREZ-ADM-2023-E1-062",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "Art. 28.3 Ley 40/2015 da como correcta la a) (clave definitiva a tras estimar la reclamacion; c invierte infracciones/sanciones). Duda: la b) 'de forma solidaria' no contradice la ley y es una version abreviada defendible; ademas el enunciado dice 'disposicion legal' y la ley 'norma con rango de Ley'. Posible doble opcion defendible; que decida un modelo superior.",
+   "texto_comprobado": "ley40-2015 art. 28.3 (version 20151002)"
+  }
+ },
+ {
+  "id": "OF-JEREZ-ADM-2023-E2-R002",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "El art. 67.3 TREBEP (version 20151031) no fija plazo de antelacion para solicitar la prolongacion; remite a las leyes de funcion publica de desarrollo (no estan en fuentes/ y el enunciado no indica cual aplica a Jerez). La clave 'dos meses' no es comprobable con las fuentes; si no se incorpora la norma que lo establezca, procede rechazarla.",
+   "texto_comprobado": "trebep art. 67.3 (version 20151031)"
+  }
+ }
+]

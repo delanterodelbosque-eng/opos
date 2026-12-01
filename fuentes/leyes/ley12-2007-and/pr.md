@@ -1,0 +1,64 @@
+---
+norma: ley12-2007-and
+boe_id: BOE-A-2008-2492
+bloque: pr
+titulo: [preambulo]
+fecha_version: 20071218
+norma_modificadora: BOE-A-2008-2492
+url: https://www.boe.es/buscar/act.php?id=BOE-A-2008-2492#pr
+---
+EL PRESIDENTE DE LA JUNTA DE ANDALUCÍA
+
+A todos los que la presente vieren, sabed que el Parlamento de Andalucía ha aprobado y yo, en nombre del Rey y por la autoridad que me confieren la Constitución y el Estatuto de Autonomía, promulgo y ordeno la publicación de la siguiente ley para la promoción de la igualdad de género en Andalucía.
+
+EXPOSICIÓN DE MOTIVOS
+
+I
+
+La presente Ley para la Promoción de la Igualdad de Género en Andalucía tiene como objetivo la consecución de la igualdad real y efectiva entre mujeres y hombres. La superación de la desigualdad por razón de género ha sido impulsada de manera extraordinaria, si se analiza desde una perspectiva histórica, desde la segunda mitad del siglo pasado.
+
+Los pronunciamientos para la eliminación de todas las formas de discriminación hacia la mujer, en el marco de la Organización de las Naciones Unidas, vienen conformados por la Declaración sobre la Eliminación de la Discriminación contra la Mujer de 1967, la Convención para la Eliminación de Todas las Formas de Discriminación contra la Mujer de 1979 y el Comité para la Eliminación de la Discriminación contra la Mujer que tiene como función vigilar la aplicación de la Convención por los Estados que la han suscrito; entre ellos, España. En la Convención se declara que la discriminación contra las mujeres vulnera los principios de igualdad de derechos y de respeto a la dignidad humana, dificultando la plena participación de las mujeres en la vida política, social, económica y cultural.
+
+En esta línea, las cuatro conferencias mundiales sobre la mujer celebradas en el marco de la Organización de las Naciones Unidas –la primera de ellas celebrada en México en el año 1975, y las posteriores: Copenhague 1980, Nairobi 1985 y Pekín 1995–, han contribuido a situar la causa de la igualdad de género en primera línea del debate mundial. La Declaración y la Plataforma de Acción de la IV Conferencia Mundial sobre la Mujer de 1995 han establecido las dos estrategias fundamentales para el desarrollo eficaz de las políticas de igualdad de mujeres y hombres, la transversalidad de género y la representación equilibrada.
+
+II
+
+En el ámbito de la Unión Europea han sido numerosas las directivas, recomendaciones, resoluciones y decisiones relativas a la igualdad de trato y oportunidades entre mujeres y hombres, habiéndose desarrollado igualmente diversos programas de acción comunitaria para la igualdad de oportunidades. El Tratado de Amsterdam, aprobado por el Consejo Europeo de Amsterdam el 16 y 17 de junio de 1997, en sus modificaciones al Tratado de Roma de 25 de marzo de 1957, constitutivo de la Comunidad Europea, incluye en su artículo 2 una referencia específica a la igualdad entre el hombre y la mujer como misión de la Comunidad. Igualmente, en el apartado 2 del artículo 3 se incorpora el objetivo de eliminar las desigualdades entre el hombre y la mujer y promover su igualdad, que deberá inspirar todas las acciones y políticas comunitarias. También hay que destacar que los artícu­los 20 y 21 de la Carta de Derechos Fundamentales de la Unión Europea establecen tanto el principio de igualdad ante la ley como la prohibición de discriminación. Además, la Carta contiene un artículo específico, el 23, dedicado a la igualdad entre mujeres y hombres y a las acciones positivas como medidas compatibles con la igualdad de trato. Asimismo, se han aprobado normas comunitarias específicas, como la Directiva 2002/73/CE del Parlamento Europeo y del Consejo, de 23 de septiembre de 2002, relativa a la aplicación del principio de igualdad de trato entre hombres y mujeres en lo que se refiere al acceso al empleo, a la formación y a la promoción profesionales, y a las condiciones de trabajo, y la Directiva 2004/113/CE del Consejo, de 13 de diciembre de 2004, por la que se aplica el principio de igualdad de trato entre hombres y mujeres al acceso a bienes y servicios y su suministro, y la Directiva 2006/54/CE del Parlamento Europeo y del Consejo, de 5 de julio de 2006, relativa a la aplicación del principio de igualdad de oportunidades e igualdad de trato entre hombres y mujeres en asuntos de empleo y ocupación.
+
+III
+
+La Constitución Española, aunque responde a un momento en el que todavía no se había desarrollado la sensibilidad social presente, proclama en su artículo 14, como valor superior del ordenamiento jurídico, la igualdad de toda la ciudadanía ante la ley, sin que pueda prevalecer discriminación alguna por razón de sexo. Por su parte, el artículo 9.2 establece la obligación de los poderes públicos de promover las condiciones para que la libertad y la igualdad del individuo y de los grupos en que se integra sean reales y efectivas. A estos preceptos constitucionales hay que unir la cláusula de apertura a las normas internacionales sobre derechos y libertades contenida en el artículo 10.2, las previsiones del artículo 96, integrando en el ordenamiento interno los tratados internacionales publicados oficialmente en España; y el artículo 93, autorizando las transferencias de competencias constitucionales a las organizaciones supranacionales mediante la aprobación de una ley orgánica.
+
+La Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres, constituye el marco de desarrollo del principio de igualdad de trato, incorpora sustanciales modificaciones legislativas para avanzar en la igualdad real de mujeres y hombres y en el ejercicio pleno de los derechos e implementa medidas transversales que inciden en todos los órdenes de la vida política, jurídica y social, a fin de erradicar las discriminaciones contra las mujeres.
+
+IV
+
+El proceso de descentralización, que a partir del texto constitucional conduce al Estado autonómico, conlleva que sean diversos los poderes públicos que tienen que proyectar y desarrollar políticas de promoción de la igualdad de oportunidades. La Comunidad Autónoma de Andalucía asume en el Estatuto de Autonomía para Andalucía un fuerte compromiso en esa dirección, cuando en su artículo 10.2 afirma que «la Comunidad Autónoma propiciará la efectiva igualdad del hombre y de la mujer andaluces, promoviendo la democracia paritaria y la plena incorporación de aquélla en la vida social, superando cualquier discriminación laboral, cultural, económica, política o social». Asimismo, en su artículo 15 «se garantiza la igualdad de oportunidades entre hombres y mujeres en todos los ámbitos». Finalmente, el artículo 38 del Estatuto de Autonomía para Andalucía establece «la prohibición de discriminación del artícu­lo 14 y los derechos reconocidos en el Capítulo II vinculan a todos los poderes públicos andaluces y, dependiendo de la naturaleza de cada derecho, a los particulares, debiendo de ser interpretados en el sentido más favorable a su plena efectividad».
+
+En consecuencia, los poderes públicos de la Comunidad Autónoma de Andalucía están vinculados a lo establecido en los tratados y en las normas constitucionales y estatutarias relacionadas, teniendo la obligación de adoptar las medidas necesarias para promover la igualdad de derechos de las mujeres y de los hombres. Para ello, deben ejercitar las competencias que les corresponden desde una perspectiva de género, formulando y desarrollando una política global de protección de los derechos de las mujeres. La igualdad formal debe llenarse de contenido a través de una actuación decidida de todos los poderes públicos y de una progresiva concienciación social e individual. Ésa es la finalidad esencial de esta ley, que pretende contribuir a la superación histórica de la desigualdad de la mujer en Andalucía; desigualdad que presenta la singularidad de que afecta a más de la mitad de la población, por lo que exige un mayor compromiso de los poderes públicos en el marco de un Estado social y democrático de Derecho.
+
+V
+
+La Comunidad Autónoma de Andalucía ha venido desarrollando una ingente labor para promover el papel de las mujeres en los distintos ámbitos de la vida social, educativa, cultural, laboral, económica y política, a fin de favorecer la igualdad y el pleno ejercicio de sus derechos de ciudadanía.
+
+El principio de igualdad ha ido evolucionando hacia exigencias de igualdad de oportunidades reales en todos los ámbitos de la vida, haciendo necesaria la implementación de un enfoque más integral y general de la igualdad de género. En Andalucía, la integración de la perspectiva de género ha supuesto avances muy importantes, siendo claros ejemplos la obligatoriedad del informe de evaluación de impacto de género en los proyectos de ley y reglamentos aprobados por el Consejo de Gobierno y el enfoque de género en los presupuestos de la Comunidad Autónoma, según han establecido los artículos 139 y 140 de la Ley 18/2003, de 29 de diciembre, de medidas fiscales y administrativas. También la Ley 6/2006, de 24 de octubre, del Gobierno de la Comunidad Autónoma de Andalucía, en su artículo 18.3, establece la representación equilibrada en las designaciones de las personas integrantes del Consejo de Gobierno. El objetivo de la erradicación de la violencia de género se ha situado en primera línea de las acciones del Gobierno andaluz, por lo que ha aprobado y desarrollado dos planes contra la violencia hacia las mujeres: I Plan del Gobierno Andaluz para avanzar en la erradicación de la violencia contra las mujeres (1998‑2000) y el II Plan de Acción del Gobierno Andaluz contra la violencia hacia las mujeres (2001-2004).
+
+VI
+
+Reconociendo los pasos ya dados en diversos ámbitos normativos y territoriales, la Comunidad Autónoma de Andalucía quiere dotarse, a través de esta ley, con instrumentos de variada naturaleza y desarrollos eficaces que sirvan al propósito común de una sociedad igualitaria, justa, solidaria y democrática en la que las mujeres y los hombres tengan, realmente, los mismos derechos y oportunidades.
+
+En este sentido, la presente Ley para la Promoción de la Igualdad de Género en Andalucía tiene como objetivo principal garantizar la vinculación de los poderes públicos en todos los ámbitos, en el cumplimiento de la transversalidad como instrumento imprescindible para el ejercicio de las competencias autonómicas en clave de género.
+
+VII
+
+La presente ley se estructura en un Título Preliminar, cuatro Títulos, una disposición adicional, una disposición transitoria, una disposición derogatoria y dos disposiciones finales.
+
+El Título Preliminar establece los conceptos esenciales en materia de igualdad de género y los principios generales que han de presidir la actuación de los poderes públicos en relación con la igualdad de género.
+
+El Título I recoge, en su Capítulo I, las acciones para garantizar la integración de la perspectiva de género en las políticas públicas: el informe de evaluación de impacto de género, los presupuestos públicos con enfoque de género, el Plan estratégico para la igualdad de mujeres y hombres, el lenguaje no sexista e imagen pública y las estadísticas e investigaciones con perspectiva de género. Su Capítulo II establece las medidas para la promoción de la igualdad de género en el ámbito de competencias de la Junta de Andalucía, entre las que se adopta el principio de representación equilibrada de mujeres y hombres en los nombramientos de los órganos directivos y colegiados.
+
+El Título II establece las medidas para promover la igualdad de género en las políticas públicas de los distintos ámbitos de actuación. En el Capítulo I, se determinan las garantías para asegurar una formación educativa basada en el principio de igualdad entre mujeres y hombres. En el Capítulo II se contempla, en el marco de los Acuerdos de Concertación Social en Andalucía, las medidas destinadas a favorecer el acceso y la permanencia de las mujeres, en condiciones de igualdad, en el empleo. Por su parte, el Capítulo III se refiere a la necesaria conciliación de la vida laboral, familiar y personal. En el Capítulo IV se incluyen medidas en materia de promoción y protección a la salud y bienestar social, y se tienen en cuenta también las necesidades especiales de determinados colectivos de mujeres. El Capítulo V establece políticas de promoción y atención a las mujeres. El Capítulo VI propone la participación social, política y económica de las mujeres. Y en el Capítulo VII se completa este marco de actuaciones con aquellas dirigidas a mejorar la imagen pública de las mujeres.
+
+El Título III se ocupa de la organización institucional y coordinación, como estrategia adecuada y necesaria para impulsar, desarrollar y evaluar las acciones y políticas públicas para promover la igualdad de género en Andalucía.
+
+Y por último, el Título IV se refiere al establecimiento de garantías para la igualdad de género.

@@ -1,0 +1,1320 @@
+[
+  {
+    "id": "OF-UCA-AUX262-2023-E2-001",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 1,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/examen2-definitivo2.pdf",
+      "archivo": "uca_aux-rec262_2023_ej2_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Dado que Florinda no es la interesada en la solicitud de 15 de mayo, ¿qué harías con la solicitud?",
+    "opciones": {
+      "a": "No admitirla a trámite",
+      "b": "Darle trámite",
+      "c": "Archivarla previa notificación a Florinda",
+      "d": "Solicitar subsanación de la representación"
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "5",
+        "apartado": "6",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E11"
+      ],
+      "dipucadiz_admin": [
+        "E01"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "OF-UCA-AUX262-2023-E2-S1",
+      "texto": "El 15 de mayo del 2023 Florinda C., madre de Enrique D.C., alumno del Grado en Medicina en la Facultad de Medicina de la Universidad de Cádiz, ambos residentes en Santa Cruz de Tenerife, presenta una solicitud dirigida a la Universidad de Cádiz en el registro de un Instituto de Educación Secundaria de Santa Cruz de Tenerife.\nEn ella, manifiesta actuar en nombre de su hijo y solicita que se reconozcan a su hijo las tres asignaturas que superó en el Grado de Fisioterapia de la Facultad de Ciencias de la Salud sita en las Palmas de Gran Canaria.\nEn la solicitud pide que se le notifique en papel en su domicilio de Santa Cruz de Tenerife, Calle Loma Larga, s/n, chalet “Los Pajaritos”. También incluye su dirección de correo electrónico de contacto.\nEste escrito tiene entrada en el Registro General del Rectorado de la Universidad de Cádiz el 19 de mayo de 2023.\nEl día 25 de mayo 2023 Florinda recibe una notificación de la Secretaría del Campus de Cádiz pidiéndole que subsane su solicitud en el plazo de 10 días aportando el programa de la asignatura “Salud Comunitaria”, una de las asignaturas superadas en la Facultad de Ciencias de la Salud de las Palmas de Gran Canaria.\nEl 9 de junio de 2023 Diego D., padre del alumno, presenta un escrito en el registro del mismo Instituto de Enseñanza Secundaria de Tenerife, aportando el programa solicitado. El escrito va sin firma.\nEste escrito tiene entrada en el Registro General de la Universidad de Cádiz el 12 de junio de 2023.\nEl 13 de junio de 2023 Florinda recibe una notificación de la Universidad de Cádiz indicándole que la solicitud ha sido admitida a trámite, y que, según la normativa de aplicación, el plazo de que dispone la Universidad para resolver es de 3 meses, siendo el sentido del silencio negativo. Por otra parte, se le comunica que la solicitud será tratada en la Comisión de Reconocimientos de la Facultad de Medicina en la sesión del día 29 de junio de 2023.\nEl día 15 de junio de 2023 Florinda presenta solicitud de recusación de uno de los profesores que forma parte de la Comisión de Reconocimiento, por tratarse de un antiguo socio suyo con el que tiene una causa penal pendiente.\nEl día 28 de junio de 2023 Florinda recibe notificación por la que se le traslada resolución del Decano de la Facultad de Medicina denegando la recusación solicitada."
+    },
+    "notas": "Referencia aproximada (art. 5 Ley 39/2015, representación); verificador: comprobar.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ley39-2015 art. 5.3 y 5.6 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "bffaf979d6867914"
+    },
+    "explicacion": "Arts. 5.3 y 5.6 de la Ley 39/2015: formular solicitudes en nombre de otra persona exige acreditar la representación; si falta, no impide tener por realizado el acto y se concede un plazo de diez días para subsanar."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E2-002",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 2,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/examen2-definitivo2.pdf",
+      "archivo": "uca_aux-rec262_2023_ej2_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Si la solicitud de 15 de mayo viniera sin firma, ¿qué harías?",
+    "opciones": {
+      "a": "No admitirla a trámite",
+      "b": "Darle trámite",
+      "c": "Archivarla previa notificación a Florinda",
+      "d": "Solicitar subsanación de la firma"
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "68",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E06"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "OF-UCA-AUX262-2023-E2-S1",
+      "texto": "El 15 de mayo del 2023 Florinda C., madre de Enrique D.C., alumno del Grado en Medicina en la Facultad de Medicina de la Universidad de Cádiz, ambos residentes en Santa Cruz de Tenerife, presenta una solicitud dirigida a la Universidad de Cádiz en el registro de un Instituto de Educación Secundaria de Santa Cruz de Tenerife.\nEn ella, manifiesta actuar en nombre de su hijo y solicita que se reconozcan a su hijo las tres asignaturas que superó en el Grado de Fisioterapia de la Facultad de Ciencias de la Salud sita en las Palmas de Gran Canaria.\nEn la solicitud pide que se le notifique en papel en su domicilio de Santa Cruz de Tenerife, Calle Loma Larga, s/n, chalet “Los Pajaritos”. También incluye su dirección de correo electrónico de contacto.\nEste escrito tiene entrada en el Registro General del Rectorado de la Universidad de Cádiz el 19 de mayo de 2023.\nEl día 25 de mayo 2023 Florinda recibe una notificación de la Secretaría del Campus de Cádiz pidiéndole que subsane su solicitud en el plazo de 10 días aportando el programa de la asignatura “Salud Comunitaria”, una de las asignaturas superadas en la Facultad de Ciencias de la Salud de las Palmas de Gran Canaria.\nEl 9 de junio de 2023 Diego D., padre del alumno, presenta un escrito en el registro del mismo Instituto de Enseñanza Secundaria de Tenerife, aportando el programa solicitado. El escrito va sin firma.\nEste escrito tiene entrada en el Registro General de la Universidad de Cádiz el 12 de junio de 2023.\nEl 13 de junio de 2023 Florinda recibe una notificación de la Universidad de Cádiz indicándole que la solicitud ha sido admitida a trámite, y que, según la normativa de aplicación, el plazo de que dispone la Universidad para resolver es de 3 meses, siendo el sentido del silencio negativo. Por otra parte, se le comunica que la solicitud será tratada en la Comisión de Reconocimientos de la Facultad de Medicina en la sesión del día 29 de junio de 2023.\nEl día 15 de junio de 2023 Florinda presenta solicitud de recusación de uno de los profesores que forma parte de la Comisión de Reconocimiento, por tratarse de un antiguo socio suyo con el que tiene una causa penal pendiente.\nEl día 28 de junio de 2023 Florinda recibe notificación por la que se le traslada resolución del Decano de la Facultad de Medicina denegando la recusación solicitada."
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ley39-2015 art. 68.1 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "ec41423668acaa5b"
+    },
+    "explicacion": "Art. 68.1 de la Ley 39/2015: si la solicitud no reúne los requisitos del art. 66 (entre ellos la firma), se requiere al interesado para subsanar en diez días, y solo después se le tiene por desistido."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E2-003",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 3,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/examen2-definitivo2.pdf",
+      "archivo": "uca_aux-rec262_2023_ej2_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "La notificación de 25 de mayo ¿cómo debe hacerse?",
+    "opciones": {
+      "a": "Sólo en papel en el domicilio de Florinda",
+      "b": "Sólo en la sede electrónica de la Universidad de Cádiz",
+      "c": "Tanto en papel en el domicilio de Florinda, como en la sede electrónica de la Universidad de Cádiz",
+      "d": "O en papel o por sede electrónica, a elección de la Universidad"
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "41",
+        "apartado": "1",
+        "version_boe": "20151002"
+      },
+      {
+        "norma": "ley39-2015",
+        "articulo": "42",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E05"
+      ],
+      "dipucadiz_admin": [
+        "E03"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "OF-UCA-AUX262-2023-E2-S1",
+      "texto": "El 15 de mayo del 2023 Florinda C., madre de Enrique D.C., alumno del Grado en Medicina en la Facultad de Medicina de la Universidad de Cádiz, ambos residentes en Santa Cruz de Tenerife, presenta una solicitud dirigida a la Universidad de Cádiz en el registro de un Instituto de Educación Secundaria de Santa Cruz de Tenerife.\nEn ella, manifiesta actuar en nombre de su hijo y solicita que se reconozcan a su hijo las tres asignaturas que superó en el Grado de Fisioterapia de la Facultad de Ciencias de la Salud sita en las Palmas de Gran Canaria.\nEn la solicitud pide que se le notifique en papel en su domicilio de Santa Cruz de Tenerife, Calle Loma Larga, s/n, chalet “Los Pajaritos”. También incluye su dirección de correo electrónico de contacto.\nEste escrito tiene entrada en el Registro General del Rectorado de la Universidad de Cádiz el 19 de mayo de 2023.\nEl día 25 de mayo 2023 Florinda recibe una notificación de la Secretaría del Campus de Cádiz pidiéndole que subsane su solicitud en el plazo de 10 días aportando el programa de la asignatura “Salud Comunitaria”, una de las asignaturas superadas en la Facultad de Ciencias de la Salud de las Palmas de Gran Canaria.\nEl 9 de junio de 2023 Diego D., padre del alumno, presenta un escrito en el registro del mismo Instituto de Enseñanza Secundaria de Tenerife, aportando el programa solicitado. El escrito va sin firma.\nEste escrito tiene entrada en el Registro General de la Universidad de Cádiz el 12 de junio de 2023.\nEl 13 de junio de 2023 Florinda recibe una notificación de la Universidad de Cádiz indicándole que la solicitud ha sido admitida a trámite, y que, según la normativa de aplicación, el plazo de que dispone la Universidad para resolver es de 3 meses, siendo el sentido del silencio negativo. Por otra parte, se le comunica que la solicitud será tratada en la Comisión de Reconocimientos de la Facultad de Medicina en la sesión del día 29 de junio de 2023.\nEl día 15 de junio de 2023 Florinda presenta solicitud de recusación de uno de los profesores que forma parte de la Comisión de Reconocimiento, por tratarse de un antiguo socio suyo con el que tiene una causa penal pendiente.\nEl día 28 de junio de 2023 Florinda recibe notificación por la que se le traslada resolución del Decano de la Facultad de Medicina denegando la recusación solicitada."
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto. Se corrige la referencia: añade art. 42 (notificaciones en papel).",
+      "texto_comprobado": "ley39-2015 arts. 41 y 42.1 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "f20ed3d41593ba7b"
+    },
+    "explicacion": "Art. 42.1 de la Ley 39/2015: las notificaciones en papel deben ponerse además a disposición del interesado en la sede electrónica. Florinda pidió papel (art. 41.1), por lo que se notifica en papel y en sede."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E2-004",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 4,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/examen2-definitivo2.pdf",
+      "archivo": "uca_aux-rec262_2023_ej2_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Dado que Diego no es el interesado en la solicitud de 15 de mayo, ¿qué harías con el escrito de 9 de junio?",
+    "opciones": {
+      "a": "No admitirlo a trámite",
+      "b": "Darle trámite",
+      "c": "Archivarlo previa notificación a Diego",
+      "d": "Solicitar subsanación de la representación"
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "5",
+        "apartado": "3",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E11"
+      ],
+      "dipucadiz_admin": [
+        "E01"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "OF-UCA-AUX262-2023-E2-S1",
+      "texto": "El 15 de mayo del 2023 Florinda C., madre de Enrique D.C., alumno del Grado en Medicina en la Facultad de Medicina de la Universidad de Cádiz, ambos residentes en Santa Cruz de Tenerife, presenta una solicitud dirigida a la Universidad de Cádiz en el registro de un Instituto de Educación Secundaria de Santa Cruz de Tenerife.\nEn ella, manifiesta actuar en nombre de su hijo y solicita que se reconozcan a su hijo las tres asignaturas que superó en el Grado de Fisioterapia de la Facultad de Ciencias de la Salud sita en las Palmas de Gran Canaria.\nEn la solicitud pide que se le notifique en papel en su domicilio de Santa Cruz de Tenerife, Calle Loma Larga, s/n, chalet “Los Pajaritos”. También incluye su dirección de correo electrónico de contacto.\nEste escrito tiene entrada en el Registro General del Rectorado de la Universidad de Cádiz el 19 de mayo de 2023.\nEl día 25 de mayo 2023 Florinda recibe una notificación de la Secretaría del Campus de Cádiz pidiéndole que subsane su solicitud en el plazo de 10 días aportando el programa de la asignatura “Salud Comunitaria”, una de las asignaturas superadas en la Facultad de Ciencias de la Salud de las Palmas de Gran Canaria.\nEl 9 de junio de 2023 Diego D., padre del alumno, presenta un escrito en el registro del mismo Instituto de Enseñanza Secundaria de Tenerife, aportando el programa solicitado. El escrito va sin firma.\nEste escrito tiene entrada en el Registro General de la Universidad de Cádiz el 12 de junio de 2023.\nEl 13 de junio de 2023 Florinda recibe una notificación de la Universidad de Cádiz indicándole que la solicitud ha sido admitida a trámite, y que, según la normativa de aplicación, el plazo de que dispone la Universidad para resolver es de 3 meses, siendo el sentido del silencio negativo. Por otra parte, se le comunica que la solicitud será tratada en la Comisión de Reconocimientos de la Facultad de Medicina en la sesión del día 29 de junio de 2023.\nEl día 15 de junio de 2023 Florinda presenta solicitud de recusación de uno de los profesores que forma parte de la Comisión de Reconocimiento, por tratarse de un antiguo socio suyo con el que tiene una causa penal pendiente.\nEl día 28 de junio de 2023 Florinda recibe notificación por la que se le traslada resolución del Decano de la Facultad de Medicina denegando la recusación solicitada."
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ley39-2015 art. 5.3 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "165c3b447b7cd9a0"
+    },
+    "explicacion": "Art. 5.3 de la Ley 39/2015: en los actos y gestiones de mero trámite se presume la representación. Aportar un documento solicitado es un trámite de ese tipo, luego se le da trámite."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E2-005",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 5,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/examen2-definitivo2.pdf",
+      "archivo": "uca_aux-rec262_2023_ej2_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Teniendo en cuenta el calendario insertado en el encabezamiento de este segundo ejercicio, el escrito de subsanación de 9 de junio:",
+    "opciones": {
+      "a": "Se presentó fuera de plazo por un día y no debe ser admitido a trámite",
+      "b": "Se presentó fuera de plazo por un día y puede ser considerado porque no afecta a terceros",
+      "c": "Se presentó en plazo",
+      "d": "No debe ser considerado porque Diego no tiene acreditada la representación de su hijo"
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "30",
+        "version_boe": "20151002"
+      },
+      {
+        "norma": "ley39-2015",
+        "articulo": "68",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E03",
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E06"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "OF-UCA-AUX262-2023-E2-S1",
+      "texto": "El 15 de mayo del 2023 Florinda C., madre de Enrique D.C., alumno del Grado en Medicina en la Facultad de Medicina de la Universidad de Cádiz, ambos residentes en Santa Cruz de Tenerife, presenta una solicitud dirigida a la Universidad de Cádiz en el registro de un Instituto de Educación Secundaria de Santa Cruz de Tenerife.\nEn ella, manifiesta actuar en nombre de su hijo y solicita que se reconozcan a su hijo las tres asignaturas que superó en el Grado de Fisioterapia de la Facultad de Ciencias de la Salud sita en las Palmas de Gran Canaria.\nEn la solicitud pide que se le notifique en papel en su domicilio de Santa Cruz de Tenerife, Calle Loma Larga, s/n, chalet “Los Pajaritos”. También incluye su dirección de correo electrónico de contacto.\nEste escrito tiene entrada en el Registro General del Rectorado de la Universidad de Cádiz el 19 de mayo de 2023.\nEl día 25 de mayo 2023 Florinda recibe una notificación de la Secretaría del Campus de Cádiz pidiéndole que subsane su solicitud en el plazo de 10 días aportando el programa de la asignatura “Salud Comunitaria”, una de las asignaturas superadas en la Facultad de Ciencias de la Salud de las Palmas de Gran Canaria.\nEl 9 de junio de 2023 Diego D., padre del alumno, presenta un escrito en el registro del mismo Instituto de Enseñanza Secundaria de Tenerife, aportando el programa solicitado. El escrito va sin firma.\nEste escrito tiene entrada en el Registro General de la Universidad de Cádiz el 12 de junio de 2023.\nEl 13 de junio de 2023 Florinda recibe una notificación de la Universidad de Cádiz indicándole que la solicitud ha sido admitida a trámite, y que, según la normativa de aplicación, el plazo de que dispone la Universidad para resolver es de 3 meses, siendo el sentido del silencio negativo. Por otra parte, se le comunica que la solicitud será tratada en la Comisión de Reconocimientos de la Facultad de Medicina en la sesión del día 29 de junio de 2023.\nEl día 15 de junio de 2023 Florinda presenta solicitud de recusación de uno de los profesores que forma parte de la Comisión de Reconocimiento, por tratarse de un antiguo socio suyo con el que tiene una causa penal pendiente.\nEl día 28 de junio de 2023 Florinda recibe notificación por la que se le traslada resolución del Decano de la Facultad de Medicina denegando la recusación solicitada."
+    },
+    "notas": "Depende del calendario insertado en el encabezamiento del ejercicio (imagen, no extraída del PDF). Verificador: reconstruir el calendario de 2023.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto. Calendario comprobado en el PDF del examen (página 3).",
+      "texto_comprobado": "ley39-2015 arts. 30.2, 30.3, 30.6 y 68.1 (versión 20151002) y calendario del enunciado",
+      "nivel": "normal",
+      "huella": "702663af70d23530"
+    },
+    "explicacion": "Diez días hábiles desde el día siguiente al 25 de mayo (art. 30.3). El 30 de mayo es inhábil en Canarias, lugar de residencia, y por el art. 30.6 se considera inhábil. El décimo día es el 9 de junio, por lo que el escrito está en plazo."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E2-006",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 6,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/examen2-definitivo2.pdf",
+      "archivo": "uca_aux-rec262_2023_ej2_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Teniendo en cuenta lo indicado en el supuesto, ¿cómo se computaría el plazo que tiene la Universidad para resolver y notificar la solicitud de reconocimiento de créditos?:",
+    "opciones": {
+      "a": "El plazo máximo que tiene la Universidad para resolver finalizaría el 16 de agosto de 2023",
+      "b": "El plazo máximo que tiene la Universidad para resolver finalizaría el 20 de agosto de 2023",
+      "c": "Hay que tener en cuenta que durante el plazo que media entre la notificación solicitando la subsanación y la subsanación, el plazo para resolver y notificar está automáticamente suspendido",
+      "d": "Hay que tener en cuenta que durante el plazo que media entre la solicitud de recusación y la resolución de la misma, el plazo para resolver y notificar está automáticamente suspendido"
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "22",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E08"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "OF-UCA-AUX262-2023-E2-S1",
+      "texto": "El 15 de mayo del 2023 Florinda C., madre de Enrique D.C., alumno del Grado en Medicina en la Facultad de Medicina de la Universidad de Cádiz, ambos residentes en Santa Cruz de Tenerife, presenta una solicitud dirigida a la Universidad de Cádiz en el registro de un Instituto de Educación Secundaria de Santa Cruz de Tenerife.\nEn ella, manifiesta actuar en nombre de su hijo y solicita que se reconozcan a su hijo las tres asignaturas que superó en el Grado de Fisioterapia de la Facultad de Ciencias de la Salud sita en las Palmas de Gran Canaria.\nEn la solicitud pide que se le notifique en papel en su domicilio de Santa Cruz de Tenerife, Calle Loma Larga, s/n, chalet “Los Pajaritos”. También incluye su dirección de correo electrónico de contacto.\nEste escrito tiene entrada en el Registro General del Rectorado de la Universidad de Cádiz el 19 de mayo de 2023.\nEl día 25 de mayo 2023 Florinda recibe una notificación de la Secretaría del Campus de Cádiz pidiéndole que subsane su solicitud en el plazo de 10 días aportando el programa de la asignatura “Salud Comunitaria”, una de las asignaturas superadas en la Facultad de Ciencias de la Salud de las Palmas de Gran Canaria.\nEl 9 de junio de 2023 Diego D., padre del alumno, presenta un escrito en el registro del mismo Instituto de Enseñanza Secundaria de Tenerife, aportando el programa solicitado. El escrito va sin firma.\nEste escrito tiene entrada en el Registro General de la Universidad de Cádiz el 12 de junio de 2023.\nEl 13 de junio de 2023 Florinda recibe una notificación de la Universidad de Cádiz indicándole que la solicitud ha sido admitida a trámite, y que, según la normativa de aplicación, el plazo de que dispone la Universidad para resolver es de 3 meses, siendo el sentido del silencio negativo. Por otra parte, se le comunica que la solicitud será tratada en la Comisión de Reconocimientos de la Facultad de Medicina en la sesión del día 29 de junio de 2023.\nEl día 15 de junio de 2023 Florinda presenta solicitud de recusación de uno de los profesores que forma parte de la Comisión de Reconocimiento, por tratarse de un antiguo socio suyo con el que tiene una causa penal pendiente.\nEl día 28 de junio de 2023 Florinda recibe notificación por la que se le traslada resolución del Decano de la Facultad de Medicina denegando la recusación solicitada."
+    },
+    "notas": "El cómputo de plazos depende del calendario del encabezamiento (imagen). Referencia aproximada; verificador: comprobar arts. 21 y 22 de la Ley 39/2015.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ley39-2015 arts. 21.3.b y 22.2.c (versión 20151002)",
+      "nivel": "normal",
+      "huella": "de709cdd7cd44308"
+    },
+    "explicacion": "Art. 22.2.c de la Ley 39/2015: la recusación suspende el plazo para resolver desde que se plantea hasta que se resuelve. La suspensión por requerimiento de subsanación es facultativa («se podrá», art. 22.1.a). Con entrada el 19 de mayo (art. 21.3.b), los tres meses vencen el 19 de agosto (sábado), no el 16 ni el 20."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E2-007",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 7,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/examen2-definitivo2.pdf",
+      "archivo": "uca_aux-rec262_2023_ej2_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Como el sentido del silencio es negativo, transcurrido el plazo para resolver y notificar:",
+    "opciones": {
+      "a": "La Universidad no tiene obligación de dictar resolución expresa. El interesado puede presentar recurso contra esta resolución presunta en el plazo de un mes desde que transcurrió el plazo para resolver y notificar",
+      "b": "La Universidad no tiene obligación de dictar resolución expresa. El interesado puede presentar recurso contra esta resolución presunta en el plazo de dos meses desde que transcurrió el plazo para resolver y notificar",
+      "c": "La Universidad seguiría teniendo la obligación de dictar resolución expresa. La resolución podría tener sentido positivo o negativo",
+      "d": "La Universidad sólo podría dictar resolución expresa en caso de ser positiva."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "24",
+        "apartado": "3",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E08"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "OF-UCA-AUX262-2023-E2-S1",
+      "texto": "El 15 de mayo del 2023 Florinda C., madre de Enrique D.C., alumno del Grado en Medicina en la Facultad de Medicina de la Universidad de Cádiz, ambos residentes en Santa Cruz de Tenerife, presenta una solicitud dirigida a la Universidad de Cádiz en el registro de un Instituto de Educación Secundaria de Santa Cruz de Tenerife.\nEn ella, manifiesta actuar en nombre de su hijo y solicita que se reconozcan a su hijo las tres asignaturas que superó en el Grado de Fisioterapia de la Facultad de Ciencias de la Salud sita en las Palmas de Gran Canaria.\nEn la solicitud pide que se le notifique en papel en su domicilio de Santa Cruz de Tenerife, Calle Loma Larga, s/n, chalet “Los Pajaritos”. También incluye su dirección de correo electrónico de contacto.\nEste escrito tiene entrada en el Registro General del Rectorado de la Universidad de Cádiz el 19 de mayo de 2023.\nEl día 25 de mayo 2023 Florinda recibe una notificación de la Secretaría del Campus de Cádiz pidiéndole que subsane su solicitud en el plazo de 10 días aportando el programa de la asignatura “Salud Comunitaria”, una de las asignaturas superadas en la Facultad de Ciencias de la Salud de las Palmas de Gran Canaria.\nEl 9 de junio de 2023 Diego D., padre del alumno, presenta un escrito en el registro del mismo Instituto de Enseñanza Secundaria de Tenerife, aportando el programa solicitado. El escrito va sin firma.\nEste escrito tiene entrada en el Registro General de la Universidad de Cádiz el 12 de junio de 2023.\nEl 13 de junio de 2023 Florinda recibe una notificación de la Universidad de Cádiz indicándole que la solicitud ha sido admitida a trámite, y que, según la normativa de aplicación, el plazo de que dispone la Universidad para resolver es de 3 meses, siendo el sentido del silencio negativo. Por otra parte, se le comunica que la solicitud será tratada en la Comisión de Reconocimientos de la Facultad de Medicina en la sesión del día 29 de junio de 2023.\nEl día 15 de junio de 2023 Florinda presenta solicitud de recusación de uno de los profesores que forma parte de la Comisión de Reconocimiento, por tratarse de un antiguo socio suyo con el que tiene una causa penal pendiente.\nEl día 28 de junio de 2023 Florinda recibe notificación por la que se le traslada resolución del Decano de la Facultad de Medicina denegando la recusación solicitada."
+    },
+    "notas": "Referencia aproximada (art. 24 Ley 39/2015).",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ley39-2015 art. 24.3.b (versión 20151002)",
+      "nivel": "normal",
+      "huella": "984b79f6f01d0bbc"
+    },
+    "explicacion": "Art. 24.3.b de la Ley 39/2015: en el silencio desestimatorio la Administración sigue obligada a resolver y la resolución expresa posterior no queda vinculada al sentido del silencio."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E2-008",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 8,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/examen2-definitivo2.pdf",
+      "archivo": "uca_aux-rec262_2023_ej2_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Si el sentido del silencio hubiera sido positivo, transcurrido el plazo para resolver y notificar:",
+    "opciones": {
+      "a": "La Universidad no tendría obligación de dictar resolución expresa. El reconocimiento de créditos sería efectivo desde el transcurso del plazo para resolver y notificar. No obstante, la Universidad debe emitir de oficio un certificado acreditativo del silencio en el plazo de 20 días",
+      "b": "La Universidad no tendría obligación de dictar resolución expresa. El reconocimiento de créditos tendría efecto desde la emisión del certificado acreditativo del silencio",
+      "c": "La Universidad seguiría teniendo la obligación de dictar resolución expresa. La resolución podría tener sentido positivo o negativo",
+      "d": "La Universidad sólo podría dictar resolución expresa en caso de ser confirmatoria"
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "24",
+        "apartado": "3",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E08"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "OF-UCA-AUX262-2023-E2-S1",
+      "texto": "El 15 de mayo del 2023 Florinda C., madre de Enrique D.C., alumno del Grado en Medicina en la Facultad de Medicina de la Universidad de Cádiz, ambos residentes en Santa Cruz de Tenerife, presenta una solicitud dirigida a la Universidad de Cádiz en el registro de un Instituto de Educación Secundaria de Santa Cruz de Tenerife.\nEn ella, manifiesta actuar en nombre de su hijo y solicita que se reconozcan a su hijo las tres asignaturas que superó en el Grado de Fisioterapia de la Facultad de Ciencias de la Salud sita en las Palmas de Gran Canaria.\nEn la solicitud pide que se le notifique en papel en su domicilio de Santa Cruz de Tenerife, Calle Loma Larga, s/n, chalet “Los Pajaritos”. También incluye su dirección de correo electrónico de contacto.\nEste escrito tiene entrada en el Registro General del Rectorado de la Universidad de Cádiz el 19 de mayo de 2023.\nEl día 25 de mayo 2023 Florinda recibe una notificación de la Secretaría del Campus de Cádiz pidiéndole que subsane su solicitud en el plazo de 10 días aportando el programa de la asignatura “Salud Comunitaria”, una de las asignaturas superadas en la Facultad de Ciencias de la Salud de las Palmas de Gran Canaria.\nEl 9 de junio de 2023 Diego D., padre del alumno, presenta un escrito en el registro del mismo Instituto de Enseñanza Secundaria de Tenerife, aportando el programa solicitado. El escrito va sin firma.\nEste escrito tiene entrada en el Registro General de la Universidad de Cádiz el 12 de junio de 2023.\nEl 13 de junio de 2023 Florinda recibe una notificación de la Universidad de Cádiz indicándole que la solicitud ha sido admitida a trámite, y que, según la normativa de aplicación, el plazo de que dispone la Universidad para resolver es de 3 meses, siendo el sentido del silencio negativo. Por otra parte, se le comunica que la solicitud será tratada en la Comisión de Reconocimientos de la Facultad de Medicina en la sesión del día 29 de junio de 2023.\nEl día 15 de junio de 2023 Florinda presenta solicitud de recusación de uno de los profesores que forma parte de la Comisión de Reconocimiento, por tratarse de un antiguo socio suyo con el que tiene una causa penal pendiente.\nEl día 28 de junio de 2023 Florinda recibe notificación por la que se le traslada resolución del Decano de la Facultad de Medicina denegando la recusación solicitada."
+    },
+    "notas": "Referencia aproximada (art. 24 Ley 39/2015; certificado de silencio).",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ley39-2015 art. 24.3.a y 24.4 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "bba0aa33b04900d6"
+    },
+    "explicacion": "Art. 24.3.a de la Ley 39/2015: con silencio positivo, la resolución expresa posterior solo puede ser confirmatoria. El certificado se expide de oficio en quince días (24.4), no veinte."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E2-009",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 9,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/examen2-definitivo2.pdf",
+      "archivo": "uca_aux-rec262_2023_ej2_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "¿Qué recurso cabe contra la resolución por la que se deniega la recusación?",
+    "opciones": {
+      "a": "Recurso de alzada",
+      "b": "Recurso potestativo de reposición",
+      "c": "Contencioso Administrativo",
+      "d": "No cabe recurso"
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ley40-2015",
+        "articulo": "24",
+        "apartado": "5",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": [
+        "E21"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "OF-UCA-AUX262-2023-E2-S1",
+      "texto": "El 15 de mayo del 2023 Florinda C., madre de Enrique D.C., alumno del Grado en Medicina en la Facultad de Medicina de la Universidad de Cádiz, ambos residentes en Santa Cruz de Tenerife, presenta una solicitud dirigida a la Universidad de Cádiz en el registro de un Instituto de Educación Secundaria de Santa Cruz de Tenerife.\nEn ella, manifiesta actuar en nombre de su hijo y solicita que se reconozcan a su hijo las tres asignaturas que superó en el Grado de Fisioterapia de la Facultad de Ciencias de la Salud sita en las Palmas de Gran Canaria.\nEn la solicitud pide que se le notifique en papel en su domicilio de Santa Cruz de Tenerife, Calle Loma Larga, s/n, chalet “Los Pajaritos”. También incluye su dirección de correo electrónico de contacto.\nEste escrito tiene entrada en el Registro General del Rectorado de la Universidad de Cádiz el 19 de mayo de 2023.\nEl día 25 de mayo 2023 Florinda recibe una notificación de la Secretaría del Campus de Cádiz pidiéndole que subsane su solicitud en el plazo de 10 días aportando el programa de la asignatura “Salud Comunitaria”, una de las asignaturas superadas en la Facultad de Ciencias de la Salud de las Palmas de Gran Canaria.\nEl 9 de junio de 2023 Diego D., padre del alumno, presenta un escrito en el registro del mismo Instituto de Enseñanza Secundaria de Tenerife, aportando el programa solicitado. El escrito va sin firma.\nEste escrito tiene entrada en el Registro General de la Universidad de Cádiz el 12 de junio de 2023.\nEl 13 de junio de 2023 Florinda recibe una notificación de la Universidad de Cádiz indicándole que la solicitud ha sido admitida a trámite, y que, según la normativa de aplicación, el plazo de que dispone la Universidad para resolver es de 3 meses, siendo el sentido del silencio negativo. Por otra parte, se le comunica que la solicitud será tratada en la Comisión de Reconocimientos de la Facultad de Medicina en la sesión del día 29 de junio de 2023.\nEl día 15 de junio de 2023 Florinda presenta solicitud de recusación de uno de los profesores que forma parte de la Comisión de Reconocimiento, por tratarse de un antiguo socio suyo con el que tiene una causa penal pendiente.\nEl día 28 de junio de 2023 Florinda recibe notificación por la que se le traslada resolución del Decano de la Facultad de Medicina denegando la recusación solicitada."
+    },
+    "notas": "Referencia aproximada (recusación, art. 24.5 Ley 40/2015). Se separó de la opción d el texto del supuesto siguiente (pasa a 'caso' de Q10-15).",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ley40-2015 art. 24.5 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "871f6b295c592628"
+    },
+    "explicacion": "Art. 24.5 de la Ley 40/2015: contra las resoluciones en materia de recusación no cabe recurso, sin perjuicio de alegarla al recurrir el acto que ponga fin al procedimiento."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E2-010",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 10,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/examen2-definitivo2.pdf",
+      "archivo": "uca_aux-rec262_2023_ej2_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "¿En qué capítulo del presupuesto debe figurar el crédito que financia una convocatoria de becas?",
+    "opciones": {
+      "a": "En el capítulo I",
+      "b": "En el capítulo II",
+      "c": "En el capítulo IV",
+      "d": "En el capítulo VI"
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "caso": {
+      "id": "OF-UCA-AUX262-2023-E2-S2",
+      "texto": "El Vicerrector de Estudiantes y Empleo de la Universidad de Cádiz y responsable de unidad de gasto, quiere convocar becas destinadas a alumnos matriculados en estudios oficiales de la Universidad de Cádiz, que acrediten buenos resultados académicos y que cuenten con recursos económicos familiares limitados, con la finalidad de ayudarles a financiar parte de los gastos de desplazamiento y alojamiento que sus estudios le ocasionan. Pretende dedicar a esta finalidad 600.000 euros, aunque en el presupuesto inicial sólo cuenta con 90.000 euros. No obstante, pretende completar la financiación de la convocatoria del siguiente modo: • La Junta de Andalucía le ha concedido a la Universidad de Cádiz una subvención nominativa de 350.000 euros, con la finalidad de que la Universidad conceda ayudas económicas al alumnado. Esta cantidad aún no se ha recaudado, pero la Junta prevé abonar la subvención a la Universidad de Cádiz a lo largo del ejercicio presupuestario 2023. • Por otra parte, en el ejercicio presupuestario 2022 la Junta de Andalucía también concedió una subvención nominativa con idéntica finalidad a la Universidad de Cádiz, quedando disponibles en la orgánica al final del ejercicio presupuestario 2022 un total de 60.000 euros. • El Vicerrector quiere contar con parte del crédito presupuestario que en el presupuesto inicial 2023 se destinaba a financiar las Jornadas de Orientación al Alumnado. En 2023 parte de las actividades de orientación se han realizado de forma telemática, por lo que en la clasificación presupuestaria hay disponibles 70.000 euros que ya no se van a necesitar para esta actividad. • Finalmente, el ejercicio presupuestario 2023 se ha recaudado en concepto de precios por realización de las pruebas de acceso o admisión a la Universidad un total de 30.000 euros más de los previstos en el presupuesto inicial."
+    },
+    "notas": "Supuesto de becas: NEPUCA 2023: sin clave local.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Normas de Ejecución del Presupuesto de la UCA 2023 no está en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E2-011",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 11,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/examen2-definitivo2.pdf",
+      "archivo": "uca_aux-rec262_2023_ej2_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "¿Qué clase de modificación presupuestaria debe utilizarse para que los 350.000 euros que aporta a la Universidad de Cádiz la Junta de Andalucía pasen a dotarse en la clasificación presupuestaria correspondiente?",
+    "opciones": {
+      "a": "Transferencia de créditos",
+      "b": "Generación de créditos",
+      "c": "Ampliación de créditos",
+      "d": "Incorporación de remanentes"
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "caso": {
+      "id": "OF-UCA-AUX262-2023-E2-S2",
+      "texto": "El Vicerrector de Estudiantes y Empleo de la Universidad de Cádiz y responsable de unidad de gasto, quiere convocar becas destinadas a alumnos matriculados en estudios oficiales de la Universidad de Cádiz, que acrediten buenos resultados académicos y que cuenten con recursos económicos familiares limitados, con la finalidad de ayudarles a financiar parte de los gastos de desplazamiento y alojamiento que sus estudios le ocasionan. Pretende dedicar a esta finalidad 600.000 euros, aunque en el presupuesto inicial sólo cuenta con 90.000 euros. No obstante, pretende completar la financiación de la convocatoria del siguiente modo: • La Junta de Andalucía le ha concedido a la Universidad de Cádiz una subvención nominativa de 350.000 euros, con la finalidad de que la Universidad conceda ayudas económicas al alumnado. Esta cantidad aún no se ha recaudado, pero la Junta prevé abonar la subvención a la Universidad de Cádiz a lo largo del ejercicio presupuestario 2023. • Por otra parte, en el ejercicio presupuestario 2022 la Junta de Andalucía también concedió una subvención nominativa con idéntica finalidad a la Universidad de Cádiz, quedando disponibles en la orgánica al final del ejercicio presupuestario 2022 un total de 60.000 euros. • El Vicerrector quiere contar con parte del crédito presupuestario que en el presupuesto inicial 2023 se destinaba a financiar las Jornadas de Orientación al Alumnado. En 2023 parte de las actividades de orientación se han realizado de forma telemática, por lo que en la clasificación presupuestaria hay disponibles 70.000 euros que ya no se van a necesitar para esta actividad. • Finalmente, el ejercicio presupuestario 2023 se ha recaudado en concepto de precios por realización de las pruebas de acceso o admisión a la Universidad un total de 30.000 euros más de los previstos en el presupuesto inicial."
+    },
+    "notas": "NEPUCA 2023: sin clave local.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Normas de Ejecución del Presupuesto de la UCA 2023 no está en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E2-012",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 12,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/examen2-definitivo2.pdf",
+      "archivo": "uca_aux-rec262_2023_ej2_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "¿Qué clase de modificación presupuestaria debe utilizarse para que los 60.000 euros pasen a dotarse en la clasificación presupuestaria correspondiente?",
+    "opciones": {
+      "a": "Transferencia de créditos",
+      "b": "Generación de créditos",
+      "c": "Ampliación de créditos",
+      "d": "Incorporación de remanentes"
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "caso": {
+      "id": "OF-UCA-AUX262-2023-E2-S2",
+      "texto": "El Vicerrector de Estudiantes y Empleo de la Universidad de Cádiz y responsable de unidad de gasto, quiere convocar becas destinadas a alumnos matriculados en estudios oficiales de la Universidad de Cádiz, que acrediten buenos resultados académicos y que cuenten con recursos económicos familiares limitados, con la finalidad de ayudarles a financiar parte de los gastos de desplazamiento y alojamiento que sus estudios le ocasionan. Pretende dedicar a esta finalidad 600.000 euros, aunque en el presupuesto inicial sólo cuenta con 90.000 euros. No obstante, pretende completar la financiación de la convocatoria del siguiente modo: • La Junta de Andalucía le ha concedido a la Universidad de Cádiz una subvención nominativa de 350.000 euros, con la finalidad de que la Universidad conceda ayudas económicas al alumnado. Esta cantidad aún no se ha recaudado, pero la Junta prevé abonar la subvención a la Universidad de Cádiz a lo largo del ejercicio presupuestario 2023. • Por otra parte, en el ejercicio presupuestario 2022 la Junta de Andalucía también concedió una subvención nominativa con idéntica finalidad a la Universidad de Cádiz, quedando disponibles en la orgánica al final del ejercicio presupuestario 2022 un total de 60.000 euros. • El Vicerrector quiere contar con parte del crédito presupuestario que en el presupuesto inicial 2023 se destinaba a financiar las Jornadas de Orientación al Alumnado. En 2023 parte de las actividades de orientación se han realizado de forma telemática, por lo que en la clasificación presupuestaria hay disponibles 70.000 euros que ya no se van a necesitar para esta actividad. • Finalmente, el ejercicio presupuestario 2023 se ha recaudado en concepto de precios por realización de las pruebas de acceso o admisión a la Universidad un total de 30.000 euros más de los previstos en el presupuesto inicial."
+    },
+    "notas": "NEPUCA 2023: sin clave local.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Normas de Ejecución del Presupuesto de la UCA 2023 no está en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E2-013",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 13,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/examen2-definitivo2.pdf",
+      "archivo": "uca_aux-rec262_2023_ej2_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "¿Qué clase de modificación presupuestaria debe utilizarse para que los 70.000 euros pasen a dotarse en la clasificación presupuestaria correspondiente?",
+    "opciones": {
+      "a": "Transferencia de créditos",
+      "b": "Suplemento de créditos",
+      "c": "Ampliación de créditos",
+      "d": "Incorporación de remanentes"
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "caso": {
+      "id": "OF-UCA-AUX262-2023-E2-S2",
+      "texto": "El Vicerrector de Estudiantes y Empleo de la Universidad de Cádiz y responsable de unidad de gasto, quiere convocar becas destinadas a alumnos matriculados en estudios oficiales de la Universidad de Cádiz, que acrediten buenos resultados académicos y que cuenten con recursos económicos familiares limitados, con la finalidad de ayudarles a financiar parte de los gastos de desplazamiento y alojamiento que sus estudios le ocasionan. Pretende dedicar a esta finalidad 600.000 euros, aunque en el presupuesto inicial sólo cuenta con 90.000 euros. No obstante, pretende completar la financiación de la convocatoria del siguiente modo: • La Junta de Andalucía le ha concedido a la Universidad de Cádiz una subvención nominativa de 350.000 euros, con la finalidad de que la Universidad conceda ayudas económicas al alumnado. Esta cantidad aún no se ha recaudado, pero la Junta prevé abonar la subvención a la Universidad de Cádiz a lo largo del ejercicio presupuestario 2023. • Por otra parte, en el ejercicio presupuestario 2022 la Junta de Andalucía también concedió una subvención nominativa con idéntica finalidad a la Universidad de Cádiz, quedando disponibles en la orgánica al final del ejercicio presupuestario 2022 un total de 60.000 euros. • El Vicerrector quiere contar con parte del crédito presupuestario que en el presupuesto inicial 2023 se destinaba a financiar las Jornadas de Orientación al Alumnado. En 2023 parte de las actividades de orientación se han realizado de forma telemática, por lo que en la clasificación presupuestaria hay disponibles 70.000 euros que ya no se van a necesitar para esta actividad. • Finalmente, el ejercicio presupuestario 2023 se ha recaudado en concepto de precios por realización de las pruebas de acceso o admisión a la Universidad un total de 30.000 euros más de los previstos en el presupuesto inicial."
+    },
+    "notas": "NEPUCA 2023: sin clave local.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Normas de Ejecución del Presupuesto de la UCA 2023 no está en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E2-014",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 14,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/examen2-definitivo2.pdf",
+      "archivo": "uca_aux-rec262_2023_ej2_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "¿Qué clase de modificación presupuestaria debe utilizarse para que los 30.000 euros pasen a dotarse en la clasificación presupuestaria correspondiente?",
+    "opciones": {
+      "a": "Transferencia de créditos",
+      "b": "Generación de créditos",
+      "c": "Ampliación de créditos",
+      "d": "Suplemento de créditos"
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "caso": {
+      "id": "OF-UCA-AUX262-2023-E2-S2",
+      "texto": "El Vicerrector de Estudiantes y Empleo de la Universidad de Cádiz y responsable de unidad de gasto, quiere convocar becas destinadas a alumnos matriculados en estudios oficiales de la Universidad de Cádiz, que acrediten buenos resultados académicos y que cuenten con recursos económicos familiares limitados, con la finalidad de ayudarles a financiar parte de los gastos de desplazamiento y alojamiento que sus estudios le ocasionan. Pretende dedicar a esta finalidad 600.000 euros, aunque en el presupuesto inicial sólo cuenta con 90.000 euros. No obstante, pretende completar la financiación de la convocatoria del siguiente modo: • La Junta de Andalucía le ha concedido a la Universidad de Cádiz una subvención nominativa de 350.000 euros, con la finalidad de que la Universidad conceda ayudas económicas al alumnado. Esta cantidad aún no se ha recaudado, pero la Junta prevé abonar la subvención a la Universidad de Cádiz a lo largo del ejercicio presupuestario 2023. • Por otra parte, en el ejercicio presupuestario 2022 la Junta de Andalucía también concedió una subvención nominativa con idéntica finalidad a la Universidad de Cádiz, quedando disponibles en la orgánica al final del ejercicio presupuestario 2022 un total de 60.000 euros. • El Vicerrector quiere contar con parte del crédito presupuestario que en el presupuesto inicial 2023 se destinaba a financiar las Jornadas de Orientación al Alumnado. En 2023 parte de las actividades de orientación se han realizado de forma telemática, por lo que en la clasificación presupuestaria hay disponibles 70.000 euros que ya no se van a necesitar para esta actividad. • Finalmente, el ejercicio presupuestario 2023 se ha recaudado en concepto de precios por realización de las pruebas de acceso o admisión a la Universidad un total de 30.000 euros más de los previstos en el presupuesto inicial."
+    },
+    "notas": "NEPUCA 2023: sin clave local.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Normas de Ejecución del Presupuesto de la UCA 2023 no está en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E2-015",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 15,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/examen2-definitivo2.pdf",
+      "archivo": "uca_aux-rec262_2023_ej2_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "En cumplimiento de lo dispuesto en el artículo 90 de las Normas de Ejecución del Presupuesto de la Universidad de Cádiz, se remitirá información sobre esta convocatoria de becas y sobre las resoluciones de concesión que recaigan al amparo de esta convocatoria:",
+    "opciones": {
+      "a": "Al Boletín Oficial de la Junta de Andalucía",
+      "b": "Al Portal de Transparencia de la Administración General del Estado",
+      "c": "A la Base de Datos Nacional de Subvenciones",
+      "d": "Al Boletín Oficial de la Universidad de Cádiz"
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "lgs",
+        "articulo": "20",
+        "version_boe": "20221224"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "OF-UCA-AUX262-2023-E2-S2",
+      "texto": "El Vicerrector de Estudiantes y Empleo de la Universidad de Cádiz y responsable de unidad de gasto, quiere convocar becas destinadas a alumnos matriculados en estudios oficiales de la Universidad de Cádiz, que acrediten buenos resultados académicos y que cuenten con recursos económicos familiares limitados, con la finalidad de ayudarles a financiar parte de los gastos de desplazamiento y alojamiento que sus estudios le ocasionan. Pretende dedicar a esta finalidad 600.000 euros, aunque en el presupuesto inicial sólo cuenta con 90.000 euros. No obstante, pretende completar la financiación de la convocatoria del siguiente modo: • La Junta de Andalucía le ha concedido a la Universidad de Cádiz una subvención nominativa de 350.000 euros, con la finalidad de que la Universidad conceda ayudas económicas al alumnado. Esta cantidad aún no se ha recaudado, pero la Junta prevé abonar la subvención a la Universidad de Cádiz a lo largo del ejercicio presupuestario 2023. • Por otra parte, en el ejercicio presupuestario 2022 la Junta de Andalucía también concedió una subvención nominativa con idéntica finalidad a la Universidad de Cádiz, quedando disponibles en la orgánica al final del ejercicio presupuestario 2022 un total de 60.000 euros. • El Vicerrector quiere contar con parte del crédito presupuestario que en el presupuesto inicial 2023 se destinaba a financiar las Jornadas de Orientación al Alumnado. En 2023 parte de las actividades de orientación se han realizado de forma telemática, por lo que en la clasificación presupuestaria hay disponibles 70.000 euros que ya no se van a necesitar para esta actividad. • Finalmente, el ejercicio presupuestario 2023 se ha recaudado en concepto de precios por realización de las pruebas de acceso o admisión a la Universidad un total de 30.000 euros más de los previstos en el presupuesto inicial."
+    },
+    "notas": "NEPUCA art. 90: sin clave local (Ley General de Subvenciones, clave lgs, no citada expresamente).",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto. NEPUCA art. 90 no está en fuentes; la clave coincide con el art. 20 LGS y los demás destinos no son sistema legal de publicidad de subvenciones. Referencia añadida: lgs 20.",
+      "texto_comprobado": "lgs art. 20 (versión 20221224)",
+      "nivel": "normal",
+      "huella": "fe030cdecc57b7e5"
+    },
+    "explicacion": "Art. 20 de la Ley General de Subvenciones: la Base de Datos Nacional de Subvenciones recoge las convocatorias, beneficiarios e importes, y los órganos concedentes deben suministrarle la información."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E2-016",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 16,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/examen2-definitivo2.pdf",
+      "archivo": "uca_aux-rec262_2023_ej2_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Estando cerca la fecha de las próximas elecciones a Rector en la Universidad de Cádiz, Anthony Gala, Catedrático de Universidad en activo adscrito al Departamento de Literatura Española de la Universidad de Córdoba, tiene intención de presentar su candidatura y ya está preparando el borrador de lo que será su campaña electoral, ¿puede participar en las elecciones?",
+    "opciones": {
+      "a": "Sí, al ser funcionario en activo de los cuerpos docentes universitarios",
+      "b": "Sí, al ser profesor doctor con vinculación permanente",
+      "c": "No, al no prestar servicios en la Universidad de Cádiz",
+      "d": "Dependerá de la decisión de la comisión electoral, de acuerdo con lo que se establezca reglamentariamente, tras justificación de los méritos que aduzca"
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {},
+    "estado": "obsoleta",
+    "notas": "Depende de la Ley Orgánica de Universidades (LO 6/2001), derogada por la LOSU (LO 2/2023, BOE 23/03/2023, en vigor el 24/03/2023), anterior a este examen. La clave oficial responde a la LOU; hay que reformular con la LOSU."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E2-017",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 17,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/examen2-definitivo2.pdf",
+      "archivo": "uca_aux-rec262_2023_ej2_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "A Agustina Turner, una especialista en música y danza de reconocida competencia y que ejerce su actividad en el Conservatorio Profesional de Música de Málaga, le gustaría desarrollar tareas docentes en el área de Didáctica de la Expresión Musical de la Universidad de Cádiz para aportar sus conocimientos y experiencia profesional, ¿con qué modalidad de contratación laboral le podría contratar la Universidad?",
+    "opciones": {
+      "a": "Profesora Ayudante",
+      "b": "Profesora Visitante",
+      "c": "Profesora Asociada",
+      "d": "Profesora Colaboradora"
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {},
+    "estado": "obsoleta",
+    "notas": "Depende de la Ley Orgánica de Universidades (LO 6/2001), derogada por la LOSU (LO 2/2023, BOE 23/03/2023, en vigor el 24/03/2023), anterior a este examen. La clave oficial responde a la LOU; hay que reformular con la LOSU."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E2-018",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 18,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/examen2-definitivo2.pdf",
+      "archivo": "uca_aux-rec262_2023_ej2_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "El contrato ofertado a Agustina Turner, citado en la pregunta anterior, será:",
+    "opciones": {
+      "a": "De carácter temporal con la duración que se acuerde entre las partes y dedicación a tiempo parcial o completo, y se podrá renovar por períodos de igual duración, siempre que se siga acreditando el ejercicio de la actividad profesional fuera del ámbito académico universitario",
+      "b": "De carácter temporal y con dedicación a tiempo parcial. La duración del contrato será trimestral, semestral o anual, y se podrá renovar por períodos de igual duración, siempre que se siga acreditando el ejercicio de la actividad profesional fuera del ámbito académico universitario",
+      "c": "El contrato será de carácter temporal y con dedicación a tiempo completo. Se podrá renovar por períodos de igual duración, siempre que se siga acreditando el ejercicio de la actividad profesional fuera del ámbito académico universitario",
+      "d": "El contrato será de carácter temporal y con dedicación a tiempo completo. No podrá ser inferior a un año ni superior a cinco, pudiendo prorrogarse o renovarse si se hubiera concertado por duración inferior a la máxima, siempre que la duración total no exceda de los indicados cinco años"
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {},
+    "estado": "obsoleta",
+    "notas": "Depende de la Ley Orgánica de Universidades (LO 6/2001), derogada por la LOSU (LO 2/2023, BOE 23/03/2023, en vigor el 24/03/2023), anterior a este examen. La clave oficial responde a la LOU; hay que reformular con la LOSU."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E2-019",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 19,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/examen2-definitivo2.pdf",
+      "archivo": "uca_aux-rec262_2023_ej2_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Se nombra Gerente a John Gueras, profesor Titular de Universidad adscrito al Departamento de Economía Financiera y Contabilidad, para que gestione los servicios administrativos y económicos de la Universidad de Cádiz, ¿cuál sería su actividad docente mientras ocupe el cargo?",
+    "opciones": {
+      "a": "Podrá dedicar a la función docente la parte de la jornada necesaria para impartir en cada curso un máximo de 16 créditos",
+      "b": "La dedicación a tiempo completo del profesor será requisito necesario para el desempeño del cargo, que deberá ejercerse simultáneamente",
+      "c": "No podrá ejercer funciones docentes mientras ocupe el cargo",
+      "d": "Deberá dedicar a la función docente la parte de la jornada necesaria para impartir en cada curso un total de 24 créditos"
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "Pendiente: la regla de dedicación docente del Gerente procede de la LOU/estatutos; el verificador debe comprobar si la LOSU o los Estatutos UCA la mantienen (posible obsolescencia). Se separó de la opción d el texto del supuesto siguiente (pasa a 'caso' de Q20-24).",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: la dedicación docente del Gerente procede de la LOU/LOSU o de los Estatutos de la UCA, que no están en fuentes. Posible obsolescencia por la LOSU.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E2-020",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 20,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/examen2-definitivo2.pdf",
+      "archivo": "uca_aux-rec262_2023_ej2_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Para la adscripción mediante convenio a la Universidad de Cádiz de ese centro de investigación como instituto universitario de investigación, de acuerdo con la Ley Orgánica de Universidades, ¿cómo se debería proceder?",
+    "opciones": {
+      "a": "Como es a iniciativa de la Universidad, tan solo se tendría que obtener el informe previo del Consejo Social de la Universidad de Cádiz",
+      "b": "Como es a iniciativa de la Universidad, una vez obtenido el informe preceptivo del Consejo Social, su aprobación se pasaría como punto del orden del día del próximo Consejo de Gobierno y, en caso de su aprobación, se pondría en funcionamiento al mes siguiente de su publicación en BOUCA",
+      "c": "Como es a iniciativa de la Universidad, una vez obtenido el informe previo favorable del Consejo Social, se pasaría la propuesta de adscripción como un punto del orden del día del Consejo de Gobierno de la Universidad, y una vez acordada, se enviaría la solicitud de la misma a la Comunidad Autónoma de Andalucía para su aprobación",
+      "d": "La creación, modificación y supresión de institutos universitarios corresponde exclusivamente a la universidad, conforme a sus Estatutos"
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {},
+    "estado": "obsoleta",
+    "caso": {
+      "id": "OF-UCA-AUX262-2023-E2-S3",
+      "texto": "En octubre de 2022 la profesora Killa A.B., adscrita al departamento de Biología, tras la realización de una estancia breve para impartir docencia en un centro de investigación de carácter público, propone al Rector de la Universidad de Cádiz la adscripción de ese Centro como instituto universitario de investigación, dedicado a la investigación científica y técnica. Al Rector de la Universidad de Cádiz, a la vista de los documentos aportados por la profesora Killa A.B., le parece una magnífica idea y decide iniciar el proceso para su adscripción. Se necesitará dotar de mobiliario el despacho del Director del Instituto (mesa, sillón, cajonera, armario, dos sillas de confidentes, material de oficina…). Para la adquisición del mobiliario se solicitarán presupuestos a varias empresas ubicadas en la provincia de Cádiz. El responsable de la Unidad de Gasto del nuevo Instituto, a la vista de los presupuestos recibidos para la compra del mismo, elige el que su importe asciende a quince mil euros, IVA incluido."
+    },
+    "notas": "Depende de la Ley Orgánica de Universidades (LO 6/2001), derogada por la LOSU (LO 2/2023, BOE 23/03/2023, en vigor el 24/03/2023), anterior a este examen. La clave oficial responde a la LOU; hay que reformular con la LOSU."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E2-021",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 21,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/examen2-definitivo2.pdf",
+      "archivo": "uca_aux-rec262_2023_ej2_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "En el edificio CASEM, ubicado en el Campus de Puerto Real, se ha asignado un antiguo laboratorio para el uso por parte de los profesores adscritos al nuevo Instituto. Resulta necesario realizar una serie de reparaciones (arreglar una encimera, sustituir los grifos que gotean por otros electrónicos con sensor de infrarrojos y sustituir las cerraduras de las puertas). ¿Cómo habrán de tramitarse los justificantes de gastos realizados?:",
+    "opciones": {
+      "a": "Los justificantes de gasto correspondientes a reparaciones, mantenimiento y conservación serán imputados al capítulo 2, como gastos de inversión",
+      "b": "Los justificantes de gasto correspondientes a reparaciones, mantenimiento y conservación serán imputados al capítulo 2, como gastos corrientes",
+      "c": "Los justificantes de gasto identificados como mejoras en el edificio serán imputados al capítulo 6, como gastos corrientes",
+      "d": "Los justificantes de gasto identificados como mejoras en el edificio serán imputados al capítulo 2, como inversiones reales"
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "caso": {
+      "id": "OF-UCA-AUX262-2023-E2-S3",
+      "texto": "En octubre de 2022 la profesora Killa A.B., adscrita al departamento de Biología, tras la realización de una estancia breve para impartir docencia en un centro de investigación de carácter público, propone al Rector de la Universidad de Cádiz la adscripción de ese Centro como instituto universitario de investigación, dedicado a la investigación científica y técnica. Al Rector de la Universidad de Cádiz, a la vista de los documentos aportados por la profesora Killa A.B., le parece una magnífica idea y decide iniciar el proceso para su adscripción. Se necesitará dotar de mobiliario el despacho del Director del Instituto (mesa, sillón, cajonera, armario, dos sillas de confidentes, material de oficina…). Para la adquisición del mobiliario se solicitarán presupuestos a varias empresas ubicadas en la provincia de Cádiz. El responsable de la Unidad de Gasto del nuevo Instituto, a la vista de los presupuestos recibidos para la compra del mismo, elige el que su importe asciende a quince mil euros, IVA incluido."
+    },
+    "notas": "NEPUCA 2023: sin clave local.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Normas de Ejecución del Presupuesto de la UCA 2023 no está en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E2-022",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 22,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/examen2-definitivo2.pdf",
+      "archivo": "uca_aux-rec262_2023_ej2_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "A fin de realizar el pedido de mobiliario del puesto de trabajo para el Director del Instituto, el responsable de la Unidad de Gasto del Instituto:",
+    "opciones": {
+      "a": "Con carácter previo a la realización del pedido, en todo caso, debe realizar el trámite de solicitud de la reserva de crédito presupuestario adecuado y suficiente para atender el pago del mismo.",
+      "b": "No es necesario realizar ningún trámite previo, al ser un contrato menor puede formalizar el pedido directamente con la empresa seleccionada.",
+      "c": "Por el valor del suministro del mobiliario, sin más procederá a formalizar el pedido con la empresa, enviando posteriormente la factura a la Administración del Campus de Puerto Real para la tramitación de su pago antes del cierre del ejercicio presupuestario.",
+      "d": "Como se trata de un contrato menor de suministro, a la vista del importe total del presupuesto seleccionado, no es necesario el informe del responsable de la Unidad de Gasto motivando de forma suficiente y concreta la necesidad de la adquisición del nuevo mobiliario."
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "caso": {
+      "id": "OF-UCA-AUX262-2023-E2-S3",
+      "texto": "En octubre de 2022 la profesora Killa A.B., adscrita al departamento de Biología, tras la realización de una estancia breve para impartir docencia en un centro de investigación de carácter público, propone al Rector de la Universidad de Cádiz la adscripción de ese Centro como instituto universitario de investigación, dedicado a la investigación científica y técnica. Al Rector de la Universidad de Cádiz, a la vista de los documentos aportados por la profesora Killa A.B., le parece una magnífica idea y decide iniciar el proceso para su adscripción. Se necesitará dotar de mobiliario el despacho del Director del Instituto (mesa, sillón, cajonera, armario, dos sillas de confidentes, material de oficina…). Para la adquisición del mobiliario se solicitarán presupuestos a varias empresas ubicadas en la provincia de Cádiz. El responsable de la Unidad de Gasto del nuevo Instituto, a la vista de los presupuestos recibidos para la compra del mismo, elige el que su importe asciende a quince mil euros, IVA incluido."
+    },
+    "notas": "Referencia aproximada: contratos menores (art. 118 LCSP) y NEPUCA; verificador: comprobar.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Normas de Ejecución del Presupuesto de la UCA 2023 no está en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E2-023",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 23,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/examen2-definitivo2.pdf",
+      "archivo": "uca_aux-rec262_2023_ej2_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Siendo la empresa que suministra el nuevo mobiliario del Instituto una sociedad anónima, se realizará el registro contable y la tramitación de la factura:",
+    "opciones": {
+      "a": "En el plazo de un mes desde la fecha de entrega efectiva del nuevo mobiliario, el proveedor habrá de presentar factura electrónica a través del punto general de entrada que corresponda",
+      "b": "En el plazo de treinta días desde la fecha de entrega efectiva del nuevo mobiliario, el proveedor habrá de presentar factura electrónica a través del punto general de entrada que corresponda",
+      "c": "En el plazo de un mes desde la fecha de entrega efectiva del nuevo mobiliario, el proveedor tendrá la obligación de presentar la factura por los servicios prestados en un Registro Administrativo",
+      "d": "En el plazo de treinta días desde la fecha de entrega efectiva del nuevo mobiliario, el proveedor tendrá la obligación de presentar la factura por los servicios prestados en un Registro Administrativo"
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "caso": {
+      "id": "OF-UCA-AUX262-2023-E2-S3",
+      "texto": "En octubre de 2022 la profesora Killa A.B., adscrita al departamento de Biología, tras la realización de una estancia breve para impartir docencia en un centro de investigación de carácter público, propone al Rector de la Universidad de Cádiz la adscripción de ese Centro como instituto universitario de investigación, dedicado a la investigación científica y técnica. Al Rector de la Universidad de Cádiz, a la vista de los documentos aportados por la profesora Killa A.B., le parece una magnífica idea y decide iniciar el proceso para su adscripción. Se necesitará dotar de mobiliario el despacho del Director del Instituto (mesa, sillón, cajonera, armario, dos sillas de confidentes, material de oficina…). Para la adquisición del mobiliario se solicitarán presupuestos a varias empresas ubicadas en la provincia de Cádiz. El responsable de la Unidad de Gasto del nuevo Instituto, a la vista de los presupuestos recibidos para la compra del mismo, elige el que su importe asciende a quince mil euros, IVA incluido."
+    },
+    "notas": "Factura electrónica (Ley 25/2013) y NEPUCA 2023: sin clave local.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Normas de Ejecución del Presupuesto de la UCA 2023 no está en fuentes/local. La factura electrónica (Ley 25/2013) tampoco está en fuentes.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E2-024",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 24,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/examen2-definitivo2.pdf",
+      "archivo": "uca_aux-rec262_2023_ej2_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "El Director del Instituto, a los seis meses de su nombramiento, adopta acuerdos manifiestamente ilegales que causan perjuicio grave a la Universidad de Cádiz. Detectado esto por la Inspección General de Servicios se incoa expediente disciplinario. El Director del Instituto, al recibir la notificación de incoación del expediente, a fin de evitar la sanción y la vergüenza, decide presentar renuncia voluntaria a la condición de funcionario a través del Registro Electrónico de la Universidad de Cádiz:",
+    "opciones": {
+      "a": "Al ser una renuncia voluntaria a la condición de funcionario, será aceptada por el Rector expresamente",
+      "b": "Aunque haya presentado la renuncia voluntaria a la condición de funcionario, no puede ser aceptada debido a que el Director del Instituto está sujeto en esos momentos a expediente disciplinario",
+      "c": "La renuncia a la condición de funcionario inhabilita para ingresar de nuevo en la Administración Pública a través del procedimiento de selección establecido",
+      "d": "Desde el día siguiente al de la presentación por escrito de su renuncia voluntaria a la condición de funcionario, el Director del Instituto pierde la condición de funcionario de carrera, evitando con ello someterse a expediente disciplinario"
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "64",
+        "apartado": "2",
+        "version_boe": "20151031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E02"
+      ],
+      "dipucadiz_admin": [
+        "E17"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "OF-UCA-AUX262-2023-E2-S3",
+      "texto": "En octubre de 2022 la profesora Killa A.B., adscrita al departamento de Biología, tras la realización de una estancia breve para impartir docencia en un centro de investigación de carácter público, propone al Rector de la Universidad de Cádiz la adscripción de ese Centro como instituto universitario de investigación, dedicado a la investigación científica y técnica. Al Rector de la Universidad de Cádiz, a la vista de los documentos aportados por la profesora Killa A.B., le parece una magnífica idea y decide iniciar el proceso para su adscripción. Se necesitará dotar de mobiliario el despacho del Director del Instituto (mesa, sillón, cajonera, armario, dos sillas de confidentes, material de oficina…). Para la adquisición del mobiliario se solicitarán presupuestos a varias empresas ubicadas en la provincia de Cádiz. El responsable de la Unidad de Gasto del nuevo Instituto, a la vista de los presupuestos recibidos para la compra del mismo, elige el que su importe asciende a quince mil euros, IVA incluido."
+    },
+    "notas": "Referencia aproximada: art. 64.2 TREBEP (renuncia no aceptada si hay expediente disciplinario).",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "trebep art. 64 (versión 20151031)",
+      "nivel": "normal",
+      "huella": "5f79be6ac445f922"
+    },
+    "explicacion": "Art. 64.2 del TREBEP: no puede aceptarse la renuncia a la condición de funcionario cuando este esté sujeto a expediente disciplinario."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E2-025",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 25,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/examen2-definitivo2.pdf",
+      "archivo": "uca_aux-rec262_2023_ej2_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "La Universidad de Cádiz convoca un concurso para la provisión de una plaza docente vacante para un puesto de Catedrático en el departamento de Biología (Área de Botánica), publicando la convocatoria tanto en el BOE como en el BOJA. El profesor Betis C.F. de la Universidad de Sevilla, huyendo del calor, está interesado en participar en esa Convocatoria y se pregunta si podrá participar en dicho concurso:",
+    "opciones": {
+      "a": "Sí, porque ha desempeñado al menos dos años el puesto de origen y es funcionario de carrera del Cuerpo de Profesores Titulares de Universidad",
+      "b": "Sí, porque ha desempeñado al menos un año el puesto de origen y es funcionario de carrera del Cuerpo de Catedrático de Universidad",
+      "c": "Sí, porque ha desempeñado al menos dos años el puesto de origen y es funcionario de carrera del Cuerpo de Catedráticos de Universidad",
+      "d": "Sí, porque ha desempeñado al menos un año el puesto de origen y es funcionario de carrera de la Escala de Profesores de Investigación de Organismos Públicos de Investigación del área de conocimiento de Botánica, disponiendo de acreditación para Catedrático de Universidad"
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {},
+    "estado": "obsoleta",
+    "notas": "Depende de la Ley Orgánica de Universidades (LO 6/2001), derogada por la LOSU (LO 2/2023, BOE 23/03/2023, en vigor el 24/03/2023), anterior a este examen. La clave oficial responde a la LOU; hay que reformular con la LOSU."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E2-026",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 26,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/examen2-definitivo2.pdf",
+      "archivo": "uca_aux-rec262_2023_ej2_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "En mayo de 2023, durante la celebración de una sesión ordinaria del Consejo de Departamento de Biología, constituido válidamente con la asistencia del Presidente, Secretario y la mitad de sus miembros, el Secretario del mismo, a petición de un grupo de profesores de ese Departamento, plantea el acuerdo de un asunto dada su urgencia, aunque no figuraba en el orden del día:",
+    "opciones": {
+      "a": "No podrá ser objeto de deliberación ese asunto, en ningún caso, al no estar incluido en el punto del orden del día cuando se envió la convocatoria",
+      "b": "Se podrá adoptar por mayoría absoluta de votos, al estar constituida válidamente la sesión",
+      "c": "No podrá ser objeto de acuerdo puesto que no han asistido todos los miembros del Consejo",
+      "d": "Podrá ser objeto de acuerdo, dada la urgencia del asunto, por el voto favorable de la mayoría"
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley40-2015",
+        "articulo": "17",
+        "apartado": "4",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E07"
+      ],
+      "dipucadiz_admin": [
+        "E13"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Referencia aproximada: art. 19.3 Ley 40/2015 (órganos colegiados).",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto. Referencia corregida: art. 17.4 (no el 19).",
+      "texto_comprobado": "ley40-2015 art. 17.4 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "a9d172ec1eff8afc"
+    },
+    "explicacion": "Art. 17.4 de la Ley 40/2015: no puede tratarse un asunto fuera del orden del día salvo que asistan todos los miembros y se declare la urgencia por mayoría. Aquí solo asistía la mitad."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E2-027",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 27,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/examen2-definitivo2.pdf",
+      "archivo": "uca_aux-rec262_2023_ej2_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Se van a celebrar elecciones a Director/a en el Departamento de Biología y la profesora Killa A.B., que es Profesora Contratada Doctora desea presentarse a Directora de Departamento:",
+    "opciones": {
+      "a": "No es posible, solo podrán hacerlo los profesores/as titulares y catedráticos/as con vinculación permanente a la universidad",
+      "b": "Sí es posible, podrán hacerlo los profesores y profesoras doctores con vinculación permanente a la universidad",
+      "c": "Sí es posible, pueden presentarse los profesores/as doctores y los profesores/as no doctores, los profesores/as titulares y catedráticos/as y los Ayudantes con vinculación a la universidad",
+      "d": "No es posible, el contrato de Profesor Contratado Doctor es únicamente por 3 años y la legislatura del Director de Departamento tiene una duración de 4 años"
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {},
+    "estado": "obsoleta",
+    "notas": "Depende de la Ley Orgánica de Universidades (LO 6/2001), derogada por la LOSU (LO 2/2023, BOE 23/03/2023, en vigor el 24/03/2023), anterior a este examen. La clave oficial responde a la LOU; hay que reformular con la LOSU. Se corrigió el parser: 'A.B.' se había tomado como inicio de opción. Marcada obsoleta por depender de la LOU (arts. 19-20)."
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E2-028",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 28,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/examen2-definitivo2.pdf",
+      "archivo": "uca_aux-rec262_2023_ej2_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "El Decano de la Facultad de Ciencias del Mar y Ambientales propone a la profesora Killa A.B. formar parte de la Comisión Ejecutiva para la confección del Plan Director de la Facultad que, como no puede ser de otra forma, ha de fundamentarse en las Dimensiones y Objetivos del III Plan Estratégico de la Universidad de Cádiz. A ella le corresponde presentar líneas de actuación alineadas con la Dimensión Enseñanza y Aprendizaje. En qué Objetivo deberían basarse sus líneas de actuación:",
+    "opciones": {
+      "a": "Promover la vida universitaria más allá de la formación reglada",
+      "b": "Informar, atraer y motivar a estudiantes de nuevo ingreso",
+      "c": "Conseguir los niveles más altos de calidad en nuestra oferta formativa propia y reglada",
+      "d": "Conseguir la mejora continua en la actividad docente"
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "III Plan Estratégico UCA: sin clave local.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: III Plan Estratégico de la Universidad de Cádiz no está en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E2-029",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 29,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/examen2-definitivo2.pdf",
+      "archivo": "uca_aux-rec262_2023_ej2_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "La profesora Jartita Meléndez, adscrita también al Departamento de Biología, acaba de ser madre y el Director del Departamento desea hacerle llegar un obsequio institucional, un ramo de rosas, cuyo gasto se imputaría a la Unidad de Gasto del Departamento en concepto de atenciones protocolarias y representativas. No está muy seguro de si esto es posible y realiza la consulta a la Administración del Campus:",
+    "opciones": {
+      "a": "Sí es posible hacer obsequios que estén motivados por actos de reconocimiento a personas de la Universidad de Cádiz",
+      "b": "No es posible hacer obsequios que estén motivados por actos de reconocimiento a personas de la Universidad de Cádiz",
+      "c": "No es posible hacer obsequios que estén motivados por actos de reconocimiento a personas de la Universidad de Cádiz a excepción de la jubilación y el fallecimiento",
+      "d": "Sí es posible hacer obsequios que estén motivados por actos de reconocimiento a personas de la Universidad de Cádiz a excepción de la jubilación"
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "NEPUCA 2023: sin clave local.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Normas de Ejecución del Presupuesto de la UCA 2023 no está en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-AUX262-2023-E2-030",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 30,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/examen2-definitivo2.pdf",
+      "archivo": "uca_aux-rec262_2023_ej2_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "La profesora Killa A.B. fue elegida por el Consejo de Gobierno como miembro del Consejo Social. Como representante de este órgano NO le corresponderá:",
+    "opciones": {
+      "a": "Aprobar las normas que regulen la permanencia de los alumnos en la Universidad",
+      "b": "Aprobar los expedientes de transferencias de créditos de operaciones corrientes a operaciones de capital",
+      "c": "Aprobar los créditos ampliables",
+      "d": "Aprobar los créditos extraordinarios y suplementos de créditos"
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "Competencias del Consejo Social: proceden de la LOU (art. 14) y NEPUCA; verificador: comprobar si la LOSU las cambia (posible obsolescencia).",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: competencias del Consejo Social (LOU/LOSU y Estatutos/NEPUCA) no están en fuentes.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  }
+]

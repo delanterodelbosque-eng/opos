@@ -1,0 +1,14 @@
+---
+norma: lopdgdd
+boe_id: BOE-A-2018-16673
+bloque: dt
+titulo: Disposición transitoria primera
+fecha_version: 20181206
+norma_modificadora: BOE-A-2018-16673
+url: https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#dt
+---
+Disposición transitoria primera. Estatuto de la Agencia Española de Protección de Datos.
+
+1. El Estatuto de la Agencia Española de Protección de Datos, aprobado por Real Decreto 428/1993, de 26 de marzo, continuará vigente en lo que no se oponga a lo establecido en el Título VIII de esta ley orgánica.
+
+2. Lo dispuesto en los apartados 2, 3 y 5 del artículo 48 y en el artículo 49 de esta ley orgánica se aplicará una vez expire el mandato de quien ostente la condición de Director de la Agencia Española de Protección de Datos a la entrada en vigor de la misma.

@@ -1,0 +1,16 @@
+---
+norma: ley19-2013
+boe_id: BOE-A-2013-12887
+bloque: daprimera
+titulo: Disposición adicional primera
+fecha_version: 20131210
+norma_modificadora: BOE-A-2013-12887
+url: https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887#daprimera
+---
+Disposición adicional primera. Regulaciones especiales del derecho de acceso a la información pública.
+
+1. La normativa reguladora del correspondiente procedimiento administrativo será la aplicable al acceso por parte de quienes tengan la condición de interesados en un procedimiento administrativo en curso a los documentos que se integren en el mismo.
+
+2. Se regirán por su normativa específica, y por esta Ley con carácter supletorio, aquellas materias que tengan previsto un régimen jurídico específico de acceso a la información.
+
+3. En este sentido, esta Ley será de aplicación, en lo no previsto en sus respectivas normas reguladoras, al acceso a la información ambiental y a la destinada a la reutilización.

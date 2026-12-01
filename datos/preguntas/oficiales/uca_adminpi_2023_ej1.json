@@ -1,0 +1,3876 @@
+[
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-001",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 1,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "De acuerdo con lo establecido en el art. 1 del Código Civil, tendrán la consideración de costumbre:",
+    "opciones": {
+      "a": "Las reglas consuetudinarias que se aplican en defecto de ley y de los principios generales del derecho.",
+      "b": "La doctrina con la que de modo reiterado se resuelven las lagunas jurídicas.",
+      "c": "Los usos jurídicos que no sean meramente interpretativos de una declaración de voluntad.",
+      "d": "Los usos tradicionales que tienen carácter informador del ordenamiento jurídico."
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Código Civil (art. 1) no está en fuentes/leyes.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-002",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 2,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "¿Qué se entiende por inderogabilidad singular de los reglamentos?",
+    "opciones": {
+      "a": "Las resoluciones administrativas de carácter particular pueden vulnerar los reglamentos solo cuando procedan de un órgano de igual o superior jerarquía al que dictó la disposición general.",
+      "b": "Las resoluciones administrativas de carácter particular no pueden vulnerar las disposiciones de carácter general, aunque aquéllas procedan de un órgano de igual o superior jerarquía al que dictó la disposición general.",
+      "c": "La vulneración de una disposición de carácter general por una de carácter particular, requiere acuerdo expreso del Consejo de Ministros.",
+      "d": "Las resoluciones administrativas de carácter particular pueden vulnerar los reglamentos únicamente cuando procedan del Gobierno en condiciones de extraordinaria y urgente necesidad."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "37",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E05"
+      ],
+      "dipucadiz_admin": [
+        "E03"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ley39-2015 art. 37.1 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "5a3da92d97caa537"
+    },
+    "explicacion": "Art. 37.1 de la Ley 39/2015: las resoluciones de carácter particular no pueden vulnerar una disposición general, aunque procedan de un órgano de igual o superior jerarquía."
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-003",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 3,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "El Gobierno de España motivado por una situación de extraordinaria y urgente necesidad (crisis energética) decide dictar una disposición legislativa provisional que según el art. 86.1 de la Constitución adoptará la forma de:",
+    "opciones": {
+      "a": "Decreto-ley.",
+      "b": "Decreto legislativo.",
+      "c": "Ley orgánica.",
+      "d": "Ley ordinaria de tramitación urgente."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "86",
+        "apartado": "1",
+        "version_boe": "19781229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C02"
+      ],
+      "dipucadiz_admin": [
+        "C02"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ce art. 86.1 (versión 19781229)",
+      "nivel": "normal",
+      "huella": "4179c64cd8d42175"
+    },
+    "explicacion": "Art. 86.1 CE: en caso de extraordinaria y urgente necesidad el Gobierno puede dictar disposiciones legislativas provisionales con forma de Decretos-leyes."
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-004",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 4,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "La actuación de autoridades y personal al servicio de las Administraciones Públicas en quienes concurran alguna causa de abstención:",
+    "opciones": {
+      "a": "Implicará necesariamente la nulidad de pleno derecho de las actuaciones llevadas a cabo desde su nombramiento.",
+      "b": "Implicará necesariamente la invalidez de las actuaciones en las que hayan intervenido.",
+      "c": "No implicará, necesariamente, y en todo caso la invalidez de los actos en los que hayan intervenido.",
+      "d": "Implicará siempre la repetición de las actuaciones practicadas procediéndose al nombramiento de una persona que sustituya al recusado."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley40-2015",
+        "articulo": "23",
+        "apartado": "4",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": [
+        "E21"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ley40-2015 art. 23.4 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "4bfaf1ea9fd6a383"
+    },
+    "explicacion": "Art. 23.4 de la Ley 40/2015: la actuación de quien tenga motivo de abstención no implica necesariamente, y en todo caso, la invalidez de los actos en que intervenga."
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-005",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 5,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "La delegación de firma",
+    "opciones": {
+      "a": "Deberá ser publicada necesariamente haciendo constar la competencia que se delega.",
+      "b": "Altera la competencia del órgano delegante y para su validez será necesaria su publicación.",
+      "c": "No alterará la competencia del órgano delegante y para su validez será necesaria su publicación.",
+      "d": "No alterará la competencia del órgano delegante y para su validez no será necesaria su publicación."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ley40-2015",
+        "articulo": "12",
+        "apartado": "2",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C03"
+      ],
+      "dipucadiz_admin": [
+        "C04"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ley40-2015 art. 12.2 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "06079ed2125eadea"
+    },
+    "explicacion": "Art. 12.2 de la Ley 40/2015: la delegación de firma no altera la competencia del delegante y no requiere publicación para su validez."
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-006",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 6,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "De acuerdo con la Ley 40/2015, ¿Qué se entiende por actuación administrativa automatizada?",
+    "opciones": {
+      "a": "Cualquier acto o actuación realizado íntegramente a través de medios electrónicos por una Administración Pública en el marco de un procedimiento administrativo y en la que no haya intervenido de forma directa un empleado público.",
+      "b": "Cualquier acto o actuación realizado parcial o íntegramente a través de medios electrónicos por una Administración Pública en el marco de un procedimiento administrativo y en la que haya intervenido de forma directa un empleado público.",
+      "c": "Cualquier acto o actuación realizado parcial o íntegramente a través de medios electrónicos por una Administración Pública en el marco de un procedimiento administrativo y en la que no haya intervenido de forma directa un empleado público.",
+      "d": "Cualquier acto o actuación realizado íntegramente a través de medios electrónicos por una Administración Pública en el marco de un procedimiento administrativo y en la que haya intervenido de forma directa un empleado público."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley40-2015",
+        "articulo": "41",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E11"
+      ],
+      "dipucadiz_admin": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ley40-2015 art. 41.1 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "d06067b5c79e75cd"
+    },
+    "explicacion": "Art. 41.1 de la Ley 40/2015: actuación automatizada es la realizada íntegramente por medios electrónicos sin intervención directa de un empleado público."
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-007",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 7,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "La Oficina de Becas de la UCA tiene que proceder a almacenar los documentos utilizados en las actuaciones administrativas ¿cómo debe proceder a almacenar los citados documentos según indica la Ley 40/2015?",
+    "opciones": {
+      "a": "Siempre por medios electrónicos.",
+      "b": "Siempre por medios electrónicos y no electrónicos.",
+      "c": "Por medios electrónicos, salvo cuando no sea posible.",
+      "d": "Preferentemente por medios no electrónicos, salvo cuando no sea lo más adecuado para su conservación."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley40-2015",
+        "articulo": "46",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E11"
+      ],
+      "dipucadiz_admin": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ley40-2015 art. 46.1 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "52c03ddb2be95159"
+    },
+    "explicacion": "Art. 46.1 de la Ley 40/2015: los documentos se almacenan por medios electrónicos, salvo cuando no sea posible."
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-008",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 8,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 31 de la Ley 39/2015, ¿cuándo permitirá la presentación de documentos el funcionamiento del registro electrónico?",
+    "opciones": {
+      "a": "Todos los días del año, en horario de oficina.",
+      "b": "Todos los días del año durante las 24 horas.",
+      "c": "Todos los días del año, excepto los inhábiles.",
+      "d": "Todos los días del año, excepto los festivos"
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "31",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E03"
+      ],
+      "dipucadiz_admin": [
+        "E06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ley39-2015 art. 31.2.a (versión 20151002)",
+      "nivel": "normal",
+      "huella": "b042eebca87ff56b"
+    },
+    "explicacion": "Art. 31.2.a de la Ley 39/2015: el registro electrónico permite presentar documentos todos los días del año durante las veinticuatro horas."
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-009",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 9,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según la Ley 39/2015, las asociaciones y organizaciones representativas de intereses económicos y sociales:",
+    "opciones": {
+      "a": "Serán titulares de intereses legítimos individuales y colectivos.",
+      "b": "Serán titulares de intereses legítimos colectivos en los términos que la Ley reconozca.",
+      "c": "No serán titulares de intereses legítimos colectivos.",
+      "d": "Serán titulares de intereses legítimos individuales y colectivos en los términos que la Ley reconozca."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "4",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C08",
+        "E11"
+      ],
+      "dipucadiz_admin": [
+        "E01"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ley39-2015 art. 4.2 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "9c0f040cacbf12b3"
+    },
+    "explicacion": "Art. 4.2 de la Ley 39/2015: las asociaciones y organizaciones representativas de intereses económicos y sociales son titulares de intereses legítimos colectivos en los términos que la Ley reconozca."
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-010",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 10,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según la Ley 39/2015, la falta o insuficiente acreditación de la representación NO impedirá que se tenga por realizado el acto de que se trate, siempre que se aporte aquélla o se subsane el defecto dentro del plazo de:",
+    "opciones": {
+      "a": "15 días o de un plazo superior cuando las circunstancias del caso así lo requieran.",
+      "b": "10 días o de un plazo superior cuando las circunstancias del caso así lo requieran.",
+      "c": "5 días o de un plazo superior cuando las circunstancias del caso así lo requieran.",
+      "d": "20 días o de un plazo superior cuando las circunstancias del caso así lo requieran"
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "5",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E11"
+      ],
+      "dipucadiz_admin": [
+        "E01"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ley39-2015 art. 5.6 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "f233434a7786cd62"
+    },
+    "explicacion": "Art. 5.6 de la Ley 39/2015: la falta de acreditación de la representación se subsana en diez días, o en un plazo superior si las circunstancias lo requieren."
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-011",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 11,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 39 de la Ley 39/2015, la eficacia de un acto se demorará:",
+    "opciones": {
+      "a": "Cuando produzca efectos desfavorables al interesado.",
+      "b": "Cuando así lo exija el contenido del acto o esté supedita a su notificación, publicación o aprobación superior.",
+      "c": "Nunca, el acto es eficaz desde la fecha en que se dicta.",
+      "d": "Siempre."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "39",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E05"
+      ],
+      "dipucadiz_admin": [
+        "E03"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ley39-2015 art. 39.2 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "c8a39f0ef1845531"
+    },
+    "explicacion": "Art. 39.2 de la Ley 39/2015: la eficacia queda demorada cuando lo exija el contenido del acto o esté supeditada a notificación, publicación o aprobación superior."
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-012",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 12,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "En virtud del artículo 35 de la Ley 39/2015, los actos que pongan fin a un procedimiento selectivo:",
+    "opciones": {
+      "a": "Deben motivarse en la forma que establezcan las normas que regulen su convocatoria.",
+      "b": "Deben motivarse de manera individualizada.",
+      "c": "Deben motivarse siempre por escrito.",
+      "d": "Deben motivarse en el tablón de anuncios del órgano convocante."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "35",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E05"
+      ],
+      "dipucadiz_admin": [
+        "E02"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ley39-2015 art. 35.2 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "066339542148bbaf"
+    },
+    "explicacion": "Art. 35.2 de la Ley 39/2015: los actos que ponen fin a procedimientos selectivos se motivan conforme a lo que dispongan las normas de su convocatoria."
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-013",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 13,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según la Ley 39/2015, la publicación de los actos administrativos, se requiere cuando:",
+    "opciones": {
+      "a": "Se separan del dictamen de órganos consultivos.",
+      "b": "Limitan derechos subjetivos.",
+      "c": "Existe una pluralidad indeterminada de destinatarios.",
+      "d": "El procedimiento se incoa de oficio."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "45",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E05"
+      ],
+      "dipucadiz_admin": [
+        "E03"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ley39-2015 art. 45.1.a (versión 20151002)",
+      "nivel": "normal",
+      "huella": "1d26d58873c5f283"
+    },
+    "explicacion": "Art. 45.1.a de la Ley 39/2015: los actos se publican, con efectos de notificación, cuando tienen por destinatario una pluralidad indeterminada de personas."
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-014",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 14,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "De acuerdo con el artículo 82 de la Ley 30/2015, el trámite de audiencia a los interesados tiene un plazo de:",
+    "opciones": {
+      "a": "No inferior a cinco días ni superior a diez.",
+      "b": "No inferior a diez días ni superior a quince.",
+      "c": "No inferior a cinco días ni superior a quince.",
+      "d": "No inferior a diez días ni superior a veinte."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "82",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E07"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Errata del enunciado oficial: cita 'Ley 30/2015' (debe ser Ley 39/2015). Texto no alterado.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto. Errata del enunciado (Ley 30/2015 por 39/2015); no altera la respuesta.",
+      "texto_comprobado": "ley39-2015 art. 82.2 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "d3a19c3d231bbcb5"
+    },
+    "explicacion": "Art. 82.2 de la Ley 39/2015: el trámite de audiencia dura un plazo no inferior a diez días ni superior a quince. El enunciado cita por error la «Ley 30/2015»."
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-015",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 15,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "De conformidad con la Ley 39/2015, ¿qué recurso se interpondrá contra el acuerdo de acumulación que inicie o tramite un procedimiento?",
+    "opciones": {
+      "a": "Recurso de alzada.",
+      "b": "Recurso extraordinario de revisión.",
+      "c": "No procederá recurso alguno.",
+      "d": "Recurso de reposición."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "57",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ley39-2015 art. 57 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "25d87dcd39ec9e54"
+    },
+    "explicacion": "Art. 57 de la Ley 39/2015: contra el acuerdo de acumulación no procede recurso alguno."
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-016",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 16,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según la Ley 39/2015, contra las disposiciones administrativas de carácter general:",
+    "opciones": {
+      "a": "No cabrá recurso en vía administrativa.",
+      "b": "Caben todos los recursos administrativos, menos el de revisión.",
+      "c": "Sólo cabe el llamado recurso administrativo de súplica.",
+      "d": "Sólo cabe el recurso de reposición, si después se pretende acudir a la vía contenciosoadministrativa."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "112",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E06"
+      ],
+      "dipucadiz_admin": [
+        "E09"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ley39-2015 art. 112.3 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "b26b85e721aceefb"
+    },
+    "explicacion": "Art. 112.3 de la Ley 39/2015: contra las disposiciones administrativas de carácter general no cabe recurso en vía administrativa."
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-017",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 17,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según la ley 39/2015, NO será causa de inadmisión de un recurso administrativo:",
+    "opciones": {
+      "a": "Carecer el recurso manifiestamente de fundamento.",
+      "b": "Ausencia de calificación del recurso por parte del recurrente.",
+      "c": "Carecer de legitimación el recurrente.",
+      "d": "Tratarse de un acto no susceptible de recurso"
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "116",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E06"
+      ],
+      "dipucadiz_admin": [
+        "E09"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ley39-2015 art. 115.2 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "0c9a88dd94d02c22"
+    },
+    "explicacion": "Art. 115.2 de la Ley 39/2015: la ausencia de calificación del recurso por el recurrente no es obstáculo para su tramitación, y no figura entre las causas de inadmisión del art. 116."
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-018",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 18,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según la Ley 39/2015, señale la afirmación correcta en relación con los recursos administrativos:",
+    "opciones": {
+      "a": "Contra la resolución de un recurso de alzada no cabrá ningún otro recurso administrativo, salvo el extraordinario de revisión.",
+      "b": "Contra la resolución del recurso de reposición se podrá interponer de nuevo dicho recurso.",
+      "c": "Los acuerdos, pactos, convenios o contratos que tengan la condición de finalizadores del procedimiento, no agotan la vía administrativa.",
+      "d": "Los actos de los Directores Generales de la Administración General del Estado no ponen fin a la vía administrativa en relación con sus competencias en materia de personal, a diferencia de los de los Subsecretarios."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "122",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E06"
+      ],
+      "dipucadiz_admin": [
+        "E09"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ley39-2015 art. 122.3 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "82c99fca1a69406f"
+    },
+    "explicacion": "Art. 122.3 de la Ley 39/2015: contra la resolución de un recurso de alzada no cabe otro recurso administrativo, salvo el extraordinario de revisión."
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-019",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 19,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según la Según la Ley 39/2015, señale cuál de los siguientes extremos NO es necesario que conste en un escrito de interposición de recursos administrativos:",
+    "opciones": {
+      "a": "La razón de la impugnación.",
+      "b": "El expediente de referencia.",
+      "c": "La unidad administrativa a la que se dirige.",
+      "d": "La identificación del medio de notificaciones"
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "115",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E06"
+      ],
+      "dipucadiz_admin": [
+        "E09"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Errata del enunciado: 'Según la Según la Ley 39/2015'. Texto no alterado.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ley39-2015 art. 115.1 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "dca33033cdf34a65"
+    },
+    "explicacion": "Art. 115.1 de la Ley 39/2015: el escrito de recurso expresa el acto recurrido y su razón, el órgano al que se dirige y el medio de notificaciones. No exige el «expediente de referencia»."
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-020",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 20,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según la Ley 39/2015, transcurrido el plazo para interponer el recurso de alzada, el acto administrativo deviene:",
+    "opciones": {
+      "a": "Definitivo a todos los efectos.",
+      "b": "Firme a todos los efectos.",
+      "c": "Nulo a todos los efectos.",
+      "d": "Anulable a todos los efectos."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "122",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E06"
+      ],
+      "dipucadiz_admin": [
+        "E09"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ley39-2015 art. 122.1 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "16607dc7357db28c"
+    },
+    "explicacion": "Art. 122.1 de la Ley 39/2015: transcurrido el plazo sin interponer la alzada, la resolución es firme a todos los efectos."
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-021",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 21,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "En los contratos que celebren las Administraciones Públicas, el importe de la garantía definitiva que deberá constituir el adjudicatario es:",
+    "opciones": {
+      "a": "3% del presupuesto base de licitación.",
+      "b": "5% del presupuesto base de licitación.",
+      "c": "5% del precio final ofertado por el adjudicatario, excluido el Impuesto sobre el Valor Añadido.",
+      "d": "10% del precio final ofertado por el adjudicatario."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "lcsp",
+        "articulo": "107",
+        "apartado": "1",
+        "version_boe": "20171109"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E08"
+      ],
+      "dipucadiz_admin": []
+    },
+    "estado": "verificada",
+    "notas": "Referencia aproximada: art. 107 LCSP; verificador: comprobar.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "lcsp art. 107.1 (versión 20171109)",
+      "nivel": "normal",
+      "huella": "0bf2fd82436f3aad"
+    },
+    "explicacion": "Art. 107.1 de la LCSP: la garantía definitiva es del 5 % del precio final ofertado por el adjudicatario, excluido el IVA."
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-022",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 22,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "De conformidad con la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, ¿cuál es el procedimiento de adjudicación en el que sólo pueden presentar ofertas aquellos empresarios que sean seleccionados por el órgano de contratación?",
+    "opciones": {
+      "a": "El procedimiento selectivo.",
+      "b": "El procedimiento negociado.",
+      "c": "El procedimiento menor.",
+      "d": "El procedimiento restringido."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "lcsp",
+        "articulo": "160",
+        "version_boe": "20171109"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E08"
+      ],
+      "dipucadiz_admin": []
+    },
+    "estado": "verificada",
+    "notas": "Referencia aproximada: art. 160 LCSP (procedimiento restringido); verificador: comprobar.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "lcsp art. 160.2 (versión 20171109)",
+      "nivel": "normal",
+      "huella": "41c82d4425be66b9"
+    },
+    "explicacion": "Art. 160.2 de la LCSP: en el procedimiento restringido solo presentan proposiciones los empresarios seleccionados por el órgano de contratación."
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-023",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 23,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el art. 9 Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, los contratos menores:",
+    "opciones": {
+      "a": "Podrán tener una duración superior a seis meses y podrán prever una prórroga.",
+      "b": "No podrán tener una duración superior a un año y no podrán ser objeto de prórroga.",
+      "c": "Podrán tener una duración superior a un año y podrán prever una prórroga.",
+      "d": "No podrán tener una duración superior a dos años y no podrán ser objeto de prórroga."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "lcsp",
+        "articulo": "29",
+        "apartado": "8",
+        "version_boe": "20221224"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E08"
+      ],
+      "dipucadiz_admin": []
+    },
+    "estado": "verificada",
+    "notas": "El enunciado cita el art. 9 de la LCSP (errata del tribunal); la duración de los contratos menores está en el art. 29.8. Texto no alterado; verificador: comprobar.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto. Errata del enunciado (art. 9 en vez del 29.8); la pregunta es inequívoca.",
+      "texto_comprobado": "lcsp art. 29.8 (versión 20221224)",
+      "nivel": "normal",
+      "huella": "3d73366bcc5f4cd9"
+    },
+    "explicacion": "Art. 29.8 de la LCSP: los contratos menores no pueden tener una duración superior a un año ni ser objeto de prórroga. El enunciado cita por error el art. 9."
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-024",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 24,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "En la clasificación del personal laboral de las Administraciones Públicas que realiza el artículo 8 del Estatuto Básico del Empleado Público encontramos al:",
+    "opciones": {
+      "a": "Personal laboral temporal.",
+      "b": "Personal laboral indefinido no fijo.",
+      "c": "Personal laboral eventual.",
+      "d": "Personal laboral a tiempo parcial."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "8",
+        "version_boe": "20151031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E01"
+      ],
+      "dipucadiz_admin": [
+        "E16"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "trebep art. 8.2 (versión 20151031)",
+      "nivel": "normal",
+      "huella": "d45488106ab59005"
+    },
+    "explicacion": "Art. 8.2.c del TREBEP: el personal laboral puede ser fijo, por tiempo indefinido o temporal. El personal eventual es una clase distinta (8.2.d)."
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-025",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 25,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Entre las circunstancias que deben darse para el nombramiento de funcionarios interinos, según lo dispuesto en el artículo 10 del EBEP, se encuentra:",
+    "opciones": {
+      "a": "La existencia de plazas vacantes, cuando no sea posible su cobertura por funcionarios de carrera, por un máximo de tres años, en los términos previstos en el apartado 4.",
+      "b": "La sustitución transitoria de los titulares, transcurridos, al menos, quince días desde su ausencia.",
+      "c": "La ejecución de programas de carácter temporal, que no podrá tener una duración superior a tres años, ampliable hasta dos años más por Convenio colectivo.",
+      "d": "El exceso o acumulación de tareas, por plazo máximo de tres meses, dentro de un período de doce meses."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "10",
+        "apartado": "1",
+        "version_boe": "20211229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E01"
+      ],
+      "dipucadiz_admin": [
+        "E16"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "TREBEP art. 10 redactado por Ley 20/2021 (anterior al examen): vigente.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "trebep art. 10.1.a (versión 20211229)",
+      "nivel": "normal",
+      "huella": "880d94961a341aac"
+    },
+    "explicacion": "Art. 10.1.a del TREBEP: plazas vacantes sin posible cobertura por funcionarios de carrera, por un máximo de tres años, en los términos del apartado 4."
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-026",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 26,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "D. Antonio López Pérez es nombrado funcionario interino de la escala Auxiliar Administrativa de la Universidad de Cádiz por plaza vacante con efectos de 1 de junio de 2022. De acuerdo con lo establecido en el artículo 10 del EBEP, ¿estaría ajustada a derecho la continuidad del interesado en su condición de funcionario interino en dicha escala y plaza el día 20 de julio de 2025?",
+    "opciones": {
+      "a": "No, en ningún caso.",
+      "b": "Sí, siempre que no hayan transcurrido más de tres años desde su nombramiento.",
+      "c": "No, en todo caso el Sr. López Pérez tuvo que ser cesado el día 31 de mayo de 2025.",
+      "d": "Sí, siempre que se haya publicado la correspondiente convocatoria dentro del plazo de los tres años, a contar desde la fecha de su nombramiento y la misma aún no se hubiera resuelto."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "10",
+        "apartado": "4",
+        "version_boe": "20211229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E01"
+      ],
+      "dipucadiz_admin": [
+        "E16"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "TREBEP art. 10.4 (Ley 20/2021): vigente.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "trebep art. 10.4 (versión 20211229)",
+      "nivel": "normal",
+      "huella": "92bc567a7245d439"
+    },
+    "explicacion": "Art. 10.4 del TREBEP: pasados tres años el interino puede permanecer excepcionalmente si se publicó la convocatoria dentro de los tres años y aún no se ha resuelto."
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-027",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 27,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según lo establecido en el artículo 14 del EBEP, NO es un derecho individual de los empleados públicos:",
+    "opciones": {
+      "a": "La libertad de expresión dentro de los límites del ordenamiento jurídico.",
+      "b": "La formación para la promoción profesional, preferentemente fuera del horario laboral.",
+      "c": "La libre asociación profesional.",
+      "d": "La inamovilidad en su condición de funcionario de carrera."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "14",
+        "version_boe": "20230301"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E02"
+      ],
+      "dipucadiz_admin": [
+        "E16"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "trebep art. 14 (versión 20230301)",
+      "nivel": "normal",
+      "huella": "27efff100e45d252"
+    },
+    "explicacion": "Art. 14.g del TREBEP: la formación continua se ejerce preferentemente en horario laboral, no fuera de él. Las demás opciones sí son derechos individuales (14.k, 14.p y 14.a)."
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-028",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 28,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según lo establecido en el artículo 55 del EBEP, uno de los principios rectores en la selección de personal funcionario y laboral de las Administraciones Públicas es:",
+    "opciones": {
+      "a": "Aseguramiento de las capacidades.",
+      "b": "Participación sindical en la determinación del programa de las oposiciones.",
+      "c": "Transparencia.",
+      "d": "Parcialidad de los miembros de los órganos de selección."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "55",
+        "version_boe": "20151031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E01"
+      ],
+      "dipucadiz_admin": [
+        "E16"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "trebep art. 55.2 (versión 20151031)",
+      "nivel": "normal",
+      "huella": "519fc5b478102bcf"
+    },
+    "explicacion": "Art. 55.2.b del TREBEP: la transparencia es uno de los principios rectores de la selección de personal."
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-029",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 29,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "De acuerdo con lo dispuesto en el Capítulo I del Título IV del EBEP en relación con el acceso al empleo público y adquisición de la relación de servicio, para poder participar en los procesos selectivos de acceso al empleo público será necesario:",
+    "opciones": {
+      "a": "Tener la nacionalidad española en todo caso en el acceso a cuerpos o escalas funcionariales.",
+      "b": "Poseer la capacidad técnica para el desempeño de las tareas.",
+      "c": "Tener cumplidos dieciocho años y no exceder, en su caso, de la edad máxima de jubilación forzosa.",
+      "d": "No haber sido separado mediante expediente disciplinario del servicio de cualquiera de las Administraciones Públicas o de los órganos constitucionales o estatutarios de las Comunidades Autónomas."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "56",
+        "version_boe": "20151031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E01"
+      ],
+      "dipucadiz_admin": [
+        "E16"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Referencia aproximada: art. 56 TREBEP (requisitos); el enunciado cita el Capítulo I del Título IV.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto. El enunciado alude al Capítulo I del Título IV; el requisito está en el art. 56.",
+      "texto_comprobado": "trebep art. 56.1 (versión 20151031)",
+      "nivel": "normal",
+      "huella": "eee1441f0f0b12ae"
+    },
+    "explicacion": "Art. 56.1.d del TREBEP: para participar en los procesos selectivos se exige no haber sido separado mediante expediente disciplinario del servicio de ninguna Administración. La edad mínima es 16 años y se exige capacidad funcional."
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-030",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 30,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "¿Cuál de las siguientes es una causa de pérdida de la condición de funcionario de carrera, de acuerdo con lo previsto en el artículo 63 del EBEP?",
+    "opciones": {
+      "a": "La falta continuada en el puesto de trabajo.",
+      "b": "La sanción disciplinaria por comisión de falta muy grave.",
+      "c": "La sanción disciplinaria de separación del servicio provisional o firme.",
+      "d": "La pena principal o accesoria de inhabilitación absoluta o especial para cargo público que tuviere carácter firme."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "63",
+        "version_boe": "20151031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E02"
+      ],
+      "dipucadiz_admin": [
+        "E17"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "trebep art. 63 (versión 20151031)",
+      "nivel": "normal",
+      "huella": "99da6a6095587dc7"
+    },
+    "explicacion": "Art. 63.e del TREBEP: es causa de pérdida de la condición de funcionario la pena de inhabilitación absoluta o especial para cargo público de carácter firme."
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-031",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 31,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "La Universidad X, como consecuencia de la interposición de un recurso administrativo contra la publicación de la Oferta de Empleo Público de personal de dicha Universidad para el año 2023, se vio obligada a anular la misma. Indique cuál de los siguientes motivos pudo motivar, en relación con la regulación que el artículo 70 del EBEP hace de la Oferta de Empleo Público, dicha anulación:",
+    "opciones": {
+      "a": "La citada Oferta de Empleo Público establecía la posibilidad de convocar hasta un diez por cien adicional al número de plazas incluidas en la misma.",
+      "b": "La citada Oferta de Empleo Público establecía la obligación de ejecución de la misma dentro del plazo improrrogable de tres años.",
+      "c": "La citada Oferta de Empleo Público se publicó únicamente en el tablón de anuncios virtual de la Universidad.",
+      "d": "La citada Oferta de Empleo Público incluía las necesidades de recursos humanos, con asignación presupuestaria, que debían proveerse mediante la incorporación de personal de nuevo ingreso."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "70",
+        "version_boe": "20151031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E01"
+      ],
+      "dipucadiz_admin": [
+        "E16"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Oferta de Empleo Público: art. 70 TREBEP; verificador: comprobar opciones con la redacción vigente.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "trebep art. 70.2 (versión 20151031)",
+      "nivel": "normal",
+      "huella": "4d02628710b3ddd7"
+    },
+    "explicacion": "Art. 70.2 del TREBEP: la oferta de empleo público debe publicarse en el Diario oficial correspondiente; publicarla solo en un tablón virtual la haría anulable."
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-032",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 32,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "De acuerdo con los grupos de clasificación del personal funcionario de carrera que establece el artículo 76 del EBEP, la titulación exigida para el acceso al grupo B es:",
+    "opciones": {
+      "a": "Título universitario de Licenciado, Arquitecto o Ingeniero.",
+      "b": "Título universitario de Grado.",
+      "c": "Título universitario de Diplomado, Arquitecto técnico o Ingeniero técnico.",
+      "d": "Título de Técnico Superior."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "76",
+        "version_boe": "20151031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E01"
+      ],
+      "dipucadiz_admin": [
+        "E16"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "trebep art. 76 (versión 20151031)",
+      "nivel": "normal",
+      "huella": "ad6ee631cf9361b8"
+    },
+    "explicacion": "Art. 76 del TREBEP: para el Grupo B se exige el título de Técnico Superior."
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-033",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 33,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "NO es una situación administrativa de las incluidas en el artículo 85 del EBEP:",
+    "opciones": {
+      "a": "Servicio activo.",
+      "b": "Inhabilitación absoluta.",
+      "c": "Suspensión de funciones.",
+      "d": "Servicio en otras Administraciones Públicas."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "85",
+        "version_boe": "20151031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E02"
+      ],
+      "dipucadiz_admin": [
+        "E17"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "trebep art. 85.1 (versión 20151031)",
+      "nivel": "normal",
+      "huella": "8e0c3d7bf12fc36a"
+    },
+    "explicacion": "Art. 85.1 del TREBEP: las situaciones de los funcionarios de carrera son servicio activo, servicios especiales, servicio en otras Administraciones, excedencia y suspensión de funciones. La inhabilitación absoluta no es una situación administrativa."
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-034",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 34,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "¿Cuál de las siguientes NO es una modalidad de excedencia de las previstas en el artículo 89 del EBEP?",
+    "opciones": {
+      "a": "Excedencia voluntaria por agrupación familiar.",
+      "b": "Excedencia por cuidado de familiares.",
+      "c": "Excedencia por conciliación de la vida familiar y laboral.",
+      "d": "Excedencia por razón de violencia de género."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "89",
+        "version_boe": "20240802"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E02"
+      ],
+      "dipucadiz_admin": [
+        "E17"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "TREBEP art. 89 modificado después del examen (Ley 4/2023, LO 2/2024): la clave c sigue siendo correcta.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto. Art. 89 modificado después del examen (Ley 4/2023 y LO 2/2024); no cambia la clave c.",
+      "texto_comprobado": "trebep art. 89.1 (versión 20240802)",
+      "nivel": "normal",
+      "huella": "2144d9bc47d41173"
+    },
+    "explicacion": "Art. 89.1 del TREBEP: las modalidades son interés particular, agrupación familiar, cuidado de familiares, violencia de género o sexual y violencia terrorista. No existe la excedencia por conciliación."
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-035",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 35,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "D. José Luis García Gómez, funcionario de carrera de la escala Auxiliar Administrativa de la Universidad de Cádiz, en situación de suspensión de funciones, solicita a la Gerencia que le informe de los derechos y consecuencias de esta situación administrativa. En la respuesta dada por la Universidad, se cometió un error en relación con la regulación que realiza el artículo 90 del EBEP de esta situación administrativa, al informarle que:",
+    "opciones": {
+      "a": "El Sr García Gómez podrá prestar servicios en otra Administración Pública distinta de la Universidad de Cádiz durante el tiempo de cumplimiento de la sanción.",
+      "b": "El Sr. García Gómez quedará privado durante el tiempo de permanencia en la misma del ejercicio de sus funciones.",
+      "c": "El Sr. García Gómez quedará privado durante el tiempo de permanencia en la misma de todos los derechos inherentes a su condición de funcionario.",
+      "d": "La suspensión determinará la pérdida del puesto de trabajo cuando exceda de seis meses."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "90",
+        "version_boe": "20151031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E02"
+      ],
+      "dipucadiz_admin": [
+        "E17"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "trebep art. 90 (versión 20151031)",
+      "nivel": "normal",
+      "huella": "e7b155893c7eaf78"
+    },
+    "explicacion": "Art. 90.3 del TREBEP: el funcionario suspenso no puede prestar servicios en ninguna Administración Pública durante la suspensión. El error está en la opción a."
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-036",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 36,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "¿Cuál es el orden de prelación en la provisión de plazas de PAS laboral establecido en el artículo 18 del IV Convenio colectivo para el personal laboral de las Universidades Públicas de Andalucía?",
+    "opciones": {
+      "a": "Concurso de traslado, proceso selectivo de nuevo ingreso y proceso selectivo de promoción interna.",
+      "b": "Concurso de traslado, proceso selectivo ce promoción interna y proceso selectivo de nuevo ingreso.",
+      "c": "Proceso selectivo de nuevo ingreso, concurso de traslado y proceso selectivo de promoción interna.",
+      "d": "No existe ningún orden de prelación establecido en el Convenio."
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "Convenio colectivo del personal laboral de las Universidades Públicas de Andalucía (cita el IV Convenio): sin clave local; puede haber sido sustituido. Verificador.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Convenio colectivo del personal laboral de las Universidades Públicas de Andalucía no está en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-037",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 37,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "En relación con la jornada de trabajo regulada en el artículo 27 del Convenio colectivo para el personal laboral de las Universidades Públicas de Andalucía, señale la afirmación correcta:",
+    "opciones": {
+      "a": "Durante la jornada de trabajo se podrá disfrutar de un descanso de 30 minutos, que será de 20 minutos durante los períodos de jornada reducida.",
+      "b": "Entre jornada y jornada deberá observarse un descanso consecutivo de al menos 2 horas.",
+      "c": "En los casos en que el trabajador realice jornada partida, ésta tendrá una interrupción de 4 horas entre la mañana y la tarde.",
+      "d": "El descanso semanal será de 24 horas ininterrumpidas."
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "Convenio colectivo del personal laboral de las Universidades Públicas de Andalucía (cita el IV Convenio): sin clave local; puede haber sido sustituido. Verificador.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Convenio colectivo del personal laboral de las Universidades Públicas de Andalucía no está en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-038",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 38,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "D. Manuel Pérez González, personal laboral de la categoría de Técnico Especialista de Laboratorio de la Universidad de Cádiz, tiene derecho a una retribución por las condiciones particulares de su puesto de trabajo en función de la categoría profesional a la que está adscrito. De acuerdo con la estructura salarial establecida en el Convenio colectivo para el personal laboral de las Universidades Públicas de Andalucía, ¿qué concepto retributivo corresponde a dicha retribución?",
+    "opciones": {
+      "a": "Salario base.",
+      "b": "Complemento personal.",
+      "c": "Complemento de categoría.",
+      "d": "Complemento de homologación."
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "Convenio colectivo del personal laboral de las Universidades Públicas de Andalucía (cita el IV Convenio): sin clave local; puede haber sido sustituido. Verificador.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Convenio colectivo del personal laboral de las Universidades Públicas de Andalucía no está en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-039",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 39,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "De acuerdo con lo establecido en el artículo 54 del Convenio colectivo para el personal laboral de las Universidades Públicas de Andalucía, las pagas extraordinarias:",
+    "opciones": {
+      "a": "Serán de tres al año por importe cada una de ellas de una mensualidad del salario base más el complemento de antigüedad.",
+      "b": "Se devengarán el día uno de los meses de julio, octubre y enero y con referencia a la situación y derechos del trabajador en dichas fechas.",
+      "c": "En la paga de octubre el período de devengo estará referido al tiempo de servicios trabajados en los seis meses anteriores.",
+      "d": "Se abonarán conforme establezca la normativa para el personal funcionario."
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "Convenio colectivo del personal laboral de las Universidades Públicas de Andalucía (cita el IV Convenio): sin clave local; puede haber sido sustituido. Verificador.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Convenio colectivo del personal laboral de las Universidades Públicas de Andalucía no está en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-040",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 40,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "De los siguientes regímenes de la Seguridad Social señala cuál NO es un régimen especial:",
+    "opciones": {
+      "a": "Trabajadores del mar.",
+      "b": "Trabajadores por cuenta propia o autónomos.",
+      "c": "Trabajadores agrarios.",
+      "d": "Funcionarios públicos, civiles y militares."
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "Seguridad Social / Clases Pasivas (LGSS, RDLeg 670/1987): sin clave en config/leyes.yaml; reformas recientes posibles. Verificador.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Ley General de la Seguridad Social / Clases Pasivas (RDLeg 670/1987) no están en fuentes/leyes.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-041",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 41,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Dª Antonia Benítez Ramírez, personal laboral fija de la Universidad de Cádiz, adscrita a la categoría de Técnico Especialista de Medios Audiovisuales, nació el día 1 de mayo de 2003, entró a trabajar en la Universidad en la categoría señalada, sin haber trabajado anteriormente, el día 1 de mayo de 2023 y ha tenido su primer hijo el día 1 de junio de 2023. ¿Tendrá derecho al subsidio por nacimiento según lo dispuesto en el artículo 178 de la Ley General de Seguridad Social?",
+    "opciones": {
+      "a": "Sí, porque si la persona trabajadora tiene menos de veintiún años en la fecha del nacimiento, no se exigirá período mínimo de cotización.",
+      "b": "Sí, porque toda persona trabajadora tiene derecho al citado subsidio.",
+      "c": "No, porque si la persona trabajadora es menor de veintiséis en la fecha del nacimiento, el período mínimo de cotización exigido será de noventa días.",
+      "d": "No, porque si la persona trabajadora tiene cumplidos veintiséis años de edad en la fecha del nacimiento, el período mínimo de cotización exigido será de ciento ochenta días."
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "Seguridad Social / Clases Pasivas (LGSS, RDLeg 670/1987): sin clave en config/leyes.yaml; reformas recientes posibles. Verificador.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Ley General de la Seguridad Social / Clases Pasivas (RDLeg 670/1987) no están en fuentes/leyes.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-042",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 42,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "En relación con los grados de incapacidad permanente del Régimen General de la Seguridad Social que realiza el artículo 194 de la Ley General de la Seguridad Social, NO es un grado de incapacidad permanente:",
+    "opciones": {
+      "a": "Incapacidad permanente parcial.",
+      "b": "Incapacidad permanente total.",
+      "c": "Incapacidad permanente absoluta.",
+      "d": "Gran incapacidad."
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "Seguridad Social / Clases Pasivas (LGSS, RDLeg 670/1987): sin clave en config/leyes.yaml; reformas recientes posibles. Verificador.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Ley General de la Seguridad Social / Clases Pasivas (RDLeg 670/1987) no están en fuentes/leyes.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-043",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 43,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según lo dispuesto en el artículo 2 del Real Decreto Legislativo 670/1987, de 30 de abril, por el que se aprueba el texto refundido de la Ley de Clases Pasivas del Estado, constituyen el ámbito personal de cobertura del Régimen de Clases Pasivas, entre otros:",
+    "opciones": {
+      "a": "Los funcionarios de carrera de carácter agrario del Estado.",
+      "b": "Los funcionarios de carrera de la Administración Sanitaria.",
+      "c": "Los funcionarios de carrera de las Cortes Generales.",
+      "d": "Los funcionarios de carrera de las Asambleas Legislativas de las Comunidad Autónomas."
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "Seguridad Social / Clases Pasivas (LGSS, RDLeg 670/1987): sin clave en config/leyes.yaml; reformas recientes posibles. Verificador.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Ley General de la Seguridad Social / Clases Pasivas (RDLeg 670/1987) no están en fuentes/leyes.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-044",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 44,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "En las pensiones ordinarias de jubilación o retiro del personal de derechos pasivos reguladas en el artículo 28 de del Real Decreto Legislativo 670/1987, de 30 de abril, por el que se aprueba el texto refundido de la Ley de Clases Pasivas del Estado, NO es un hecho causante de las pensiones:",
+    "opciones": {
+      "a": "La jubilación o retiro de carácter forzoso.",
+      "b": "La jubilación o retiro de carácter voluntario.",
+      "c": "La jubilación o retiro por incapacidad permanente para el servicio.",
+      "d": "La jubilación o retiro por fallecimiento."
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "Seguridad Social / Clases Pasivas (LGSS, RDLeg 670/1987): sin clave en config/leyes.yaml; reformas recientes posibles. Verificador.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Ley General de la Seguridad Social / Clases Pasivas (RDLeg 670/1987) no están en fuentes/leyes.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-045",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 45,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Quedan excluidos del Régimen especial de la Seguridad Social de los Funcionarios Civiles del Estado:",
+    "opciones": {
+      "a": "El personal de administración y servicios propios de las universidades.",
+      "b": "Los funcionarios de los Cuerpos docentes universitarios que hubieran ingresado en el correspondiente Cuerpo docente funcionarial antes del 1 de enero de 2011.",
+      "c": "Los funcionarios de carrera de la Administración Civil del Estado.",
+      "d": "Los funcionarios en prácticas que aspiren a incorporarse a Cuerpos de la Administración Civil del Estado, en la forma que reglamentariamente se determine."
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "Seguridad Social / Clases Pasivas (LGSS, RDLeg 670/1987): sin clave en config/leyes.yaml; reformas recientes posibles. Verificador.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Ley General de la Seguridad Social / Clases Pasivas (RDLeg 670/1987) no están en fuentes/leyes.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-046",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 46,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 4 de las Normas de ejecución del presupuesto de la Universidad de Cádiz (NEPUCA) para el ejercicio 2023, éstas tienen:",
+    "opciones": {
+      "a": "La misma vigencia que la del Presupuesto, incluida su posible prórroga legal.",
+      "b": "Una vigencia de 12 meses.",
+      "c": "La vigencia que establezca el Claustro.",
+      "d": "Una vigencia improrrogable."
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "NEPUCA 2023 (Normas de Ejecución del Presupuesto de la UCA): sin clave local; vigencia limitada al ejercicio 2023.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Normas de Ejecución del Presupuesto de la UCA 2023 no está en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-047",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 47,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 14 de las NEPUCA para el ejercicio 2023, los créditos incluidos en el Estado de Gastos del Presupuesto se ordenarán también según su naturaleza económica, atendiendo a:",
+    "opciones": {
+      "a": "La finalidad y objetivos perseguidos.",
+      "b": "La codificación por capítulos, artículos, conceptos, subconceptos y, en su caso, partidas.",
+      "c": "Las estimaciones de los distintos derechos económicos a liquidar durante el ejercicio.",
+      "d": "Las facturas emitidas."
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "NEPUCA 2023 (Normas de Ejecución del Presupuesto de la UCA): sin clave local; vigencia limitada al ejercicio 2023.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Normas de Ejecución del Presupuesto de la UCA 2023 no está en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-048",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 48,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 37 de las NEPUCA para el ejercicio 2023 las modificaciones de crédito que supongan un incremento del volumen global del estado de gastos del Presupuesto deberán financiarse con:",
+    "opciones": {
+      "a": "Mayores ingresos a fin de preservar el equilibrio presupuestario.",
+      "b": "Menores gastos a fin de preservar el equilibrio presupuestario.",
+      "c": "Mayores ingresos a fin de preservar el desequilibrio presupuestario.",
+      "d": "Menores gastos a fin de preservar el desequilibrio presupuestario."
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "NEPUCA 2023 (Normas de Ejecución del Presupuesto de la UCA): sin clave local; vigencia limitada al ejercicio 2023.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Normas de Ejecución del Presupuesto de la UCA 2023 no está en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-049",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 49,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 40 de las NEPUCA para el ejercicio 2023, la cuantía y finalidad de los créditos contenidos en los presupuestos de gastos sólo podrán ser modificadas durante el ejercicio, mediante (señale la respuesta INCORRECTA):",
+    "opciones": {
+      "a": "Transferencias de crédito.",
+      "b": "Generaciones de crédito.",
+      "c": "Incorporaciones de remanente.",
+      "d": "Compromisos del gasto."
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "NEPUCA 2023 (Normas de Ejecución del Presupuesto de la UCA): sin clave local; vigencia limitada al ejercicio 2023.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Normas de Ejecución del Presupuesto de la UCA 2023 no está en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-050",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 50,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 42 de las NEPUCA para el ejercicio 2023, las limitaciones previstas con carácter general a las transferencias de crédito NO serán de aplicación:",
+    "opciones": {
+      "a": "Cuando afecten a créditos del Capítulo I de Gastos corrientes en bienes y servicios.",
+      "b": "Cuando afecten a créditos del Capítulo I de Gastos de Personal.",
+      "c": "Cuando afecten a créditos del Capítulo II de Gastos de Personal.",
+      "d": "Cuando afecten a créditos del Capítulo II de Gastos corrientes en bienes y servicios."
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "NEPUCA 2023 (Normas de Ejecución del Presupuesto de la UCA): sin clave local; vigencia limitada al ejercicio 2023.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Normas de Ejecución del Presupuesto de la UCA 2023 no está en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-051",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 51,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 47 de las NEPUCA para el ejercicio 2023, los suplementos de crédito y los créditos extraordinarios podrán financiarse por medio de:",
+    "opciones": {
+      "a": "Mayores gastos de los previstos.",
+      "b": "Mayores gastos imprevistos.",
+      "c": "Remanente de tesorería afectado, en el supuesto de gastos generales.",
+      "d": "Remanente de tesorería no afectado, en el supuesto de gastos generales."
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "NEPUCA 2023 (Normas de Ejecución del Presupuesto de la UCA): sin clave local; vigencia limitada al ejercicio 2023.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Normas de Ejecución del Presupuesto de la UCA 2023 no está en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-052",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 52,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 71 de las NEPUCA para el ejercicio 2023, el compromiso o disposición de los gastos corresponderá a:",
+    "opciones": {
+      "a": "El Rector.",
+      "b": "El Rector, o en quién este delegue, en el ámbito de sus competencias.",
+      "c": "Los responsables de las Unidades de Gasto.",
+      "d": "Los responsables de las Unidades de Gasto, o en quién este delegue, en el ámbito de sus competencias."
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "NEPUCA 2023 (Normas de Ejecución del Presupuesto de la UCA): sin clave local; vigencia limitada al ejercicio 2023.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Normas de Ejecución del Presupuesto de la UCA 2023 no está en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-053",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 53,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 79 de las NEPUCA para el ejercicio 2023, el ejecutor de pago será:",
+    "opciones": {
+      "a": "El responsable de la Unidad de Gasto.",
+      "b": "La Gerente.",
+      "c": "El Rector.",
+      "d": "El Administrador."
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "NEPUCA 2023 (Normas de Ejecución del Presupuesto de la UCA): sin clave local; vigencia limitada al ejercicio 2023.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Normas de Ejecución del Presupuesto de la UCA 2023 no está en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-054",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 54,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 72 de las NEPUCA para el ejercicio 2023, con carácter general, el reconocimiento de la obligación:",
+    "opciones": {
+      "a": "Es el acto mediante el cual se autoriza la realización de un gasto determinado por una cuantía cierta o aproximada.",
+      "b": "Se efectuará una vez recibida la factura y/o justificantes de que prueben la recepción de los bienes, la recepción del servicio o el derecho del acreedor con todos los requisitos legales que correspondan al gasto autorizado.",
+      "c": "Se efectuará una vez realizado el pago en efectivo.",
+      "d": "Se efectuará una vez realizado el pago mediante transferencia bancaria."
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "NEPUCA 2023 (Normas de Ejecución del Presupuesto de la UCA): sin clave local; vigencia limitada al ejercicio 2023.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Normas de Ejecución del Presupuesto de la UCA 2023 no está en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-055",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 55,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 70 de las NEPUCA para el ejercicio 2023, las resoluciones o los actos administrativos en general que se adopten sin la existencia de crédito presupuestario adecuado y suficiente:",
+    "opciones": {
+      "a": "Conllevarán una ampliación del crédito.",
+      "b": "Conllevarán una generación de crédito.",
+      "c": "Serán anulables.",
+      "d": "Serán nulos de pleno derecho."
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "NEPUCA 2023 (Normas de Ejecución del Presupuesto de la UCA): sin clave local; vigencia limitada al ejercicio 2023.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Normas de Ejecución del Presupuesto de la UCA 2023 no está en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-056",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 56,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "El profesor Santiago Bohórquez es Catedrático de Universidad y, además, Director del Departamento de Biomedicina. Según el artículo 11 de las NEPUCA para el ejercicio 2023, ¿tiene la condición de responsable de Unidad de Gasto?",
+    "opciones": {
+      "a": "Sí.",
+      "b": "No.",
+      "c": "Sólo si además es el investigador principal de un proyecto.",
+      "d": "Sólo si además es Coordinador de un curso de posgrado."
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "NEPUCA 2023 (Normas de Ejecución del Presupuesto de la UCA): sin clave local; vigencia limitada al ejercicio 2023.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Normas de Ejecución del Presupuesto de la UCA 2023 no está en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-057",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 57,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "El Servicio Central de Investigación en Salinas La Esperanza (SC-ISE) ofrece servicios a la comunidad universitaria y al resto de la sociedad. Entre estos servicios se encuentra el de visitas a las salinas. Según el artículo 58 de las NEPUCA para el ejercicio 2023, el precio público por la prestación de este servicio se ajustará y gestionará según lo indicado en:",
+    "opciones": {
+      "a": "Los Estatutos de la Universidad de Cádiz.",
+      "b": "El Informe de Auditoría de Cuentas.",
+      "c": "La Tarifa de Precios Públicos que figuran como anexo en las Normas de Ejecución del Presupuesto.",
+      "d": "El balance de situación."
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "NEPUCA 2023 (Normas de Ejecución del Presupuesto de la UCA): sin clave local; vigencia limitada al ejercicio 2023.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Normas de Ejecución del Presupuesto de la UCA 2023 no está en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-058",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 58,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "De acuerdo con la Ley Orgánica del Sistema Universitario, para la creación de una Universidad Pública",
+    "opciones": {
+      "a": "Se requiere el previo informe preceptivo de la Conferencia General de Política Universitaria.",
+      "b": "Se requiere el previo informe del Consejo de Coordinación Universitaria.",
+      "c": "No es necesario contar con planes que garanticen la igualdad de género en todas sus actividades.",
+      "d": "No se requieren medidas para la corrección de la brecha salarial entre hombres y mujeres."
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "Ley Orgánica del Sistema Universitario (LO 2/2023): sin clave en config/leyes.yaml; la pregunta ya se basa en la LOSU (no obsoleta). Verificador: comprobar con el BOE.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Ley Orgánica del Sistema Universitario (LO 2/2023) no está en fuentes/leyes.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-059",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 59,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "De qué plazo dispone la Comunidad Autónoma para elaborar el informe de legalidad de una universidad pública:",
+    "opciones": {
+      "a": "8 meses.",
+      "b": "La creación de una universidad pública no requiere informe de legalidad de la Comunidad Autónoma.",
+      "c": "4 meses.",
+      "d": "Del plazo que establezca la ley de la Asamblea Legislativa de la Comunidad Autónoma en cuyo territorio vaya a ubicarse."
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "Ley Orgánica del Sistema Universitario (LO 2/2023): sin clave en config/leyes.yaml; la pregunta ya se basa en la LOSU (no obsoleta). Verificador: comprobar con el BOE.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Ley Orgánica del Sistema Universitario (LO 2/2023) no está en fuentes/leyes.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-060",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 60,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "El Sr. Rector pretende nombrar a D. Juan García personal eventual de la UCA para realizar funciones de confianza y asesoramiento especial, ¿puede realizar tal nombramiento?",
+    "opciones": {
+      "a": "No pues todo nombramiento debe basarse en los principios de igualdad, mérito y capacidad.",
+      "b": "Si.",
+      "c": "Solo si lo permiten los estatutos de la UCA.",
+      "d": "No, salvo autorización del Consejo de Gobierno previo informe del Consejo Social."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "12",
+        "version_boe": "20151031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E01"
+      ],
+      "dipucadiz_admin": [
+        "E16"
+      ]
+    },
+    "estado": "revisar",
+    "notas": "Referencia aproximada: art. 12 TREBEP (personal eventual); puede depender de los Estatutos. Verificador.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: el art. 12.2 del TREBEP remite a las leyes de función pública sobre qué órganos pueden nombrar personal eventual; la respuesta depende de la LOSU, los Estatutos de la UCA o la ley autonómica, que no están en fuentes.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-061",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 61,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "De acuerdo con la Ley Orgánica del Sistema Universitario ¿cuál es la duración del mandato del Decano de una Facultad?",
+    "opciones": {
+      "a": "4 años renovables por una sola vez.",
+      "b": "6 años renovables por una sola vez.",
+      "c": "6 años improrrogables y no renovables.",
+      "d": "4 años improrrogables y no renovables."
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "Ley Orgánica del Sistema Universitario (LO 2/2023): sin clave en config/leyes.yaml; la pregunta ya se basa en la LOSU (no obsoleta). Verificador: comprobar con el BOE.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Ley Orgánica del Sistema Universitario (LO 2/2023) no está en fuentes/leyes.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-062",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 62,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "De acuerdo a lo establecido en el Real Decreto 898/1985, de 30 de abril, sobre régimen del profesorado universitario, en atención al interés científico y académico del trabajo a realizar, las retribuciones del profesorado que disfrute de una licencia por estudio de duración inferior a tres meses:",
+    "opciones": {
+      "a": "Serán fijadas por la Universidad pudiendo llegar hasta la totalidad de las retribuciones que venía percibiendo.",
+      "b": "Serán fijadas por la Universidad pudiendo llegar hasta el 80% de las retribuciones que venía percibiendo.",
+      "c": "Serán fijadas por la Universidad pudiendo llegar hasta el 50% de las retribuciones que venía percibiendo.",
+      "d": "Serán fijadas por la Universidad pudiendo llegar hasta el 80% de las retribuciones que venía percibiendo sin que pueda percibirse el complemento de dedicación docente."
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "Normativa universitaria sin clave local (RD 898/1985, RD 412/2014, RD 99/2011, normas de permanencia): posible derogación o modificación posterior. Verificador: comprobar vigencia.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: normativa universitaria (RD 898/1985, RD 412/2014, RD 99/2011 o similar) no está en fuentes/leyes.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-063",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 63,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "El Sr. García, Profesor Titular de Universidad de la UCA ha recibido resolución denegatoria de su solicitud de acreditación como Catedrático de Universidad ¿ante que órgano debe presentar una reclamación?",
+    "opciones": {
+      "a": "Ante la Agencia Nacional de Evaluación de la Calidad de la Acreditación (ANECA).",
+      "b": "Ante el Rector de la UCA.",
+      "c": "Ante el Consejo de Universidades.",
+      "d": "Ante la Comisión de Acreditación nombrada por la ANECA."
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "Normativa universitaria sin clave local (RD 898/1985, RD 412/2014, RD 99/2011, normas de permanencia): posible derogación o modificación posterior. Verificador: comprobar vigencia.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: normativa universitaria (RD 898/1985, RD 412/2014, RD 99/2011 o similar) no está en fuentes/leyes.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-064",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 64,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el RD. 412/2014, de 6 de junio, la prueba de acceso para mayores de 45 años comprenderá:",
+    "opciones": {
+      "a": "Tres ejercicios (comentario de texto, lengua castellana y lengua extranjera, a elegir, entre alemán, francés, inglés italiano y portugués).",
+      "b": "Tres ejercicios (comentario de texto, lengua castellana y lengua cooficial existente en el territorio de la Comunidad Autónoma donde se ubique la Universidad).",
+      "c": "Cuatro ejercicios (lengua castellana, historia del mundo contemporáneo, matemáticas aplicadas a las ciencias sociales y lengua extranjera, a elegir, entre alemán, francés, italiano y portugués).",
+      "d": "Dos ejercicios (comentario de texto o desarrollo de un tema general de actualidad y lengua castellana)."
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "Normativa universitaria sin clave local (RD 898/1985, RD 412/2014, RD 99/2011, normas de permanencia): posible derogación o modificación posterior. Verificador: comprobar vigencia.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: normativa universitaria (RD 898/1985, RD 412/2014, RD 99/2011 o similar) no está en fuentes/leyes.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-065",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 65,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "El Sr. Gutiérrez ha incumplido las normas de permanencia en el Grado de Derecho de la Universidad de Cádiz, pero solicita información sobre la posibilidad de matricularse en el Grado de Educación Primaria de la UCA en el curso 2023/2024. ¿Podrá matricularse en dicho Grado?",
+    "opciones": {
+      "a": "No, salvo que sea autorizado por la Comisión de Permanencia.",
+      "b": "Sí, siempre que acredite reunir las condiciones exigidas para el acceso a dicho Grado y obtenga plaza por los procedimientos legalmente establecidos.",
+      "c": "Sí, siempre que hayan transcurrido al menos 5 años desde el último curso en que estuvo matriculado en la UCA.",
+      "d": "Sí, previo informe favorable del Decano de la Facultad de Ciencias de la Educación."
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "Normativa universitaria sin clave local (RD 898/1985, RD 412/2014, RD 99/2011, normas de permanencia): posible derogación o modificación posterior. Verificador: comprobar vigencia.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: normativa universitaria (RD 898/1985, RD 412/2014, RD 99/2011 o similar) no está en fuentes/leyes.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-066",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 66,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "El RD 99/2011, de 28 de enero, establece respecto al tutor del doctorando que:",
+    "opciones": {
+      "a": "En ningún caso podrá coincidir en la misma persona la asignación de tutor y director de tesis.",
+      "b": "Dicha asignación podrá recaer sobre cualquier Doctor español o extranjero, con experiencia acreditada investigadora, con independencia de la Universidad, centro o institución en que preste sus servicios.",
+      "c": "Dicha asignación deberá recaer sobre un Doctor con acreditada experiencia investigadora, ligado a la Unidad o Escuela que organiza el programa de Doctorado.",
+      "d": "Será el máximo responsable de la coherencia e idoneidad de las actividades de formación, del impacto y novedad en su campo de la temática de la tesis doctoral."
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "Normativa universitaria sin clave local (RD 898/1985, RD 412/2014, RD 99/2011, normas de permanencia): posible derogación o modificación posterior. Verificador: comprobar vigencia.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: normativa universitaria (RD 898/1985, RD 412/2014, RD 99/2011 o similar) no está en fuentes/leyes.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-067",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 67,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según la Ley Orgánica del Sistema Universitario ¿Cuál será el porcentaje mínimo de representación del personal técnico, de gestión y de administración y servicios en el Consejo de Gobierno?",
+    "opciones": {
+      "a": "8%.",
+      "b": "12%.",
+      "c": "10%.",
+      "d": "15%."
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "Ley Orgánica del Sistema Universitario (LO 2/2023): sin clave en config/leyes.yaml; la pregunta ya se basa en la LOSU (no obsoleta). Verificador: comprobar con el BOE.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Ley Orgánica del Sistema Universitario (LO 2/2023) no está en fuentes/leyes.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-068",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 68,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según los Estatutos, la incorporación de profesores de la Universidad de Cádiz a un Instituto de Investigación propio:",
+    "opciones": {
+      "a": "Deberá ser aprobada por el Consejo de Gobierno, previo informe del Departamento al que estuvieran adscritos.",
+      "b": "Deberá ser aprobada por el Consejo de Instituto, previo informe del Departamento al que estuvieran adscritos.",
+      "c": "Deberá ser aprobada por el Consejo de Departamento al que estuviesen adscrito , previo informe del Consejo de Gobierno",
+      "d": "Deberá ser aprobada por el Claustro Universitario, previo informe del Consejo de Gobierno."
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "Estatutos UCA: sin clave en config/leyes.yaml; referencias vacías.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Estatutos de la Universidad de Cádiz no están en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-069",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 69,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "En la Universidad de Cádiz se desea crear un nuevo Departamento que impartirá docencia en la Escuela Superior de Ingeniería de Puerto Real, en la Escuela Politécnica Superior de Algeciras y en la Escuela de Ingeniería Naval y Oceánica. Según los Estatutos, ¿dónde tendrá su sede administrativa este nuevo Departamento?:",
+    "opciones": {
+      "a": "En caso de impartir docencia en más de una Escuela o Facultad, la sede será decidida por el Consejo de Gobierno a propuesta del Consejo de Departamento, teniendo en cuenta la carga docente asumida por el Departamento en las diferentes Escuelas o Facultades.",
+      "b": "En caso de impartir docencia en más de una Escuela o Facultad, la sede será decidida por el Claustro Universitario a propuesta del Consejo de Departamento, teniendo en cuenta la carga docente asumida por el Departamento en las diferentes Escuelas o Facultades",
+      "c": "En caso de impartir docencia en más de una Escuela o Facultad, la sede será decidida por el Consejo de Departamento, teniendo en cuenta la carga docente asumida por el Departamento en las diferentes Escuelas o Facultades.",
+      "d": "En caso de impartir docencia en más de una Escuela o Facultad, la sede será decidida por el Consejo Social a propuesta del Consejo de Departamento, teniendo en cuenta la carga docente asumida por el Departamento en las diferentes Escuelas o Facultades"
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "Estatutos UCA: sin clave en config/leyes.yaml; referencias vacías.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Estatutos de la Universidad de Cádiz no están en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-070",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 70,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "María González Muñoz está contratada en la Facultad de Enfermería y Fisioterapia de la Universidad de Cádiz como Profesora Asociada en el Área de Fisioterapia del Departamento de Enfermería y Fisioterapia y ostenta el título de Doctora por la Universidad de Cuenca desde hace 5 años. Próximamente se van a celebrar elecciones para elegir al nuevo equipo Decanal de la Facultad de Enfermería y Fisioterapia. ¿Puede ser elegida Decana o Vicedecana?:",
+    "opciones": {
+      "a": "Puede ser elegida para los 2 cargos, al ser profesora de la Facultad de Enfermería y Fisioterapia.",
+      "b": "Puede ser elegida para ser los 2 cargos, al ostentar el título de Doctora.",
+      "c": "Puede ser elegida para el cargo de Vicedecana, pero no para el cargo de Decana.",
+      "d": "No puede ser elegida para ninguno de los 2 cargos."
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "Estatutos UCA: sin clave en config/leyes.yaml; referencias vacías.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Estatutos de la Universidad de Cádiz no están en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-071",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 71,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según los Estatutos de la UCA, elaborar y actualizar el inventario de los bienes y derechos que integran el patrimonio de la Universidad, es una competencia, que corresponde entre otras al:",
+    "opciones": {
+      "a": "Secretario General.",
+      "b": "Gerente.",
+      "c": "Rector.",
+      "d": "Consejo de Gobierno."
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "Estatutos UCA: sin clave en config/leyes.yaml; referencias vacías.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Estatutos de la Universidad de Cádiz no están en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-072",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 72,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Antonio Gómez Sánchez es funcionario de la escala Administrativa de la Universidad de Cádiz y presta sus servicios como Secretario de Dirección de la Facultad de Ciencias del Mar y Ambientales. Según los Estatutos de la Universidad de Cádiz. ¿Podría ser nombrado Secretario Académico de dicho Centro?:",
+    "opciones": {
+      "a": "No, porque dicho cargo solo lo puede ostentar un PDI.",
+      "b": "No, porque dicho cargo solo lo puede ostentar un personal técnico, de gestión y de administración y servicios (PTGAS) de las universidades públicas que pertenezca a la escala de Gestión Universitaria.",
+      "c": "No, porque dicho cargo solo lo puede ostentar un PTGAS que pertenezca a la escala Técnica de Gestión Universitaria.",
+      "d": "Sí, porque dicho cargo puede ser ostentado por un PDI o por un PTGAS."
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "Estatutos UCA: sin clave en config/leyes.yaml; referencias vacías.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Estatutos de la Universidad de Cádiz no están en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-073",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 73,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según los Estatutos de la Universidad de Cádiz, en relación a las escalas y categorías del PTGAS:",
+    "opciones": {
+      "a": "El Consejo de Gobierno establecerá las escalas o especialidades de escala del personal de administración y servicios funcionario",
+      "b": "El Consejo de Gobierno establecerá las categorías del personal laboral de administración y servicios.",
+      "c": "Las propuestas de creación, modificación o supresión de escalas serán realizadas por el Consejo Social.",
+      "d": "Las propuestas de creación, modificación o supresión de escalas serán realizadas por el Claustro."
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "Estatutos UCA: sin clave en config/leyes.yaml; referencias vacías.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Estatutos de la Universidad de Cádiz no están en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-074",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 74,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según los Estatutos de la Universidad de Cádiz, en el caso de que los Servicios Universitarios comporten algún tipo de tarifa o precio, éstos deberán ser fijados:",
+    "opciones": {
+      "a": "Por el Consejo Social, a propuesta del Consejo de Gobierno.",
+      "b": "Por el Consejo de Gobierno, a propuesta del Consejo Social.",
+      "c": "Por el Consejo de Gobierno, a propuesta del Claustro Universitario.",
+      "d": "Por el Consejo de Gobierno, a propuesta del Gerente."
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "Estatutos UCA: sin clave en config/leyes.yaml; referencias vacías.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Estatutos de la Universidad de Cádiz no están en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-075",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 75,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según los Estatutos de la Universidad de Cádiz, cada Colegio Mayor tendrá un Director que será nombrado por:",
+    "opciones": {
+      "a": "El Rector, oído el Consejo de Gobierno, de entre el profesorado con vinculación permanente de la Universidad de Cádiz con dedicación a tiempo parcial.",
+      "b": "El Rector, oído el Consejo de Gobierno, de entre el profesorado con vinculación temporal de la Universidad de Cádiz con dedicación a tiempo completo.",
+      "c": "El Rector, oído el Consejo de Gobierno, de entre el profesorado con vinculación temporal de la Universidad de Cádiz con dedicación a tiempo parcial.",
+      "d": "El Rector, oído el Consejo de Gobierno, de entre el profesorado con vinculación permanente de la Universidad de Cádiz con dedicación a tiempo completo."
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "Estatutos UCA: sin clave en config/leyes.yaml; referencias vacías.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Estatutos de la Universidad de Cádiz no están en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-076",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 76,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según los Estatutos de la Universidad de Cádiz, se entenderá prorrogado automáticamente el presupuesto del año anterior hasta la aprobación del nuevo, si el presupuesto NO fuese aprobado:",
+    "opciones": {
+      "a": "En el primer trimestre del año al que corresponde su ejercicio.",
+      "b": "Antes del 1 de enero del año al que corresponde su ejercicio.",
+      "c": "En el segundo trimestre del año al que corresponde su ejercicio.",
+      "d": "Antes del 31 de enero del año al que corresponde su ejercicio."
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "Estatutos UCA: sin clave en config/leyes.yaml; referencias vacías.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Estatutos de la Universidad de Cádiz no están en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-077",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 77,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según los Estatutos de la Universidad de Cádiz debe formar parte de la mesa de contratación:",
+    "opciones": {
+      "a": "Facultativamente, un funcionario que tenga atribuido el asesoramiento jurídico del órgano de contratación y un auditor interno de la Universidad.",
+      "b": "En todo caso, un funcionario del Área de Personal que tendrá funciones de Secretario Técnico.",
+      "c": "En todo caso, un funcionario que tenga atribuido el asesoramiento jurídico del órgano de contratación y un auditor interno de la Universidad",
+      "d": "En todo caso, un funcionario del Área de Gestión del Alumnado."
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "Estatutos UCA: sin clave en config/leyes.yaml; referencias vacías.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Estatutos de la Universidad de Cádiz no están en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-078",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 78,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el Código Peñalver, éste:",
+    "opciones": {
+      "a": "Ha de ser promulgado como un Real Decreto.",
+      "b": "No podrá promulgarse, como si fuera una Ley o un Estatuto.",
+      "c": "Ha de ser promulgado como una Ley Orgánica.",
+      "d": "Ha de ser promulgado como un Decreto Legislativo."
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "Estatutos UCA: sin clave en config/leyes.yaml; referencias vacías.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Código Ético de la UCA (Código Peñalver) y Estatutos no están en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-079",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 79,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según los Estatutos de la Universidad de Cádiz, en relación al patrimonio de la Universidad:",
+    "opciones": {
+      "a": "La Universidad de Cádiz es titular de los bienes de dominio público afectos al cumplimiento de sus funciones, así como de los que, en el futuro, se destinen a estos mismos fines por el Estado o por la Comunidad Autónoma de Andalucía.",
+      "b": "La Universidad de Cádiz es titular de los bienes de dominio privado afectos al cumplimiento de sus funciones, así como de los que, en el futuro, se destinen a estos mismos fines por el Estado o por los Ayuntamientos de los diferentes Campus.",
+      "c": "La Universidad de Cádiz es titular de los bienes de dominio privado afectos al cumplimiento de sus funciones, así como de los que, en el futuro, se destinen a estos mismos fines por el Estado o por los Ayuntamientos de los diferentes Campus.",
+      "d": "La Universidad de Cádiz es titular de los bienes de dominio privado afectos al cumplimiento de sus funciones, así como de los que, en el futuro, se destinen a estos mismos fines por la Comunidad Autónoma de Andalucía o por los Ayuntamientos de los diferentes Campus."
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {},
+    "estado": "rechazada",
+    "notas": "Estatutos UCA: sin clave en config/leyes.yaml; referencias vacías. Errata del examen oficial: las opciones b y c son idénticas en el PDF (verificado contra el texto del PDF). Texto no alterado; la clave oficial es a.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "rechazada",
+      "motivo": "Errata del tribunal: las opciones b) y c) son idénticas (cotejado con el PDF) y no consta resolución que la anule. No se puede publicar tal cual.",
+      "texto_comprobado": "PDF del examen",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-080",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 80,
+      "reserva": false,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según los Estatutos de la UCA, entre las competencias del Secretario General NO se incluye:",
+    "opciones": {
+      "a": "Dar fe de los actos y acuerdos de la Universidad y dirigir y supervisar sus servicios jurídicos.",
+      "b": "Organizar y garantizar la observancia del protocolo en los actos solemnes de la Universidad.",
+      "c": "Asistir a los órganos centrales y velar por el cumplimiento de sus disposiciones, resoluciones y acuerdos, garantizando su publicidad cuando corresponda.",
+      "d": "Aprobar el orden del día de las reuniones de los órganos de gobierno y representación de la Universidad de Cádiz."
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "Estatutos UCA: sin clave en config/leyes.yaml; referencias vacías.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Estatutos de la Universidad de Cádiz no están en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-R081",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 81,
+      "reserva": true,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "La delegación legislativa deberá otorgarse mediante:",
+    "opciones": {
+      "a": "Una ley de bases cuando su objeto sea la formación de textos articulados o por una ley orgánica cuando se trate de refundir varios textos legales en uno solo.",
+      "b": "Una ley ordinaria cuando su objeto sea la formación de textos articulados o por una ley orgánica cuando se trate de refundir varios textos legales en uno solo.",
+      "c": "Una ley de bases cuando su objeto sea la formación de textos articulados o por una ley ordinaria cuando se trate de refundir varios textos legales en uno solo.",
+      "d": "Una ley ordinaria cuando su objeto se la formación de textos articulados o por una ley de bases cuando se trate de refundir varios textos legales en uno solo."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "82",
+        "version_boe": "19781229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C02"
+      ],
+      "dipucadiz_admin": [
+        "C02"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Pregunta de reserva con clave en la plantilla (el parser no la asignó). Referencia aproximada: art. 82 CE.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ce art. 82.2 (versión 19781229)",
+      "nivel": "normal",
+      "huella": "cbb5c54b89532856"
+    },
+    "explicacion": "Art. 82.2 CE: ley de bases para textos articulados y ley ordinaria para refundir varios textos legales en uno solo."
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-R082",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 82,
+      "reserva": true,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según la Ley 39/2015, cuando la notificación por medios electrónicos sea de carácter obligatorio, o haya sido expresamente elegida por el interesado, se entenderá rechazada cuando éste NO acceda a su contenido, desde la puesta a disposición de la notificación, en el plazo de:",
+    "opciones": {
+      "a": "Diez días hábiles.",
+      "b": "Diez días naturales.",
+      "c": "Cinco días hábiles.",
+      "d": "Cinco días naturales."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "43",
+        "apartado": "2",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E05"
+      ],
+      "dipucadiz_admin": [
+        "E03"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Pregunta de reserva con clave en la plantilla (el parser no la asignó). Referencia aproximada: art. 43.2 Ley 39/2015.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "ley39-2015 art. 43.2 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "f699a5688b2d8a44"
+    },
+    "explicacion": "Art. 43.2 de la Ley 39/2015: la notificación electrónica obligatoria o elegida se entiende rechazada a los diez días naturales sin acceder a ella."
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-R083",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 83,
+      "reserva": true,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el art. 80 de la Ley 30/2015, salvo disposición expresa en contrario, los informes serán:",
+    "opciones": {
+      "a": "Precepticos y no vinculantes.",
+      "b": "Facultativos y no vinculantes.",
+      "c": "Preceptivos y vinculantes.",
+      "d": "Facultativos y vinculantes."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "80",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E07"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Pregunta de reserva con clave en la plantilla (el parser no la asignó). Errata del enunciado oficial: cita 'art. 80 de la Ley 30/2015' (debe ser Ley 39/2015). Texto no alterado.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto. Errata del enunciado (Ley 30/2015 por 39/2015); no altera la respuesta.",
+      "texto_comprobado": "ley39-2015 art. 80.1 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "3d3e2931efa04c50"
+    },
+    "explicacion": "Art. 80.1 de la Ley 39/2015: salvo disposición expresa en contrario, los informes son facultativos y no vinculantes. El enunciado cita por error la «Ley 30/2015»."
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-R084",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 84,
+      "reserva": true,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "De acuerdo con lo establecido en el artículo 52 del EBEP, es un deber de los empleados públicos actuar conforme al principio de:",
+    "opciones": {
+      "a": "Dedicación al servicio público.",
+      "b": "Eficiencia y rapidez en el cumplimiento de sus funciones.",
+      "c": "Sigilo y secreto de sus actuaciones.",
+      "d": "Subjetividad."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "52",
+        "version_boe": "20151031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E02"
+      ],
+      "dipucadiz_admin": [
+        "E16"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Pregunta de reserva con clave en la plantilla (el parser no la asignó). Referencia aproximada: art. 52 TREBEP (principios); verificador: comprobar.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "trebep art. 52 (versión 20151031)",
+      "nivel": "normal",
+      "huella": "24e94a6d8fa1164c"
+    },
+    "explicacion": "Art. 52 del TREBEP: entre los principios de conducta figura la dedicación al servicio público."
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-R085",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 85,
+      "reserva": true,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Los funcionarios de carrera serán declarados en situación de servicios especiales:",
+    "opciones": {
+      "a": "Cuando sean designados para formar parte del Consejo General del Poder Judicial o de los consejos de justicia de las comunidades autónomas.",
+      "b": "Cuando sean designados miembros del Gobierno o de los órganos de gobierno de las comunidades autónomas o universidades públicas.",
+      "c": "Cuando sean autorizados para realizar una misión por período determinado superior a tres meses en organismos internacionales.",
+      "d": "Cuando accedan a la condición de miembros de las asambleas legislativas de las comunidades autónomas en todo caso."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "87",
+        "version_boe": "20151031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E02"
+      ],
+      "dipucadiz_admin": [
+        "E17"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Pregunta de reserva con clave en la plantilla (el parser no la asignó). Referencia aproximada: art. 87 TREBEP (servicios especiales); verificador: comprobar.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave confirmada con el texto vigente; el resto de opciones contradicen el texto.",
+      "texto_comprobado": "trebep art. 87.1.g (versión 20151031)",
+      "nivel": "normal",
+      "huella": "4b44017d9869fcd1"
+    },
+    "explicacion": "Art. 87.1.g del TREBEP: servicios especiales por designación para el Consejo General del Poder Judicial o los consejos de justicia autonómicos. Las otras opciones alteran el texto (misión de más de seis meses; asambleas solo si perciben retribuciones; no se mencionan universidades)."
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-R086",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 86,
+      "reserva": true,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "La acción protectora del sistema de la Seguridad Social, según lo recogido en el artículo 42 de la Ley General de Seguridad Social, comprenderá, entre otros:",
+    "opciones": {
+      "a": "La recuperación profesional tras la jubilación por invalidez producida por accidente no laboral.",
+      "b": "La recuperación profesional tras la jubilación por invalidez producida por enfermedad común.",
+      "c": "La recuperación profesional tras la jubilación por invalidez producida por maternidad.",
+      "d": "Ninguna de las anteriores es correcta."
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "Pregunta de reserva con clave en la plantilla (el parser no la asignó). LGSS: sin clave local; reformas recientes.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Ley General de la Seguridad Social / Clases Pasivas (RDLeg 670/1987) no están en fuentes/leyes.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-R087",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 87,
+      "reserva": true,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según el artículo 76 de las NEPUCA para el ejercicio 2023, la transferencia bancaria es:",
+    "opciones": {
+      "a": "Un medio excepcional de pago.",
+      "b": "El medio preferente de pago.",
+      "c": "Junto con el realizado mediante tarjeta electrónica, el medio preferente de pago.",
+      "d": "Junto con el realizado mediante efectivo, el medio preferente."
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "Pregunta de reserva con clave en la plantilla (el parser no la asignó). NEPUCA 2023: sin clave local.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Normas de Ejecución del Presupuesto de la UCA 2023 no está en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-R088",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 88,
+      "reserva": true,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "De acuerdo con el RD 412/2014, de 6 de junio, ¿Cuál es el porcentaje mínimo de plazas ofertadas por la Universidad que esta debe reservar a deportistas de alto nivel o alto rendimiento?",
+    "opciones": {
+      "a": "5%.",
+      "b": "2%.",
+      "c": "1%.",
+      "d": "3%."
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "Pregunta de reserva con clave en la plantilla (el parser no la asignó). RD 412/2014: sin clave local; posible derogación o modificación posterior; verificador: comprobar vigencia.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: normativa universitaria (RD 898/1985, RD 412/2014, RD 99/2011 o similar) no está en fuentes/leyes.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-R089",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 89,
+      "reserva": true,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "Según los Estatutos, la Universidad de Cádiz:",
+    "opciones": {
+      "a": "Es una Institución de Derecho Público sin personalidad jurídica y patrimonio propio.",
+      "b": "Es una Institución de Derecho Privado dotada de personalidad jurídica y patrimonio propio.",
+      "c": "Es una Institución de Derecho Público dotada de personalidad jurídica y patrimonio propio.",
+      "d": "Es una Institución de Derecho Público dotada de personalidad jurídica y que no cuenta con patrimonio propio."
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "Pregunta de reserva con clave en la plantilla (el parser no la asignó). Estatutos UCA: sin clave en config/leyes.yaml; referencias vacías.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Estatutos de la Universidad de Cádiz no están en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-UCA-ADMPI-2023-E1-R090",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Universidad de Cádiz",
+      "plaza": "Administrativo promoción interna (UCA/REC67GER/2023, C1)",
+      "anio": 2023,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 90,
+      "reserva": true,
+      "url": "https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf",
+      "archivo": "uca_admin-pi-rec67_2023_ej1_examen.pdf",
+      "plantilla": "provisional"
+    },
+    "enunciado": "De acuerdo con lo dispuesto en el Código Ético de la Universidad de Cádiz (Código Peñalver), NO constituye una conducta éticamente dudosa del personal docente e investigador:",
+    "opciones": {
+      "a": "El comportamiento indecoroso con los alumnos.",
+      "b": "El retraso motivado del final de las clases.",
+      "c": "La falta de preparación de la clase.",
+      "d": "La dilación injustificada en las calificaciones."
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "Pregunta de reserva con clave en la plantilla (el parser no la asignó). Código Peñalver UCA: sin clave local.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente: Código Ético de la UCA (Código Peñalver) no está en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "normal"
+    }
+  }
+]

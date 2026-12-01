@@ -1,0 +1,997 @@
+[
+  {
+    "id": "GEN-dipucadiz_admin-C05-001",
+    "origen": "generada",
+    "enunciado": "Según el artículo 2 del Estatuto de Autonomía para Andalucía, el territorio de Andalucía comprende el de ... de las provincias de Almería, Cádiz, Córdoba, Granada, Huelva, Jaén, Málaga y Sevilla:",
+    "opciones": {
+      "a": "Las comarcas.",
+      "b": "Los municipios.",
+      "c": "Los partidos judiciales.",
+      "d": "Las entidades locales autónomas."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 2 EAA dispone que «el territorio de Andalucía comprende el de los municipios de las provincias de Almería, Cádiz, Córdoba, Granada, Huelva, Jaén, Málaga y Sevilla».",
+    "explicacion_opciones": {
+      "a": "El art. 2 EAA define el territorio por referencia a los municipios, no a las comarcas.",
+      "c": "El art. 2 EAA no menciona los partidos judiciales: el territorio es el de los municipios.",
+      "d": "El art. 2 EAA se refiere a los municipios, no a las entidades locales autónomas."
+    },
+    "referencias": [
+      {
+        "norma": "eaa",
+        "articulo": "2",
+        "version_boe": "20070320"
+      }
+    ],
+    "dificultad": 1,
+    "temas": {
+      "dipucadiz_admin": [
+        "C05"
+      ],
+      "dipucadiz_aux_44": [
+        "C04"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto; coincide con la clave, distractores falsos segun el texto literal, referencia exacta. Ningun precepto usado esta anulado ni interpretado por el TC (STC 30/2011 afecta al art. 51, no usado).",
+      "texto_comprobado": "eaa art. 2 (version 20070320)",
+      "nivel": "normal",
+      "huella": "81d1006ff15fc3fa"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C05-002",
+    "origen": "generada",
+    "enunciado": "De conformidad con el Estatuto de Autonomía para Andalucía, la bandera de Andalucía es la tradicional formada por tres franjas horizontales -verde, blanca y verde- de igual anchura, tal como fue aprobada:",
+    "opciones": {
+      "a": "Por la Junta Liberalista de Andalucía en 1933.",
+      "b": "Por ley del Parlamento de Andalucía.",
+      "c": "En la Asamblea de Ronda de 1918.",
+      "d": "En la Asamblea de Ronda de 1933."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 3.1 EAA describe la bandera «tal como fue aprobada en la Asamblea de Ronda de 1918».",
+    "explicacion_opciones": {
+      "a": "La Junta Liberalista de Andalucía de 1933 es la referencia del himno (art. 3.3), no de la bandera (art. 3.1).",
+      "b": "Lo aprobado por ley del Parlamento son el escudo y el himno (art. 3.2 y 3.3); la bandera es la aprobada en la Asamblea de Ronda (art. 3.1).",
+      "d": "La Asamblea de Ronda fue en 1918, no en 1933 (art. 3.1)."
+    },
+    "referencias": [
+      {
+        "norma": "eaa",
+        "articulo": "3",
+        "apartado": "1",
+        "version_boe": "20070320"
+      }
+    ],
+    "dificultad": 1,
+    "temas": {
+      "dipucadiz_admin": [
+        "C05"
+      ],
+      "dipucadiz_aux_44": [
+        "C04"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto; coincide con la clave, distractores falsos segun el texto literal, referencia exacta. Ningun precepto usado esta anulado ni interpretado por el TC (STC 30/2011 afecta al art. 51, no usado).",
+      "texto_comprobado": "eaa art. 3.1 (version 20070320)",
+      "nivel": "normal",
+      "huella": "799b22944703c148"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C05-003",
+    "origen": "generada",
+    "enunciado": "Según el artículo 47 del Estatuto de Autonomía para Andalucía, ¿cuál de las siguientes materias es competencia exclusiva de la Comunidad Autónoma?",
+    "opciones": {
+      "a": "La organización a efectos contractuales de la Administración propia.",
+      "b": "El procedimiento administrativo común.",
+      "c": "Los contratos y concesiones administrativas.",
+      "d": "El régimen estatutario de su personal funcionario y estatutario, así como de su personal laboral."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 47.1.4.ª EAA incluye entre las competencias exclusivas la «organización a efectos contractuales de la Administración propia».",
+    "explicacion_opciones": {
+      "b": "El procedimiento administrativo común es competencia compartida (art. 47.2.2.ª), no exclusiva.",
+      "c": "Los contratos y concesiones administrativas son competencia compartida (art. 47.2.3.ª).",
+      "d": "El régimen estatutario de su personal funcionario y estatutario y de su personal laboral es competencia compartida (art. 47.2.1.ª)."
+    },
+    "referencias": [
+      {
+        "norma": "eaa",
+        "articulo": "47",
+        "apartado": "1",
+        "version_boe": "20070320"
+      }
+    ],
+    "dificultad": 2,
+    "temas": {
+      "dipucadiz_admin": [
+        "C05"
+      ],
+      "dipucadiz_aux_44": [
+        "C04"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto; coincide con la clave, distractores falsos segun el texto literal, referencia exacta. Ningun precepto usado esta anulado ni interpretado por el TC (STC 30/2011 afecta al art. 51, no usado).",
+      "texto_comprobado": "eaa art. 47.1.4ª (version 20070320)",
+      "nivel": "normal",
+      "huella": "80e542f77204c513"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C05-004",
+    "origen": "generada",
+    "enunciado": "Señale la respuesta incorrecta en relación con los símbolos de Andalucía regulados en el Estatuto de Autonomía:",
+    "opciones": {
+      "a": "El día de Andalucía es el 28 de febrero.",
+      "b": "Andalucía tiene escudo propio, aprobado por ley de su Parlamento.",
+      "c": "Andalucía tiene himno propio, aprobado por ley de su Parlamento.",
+      "d": "La protección de los símbolos de Andalucía será la que establezca el Consejo de Gobierno mediante decreto."
+    },
+    "correcta": "d",
+    "explicacion": "Es incorrecta la d): el art. 3.5 EAA dispone que la protección que corresponde a los símbolos de Andalucía «será la misma que corresponda a los demás símbolos del Estado». Las demás reproducen el art. 3.4, 3.2 y 3.3.",
+    "explicacion_opciones": {
+      "a": "Es correcta: el art. 3.4 EAA fija el día de Andalucía el 28 de febrero.",
+      "b": "Es correcta: el art. 3.2 EAA dice que el escudo propio se aprueba por ley del Parlamento.",
+      "c": "Es correcta: el art. 3.3 EAA dice que el himno propio se aprueba por ley del Parlamento."
+    },
+    "referencias": [
+      {
+        "norma": "eaa",
+        "articulo": "3",
+        "version_boe": "20070320"
+      }
+    ],
+    "dificultad": 2,
+    "temas": {
+      "dipucadiz_admin": [
+        "C05"
+      ],
+      "dipucadiz_aux_44": [
+        "C04"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto; coincide con la clave, distractores falsos segun el texto literal, referencia exacta. Ningun precepto usado esta anulado ni interpretado por el TC (STC 30/2011 afecta al art. 51, no usado).",
+      "texto_comprobado": "eaa art. 3.2-3.5 (version 20070320)",
+      "nivel": "normal",
+      "huella": "9bedb6aabf36e359"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C05-005",
+    "origen": "generada",
+    "enunciado": "Conforme al Estatuto de Autonomía para Andalucía, la ciudad de Sevilla es sede de:",
+    "opciones": {
+      "a": "El Parlamento, el Consejo de Gobierno y el Tribunal Superior de Justicia.",
+      "b": "La Presidencia de la Junta, el Consejo de Gobierno y el Tribunal Superior de Justicia.",
+      "c": "El Parlamento y la Presidencia de la Junta, pero no del Consejo de Gobierno.",
+      "d": "El Parlamento, la Presidencia de la Junta y el Consejo de Gobierno."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 4.1 EAA establece que la capital de Andalucía es Sevilla, «sede del Parlamento, de la Presidencia de la Junta y del Consejo de Gobierno».",
+    "explicacion_opciones": {
+      "a": "El Tribunal Superior de Justicia tiene su sede en Granada (art. 4.2), no en Sevilla.",
+      "b": "El Tribunal Superior de Justicia tiene su sede en Granada (art. 4.2); en Sevilla está también el Parlamento (art. 4.1).",
+      "c": "Sevilla también es sede del Consejo de Gobierno (art. 4.1)."
+    },
+    "referencias": [
+      {
+        "norma": "eaa",
+        "articulo": "4",
+        "apartado": "1",
+        "version_boe": "20070320"
+      }
+    ],
+    "dificultad": 1,
+    "temas": {
+      "dipucadiz_admin": [
+        "C05"
+      ],
+      "dipucadiz_aux_44": [
+        "C04"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto; coincide con la clave, distractores falsos segun el texto literal, referencia exacta. Ningun precepto usado esta anulado ni interpretado por el TC (STC 30/2011 afecta al art. 51, no usado).",
+      "texto_comprobado": "eaa art. 4.1 (version 20070320)",
+      "nivel": "normal",
+      "huella": "82013029a10b822b"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C05-006",
+    "origen": "generada",
+    "enunciado": "Según el Estatuto de Autonomía para Andalucía, la sede del Tribunal Superior de Justicia es la ciudad de:",
+    "opciones": {
+      "a": "Sevilla, sin perjuicio de que algunas Salas puedan ubicarse en Granada.",
+      "b": "Granada, sin perjuicio de que algunas Salas puedan ubicarse en otras ciudades de la Comunidad Autónoma.",
+      "c": "Granada, sin que ninguna de sus Salas pueda ubicarse en otra ciudad.",
+      "d": "Málaga, sin perjuicio de que algunas de sus Salas puedan ubicarse en otras ciudades de la Comunidad Autónoma."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 4.2 EAA dispone que «la sede del Tribunal Superior de Justicia es la ciudad de Granada, sin perjuicio de que algunas Salas puedan ubicarse en otras ciudades de la Comunidad Autónoma».",
+    "explicacion_opciones": {
+      "a": "La sede es Granada, no Sevilla (art. 4.2).",
+      "c": "El art. 4.2 permite expresamente que algunas Salas se ubiquen en otras ciudades de la Comunidad Autónoma.",
+      "d": "La sede es Granada, no Málaga (art. 4.2)."
+    },
+    "referencias": [
+      {
+        "norma": "eaa",
+        "articulo": "4",
+        "apartado": "2",
+        "version_boe": "20070320"
+      }
+    ],
+    "dificultad": 1,
+    "temas": {
+      "dipucadiz_admin": [
+        "C05"
+      ],
+      "dipucadiz_aux_44": [
+        "C04"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto; coincide con la clave, distractores falsos segun el texto literal, referencia exacta. Ningun precepto usado esta anulado ni interpretado por el TC (STC 30/2011 afecta al art. 51, no usado).",
+      "texto_comprobado": "eaa art. 4.2 (version 20070320)",
+      "nivel": "normal",
+      "huella": "51f63ea876345c36"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C05-007",
+    "origen": "generada",
+    "enunciado": "De acuerdo con el artículo 4.3 del Estatuto de Autonomía para Andalucía, salvo las sedes establecidas en el propio Estatuto, las sedes de organismos o instituciones de la Comunidad Autónoma en distintas ciudades de Andalucía se podrán establecer:",
+    "opciones": {
+      "a": "Por decreto del Consejo de Gobierno.",
+      "b": "Por acuerdo de la Mesa del Parlamento.",
+      "c": "Por ley del Parlamento andaluz.",
+      "d": "Por orden de la Consejería competente."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 4.3 EAA dispone que «por ley del Parlamento andaluz se podrán establecer sedes de organismos o instituciones de la Comunidad Autónoma en distintas ciudades de Andalucía, salvo aquellas sedes establecidas en este Estatuto».",
+    "explicacion_opciones": {
+      "a": "El art. 4.3 exige ley del Parlamento andaluz, no decreto del Consejo de Gobierno.",
+      "b": "El art. 4.3 exige ley del Parlamento andaluz, no un acuerdo de la Mesa.",
+      "d": "El art. 4.3 exige ley del Parlamento andaluz, no una orden de Consejería."
+    },
+    "referencias": [
+      {
+        "norma": "eaa",
+        "articulo": "4",
+        "apartado": "3",
+        "version_boe": "20070320"
+      }
+    ],
+    "dificultad": 1,
+    "temas": {
+      "dipucadiz_admin": [
+        "C05"
+      ],
+      "dipucadiz_aux_44": [
+        "C04"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto; coincide con la clave, distractores falsos segun el texto literal, referencia exacta. Ningun precepto usado esta anulado ni interpretado por el TC (STC 30/2011 afecta al art. 51, no usado).",
+      "texto_comprobado": "eaa art. 4.3 (version 20070320)",
+      "nivel": "normal",
+      "huella": "8ef2da643ebf5ef6"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C05-008",
+    "origen": "generada",
+    "enunciado": "A los efectos del Estatuto de Autonomía para Andalucía, gozan de la condición política de andaluces o andaluzas los ciudadanos españoles que, de acuerdo con las leyes generales del Estado:",
+    "opciones": {
+      "a": "Tengan vecindad administrativa en cualquiera de los municipios de Andalucía.",
+      "b": "Hayan nacido en cualquiera de los municipios de Andalucía.",
+      "c": "Tengan vecindad civil en Andalucía.",
+      "d": "Residan de forma habitual en Andalucía y figuren inscritos en el censo electoral de la Comunidad Autónoma."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 5.1 EAA atribuye la condición política de andaluces a los ciudadanos españoles que, de acuerdo con las leyes generales del Estado, «tengan vecindad administrativa en cualquiera de los municipios de Andalucía».",
+    "explicacion_opciones": {
+      "b": "El art. 5.1 no atiende al lugar de nacimiento sino a la vecindad administrativa.",
+      "c": "El art. 5.1 exige vecindad administrativa, no vecindad civil.",
+      "d": "El art. 5.1 exige vecindad administrativa en un municipio andaluz; no menciona la inscripción en el censo electoral."
+    },
+    "referencias": [
+      {
+        "norma": "eaa",
+        "articulo": "5",
+        "apartado": "1",
+        "version_boe": "20070320"
+      }
+    ],
+    "dificultad": 1,
+    "temas": {
+      "dipucadiz_admin": [
+        "C05"
+      ],
+      "dipucadiz_aux_44": [
+        "C04"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto; coincide con la clave, distractores falsos segun el texto literal, referencia exacta. Ningun precepto usado esta anulado ni interpretado por el TC (STC 30/2011 afecta al art. 51, no usado).",
+      "texto_comprobado": "eaa art. 5.1 (version 20070320)",
+      "nivel": "normal",
+      "huella": "bf93cdcee3c12c24"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C05-009",
+    "origen": "generada",
+    "enunciado": "Doña Carmen, española, reside en Buenos Aires desde hace diez años; su última vecindad administrativa fue en Chiclana de la Frontera. Según el Estatuto de Autonomía para Andalucía, para gozar como andaluza de los derechos políticos definidos en el Estatuto deberá:",
+    "opciones": {
+      "a": "Volver a empadronarse en un municipio de Andalucía.",
+      "b": "Obtener el reconocimiento de la identidad andaluza de una comunidad andaluza asentada en Argentina.",
+      "c": "Acreditar esa condición en el correspondiente Consulado de España.",
+      "d": "Nada, pues esos derechos solo corresponden a quienes residen en Andalucía."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 5.2 EAA reconoce los derechos políticos definidos en el Estatuto a los ciudadanos españoles residentes en el extranjero que hayan tenido la última vecindad administrativa en Andalucía «y acrediten esta condición en el correspondiente Consulado de España». Doña Carmen cumple el primer requisito (última vecindad en Chiclana), por lo que basta con acreditarlo en el Consulado.",
+    "explicacion_opciones": {
+      "a": "El art. 5.2 no exige volver a empadronarse en Andalucía: basta acreditar la última vecindad en el Consulado de España.",
+      "b": "El reconocimiento de la identidad andaluza lo pueden solicitar las comunidades andaluzas asentadas fuera (art. 6.1); no es requisito del art. 5.2.",
+      "d": "El art. 5.2 extiende esos derechos a los españoles residentes en el extranjero con última vecindad administrativa en Andalucía."
+    },
+    "referencias": [
+      {
+        "norma": "eaa",
+        "articulo": "5",
+        "apartado": "2",
+        "version_boe": "20070320"
+      }
+    ],
+    "dificultad": 3,
+    "temas": {
+      "dipucadiz_admin": [
+        "C05"
+      ],
+      "dipucadiz_aux_44": [
+        "C04"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto; coincide con la clave, distractores falsos segun el texto literal, referencia exacta. Ningun precepto usado esta anulado ni interpretado por el TC (STC 30/2011 afecta al art. 51, no usado).",
+      "texto_comprobado": "eaa art. 5.2 (version 20070320)",
+      "nivel": "normal",
+      "huella": "7b7246ce3cd4b083"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C05-010",
+    "origen": "generada",
+    "enunciado": "Según el artículo 5.2 del Estatuto de Autonomía para Andalucía, los descendientes de los ciudadanos españoles residentes en el extranjero que hayan tenido la última vecindad administrativa en Andalucía gozarán también de los derechos políticos definidos en el Estatuto:",
+    "opciones": {
+      "a": "En todo caso, desde su nacimiento.",
+      "b": "Si están inscritos como españoles y así lo solicitan, en la forma que determine la ley del Parlamento de Andalucía.",
+      "c": "Siempre que hayan residido en Andalucía al menos un año.",
+      "d": "Si están inscritos como españoles y así lo solicitan, en la forma que determine la ley del Estado."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 5.2 EAA dispone que gozarán también de estos derechos sus descendientes inscritos como españoles, «si así lo solicitan, en la forma que determine la ley del Estado».",
+    "explicacion_opciones": {
+      "a": "No es automático: el art. 5.2 exige estar inscritos como españoles y solicitarlo.",
+      "b": "La forma la determina la ley del Estado, no una ley del Parlamento de Andalucía (art. 5.2).",
+      "c": "El art. 5.2 no exige residencia previa en Andalucía a los descendientes."
+    },
+    "referencias": [
+      {
+        "norma": "eaa",
+        "articulo": "5",
+        "apartado": "2",
+        "version_boe": "20070320"
+      }
+    ],
+    "dificultad": 2,
+    "temas": {
+      "dipucadiz_admin": [
+        "C05"
+      ],
+      "dipucadiz_aux_44": [
+        "C04"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto; coincide con la clave, distractores falsos segun el texto literal, referencia exacta. Ningun precepto usado esta anulado ni interpretado por el TC (STC 30/2011 afecta al art. 51, no usado).",
+      "texto_comprobado": "eaa art. 5.2 (version 20070320)",
+      "nivel": "normal",
+      "huella": "5286f1ff5cb8d0af"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C05-011",
+    "origen": "generada",
+    "enunciado": "Según el Estatuto de Autonomía para Andalucía, las comunidades andaluzas asentadas fuera de Andalucía podrán solicitar:",
+    "opciones": {
+      "a": "La condición política de andaluces para todos sus miembros.",
+      "b": "El reconocimiento de la identidad andaluza, con los efectos que dispongan las leyes.",
+      "c": "Su inscripción en el censo electoral de la Comunidad Autónoma.",
+      "d": "La suscripción de tratados internacionales con los países y territorios en los que se encuentren asentadas."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 6.1 EAA dispone que las comunidades andaluzas asentadas fuera de Andalucía «podrán solicitar el reconocimiento de la identidad andaluza, con los efectos que dispongan las leyes».",
+    "explicacion_opciones": {
+      "a": "La condición política de andaluz depende de la vecindad administrativa (art. 5.1); el art. 6.1 solo prevé el reconocimiento de la identidad andaluza.",
+      "c": "El art. 6.1 no prevé la inscripción en ningún censo electoral: habla del reconocimiento de la identidad andaluza.",
+      "d": "Es la Comunidad Autónoma la que podrá instar del Estado la suscripción de tratados internacionales (art. 6.2), no las comunidades andaluzas."
+    },
+    "referencias": [
+      {
+        "norma": "eaa",
+        "articulo": "6",
+        "apartado": "1",
+        "version_boe": "20070320"
+      }
+    ],
+    "dificultad": 2,
+    "temas": {
+      "dipucadiz_admin": [
+        "C05"
+      ],
+      "dipucadiz_aux_44": [
+        "C04"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto; coincide con la clave, distractores falsos segun el texto literal, referencia exacta. Ningun precepto usado esta anulado ni interpretado por el TC (STC 30/2011 afecta al art. 51, no usado).",
+      "texto_comprobado": "eaa art. 6.1 (version 20070320)",
+      "nivel": "normal",
+      "huella": "b9cbe0f16a3c4368"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C05-012",
+    "origen": "generada",
+    "enunciado": "Según el Estatuto de Autonomía para Andalucía, las leyes y normas emanadas de las instituciones de autogobierno de Andalucía:",
+    "opciones": {
+      "a": "Solo tendrán eficacia en el territorio de Andalucía, sin excepción.",
+      "b": "Tendrán eficacia en todo el territorio nacional cuando así lo disponga el Parlamento de Andalucía.",
+      "c": "Tendrán eficacia en su territorio y podrán tenerla extraterritorial cuando así se deduzca de su naturaleza y en el marco del ordenamiento constitucional.",
+      "d": "Tendrán eficacia en su territorio y extraterritorial cuando así lo autorice una ley de las Cortes Generales."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 7 EAA dispone que esas leyes y normas «tendrán eficacia en su territorio. Podrán tener eficacia extraterritorial cuando así se deduzca de su naturaleza y en el marco del ordenamiento constitucional».",
+    "explicacion_opciones": {
+      "a": "El art. 7 admite la eficacia extraterritorial cuando se deduzca de su naturaleza.",
+      "b": "La eficacia extraterritorial no depende de lo que disponga el Parlamento, sino de la naturaleza de la norma y del marco constitucional (art. 7).",
+      "d": "El art. 7 no exige autorización por ley de las Cortes Generales: atiende a la naturaleza de la norma."
+    },
+    "referencias": [
+      {
+        "norma": "eaa",
+        "articulo": "7",
+        "version_boe": "20070320"
+      }
+    ],
+    "dificultad": 2,
+    "temas": {
+      "dipucadiz_admin": [
+        "C05"
+      ],
+      "dipucadiz_aux_44": [
+        "C04"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto; coincide con la clave, distractores falsos segun el texto literal, referencia exacta. Ningun precepto usado esta anulado ni interpretado por el TC (STC 30/2011 afecta al art. 51, no usado).",
+      "texto_comprobado": "eaa art. 7 (version 20070320)",
+      "nivel": "normal",
+      "huella": "80602514f44fb434"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C05-013",
+    "origen": "generada",
+    "enunciado": "Conforme al Estatuto de Autonomía para Andalucía, la competencia de la Comunidad Autónoma sobre el Registro Civil es:",
+    "opciones": {
+      "a": "Ejecutiva.",
+      "b": "Exclusiva.",
+      "c": "Compartida.",
+      "d": "De desarrollo legislativo y ejecución."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 77 EAA atribuye a la Comunidad Autónoma «la competencia ejecutiva» sobre, entre otras materias, el Registro Civil (2.º).",
+    "explicacion_opciones": {
+      "b": "El art. 77 califica la competencia sobre el Registro Civil como ejecutiva, no exclusiva.",
+      "c": "El art. 77 califica la competencia sobre el Registro Civil como ejecutiva, no compartida.",
+      "d": "El art. 77 solo atribuye la competencia ejecutiva, sin desarrollo legislativo."
+    },
+    "referencias": [
+      {
+        "norma": "eaa",
+        "articulo": "77",
+        "version_boe": "20070320"
+      }
+    ],
+    "dificultad": 2,
+    "temas": {
+      "dipucadiz_admin": [
+        "C05"
+      ],
+      "dipucadiz_aux_44": [
+        "C04"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto; coincide con la clave, distractores falsos segun el texto literal, referencia exacta. Ningun precepto usado esta anulado ni interpretado por el TC (STC 30/2011 afecta al art. 51, no usado).",
+      "texto_comprobado": "eaa art. 77.2ª (version 20070320)",
+      "nivel": "normal",
+      "huella": "d5f02f0b5e4ca170"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C05-014",
+    "origen": "generada",
+    "enunciado": "De acuerdo con el artículo 8 del Estatuto de Autonomía para Andalucía, el derecho propio de Andalucía está constituido por:",
+    "opciones": {
+      "a": "La Constitución, el Estatuto de Autonomía y las leyes del Parlamento de Andalucía.",
+      "b": "Las leyes y normas reguladoras de las materias sobre las que la Comunidad Autónoma ostenta competencias exclusivas.",
+      "c": "Las leyes y normas reguladoras de las materias sobre las que la Comunidad Autónoma ostenta competencias.",
+      "d": "Ninguna de las respuestas anteriores es correcta."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 8 EAA dispone que «el derecho propio de Andalucía está constituido por las leyes y normas reguladoras de las materias sobre las que la Comunidad Autónoma ostenta competencias».",
+    "explicacion_opciones": {
+      "a": "El art. 8 no incluye la Constitución en el derecho propio de Andalucía: lo forman las leyes y normas de las materias de competencia autonómica.",
+      "b": "El art. 8 no limita el derecho propio a las competencias exclusivas: habla de las materias sobre las que ostenta competencias.",
+      "d": "La c) reproduce literalmente el art. 8 EAA."
+    },
+    "referencias": [
+      {
+        "norma": "eaa",
+        "articulo": "8",
+        "version_boe": "20070320"
+      }
+    ],
+    "dificultad": 2,
+    "temas": {
+      "dipucadiz_admin": [
+        "C05"
+      ],
+      "dipucadiz_aux_44": [
+        "C04"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto; coincide con la clave, distractores falsos segun el texto literal, referencia exacta. Ningun precepto usado esta anulado ni interpretado por el TC (STC 30/2011 afecta al art. 51, no usado).",
+      "texto_comprobado": "eaa art. 8 (version 20070320)",
+      "nivel": "normal",
+      "huella": "7b8f1ba3f0eaa630"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C05-015",
+    "origen": "generada",
+    "enunciado": "Según el Estatuto de Autonomía para Andalucía, las competencias ejecutivas de la Comunidad Autónoma comprenden:",
+    "opciones": {
+      "a": "La potestad legislativa y la potestad reglamentaria en el marco de las bases que fije el Estado en normas con rango de ley.",
+      "b": "La potestad legislativa, la potestad reglamentaria y la función ejecutiva, íntegramente.",
+      "c": "El desarrollo y la ejecución de la normativa de la Unión Europea cuando afecte al ámbito de sus competencias.",
+      "d": "La función ejecutiva, que incluye la potestad de organización de su propia administración y, cuando proceda, la aprobación de disposiciones reglamentarias para la ejecución de la normativa del Estado."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 42.2.3.º EAA define las competencias ejecutivas como las que «comprenden la función ejecutiva que incluye la potestad de organización de su propia administración y, en general, aquellas funciones y actividades que el ordenamiento atribuye a la Administración Pública y, cuando proceda, la aprobación de disposiciones reglamentarias para la ejecución de la normativa del Estado».",
+    "explicacion_opciones": {
+      "a": "Potestad legislativa y reglamentaria en el marco de las bases estatales es propio de las competencias compartidas (art. 42.2.2.º).",
+      "b": "Las tres potestades íntegramente definen las competencias exclusivas (art. 42.2.1.º).",
+      "c": "El desarrollo y ejecución de la normativa de la Unión Europea corresponde a las competencias en relación con la aplicación del derecho comunitario (art. 42.2.4.º)."
+    },
+    "referencias": [
+      {
+        "norma": "eaa",
+        "articulo": "42",
+        "apartado": "2",
+        "version_boe": "20070320"
+      }
+    ],
+    "dificultad": 2,
+    "temas": {
+      "dipucadiz_admin": [
+        "C05"
+      ],
+      "dipucadiz_aux_44": [
+        "C04"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto; coincide con la clave, distractores falsos segun el texto literal, referencia exacta. Ningun precepto usado esta anulado ni interpretado por el TC (STC 30/2011 afecta al art. 51, no usado).",
+      "texto_comprobado": "eaa art. 42.2.3ª (version 20070320)",
+      "nivel": "normal",
+      "huella": "2cfffe7ffaa7f841"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C05-016",
+    "origen": "generada",
+    "enunciado": "Según el Estatuto de Autonomía para Andalucía, en el ámbito de las competencias exclusivas de la Comunidad Autónoma, el derecho estatal tiene carácter:",
+    "opciones": {
+      "a": "Prevalente.",
+      "b": "Supletorio.",
+      "c": "Básico.",
+      "d": "Preferente."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 42.2.1.º EAA dispone que, en el ámbito de sus competencias exclusivas, «el derecho andaluz es de aplicación preferente en su territorio sobre cualquier otro, teniendo en estos casos el derecho estatal carácter supletorio».",
+    "explicacion_opciones": {
+      "a": "En las competencias exclusivas el derecho estatal es supletorio, no prevalente (art. 42.2.1.º).",
+      "c": "Las bases estatales son el marco de las competencias compartidas (art. 42.2.2.º); en las exclusivas el derecho estatal es supletorio.",
+      "d": "La aplicación preferente corresponde al derecho andaluz; el estatal es supletorio (art. 42.2.1.º)."
+    },
+    "referencias": [
+      {
+        "norma": "eaa",
+        "articulo": "42",
+        "apartado": "2",
+        "version_boe": "20070320"
+      }
+    ],
+    "dificultad": 2,
+    "temas": {
+      "dipucadiz_admin": [
+        "C05"
+      ],
+      "dipucadiz_aux_44": [
+        "C04"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto; coincide con la clave, distractores falsos segun el texto literal, referencia exacta. Ningun precepto usado esta anulado ni interpretado por el TC (STC 30/2011 afecta al art. 51, no usado).",
+      "texto_comprobado": "eaa art. 42.2.1ª (version 20070320)",
+      "nivel": "normal",
+      "huella": "349832d061647942"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C05-017",
+    "origen": "generada",
+    "enunciado": "Según el artículo 42.4 del Estatuto de Autonomía para Andalucía, la Comunidad Autónoma, cuando así se acuerde con el Estado, podrá ejercer actividades de inspección y sanción respecto a materias de competencia estatal, en los términos que se establezcan mediante:",
+    "opciones": {
+      "a": "Convenio o acuerdo.",
+      "b": "Ley orgánica de transferencia o delegación.",
+      "c": "Ley del Parlamento de Andalucía.",
+      "d": "Real decreto de traspaso de servicios."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 42.4 EAA permite a la Comunidad Autónoma, cuando así se acuerde con el Estado, ejercer actividades de inspección y sanción respecto a materias de competencia estatal «en los términos que se establezcan mediante convenio o acuerdo».",
+    "explicacion_opciones": {
+      "b": "El art. 42.4 remite a convenio o acuerdo, no a una ley orgánica de transferencia o delegación.",
+      "c": "El art. 42.4 remite a convenio o acuerdo con el Estado, no a una ley autonómica.",
+      "d": "El art. 42.4 remite a convenio o acuerdo, no a un real decreto de traspaso."
+    },
+    "referencias": [
+      {
+        "norma": "eaa",
+        "articulo": "42",
+        "apartado": "4",
+        "version_boe": "20070320"
+      }
+    ],
+    "dificultad": 2,
+    "temas": {
+      "dipucadiz_admin": [
+        "C05"
+      ],
+      "dipucadiz_aux_44": [
+        "C04"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto; coincide con la clave, distractores falsos segun el texto literal, referencia exacta. Ningun precepto usado esta anulado ni interpretado por el TC (STC 30/2011 afecta al art. 51, no usado).",
+      "texto_comprobado": "eaa art. 42.4 (version 20070320)",
+      "nivel": "normal",
+      "huella": "3578f0d8f00d4969"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C05-018",
+    "origen": "generada",
+    "enunciado": "Según el Estatuto de Autonomía para Andalucía, en los casos en que el objeto de sus competencias tiene un alcance territorial superior al del territorio de Andalucía, la Comunidad Autónoma:",
+    "opciones": {
+      "a": "Pierde la competencia, que pasa a ejercer el Estado.",
+      "b": "Ejerce sus competencias sobre la parte de este objeto situada en su territorio.",
+      "c": "Ejerce sus competencias sobre la totalidad del objeto, previo convenio con las Comunidades afectadas.",
+      "d": "Solo puede ejercerlas bajo la coordinación del Estado, que tiene carácter preferente."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 43.2 EAA dispone que la Comunidad Autónoma «ejerce sus competencias sobre la parte de este objeto situada en su territorio, sin perjuicio de los instrumentos de colaboración que se establezcan con otros entes territoriales o, subsidiariamente, de la coordinación por el Estado de las Comunidades Autónomas afectadas».",
+    "explicacion_opciones": {
+      "a": "La Comunidad Autónoma no pierde la competencia: la ejerce sobre la parte situada en su territorio (art. 43.2).",
+      "c": "No la ejerce sobre la totalidad del objeto, sino sobre la parte situada en su territorio (art. 43.2).",
+      "d": "La coordinación por el Estado es subsidiaria, no preferente (art. 43.2)."
+    },
+    "referencias": [
+      {
+        "norma": "eaa",
+        "articulo": "43",
+        "apartado": "2",
+        "version_boe": "20070320"
+      }
+    ],
+    "dificultad": 2,
+    "temas": {
+      "dipucadiz_admin": [
+        "C05"
+      ],
+      "dipucadiz_aux_44": [
+        "C04"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto; coincide con la clave, distractores falsos segun el texto literal, referencia exacta. Ningun precepto usado esta anulado ni interpretado por el TC (STC 30/2011 afecta al art. 51, no usado).",
+      "texto_comprobado": "eaa art. 43.2 (version 20070320)",
+      "nivel": "normal",
+      "huella": "c762f3be73f4294c"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C05-019",
+    "origen": "generada",
+    "enunciado": "Según el artículo 44 del Estatuto de Autonomía para Andalucía, todas las actuaciones de las Administraciones andaluzas en materia competencial se regirán por el principio de:",
+    "opciones": {
+      "a": "Eficacia.",
+      "b": "Proximidad.",
+      "c": "Coordinación entre las Administraciones responsables.",
+      "d": "Todas las respuestas anteriores son correctas."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 44 EAA dispone que esas actuaciones «se regirán por los principios de eficacia, proximidad y coordinación entre las Administraciones responsables»; por tanto, las tres primeras son correctas.",
+    "explicacion_opciones": {
+      "a": "La eficacia es uno de los tres principios del art. 44, pero también lo son la proximidad y la coordinación: la respuesta completa es la d).",
+      "b": "La proximidad es uno de los tres principios del art. 44, pero también lo son la eficacia y la coordinación: la respuesta completa es la d).",
+      "c": "La coordinación es uno de los tres principios del art. 44, pero también lo son la eficacia y la proximidad: la respuesta completa es la d)."
+    },
+    "referencias": [
+      {
+        "norma": "eaa",
+        "articulo": "44",
+        "version_boe": "20070320"
+      }
+    ],
+    "dificultad": 1,
+    "temas": {
+      "dipucadiz_admin": [
+        "C05"
+      ],
+      "dipucadiz_aux_44": [
+        "C04"
+      ]
+    },
+    "estado": "rechazada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto; coincide con la clave, distractores falsos segun el texto literal, referencia exacta. Ningun precepto usado esta anulado ni interpretado por el TC (STC 30/2011 afecta al art. 51, no usado).",
+      "texto_comprobado": "eaa art. 44 (version 20070320)",
+      "nivel": "normal",
+      "huella": "404d9dc4ee60adde"
+    },
+    "notas": "[2026-12-01] Casi idéntica a OF-SANFER-AUX-2023-E1-049 (mismo enunciado y misma respuesta): no aporta como pregunta espejo"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C05-020",
+    "origen": "generada",
+    "enunciado": "Según el artículo 60.1 del Estatuto de Autonomía para Andalucía, la competencia exclusiva de la Comunidad Autónoma en materia de régimen local incluye:",
+    "opciones": {
+      "a": "La regulación del régimen electoral de todos los entes locales, incluidos los constitucionalmente garantizados.",
+      "b": "La determinación de las competencias y de las potestades propias de los municipios y de los demás entes locales, en los ámbitos especificados en el Título III.",
+      "c": "Las haciendas locales y la tutela financiera de los entes locales, al margen de las bases que dicte el Estado.",
+      "d": "La determinación de los órganos de gobierno de todos los entes locales, incluidos municipios y provincias."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 60.1.b) EAA incluye en la competencia exclusiva sobre régimen local «la determinación de las competencias y de las potestades propias de los municipios y de los demás entes locales, en los ámbitos especificados en el Título III».",
+    "explicacion_opciones": {
+      "a": "El art. 60.1.f) se limita al régimen electoral de los entes locales creados por la Junta, «con la excepción de los constitucionalmente garantizados».",
+      "c": "Las haciendas locales y la tutela financiera se ejercen «dentro de las bases que dicte el Estado» (art. 60.3), no al margen de ellas.",
+      "d": "El art. 60.1.d) se refiere a los órganos de gobierno de los entes locales creados por la Junta de Andalucía, no de todos."
+    },
+    "referencias": [
+      {
+        "norma": "eaa",
+        "articulo": "60",
+        "apartado": "1",
+        "version_boe": "20070320"
+      }
+    ],
+    "dificultad": 2,
+    "temas": {
+      "dipucadiz_admin": [
+        "C05"
+      ],
+      "dipucadiz_aux_44": [
+        "C04"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto; coincide con la clave, distractores falsos segun el texto literal, referencia exacta. Ningun precepto usado esta anulado ni interpretado por el TC (STC 30/2011 afecta al art. 51, no usado).",
+      "texto_comprobado": "eaa art. 60.1.b (version 20070320)",
+      "nivel": "normal",
+      "huella": "6101c09d753119a5"
+    }
+  }
+]

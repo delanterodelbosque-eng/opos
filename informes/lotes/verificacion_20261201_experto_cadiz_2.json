@@ -1,0 +1,226 @@
+[
+  {
+    "id": "OF-CADIZ-AUX9-2025-E1-055",
+    "verificacion": {
+      "resultado": "escalar",
+      "motivo": "sin fuente: archivística y gestión documental (no hay texto oficial en fuentes/leyes ni fuentes/local).",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX9-2025-E1-056",
+    "verificacion": {
+      "resultado": "escalar",
+      "motivo": "sin fuente: archivística y gestión documental (no hay texto oficial en fuentes/leyes ni fuentes/local).",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX9-2025-E1-057",
+    "verificacion": {
+      "resultado": "escalar",
+      "motivo": "sin fuente: archivística y gestión documental (no hay texto oficial en fuentes/leyes ni fuentes/local).",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX9-2025-E1-058",
+    "verificacion": {
+      "resultado": "escalar",
+      "motivo": "sin fuente: archivística y gestión documental (no hay texto oficial en fuentes/leyes ni fuentes/local).",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX9-2025-E1-059",
+    "verificacion": {
+      "resultado": "escalar",
+      "motivo": "sin fuente: archivística y gestión documental (no hay texto oficial en fuentes/leyes ni fuentes/local).",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX9-2025-E1-060",
+    "verificacion": {
+      "resultado": "escalar",
+      "motivo": "sin fuente: Reglamento Orgánico Municipal del Ayuntamiento de Cádiz no importado en fuentes/local.",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX9-2025-E1-061",
+    "verificacion": {
+      "resultado": "escalar",
+      "motivo": "sin fuente: Reglamento Orgánico Municipal del Ayuntamiento de Cádiz no importado en fuentes/local.",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX9-2025-E1-062",
+    "verificacion": {
+      "resultado": "escalar",
+      "motivo": "sin fuente: Reglamento Orgánico Municipal del Ayuntamiento de Cádiz no importado en fuentes/local.",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX9-2025-E1-063",
+    "verificacion": {
+      "resultado": "escalar",
+      "motivo": "sin fuente: ayuda oficial de LibreOffice no importada en fuentes/local.",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX9-2025-E1-064",
+    "verificacion": {
+      "resultado": "escalar",
+      "motivo": "sin fuente: ayuda oficial de LibreOffice no importada en fuentes/local.",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX9-2025-E1-065",
+    "verificacion": {
+      "resultado": "escalar",
+      "motivo": "sin fuente: ayuda oficial de LibreOffice no importada en fuentes/local.",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX9-2025-E1-066",
+    "verificacion": {
+      "resultado": "escalar",
+      "motivo": "sin fuente: ayuda oficial de LibreOffice no importada en fuentes/local.",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX9-2025-E1-067",
+    "verificacion": {
+      "resultado": "escalar",
+      "motivo": "sin fuente: ayuda oficial de LibreOffice no importada en fuentes/local.",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX9-2025-E1-068",
+    "verificacion": {
+      "resultado": "escalar",
+      "motivo": "sin fuente: ayuda oficial de LibreOffice no importada en fuentes/local.",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX9-2025-E1-075",
+    "clasificacion": {
+      "referencias": [
+        {
+          "norma": "ley39-2015",
+          "articulo": "6",
+          "apartado": "1"
+        },
+        {
+          "norma": "lbrl",
+          "articulo": "3",
+          "apartado": "2"
+        }
+      ]
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX9-2025-E1-075",
+    "verificacion": {
+      "resultado": "rechazada",
+      "motivo": "Varias respuestas defendibles. El art. 6.1 Ley 39/2015 obliga a la AGE, a las Comunidades Autónomas y a las Entidades Locales a tener registro electrónico general de apoderamientos, y las Mancomunidades de Municipios son Entidades Locales (art. 3.2.c LBRL). Las opciones a, b y c son ciertas cada una, y la clave d (solo a y b) queda incompleta.",
+      "nivel": "experto",
+      "texto_comprobado": "ley39-2015 art. 6.1 (versión 20180622); lbrl art. 3.2.c)"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX9-2025-E1-087",
+    "verificacion": {
+      "resultado": "rechazada",
+      "motivo": "Dos respuestas defendibles. La clave b reproduce el art. 37.1 Ley 39/2015 («resoluciones administrativas de carácter particular»). La d solo cambia «resoluciones» por «actos administrativos» de carácter particular, lo que en sustancia es idéntico y también es cierto.",
+      "nivel": "experto",
+      "texto_comprobado": "ley39-2015 art. 37.1 (versión 20151002)"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX9-2025-E2-116",
+    "clasificacion": {
+      "referencias": [
+        {
+          "norma": "ley39-2015",
+          "articulo": "5",
+          "apartado": "4"
+        },
+        {
+          "norma": "ley39-2015",
+          "articulo": "5",
+          "apartado": "5"
+        }
+      ]
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX9-2025-E2-116",
+    "verificacion": {
+      "resultado": "rechazada",
+      "motivo": "Dos respuestas defendibles. Se pregunta cómo debe efectuarse el apoderamiento apud acta, y la respuesta directa es la a (comparecencia personal o electrónica: arts. 5.4 y 6.5 Ley 39/2015). Las adiciones de c y d (art. 5.5) se refieren a la incorporación de la acreditación al expediente, no a cómo se efectúa el apoderamiento. La clave d solo se sostiene por acumulación.",
+      "nivel": "experto",
+      "texto_comprobado": "ley39-2015 arts. 5.4, 5.5 (versión 20151002) y 6.5 (versión 20180622)"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX9-2025-E2-124",
+    "clasificacion": {
+      "referencias": [
+        {
+          "norma": "trlrhl",
+          "articulo": "169"
+        },
+        {
+          "norma": "ley39-2015",
+          "articulo": "83",
+          "apartado": "2"
+        }
+      ]
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX9-2025-E2-124",
+    "verificacion": {
+      "resultado": "rechazada",
+      "motivo": "La clave depende de una interpretación discutible. El art. 169.1 TRLRHL solo exige exponer el presupuesto previo anuncio en el BOP durante 15 días, pero el art. 83.2 Ley 39/2015 exige que la documentación sometida a información pública esté disponible en la sede electrónica, lo que hace defendible la opción b. Además, la opción c añade la entrada en vigor «el primer día del ejercicio» y el caso no acredita la puesta a disposición en dependencias que afirma la opción a. Hubo 4 alegaciones.",
+      "nivel": "experto",
+      "texto_comprobado": "trlrhl art. 169 (versión 20040309); ley39-2015 art. 83.2"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX9-2025-E2-126",
+    "clasificacion": {
+      "referencias": [
+        {
+          "norma": "trlrhl",
+          "articulo": "164",
+          "apartado": "1"
+        },
+        {
+          "norma": "trlrhl",
+          "articulo": "165",
+          "apartado": "1"
+        }
+      ]
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX9-2025-E2-126",
+    "verificacion": {
+      "resultado": "rechazada",
+      "motivo": "Las opciones confunden conceptos que la ley distingue. El art. 164.1.b) TRLRHL integra en el presupuesto general el presupuesto de los organismos autónomos, con estados de gastos y de ingresos (art. 165.1). Los «estados de previsión de gastos e ingresos» de las opciones a y b son los de las sociedades mercantiles (art. 164.1.c). La clave c enseña esa confusión, y la d («tiene su propio presupuesto») recoge parte de la regla.",
+      "nivel": "experto",
+      "texto_comprobado": "trlrhl arts. 164.1 y 165.1 (versión 20040309)"
+    }
+  }
+]

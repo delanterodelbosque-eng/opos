@@ -1,0 +1,282 @@
+[
+ {
+  "id": "OF-DIPU-AUX21-2023-E1-A-R003",
+  "clasificacion": {
+   "referencias": [
+    {
+     "norma": "ce",
+     "articulo": "151",
+     "apartado": "1"
+    },
+    {
+     "norma": "eaa",
+     "articulo": "preambulo"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX-2026-E1-A-017",
+  "clasificacion": {
+   "referencias": [
+    {
+     "norma": "plan-igualdad-dipucadiz",
+     "articulo": "s005"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-JEREZ-ADMINT-2021-E1-007",
+  "clasificacion": {
+   "referencias": [
+    {
+     "norma": "laula"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-061",
+  "clasificacion": {
+   "referencias": [
+    {
+     "norma": "ofimatica-word",
+     "articulo": "s003"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-SAS-AUX-2025-E1-R153",
+  "clasificacion": {
+   "referencias": [
+    {
+     "norma": "ley40-2015",
+     "articulo": "42",
+     "apartado": "b"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-UCA-ADMPI-2021-E1-005",
+  "clasificacion": {
+   "referencias": [
+    {
+     "norma": "ley40-2015",
+     "articulo": "17",
+     "apartado": "2"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-UCA-AUX-2024-E1-002",
+  "clasificacion": {
+   "referencias": [
+    {
+     "norma": "ce",
+     "articulo": "62",
+     "apartado": "i"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX21-2023-E1-A-042",
+  "clasificacion": {
+   "referencias": [
+    {
+     "norma": "plan-igualdad-dipucadiz",
+     "articulo": "s001"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX21-2023-E1-A-R003",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "El preámbulo del EAA dice que el referéndum de 28 de febrero de 1980 expresó la voluntad de autonomía plena «frente a los que no aceptaban que fuéramos una nacionalidad en el mismo plano que las que se acogían al artículo 151 de la Constitución»; el art. 151.1 CE es la vía con iniciativa ratificada por referéndum. Los arts. 143, 145 y 150 no son vía de acceso por referéndum.",
+   "texto_comprobado": "ce art. 151.1 (versión 19781229); eaa preámbulo (versión 20070320)",
+   "nivel": "experto",
+   "explicacion": "Andalucía accedió a la autonomía por la vía del artículo 151 CE, cuya iniciativa debía ratificarse en referéndum (art. 151.1 CE). Fue el referéndum del 28 de febrero de 1980, que el preámbulo del Estatuto vincula expresamente a las nacionalidades que «se acogían al artículo 151 de la Constitución»."
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX-2026-E1-A-017",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "El apartado 5 (Objetivos) del III Plan 2023-2028 enuncia tres objetivos y en los tres añade «especialmente de las que residen en municipios de población inferior a 20.000 habitantes». Ninguno de los otros colectivos aparece como destinatario prioritario de los objetivos.",
+   "texto_comprobado": "plan-igualdad-dipucadiz s005 (versión 20230101)",
+   "nivel": "experto",
+   "explicacion": "Los tres objetivos del III Plan estratégico para la igualdad de mujeres y hombres en la provincia de Cádiz 2023-2028 (apartado 5) se refieren a las mujeres de la provincia, «especialmente de las que residen en municipios de población inferior a 20.000 habitantes»."
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX-2026-E1-A-R006",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 17.1 TRLRHL: exposición en el tablón «durante treinta días, como mínimo». La opción c es literal. «Un mes» no equivale: el art. 17.1 fija el plazo en días (hábiles, art. 30.2 Ley 39/2015), no en meses; 15 y 20 días son inferiores. Clave de plantilla provisional, pero coincide con el texto legal.",
+   "texto_comprobado": "trlrhl art. 17.1 (versión 20040309); ley39-2015 art. 30.2 (versión 20151002)",
+   "nivel": "experto"
+  }
+ },
+ {
+  "id": "OF-JEREZ-ADMINT-2021-E1-007",
+  "verificacion": {
+   "resultado": "escalar",
+   "nivel": "experto",
+   "motivo": "Sin fuente local: los datos de publicación (BOJA/BOE) de la Ley 5/2010 no están en fuentes/leyes; solo constan en la ficha web del BOE."
+  }
+ },
+ {
+  "id": "OF-JEREZ-ADM-2023-E1-060",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 37.1 Ley 40/2015: se exigirán conforme a la legislación correspondiente la responsabilidad penal y la civil derivada del delito; por tanto a) y c) sí son exigibles conforme al art. 37 y solo b) queda fuera de él. La civil no derivada de delito se exige por la vía del art. 36 (acción de regreso), lo que confirma que no es la regulada en el art. 37. Única respuesta defendible.",
+   "texto_comprobado": "ley40-2015 arts. 36 y 37.1 (versión 20151002)",
+   "nivel": "experto",
+   "explicacion": "El art. 37.1 de la Ley 40/2015 solo se refiere a la responsabilidad penal del personal y a la civil derivada del delito. La responsabilidad civil que no deriva de delito no se exige por el art. 37, sino por la vía de regreso del art. 36.2, tras indemnizar la Administración."
+  }
+ },
+ {
+  "id": "OF-JEREZ-ADM-2023-E1-076",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 16.5 Ley 39/2015: se devuelven los originales «sin perjuicio de aquellos supuestos en que la norma determine la custodia por la Administración ... o resulte obligatoria la presentación de objetos o de documentos en un soporte específico no susceptibles de digitalización». La opción c incluye expresamente la b («Además de la anterior») y recoge las dos excepciones: es la respuesta completa, formato habitual del tribunal de Jerez. a es falsa («siempre»).",
+   "texto_comprobado": "ley39-2015 art. 16.5 (versión 20151002)",
+   "nivel": "experto",
+   "explicacion": "Según el art. 16.5 de la Ley 39/2015, los originales digitalizados se devuelven al interesado, salvo dos excepciones: que la norma imponga su custodia a la Administración o que sea obligatorio presentar objetos o documentos en un soporte no digitalizable. La opción c recoge las dos."
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-061",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Ayuda oficial de Word (métodos abreviados más usados): «Deshacer la acción anterior: Ctrl+Z». Ctrl+R alinea a la derecha y Ctrl+Q quita el formato de párrafo (s003, s013); ninguno deshace.",
+   "texto_comprobado": "ofimatica-word s003 y s013 (versión 20261130)",
+   "nivel": "experto",
+   "explicacion": "En la ayuda oficial de Microsoft Word, Ctrl+Z es «Deshacer la acción anterior». Ctrl+R alinea el texto a la derecha y Ctrl+Q quita el formato de párrafo."
+  }
+ },
+ {
+  "id": "OF-SAS-AUX-2025-E1-R153",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 42.b Ley 40/2015: el código seguro de verificación permite «en todo caso la comprobación de la integridad del documento mediante el acceso a la sede electrónica». Las demás opciones no son figuras legales (not@rio y @firma son plataformas; «código único de seguridad» no existe en la ley). Única respuesta defendible aunque el enunciado se refiera al portafirmas de la Junta.",
+   "texto_comprobado": "ley40-2015 art. 42.b (versión 20151002)",
+   "nivel": "experto",
+   "explicacion": "El código que permite contrastar la integridad y autenticidad de un documento firmado accediendo a la sede electrónica es el código seguro de verificación (CSV), sistema de firma previsto en el art. 42.b) de la Ley 40/2015."
+  }
+ },
+ {
+  "id": "OF-UCA-ADMPI-2021-E1-005",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Art. 17.2 Ley 40/2015: el quórum se exige «a efectos de la celebración de sesiones, deliberaciones y toma de acuerdos», luego debe mantenerse al votar; el mínimo de segunda convocatoria lo fija el régimen propio del órgano (17.3). Si asistía justo el mínimo y se va uno, no puede adoptarse el acuerdo con independencia de quién salga: b, c y d son falsas. a es la única con la conclusión correcta; su justificación («mayoría suficiente») se entiende como el número suficiente de miembros, en el mismo sentido en que la usa la opción c.",
+   "texto_comprobado": "ley40-2015 art. 17.2, 17.3 y 17.5 (versión 20151002)",
+   "nivel": "experto",
+   "explicacion": "El art. 17.2 de la Ley 40/2015 exige el quórum de asistencia no solo para constituir el órgano, sino también «a efectos de... toma de acuerdos». Si en segunda convocatoria asiste justo el mínimo y un miembro se ausenta antes de votar, falta el quórum y el acuerdo no es válido, sea quien sea el que se ausenta."
+  }
+ },
+ {
+  "id": "OF-UCA-AUX-2024-E1-002",
+  "verificacion": {
+   "resultado": "rechazada",
+   "nivel": "experto",
+   "motivo": "La CE no menciona la amnistía (solo prohíbe los indultos generales, art. 62.i); que esté permitida o prohibida es cuestión doctrinal y discutida. No se publica."
+  }
+ },
+ {
+  "id": "OF-DIPU-ADM-2026-E1-A-006",
+  "verificacion": {
+   "resultado": "rechazada",
+   "motivo": "Dos respuestas defendibles. Ninguna norma descargada enumera las fases del presupuesto de ingresos, y las que hay usan «liquidación» como equivalente del reconocimiento del derecho: el TRLRHL habla de «reconocimiento o liquidación de derechos» (arts. 214.1 y 216.1) y la ICAL (primera parte) dice que el ingreso presupuestario se reconoce cuando se dicta «el acto administrativo de liquidación del derecho». Con el texto, b) es defendible frente a c).",
+   "texto_comprobado": "trlrhl arts. 184, 214, 216 (versión 20040309); ical-normal primera parte y reglas 12, 31 (versión 20131003)",
+   "nivel": "experto"
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX21-2023-E1-A-017",
+  "verificacion": {
+   "resultado": "rechazada",
+   "motivo": "Clave discutible y sin fuente que la zanje: en un gráfico una línea representa una serie de datos completa, no un valor, así que b) «Series de datos» es defendible para «barras, líneas o columnas». El propio tribunal reconoció la discusión. No hay ayuda oficial de gráficos en fuentes/local.",
+   "texto_comprobado": "ofimatica-excel (sin sección sobre gráficos)",
+   "nivel": "experto"
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX21-2023-E1-A-031",
+  "verificacion": {
+   "resultado": "rechazada",
+   "motivo": "Depende de una definición doctrinal (Zanobini) que no está en ninguna norma ni fuente oficial; la guía de estilo excluye las preguntas que dependen de doctrina.",
+   "texto_comprobado": "sin norma aplicable",
+   "nivel": "experto"
+  }
+ },
+ {
+  "id": "OF-DIPU-AUX21-2023-E1-A-042",
+  "verificacion": {
+   "resultado": "rechazada",
+   "motivo": "La finalidad literal del III Plan (s001) es «avanzar en la igualdad real entre mujeres y hombres y eliminar discriminaciones persistentes por razón de sexo en la provincia de Cádiz». Ninguna opción es literal (el tribunal lo admitió). a) es la más próxima, pero d) («avanzar en la igualdad ... aspirando en todo caso a eliminar las discriminaciones persistentes por razón de sexo») no contradice el texto y es defendible. Además, al convivir el II y el III Plan durante el examen, la referencia era ambigua.",
+   "texto_comprobado": "plan-igualdad-dipucadiz s001 (versión 20230101)",
+   "nivel": "experto"
+  }
+ },
+ {
+  "id": "OF-JEREZ-ADMINT-2021-E1-035",
+  "verificacion": {
+   "resultado": "rechazada",
+   "motivo": "Premisa falsa o no identificable: no se dice el programa y la ruta «Ver/Barra de herramientas/Buscar» no existe en Word (ayuda oficial vigente). En Word, Ctrl+B busca texto o abre el panel Navegación (s008, s071, s075), pero no muestra ninguna «barra de herramientas Buscar». La pregunta se basa en una interfaz antigua o en otro programa.",
+   "texto_comprobado": "ofimatica-word s008, s071, s075 (versión 20261130)",
+   "nivel": "experto"
+  }
+ },
+ {
+  "id": "OF-JEREZ-ADMPI-2026-E2-004",
+  "verificacion": {
+   "resultado": "rechazada",
+   "motivo": "Enunciado incompleto («las siguientes notificaciones», que no se indican). Además, a) y b) parten de una premisa falsa: según el art. 41.1 Ley 39/2015, las notificaciones electrónicas son obligatorias para los obligados del art. 14.2 sin necesidad de que acepten. Y b) solo añade a a) un dato (disponibilidad en sede) que el art. 42.1 prevé para las notificaciones en papel. No hay respuesta única defendible.",
+   "texto_comprobado": "ley39-2015 arts. 14.2, 41.1, 42.1 y 43 (versión 20151002)",
+   "nivel": "experto"
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-062",
+  "verificacion": {
+   "resultado": "rechazada",
+   "motivo": "Ambigua: la ayuda oficial de Word asigna a Ctrl+U dos funciones, «Crear un nuevo documento» y «Aplicar subrayado» (s003, s014, s072), según la versión o el idioma del teclado. Por instrucción del proyecto no se verifican las preguntas sobre Ctrl+U.",
+   "texto_comprobado": "ofimatica-word s003, s014, s072 (versión 20261130)",
+   "nivel": "experto"
+  }
+ },
+ {
+  "id": "OF-JEREZ-AUX-2023-E1-064",
+  "verificacion": {
+   "resultado": "rechazada",
+   "motivo": "Depende de doctrina: calificar la libertad sindical como «derecho individual de ejercicio colectivo» no está en el art. 15.a TREBEP ni en el art. 28.1 CE, que solo enuncian el derecho. El tribunal cita además la Ley 7/2007, derogada.",
+   "texto_comprobado": "trebep art. 15.a (versión 20151031); ce art. 28.1",
+   "nivel": "experto"
+  }
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-031",
+  "verificacion": {
+   "resultado": "rechazada",
+   "motivo": "Dos respuestas defendibles. Según el art. 14.2.a Ley 39/2015, las personas jurídicas (entidades con personalidad jurídica) están obligadas en todo caso, por lo que a) «Las entidades con personalidad» también es correcta, además de la clave c) (art. 14.2.e).",
+   "texto_comprobado": "ley39-2015 art. 14.2 (versión 20151002)",
+   "nivel": "experto"
+  }
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-036",
+  "verificacion": {
+   "resultado": "rechazada",
+   "motivo": "Dos respuestas defendibles. a) reproduce el art. 43.2 («diez días naturales desde la puesta a disposición»), pero c) añade «contados a partir del día siguiente», que es la regla general de cómputo del art. 30.3 y no contradice el art. 43.2. Que la clave dependa de si se lee la pregunta de forma literal o sistemática la hace impugnable.",
+   "texto_comprobado": "ley39-2015 arts. 30.3 y 43.2 (versión 20151002)",
+   "nivel": "experto"
+  }
+ }
+]

@@ -1,0 +1,5 @@
+pyyaml>=6.0
+pdfplumber>=0.11
+python-docx>=1.1
+openpyxl>=3.1
+# Opcional, para /probar-app (pruebas en navegador): playwright>=1.45  y después: playwright install chromium

@@ -1,0 +1,506 @@
+{
+  "generado": "2026-11-30T14:08:33",
+  "total": 20,
+  "tarjetas": [
+    {
+      "id": "HUE-97076647a2",
+      "tipo": "organo",
+      "norma": "lbrl",
+      "articulo": "Artículo 20",
+      "bloque": "a20",
+      "version_boe": "demo",
+      "temas": {
+        "dipucadiz_admin": [
+          "C08"
+        ]
+      },
+      "frase": "a) El _____, los Tenientes de Alcalde y el Pleno existen en todos los ayuntamientos.",
+      "respuesta": "Alcalde",
+      "opciones": {
+        "a": "Concejal Delegado",
+        "b": "Teniente de Alcalde",
+        "c": "Alcalde",
+        "d": "Interventor"
+      },
+      "correcta": "c",
+      "bloques": [
+        "lbrl:a20"
+      ]
+    },
+    {
+      "id": "HUE-99cf0d485c",
+      "tipo": "organo",
+      "norma": "lbrl",
+      "articulo": "Artículo 20",
+      "bloque": "a20",
+      "version_boe": "demo",
+      "temas": {
+        "dipucadiz_admin": [
+          "C08"
+        ]
+      },
+      "frase": "a) El Alcalde, los Tenientes de Alcalde y el _____ existen en todos los ayuntamientos.",
+      "respuesta": "Pleno",
+      "opciones": {
+        "a": "Pleno",
+        "b": "Teniente de Alcalde",
+        "c": "Presidente de la Diputación",
+        "d": "Secretario de la Corporación"
+      },
+      "correcta": "a",
+      "bloques": [
+        "lbrl:a20"
+      ]
+    },
+    {
+      "id": "HUE-4a96c0d906",
+      "tipo": "organo",
+      "norma": "lbrl",
+      "articulo": "Artículo 20",
+      "bloque": "a20",
+      "version_boe": "demo",
+      "temas": {
+        "dipucadiz_admin": [
+          "C08"
+        ]
+      },
+      "frase": "b) La _____ existe en todos los municipios con población superior a 5.000 habitantes y en los de menos, cuando así lo disponga su reglamento orgánico o así lo acuerde el Pleno de su ayuntamiento.",
+      "respuesta": "Junta de Gobierno Local",
+      "opciones": {
+        "a": "Junta de Portavoces",
+        "b": "Comisión Especial de Cuentas",
+        "c": "Comisión Informativa",
+        "d": "Junta de Gobierno Local"
+      },
+      "correcta": "d",
+      "bloques": [
+        "lbrl:a20"
+      ]
+    },
+    {
+      "id": "HUE-a129ffa196",
+      "tipo": "plazo",
+      "norma": "ley39-2015",
+      "articulo": "Artículo 68",
+      "bloque": "a68",
+      "version_boe": "demo",
+      "temas": {
+        "dipucadiz_admin": [
+          "E06"
+        ]
+      },
+      "frase": "Si la solicitud de iniciación no reúne los requisitos que señala el artículo 66, y, en su caso, los que señala el artículo 67 u otros exigidos por la legislación específica aplicable, se requerirá al interesado para que, en un plazo de _____, subsane la falta o acompañe los documentos preceptivos, con indicación de que, si así no lo hiciera, se le tendrá por desistido de su petición, previa resolución que deberá ser dictada en los términos previstos en el artículo 21.",
+      "respuesta": "diez días",
+      "opciones": {
+        "a": "veinte días",
+        "b": "quince días",
+        "c": "cinco días",
+        "d": "diez días"
+      },
+      "correcta": "d",
+      "bloques": [
+        "ley39-2015:a68"
+      ]
+    },
+    {
+      "id": "HUE-3066c2fc81",
+      "tipo": "plazo",
+      "norma": "ley39-2015",
+      "articulo": "Artículo 21",
+      "bloque": "a21",
+      "version_boe": "demo",
+      "temas": {
+        "dipucadiz_admin": [
+          "E08"
+        ]
+      },
+      "frase": "Este plazo no podrá exceder de _____ salvo que una norma con rango de Ley establezca uno mayor o así venga previsto en el Derecho de la Unión Europea.",
+      "respuesta": "seis meses",
+      "opciones": {
+        "a": "dos meses",
+        "b": "un mes",
+        "c": "tres meses",
+        "d": "seis meses"
+      },
+      "correcta": "d",
+      "bloques": [
+        "ley39-2015:a21"
+      ]
+    },
+    {
+      "id": "HUE-e4c15d56a6",
+      "tipo": "plazo",
+      "norma": "ley39-2015",
+      "articulo": "Artículo 21",
+      "bloque": "a21",
+      "version_boe": "demo",
+      "temas": {
+        "dipucadiz_admin": [
+          "E08"
+        ]
+      },
+      "frase": "Cuando las normas reguladoras de los procedimientos no fijen el plazo máximo, éste será de _____.",
+      "respuesta": "tres meses",
+      "opciones": {
+        "a": "un mes",
+        "b": "dos meses",
+        "c": "seis meses",
+        "d": "tres meses"
+      },
+      "correcta": "d",
+      "bloques": [
+        "ley39-2015:a21"
+      ]
+    },
+    {
+      "id": "HUE-6e76bf5ed1",
+      "tipo": "plazo",
+      "norma": "ley39-2015",
+      "articulo": "Artículo 122",
+      "bloque": "a122",
+      "version_boe": "demo",
+      "temas": {
+        "dipucadiz_admin": [
+          "E09"
+        ]
+      },
+      "frase": "El plazo para la interposición del recurso de alzada será de _____, si el acto fuera expreso.",
+      "respuesta": "un mes",
+      "opciones": {
+        "a": "tres meses",
+        "b": "dos meses",
+        "c": "un mes",
+        "d": "seis meses"
+      },
+      "correcta": "c",
+      "bloques": [
+        "ley39-2015:a122"
+      ]
+    },
+    {
+      "id": "HUE-321a216431",
+      "tipo": "plazo",
+      "norma": "ley39-2015",
+      "articulo": "Artículo 122",
+      "bloque": "a122",
+      "version_boe": "demo",
+      "temas": {
+        "dipucadiz_admin": [
+          "E09"
+        ]
+      },
+      "frase": "El plazo máximo para dictar y notificar la resolución será de _____.",
+      "respuesta": "tres meses",
+      "opciones": {
+        "a": "seis meses",
+        "b": "tres meses",
+        "c": "un mes",
+        "d": "dos meses"
+      },
+      "correcta": "b",
+      "bloques": [
+        "ley39-2015:a122"
+      ]
+    },
+    {
+      "id": "HUE-5ef0f272d7",
+      "tipo": "plazo",
+      "norma": "ley39-2015",
+      "articulo": "Artículo 124",
+      "bloque": "a124",
+      "version_boe": "demo",
+      "temas": {
+        "dipucadiz_admin": [
+          "E09"
+        ]
+      },
+      "frase": "El plazo para la interposición del recurso de reposición será de _____, si el acto fuera expreso.",
+      "respuesta": "un mes",
+      "opciones": {
+        "a": "seis meses",
+        "b": "dos meses",
+        "c": "tres meses",
+        "d": "un mes"
+      },
+      "correcta": "d",
+      "bloques": [
+        "ley39-2015:a124"
+      ]
+    },
+    {
+      "id": "HUE-d67acdf6d5",
+      "tipo": "plazo",
+      "norma": "ley39-2015",
+      "articulo": "Artículo 124",
+      "bloque": "a124",
+      "version_boe": "demo",
+      "temas": {
+        "dipucadiz_admin": [
+          "E09"
+        ]
+      },
+      "frase": "El plazo máximo para dictar y notificar la resolución del recurso será de _____.",
+      "respuesta": "un mes",
+      "opciones": {
+        "a": "tres meses",
+        "b": "seis meses",
+        "c": "un mes",
+        "d": "dos meses"
+      },
+      "correcta": "c",
+      "bloques": [
+        "ley39-2015:a124"
+      ]
+    },
+    {
+      "id": "HUE-e0c0cec38b",
+      "tipo": "organo",
+      "norma": "lbrl",
+      "articulo": "Artículo 20",
+      "bloque": "a20",
+      "version_boe": "demo",
+      "temas": {
+        "dipucadiz_aux_44": [
+          "C07"
+        ]
+      },
+      "frase": "a) El _____, los Tenientes de Alcalde y el Pleno existen en todos los ayuntamientos.",
+      "respuesta": "Alcalde",
+      "opciones": {
+        "a": "Alcalde",
+        "b": "Interventor",
+        "c": "Secretario de la Corporación",
+        "d": "Presidente de la Diputación"
+      },
+      "correcta": "a",
+      "bloques": [
+        "lbrl:a20"
+      ]
+    },
+    {
+      "id": "HUE-3d74444a8b",
+      "tipo": "organo",
+      "norma": "lbrl",
+      "articulo": "Artículo 20",
+      "bloque": "a20",
+      "version_boe": "demo",
+      "temas": {
+        "dipucadiz_aux_44": [
+          "C07"
+        ]
+      },
+      "frase": "a) El Alcalde, los Tenientes de Alcalde y el _____ existen en todos los ayuntamientos.",
+      "respuesta": "Pleno",
+      "opciones": {
+        "a": "Pleno",
+        "b": "Vicepresidente de la Diputación",
+        "c": "Secretario de la Corporación",
+        "d": "Concejal Delegado"
+      },
+      "correcta": "a",
+      "bloques": [
+        "lbrl:a20"
+      ]
+    },
+    {
+      "id": "HUE-250af86f81",
+      "tipo": "organo",
+      "norma": "lbrl",
+      "articulo": "Artículo 20",
+      "bloque": "a20",
+      "version_boe": "demo",
+      "temas": {
+        "dipucadiz_aux_44": [
+          "C07"
+        ]
+      },
+      "frase": "b) La _____ existe en todos los municipios con población superior a 5.000 habitantes y en los de menos, cuando así lo disponga su reglamento orgánico o así lo acuerde el Pleno de su ayuntamiento.",
+      "respuesta": "Junta de Gobierno Local",
+      "opciones": {
+        "a": "Junta de Gobierno Local",
+        "b": "Comisión Especial de Cuentas",
+        "c": "Comisión Informativa",
+        "d": "Junta de Portavoces"
+      },
+      "correcta": "a",
+      "bloques": [
+        "lbrl:a20"
+      ]
+    },
+    {
+      "id": "HUE-1e30a1df65",
+      "tipo": "plazo",
+      "norma": "ley39-2015",
+      "articulo": "Artículo 21",
+      "bloque": "a21",
+      "version_boe": "demo",
+      "temas": {
+        "dipucadiz_aux_44": [
+          "E04"
+        ]
+      },
+      "frase": "Este plazo no podrá exceder de _____ salvo que una norma con rango de Ley establezca uno mayor o así venga previsto en el Derecho de la Unión Europea.",
+      "respuesta": "seis meses",
+      "opciones": {
+        "a": "un mes",
+        "b": "dos meses",
+        "c": "tres meses",
+        "d": "seis meses"
+      },
+      "correcta": "d",
+      "bloques": [
+        "ley39-2015:a21"
+      ]
+    },
+    {
+      "id": "HUE-8f5545d245",
+      "tipo": "plazo",
+      "norma": "ley39-2015",
+      "articulo": "Artículo 21",
+      "bloque": "a21",
+      "version_boe": "demo",
+      "temas": {
+        "dipucadiz_aux_44": [
+          "E04"
+        ]
+      },
+      "frase": "Cuando las normas reguladoras de los procedimientos no fijen el plazo máximo, éste será de _____.",
+      "respuesta": "tres meses",
+      "opciones": {
+        "a": "seis meses",
+        "b": "tres meses",
+        "c": "dos meses",
+        "d": "un mes"
+      },
+      "correcta": "b",
+      "bloques": [
+        "ley39-2015:a21"
+      ]
+    },
+    {
+      "id": "HUE-a483232c20",
+      "tipo": "plazo",
+      "norma": "ley39-2015",
+      "articulo": "Artículo 68",
+      "bloque": "a68",
+      "version_boe": "demo",
+      "temas": {
+        "dipucadiz_aux_44": [
+          "E04"
+        ]
+      },
+      "frase": "Si la solicitud de iniciación no reúne los requisitos que señala el artículo 66, y, en su caso, los que señala el artículo 67 u otros exigidos por la legislación específica aplicable, se requerirá al interesado para que, en un plazo de _____, subsane la falta o acompañe los documentos preceptivos, con indicación de que, si así no lo hiciera, se le tendrá por desistido de su petición, previa resolución que deberá ser dictada en los términos previstos en el artículo 21.",
+      "respuesta": "diez días",
+      "opciones": {
+        "a": "veinte días",
+        "b": "quince días",
+        "c": "diez días",
+        "d": "cinco días"
+      },
+      "correcta": "c",
+      "bloques": [
+        "ley39-2015:a68"
+      ]
+    },
+    {
+      "id": "HUE-de992b3513",
+      "tipo": "plazo",
+      "norma": "ley39-2015",
+      "articulo": "Artículo 122",
+      "bloque": "a122",
+      "version_boe": "demo",
+      "temas": {
+        "dipucadiz_aux_44": [
+          "E06"
+        ]
+      },
+      "frase": "El plazo para la interposición del recurso de alzada será de _____, si el acto fuera expreso.",
+      "respuesta": "un mes",
+      "opciones": {
+        "a": "un mes",
+        "b": "tres meses",
+        "c": "seis meses",
+        "d": "dos meses"
+      },
+      "correcta": "a",
+      "bloques": [
+        "ley39-2015:a122"
+      ]
+    },
+    {
+      "id": "HUE-78b6b8663e",
+      "tipo": "plazo",
+      "norma": "ley39-2015",
+      "articulo": "Artículo 122",
+      "bloque": "a122",
+      "version_boe": "demo",
+      "temas": {
+        "dipucadiz_aux_44": [
+          "E06"
+        ]
+      },
+      "frase": "El plazo máximo para dictar y notificar la resolución será de _____.",
+      "respuesta": "tres meses",
+      "opciones": {
+        "a": "dos meses",
+        "b": "tres meses",
+        "c": "un mes",
+        "d": "seis meses"
+      },
+      "correcta": "b",
+      "bloques": [
+        "ley39-2015:a122"
+      ]
+    },
+    {
+      "id": "HUE-06467bfe19",
+      "tipo": "plazo",
+      "norma": "ley39-2015",
+      "articulo": "Artículo 124",
+      "bloque": "a124",
+      "version_boe": "demo",
+      "temas": {
+        "dipucadiz_aux_44": [
+          "E06"
+        ]
+      },
+      "frase": "El plazo para la interposición del recurso de reposición será de _____, si el acto fuera expreso.",
+      "respuesta": "un mes",
+      "opciones": {
+        "a": "seis meses",
+        "b": "dos meses",
+        "c": "tres meses",
+        "d": "un mes"
+      },
+      "correcta": "d",
+      "bloques": [
+        "ley39-2015:a124"
+      ]
+    },
+    {
+      "id": "HUE-e16b944a14",
+      "tipo": "plazo",
+      "norma": "ley39-2015",
+      "articulo": "Artículo 124",
+      "bloque": "a124",
+      "version_boe": "demo",
+      "temas": {
+        "dipucadiz_aux_44": [
+          "E06"
+        ]
+      },
+      "frase": "El plazo máximo para dictar y notificar la resolución del recurso será de _____.",
+      "respuesta": "un mes",
+      "opciones": {
+        "a": "tres meses",
+        "b": "dos meses",
+        "c": "un mes",
+        "d": "seis meses"
+      },
+      "correcta": "c",
+      "bloques": [
+        "ley39-2015:a124"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2190 @@
+[
+  {
+    "id": "OF-JEREZ-ADM-2023-E2-001",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez de la Frontera",
+      "plaza": "Administrativo/a (OEP 2019, turno libre)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "numero": 1,
+      "reserva": false,
+      "url": "https://web.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Administrativo_2019/CUESTIONARIO_2o_EXAMEN_ADMINISTRATIVO.pdf",
+      "archivo": "jerez_admin_2023_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Durante el desayuno con sus compañeros y compañeras, Lola les cuenta que se va a contraer matrimonio el próximo 5 de septiembre. Según el Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, cuántos días de permiso tiene Lola, por matrimonio:",
+    "opciones": {
+      "a": "15 días.",
+      "b": "20 días.",
+      "c": "Un mes."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "48",
+        "apartado": "1.l",
+        "version_boe": "20261125"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E02"
+      ],
+      "dipucadiz_admin": [
+        "E16"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "JEREZ-ADM-2023-E2-CASO",
+      "texto": "Lola ha aprobado las oposiciones en para la plaza de administrativo-a (C1) del Ayuntamiento de Jerez de la Frontera. Una vez que ha tomado posesión de su plaza en un Servicio Municipal de este Ayuntamiento, es invitada a desayunar con sus compañeros y compañeras. Su jefa inmediata le encomienda el seguimiento de las siguientes tareas: 1. Dª Teresa, presentó el 15 de enero de 2023 en la oficina atención a la ciudadanía del Ayuntamiento de Jerez de la Frontera una solicitud de información pública. El Ayuntamiento de Jerez de la Frontera, el 10 de febrero, remite, por correo certificado, al domicilio indicado en su solicitud, la resolución concediendo el acceso a la información requerida y adjuntando la documentación. El Servicio de Correos realiza sendos intentos de notificación, el 12 de febrero a las 14:30 horas, resultando infructuoso, y el 14 de febrero a las 16:00 horas, haciéndose cargo de la notificación D. Anacleto, padre de Dª Teresa. 2. Por otra parte en el Ayto. de Jerez de la Fra. ha adjudicado un contrato de servicios a la empresa GESTIONA S.L., por procedimiento abierto, tramitación ordinaria. Los importes son los siguientes: Presupuesto base de licitación (IVA excluido): 400.000 € Presupuesto base de licitación (IVA incluido): 484.000 € Valor estimado: 400.000 € Importe de adjudicación (IVA incluido): 450.000€. 3. D. Ismael, presentó, el 14 de febrero de 2023, en la Oficina de Atención a la Ciudadanía una reclamación patrimonial, porque iba paseando por la Calle Larga y debido al mal estado del acerado, tuvo una caída que le produjo la rotura del tobillo. En relación a este supuesto se plantean las siguientes cuestiones:"
+    },
+    "notas": "El art. 48 TREBEP fue modificado por el RDL 42/2026, de 24 de noviembre (BOE-A-2026-24700, version 20261125), posterior al examen; la letra l) (matrimonio o pareja de hecho) sigue en quince dias, por lo que la clave a) se mantiene. El verificador debe usar la version vigente.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "trebep art. 48.1.l (20261125)",
+      "nivel": "normal",
+      "huella": "51443c40d5195cc2"
+    },
+    "explicacion": "Art. 48.1.l TREBEP: por matrimonio o pareja de hecho formalizada, quince días."
+  },
+  {
+    "id": "OF-JEREZ-ADM-2023-E2-002",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez de la Frontera",
+      "plaza": "Administrativo/a (OEP 2019, turno libre)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "numero": 2,
+      "reserva": false,
+      "url": "https://web.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Administrativo_2019/CUESTIONARIO_2o_EXAMEN_ADMINISTRATIVO.pdf",
+      "archivo": "jerez_admin_2023_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Juan, le cuenta a Lola durante el desayuno, que él aprobó su plaza de administrativo en la convocatoria de 2018, en la que se reservaron plazas para personas con discapacidad. Según el Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, cual es el cupo que se reservará para ser cubierto con personas con discapacidad en las Ofertas de Empleo Público:",
+    "opciones": {
+      "a": "Un cupo no inferior al 2% de las vacantes para ser cubiertas entre personas con discapacidad.",
+      "b": "Un cupo no inferior al 7% de las vacantes para ser cubiertas entre personas con discapacidad.",
+      "c": "Un cupo no inferior al 5% de las vacantes para ser cubiertas entre personas con discapacidad."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "59",
+        "apartado": "1",
+        "version_boe": "20151031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "JEREZ-ADM-2023-E2-CASO",
+      "texto": "Lola ha aprobado las oposiciones en para la plaza de administrativo-a (C1) del Ayuntamiento de Jerez de la Frontera. Una vez que ha tomado posesión de su plaza en un Servicio Municipal de este Ayuntamiento, es invitada a desayunar con sus compañeros y compañeras. Su jefa inmediata le encomienda el seguimiento de las siguientes tareas: 1. Dª Teresa, presentó el 15 de enero de 2023 en la oficina atención a la ciudadanía del Ayuntamiento de Jerez de la Frontera una solicitud de información pública. El Ayuntamiento de Jerez de la Frontera, el 10 de febrero, remite, por correo certificado, al domicilio indicado en su solicitud, la resolución concediendo el acceso a la información requerida y adjuntando la documentación. El Servicio de Correos realiza sendos intentos de notificación, el 12 de febrero a las 14:30 horas, resultando infructuoso, y el 14 de febrero a las 16:00 horas, haciéndose cargo de la notificación D. Anacleto, padre de Dª Teresa. 2. Por otra parte en el Ayto. de Jerez de la Fra. ha adjudicado un contrato de servicios a la empresa GESTIONA S.L., por procedimiento abierto, tramitación ordinaria. Los importes son los siguientes: Presupuesto base de licitación (IVA excluido): 400.000 € Presupuesto base de licitación (IVA incluido): 484.000 € Valor estimado: 400.000 € Importe de adjudicación (IVA incluido): 450.000€. 3. D. Ismael, presentó, el 14 de febrero de 2023, en la Oficina de Atención a la Ciudadanía una reclamación patrimonial, porque iba paseando por la Calle Larga y debido al mal estado del acerado, tuvo una caída que le produjo la rotura del tobillo. En relación a este supuesto se plantean las siguientes cuestiones:"
+    },
+    "notas": "El enunciado menciona una convocatoria de 2018 pero pregunta por el cupo actual del art. 59.1 TREBEP (7 por ciento).",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta del texto: art. 59.1 TREBEP, cupo no inferior al siete por ciento. La mencion a 2018 no altera la respuesta (se pregunta por el cupo que fija el Estatuto). Clave b correcta.",
+      "texto_comprobado": "trebep art. 59.1 (version 20151031)",
+      "nivel": "normal",
+      "huella": "781d94ac7a695c3e"
+    },
+    "explicacion": "El art. 59.1 TREBEP reserva en las ofertas de empleo publico un cupo no inferior al siete por ciento de las vacantes para personas con discapacidad.",
+    "explicacion_opciones": {
+      "a": "El 2 % es el objetivo de efectivos totales y la reserva para discapacidad intelectual, no el cupo (art. 59.1).",
+      "c": "El cupo minimo es el 7 %, no el 5 % (art. 59.1)."
+    }
+  },
+  {
+    "id": "OF-JEREZ-ADM-2023-E2-003",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez de la Frontera",
+      "plaza": "Administrativo/a (OEP 2019, turno libre)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "numero": 3,
+      "reserva": false,
+      "url": "https://web.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Administrativo_2019/CUESTIONARIO_2o_EXAMEN_ADMINISTRATIVO.pdf",
+      "archivo": "jerez_admin_2023_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Lola es la primera vez que trabaja en el Ayuntamiento de Jerez y le pregunta a su compañera María, cuanto se cobra mensualmente, a lo que María le responde que según el art. 23 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, las retribuciones básicas de los funcionarios están compuestas por:",
+    "opciones": {
+      "a": "El sueldo y el completo específico.",
+      "b": "El sueldo, el completo específico y los trienios.",
+      "c": "El sueldo y los trienios."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "23",
+        "version_boe": "20151031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E01"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "JEREZ-ADM-2023-E2-CASO",
+      "texto": "Lola ha aprobado las oposiciones en para la plaza de administrativo-a (C1) del Ayuntamiento de Jerez de la Frontera. Una vez que ha tomado posesión de su plaza en un Servicio Municipal de este Ayuntamiento, es invitada a desayunar con sus compañeros y compañeras. Su jefa inmediata le encomienda el seguimiento de las siguientes tareas: 1. Dª Teresa, presentó el 15 de enero de 2023 en la oficina atención a la ciudadanía del Ayuntamiento de Jerez de la Frontera una solicitud de información pública. El Ayuntamiento de Jerez de la Frontera, el 10 de febrero, remite, por correo certificado, al domicilio indicado en su solicitud, la resolución concediendo el acceso a la información requerida y adjuntando la documentación. El Servicio de Correos realiza sendos intentos de notificación, el 12 de febrero a las 14:30 horas, resultando infructuoso, y el 14 de febrero a las 16:00 horas, haciéndose cargo de la notificación D. Anacleto, padre de Dª Teresa. 2. Por otra parte en el Ayto. de Jerez de la Fra. ha adjudicado un contrato de servicios a la empresa GESTIONA S.L., por procedimiento abierto, tramitación ordinaria. Los importes son los siguientes: Presupuesto base de licitación (IVA excluido): 400.000 € Presupuesto base de licitación (IVA incluido): 484.000 € Valor estimado: 400.000 € Importe de adjudicación (IVA incluido): 450.000€. 3. D. Ismael, presentó, el 14 de febrero de 2023, en la Oficina de Atención a la Ciudadanía una reclamación patrimonial, porque iba paseando por la Calle Larga y debido al mal estado del acerado, tuvo una caída que le produjo la rotura del tobillo. En relación a este supuesto se plantean las siguientes cuestiones:"
+    },
+    "notas": "Errata en las opciones ('completo' por 'complemento'); texto oficial sin alterar.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "trebep art. 23",
+      "nivel": "normal",
+      "huella": "fce859500a134ce9"
+    },
+    "explicacion": "Art. 23 TREBEP: las retribuciones básicas se integran única y exclusivamente por el sueldo y los trienios. El complemento específico es retribución complementaria."
+  },
+  {
+    "id": "OF-JEREZ-ADM-2023-E2-004",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez de la Frontera",
+      "plaza": "Administrativo/a (OEP 2019, turno libre)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "numero": 4,
+      "reserva": false,
+      "url": "https://web.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Administrativo_2019/CUESTIONARIO_2o_EXAMEN_ADMINISTRATIVO.pdf",
+      "archivo": "jerez_admin_2023_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Mohamed acaba de incorporarse al desayuno y le cuenta a Lola, que él ha perdido la condición de funcionario de carrera. Según el Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, ¿Cuáles son las causas de pérdida de la condición de funcionario de carrera?:",
+    "opciones": {
+      "a": "La pérdida de la nacionalidad.",
+      "b": "La sanción disciplinaria de separación del servicio que tuviere carácter firme.",
+      "c": "Todas son correctas."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "63",
+        "version_boe": "20151031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E02"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "JEREZ-ADM-2023-E2-CASO",
+      "texto": "Lola ha aprobado las oposiciones en para la plaza de administrativo-a (C1) del Ayuntamiento de Jerez de la Frontera. Una vez que ha tomado posesión de su plaza en un Servicio Municipal de este Ayuntamiento, es invitada a desayunar con sus compañeros y compañeras. Su jefa inmediata le encomienda el seguimiento de las siguientes tareas: 1. Dª Teresa, presentó el 15 de enero de 2023 en la oficina atención a la ciudadanía del Ayuntamiento de Jerez de la Frontera una solicitud de información pública. El Ayuntamiento de Jerez de la Frontera, el 10 de febrero, remite, por correo certificado, al domicilio indicado en su solicitud, la resolución concediendo el acceso a la información requerida y adjuntando la documentación. El Servicio de Correos realiza sendos intentos de notificación, el 12 de febrero a las 14:30 horas, resultando infructuoso, y el 14 de febrero a las 16:00 horas, haciéndose cargo de la notificación D. Anacleto, padre de Dª Teresa. 2. Por otra parte en el Ayto. de Jerez de la Fra. ha adjudicado un contrato de servicios a la empresa GESTIONA S.L., por procedimiento abierto, tramitación ordinaria. Los importes son los siguientes: Presupuesto base de licitación (IVA excluido): 400.000 € Presupuesto base de licitación (IVA incluido): 484.000 € Valor estimado: 400.000 € Importe de adjudicación (IVA incluido): 450.000€. 3. D. Ismael, presentó, el 14 de febrero de 2023, en la Oficina de Atención a la Ciudadanía una reclamación patrimonial, porque iba paseando por la Calle Larga y debido al mal estado del acerado, tuvo una caída que le produjo la rotura del tobillo. En relación a este supuesto se plantean las siguientes cuestiones:"
+    },
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "trebep art. 63",
+      "nivel": "normal",
+      "huella": "72011a911db1c147"
+    },
+    "explicacion": "Art. 63 TREBEP: pierden la condición de funcionario de carrera, entre otros casos, quienes pierdan la nacionalidad (b) o sean separados del servicio por sanción firme (d). Ambas respuestas son correctas."
+  },
+  {
+    "id": "OF-JEREZ-ADM-2023-E2-005",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez de la Frontera",
+      "plaza": "Administrativo/a (OEP 2019, turno libre)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "numero": 5,
+      "reserva": false,
+      "url": "https://web.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Administrativo_2019/CUESTIONARIO_2o_EXAMEN_ADMINISTRATIVO.pdf",
+      "archivo": "jerez_admin_2023_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "María le cuenta a Lola, que ha sido adscrita a los servicios del Tribunal Constitucional, según el Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, ¿en qué situación administrativa será declarada María?.",
+    "opciones": {
+      "a": "Los funcionarios de carrera serán declarados en situación de servicios especiales.",
+      "b": "Los funcionarios de carrera serán declarados en situación de servicio activo.",
+      "c": "Los funcionarios de carrera serán declarados en situación de servicio en otras Administraciones."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "87",
+        "apartado": "1.d",
+        "version_boe": "20151031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E02"
+      ],
+      "dipucadiz_admin": [
+        "E17"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "JEREZ-ADM-2023-E2-CASO",
+      "texto": "Lola ha aprobado las oposiciones en para la plaza de administrativo-a (C1) del Ayuntamiento de Jerez de la Frontera. Una vez que ha tomado posesión de su plaza en un Servicio Municipal de este Ayuntamiento, es invitada a desayunar con sus compañeros y compañeras. Su jefa inmediata le encomienda el seguimiento de las siguientes tareas: 1. Dª Teresa, presentó el 15 de enero de 2023 en la oficina atención a la ciudadanía del Ayuntamiento de Jerez de la Frontera una solicitud de información pública. El Ayuntamiento de Jerez de la Frontera, el 10 de febrero, remite, por correo certificado, al domicilio indicado en su solicitud, la resolución concediendo el acceso a la información requerida y adjuntando la documentación. El Servicio de Correos realiza sendos intentos de notificación, el 12 de febrero a las 14:30 horas, resultando infructuoso, y el 14 de febrero a las 16:00 horas, haciéndose cargo de la notificación D. Anacleto, padre de Dª Teresa. 2. Por otra parte en el Ayto. de Jerez de la Fra. ha adjudicado un contrato de servicios a la empresa GESTIONA S.L., por procedimiento abierto, tramitación ordinaria. Los importes son los siguientes: Presupuesto base de licitación (IVA excluido): 400.000 € Presupuesto base de licitación (IVA incluido): 484.000 € Valor estimado: 400.000 € Importe de adjudicación (IVA incluido): 450.000€. 3. D. Ismael, presentó, el 14 de febrero de 2023, en la Oficina de Atención a la Ciudadanía una reclamación patrimonial, porque iba paseando por la Calle Larga y debido al mal estado del acerado, tuvo una caída que le produjo la rotura del tobillo. En relación a este supuesto se plantean las siguientes cuestiones:"
+    },
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "trebep art. 87.1.d",
+      "nivel": "normal",
+      "huella": "9066fa642f1b91a5"
+    },
+    "explicacion": "Art. 87.1.d TREBEP: los funcionarios adscritos a los servicios del Tribunal Constitucional pasan a servicios especiales."
+  },
+  {
+    "id": "OF-JEREZ-ADM-2023-E2-006",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez de la Frontera",
+      "plaza": "Administrativo/a (OEP 2019, turno libre)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "numero": 6,
+      "reserva": false,
+      "url": "https://web.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Administrativo_2019/CUESTIONARIO_2o_EXAMEN_ADMINISTRATIVO.pdf",
+      "archivo": "jerez_admin_2023_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Mohamed le cuenta a Lola que era Delegado de Prevención en el Ayuntamiento de Jerez de la Frontera. Dado que este Ayuntamiento cuenta con 1.600 trabajadores/as, ¿cuántos Delegados/as de Prevención tiene que tener según la Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales?:",
+    "opciones": {
+      "a": "4.",
+      "b": "5.",
+      "c": "6."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "lprl",
+        "articulo": "35",
+        "apartado": "2",
+        "version_boe": "19951110"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "C11"
+      ],
+      "dipucadiz_aux_44": [
+        "C09"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "JEREZ-ADM-2023-E2-CASO",
+      "texto": "Lola ha aprobado las oposiciones en para la plaza de administrativo-a (C1) del Ayuntamiento de Jerez de la Frontera. Una vez que ha tomado posesión de su plaza en un Servicio Municipal de este Ayuntamiento, es invitada a desayunar con sus compañeros y compañeras. Su jefa inmediata le encomienda el seguimiento de las siguientes tareas: 1. Dª Teresa, presentó el 15 de enero de 2023 en la oficina atención a la ciudadanía del Ayuntamiento de Jerez de la Frontera una solicitud de información pública. El Ayuntamiento de Jerez de la Frontera, el 10 de febrero, remite, por correo certificado, al domicilio indicado en su solicitud, la resolución concediendo el acceso a la información requerida y adjuntando la documentación. El Servicio de Correos realiza sendos intentos de notificación, el 12 de febrero a las 14:30 horas, resultando infructuoso, y el 14 de febrero a las 16:00 horas, haciéndose cargo de la notificación D. Anacleto, padre de Dª Teresa. 2. Por otra parte en el Ayto. de Jerez de la Fra. ha adjudicado un contrato de servicios a la empresa GESTIONA S.L., por procedimiento abierto, tramitación ordinaria. Los importes son los siguientes: Presupuesto base de licitación (IVA excluido): 400.000 € Presupuesto base de licitación (IVA incluido): 484.000 € Valor estimado: 400.000 € Importe de adjudicación (IVA incluido): 450.000€. 3. D. Ismael, presentó, el 14 de febrero de 2023, en la Oficina de Atención a la Ciudadanía una reclamación patrimonial, porque iba paseando por la Calle Larga y debido al mal estado del acerado, tuvo una caída que le produjo la rotura del tobillo. En relación a este supuesto se plantean las siguientes cuestiones:"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 35.2 LPRL: de 1.001 a 2.000 trabajadores, 5 Delegados de Prevencion; 1.600 entra en ese tramo. Clave b correcta.",
+      "texto_comprobado": "lprl art. 35.2 (version 19951110)",
+      "nivel": "normal",
+      "huella": "1362f999e7c0ba8f"
+    },
+    "explicacion": "Con 1.600 trabajadores se aplica el tramo de 1.001 a 2.000 del art. 35.2 LPRL: 5 Delegados de Prevencion.",
+    "explicacion_opciones": {
+      "a": "4 Delegados corresponde al tramo de 501 a 1.000 trabajadores.",
+      "c": "6 Delegados corresponde al tramo de 2.001 a 3.000 trabajadores."
+    }
+  },
+  {
+    "id": "OF-JEREZ-ADM-2023-E2-007",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez de la Frontera",
+      "plaza": "Administrativo/a (OEP 2019, turno libre)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "numero": 7,
+      "reserva": false,
+      "url": "https://web.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Administrativo_2019/CUESTIONARIO_2o_EXAMEN_ADMINISTRATIVO.pdf",
+      "archivo": "jerez_admin_2023_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Una vez que Lola está en su puesto de trabajo, se acerca Maripaz, quién es funcionaria de carrera del subgrupo A1, con un grado consolidado de 24, a quién acaba de nombrar en comisión de servicios jefa del Departamento de Lola, en un puesto de nivel 28. Al llegar el día que cumple dos años en el puesto, ¿qué grado consolidará Maripaz?:",
+    "opciones": {
+      "a": "El 25.",
+      "b": "El 28.",
+      "c": "No consolida grado alguno."
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {},
+    "estado": "pendiente",
+    "caso": {
+      "id": "JEREZ-ADM-2023-E2-CASO",
+      "texto": "Lola ha aprobado las oposiciones en para la plaza de administrativo-a (C1) del Ayuntamiento de Jerez de la Frontera. Una vez que ha tomado posesión de su plaza en un Servicio Municipal de este Ayuntamiento, es invitada a desayunar con sus compañeros y compañeras. Su jefa inmediata le encomienda el seguimiento de las siguientes tareas: 1. Dª Teresa, presentó el 15 de enero de 2023 en la oficina atención a la ciudadanía del Ayuntamiento de Jerez de la Frontera una solicitud de información pública. El Ayuntamiento de Jerez de la Frontera, el 10 de febrero, remite, por correo certificado, al domicilio indicado en su solicitud, la resolución concediendo el acceso a la información requerida y adjuntando la documentación. El Servicio de Correos realiza sendos intentos de notificación, el 12 de febrero a las 14:30 horas, resultando infructuoso, y el 14 de febrero a las 16:00 horas, haciéndose cargo de la notificación D. Anacleto, padre de Dª Teresa. 2. Por otra parte en el Ayto. de Jerez de la Fra. ha adjudicado un contrato de servicios a la empresa GESTIONA S.L., por procedimiento abierto, tramitación ordinaria. Los importes son los siguientes: Presupuesto base de licitación (IVA excluido): 400.000 € Presupuesto base de licitación (IVA incluido): 484.000 € Valor estimado: 400.000 € Importe de adjudicación (IVA incluido): 450.000€. 3. D. Ismael, presentó, el 14 de febrero de 2023, en la Oficina de Atención a la Ciudadanía una reclamación patrimonial, porque iba paseando por la Calle Larga y debido al mal estado del acerado, tuvo una caída que le produjo la rotura del tobillo. En relación a este supuesto se plantean las siguientes cuestiones:"
+    },
+    "notas": "Sin referencia: el regimen de consolidacion del grado personal (comision de servicios) no esta en fuentes/leyes (ni TREBEP ni la normativa de Administracion local incluida). No verificable con las fuentes actuales."
+  },
+  {
+    "id": "OF-JEREZ-ADM-2023-E2-008",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez de la Frontera",
+      "plaza": "Administrativo/a (OEP 2019, turno libre)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "numero": 8,
+      "reserva": false,
+      "url": "https://web.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Administrativo_2019/CUESTIONARIO_2o_EXAMEN_ADMINISTRATIVO.pdf",
+      "archivo": "jerez_admin_2023_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Dos compañeras de Lola, están discutiendo en el pasillo, porque ambas tienen cita en el médico, y sólo le han dado permiso para asistir a una de ellas, ¿en qué situación se encuentra la compañera que no puede asistir a la consulta médica, dado que está embarazada, Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres?:",
+    "opciones": {
+      "a": "Discriminación directa.",
+      "b": "Desigualdad.",
+      "c": "Discriminación indirecta."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "lo3-2007",
+        "articulo": "8",
+        "version_boe": "20070323"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C10"
+      ],
+      "dipucadiz_admin": [
+        "C12"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "JEREZ-ADM-2023-E2-CASO",
+      "texto": "Lola ha aprobado las oposiciones en para la plaza de administrativo-a (C1) del Ayuntamiento de Jerez de la Frontera. Una vez que ha tomado posesión de su plaza en un Servicio Municipal de este Ayuntamiento, es invitada a desayunar con sus compañeros y compañeras. Su jefa inmediata le encomienda el seguimiento de las siguientes tareas: 1. Dª Teresa, presentó el 15 de enero de 2023 en la oficina atención a la ciudadanía del Ayuntamiento de Jerez de la Frontera una solicitud de información pública. El Ayuntamiento de Jerez de la Frontera, el 10 de febrero, remite, por correo certificado, al domicilio indicado en su solicitud, la resolución concediendo el acceso a la información requerida y adjuntando la documentación. El Servicio de Correos realiza sendos intentos de notificación, el 12 de febrero a las 14:30 horas, resultando infructuoso, y el 14 de febrero a las 16:00 horas, haciéndose cargo de la notificación D. Anacleto, padre de Dª Teresa. 2. Por otra parte en el Ayto. de Jerez de la Fra. ha adjudicado un contrato de servicios a la empresa GESTIONA S.L., por procedimiento abierto, tramitación ordinaria. Los importes son los siguientes: Presupuesto base de licitación (IVA excluido): 400.000 € Presupuesto base de licitación (IVA incluido): 484.000 € Valor estimado: 400.000 € Importe de adjudicación (IVA incluido): 450.000€. 3. D. Ismael, presentó, el 14 de febrero de 2023, en la Oficina de Atención a la Ciudadanía una reclamación patrimonial, porque iba paseando por la Calle Larga y debido al mal estado del acerado, tuvo una caída que le produjo la rotura del tobillo. En relación a este supuesto se plantean las siguientes cuestiones:"
+    },
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "lo3-2007 art. 8",
+      "nivel": "normal",
+      "huella": "6ca67cb0d8e88e98"
+    },
+    "explicacion": "Art. 8 LO 3/2007: todo trato desfavorable a las mujeres relacionado con el embarazo o la maternidad es discriminación directa por razón de sexo."
+  },
+  {
+    "id": "OF-JEREZ-ADM-2023-E2-009",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez de la Frontera",
+      "plaza": "Administrativo/a (OEP 2019, turno libre)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "numero": 9,
+      "reserva": false,
+      "url": "https://web.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Administrativo_2019/CUESTIONARIO_2o_EXAMEN_ADMINISTRATIVO.pdf",
+      "archivo": "jerez_admin_2023_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Antes de comenzar con las tareas que le ha encomendado su jefe, Lola recibe un correo electrónico que identifica como pshishing. ¿A qué dirección de correo electrónico se recomienda que debe reportarlo?:",
+    "opciones": {
+      "a": "Serviciodeinformatica@aytojerez.es",
+      "b": "phishi@aytojerez.es",
+      "c": "contratacion@aytojerez.es."
+    },
+    "correcta": null,
+    "referencias": [],
+    "temas": {},
+    "estado": "anulada",
+    "caso": {
+      "id": "JEREZ-ADM-2023-E2-CASO",
+      "texto": "Lola ha aprobado las oposiciones en para la plaza de administrativo-a (C1) del Ayuntamiento de Jerez de la Frontera. Una vez que ha tomado posesión de su plaza en un Servicio Municipal de este Ayuntamiento, es invitada a desayunar con sus compañeros y compañeras. Su jefa inmediata le encomienda el seguimiento de las siguientes tareas: 1. Dª Teresa, presentó el 15 de enero de 2023 en la oficina atención a la ciudadanía del Ayuntamiento de Jerez de la Frontera una solicitud de información pública. El Ayuntamiento de Jerez de la Frontera, el 10 de febrero, remite, por correo certificado, al domicilio indicado en su solicitud, la resolución concediendo el acceso a la información requerida y adjuntando la documentación. El Servicio de Correos realiza sendos intentos de notificación, el 12 de febrero a las 14:30 horas, resultando infructuoso, y el 14 de febrero a las 16:00 horas, haciéndose cargo de la notificación D. Anacleto, padre de Dª Teresa. 2. Por otra parte en el Ayto. de Jerez de la Fra. ha adjudicado un contrato de servicios a la empresa GESTIONA S.L., por procedimiento abierto, tramitación ordinaria. Los importes son los siguientes: Presupuesto base de licitación (IVA excluido): 400.000 € Presupuesto base de licitación (IVA incluido): 484.000 € Valor estimado: 400.000 € Importe de adjudicación (IVA incluido): 450.000€. 3. D. Ismael, presentó, el 14 de febrero de 2023, en la Oficina de Atención a la Ciudadanía una reclamación patrimonial, porque iba paseando por la Calle Larga y debido al mal estado del acerado, tuvo una caída que le produjo la rotura del tobillo. En relación a este supuesto se plantean las siguientes cuestiones:"
+    },
+    "notas": "ANULADA: la plantilla definitiva no da clave a esta pregunta (celda en rojo) y la provisional tampoco la tenia. Contenido sin norma citable (direccion de correo para reportar phishing). Errata en el enunciado ('pshishing'). No hay resolucion de alegaciones del ejercicio 2 en fuentes. No se usa en el banco de estudio."
+  },
+  {
+    "id": "OF-JEREZ-ADM-2023-E2-010",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez de la Frontera",
+      "plaza": "Administrativo/a (OEP 2019, turno libre)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "numero": 10,
+      "reserva": false,
+      "url": "https://web.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Administrativo_2019/CUESTIONARIO_2o_EXAMEN_ADMINISTRATIVO.pdf",
+      "archivo": "jerez_admin_2023_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Lola, lee la solitud de información pública que ha presentado Dª. Teresa. ¿Cuál de las siguientes normas no sería de aplicación para el Ayuntamiento de Jerez de la Frontera?",
+    "opciones": {
+      "a": "Ley 1/2014, de 24 de junio, de Transparencia Pública de Andalucía.",
+      "b": "Ordenanza Municipal de Transparencia, acceso a la Información y Reutilización.",
+      "c": "Ley 19/2014, de 9 de diciembre, de Transparencia, acceso a la información pública y buen gobierno."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley1-2014-and",
+        "articulo": "3",
+        "version_boe": "20140630"
+      },
+      {
+        "norma": "ley19-2013",
+        "articulo": "2",
+        "version_boe": "20131210"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E28"
+      ]
+    },
+    "estado": "rechazada",
+    "caso": {
+      "id": "JEREZ-ADM-2023-E2-CASO",
+      "texto": "Lola ha aprobado las oposiciones en para la plaza de administrativo-a (C1) del Ayuntamiento de Jerez de la Frontera. Una vez que ha tomado posesión de su plaza en un Servicio Municipal de este Ayuntamiento, es invitada a desayunar con sus compañeros y compañeras. Su jefa inmediata le encomienda el seguimiento de las siguientes tareas: 1. Dª Teresa, presentó el 15 de enero de 2023 en la oficina atención a la ciudadanía del Ayuntamiento de Jerez de la Frontera una solicitud de información pública. El Ayuntamiento de Jerez de la Frontera, el 10 de febrero, remite, por correo certificado, al domicilio indicado en su solicitud, la resolución concediendo el acceso a la información requerida y adjuntando la documentación. El Servicio de Correos realiza sendos intentos de notificación, el 12 de febrero a las 14:30 horas, resultando infructuoso, y el 14 de febrero a las 16:00 horas, haciéndose cargo de la notificación D. Anacleto, padre de Dª Teresa. 2. Por otra parte en el Ayto. de Jerez de la Fra. ha adjudicado un contrato de servicios a la empresa GESTIONA S.L., por procedimiento abierto, tramitación ordinaria. Los importes son los siguientes: Presupuesto base de licitación (IVA excluido): 400.000 € Presupuesto base de licitación (IVA incluido): 484.000 € Valor estimado: 400.000 € Importe de adjudicación (IVA incluido): 450.000€. 3. D. Ismael, presentó, el 14 de febrero de 2023, en la Oficina de Atención a la Ciudadanía una reclamación patrimonial, porque iba paseando por la Calle Larga y debido al mal estado del acerado, tuvo una caída que le produjo la rotura del tobillo. En relación a este supuesto se plantean las siguientes cuestiones:"
+    },
+    "notas": "DUDA para el verificador: la opcion c) cita la 'Ley 19/2014, de 9 de diciembre' (la ley estatal de transparencia es la 19/2013; no existe una 19/2014 con ese titulo). La clave oficial c) parece apoyarse en esa errata, porque la Ley 1/2014 de Andalucia y la Ordenanza municipal aplican al Ayuntamiento y la Ley 19/2013 es basica. No se corrige el texto.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "rechazada",
+      "motivo": "Cita «Ley 19/2014, de 9 de diciembre»: no existe con esa fecha (la Ley estatal de Transparencia es la 19/2013, de 9 de diciembre; la Ley 19/2014 es la catalana, de 29 de diciembre). Si se lee como 19/2013 es aplicable a Jerez (art. 2) y ninguna opción serviría; si se lee literal, c solo vale por ser catalana. Clave no defendible por error de cita.",
+      "texto_comprobado": "ver motivo",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-JEREZ-ADM-2023-E2-011",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez de la Frontera",
+      "plaza": "Administrativo/a (OEP 2019, turno libre)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "numero": 11,
+      "reserva": false,
+      "url": "https://web.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Administrativo_2019/CUESTIONARIO_2o_EXAMEN_ADMINISTRATIVO.pdf",
+      "archivo": "jerez_admin_2023_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Lola, consulta en la normativa vigente, si con carácter general, las personas físicas podrán formular y presentar sus solicitudes de acceso a la información pública:",
+    "opciones": {
+      "a": "De manera presencial, exclusivamente.",
+      "b": "De manera electrónica, exclusivamente.",
+      "c": "De manera presencial y electrónicamente."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "14",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E11"
+      ],
+      "dipucadiz_admin": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "JEREZ-ADM-2023-E2-CASO",
+      "texto": "Lola ha aprobado las oposiciones en para la plaza de administrativo-a (C1) del Ayuntamiento de Jerez de la Frontera. Una vez que ha tomado posesión de su plaza en un Servicio Municipal de este Ayuntamiento, es invitada a desayunar con sus compañeros y compañeras. Su jefa inmediata le encomienda el seguimiento de las siguientes tareas: 1. Dª Teresa, presentó el 15 de enero de 2023 en la oficina atención a la ciudadanía del Ayuntamiento de Jerez de la Frontera una solicitud de información pública. El Ayuntamiento de Jerez de la Frontera, el 10 de febrero, remite, por correo certificado, al domicilio indicado en su solicitud, la resolución concediendo el acceso a la información requerida y adjuntando la documentación. El Servicio de Correos realiza sendos intentos de notificación, el 12 de febrero a las 14:30 horas, resultando infructuoso, y el 14 de febrero a las 16:00 horas, haciéndose cargo de la notificación D. Anacleto, padre de Dª Teresa. 2. Por otra parte en el Ayto. de Jerez de la Fra. ha adjudicado un contrato de servicios a la empresa GESTIONA S.L., por procedimiento abierto, tramitación ordinaria. Los importes son los siguientes: Presupuesto base de licitación (IVA excluido): 400.000 € Presupuesto base de licitación (IVA incluido): 484.000 € Valor estimado: 400.000 € Importe de adjudicación (IVA incluido): 450.000€. 3. D. Ismael, presentó, el 14 de febrero de 2023, en la Oficina de Atención a la Ciudadanía una reclamación patrimonial, porque iba paseando por la Calle Larga y debido al mal estado del acerado, tuvo una caída que le produjo la rotura del tobillo. En relación a este supuesto se plantean las siguientes cuestiones:"
+    },
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "ley39-2015 art. 14.1",
+      "nivel": "normal",
+      "huella": "20143e5609a88760"
+    },
+    "explicacion": "Art. 14.1 Ley 39/2015: las personas físicas pueden elegir si se comunican con la Administración por medios electrónicos o no, salvo que estén obligadas a hacerlo electrónicamente."
+  },
+  {
+    "id": "OF-JEREZ-ADM-2023-E2-012",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez de la Frontera",
+      "plaza": "Administrativo/a (OEP 2019, turno libre)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "numero": 12,
+      "reserva": false,
+      "url": "https://web.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Administrativo_2019/CUESTIONARIO_2o_EXAMEN_ADMINISTRATIVO.pdf",
+      "archivo": "jerez_admin_2023_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Está obligada Dª Teresa a presentar su solicitud por medios electrónicos?",
+    "opciones": {
+      "a": "Sí, en todo caso.",
+      "b": "Sí, salvo que represente a una persona jurídica.",
+      "c": "Puede elegir presentarla presencial o electrónicamente, salvo que esté obligada a relacionarse electrónicamente."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "14",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E11"
+      ],
+      "dipucadiz_admin": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "JEREZ-ADM-2023-E2-CASO",
+      "texto": "Lola ha aprobado las oposiciones en para la plaza de administrativo-a (C1) del Ayuntamiento de Jerez de la Frontera. Una vez que ha tomado posesión de su plaza en un Servicio Municipal de este Ayuntamiento, es invitada a desayunar con sus compañeros y compañeras. Su jefa inmediata le encomienda el seguimiento de las siguientes tareas: 1. Dª Teresa, presentó el 15 de enero de 2023 en la oficina atención a la ciudadanía del Ayuntamiento de Jerez de la Frontera una solicitud de información pública. El Ayuntamiento de Jerez de la Frontera, el 10 de febrero, remite, por correo certificado, al domicilio indicado en su solicitud, la resolución concediendo el acceso a la información requerida y adjuntando la documentación. El Servicio de Correos realiza sendos intentos de notificación, el 12 de febrero a las 14:30 horas, resultando infructuoso, y el 14 de febrero a las 16:00 horas, haciéndose cargo de la notificación D. Anacleto, padre de Dª Teresa. 2. Por otra parte en el Ayto. de Jerez de la Fra. ha adjudicado un contrato de servicios a la empresa GESTIONA S.L., por procedimiento abierto, tramitación ordinaria. Los importes son los siguientes: Presupuesto base de licitación (IVA excluido): 400.000 € Presupuesto base de licitación (IVA incluido): 484.000 € Valor estimado: 400.000 € Importe de adjudicación (IVA incluido): 450.000€. 3. D. Ismael, presentó, el 14 de febrero de 2023, en la Oficina de Atención a la Ciudadanía una reclamación patrimonial, porque iba paseando por la Calle Larga y debido al mal estado del acerado, tuvo una caída que le produjo la rotura del tobillo. En relación a este supuesto se plantean las siguientes cuestiones:"
+    },
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "ley39-2015 art. 14.1",
+      "nivel": "normal",
+      "huella": "e514223a236cf670"
+    },
+    "explicacion": "Una persona física no está obligada, en general, a presentar electrónicamente (art. 14.1 Ley 39/2015), salvo que esté en alguno de los supuestos de obligación."
+  },
+  {
+    "id": "OF-JEREZ-ADM-2023-E2-013",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez de la Frontera",
+      "plaza": "Administrativo/a (OEP 2019, turno libre)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "numero": 13,
+      "reserva": false,
+      "url": "https://web.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Administrativo_2019/CUESTIONARIO_2o_EXAMEN_ADMINISTRATIVO.pdf",
+      "archivo": "jerez_admin_2023_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "La solicitud presentada de manera presencial por Dª Teresa:",
+    "opciones": {
+      "a": "Debe digitalizarse en todo caso.",
+      "b": "En ningún caso debe digitalizarse.",
+      "c": "Debe digitalizarse, salvo en determinados supuestos."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "16",
+        "apartado": "5",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E03"
+      ],
+      "dipucadiz_admin": [
+        "E06"
+      ]
+    },
+    "estado": "rechazada",
+    "caso": {
+      "id": "JEREZ-ADM-2023-E2-CASO",
+      "texto": "Lola ha aprobado las oposiciones en para la plaza de administrativo-a (C1) del Ayuntamiento de Jerez de la Frontera. Una vez que ha tomado posesión de su plaza en un Servicio Municipal de este Ayuntamiento, es invitada a desayunar con sus compañeros y compañeras. Su jefa inmediata le encomienda el seguimiento de las siguientes tareas: 1. Dª Teresa, presentó el 15 de enero de 2023 en la oficina atención a la ciudadanía del Ayuntamiento de Jerez de la Frontera una solicitud de información pública. El Ayuntamiento de Jerez de la Frontera, el 10 de febrero, remite, por correo certificado, al domicilio indicado en su solicitud, la resolución concediendo el acceso a la información requerida y adjuntando la documentación. El Servicio de Correos realiza sendos intentos de notificación, el 12 de febrero a las 14:30 horas, resultando infructuoso, y el 14 de febrero a las 16:00 horas, haciéndose cargo de la notificación D. Anacleto, padre de Dª Teresa. 2. Por otra parte en el Ayto. de Jerez de la Fra. ha adjudicado un contrato de servicios a la empresa GESTIONA S.L., por procedimiento abierto, tramitación ordinaria. Los importes son los siguientes: Presupuesto base de licitación (IVA excluido): 400.000 € Presupuesto base de licitación (IVA incluido): 484.000 € Valor estimado: 400.000 € Importe de adjudicación (IVA incluido): 450.000€. 3. D. Ismael, presentó, el 14 de febrero de 2023, en la Oficina de Atención a la Ciudadanía una reclamación patrimonial, porque iba paseando por la Calle Larga y debido al mal estado del acerado, tuvo una caída que le produjo la rotura del tobillo. En relación a este supuesto se plantean las siguientes cuestiones:"
+    },
+    "notas": "DISCREPANCIA: la plantilla provisional daba c) y la definitiva cambia a a) (celda resaltada; no hay resolucion de alegaciones del ej. 2 en fuentes). El art. 16.5 LPACAP exige digitalizar 'sin perjuicio de aquellos supuestos' de custodia o soporte no digitalizable, lo que coincide con c). Se conserva la clave definitiva a); el verificador debe decidir.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "rechazada",
+      "motivo": "Art. 16.5 Ley 39/2015: los documentos presenciales «deberán ser digitalizados» y las excepciones se refieren a la devolución de originales y a soportes específicos no susceptibles de digitalización. La clave a («en todo caso») y la c («salvo en determinados supuestos») son ambas defendibles con el texto. Ambigua.",
+      "texto_comprobado": "ver motivo",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-JEREZ-ADM-2023-E2-014",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez de la Frontera",
+      "plaza": "Administrativo/a (OEP 2019, turno libre)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "numero": 14,
+      "reserva": false,
+      "url": "https://web.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Administrativo_2019/CUESTIONARIO_2o_EXAMEN_ADMINISTRATIVO.pdf",
+      "archivo": "jerez_admin_2023_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Está obligada Dª Teresa a motivar su solicitud de acceso a la información pública?",
+    "opciones": {
+      "a": "Sí, en todo caso.",
+      "b": "No está obligada.",
+      "c": "Deberá exponer los motivos por los que solicita la información."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley19-2013",
+        "articulo": "17",
+        "apartado": "3",
+        "version_boe": "20131210"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E28"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "JEREZ-ADM-2023-E2-CASO",
+      "texto": "Lola ha aprobado las oposiciones en para la plaza de administrativo-a (C1) del Ayuntamiento de Jerez de la Frontera. Una vez que ha tomado posesión de su plaza en un Servicio Municipal de este Ayuntamiento, es invitada a desayunar con sus compañeros y compañeras. Su jefa inmediata le encomienda el seguimiento de las siguientes tareas: 1. Dª Teresa, presentó el 15 de enero de 2023 en la oficina atención a la ciudadanía del Ayuntamiento de Jerez de la Frontera una solicitud de información pública. El Ayuntamiento de Jerez de la Frontera, el 10 de febrero, remite, por correo certificado, al domicilio indicado en su solicitud, la resolución concediendo el acceso a la información requerida y adjuntando la documentación. El Servicio de Correos realiza sendos intentos de notificación, el 12 de febrero a las 14:30 horas, resultando infructuoso, y el 14 de febrero a las 16:00 horas, haciéndose cargo de la notificación D. Anacleto, padre de Dª Teresa. 2. Por otra parte en el Ayto. de Jerez de la Fra. ha adjudicado un contrato de servicios a la empresa GESTIONA S.L., por procedimiento abierto, tramitación ordinaria. Los importes son los siguientes: Presupuesto base de licitación (IVA excluido): 400.000 € Presupuesto base de licitación (IVA incluido): 484.000 € Valor estimado: 400.000 € Importe de adjudicación (IVA incluido): 450.000€. 3. D. Ismael, presentó, el 14 de febrero de 2023, en la Oficina de Atención a la Ciudadanía una reclamación patrimonial, porque iba paseando por la Calle Larga y debido al mal estado del acerado, tuvo una caída que le produjo la rotura del tobillo. En relación a este supuesto se plantean las siguientes cuestiones:"
+    },
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "ley19-2013 art. 17.3",
+      "nivel": "normal",
+      "huella": "8ed6bab5dcb6b8e1"
+    },
+    "explicacion": "Art. 17.3 Ley 19/2013: el solicitante no está obligado a motivar su solicitud de acceso."
+  },
+  {
+    "id": "OF-JEREZ-ADM-2023-E2-015",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez de la Frontera",
+      "plaza": "Administrativo/a (OEP 2019, turno libre)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "numero": 15,
+      "reserva": false,
+      "url": "https://web.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Administrativo_2019/CUESTIONARIO_2o_EXAMEN_ADMINISTRATIVO.pdf",
+      "archivo": "jerez_admin_2023_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Qué se entiende por Información Pública?:",
+    "opciones": {
+      "a": "Los contenidos o documentos, cualquiera que sea su soporte o formato, que obren en poder del Ayuntamiento y que hayan sido elaborados o adquiridos en el ejercicio de sus funciones.",
+      "b": "Los contenidos o documentos, en formato digital, que obren en poder del Ayuntamiento y que hayan sido elaborados o adquiridos en el ejercicio de sus funciones.",
+      "c": "Los contenidos o documentos, cualquiera que sea su soporte o formato, que no obren en poder del Ayuntamiento."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley19-2013",
+        "articulo": "13",
+        "version_boe": "20131210"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E28"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "JEREZ-ADM-2023-E2-CASO",
+      "texto": "Lola ha aprobado las oposiciones en para la plaza de administrativo-a (C1) del Ayuntamiento de Jerez de la Frontera. Una vez que ha tomado posesión de su plaza en un Servicio Municipal de este Ayuntamiento, es invitada a desayunar con sus compañeros y compañeras. Su jefa inmediata le encomienda el seguimiento de las siguientes tareas: 1. Dª Teresa, presentó el 15 de enero de 2023 en la oficina atención a la ciudadanía del Ayuntamiento de Jerez de la Frontera una solicitud de información pública. El Ayuntamiento de Jerez de la Frontera, el 10 de febrero, remite, por correo certificado, al domicilio indicado en su solicitud, la resolución concediendo el acceso a la información requerida y adjuntando la documentación. El Servicio de Correos realiza sendos intentos de notificación, el 12 de febrero a las 14:30 horas, resultando infructuoso, y el 14 de febrero a las 16:00 horas, haciéndose cargo de la notificación D. Anacleto, padre de Dª Teresa. 2. Por otra parte en el Ayto. de Jerez de la Fra. ha adjudicado un contrato de servicios a la empresa GESTIONA S.L., por procedimiento abierto, tramitación ordinaria. Los importes son los siguientes: Presupuesto base de licitación (IVA excluido): 400.000 € Presupuesto base de licitación (IVA incluido): 484.000 € Valor estimado: 400.000 € Importe de adjudicación (IVA incluido): 450.000€. 3. D. Ismael, presentó, el 14 de febrero de 2023, en la Oficina de Atención a la Ciudadanía una reclamación patrimonial, porque iba paseando por la Calle Larga y debido al mal estado del acerado, tuvo una caída que le produjo la rotura del tobillo. En relación a este supuesto se plantean las siguientes cuestiones:"
+    },
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "ley19-2013 art. 13",
+      "nivel": "normal",
+      "huella": "afa4c17d3b828b8e"
+    },
+    "explicacion": "Art. 13 Ley 19/2013: información pública son los contenidos o documentos, cualquiera que sea su formato o soporte, que obren en poder del sujeto obligado y hayan sido elaborados o adquiridos en el ejercicio de sus funciones."
+  },
+  {
+    "id": "OF-JEREZ-ADM-2023-E2-016",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez de la Frontera",
+      "plaza": "Administrativo/a (OEP 2019, turno libre)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "numero": 16,
+      "reserva": false,
+      "url": "https://web.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Administrativo_2019/CUESTIONARIO_2o_EXAMEN_ADMINISTRATIVO.pdf",
+      "archivo": "jerez_admin_2023_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Qué validez máxima tendrán los poderes inscritos en los registros electrónicos de apoderamientos, sin tener en cuenta las prórrogas?:",
+    "opciones": {
+      "a": "5 años desde la fecha de inscripción.",
+      "b": "Tienen validez indefinida.",
+      "c": "4 años desde su otorgamiento."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "6",
+        "apartado": "6",
+        "version_boe": "20180622"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E11"
+      ],
+      "dipucadiz_admin": [
+        "E01"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "JEREZ-ADM-2023-E2-CASO",
+      "texto": "Lola ha aprobado las oposiciones en para la plaza de administrativo-a (C1) del Ayuntamiento de Jerez de la Frontera. Una vez que ha tomado posesión de su plaza en un Servicio Municipal de este Ayuntamiento, es invitada a desayunar con sus compañeros y compañeras. Su jefa inmediata le encomienda el seguimiento de las siguientes tareas: 1. Dª Teresa, presentó el 15 de enero de 2023 en la oficina atención a la ciudadanía del Ayuntamiento de Jerez de la Frontera una solicitud de información pública. El Ayuntamiento de Jerez de la Frontera, el 10 de febrero, remite, por correo certificado, al domicilio indicado en su solicitud, la resolución concediendo el acceso a la información requerida y adjuntando la documentación. El Servicio de Correos realiza sendos intentos de notificación, el 12 de febrero a las 14:30 horas, resultando infructuoso, y el 14 de febrero a las 16:00 horas, haciéndose cargo de la notificación D. Anacleto, padre de Dª Teresa. 2. Por otra parte en el Ayto. de Jerez de la Fra. ha adjudicado un contrato de servicios a la empresa GESTIONA S.L., por procedimiento abierto, tramitación ordinaria. Los importes son los siguientes: Presupuesto base de licitación (IVA excluido): 400.000 € Presupuesto base de licitación (IVA incluido): 484.000 € Valor estimado: 400.000 € Importe de adjudicación (IVA incluido): 450.000€. 3. D. Ismael, presentó, el 14 de febrero de 2023, en la Oficina de Atención a la Ciudadanía una reclamación patrimonial, porque iba paseando por la Calle Larga y debido al mal estado del acerado, tuvo una caída que le produjo la rotura del tobillo. En relación a este supuesto se plantean las siguientes cuestiones:"
+    },
+    "notas": "El plazo de cinco anos desde la inscripcion esta en el art. 6.6 LPACAP; la opcion c) ('4 anos desde su otorgamiento') es incorrecta.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "ley39-2015 art. 6.6 (20180622)",
+      "nivel": "normal",
+      "huella": "8f0f482f9e5beecc"
+    },
+    "explicacion": "Art. 6.6 Ley 39/2015: los poderes inscritos en el registro tienen validez máxima de cinco años desde la inscripción, prorrogables."
+  },
+  {
+    "id": "OF-JEREZ-ADM-2023-E2-017",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez de la Frontera",
+      "plaza": "Administrativo/a (OEP 2019, turno libre)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "numero": 17,
+      "reserva": false,
+      "url": "https://web.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Administrativo_2019/CUESTIONARIO_2o_EXAMEN_ADMINISTRATIVO.pdf",
+      "archivo": "jerez_admin_2023_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Dado que fue imposible notificar a Dª Teresa en el primer intento, ¿en qué plazo se tuvo que realizar el segundo intento de notificación de la resolución?:",
+    "opciones": {
+      "a": "Dentro de los tres días siguientes al primer intento.",
+      "b": "Dentro de los dos días siguientes al primer intento.",
+      "c": "Dentro de las cuarenta y ocho horas siguientes al primer intento."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "42",
+        "apartado": "2",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E05"
+      ],
+      "dipucadiz_admin": [
+        "E03"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "JEREZ-ADM-2023-E2-CASO",
+      "texto": "Lola ha aprobado las oposiciones en para la plaza de administrativo-a (C1) del Ayuntamiento de Jerez de la Frontera. Una vez que ha tomado posesión de su plaza en un Servicio Municipal de este Ayuntamiento, es invitada a desayunar con sus compañeros y compañeras. Su jefa inmediata le encomienda el seguimiento de las siguientes tareas: 1. Dª Teresa, presentó el 15 de enero de 2023 en la oficina atención a la ciudadanía del Ayuntamiento de Jerez de la Frontera una solicitud de información pública. El Ayuntamiento de Jerez de la Frontera, el 10 de febrero, remite, por correo certificado, al domicilio indicado en su solicitud, la resolución concediendo el acceso a la información requerida y adjuntando la documentación. El Servicio de Correos realiza sendos intentos de notificación, el 12 de febrero a las 14:30 horas, resultando infructuoso, y el 14 de febrero a las 16:00 horas, haciéndose cargo de la notificación D. Anacleto, padre de Dª Teresa. 2. Por otra parte en el Ayto. de Jerez de la Fra. ha adjudicado un contrato de servicios a la empresa GESTIONA S.L., por procedimiento abierto, tramitación ordinaria. Los importes son los siguientes: Presupuesto base de licitación (IVA excluido): 400.000 € Presupuesto base de licitación (IVA incluido): 484.000 € Valor estimado: 400.000 € Importe de adjudicación (IVA incluido): 450.000€. 3. D. Ismael, presentó, el 14 de febrero de 2023, en la Oficina de Atención a la Ciudadanía una reclamación patrimonial, porque iba paseando por la Calle Larga y debido al mal estado del acerado, tuvo una caída que le produjo la rotura del tobillo. En relación a este supuesto se plantean las siguientes cuestiones:"
+    },
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "ley39-2015 art. 42.2",
+      "nivel": "normal",
+      "huella": "4a3f7bc6e7640ca7"
+    },
+    "explicacion": "Art. 42.2 Ley 39/2015: si el primer intento de notificación en domicilio falla, se repite una sola vez, en hora distinta, dentro de los tres días siguientes."
+  },
+  {
+    "id": "OF-JEREZ-ADM-2023-E2-018",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez de la Frontera",
+      "plaza": "Administrativo/a (OEP 2019, turno libre)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "numero": 18,
+      "reserva": false,
+      "url": "https://web.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Administrativo_2019/CUESTIONARIO_2o_EXAMEN_ADMINISTRATIVO.pdf",
+      "archivo": "jerez_admin_2023_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿De qué plazo dispone el Ayuntamiento de Jerez de la Fra. desde la recepción de la solicitud para notificar a la persona solicitante la resolución?:",
+    "opciones": {
+      "a": "Un mes.",
+      "b": "Veinte días hábiles.",
+      "c": "Quince días hábiles."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley19-2013",
+        "articulo": "20",
+        "apartado": "1",
+        "version_boe": "20131210"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E28"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "JEREZ-ADM-2023-E2-CASO",
+      "texto": "Lola ha aprobado las oposiciones en para la plaza de administrativo-a (C1) del Ayuntamiento de Jerez de la Frontera. Una vez que ha tomado posesión de su plaza en un Servicio Municipal de este Ayuntamiento, es invitada a desayunar con sus compañeros y compañeras. Su jefa inmediata le encomienda el seguimiento de las siguientes tareas: 1. Dª Teresa, presentó el 15 de enero de 2023 en la oficina atención a la ciudadanía del Ayuntamiento de Jerez de la Frontera una solicitud de información pública. El Ayuntamiento de Jerez de la Frontera, el 10 de febrero, remite, por correo certificado, al domicilio indicado en su solicitud, la resolución concediendo el acceso a la información requerida y adjuntando la documentación. El Servicio de Correos realiza sendos intentos de notificación, el 12 de febrero a las 14:30 horas, resultando infructuoso, y el 14 de febrero a las 16:00 horas, haciéndose cargo de la notificación D. Anacleto, padre de Dª Teresa. 2. Por otra parte en el Ayto. de Jerez de la Fra. ha adjudicado un contrato de servicios a la empresa GESTIONA S.L., por procedimiento abierto, tramitación ordinaria. Los importes son los siguientes: Presupuesto base de licitación (IVA excluido): 400.000 € Presupuesto base de licitación (IVA incluido): 484.000 € Valor estimado: 400.000 € Importe de adjudicación (IVA incluido): 450.000€. 3. D. Ismael, presentó, el 14 de febrero de 2023, en la Oficina de Atención a la Ciudadanía una reclamación patrimonial, porque iba paseando por la Calle Larga y debido al mal estado del acerado, tuvo una caída que le produjo la rotura del tobillo. En relación a este supuesto se plantean las siguientes cuestiones:"
+    },
+    "notas": "La Ley 1/2014 de Andalucia (art. 32) fija veinte dias habiles solo para la Administracion de la Junta de Andalucia y sus entidades instrumentales; para el Ayuntamiento rige el plazo de un mes del art. 20.1 Ley 19/2013 (clave a).",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "ley19-2013 art. 20.1",
+      "nivel": "normal",
+      "huella": "b97ec51235974b87"
+    },
+    "explicacion": "Art. 20.1 Ley 19/2013: la resolución debe notificarse en el plazo máximo de un mes desde la recepción de la solicitud por el órgano competente."
+  },
+  {
+    "id": "OF-JEREZ-ADM-2023-E2-019",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez de la Frontera",
+      "plaza": "Administrativo/a (OEP 2019, turno libre)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "numero": 19,
+      "reserva": false,
+      "url": "https://web.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Administrativo_2019/CUESTIONARIO_2o_EXAMEN_ADMINISTRATIVO.pdf",
+      "archivo": "jerez_admin_2023_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿En qué momento empieza a computarse el transcurso del plazo máximo para resolver y notificar la resolución?:",
+    "opciones": {
+      "a": "Desde la recepción de la solicitud por el órgano competente para resolver.",
+      "b": "Desde la presentación de la solicitud en el registro.",
+      "c": "Desde la recepción de la solicitud por la Comisión de Transparencia."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley19-2013",
+        "articulo": "20",
+        "apartado": "1",
+        "version_boe": "20131210"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E28"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "JEREZ-ADM-2023-E2-CASO",
+      "texto": "Lola ha aprobado las oposiciones en para la plaza de administrativo-a (C1) del Ayuntamiento de Jerez de la Frontera. Una vez que ha tomado posesión de su plaza en un Servicio Municipal de este Ayuntamiento, es invitada a desayunar con sus compañeros y compañeras. Su jefa inmediata le encomienda el seguimiento de las siguientes tareas: 1. Dª Teresa, presentó el 15 de enero de 2023 en la oficina atención a la ciudadanía del Ayuntamiento de Jerez de la Frontera una solicitud de información pública. El Ayuntamiento de Jerez de la Frontera, el 10 de febrero, remite, por correo certificado, al domicilio indicado en su solicitud, la resolución concediendo el acceso a la información requerida y adjuntando la documentación. El Servicio de Correos realiza sendos intentos de notificación, el 12 de febrero a las 14:30 horas, resultando infructuoso, y el 14 de febrero a las 16:00 horas, haciéndose cargo de la notificación D. Anacleto, padre de Dª Teresa. 2. Por otra parte en el Ayto. de Jerez de la Fra. ha adjudicado un contrato de servicios a la empresa GESTIONA S.L., por procedimiento abierto, tramitación ordinaria. Los importes son los siguientes: Presupuesto base de licitación (IVA excluido): 400.000 € Presupuesto base de licitación (IVA incluido): 484.000 € Valor estimado: 400.000 € Importe de adjudicación (IVA incluido): 450.000€. 3. D. Ismael, presentó, el 14 de febrero de 2023, en la Oficina de Atención a la Ciudadanía una reclamación patrimonial, porque iba paseando por la Calle Larga y debido al mal estado del acerado, tuvo una caída que le produjo la rotura del tobillo. En relación a este supuesto se plantean las siguientes cuestiones:"
+    },
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "ley19-2013 art. 20.1",
+      "nivel": "normal",
+      "huella": "d6ba5c6fb523c7de"
+    },
+    "explicacion": "Art. 20.1 Ley 19/2013: el plazo se cuenta desde la recepción de la solicitud por el órgano competente para resolver."
+  },
+  {
+    "id": "OF-JEREZ-ADM-2023-E2-020",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez de la Frontera",
+      "plaza": "Administrativo/a (OEP 2019, turno libre)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "numero": 20,
+      "reserva": false,
+      "url": "https://web.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Administrativo_2019/CUESTIONARIO_2o_EXAMEN_ADMINISTRATIVO.pdf",
+      "archivo": "jerez_admin_2023_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Transcurrido el plazo máximo para resolver sin que se haya dictado y notificado la resolución expresa, por el Ayuntamiento de Jerez, se entenderá que la solicitud ha sido:",
+    "opciones": {
+      "a": "Estimada.",
+      "b": "Desestimada.",
+      "c": "Ha caducado."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley19-2013",
+        "articulo": "20",
+        "apartado": "4",
+        "version_boe": "20131210"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E28"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "JEREZ-ADM-2023-E2-CASO",
+      "texto": "Lola ha aprobado las oposiciones en para la plaza de administrativo-a (C1) del Ayuntamiento de Jerez de la Frontera. Una vez que ha tomado posesión de su plaza en un Servicio Municipal de este Ayuntamiento, es invitada a desayunar con sus compañeros y compañeras. Su jefa inmediata le encomienda el seguimiento de las siguientes tareas: 1. Dª Teresa, presentó el 15 de enero de 2023 en la oficina atención a la ciudadanía del Ayuntamiento de Jerez de la Frontera una solicitud de información pública. El Ayuntamiento de Jerez de la Frontera, el 10 de febrero, remite, por correo certificado, al domicilio indicado en su solicitud, la resolución concediendo el acceso a la información requerida y adjuntando la documentación. El Servicio de Correos realiza sendos intentos de notificación, el 12 de febrero a las 14:30 horas, resultando infructuoso, y el 14 de febrero a las 16:00 horas, haciéndose cargo de la notificación D. Anacleto, padre de Dª Teresa. 2. Por otra parte en el Ayto. de Jerez de la Fra. ha adjudicado un contrato de servicios a la empresa GESTIONA S.L., por procedimiento abierto, tramitación ordinaria. Los importes son los siguientes: Presupuesto base de licitación (IVA excluido): 400.000 € Presupuesto base de licitación (IVA incluido): 484.000 € Valor estimado: 400.000 € Importe de adjudicación (IVA incluido): 450.000€. 3. D. Ismael, presentó, el 14 de febrero de 2023, en la Oficina de Atención a la Ciudadanía una reclamación patrimonial, porque iba paseando por la Calle Larga y debido al mal estado del acerado, tuvo una caída que le produjo la rotura del tobillo. En relación a este supuesto se plantean las siguientes cuestiones:"
+    },
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "ley19-2013 art. 20.4",
+      "nivel": "normal",
+      "huella": "728fa65a709ec5ca"
+    },
+    "explicacion": "Art. 20.4 Ley 19/2013: transcurrido el plazo máximo sin resolución expresa, la solicitud se entiende desestimada."
+  },
+  {
+    "id": "OF-JEREZ-ADM-2023-E2-021",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez de la Frontera",
+      "plaza": "Administrativo/a (OEP 2019, turno libre)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "numero": 21,
+      "reserva": false,
+      "url": "https://web.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Administrativo_2019/CUESTIONARIO_2o_EXAMEN_ADMINISTRATIVO.pdf",
+      "archivo": "jerez_admin_2023_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Contra la resolución del órgano competente en materia de acceso a la información pública del Ayto. de Jerez de la Fra. se podrá interponer, con carácter potestativo y previo a su impugnación en vía contencioso-administrativa:",
+    "opciones": {
+      "a": "Reclamación ante el Consejo de Transparencia y la Protección de Datos de Andalucía.",
+      "b": "Reclamación ante la Alcaldía-Presidencia.",
+      "c": "Ambos."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley19-2013",
+        "articulo": "24",
+        "apartado": "1",
+        "version_boe": "20131210"
+      },
+      {
+        "norma": "ley1-2014-and",
+        "articulo": "33",
+        "apartado": "1",
+        "version_boe": "20140630"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E28"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "JEREZ-ADM-2023-E2-CASO",
+      "texto": "Lola ha aprobado las oposiciones en para la plaza de administrativo-a (C1) del Ayuntamiento de Jerez de la Frontera. Una vez que ha tomado posesión de su plaza en un Servicio Municipal de este Ayuntamiento, es invitada a desayunar con sus compañeros y compañeras. Su jefa inmediata le encomienda el seguimiento de las siguientes tareas: 1. Dª Teresa, presentó el 15 de enero de 2023 en la oficina atención a la ciudadanía del Ayuntamiento de Jerez de la Frontera una solicitud de información pública. El Ayuntamiento de Jerez de la Frontera, el 10 de febrero, remite, por correo certificado, al domicilio indicado en su solicitud, la resolución concediendo el acceso a la información requerida y adjuntando la documentación. El Servicio de Correos realiza sendos intentos de notificación, el 12 de febrero a las 14:30 horas, resultando infructuoso, y el 14 de febrero a las 16:00 horas, haciéndose cargo de la notificación D. Anacleto, padre de Dª Teresa. 2. Por otra parte en el Ayto. de Jerez de la Fra. ha adjudicado un contrato de servicios a la empresa GESTIONA S.L., por procedimiento abierto, tramitación ordinaria. Los importes son los siguientes: Presupuesto base de licitación (IVA excluido): 400.000 € Presupuesto base de licitación (IVA incluido): 484.000 € Valor estimado: 400.000 € Importe de adjudicación (IVA incluido): 450.000€. 3. D. Ismael, presentó, el 14 de febrero de 2023, en la Oficina de Atención a la Ciudadanía una reclamación patrimonial, porque iba paseando por la Calle Larga y debido al mal estado del acerado, tuvo una caída que le produjo la rotura del tobillo. En relación a este supuesto se plantean las siguientes cuestiones:"
+    },
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "ley19-2013 art. 24.1 y 24.6; ley1-2014-and art. 33.1",
+      "nivel": "normal",
+      "huella": "453e9a4c600efcca"
+    },
+    "explicacion": "Art. 33.1 Ley 1/2014 de Transparencia de Andalucía: contra la resolución cabe reclamación potestativa ante el Consejo de Transparencia y Protección de Datos de Andalucía, previa a la vía contencioso-administrativa."
+  },
+  {
+    "id": "OF-JEREZ-ADM-2023-E2-022",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez de la Frontera",
+      "plaza": "Administrativo/a (OEP 2019, turno libre)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "numero": 22,
+      "reserva": false,
+      "url": "https://web.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Administrativo_2019/CUESTIONARIO_2o_EXAMEN_ADMINISTRATIVO.pdf",
+      "archivo": "jerez_admin_2023_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Respecto del contrato planteado en el supuesto, Lola se pregunta si ¿estamos ante un contrato menor?:",
+    "opciones": {
+      "a": "No, pues el valor estimado no es inferior a 40.000 euros.",
+      "b": "No, pues el valor estimado no es inferior a 25.000 euros.",
+      "c": "No, pues el valor estimado no es inferior a 15.000 euros."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "lcsp",
+        "articulo": "118",
+        "apartado": "1",
+        "version_boe": "20200205"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E08"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "JEREZ-ADM-2023-E2-CASO",
+      "texto": "Lola ha aprobado las oposiciones en para la plaza de administrativo-a (C1) del Ayuntamiento de Jerez de la Frontera. Una vez que ha tomado posesión de su plaza en un Servicio Municipal de este Ayuntamiento, es invitada a desayunar con sus compañeros y compañeras. Su jefa inmediata le encomienda el seguimiento de las siguientes tareas: 1. Dª Teresa, presentó el 15 de enero de 2023 en la oficina atención a la ciudadanía del Ayuntamiento de Jerez de la Frontera una solicitud de información pública. El Ayuntamiento de Jerez de la Frontera, el 10 de febrero, remite, por correo certificado, al domicilio indicado en su solicitud, la resolución concediendo el acceso a la información requerida y adjuntando la documentación. El Servicio de Correos realiza sendos intentos de notificación, el 12 de febrero a las 14:30 horas, resultando infructuoso, y el 14 de febrero a las 16:00 horas, haciéndose cargo de la notificación D. Anacleto, padre de Dª Teresa. 2. Por otra parte en el Ayto. de Jerez de la Fra. ha adjudicado un contrato de servicios a la empresa GESTIONA S.L., por procedimiento abierto, tramitación ordinaria. Los importes son los siguientes: Presupuesto base de licitación (IVA excluido): 400.000 € Presupuesto base de licitación (IVA incluido): 484.000 € Valor estimado: 400.000 € Importe de adjudicación (IVA incluido): 450.000€. 3. D. Ismael, presentó, el 14 de febrero de 2023, en la Oficina de Atención a la Ciudadanía una reclamación patrimonial, porque iba paseando por la Calle Larga y debido al mal estado del acerado, tuvo una caída que le produjo la rotura del tobillo. En relación a este supuesto se plantean las siguientes cuestiones:"
+    },
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "lcsp art. 118.1",
+      "nivel": "normal",
+      "huella": "99b170d54ef995ab"
+    },
+    "explicacion": "Art. 118.1 LCSP: son contratos menores los de servicios o suministro con valor estimado inferior a 15.000 euros (40.000 en obras). Aquí el valor estimado es 400.000 euros."
+  },
+  {
+    "id": "OF-JEREZ-ADM-2023-E2-023",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez de la Frontera",
+      "plaza": "Administrativo/a (OEP 2019, turno libre)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "numero": 23,
+      "reserva": false,
+      "url": "https://web.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Administrativo_2019/CUESTIONARIO_2o_EXAMEN_ADMINISTRATIVO.pdf",
+      "archivo": "jerez_admin_2023_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Una vez formalizado el contrato con la entidad mercantil Gestión S.L., según el Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, ¿cuáles son las fases del gasto?:",
+    "opciones": {
+      "a": "Retención de crédito, autorización de gasto, disposición o compromiso de gasto, reconocimiento o liquidación de la obligación y ordenación de pago",
+      "b": "Autorización de gasto, disposición o compromiso de gasto, reconocimiento o liquidación de la obligación y ordenación de pago.",
+      "c": "Disposición o compromiso de gasto, autorización de gasto y reconocimiento o liquidación de la obligación."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "rd500-1990",
+        "articulo": "52"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E09"
+      ],
+      "dipucadiz_admin": [
+        "E22"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "JEREZ-ADM-2023-E2-CASO",
+      "texto": "Lola ha aprobado las oposiciones en para la plaza de administrativo-a (C1) del Ayuntamiento de Jerez de la Frontera. Una vez que ha tomado posesión de su plaza en un Servicio Municipal de este Ayuntamiento, es invitada a desayunar con sus compañeros y compañeras. Su jefa inmediata le encomienda el seguimiento de las siguientes tareas: 1. Dª Teresa, presentó el 15 de enero de 2023 en la oficina atención a la ciudadanía del Ayuntamiento de Jerez de la Frontera una solicitud de información pública. El Ayuntamiento de Jerez de la Frontera, el 10 de febrero, remite, por correo certificado, al domicilio indicado en su solicitud, la resolución concediendo el acceso a la información requerida y adjuntando la documentación. El Servicio de Correos realiza sendos intentos de notificación, el 12 de febrero a las 14:30 horas, resultando infructuoso, y el 14 de febrero a las 16:00 horas, haciéndose cargo de la notificación D. Anacleto, padre de Dª Teresa. 2. Por otra parte en el Ayto. de Jerez de la Fra. ha adjudicado un contrato de servicios a la empresa GESTIONA S.L., por procedimiento abierto, tramitación ordinaria. Los importes son los siguientes: Presupuesto base de licitación (IVA excluido): 400.000 € Presupuesto base de licitación (IVA incluido): 484.000 € Valor estimado: 400.000 € Importe de adjudicación (IVA incluido): 450.000€. 3. D. Ismael, presentó, el 14 de febrero de 2023, en la Oficina de Atención a la Ciudadanía una reclamación patrimonial, porque iba paseando por la Calle Larga y debido al mal estado del acerado, tuvo una caída que le produjo la rotura del tobillo. En relación a este supuesto se plantean las siguientes cuestiones:"
+    },
+    "notas": "El enunciado atribuye las fases del gasto al TRLRHL; las cuatro fases estan en el art. 52 del RD 500/1990 (la retencion de credito no es fase de gestion). Clave oficial b).",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "rd500-1990 art. 52",
+      "nivel": "normal",
+      "huella": "b46c4c5eb7b32376"
+    },
+    "explicacion": "Art. 52 RD 500/1990: las fases son autorización, disposición o compromiso, reconocimiento de la obligación y ordenación del pago. La retención de crédito no es una fase de gestión."
+  },
+  {
+    "id": "OF-JEREZ-ADM-2023-E2-024",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez de la Frontera",
+      "plaza": "Administrativo/a (OEP 2019, turno libre)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "numero": 24,
+      "reserva": false,
+      "url": "https://web.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Administrativo_2019/CUESTIONARIO_2o_EXAMEN_ADMINISTRATIVO.pdf",
+      "archivo": "jerez_admin_2023_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Una vez analizado la documentación del expediente de contratación por Lola, y según dispone el artículo 63.3 de la Ley de Contratos del Sector Público, no será necesaria la publicación en el perfil de contratante de:",
+    "opciones": {
+      "a": "El documento de aprobación del expediente.",
+      "b": "La memoria justificativa del contrato.",
+      "c": "El informe de la asesoría jurídica."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "lcsp",
+        "articulo": "63",
+        "apartado": "3",
+        "version_boe": "20171109"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E08"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "JEREZ-ADM-2023-E2-CASO",
+      "texto": "Lola ha aprobado las oposiciones en para la plaza de administrativo-a (C1) del Ayuntamiento de Jerez de la Frontera. Una vez que ha tomado posesión de su plaza en un Servicio Municipal de este Ayuntamiento, es invitada a desayunar con sus compañeros y compañeras. Su jefa inmediata le encomienda el seguimiento de las siguientes tareas: 1. Dª Teresa, presentó el 15 de enero de 2023 en la oficina atención a la ciudadanía del Ayuntamiento de Jerez de la Frontera una solicitud de información pública. El Ayuntamiento de Jerez de la Frontera, el 10 de febrero, remite, por correo certificado, al domicilio indicado en su solicitud, la resolución concediendo el acceso a la información requerida y adjuntando la documentación. El Servicio de Correos realiza sendos intentos de notificación, el 12 de febrero a las 14:30 horas, resultando infructuoso, y el 14 de febrero a las 16:00 horas, haciéndose cargo de la notificación D. Anacleto, padre de Dª Teresa. 2. Por otra parte en el Ayto. de Jerez de la Fra. ha adjudicado un contrato de servicios a la empresa GESTIONA S.L., por procedimiento abierto, tramitación ordinaria. Los importes son los siguientes: Presupuesto base de licitación (IVA excluido): 400.000 € Presupuesto base de licitación (IVA incluido): 484.000 € Valor estimado: 400.000 € Importe de adjudicación (IVA incluido): 450.000€. 3. D. Ismael, presentó, el 14 de febrero de 2023, en la Oficina de Atención a la Ciudadanía una reclamación patrimonial, porque iba paseando por la Calle Larga y debido al mal estado del acerado, tuvo una caída que le produjo la rotura del tobillo. En relación a este supuesto se plantean las siguientes cuestiones:"
+    },
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "lcsp art. 63.3.a",
+      "nivel": "normal",
+      "huella": "9ed1e2b5584635a4"
+    },
+    "explicacion": "Art. 63.3.a LCSP enumera la información mínima del perfil de contratante: memoria justificativa, aprobación del expediente, pliegos, etc. No incluye el informe de la asesoría jurídica."
+  },
+  {
+    "id": "OF-JEREZ-ADM-2023-E2-025",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez de la Frontera",
+      "plaza": "Administrativo/a (OEP 2019, turno libre)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "numero": 25,
+      "reserva": false,
+      "url": "https://web.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Administrativo_2019/CUESTIONARIO_2o_EXAMEN_ADMINISTRATIVO.pdf",
+      "archivo": "jerez_admin_2023_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 151 de la Ley de Contratos del Sector Público ¿en qué plazo debe publicarse la resolución de adjudicación del contrato con Gestión S.L., en el perfil del contratante?",
+    "opciones": {
+      "a": "10 días.",
+      "b": "20 días.",
+      "c": "15 días."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "lcsp",
+        "articulo": "151",
+        "apartado": "1",
+        "version_boe": "20171109"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E08"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "JEREZ-ADM-2023-E2-CASO",
+      "texto": "Lola ha aprobado las oposiciones en para la plaza de administrativo-a (C1) del Ayuntamiento de Jerez de la Frontera. Una vez que ha tomado posesión de su plaza en un Servicio Municipal de este Ayuntamiento, es invitada a desayunar con sus compañeros y compañeras. Su jefa inmediata le encomienda el seguimiento de las siguientes tareas: 1. Dª Teresa, presentó el 15 de enero de 2023 en la oficina atención a la ciudadanía del Ayuntamiento de Jerez de la Frontera una solicitud de información pública. El Ayuntamiento de Jerez de la Frontera, el 10 de febrero, remite, por correo certificado, al domicilio indicado en su solicitud, la resolución concediendo el acceso a la información requerida y adjuntando la documentación. El Servicio de Correos realiza sendos intentos de notificación, el 12 de febrero a las 14:30 horas, resultando infructuoso, y el 14 de febrero a las 16:00 horas, haciéndose cargo de la notificación D. Anacleto, padre de Dª Teresa. 2. Por otra parte en el Ayto. de Jerez de la Fra. ha adjudicado un contrato de servicios a la empresa GESTIONA S.L., por procedimiento abierto, tramitación ordinaria. Los importes son los siguientes: Presupuesto base de licitación (IVA excluido): 400.000 € Presupuesto base de licitación (IVA incluido): 484.000 € Valor estimado: 400.000 € Importe de adjudicación (IVA incluido): 450.000€. 3. D. Ismael, presentó, el 14 de febrero de 2023, en la Oficina de Atención a la Ciudadanía una reclamación patrimonial, porque iba paseando por la Calle Larga y debido al mal estado del acerado, tuvo una caída que le produjo la rotura del tobillo. En relación a este supuesto se plantean las siguientes cuestiones:"
+    },
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "lcsp art. 151.1",
+      "nivel": "normal",
+      "huella": "a06b422c23540b09"
+    },
+    "explicacion": "Art. 151.1 LCSP: la adjudicación se publica en el perfil de contratante en el plazo de 15 días."
+  },
+  {
+    "id": "OF-JEREZ-ADM-2023-E2-026",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez de la Frontera",
+      "plaza": "Administrativo/a (OEP 2019, turno libre)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "numero": 26,
+      "reserva": false,
+      "url": "https://web.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Administrativo_2019/CUESTIONARIO_2o_EXAMEN_ADMINISTRATIVO.pdf",
+      "archivo": "jerez_admin_2023_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Conforme al artículo 44 de la Ley de Contratos del Sector Público este contrato de servicios, es susceptible de recurso especial en materia de contratación pues tiene un valor estimado superior a:",
+    "opciones": {
+      "a": "200.000 euros.",
+      "b": "100.000 euros.",
+      "c": "300.000 euros."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "lcsp",
+        "articulo": "44",
+        "apartado": "1.a",
+        "version_boe": "20171109"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E08"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "JEREZ-ADM-2023-E2-CASO",
+      "texto": "Lola ha aprobado las oposiciones en para la plaza de administrativo-a (C1) del Ayuntamiento de Jerez de la Frontera. Una vez que ha tomado posesión de su plaza en un Servicio Municipal de este Ayuntamiento, es invitada a desayunar con sus compañeros y compañeras. Su jefa inmediata le encomienda el seguimiento de las siguientes tareas: 1. Dª Teresa, presentó el 15 de enero de 2023 en la oficina atención a la ciudadanía del Ayuntamiento de Jerez de la Frontera una solicitud de información pública. El Ayuntamiento de Jerez de la Frontera, el 10 de febrero, remite, por correo certificado, al domicilio indicado en su solicitud, la resolución concediendo el acceso a la información requerida y adjuntando la documentación. El Servicio de Correos realiza sendos intentos de notificación, el 12 de febrero a las 14:30 horas, resultando infructuoso, y el 14 de febrero a las 16:00 horas, haciéndose cargo de la notificación D. Anacleto, padre de Dª Teresa. 2. Por otra parte en el Ayto. de Jerez de la Fra. ha adjudicado un contrato de servicios a la empresa GESTIONA S.L., por procedimiento abierto, tramitación ordinaria. Los importes son los siguientes: Presupuesto base de licitación (IVA excluido): 400.000 € Presupuesto base de licitación (IVA incluido): 484.000 € Valor estimado: 400.000 € Importe de adjudicación (IVA incluido): 450.000€. 3. D. Ismael, presentó, el 14 de febrero de 2023, en la Oficina de Atención a la Ciudadanía una reclamación patrimonial, porque iba paseando por la Calle Larga y debido al mal estado del acerado, tuvo una caída que le produjo la rotura del tobillo. En relación a este supuesto se plantean las siguientes cuestiones:"
+    },
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "lcsp art. 44.1.a",
+      "nivel": "normal",
+      "huella": "568803ea63db2190"
+    },
+    "explicacion": "Art. 44.1.a LCSP: cabe recurso especial en servicios y suministros con valor estimado superior a 100.000 euros."
+  },
+  {
+    "id": "OF-JEREZ-ADM-2023-E2-027",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez de la Frontera",
+      "plaza": "Administrativo/a (OEP 2019, turno libre)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "numero": 27,
+      "reserva": false,
+      "url": "https://web.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Administrativo_2019/CUESTIONARIO_2o_EXAMEN_ADMINISTRATIVO.pdf",
+      "archivo": "jerez_admin_2023_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "De acuerdo con el artículo 36 de la Ley de Contratos del Sector Público, el contrato con Gestión S.L., se perfecciona:",
+    "opciones": {
+      "a": "Con su adjudicación.",
+      "b": "Con su formalización.",
+      "c": "Con la propuesta de adjudicación."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "lcsp",
+        "articulo": "36",
+        "apartado": "1",
+        "version_boe": "20171109"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E08"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "JEREZ-ADM-2023-E2-CASO",
+      "texto": "Lola ha aprobado las oposiciones en para la plaza de administrativo-a (C1) del Ayuntamiento de Jerez de la Frontera. Una vez que ha tomado posesión de su plaza en un Servicio Municipal de este Ayuntamiento, es invitada a desayunar con sus compañeros y compañeras. Su jefa inmediata le encomienda el seguimiento de las siguientes tareas: 1. Dª Teresa, presentó el 15 de enero de 2023 en la oficina atención a la ciudadanía del Ayuntamiento de Jerez de la Frontera una solicitud de información pública. El Ayuntamiento de Jerez de la Frontera, el 10 de febrero, remite, por correo certificado, al domicilio indicado en su solicitud, la resolución concediendo el acceso a la información requerida y adjuntando la documentación. El Servicio de Correos realiza sendos intentos de notificación, el 12 de febrero a las 14:30 horas, resultando infructuoso, y el 14 de febrero a las 16:00 horas, haciéndose cargo de la notificación D. Anacleto, padre de Dª Teresa. 2. Por otra parte en el Ayto. de Jerez de la Fra. ha adjudicado un contrato de servicios a la empresa GESTIONA S.L., por procedimiento abierto, tramitación ordinaria. Los importes son los siguientes: Presupuesto base de licitación (IVA excluido): 400.000 € Presupuesto base de licitación (IVA incluido): 484.000 € Valor estimado: 400.000 € Importe de adjudicación (IVA incluido): 450.000€. 3. D. Ismael, presentó, el 14 de febrero de 2023, en la Oficina de Atención a la Ciudadanía una reclamación patrimonial, porque iba paseando por la Calle Larga y debido al mal estado del acerado, tuvo una caída que le produjo la rotura del tobillo. En relación a este supuesto se plantean las siguientes cuestiones:"
+    },
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "lcsp art. 36.1",
+      "nivel": "normal",
+      "huella": "8e0d16163815a42f"
+    },
+    "explicacion": "Art. 36.1 LCSP: los contratos de los poderes adjudicadores se perfeccionan con su formalización."
+  },
+  {
+    "id": "OF-JEREZ-ADM-2023-E2-028",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez de la Frontera",
+      "plaza": "Administrativo/a (OEP 2019, turno libre)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "numero": 28,
+      "reserva": false,
+      "url": "https://web.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Administrativo_2019/CUESTIONARIO_2o_EXAMEN_ADMINISTRATIVO.pdf",
+      "archivo": "jerez_admin_2023_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "En el caso de que el contrato con Gestión S.L., hubiera sido calificado de urgente, el plazo de inicio de la ejecución del contrato no hubiera podido exceder de:",
+    "opciones": {
+      "a": "Quince días contados desde la perfección.",
+      "b": "Un mes contado desde la formalización.",
+      "c": "Veinte días contados desde la adjudicación."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "lcsp",
+        "articulo": "119",
+        "apartado": "2.c",
+        "version_boe": "20171109"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E08"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "JEREZ-ADM-2023-E2-CASO",
+      "texto": "Lola ha aprobado las oposiciones en para la plaza de administrativo-a (C1) del Ayuntamiento de Jerez de la Frontera. Una vez que ha tomado posesión de su plaza en un Servicio Municipal de este Ayuntamiento, es invitada a desayunar con sus compañeros y compañeras. Su jefa inmediata le encomienda el seguimiento de las siguientes tareas: 1. Dª Teresa, presentó el 15 de enero de 2023 en la oficina atención a la ciudadanía del Ayuntamiento de Jerez de la Frontera una solicitud de información pública. El Ayuntamiento de Jerez de la Frontera, el 10 de febrero, remite, por correo certificado, al domicilio indicado en su solicitud, la resolución concediendo el acceso a la información requerida y adjuntando la documentación. El Servicio de Correos realiza sendos intentos de notificación, el 12 de febrero a las 14:30 horas, resultando infructuoso, y el 14 de febrero a las 16:00 horas, haciéndose cargo de la notificación D. Anacleto, padre de Dª Teresa. 2. Por otra parte en el Ayto. de Jerez de la Fra. ha adjudicado un contrato de servicios a la empresa GESTIONA S.L., por procedimiento abierto, tramitación ordinaria. Los importes son los siguientes: Presupuesto base de licitación (IVA excluido): 400.000 € Presupuesto base de licitación (IVA incluido): 484.000 € Valor estimado: 400.000 € Importe de adjudicación (IVA incluido): 450.000€. 3. D. Ismael, presentó, el 14 de febrero de 2023, en la Oficina de Atención a la Ciudadanía una reclamación patrimonial, porque iba paseando por la Calle Larga y debido al mal estado del acerado, tuvo una caída que le produjo la rotura del tobillo. En relación a este supuesto se plantean las siguientes cuestiones:"
+    },
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "lcsp art. 119.2.c",
+      "nivel": "normal",
+      "huella": "da4e0673004b460b"
+    },
+    "explicacion": "Art. 119.2.c LCSP: en tramitación urgente el inicio de la ejecución no puede exceder de un mes desde la formalización."
+  },
+  {
+    "id": "OF-JEREZ-ADM-2023-E2-029",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez de la Frontera",
+      "plaza": "Administrativo/a (OEP 2019, turno libre)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "numero": 29,
+      "reserva": false,
+      "url": "https://web.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Administrativo_2019/CUESTIONARIO_2o_EXAMEN_ADMINISTRATIVO.pdf",
+      "archivo": "jerez_admin_2023_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según la Ley 7/1985, de 2 de abril, reguladora de las Bases del Régimen Local, el órgano competente para aprobar el expediente de contratación de servicios con la empresa Gestión S.L., es:",
+    "opciones": {
+      "a": "El Alcalde o Alcaldesa.",
+      "b": "El Pleno",
+      "c": "La Junta de Gobierno Local."
+    },
+    "correcta": null,
+    "referencias": [
+      {
+        "norma": "lcsp",
+        "articulo": "da2"
+      }
+    ],
+    "temas": {},
+    "estado": "anulada",
+    "caso": {
+      "id": "JEREZ-ADM-2023-E2-CASO",
+      "texto": "Lola ha aprobado las oposiciones en para la plaza de administrativo-a (C1) del Ayuntamiento de Jerez de la Frontera. Una vez que ha tomado posesión de su plaza en un Servicio Municipal de este Ayuntamiento, es invitada a desayunar con sus compañeros y compañeras. Su jefa inmediata le encomienda el seguimiento de las siguientes tareas: 1. Dª Teresa, presentó el 15 de enero de 2023 en la oficina atención a la ciudadanía del Ayuntamiento de Jerez de la Frontera una solicitud de información pública. El Ayuntamiento de Jerez de la Frontera, el 10 de febrero, remite, por correo certificado, al domicilio indicado en su solicitud, la resolución concediendo el acceso a la información requerida y adjuntando la documentación. El Servicio de Correos realiza sendos intentos de notificación, el 12 de febrero a las 14:30 horas, resultando infructuoso, y el 14 de febrero a las 16:00 horas, haciéndose cargo de la notificación D. Anacleto, padre de Dª Teresa. 2. Por otra parte en el Ayto. de Jerez de la Fra. ha adjudicado un contrato de servicios a la empresa GESTIONA S.L., por procedimiento abierto, tramitación ordinaria. Los importes son los siguientes: Presupuesto base de licitación (IVA excluido): 400.000 € Presupuesto base de licitación (IVA incluido): 484.000 € Valor estimado: 400.000 € Importe de adjudicación (IVA incluido): 450.000€. 3. D. Ismael, presentó, el 14 de febrero de 2023, en la Oficina de Atención a la Ciudadanía una reclamación patrimonial, porque iba paseando por la Calle Larga y debido al mal estado del acerado, tuvo una caída que le produjo la rotura del tobillo. En relación a este supuesto se plantean las siguientes cuestiones:"
+    },
+    "notas": "ANULADA por el tribunal: la plantilla provisional daba c) y la definitiva deja la celda en rojo. No hay resolucion de alegaciones del ej. 2 en fuentes. No se usa en el banco de estudio."
+  },
+  {
+    "id": "OF-JEREZ-ADM-2023-E2-030",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez de la Frontera",
+      "plaza": "Administrativo/a (OEP 2019, turno libre)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "numero": 30,
+      "reserva": false,
+      "url": "https://web.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Administrativo_2019/CUESTIONARIO_2o_EXAMEN_ADMINISTRATIVO.pdf",
+      "archivo": "jerez_admin_2023_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el art. 174 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, no son posibles los gastos plurianuales para sufragar:",
+    "opciones": {
+      "a": "Inversiones y transferencias de capital.",
+      "b": "Los demás contratos y los de suministro, de consultoría, de asistencia técnica y científica, de prestación de servicios, de ejecución de obras de mantenimiento y de arrendamiento de equipos no habituales de las entidades locales, que no puedan ser estipulados o resulten antieconómicos por un año.",
+      "c": "Arrendamiento de bienes muebles."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "trlrhl",
+        "articulo": "174",
+        "apartado": "2",
+        "version_boe": "20040309"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E09"
+      ],
+      "dipucadiz_admin": [
+        "E22"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "JEREZ-ADM-2023-E2-CASO",
+      "texto": "Lola ha aprobado las oposiciones en para la plaza de administrativo-a (C1) del Ayuntamiento de Jerez de la Frontera. Una vez que ha tomado posesión de su plaza en un Servicio Municipal de este Ayuntamiento, es invitada a desayunar con sus compañeros y compañeras. Su jefa inmediata le encomienda el seguimiento de las siguientes tareas: 1. Dª Teresa, presentó el 15 de enero de 2023 en la oficina atención a la ciudadanía del Ayuntamiento de Jerez de la Frontera una solicitud de información pública. El Ayuntamiento de Jerez de la Frontera, el 10 de febrero, remite, por correo certificado, al domicilio indicado en su solicitud, la resolución concediendo el acceso a la información requerida y adjuntando la documentación. El Servicio de Correos realiza sendos intentos de notificación, el 12 de febrero a las 14:30 horas, resultando infructuoso, y el 14 de febrero a las 16:00 horas, haciéndose cargo de la notificación D. Anacleto, padre de Dª Teresa. 2. Por otra parte en el Ayto. de Jerez de la Fra. ha adjudicado un contrato de servicios a la empresa GESTIONA S.L., por procedimiento abierto, tramitación ordinaria. Los importes son los siguientes: Presupuesto base de licitación (IVA excluido): 400.000 € Presupuesto base de licitación (IVA incluido): 484.000 € Valor estimado: 400.000 € Importe de adjudicación (IVA incluido): 450.000€. 3. D. Ismael, presentó, el 14 de febrero de 2023, en la Oficina de Atención a la Ciudadanía una reclamación patrimonial, porque iba paseando por la Calle Larga y debido al mal estado del acerado, tuvo una caída que le produjo la rotura del tobillo. En relación a este supuesto se plantean las siguientes cuestiones:"
+    },
+    "notas": "El art. 174.2 TRLRHL permite gastos plurianuales para arrendamientos de bienes inmuebles (c), no de bienes muebles; la clave oficial c) (muebles) es la opcion excluida.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "trlrhl art. 174.2",
+      "nivel": "normal",
+      "huella": "2d90aa937859a241"
+    },
+    "explicacion": "Art. 174.2 TRLRHL: se admiten gastos plurianuales para inversiones, ciertos contratos (b) y arrendamientos de bienes inmuebles (c). Los arrendamientos de bienes muebles no están previstos."
+  },
+  {
+    "id": "OF-JEREZ-ADM-2023-E2-031",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez de la Frontera",
+      "plaza": "Administrativo/a (OEP 2019, turno libre)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "numero": 31,
+      "reserva": false,
+      "url": "https://web.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Administrativo_2019/CUESTIONARIO_2o_EXAMEN_ADMINISTRATIVO.pdf",
+      "archivo": "jerez_admin_2023_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "En relación con la reclamación presentada por D. Ismael, ¿cuál es la normativa por la que se rigen los expedientes de Reclamación Patrimonial?:",
+    "opciones": {
+      "a": "Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.",
+      "b": "Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.",
+      "c": "Ambas son correctas."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley40-2015",
+        "articulo": "32",
+        "version_boe": "20151002"
+      },
+      {
+        "norma": "ley39-2015",
+        "articulo": "91",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E11",
+        "E08"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "JEREZ-ADM-2023-E2-CASO",
+      "texto": "Lola ha aprobado las oposiciones en para la plaza de administrativo-a (C1) del Ayuntamiento de Jerez de la Frontera. Una vez que ha tomado posesión de su plaza en un Servicio Municipal de este Ayuntamiento, es invitada a desayunar con sus compañeros y compañeras. Su jefa inmediata le encomienda el seguimiento de las siguientes tareas: 1. Dª Teresa, presentó el 15 de enero de 2023 en la oficina atención a la ciudadanía del Ayuntamiento de Jerez de la Frontera una solicitud de información pública. El Ayuntamiento de Jerez de la Frontera, el 10 de febrero, remite, por correo certificado, al domicilio indicado en su solicitud, la resolución concediendo el acceso a la información requerida y adjuntando la documentación. El Servicio de Correos realiza sendos intentos de notificación, el 12 de febrero a las 14:30 horas, resultando infructuoso, y el 14 de febrero a las 16:00 horas, haciéndose cargo de la notificación D. Anacleto, padre de Dª Teresa. 2. Por otra parte en el Ayto. de Jerez de la Fra. ha adjudicado un contrato de servicios a la empresa GESTIONA S.L., por procedimiento abierto, tramitación ordinaria. Los importes son los siguientes: Presupuesto base de licitación (IVA excluido): 400.000 € Presupuesto base de licitación (IVA incluido): 484.000 € Valor estimado: 400.000 € Importe de adjudicación (IVA incluido): 450.000€. 3. D. Ismael, presentó, el 14 de febrero de 2023, en la Oficina de Atención a la Ciudadanía una reclamación patrimonial, porque iba paseando por la Calle Larga y debido al mal estado del acerado, tuvo una caída que le produjo la rotura del tobillo. En relación a este supuesto se plantean las siguientes cuestiones:"
+    },
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "ley39-2015 art. 91; ley40-2015 arts. 32 y ss.",
+      "nivel": "normal",
+      "huella": "9868b4736db6fb81"
+    },
+    "explicacion": "La reclamación de responsabilidad patrimonial se rige por la Ley 40/2015 (régimen sustantivo) y la Ley 39/2015 (procedimiento, art. 91)."
+  },
+  {
+    "id": "OF-JEREZ-ADM-2023-E2-032",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez de la Frontera",
+      "plaza": "Administrativo/a (OEP 2019, turno libre)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "numero": 32,
+      "reserva": false,
+      "url": "https://web.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Administrativo_2019/CUESTIONARIO_2o_EXAMEN_ADMINISTRATIVO.pdf",
+      "archivo": "jerez_admin_2023_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "D. Ismael no ha recibido ninguna notificación sobre su reclamación, ¿cuándo opera el silencio negativo en los expedientes de Reclamación Patrimonial?:",
+    "opciones": {
+      "a": "Transcurridos 6 meses desde que se inició el procedimiento sin que haya recaído y notificado resolución expresa.",
+      "b": "Transcurridos 3 meses desde que se inició el procedimiento sin que haya recaído y notificado resolución expresa.",
+      "c": "Transcurridos 2 meses desde que se inició el procedimiento sin que haya recaído y notificado resolución expresa."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "91",
+        "apartado": "3",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E08",
+        "E11"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "JEREZ-ADM-2023-E2-CASO",
+      "texto": "Lola ha aprobado las oposiciones en para la plaza de administrativo-a (C1) del Ayuntamiento de Jerez de la Frontera. Una vez que ha tomado posesión de su plaza en un Servicio Municipal de este Ayuntamiento, es invitada a desayunar con sus compañeros y compañeras. Su jefa inmediata le encomienda el seguimiento de las siguientes tareas: 1. Dª Teresa, presentó el 15 de enero de 2023 en la oficina atención a la ciudadanía del Ayuntamiento de Jerez de la Frontera una solicitud de información pública. El Ayuntamiento de Jerez de la Frontera, el 10 de febrero, remite, por correo certificado, al domicilio indicado en su solicitud, la resolución concediendo el acceso a la información requerida y adjuntando la documentación. El Servicio de Correos realiza sendos intentos de notificación, el 12 de febrero a las 14:30 horas, resultando infructuoso, y el 14 de febrero a las 16:00 horas, haciéndose cargo de la notificación D. Anacleto, padre de Dª Teresa. 2. Por otra parte en el Ayto. de Jerez de la Fra. ha adjudicado un contrato de servicios a la empresa GESTIONA S.L., por procedimiento abierto, tramitación ordinaria. Los importes son los siguientes: Presupuesto base de licitación (IVA excluido): 400.000 € Presupuesto base de licitación (IVA incluido): 484.000 € Valor estimado: 400.000 € Importe de adjudicación (IVA incluido): 450.000€. 3. D. Ismael, presentó, el 14 de febrero de 2023, en la Oficina de Atención a la Ciudadanía una reclamación patrimonial, porque iba paseando por la Calle Larga y debido al mal estado del acerado, tuvo una caída que le produjo la rotura del tobillo. En relación a este supuesto se plantean las siguientes cuestiones:"
+    },
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "ley39-2015 art. 91.3",
+      "nivel": "normal",
+      "huella": "e7824971571be101"
+    },
+    "explicacion": "Art. 91.3 Ley 39/2015: transcurridos seis meses desde el inicio sin resolución notificada, puede entenderse desestimada la reclamación."
+  },
+  {
+    "id": "OF-JEREZ-ADM-2023-E2-033",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez de la Frontera",
+      "plaza": "Administrativo/a (OEP 2019, turno libre)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "numero": 33,
+      "reserva": false,
+      "url": "https://web.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Administrativo_2019/CUESTIONARIO_2o_EXAMEN_ADMINISTRATIVO.pdf",
+      "archivo": "jerez_admin_2023_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Contra la desestimación presunta de la solicitud de indemnización por Reclamación Patrimonial, presentada por D. Ismael, ¿qué tipo de recursos se pueden interponer en vía administrativa?:",
+    "opciones": {
+      "a": "Recurso de alzada.",
+      "b": "Recurso extraordinario de revisión.",
+      "c": "Recurso potestativo de reposición."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "123",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E06"
+      ],
+      "dipucadiz_admin": [
+        "E09"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "JEREZ-ADM-2023-E2-CASO",
+      "texto": "Lola ha aprobado las oposiciones en para la plaza de administrativo-a (C1) del Ayuntamiento de Jerez de la Frontera. Una vez que ha tomado posesión de su plaza en un Servicio Municipal de este Ayuntamiento, es invitada a desayunar con sus compañeros y compañeras. Su jefa inmediata le encomienda el seguimiento de las siguientes tareas: 1. Dª Teresa, presentó el 15 de enero de 2023 en la oficina atención a la ciudadanía del Ayuntamiento de Jerez de la Frontera una solicitud de información pública. El Ayuntamiento de Jerez de la Frontera, el 10 de febrero, remite, por correo certificado, al domicilio indicado en su solicitud, la resolución concediendo el acceso a la información requerida y adjuntando la documentación. El Servicio de Correos realiza sendos intentos de notificación, el 12 de febrero a las 14:30 horas, resultando infructuoso, y el 14 de febrero a las 16:00 horas, haciéndose cargo de la notificación D. Anacleto, padre de Dª Teresa. 2. Por otra parte en el Ayto. de Jerez de la Fra. ha adjudicado un contrato de servicios a la empresa GESTIONA S.L., por procedimiento abierto, tramitación ordinaria. Los importes son los siguientes: Presupuesto base de licitación (IVA excluido): 400.000 € Presupuesto base de licitación (IVA incluido): 484.000 € Valor estimado: 400.000 € Importe de adjudicación (IVA incluido): 450.000€. 3. D. Ismael, presentó, el 14 de febrero de 2023, en la Oficina de Atención a la Ciudadanía una reclamación patrimonial, porque iba paseando por la Calle Larga y debido al mal estado del acerado, tuvo una caída que le produjo la rotura del tobillo. En relación a este supuesto se plantean las siguientes cuestiones:"
+    },
+    "notas": "Para el verificador: contra la desestimacion presunta el recurso potestativo en via administrativa es el de reposicion cuando el acto pone fin a la via administrativa; clave oficial c).",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "ley39-2015 art. 123.1; lbrl art. 52",
+      "nivel": "normal",
+      "huella": "d6c420f275c27229"
+    },
+    "explicacion": "Los actos de Alcalde, Pleno y Junta de Gobierno ponen fin a la vía administrativa (art. 52.2 LBRL), por lo que cabe reposición potestativa (art. 123 Ley 39/2015), no alzada."
+  },
+  {
+    "id": "OF-JEREZ-ADM-2023-E2-034",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez de la Frontera",
+      "plaza": "Administrativo/a (OEP 2019, turno libre)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "numero": 34,
+      "reserva": false,
+      "url": "https://web.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Administrativo_2019/CUESTIONARIO_2o_EXAMEN_ADMINISTRATIVO.pdf",
+      "archivo": "jerez_admin_2023_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Sí D. Ismael opta por acudir directamente a la vía contenciosa-administrativa para impugnar el citado recurso, ¿cuál es el plazo para la interposición del pertinente recurso?:",
+    "opciones": {
+      "a": "3 meses de conformidad con el art. 46.1 de la Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa (LJCA).",
+      "b": "6 meses de conformidad con el art. 46.1 de la Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa (LJCA).",
+      "c": "2 meses de conformidad con el art. 46.1 de la Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-administrativa (LJCA)."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ljca",
+        "articulo": "46",
+        "apartado": "1",
+        "version_boe": "19980714"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E06"
+      ],
+      "dipucadiz_admin": [
+        "E21"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "JEREZ-ADM-2023-E2-CASO",
+      "texto": "Lola ha aprobado las oposiciones en para la plaza de administrativo-a (C1) del Ayuntamiento de Jerez de la Frontera. Una vez que ha tomado posesión de su plaza en un Servicio Municipal de este Ayuntamiento, es invitada a desayunar con sus compañeros y compañeras. Su jefa inmediata le encomienda el seguimiento de las siguientes tareas: 1. Dª Teresa, presentó el 15 de enero de 2023 en la oficina atención a la ciudadanía del Ayuntamiento de Jerez de la Frontera una solicitud de información pública. El Ayuntamiento de Jerez de la Frontera, el 10 de febrero, remite, por correo certificado, al domicilio indicado en su solicitud, la resolución concediendo el acceso a la información requerida y adjuntando la documentación. El Servicio de Correos realiza sendos intentos de notificación, el 12 de febrero a las 14:30 horas, resultando infructuoso, y el 14 de febrero a las 16:00 horas, haciéndose cargo de la notificación D. Anacleto, padre de Dª Teresa. 2. Por otra parte en el Ayto. de Jerez de la Fra. ha adjudicado un contrato de servicios a la empresa GESTIONA S.L., por procedimiento abierto, tramitación ordinaria. Los importes son los siguientes: Presupuesto base de licitación (IVA excluido): 400.000 € Presupuesto base de licitación (IVA incluido): 484.000 € Valor estimado: 400.000 € Importe de adjudicación (IVA incluido): 450.000€. 3. D. Ismael, presentó, el 14 de febrero de 2023, en la Oficina de Atención a la Ciudadanía una reclamación patrimonial, porque iba paseando por la Calle Larga y debido al mal estado del acerado, tuvo una caída que le produjo la rotura del tobillo. En relación a este supuesto se plantean las siguientes cuestiones:"
+    },
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "ljca art. 46.1",
+      "nivel": "normal",
+      "huella": "2347ed72a0ea238f"
+    },
+    "explicacion": "Art. 46.1 LJCA: si el acto no es expreso (silencio), el plazo para recurrir es de seis meses desde que se produce el acto presunto."
+  },
+  {
+    "id": "OF-JEREZ-ADM-2023-E2-035",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez de la Frontera",
+      "plaza": "Administrativo/a (OEP 2019, turno libre)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "numero": 35,
+      "reserva": false,
+      "url": "https://web.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Administrativo_2019/CUESTIONARIO_2o_EXAMEN_ADMINISTRATIVO.pdf",
+      "archivo": "jerez_admin_2023_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "La finalización del plazo de resolución y notificación sin que la misma se haya producido, ¿exime al Ayuntamiento de Jerez de su obligación de resolver expresamente?:",
+    "opciones": {
+      "a": "Sí, siempre que hayan transcurridos 6 meses desde que se inició el procedimiento.",
+      "b": "No, el Ayuntamiento de Jerez está obligado a resolver siempre.",
+      "c": "Ninguna de las anteriores es correcta."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "21",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E08"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "JEREZ-ADM-2023-E2-CASO",
+      "texto": "Lola ha aprobado las oposiciones en para la plaza de administrativo-a (C1) del Ayuntamiento de Jerez de la Frontera. Una vez que ha tomado posesión de su plaza en un Servicio Municipal de este Ayuntamiento, es invitada a desayunar con sus compañeros y compañeras. Su jefa inmediata le encomienda el seguimiento de las siguientes tareas: 1. Dª Teresa, presentó el 15 de enero de 2023 en la oficina atención a la ciudadanía del Ayuntamiento de Jerez de la Frontera una solicitud de información pública. El Ayuntamiento de Jerez de la Frontera, el 10 de febrero, remite, por correo certificado, al domicilio indicado en su solicitud, la resolución concediendo el acceso a la información requerida y adjuntando la documentación. El Servicio de Correos realiza sendos intentos de notificación, el 12 de febrero a las 14:30 horas, resultando infructuoso, y el 14 de febrero a las 16:00 horas, haciéndose cargo de la notificación D. Anacleto, padre de Dª Teresa. 2. Por otra parte en el Ayto. de Jerez de la Fra. ha adjudicado un contrato de servicios a la empresa GESTIONA S.L., por procedimiento abierto, tramitación ordinaria. Los importes son los siguientes: Presupuesto base de licitación (IVA excluido): 400.000 € Presupuesto base de licitación (IVA incluido): 484.000 € Valor estimado: 400.000 € Importe de adjudicación (IVA incluido): 450.000€. 3. D. Ismael, presentó, el 14 de febrero de 2023, en la Oficina de Atención a la Ciudadanía una reclamación patrimonial, porque iba paseando por la Calle Larga y debido al mal estado del acerado, tuvo una caída que le produjo la rotura del tobillo. En relación a este supuesto se plantean las siguientes cuestiones:"
+    },
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "ley39-2015 art. 21.1",
+      "nivel": "normal",
+      "huella": "198f2e81b5eaef50"
+    },
+    "explicacion": "Art. 21.1 Ley 39/2015: la Administración está obligada a dictar resolución expresa en todo caso."
+  },
+  {
+    "id": "OF-JEREZ-ADM-2023-E2-036",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez de la Frontera",
+      "plaza": "Administrativo/a (OEP 2019, turno libre)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "numero": 36,
+      "reserva": false,
+      "url": "https://web.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Administrativo_2019/CUESTIONARIO_2o_EXAMEN_ADMINISTRATIVO.pdf",
+      "archivo": "jerez_admin_2023_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "En el caso de desestimación de la reclamación interpuesta por D. Ismael, por silencio administrativo, la resolución expresa posterior adoptada por el Ayuntamiento, ¿deberá estar vinculada al sentido del silencio?:",
+    "opciones": {
+      "a": "Si, debe estar vinculada al sentido negativo del silencio.",
+      "b": "Si, debe estar vinculada y confirmar el sentido negativo del silencio.",
+      "c": "No, la resolución expresa posterior, se adoptará por el Ayuntamiento de Jerez, sin vinculación alguna al sentido del silencio."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "24",
+        "apartado": "3.b",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E08"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "JEREZ-ADM-2023-E2-CASO",
+      "texto": "Lola ha aprobado las oposiciones en para la plaza de administrativo-a (C1) del Ayuntamiento de Jerez de la Frontera. Una vez que ha tomado posesión de su plaza en un Servicio Municipal de este Ayuntamiento, es invitada a desayunar con sus compañeros y compañeras. Su jefa inmediata le encomienda el seguimiento de las siguientes tareas: 1. Dª Teresa, presentó el 15 de enero de 2023 en la oficina atención a la ciudadanía del Ayuntamiento de Jerez de la Frontera una solicitud de información pública. El Ayuntamiento de Jerez de la Frontera, el 10 de febrero, remite, por correo certificado, al domicilio indicado en su solicitud, la resolución concediendo el acceso a la información requerida y adjuntando la documentación. El Servicio de Correos realiza sendos intentos de notificación, el 12 de febrero a las 14:30 horas, resultando infructuoso, y el 14 de febrero a las 16:00 horas, haciéndose cargo de la notificación D. Anacleto, padre de Dª Teresa. 2. Por otra parte en el Ayto. de Jerez de la Fra. ha adjudicado un contrato de servicios a la empresa GESTIONA S.L., por procedimiento abierto, tramitación ordinaria. Los importes son los siguientes: Presupuesto base de licitación (IVA excluido): 400.000 € Presupuesto base de licitación (IVA incluido): 484.000 € Valor estimado: 400.000 € Importe de adjudicación (IVA incluido): 450.000€. 3. D. Ismael, presentó, el 14 de febrero de 2023, en la Oficina de Atención a la Ciudadanía una reclamación patrimonial, porque iba paseando por la Calle Larga y debido al mal estado del acerado, tuvo una caída que le produjo la rotura del tobillo. En relación a este supuesto se plantean las siguientes cuestiones:"
+    },
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "ley39-2015 art. 24.3.b",
+      "nivel": "normal",
+      "huella": "de11a4ece4b10593"
+    },
+    "explicacion": "Art. 24.3.b Ley 39/2015: en silencio desestimatorio, la resolución expresa posterior se adopta sin vinculación alguna al sentido del silencio."
+  },
+  {
+    "id": "OF-JEREZ-ADM-2023-E2-037",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez de la Frontera",
+      "plaza": "Administrativo/a (OEP 2019, turno libre)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "numero": 37,
+      "reserva": false,
+      "url": "https://web.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Administrativo_2019/CUESTIONARIO_2o_EXAMEN_ADMINISTRATIVO.pdf",
+      "archivo": "jerez_admin_2023_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "La rotura del tobillo, alegada en la solicitud de Reclamación Patrimonial presentada por D. Ismael, según la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, ¿qué requisitos debe cumplir?:",
+    "opciones": {
+      "a": "El daño alegado habrá de ser efectivo, evaluable económicamente e individualizado con relación a una persona o grupo de personas.",
+      "b": "El daño alegado habrá de ser real, evaluable económicamente e individualizado con relación a una persona o grupo de personas.",
+      "c": "El daño alegado habrá de ser visible, evaluable económicamente e individualizado con relación a una persona o grupo de personas."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley40-2015",
+        "articulo": "32",
+        "apartado": "2",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E11"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "JEREZ-ADM-2023-E2-CASO",
+      "texto": "Lola ha aprobado las oposiciones en para la plaza de administrativo-a (C1) del Ayuntamiento de Jerez de la Frontera. Una vez que ha tomado posesión de su plaza en un Servicio Municipal de este Ayuntamiento, es invitada a desayunar con sus compañeros y compañeras. Su jefa inmediata le encomienda el seguimiento de las siguientes tareas: 1. Dª Teresa, presentó el 15 de enero de 2023 en la oficina atención a la ciudadanía del Ayuntamiento de Jerez de la Frontera una solicitud de información pública. El Ayuntamiento de Jerez de la Frontera, el 10 de febrero, remite, por correo certificado, al domicilio indicado en su solicitud, la resolución concediendo el acceso a la información requerida y adjuntando la documentación. El Servicio de Correos realiza sendos intentos de notificación, el 12 de febrero a las 14:30 horas, resultando infructuoso, y el 14 de febrero a las 16:00 horas, haciéndose cargo de la notificación D. Anacleto, padre de Dª Teresa. 2. Por otra parte en el Ayto. de Jerez de la Fra. ha adjudicado un contrato de servicios a la empresa GESTIONA S.L., por procedimiento abierto, tramitación ordinaria. Los importes son los siguientes: Presupuesto base de licitación (IVA excluido): 400.000 € Presupuesto base de licitación (IVA incluido): 484.000 € Valor estimado: 400.000 € Importe de adjudicación (IVA incluido): 450.000€. 3. D. Ismael, presentó, el 14 de febrero de 2023, en la Oficina de Atención a la Ciudadanía una reclamación patrimonial, porque iba paseando por la Calle Larga y debido al mal estado del acerado, tuvo una caída que le produjo la rotura del tobillo. En relación a este supuesto se plantean las siguientes cuestiones:"
+    },
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "ley40-2015 art. 32.2",
+      "nivel": "normal",
+      "huella": "683742ddca7a1aea"
+    },
+    "explicacion": "Art. 32.2 Ley 40/2015: el daño debe ser efectivo, evaluable económicamente e individualizado respecto de una persona o grupo de personas."
+  },
+  {
+    "id": "OF-JEREZ-ADM-2023-E2-038",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez de la Frontera",
+      "plaza": "Administrativo/a (OEP 2019, turno libre)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "numero": 38,
+      "reserva": false,
+      "url": "https://web.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Administrativo_2019/CUESTIONARIO_2o_EXAMEN_ADMINISTRATIVO.pdf",
+      "archivo": "jerez_admin_2023_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Cómo se calcula la cuantía de la indemnización derivada de la Reclamación Patrimonial presentada por D. Ismael?:",
+    "opciones": {
+      "a": "La cuantía de la indemnización se calculará con referencia al día en que la lesión efectivamente se produjo, sin perjuicio de su actualización a la fecha en que se ponga fin al procedimiento.",
+      "b": "La cuantía de la indemnización se calculará con referencia al día en se ponga fin al procedimiento.",
+      "c": "La cuantía de la indemnización se calculará con referencia al día en que la lesión efectivamente se produjo, dando por finalizado el procedimiento."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley40-2015",
+        "articulo": "34",
+        "apartado": "3",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E11"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "JEREZ-ADM-2023-E2-CASO",
+      "texto": "Lola ha aprobado las oposiciones en para la plaza de administrativo-a (C1) del Ayuntamiento de Jerez de la Frontera. Una vez que ha tomado posesión de su plaza en un Servicio Municipal de este Ayuntamiento, es invitada a desayunar con sus compañeros y compañeras. Su jefa inmediata le encomienda el seguimiento de las siguientes tareas: 1. Dª Teresa, presentó el 15 de enero de 2023 en la oficina atención a la ciudadanía del Ayuntamiento de Jerez de la Frontera una solicitud de información pública. El Ayuntamiento de Jerez de la Frontera, el 10 de febrero, remite, por correo certificado, al domicilio indicado en su solicitud, la resolución concediendo el acceso a la información requerida y adjuntando la documentación. El Servicio de Correos realiza sendos intentos de notificación, el 12 de febrero a las 14:30 horas, resultando infructuoso, y el 14 de febrero a las 16:00 horas, haciéndose cargo de la notificación D. Anacleto, padre de Dª Teresa. 2. Por otra parte en el Ayto. de Jerez de la Fra. ha adjudicado un contrato de servicios a la empresa GESTIONA S.L., por procedimiento abierto, tramitación ordinaria. Los importes son los siguientes: Presupuesto base de licitación (IVA excluido): 400.000 € Presupuesto base de licitación (IVA incluido): 484.000 € Valor estimado: 400.000 € Importe de adjudicación (IVA incluido): 450.000€. 3. D. Ismael, presentó, el 14 de febrero de 2023, en la Oficina de Atención a la Ciudadanía una reclamación patrimonial, porque iba paseando por la Calle Larga y debido al mal estado del acerado, tuvo una caída que le produjo la rotura del tobillo. En relación a este supuesto se plantean las siguientes cuestiones:"
+    },
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "ley40-2015 art. 34.3",
+      "nivel": "normal",
+      "huella": "04b0265d39bed4ec"
+    },
+    "explicacion": "Art. 34.3 Ley 40/2015: la cuantía se calcula con referencia al día en que se produjo la lesión, sin perjuicio de actualizarla al terminar el procedimiento."
+  },
+  {
+    "id": "OF-JEREZ-ADM-2023-E2-039",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez de la Frontera",
+      "plaza": "Administrativo/a (OEP 2019, turno libre)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "numero": 39,
+      "reserva": false,
+      "url": "https://web.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Administrativo_2019/CUESTIONARIO_2o_EXAMEN_ADMINISTRATIVO.pdf",
+      "archivo": "jerez_admin_2023_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Sobre qué deberá pronunciarse la resolución de un expediente de Reclamación Patrimonial?:",
+    "opciones": {
+      "a": "Sobre la valoración del daño causado, la cuantía y el medio de indemnización, cuando proceda.",
+      "b": "Sobre la relación de causalidad entre el funcionamiento del sector público y la lesión producida.",
+      "c": "Todas son correctas."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "91",
+        "apartado": "2",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E08",
+        "E11"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "JEREZ-ADM-2023-E2-CASO",
+      "texto": "Lola ha aprobado las oposiciones en para la plaza de administrativo-a (C1) del Ayuntamiento de Jerez de la Frontera. Una vez que ha tomado posesión de su plaza en un Servicio Municipal de este Ayuntamiento, es invitada a desayunar con sus compañeros y compañeras. Su jefa inmediata le encomienda el seguimiento de las siguientes tareas: 1. Dª Teresa, presentó el 15 de enero de 2023 en la oficina atención a la ciudadanía del Ayuntamiento de Jerez de la Frontera una solicitud de información pública. El Ayuntamiento de Jerez de la Frontera, el 10 de febrero, remite, por correo certificado, al domicilio indicado en su solicitud, la resolución concediendo el acceso a la información requerida y adjuntando la documentación. El Servicio de Correos realiza sendos intentos de notificación, el 12 de febrero a las 14:30 horas, resultando infructuoso, y el 14 de febrero a las 16:00 horas, haciéndose cargo de la notificación D. Anacleto, padre de Dª Teresa. 2. Por otra parte en el Ayto. de Jerez de la Fra. ha adjudicado un contrato de servicios a la empresa GESTIONA S.L., por procedimiento abierto, tramitación ordinaria. Los importes son los siguientes: Presupuesto base de licitación (IVA excluido): 400.000 € Presupuesto base de licitación (IVA incluido): 484.000 € Valor estimado: 400.000 € Importe de adjudicación (IVA incluido): 450.000€. 3. D. Ismael, presentó, el 14 de febrero de 2023, en la Oficina de Atención a la Ciudadanía una reclamación patrimonial, porque iba paseando por la Calle Larga y debido al mal estado del acerado, tuvo una caída que le produjo la rotura del tobillo. En relación a este supuesto se plantean las siguientes cuestiones:"
+    },
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "ley39-2015 art. 91.2",
+      "nivel": "normal",
+      "huella": "00825872290c98ea"
+    },
+    "explicacion": "Art. 91.2 Ley 39/2015: la resolución debe pronunciarse sobre la relación de causalidad, la valoración del daño, la cuantía y el modo de indemnización. Todas son correctas."
+  },
+  {
+    "id": "OF-JEREZ-ADM-2023-E2-040",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez de la Frontera",
+      "plaza": "Administrativo/a (OEP 2019, turno libre)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "numero": 40,
+      "reserva": false,
+      "url": "https://web.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Administrativo_2019/CUESTIONARIO_2o_EXAMEN_ADMINISTRATIVO.pdf",
+      "archivo": "jerez_admin_2023_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Cuál es el órgano competente para dictar la resolución de un expediente de reclamación patrimonial?:",
+    "opciones": {
+      "a": "El Pleno",
+      "b": "El Alcalde o Alcaldesa.",
+      "c": "La Junta de Gobierno Local."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "21",
+        "apartado": "1",
+        "version_boe": "20071031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C07"
+      ],
+      "dipucadiz_admin": [
+        "C08",
+        "E20",
+        "E11"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "JEREZ-ADM-2023-E2-CASO",
+      "texto": "Lola ha aprobado las oposiciones en para la plaza de administrativo-a (C1) del Ayuntamiento de Jerez de la Frontera. Una vez que ha tomado posesión de su plaza en un Servicio Municipal de este Ayuntamiento, es invitada a desayunar con sus compañeros y compañeras. Su jefa inmediata le encomienda el seguimiento de las siguientes tareas: 1. Dª Teresa, presentó el 15 de enero de 2023 en la oficina atención a la ciudadanía del Ayuntamiento de Jerez de la Frontera una solicitud de información pública. El Ayuntamiento de Jerez de la Frontera, el 10 de febrero, remite, por correo certificado, al domicilio indicado en su solicitud, la resolución concediendo el acceso a la información requerida y adjuntando la documentación. El Servicio de Correos realiza sendos intentos de notificación, el 12 de febrero a las 14:30 horas, resultando infructuoso, y el 14 de febrero a las 16:00 horas, haciéndose cargo de la notificación D. Anacleto, padre de Dª Teresa. 2. Por otra parte en el Ayto. de Jerez de la Fra. ha adjudicado un contrato de servicios a la empresa GESTIONA S.L., por procedimiento abierto, tramitación ordinaria. Los importes son los siguientes: Presupuesto base de licitación (IVA excluido): 400.000 € Presupuesto base de licitación (IVA incluido): 484.000 € Valor estimado: 400.000 € Importe de adjudicación (IVA incluido): 450.000€. 3. D. Ismael, presentó, el 14 de febrero de 2023, en la Oficina de Atención a la Ciudadanía una reclamación patrimonial, porque iba paseando por la Calle Larga y debido al mal estado del acerado, tuvo una caída que le produjo la rotura del tobillo. En relación a este supuesto se plantean las siguientes cuestiones:"
+    },
+    "notas": "Sin referencia: la competencia depende de la organizacion y delegaciones del Ayuntamiento de Jerez (LBRL Titulo X y normas municipales). No verificable con las fuentes actuales.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "lbrl art. 21.1.s; art. 124.4.ñ",
+      "nivel": "normal",
+      "huella": "8ae6d88a12dfbc4c"
+    },
+    "explicacion": "En ausencia de atribución a otro órgano, la competencia residual corresponde al Alcalde (art. 21.1.s LBRL; art. 124.4.ñ en gran población)."
+  },
+  {
+    "id": "OF-JEREZ-ADM-2023-E2-R001",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez de la Frontera",
+      "plaza": "Administrativo/a (OEP 2019, turno libre)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "numero": 1,
+      "reserva": true,
+      "url": "https://web.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Administrativo_2019/CUESTIONARIO_2o_EXAMEN_ADMINISTRATIVO.pdf",
+      "archivo": "jerez_admin_2023_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El derecho de acceso a la Información Pública solicitado por Dña. Teresa, es:",
+    "opciones": {
+      "a": "El derecho que tienen todas las personas a acceder a la información pública.",
+      "b": "El derecho de la persona interesada de dirigirse al responsable del tratamiento para conocer si está tratando o no sus datos de carácter personal.",
+      "c": "El derecho que tiene el Ayuntamiento de Jerez a publicar la información relativa al presupuesto municipal."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley19-2013",
+        "articulo": "12",
+        "version_boe": "20131210"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E28"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "JEREZ-ADM-2023-E2-CASO",
+      "texto": "Lola ha aprobado las oposiciones en para la plaza de administrativo-a (C1) del Ayuntamiento de Jerez de la Frontera. Una vez que ha tomado posesión de su plaza en un Servicio Municipal de este Ayuntamiento, es invitada a desayunar con sus compañeros y compañeras. Su jefa inmediata le encomienda el seguimiento de las siguientes tareas: 1. Dª Teresa, presentó el 15 de enero de 2023 en la oficina atención a la ciudadanía del Ayuntamiento de Jerez de la Frontera una solicitud de información pública. El Ayuntamiento de Jerez de la Frontera, el 10 de febrero, remite, por correo certificado, al domicilio indicado en su solicitud, la resolución concediendo el acceso a la información requerida y adjuntando la documentación. El Servicio de Correos realiza sendos intentos de notificación, el 12 de febrero a las 14:30 horas, resultando infructuoso, y el 14 de febrero a las 16:00 horas, haciéndose cargo de la notificación D. Anacleto, padre de Dª Teresa. 2. Por otra parte en el Ayto. de Jerez de la Fra. ha adjudicado un contrato de servicios a la empresa GESTIONA S.L., por procedimiento abierto, tramitación ordinaria. Los importes son los siguientes: Presupuesto base de licitación (IVA excluido): 400.000 € Presupuesto base de licitación (IVA incluido): 484.000 € Valor estimado: 400.000 € Importe de adjudicación (IVA incluido): 450.000€. 3. D. Ismael, presentó, el 14 de febrero de 2023, en la Oficina de Atención a la Ciudadanía una reclamación patrimonial, porque iba paseando por la Calle Larga y debido al mal estado del acerado, tuvo una caída que le produjo la rotura del tobillo. En relación a este supuesto se plantean las siguientes cuestiones:"
+    },
+    "notas": "Pasa a ser evaluable si se anula la pregunta 9 (reserva marcada en verde en la plantilla definitiva).",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "ley19-2013 art. 12",
+      "nivel": "normal",
+      "huella": "9c427d515d90e9a2"
+    },
+    "explicacion": "Art. 12 Ley 19/2013: todas las personas tienen derecho a acceder a la información pública."
+  },
+  {
+    "id": "OF-JEREZ-ADM-2023-E2-R002",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez de la Frontera",
+      "plaza": "Administrativo/a (OEP 2019, turno libre)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "numero": 2,
+      "reserva": true,
+      "url": "https://web.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Administrativo_2019/CUESTIONARIO_2o_EXAMEN_ADMINISTRATIVO.pdf",
+      "archivo": "jerez_admin_2023_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Maripaz, la jefa de Lola, tiene que jubilarse en breve, pero desea continuar ejerciendo su trabajo en el Ayuntamiento de Jerez, ¿con qué antelación a la fecha de su jubilación, debe presentar solicitud al órgano competente para la prolongación de la permanencia en la situación de servicio activo como funcionaria que presta sus servicios en el Ayuntamiento?:",
+    "opciones": {
+      "a": "Un mes.",
+      "b": "Dos meses.",
+      "c": "Seis meses."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "67",
+        "apartado": "3",
+        "version_boe": "20151031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E17"
+      ],
+      "dipucadiz_aux_44": [
+        "E02"
+      ]
+    },
+    "estado": "revisar",
+    "caso": {
+      "id": "JEREZ-ADM-2023-E2-CASO",
+      "texto": "Lola ha aprobado las oposiciones en para la plaza de administrativo-a (C1) del Ayuntamiento de Jerez de la Frontera. Una vez que ha tomado posesión de su plaza en un Servicio Municipal de este Ayuntamiento, es invitada a desayunar con sus compañeros y compañeras. Su jefa inmediata le encomienda el seguimiento de las siguientes tareas: 1. Dª Teresa, presentó el 15 de enero de 2023 en la oficina atención a la ciudadanía del Ayuntamiento de Jerez de la Frontera una solicitud de información pública. El Ayuntamiento de Jerez de la Frontera, el 10 de febrero, remite, por correo certificado, al domicilio indicado en su solicitud, la resolución concediendo el acceso a la información requerida y adjuntando la documentación. El Servicio de Correos realiza sendos intentos de notificación, el 12 de febrero a las 14:30 horas, resultando infructuoso, y el 14 de febrero a las 16:00 horas, haciéndose cargo de la notificación D. Anacleto, padre de Dª Teresa. 2. Por otra parte en el Ayto. de Jerez de la Fra. ha adjudicado un contrato de servicios a la empresa GESTIONA S.L., por procedimiento abierto, tramitación ordinaria. Los importes son los siguientes: Presupuesto base de licitación (IVA excluido): 400.000 € Presupuesto base de licitación (IVA incluido): 484.000 € Valor estimado: 400.000 € Importe de adjudicación (IVA incluido): 450.000€. 3. D. Ismael, presentó, el 14 de febrero de 2023, en la Oficina de Atención a la Ciudadanía una reclamación patrimonial, porque iba paseando por la Calle Larga y debido al mal estado del acerado, tuvo una caída que le produjo la rotura del tobillo. En relación a este supuesto se plantean las siguientes cuestiones:"
+    },
+    "notas": "Pasa a ser evaluable si se anula la pregunta 29 (reserva marcada en verde en la plantilla definitiva). Posible desajuste: el art. 67.3 TREBEP no fija plazo de antelacion para solicitar la prolongacion (remite a las leyes de funcion publica); no verificable con las fuentes actuales. Clave oficial b).",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "El art. 67.3 TREBEP (version 20151031) no fija plazo de antelacion para solicitar la prolongacion; remite a las leyes de funcion publica de desarrollo (no estan en fuentes/ y el enunciado no indica cual aplica a Jerez). La clave 'dos meses' no es comprobable con las fuentes; si no se incorpora la norma que lo establezca, procede rechazarla.",
+      "texto_comprobado": "trebep art. 67.3 (version 20151031)",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-JEREZ-ADM-2023-E2-R003",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez de la Frontera",
+      "plaza": "Administrativo/a (OEP 2019, turno libre)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "numero": 3,
+      "reserva": true,
+      "url": "https://web.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Administrativo_2019/CUESTIONARIO_2o_EXAMEN_ADMINISTRATIVO.pdf",
+      "archivo": "jerez_admin_2023_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el art. 101 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, en el contrato de servicios con Gestión S.L., el órgano de contratación ha tomado el importe total, sin incluir el IVA, pagadero según sus estimaciones, para calcular el:",
+    "opciones": {
+      "a": "Precio del contrato.",
+      "b": "El Presupuesto Base de Licitación.",
+      "c": "El Valor Estimado."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "lcsp",
+        "articulo": "101",
+        "version_boe": "20171109"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E08"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "JEREZ-ADM-2023-E2-CASO",
+      "texto": "Lola ha aprobado las oposiciones en para la plaza de administrativo-a (C1) del Ayuntamiento de Jerez de la Frontera. Una vez que ha tomado posesión de su plaza en un Servicio Municipal de este Ayuntamiento, es invitada a desayunar con sus compañeros y compañeras. Su jefa inmediata le encomienda el seguimiento de las siguientes tareas: 1. Dª Teresa, presentó el 15 de enero de 2023 en la oficina atención a la ciudadanía del Ayuntamiento de Jerez de la Frontera una solicitud de información pública. El Ayuntamiento de Jerez de la Frontera, el 10 de febrero, remite, por correo certificado, al domicilio indicado en su solicitud, la resolución concediendo el acceso a la información requerida y adjuntando la documentación. El Servicio de Correos realiza sendos intentos de notificación, el 12 de febrero a las 14:30 horas, resultando infructuoso, y el 14 de febrero a las 16:00 horas, haciéndose cargo de la notificación D. Anacleto, padre de Dª Teresa. 2. Por otra parte en el Ayto. de Jerez de la Fra. ha adjudicado un contrato de servicios a la empresa GESTIONA S.L., por procedimiento abierto, tramitación ordinaria. Los importes son los siguientes: Presupuesto base de licitación (IVA excluido): 400.000 € Presupuesto base de licitación (IVA incluido): 484.000 € Valor estimado: 400.000 € Importe de adjudicación (IVA incluido): 450.000€. 3. D. Ismael, presentó, el 14 de febrero de 2023, en la Oficina de Atención a la Ciudadanía una reclamación patrimonial, porque iba paseando por la Calle Larga y debido al mal estado del acerado, tuvo una caída que le produjo la rotura del tobillo. En relación a este supuesto se plantean las siguientes cuestiones:"
+    },
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "lcsp art. 101",
+      "nivel": "normal",
+      "huella": "d0bc24ee0061ea89"
+    },
+    "explicacion": "Art. 101 LCSP: el valor estimado es el importe total, sin IVA, pagadero según las estimaciones del órgano de contratación."
+  },
+  {
+    "id": "OF-JEREZ-ADM-2023-E2-R004",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez de la Frontera",
+      "plaza": "Administrativo/a (OEP 2019, turno libre)",
+      "anio": 2023,
+      "ejercicio": 2,
+      "numero": 4,
+      "reserva": true,
+      "url": "https://web.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Administrativo_2019/CUESTIONARIO_2o_EXAMEN_ADMINISTRATIVO.pdf",
+      "archivo": "jerez_admin_2023_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "La indemnización por la reclamación patrimonial, presentada por D. Ismael, ¿podrá sustituirse por una compensación en especie o ser abonada mediante pagos periódicos?:",
+    "opciones": {
+      "a": "Si, cuando resulte más adecuado para lograr la reparación debida y convenga al interés público, siempre que exista acuerdo con el interesado.",
+      "b": "Si, cuando resulte más adecuado para lograr la reparación debida y convenga al interés público.",
+      "c": "No, debe abonarse en un único pago."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley40-2015",
+        "articulo": "34",
+        "apartado": "4",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E11"
+      ]
+    },
+    "estado": "verificada",
+    "caso": {
+      "id": "JEREZ-ADM-2023-E2-CASO",
+      "texto": "Lola ha aprobado las oposiciones en para la plaza de administrativo-a (C1) del Ayuntamiento de Jerez de la Frontera. Una vez que ha tomado posesión de su plaza en un Servicio Municipal de este Ayuntamiento, es invitada a desayunar con sus compañeros y compañeras. Su jefa inmediata le encomienda el seguimiento de las siguientes tareas: 1. Dª Teresa, presentó el 15 de enero de 2023 en la oficina atención a la ciudadanía del Ayuntamiento de Jerez de la Frontera una solicitud de información pública. El Ayuntamiento de Jerez de la Frontera, el 10 de febrero, remite, por correo certificado, al domicilio indicado en su solicitud, la resolución concediendo el acceso a la información requerida y adjuntando la documentación. El Servicio de Correos realiza sendos intentos de notificación, el 12 de febrero a las 14:30 horas, resultando infructuoso, y el 14 de febrero a las 16:00 horas, haciéndose cargo de la notificación D. Anacleto, padre de Dª Teresa. 2. Por otra parte en el Ayto. de Jerez de la Fra. ha adjudicado un contrato de servicios a la empresa GESTIONA S.L., por procedimiento abierto, tramitación ordinaria. Los importes son los siguientes: Presupuesto base de licitación (IVA excluido): 400.000 € Presupuesto base de licitación (IVA incluido): 484.000 € Valor estimado: 400.000 € Importe de adjudicación (IVA incluido): 450.000€. 3. D. Ismael, presentó, el 14 de febrero de 2023, en la Oficina de Atención a la Ciudadanía una reclamación patrimonial, porque iba paseando por la Calle Larga y debido al mal estado del acerado, tuvo una caída que le produjo la rotura del tobillo. En relación a este supuesto se plantean las siguientes cuestiones:"
+    },
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "ley40-2015 art. 34.4",
+      "nivel": "normal",
+      "huella": "ed2b9c3721027775"
+    },
+    "explicacion": "Art. 34.4 Ley 40/2015: la indemnización puede sustituirse por compensación en especie o pagos periódicos si es más adecuado, conviene al interés público y hay acuerdo con el interesado."
+  }
+]

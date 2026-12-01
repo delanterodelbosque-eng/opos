@@ -1,0 +1,5043 @@
+{
+  "clave": "lcsp",
+  "boe_id": "BOE-A-2017-12902",
+  "nombre": "Ley 9/2017, de Contratos del Sector Público",
+  "titulo_boe": "Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico español las Directivas del Parlamento Europeo y del Consejo 2014/23/UE y 2014/24/UE, de 26 de febrero de 2014.",
+  "fecha_actualizacion": "20261127T091439Z",
+  "estatus_derogacion": "N",
+  "descargado": "2026-11-30T14:12:52",
+  "cortes": [],
+  "bloques": [
+    {
+      "id": "no",
+      "titulo": "",
+      "fecha_actualizacion": "20171109",
+      "archivo": "no.md",
+      "fecha_version": "20171109",
+      "hash": "7f48fa3844fa2dd7",
+      "version_futura": null
+    },
+    {
+      "id": "pr",
+      "titulo": "[preambulo]",
+      "fecha_actualizacion": "20171109",
+      "archivo": "pr.md",
+      "fecha_version": "20171109",
+      "hash": "4c7ea37a2e18ae9c",
+      "version_futura": null
+    },
+    {
+      "id": "tp",
+      "titulo": "TÍTULO PRELIMINAR",
+      "fecha_actualizacion": "20171109",
+      "archivo": "tp.md",
+      "fecha_version": "20171109",
+      "hash": "fdfe7230ad6e905c",
+      "version_futura": null
+    },
+    {
+      "id": "ci",
+      "titulo": "CAPÍTULO I",
+      "fecha_actualizacion": "20171109",
+      "archivo": "ci.md",
+      "fecha_version": "20171109",
+      "hash": "99c031ae27afe1ea",
+      "version_futura": null
+    },
+    {
+      "id": "s1",
+      "titulo": "Sección 1",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s1.md",
+      "fecha_version": "20171109",
+      "hash": "63267f779085af49",
+      "version_futura": null
+    },
+    {
+      "id": "a1",
+      "titulo": "Artículo 1",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1.md",
+      "fecha_version": "20171109",
+      "hash": "d0b69e3047e85b1c",
+      "version_futura": null
+    },
+    {
+      "id": "a2",
+      "titulo": "Artículo 2",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2.md",
+      "fecha_version": "20171109",
+      "hash": "50f2bb21019e1cbe",
+      "version_futura": null
+    },
+    {
+      "id": "a3",
+      "titulo": "Artículo 3",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a3.md",
+      "fecha_version": "20171109",
+      "hash": "8d7548bcffc9e870",
+      "version_futura": null
+    },
+    {
+      "id": "s2",
+      "titulo": "Sección 2",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s2.md",
+      "fecha_version": "20171109",
+      "hash": "e6f514a7f5520206",
+      "version_futura": null
+    },
+    {
+      "id": "a4",
+      "titulo": "Artículo 4",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a4.md",
+      "fecha_version": "20171109",
+      "hash": "2254d0185d057720",
+      "version_futura": null
+    },
+    {
+      "id": "a5",
+      "titulo": "Artículo 5",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a5.md",
+      "fecha_version": "20171109",
+      "hash": "0c18ef7ef817539d",
+      "version_futura": null
+    },
+    {
+      "id": "a6",
+      "titulo": "Artículo 6",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a6.md",
+      "fecha_version": "20171109",
+      "hash": "c06ff30efd35f089",
+      "version_futura": null
+    },
+    {
+      "id": "a7",
+      "titulo": "Artículo 7",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a7.md",
+      "fecha_version": "20171109",
+      "hash": "ed81b743c358645e",
+      "version_futura": null
+    },
+    {
+      "id": "a8",
+      "titulo": "Artículo 8",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a8.md",
+      "fecha_version": "20171109",
+      "hash": "335ede8eb73d2d7f",
+      "version_futura": null
+    },
+    {
+      "id": "a9",
+      "titulo": "Artículo 9",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a9.md",
+      "fecha_version": "20171109",
+      "hash": "d0ab1a208f4c6813",
+      "version_futura": null
+    },
+    {
+      "id": "a1-2",
+      "titulo": "Artículo 10",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-2.md",
+      "fecha_version": "20171109",
+      "hash": "d86131ba269999e6",
+      "version_futura": null
+    },
+    {
+      "id": "a1-3",
+      "titulo": "Artículo 11",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-3.md",
+      "fecha_version": "20171109",
+      "hash": "9825bbef7d5c2e5b",
+      "version_futura": null
+    },
+    {
+      "id": "ci-2",
+      "titulo": "CAPÍTULO II",
+      "fecha_actualizacion": "20171109",
+      "archivo": "ci-2.md",
+      "fecha_version": "20171109",
+      "hash": "426db12a21ee2c37",
+      "version_futura": null
+    },
+    {
+      "id": "s1-2",
+      "titulo": "Sección 1",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s1-2.md",
+      "fecha_version": "20171109",
+      "hash": "125273a7c2906aff",
+      "version_futura": null
+    },
+    {
+      "id": "a1-4",
+      "titulo": "Artículo 12",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-4.md",
+      "fecha_version": "20171109",
+      "hash": "ee7ed8bcfae290a6",
+      "version_futura": null
+    },
+    {
+      "id": "a1-5",
+      "titulo": "Artículo 13",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-5.md",
+      "fecha_version": "20171109",
+      "hash": "84fbfb414bda0151",
+      "version_futura": null
+    },
+    {
+      "id": "a1-6",
+      "titulo": "Artículo 14",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-6.md",
+      "fecha_version": "20171109",
+      "hash": "edb9988ebad3e409",
+      "version_futura": null
+    },
+    {
+      "id": "a1-7",
+      "titulo": "Artículo 15",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-7.md",
+      "fecha_version": "20171109",
+      "hash": "a7c7629de0b99377",
+      "version_futura": null
+    },
+    {
+      "id": "a1-8",
+      "titulo": "Artículo 16",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-8.md",
+      "fecha_version": "20171109",
+      "hash": "ac3f6e2434ac10e6",
+      "version_futura": null
+    },
+    {
+      "id": "a1-9",
+      "titulo": "Artículo 17",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-9.md",
+      "fecha_version": "20171109",
+      "hash": "59b004c541a54dae",
+      "version_futura": null
+    },
+    {
+      "id": "a1-10",
+      "titulo": "Artículo 18",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-10.md",
+      "fecha_version": "20171109",
+      "hash": "45ef9a59130425da",
+      "version_futura": null
+    },
+    {
+      "id": "s2-2",
+      "titulo": "Sección 2",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s2-2.md",
+      "fecha_version": "20171109",
+      "hash": "061474af8a72de68",
+      "version_futura": null
+    },
+    {
+      "id": "a1-11",
+      "titulo": "Artículo 19",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-11.md",
+      "fecha_version": "20171109",
+      "hash": "1030e1881a528e01",
+      "version_futura": null
+    },
+    {
+      "id": "a2-2",
+      "titulo": "Artículo 20",
+      "fecha_actualizacion": "20251226",
+      "archivo": "a2-2.md",
+      "fecha_version": "20251226",
+      "hash": "b2ac7337d05c04e1",
+      "version_futura": null
+    },
+    {
+      "id": "a2-3",
+      "titulo": "Artículo 21",
+      "fecha_actualizacion": "20251226",
+      "archivo": "a2-3.md",
+      "fecha_version": "20251226",
+      "hash": "5177b661d3f103b2",
+      "version_futura": null
+    },
+    {
+      "id": "a2-4",
+      "titulo": "Artículo 22",
+      "fecha_actualizacion": "20251226",
+      "archivo": "a2-4.md",
+      "fecha_version": "20251226",
+      "hash": "66de4a3d080281e7",
+      "version_futura": null
+    },
+    {
+      "id": "a2-5",
+      "titulo": "Artículo 23",
+      "fecha_actualizacion": "20251226",
+      "archivo": "a2-5.md",
+      "fecha_version": "20251226",
+      "hash": "356f40ab2bc8440b",
+      "version_futura": null
+    },
+    {
+      "id": "s3",
+      "titulo": "Sección 3",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s3.md",
+      "fecha_version": "20171109",
+      "hash": "390eec15e0607ac3",
+      "version_futura": null
+    },
+    {
+      "id": "a2-6",
+      "titulo": "Artículo 24",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-6.md",
+      "fecha_version": "20171109",
+      "hash": "69e7bd026f2fae09",
+      "version_futura": null
+    },
+    {
+      "id": "a2-7",
+      "titulo": "Artículo 25",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-7.md",
+      "fecha_version": "20171109",
+      "hash": "aea8f237f5c2ba63",
+      "version_futura": null
+    },
+    {
+      "id": "a2-8",
+      "titulo": "Artículo 26",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-8.md",
+      "fecha_version": "20171109",
+      "hash": "a633851c1be39aec",
+      "version_futura": null
+    },
+    {
+      "id": "a2-9",
+      "titulo": "Artículo 27",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-9.md",
+      "fecha_version": "20171109",
+      "hash": "3f424760e4387c9c",
+      "version_futura": null
+    },
+    {
+      "id": "lp",
+      "titulo": "LIBRO PRIMERO",
+      "fecha_actualizacion": "20171109",
+      "archivo": "lp.md",
+      "fecha_version": "20171109",
+      "hash": "c0310587f07e1928",
+      "version_futura": null
+    },
+    {
+      "id": "ti",
+      "titulo": "TÍTULO I",
+      "fecha_actualizacion": "20171109",
+      "archivo": "ti.md",
+      "fecha_version": "20171109",
+      "hash": "9c0e31b71ab1ce72",
+      "version_futura": null
+    },
+    {
+      "id": "ci-3",
+      "titulo": "CAPÍTULO I",
+      "fecha_actualizacion": "20171109",
+      "archivo": "ci-3.md",
+      "fecha_version": "20171109",
+      "hash": "c14ebafcfc064a7e",
+      "version_futura": null
+    },
+    {
+      "id": "a2-10",
+      "titulo": "Artículo 28",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-10.md",
+      "fecha_version": "20171109",
+      "hash": "9c02f87ba063b688",
+      "version_futura": null
+    },
+    {
+      "id": "a2-11",
+      "titulo": "Artículo 29",
+      "fecha_actualizacion": "20221224",
+      "archivo": "a2-11.md",
+      "fecha_version": "20221224",
+      "hash": "d93291d4c7ea48ac",
+      "version_futura": null
+    },
+    {
+      "id": "a3-2",
+      "titulo": "Artículo 30",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a3-2.md",
+      "fecha_version": "20171109",
+      "hash": "2588c5b3a1b03879",
+      "version_futura": null
+    },
+    {
+      "id": "a3-3",
+      "titulo": "Artículo 31",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a3-3.md",
+      "fecha_version": "20171109",
+      "hash": "0b0b4d55355e1ede",
+      "version_futura": null
+    },
+    {
+      "id": "a3-4",
+      "titulo": "Artículo 32",
+      "fecha_actualizacion": "20201231",
+      "archivo": "a3-4.md",
+      "fecha_version": "20201231",
+      "hash": "45a92f7203e256f2",
+      "version_futura": null
+    },
+    {
+      "id": "a3-5",
+      "titulo": "Artículo 33",
+      "fecha_actualizacion": "20201231",
+      "archivo": "a3-5.md",
+      "fecha_version": "20201231",
+      "hash": "ccf3ea14308d8f4e",
+      "version_futura": null
+    },
+    {
+      "id": "ci-4",
+      "titulo": "CAPÍTULO II",
+      "fecha_actualizacion": "20171109",
+      "archivo": "ci-4.md",
+      "fecha_version": "20171109",
+      "hash": "2d39b5bb196d31f3",
+      "version_futura": null
+    },
+    {
+      "id": "a3-6",
+      "titulo": "Artículo 34",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a3-6.md",
+      "fecha_version": "20171109",
+      "hash": "392480cc135240e8",
+      "version_futura": null
+    },
+    {
+      "id": "a3-7",
+      "titulo": "Artículo 35",
+      "fecha_actualizacion": "20191105",
+      "archivo": "a3-7.md",
+      "fecha_version": "20191105",
+      "hash": "0dfb67eba8d65259",
+      "version_futura": null
+    },
+    {
+      "id": "ci-5",
+      "titulo": "CAPÍTULO III",
+      "fecha_actualizacion": "20171109",
+      "archivo": "ci-5.md",
+      "fecha_version": "20171109",
+      "hash": "b544af5da2c47077",
+      "version_futura": null
+    },
+    {
+      "id": "a3-8",
+      "titulo": "Artículo 36",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a3-8.md",
+      "fecha_version": "20171109",
+      "hash": "3b7cc31111d1b160",
+      "version_futura": null
+    },
+    {
+      "id": "a3-9",
+      "titulo": "Artículo 37",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a3-9.md",
+      "fecha_version": "20171109",
+      "hash": "f7674c063e59cf11",
+      "version_futura": null
+    },
+    {
+      "id": "ci-6",
+      "titulo": "CAPÍTULO IV",
+      "fecha_actualizacion": "20171109",
+      "archivo": "ci-6.md",
+      "fecha_version": "20171109",
+      "hash": "e292d8876bf1011a",
+      "version_futura": null
+    },
+    {
+      "id": "a3-10",
+      "titulo": "Artículo 38",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a3-10.md",
+      "fecha_version": "20171109",
+      "hash": "b7ca01f86ca443ab",
+      "version_futura": null
+    },
+    {
+      "id": "a3-11",
+      "titulo": "Artículo 39",
+      "fecha_actualizacion": "20191105",
+      "archivo": "a3-11.md",
+      "fecha_version": "20191105",
+      "hash": "5cf87d046f3431ca",
+      "version_futura": null
+    },
+    {
+      "id": "a4-2",
+      "titulo": "Artículo 40",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a4-2.md",
+      "fecha_version": "20171109",
+      "hash": "bf1427e247d25c2c",
+      "version_futura": null
+    },
+    {
+      "id": "a4-3",
+      "titulo": "Artículo 41",
+      "fecha_actualizacion": "20210423",
+      "archivo": "a4-3.md",
+      "fecha_version": "20210423",
+      "hash": "06e4d54365dd61f1",
+      "version_futura": null
+    },
+    {
+      "id": "a4-4",
+      "titulo": "Artículo 42",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a4-4.md",
+      "fecha_version": "20171109",
+      "hash": "87c66d14845fde3b",
+      "version_futura": null
+    },
+    {
+      "id": "a4-5",
+      "titulo": "Artículo 43",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a4-5.md",
+      "fecha_version": "20171109",
+      "hash": "dacc40176c049294",
+      "version_futura": null
+    },
+    {
+      "id": "cv",
+      "titulo": "CAPÍTULO V",
+      "fecha_actualizacion": "20171109",
+      "archivo": "cv.md",
+      "fecha_version": "20171109",
+      "hash": "21d01cb0ff126596",
+      "version_futura": null
+    },
+    {
+      "id": "a4-6",
+      "titulo": "Artículo 44",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a4-6.md",
+      "fecha_version": "20171109",
+      "hash": "3f58b048847d161e",
+      "version_futura": null
+    },
+    {
+      "id": "a4-7",
+      "titulo": "Artículo 45",
+      "fecha_actualizacion": "20201231",
+      "archivo": "a4-7.md",
+      "fecha_version": "20201231",
+      "hash": "f20ecbd50967471a",
+      "version_futura": null
+    },
+    {
+      "id": "a4-8",
+      "titulo": "Artículo 46",
+      "fecha_actualizacion": "20210423",
+      "archivo": "a4-8.md",
+      "fecha_version": "20210423",
+      "hash": "d2024598374847a9",
+      "version_futura": null
+    },
+    {
+      "id": "a4-9",
+      "titulo": "Artículo 47",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a4-9.md",
+      "fecha_version": "20171109",
+      "hash": "ca67fd4cde281ae0",
+      "version_futura": null
+    },
+    {
+      "id": "a4-10",
+      "titulo": "Artículo 48",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a4-10.md",
+      "fecha_version": "20171109",
+      "hash": "391d1105603b6ae0",
+      "version_futura": null
+    },
+    {
+      "id": "a4-11",
+      "titulo": "Artículo 49",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a4-11.md",
+      "fecha_version": "20171109",
+      "hash": "fffd6ae03873f244",
+      "version_futura": null
+    },
+    {
+      "id": "a5-2",
+      "titulo": "Artículo 50",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a5-2.md",
+      "fecha_version": "20171109",
+      "hash": "71ee8a59e128fe4e",
+      "version_futura": null
+    },
+    {
+      "id": "a5-3",
+      "titulo": "Artículo 51",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a5-3.md",
+      "fecha_version": "20171109",
+      "hash": "1d41dee455b12d0e",
+      "version_futura": null
+    },
+    {
+      "id": "a5-4",
+      "titulo": "Artículo 52",
+      "fecha_actualizacion": "20210423",
+      "archivo": "a5-4.md",
+      "fecha_version": "20210423",
+      "hash": "c8f8a31b37efd6a0",
+      "version_futura": null
+    },
+    {
+      "id": "a5-5",
+      "titulo": "Artículo 53",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a5-5.md",
+      "fecha_version": "20171109",
+      "hash": "7d4e45318c8c7353",
+      "version_futura": null
+    },
+    {
+      "id": "a5-6",
+      "titulo": "Artículo 54",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a5-6.md",
+      "fecha_version": "20171109",
+      "hash": "01104a3fbc1c71f1",
+      "version_futura": null
+    },
+    {
+      "id": "a5-7",
+      "titulo": "Artículo 55",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a5-7.md",
+      "fecha_version": "20171109",
+      "hash": "2c8826ec5d680288",
+      "version_futura": null
+    },
+    {
+      "id": "a5-8",
+      "titulo": "Artículo 56",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a5-8.md",
+      "fecha_version": "20171109",
+      "hash": "29a764fac4781f13",
+      "version_futura": null
+    },
+    {
+      "id": "a5-9",
+      "titulo": "Artículo 57",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a5-9.md",
+      "fecha_version": "20171109",
+      "hash": "ef42a21028531e60",
+      "version_futura": null
+    },
+    {
+      "id": "a5-10",
+      "titulo": "Artículo 58",
+      "fecha_actualizacion": "20210423",
+      "archivo": "a5-10.md",
+      "fecha_version": "20210423",
+      "hash": "5054e762bd220507",
+      "version_futura": null
+    },
+    {
+      "id": "a5-11",
+      "titulo": "Artículo 59",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a5-11.md",
+      "fecha_version": "20171109",
+      "hash": "2cb9db0b39872005",
+      "version_futura": null
+    },
+    {
+      "id": "a6-2",
+      "titulo": "Artículo 60",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a6-2.md",
+      "fecha_version": "20171109",
+      "hash": "77750815491883e8",
+      "version_futura": null
+    },
+    {
+      "id": "ti-2",
+      "titulo": "TÍTULO II",
+      "fecha_actualizacion": "20171109",
+      "archivo": "ti-2.md",
+      "fecha_version": "20171109",
+      "hash": "1d3cfbb738ef2f5f",
+      "version_futura": null
+    },
+    {
+      "id": "ci-7",
+      "titulo": "CAPÍTULO I",
+      "fecha_actualizacion": "20171109",
+      "archivo": "ci-7.md",
+      "fecha_version": "20171109",
+      "hash": "664b045cf05829d7",
+      "version_futura": null
+    },
+    {
+      "id": "a6-3",
+      "titulo": "Artículo 61",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a6-3.md",
+      "fecha_version": "20171109",
+      "hash": "ae61f76762f57bd0",
+      "version_futura": null
+    },
+    {
+      "id": "a6-4",
+      "titulo": "Artículo 62",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a6-4.md",
+      "fecha_version": "20171109",
+      "hash": "e9134d0c24599007",
+      "version_futura": null
+    },
+    {
+      "id": "a6-5",
+      "titulo": "Artículo 63",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a6-5.md",
+      "fecha_version": "20171109",
+      "hash": "2109f8d4a52ba78f",
+      "version_futura": null
+    },
+    {
+      "id": "a6-6",
+      "titulo": "Artículo 64",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a6-6.md",
+      "fecha_version": "20171109",
+      "hash": "e106985975b4c9ed",
+      "version_futura": null
+    },
+    {
+      "id": "ci-8",
+      "titulo": "CAPÍTULO II",
+      "fecha_actualizacion": "20171109",
+      "archivo": "ci-8.md",
+      "fecha_version": "20171109",
+      "hash": "811a72b09691134e",
+      "version_futura": null
+    },
+    {
+      "id": "s1-3",
+      "titulo": "Sección 1",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s1-3.md",
+      "fecha_version": "20171109",
+      "hash": "09c07a9adafd7efb",
+      "version_futura": null
+    },
+    {
+      "id": "s1-4",
+      "titulo": "Subsección 1",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s1-4.md",
+      "fecha_version": "20171109",
+      "hash": "0f26eaed61b6d059",
+      "version_futura": null
+    },
+    {
+      "id": "a6-7",
+      "titulo": "Artículo 65",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a6-7.md",
+      "fecha_version": "20171109",
+      "hash": "26653f907329293b",
+      "version_futura": null
+    },
+    {
+      "id": "a6-8",
+      "titulo": "Artículo 66",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a6-8.md",
+      "fecha_version": "20171109",
+      "hash": "a4348fd092c1a52f",
+      "version_futura": null
+    },
+    {
+      "id": "a6-9",
+      "titulo": "Artículo 67",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a6-9.md",
+      "fecha_version": "20171109",
+      "hash": "819ad6e2332d027e",
+      "version_futura": null
+    },
+    {
+      "id": "a6-10",
+      "titulo": "Artículo 68",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a6-10.md",
+      "fecha_version": "20171109",
+      "hash": "ce9feec0ea116e6f",
+      "version_futura": null
+    },
+    {
+      "id": "a6-11",
+      "titulo": "Artículo 69",
+      "fecha_actualizacion": "20221224",
+      "archivo": "a6-11.md",
+      "fecha_version": "20221224",
+      "hash": "4e7323cfb0cc4c56",
+      "version_futura": null
+    },
+    {
+      "id": "a7-2",
+      "titulo": "Artículo 70",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a7-2.md",
+      "fecha_version": "20171109",
+      "hash": "107a0c886a62aa5e",
+      "version_futura": null
+    },
+    {
+      "id": "s2-3",
+      "titulo": "Subsección 2",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s2-3.md",
+      "fecha_version": "20171109",
+      "hash": "d6df5b6b94470b78",
+      "version_futura": null
+    },
+    {
+      "id": "a7-3",
+      "titulo": "Artículo 71",
+      "fecha_actualizacion": "20240802",
+      "archivo": "a7-3.md",
+      "fecha_version": "20240802",
+      "hash": "589ae3c0a0fa8a02",
+      "version_futura": null
+    },
+    {
+      "id": "a7-4",
+      "titulo": "Artículo 72",
+      "fecha_actualizacion": "20210423",
+      "archivo": "a7-4.md",
+      "fecha_version": "20210423",
+      "hash": "299326535e42ab98",
+      "version_futura": null
+    },
+    {
+      "id": "a7-5",
+      "titulo": "Artículo 73",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a7-5.md",
+      "fecha_version": "20171109",
+      "hash": "56c0cad47b8d749a",
+      "version_futura": null
+    },
+    {
+      "id": "s3-2",
+      "titulo": "Subsección 3",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s3-2.md",
+      "fecha_version": "20171109",
+      "hash": "86b132f719c5f773",
+      "version_futura": null
+    },
+    {
+      "id": "a7-6",
+      "titulo": "Artículo 74",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a7-6.md",
+      "fecha_version": "20171109",
+      "hash": "f6c956cb89f235d2",
+      "version_futura": null
+    },
+    {
+      "id": "a7-7",
+      "titulo": "Artículo 75",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a7-7.md",
+      "fecha_version": "20171109",
+      "hash": "9ebfd5f5d04079c4",
+      "version_futura": null
+    },
+    {
+      "id": "a7-8",
+      "titulo": "Artículo 76",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a7-8.md",
+      "fecha_version": "20171109",
+      "hash": "f7b862769ab3d900",
+      "version_futura": null
+    },
+    {
+      "id": "s4",
+      "titulo": "Subsección 4",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s4.md",
+      "fecha_version": "20171109",
+      "hash": "b5a7c717c59b7eba",
+      "version_futura": null
+    },
+    {
+      "id": "a7-9",
+      "titulo": "Artículo 77",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a7-9.md",
+      "fecha_version": "20171109",
+      "hash": "45223b425e33b452",
+      "version_futura": null
+    },
+    {
+      "id": "a7-10",
+      "titulo": "Artículo 78",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a7-10.md",
+      "fecha_version": "20171109",
+      "hash": "805ea77d48ee02b1",
+      "version_futura": null
+    },
+    {
+      "id": "a7-11",
+      "titulo": "Artículo 79",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a7-11.md",
+      "fecha_version": "20171109",
+      "hash": "ab7922a2c098e876",
+      "version_futura": null
+    },
+    {
+      "id": "a8-2",
+      "titulo": "Artículo 80",
+      "fecha_actualizacion": "20221224",
+      "archivo": "a8-2.md",
+      "fecha_version": "20221224",
+      "hash": "43387de4a8e8f770",
+      "version_futura": null
+    },
+    {
+      "id": "a8-3",
+      "titulo": "Artículo 81",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a8-3.md",
+      "fecha_version": "20171109",
+      "hash": "b02cf4e94f728b77",
+      "version_futura": null
+    },
+    {
+      "id": "a8-4",
+      "titulo": "Artículo 82",
+      "fecha_actualizacion": "20210423",
+      "archivo": "a8-4.md",
+      "fecha_version": "20210423",
+      "hash": "b9d11a2051bd6821",
+      "version_futura": null
+    },
+    {
+      "id": "a8-5",
+      "titulo": "Artículo 83",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a8-5.md",
+      "fecha_version": "20171109",
+      "hash": "53699da5db81f8c3",
+      "version_futura": null
+    },
+    {
+      "id": "s2-4",
+      "titulo": "Sección 2",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s2-4.md",
+      "fecha_version": "20171109",
+      "hash": "8e7c8aa3d08ddda0",
+      "version_futura": null
+    },
+    {
+      "id": "s1-5",
+      "titulo": "Subsección 1",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s1-5.md",
+      "fecha_version": "20171109",
+      "hash": "c9658a580f8c21c1",
+      "version_futura": null
+    },
+    {
+      "id": "a8-6",
+      "titulo": "Artículo 84",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a8-6.md",
+      "fecha_version": "20171109",
+      "hash": "02e3f9fa3cba87cd",
+      "version_futura": null
+    },
+    {
+      "id": "s2-5",
+      "titulo": "Subsección 2",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s2-5.md",
+      "fecha_version": "20171109",
+      "hash": "d6df5b6b94470b78",
+      "version_futura": null
+    },
+    {
+      "id": "a8-7",
+      "titulo": "Artículo 85",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a8-7.md",
+      "fecha_version": "20171109",
+      "hash": "de2d40bc741401a7",
+      "version_futura": null
+    },
+    {
+      "id": "s3-3",
+      "titulo": "Subsección 3",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s3-3.md",
+      "fecha_version": "20171109",
+      "hash": "86b132f719c5f773",
+      "version_futura": null
+    },
+    {
+      "id": "a8-8",
+      "titulo": "Artículo 86",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a8-8.md",
+      "fecha_version": "20171109",
+      "hash": "edf73d33142e224e",
+      "version_futura": null
+    },
+    {
+      "id": "a8-9",
+      "titulo": "Artículo 87",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a8-9.md",
+      "fecha_version": "20171109",
+      "hash": "8e8d750c4d4244d7",
+      "version_futura": null
+    },
+    {
+      "id": "a8-10",
+      "titulo": "Artículo 88",
+      "fecha_actualizacion": "20221224",
+      "archivo": "a8-10.md",
+      "fecha_version": "20221224",
+      "hash": "6872184147c22bd9",
+      "version_futura": null
+    },
+    {
+      "id": "a8-11",
+      "titulo": "Artículo 89",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a8-11.md",
+      "fecha_version": "20171109",
+      "hash": "19e29237e745dfc6",
+      "version_futura": null
+    },
+    {
+      "id": "a9-2",
+      "titulo": "Artículo 90",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a9-2.md",
+      "fecha_version": "20171109",
+      "hash": "c01f75b91aafef28",
+      "version_futura": null
+    },
+    {
+      "id": "a9-3",
+      "titulo": "Artículo 91",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a9-3.md",
+      "fecha_version": "20171109",
+      "hash": "5956dd61ac07d7e5",
+      "version_futura": null
+    },
+    {
+      "id": "a9-4",
+      "titulo": "Artículo 92",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a9-4.md",
+      "fecha_version": "20171109",
+      "hash": "20b5629b43045db8",
+      "version_futura": null
+    },
+    {
+      "id": "a9-5",
+      "titulo": "Artículo 93",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a9-5.md",
+      "fecha_version": "20171109",
+      "hash": "06b33d7a63495be8",
+      "version_futura": null
+    },
+    {
+      "id": "a9-6",
+      "titulo": "Artículo 94",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a9-6.md",
+      "fecha_version": "20171109",
+      "hash": "438b2a6a6a45b98b",
+      "version_futura": null
+    },
+    {
+      "id": "a9-7",
+      "titulo": "Artículo 95",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a9-7.md",
+      "fecha_version": "20171109",
+      "hash": "968217169ac5416a",
+      "version_futura": null
+    },
+    {
+      "id": "s4-2",
+      "titulo": "Subsección 4",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s4-2.md",
+      "fecha_version": "20171109",
+      "hash": "be3321f90c9db453",
+      "version_futura": null
+    },
+    {
+      "id": "a9-8",
+      "titulo": "Artículo 96",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a9-8.md",
+      "fecha_version": "20171109",
+      "hash": "2e1a27aaf640d859",
+      "version_futura": null
+    },
+    {
+      "id": "a9-9",
+      "titulo": "Artículo 97",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a9-9.md",
+      "fecha_version": "20171109",
+      "hash": "70ca558b57448b59",
+      "version_futura": null
+    },
+    {
+      "id": "ci-9",
+      "titulo": "CAPÍTULO III",
+      "fecha_actualizacion": "20171109",
+      "archivo": "ci-9.md",
+      "fecha_version": "20171109",
+      "hash": "9a130dc8bcbf7f86",
+      "version_futura": null
+    },
+    {
+      "id": "a9-10",
+      "titulo": "Artículo 98",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a9-10.md",
+      "fecha_version": "20171109",
+      "hash": "b3c5c897e91d7ef4",
+      "version_futura": null
+    },
+    {
+      "id": "ti-3",
+      "titulo": "TÍTULO III",
+      "fecha_actualizacion": "20171109",
+      "archivo": "ti-3.md",
+      "fecha_version": "20171109",
+      "hash": "061623d1acb004c5",
+      "version_futura": null
+    },
+    {
+      "id": "ci-10",
+      "titulo": "CAPÍTULO I",
+      "fecha_actualizacion": "20171109",
+      "archivo": "ci-10.md",
+      "fecha_version": "20171109",
+      "hash": "1967b73e81ca9ad3",
+      "version_futura": null
+    },
+    {
+      "id": "a9-11",
+      "titulo": "Artículo 99",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a9-11.md",
+      "fecha_version": "20171109",
+      "hash": "9b1107a69384a5a7",
+      "version_futura": null
+    },
+    {
+      "id": "a1-12",
+      "titulo": "Artículo 100",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-12.md",
+      "fecha_version": "20171109",
+      "hash": "673772e162d12a63",
+      "version_futura": null
+    },
+    {
+      "id": "a1-13",
+      "titulo": "Artículo 101",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-13.md",
+      "fecha_version": "20171109",
+      "hash": "5f1e6160f2d13586",
+      "version_futura": null
+    },
+    {
+      "id": "a1-14",
+      "titulo": "Artículo 102",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-14.md",
+      "fecha_version": "20171109",
+      "hash": "aef6621c3c6d69cc",
+      "version_futura": null
+    },
+    {
+      "id": "ci-11",
+      "titulo": "CAPÍTULO II",
+      "fecha_actualizacion": "20171109",
+      "archivo": "ci-11.md",
+      "fecha_version": "20171109",
+      "hash": "98e9eda1a02d8caf",
+      "version_futura": null
+    },
+    {
+      "id": "a1-15",
+      "titulo": "Artículo 103",
+      "fecha_actualizacion": "20230509",
+      "archivo": "a1-15.md",
+      "fecha_version": "20230509",
+      "hash": "cb75953de75d7a91",
+      "version_futura": null
+    },
+    {
+      "id": "a1-16",
+      "titulo": "Artículo 104",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-16.md",
+      "fecha_version": "20171109",
+      "hash": "8901bedb8f76e128",
+      "version_futura": null
+    },
+    {
+      "id": "a1-17",
+      "titulo": "Artículo 105",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-17.md",
+      "fecha_version": "20171109",
+      "hash": "016cf90ffca413a6",
+      "version_futura": null
+    },
+    {
+      "id": "ti-4",
+      "titulo": "TÍTULO IV",
+      "fecha_actualizacion": "20171109",
+      "archivo": "ti-4.md",
+      "fecha_version": "20171109",
+      "hash": "4ad115218d01e47b",
+      "version_futura": null
+    },
+    {
+      "id": "ci-12",
+      "titulo": "CAPÍTULO I",
+      "fecha_actualizacion": "20171109",
+      "archivo": "ci-12.md",
+      "fecha_version": "20171109",
+      "hash": "ca743188d150008a",
+      "version_futura": null
+    },
+    {
+      "id": "s1-6",
+      "titulo": "Sección 1",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s1-6.md",
+      "fecha_version": "20171109",
+      "hash": "c3fabd2400e9ddf1",
+      "version_futura": null
+    },
+    {
+      "id": "a1-18",
+      "titulo": "Artículo 106",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-18.md",
+      "fecha_version": "20171109",
+      "hash": "daefde7b7992955d",
+      "version_futura": null
+    },
+    {
+      "id": "s2-6",
+      "titulo": "Sección 2",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s2-6.md",
+      "fecha_version": "20171109",
+      "hash": "9794bbb00542e1e7",
+      "version_futura": null
+    },
+    {
+      "id": "a1-19",
+      "titulo": "Artículo 107",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-19.md",
+      "fecha_version": "20171109",
+      "hash": "6f701cd4a29b3a35",
+      "version_futura": null
+    },
+    {
+      "id": "a1-20",
+      "titulo": "Artículo 108",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-20.md",
+      "fecha_version": "20171109",
+      "hash": "dde8168984ad0e4a",
+      "version_futura": null
+    },
+    {
+      "id": "a1-21",
+      "titulo": "Artículo 109",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-21.md",
+      "fecha_version": "20171109",
+      "hash": "c0cbfe33f0f0ea32",
+      "version_futura": null
+    },
+    {
+      "id": "a1-22",
+      "titulo": "Artículo 110",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-22.md",
+      "fecha_version": "20171109",
+      "hash": "d0789b2e61d0f4c5",
+      "version_futura": null
+    },
+    {
+      "id": "a1-23",
+      "titulo": "Artículo 111",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-23.md",
+      "fecha_version": "20171109",
+      "hash": "0384217ed82e0693",
+      "version_futura": null
+    },
+    {
+      "id": "s3-4",
+      "titulo": "Sección 3",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s3-4.md",
+      "fecha_version": "20171109",
+      "hash": "ca0e37c923720130",
+      "version_futura": null
+    },
+    {
+      "id": "a1-24",
+      "titulo": "Artículo 112",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-24.md",
+      "fecha_version": "20171109",
+      "hash": "ee29621dd6c45668",
+      "version_futura": null
+    },
+    {
+      "id": "a1-25",
+      "titulo": "Artículo 113",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-25.md",
+      "fecha_version": "20171109",
+      "hash": "38058488719a0dbe",
+      "version_futura": null
+    },
+    {
+      "id": "ci-13",
+      "titulo": "CAPÍTULO II",
+      "fecha_actualizacion": "20171109",
+      "archivo": "ci-13.md",
+      "fecha_version": "20171109",
+      "hash": "2b172d4742095c06",
+      "version_futura": null
+    },
+    {
+      "id": "a1-26",
+      "titulo": "Artículo 114",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-26.md",
+      "fecha_version": "20171109",
+      "hash": "41e335c4ae1e7132",
+      "version_futura": null
+    },
+    {
+      "id": "ls",
+      "titulo": "LIBRO SEGUNDO",
+      "fecha_actualizacion": "20171109",
+      "archivo": "ls.md",
+      "fecha_version": "20171109",
+      "hash": "23ff234755e7ac72",
+      "version_futura": null
+    },
+    {
+      "id": "ti-5",
+      "titulo": "TÍTULO I",
+      "fecha_actualizacion": "20171109",
+      "archivo": "ti-5.md",
+      "fecha_version": "20171109",
+      "hash": "e92cdf4b822914ed",
+      "version_futura": null
+    },
+    {
+      "id": "ci-14",
+      "titulo": "CAPÍTULO I",
+      "fecha_actualizacion": "20171109",
+      "archivo": "ci-14.md",
+      "fecha_version": "20171109",
+      "hash": "42ce676312ebb2ab",
+      "version_futura": null
+    },
+    {
+      "id": "s1-7",
+      "titulo": "Sección 1",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s1-7.md",
+      "fecha_version": "20171109",
+      "hash": "a5a8d5abf969b459",
+      "version_futura": null
+    },
+    {
+      "id": "a1-27",
+      "titulo": "Artículo 115",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-27.md",
+      "fecha_version": "20171109",
+      "hash": "d281dba74c9a967d",
+      "version_futura": null
+    },
+    {
+      "id": "s1-8",
+      "titulo": "Subsección 1",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s1-8.md",
+      "fecha_version": "20171109",
+      "hash": "028cb8cbe5ccb742",
+      "version_futura": null
+    },
+    {
+      "id": "a1-28",
+      "titulo": "Artículo 116",
+      "fecha_actualizacion": "20191105",
+      "archivo": "a1-28.md",
+      "fecha_version": "20191105",
+      "hash": "792e3bae1dbeadf1",
+      "version_futura": null
+    },
+    {
+      "id": "a1-29",
+      "titulo": "Artículo 117",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-29.md",
+      "fecha_version": "20171109",
+      "hash": "12d1070b02d91e34",
+      "version_futura": null
+    },
+    {
+      "id": "a1-30",
+      "titulo": "Artículo 118",
+      "fecha_actualizacion": "20200205",
+      "archivo": "a1-30.md",
+      "fecha_version": "20200205",
+      "hash": "2ad2bc59d5d2876f",
+      "version_futura": null
+    },
+    {
+      "id": "a1-31",
+      "titulo": "Artículo 119",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-31.md",
+      "fecha_version": "20171109",
+      "hash": "85fe6fd621baccb7",
+      "version_futura": null
+    },
+    {
+      "id": "a1-32",
+      "titulo": "Artículo 120",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-32.md",
+      "fecha_version": "20171109",
+      "hash": "be17e4a537d28bf0",
+      "version_futura": null
+    },
+    {
+      "id": "s2-7",
+      "titulo": "Subsección 2",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s2-7.md",
+      "fecha_version": "20171109",
+      "hash": "f8eb4ea8f8b24854",
+      "version_futura": null
+    },
+    {
+      "id": "a1-33",
+      "titulo": "Artículo 121",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-33.md",
+      "fecha_version": "20171109",
+      "hash": "cb2a85388c778c08",
+      "version_futura": null
+    },
+    {
+      "id": "a1-34",
+      "titulo": "Artículo 122",
+      "fecha_actualizacion": "20230301",
+      "archivo": "a1-34.md",
+      "fecha_version": "20230301",
+      "hash": "35c96272131a5c20",
+      "version_futura": null
+    },
+    {
+      "id": "a1-35",
+      "titulo": "Artículo 123",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-35.md",
+      "fecha_version": "20171109",
+      "hash": "8529dfc53d9b28d3",
+      "version_futura": null
+    },
+    {
+      "id": "a1-36",
+      "titulo": "Artículo 124",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-36.md",
+      "fecha_version": "20171109",
+      "hash": "28bfcebd292b6756",
+      "version_futura": null
+    },
+    {
+      "id": "a1-37",
+      "titulo": "Artículo 125",
+      "fecha_actualizacion": "20210423",
+      "archivo": "a1-37.md",
+      "fecha_version": "20210423",
+      "hash": "6d7da2db3de0dc34",
+      "version_futura": null
+    },
+    {
+      "id": "a1-38",
+      "titulo": "Artículo 126",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-38.md",
+      "fecha_version": "20171109",
+      "hash": "b094f94c3e26efd4",
+      "version_futura": null
+    },
+    {
+      "id": "a1-39",
+      "titulo": "Artículo 127",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-39.md",
+      "fecha_version": "20171109",
+      "hash": "8baa5776198dd46d",
+      "version_futura": null
+    },
+    {
+      "id": "a1-40",
+      "titulo": "Artículo 128",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-40.md",
+      "fecha_version": "20171109",
+      "hash": "d48eb15806ca4249",
+      "version_futura": null
+    },
+    {
+      "id": "a1-41",
+      "titulo": "Artículo 129",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-41.md",
+      "fecha_version": "20171109",
+      "hash": "cc448d6b35b2c0e4",
+      "version_futura": null
+    },
+    {
+      "id": "a1-42",
+      "titulo": "Artículo 130",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-42.md",
+      "fecha_version": "20171109",
+      "hash": "a897c589fbdb080d",
+      "version_futura": null
+    },
+    {
+      "id": "s2-8",
+      "titulo": "Sección 2",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s2-8.md",
+      "fecha_version": "20171109",
+      "hash": "1cb80b63f3bc1e1c",
+      "version_futura": null
+    },
+    {
+      "id": "s1-9",
+      "titulo": "Subsección 1",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s1-9.md",
+      "fecha_version": "20171109",
+      "hash": "a64f533960dbeb91",
+      "version_futura": null
+    },
+    {
+      "id": "a1-43",
+      "titulo": "Artículo 131",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-43.md",
+      "fecha_version": "20171109",
+      "hash": "97274e7cde60bdfe",
+      "version_futura": null
+    },
+    {
+      "id": "a1-44",
+      "titulo": "Artículo 132",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-44.md",
+      "fecha_version": "20171109",
+      "hash": "ffe1d7f218242b50",
+      "version_futura": null
+    },
+    {
+      "id": "a1-45",
+      "titulo": "Artículo 133",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-45.md",
+      "fecha_version": "20171109",
+      "hash": "3832b7ae4896efc4",
+      "version_futura": null
+    },
+    {
+      "id": "a1-46",
+      "titulo": "Artículo 134",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-46.md",
+      "fecha_version": "20171109",
+      "hash": "30671fe87a4983ba",
+      "version_futura": null
+    },
+    {
+      "id": "a1-47",
+      "titulo": "Artículo 135",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-47.md",
+      "fecha_version": "20171109",
+      "hash": "94607fe64bd66d7e",
+      "version_futura": null
+    },
+    {
+      "id": "a1-48",
+      "titulo": "Artículo 136",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-48.md",
+      "fecha_version": "20171109",
+      "hash": "01a2d4f5292978e0",
+      "version_futura": null
+    },
+    {
+      "id": "a1-49",
+      "titulo": "Artículo 137",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-49.md",
+      "fecha_version": "20171109",
+      "hash": "903817794300bfa0",
+      "version_futura": null
+    },
+    {
+      "id": "a1-50",
+      "titulo": "Artículo 138",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-50.md",
+      "fecha_version": "20171109",
+      "hash": "7ed3620481cd662d",
+      "version_futura": null
+    },
+    {
+      "id": "a1-51",
+      "titulo": "Artículo 139",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-51.md",
+      "fecha_version": "20171109",
+      "hash": "34dc70d6a3cb3be7",
+      "version_futura": null
+    },
+    {
+      "id": "a1-52",
+      "titulo": "Artículo 140",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-52.md",
+      "fecha_version": "20171109",
+      "hash": "e16d861b3702ce6d",
+      "version_futura": null
+    },
+    {
+      "id": "a1-53",
+      "titulo": "Artículo 141",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-53.md",
+      "fecha_version": "20171109",
+      "hash": "003450116c443783",
+      "version_futura": null
+    },
+    {
+      "id": "a1-54",
+      "titulo": "Artículo 142",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-54.md",
+      "fecha_version": "20171109",
+      "hash": "91a406db317687e6",
+      "version_futura": null
+    },
+    {
+      "id": "a1-55",
+      "titulo": "Artículo 143",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-55.md",
+      "fecha_version": "20171109",
+      "hash": "468ad1ece5493647",
+      "version_futura": null
+    },
+    {
+      "id": "a1-56",
+      "titulo": "Artículo 144",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-56.md",
+      "fecha_version": "20171109",
+      "hash": "31059e38a7748211",
+      "version_futura": null
+    },
+    {
+      "id": "a1-57",
+      "titulo": "Artículo 145",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-57.md",
+      "fecha_version": "20171109",
+      "hash": "75ee2e8ea5828aef",
+      "version_futura": null
+    },
+    {
+      "id": "a1-58",
+      "titulo": "Artículo 146",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-58.md",
+      "fecha_version": "20171109",
+      "hash": "ede4c0b83d67a055",
+      "version_futura": null
+    },
+    {
+      "id": "a1-59",
+      "titulo": "Artículo 147",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-59.md",
+      "fecha_version": "20171109",
+      "hash": "38c565421fadfb5d",
+      "version_futura": null
+    },
+    {
+      "id": "a1-60",
+      "titulo": "Artículo 148",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-60.md",
+      "fecha_version": "20171109",
+      "hash": "21be2333a3353211",
+      "version_futura": null
+    },
+    {
+      "id": "a1-61",
+      "titulo": "Artículo 149",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-61.md",
+      "fecha_version": "20171109",
+      "hash": "8687207b65c7a0f8",
+      "version_futura": null
+    },
+    {
+      "id": "a1-62",
+      "titulo": "Artículo 150",
+      "fecha_actualizacion": "20221224",
+      "archivo": "a1-62.md",
+      "fecha_version": "20221224",
+      "hash": "58b06256d84b7b49",
+      "version_futura": null
+    },
+    {
+      "id": "a1-63",
+      "titulo": "Artículo 151",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-63.md",
+      "fecha_version": "20171109",
+      "hash": "2b6e7b5dc49138c2",
+      "version_futura": null
+    },
+    {
+      "id": "a1-64",
+      "titulo": "Artículo 152",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-64.md",
+      "fecha_version": "20171109",
+      "hash": "fb72bdbf0a92e17e",
+      "version_futura": null
+    },
+    {
+      "id": "a1-65",
+      "titulo": "Artículo 153",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-65.md",
+      "fecha_version": "20171109",
+      "hash": "1b5b78aa4e628808",
+      "version_futura": null
+    },
+    {
+      "id": "a1-66",
+      "titulo": "Artículo 154",
+      "fecha_actualizacion": "20210423",
+      "archivo": "a1-66.md",
+      "fecha_version": "20210423",
+      "hash": "c5293da350a0cf8f",
+      "version_futura": null
+    },
+    {
+      "id": "a1-67",
+      "titulo": "Artículo 155",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-67.md",
+      "fecha_version": "20171109",
+      "hash": "c8b79a7869c2af3a",
+      "version_futura": null
+    },
+    {
+      "id": "s2-9",
+      "titulo": "Subsección 2",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s2-9.md",
+      "fecha_version": "20171109",
+      "hash": "d7280ee0aa6bcbdc",
+      "version_futura": null
+    },
+    {
+      "id": "a1-68",
+      "titulo": "Artículo 156",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-68.md",
+      "fecha_version": "20171109",
+      "hash": "ae85c069c5bf39ad",
+      "version_futura": null
+    },
+    {
+      "id": "a1-69",
+      "titulo": "Artículo 157",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-69.md",
+      "fecha_version": "20171109",
+      "hash": "f1d84ab5049ec9b8",
+      "version_futura": null
+    },
+    {
+      "id": "a1-70",
+      "titulo": "Artículo 158",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-70.md",
+      "fecha_version": "20171109",
+      "hash": "015e4e03e760a070",
+      "version_futura": null
+    },
+    {
+      "id": "a1-71",
+      "titulo": "Artículo 159",
+      "fecha_actualizacion": "20211229",
+      "archivo": "a1-71.md",
+      "fecha_version": "20211229",
+      "hash": "e0661d204de40759",
+      "version_futura": null
+    },
+    {
+      "id": "s3-5",
+      "titulo": "Subsección 3",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s3-5.md",
+      "fecha_version": "20171109",
+      "hash": "5b9a308df8d7778f",
+      "version_futura": null
+    },
+    {
+      "id": "a1-72",
+      "titulo": "Artículo 160",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-72.md",
+      "fecha_version": "20171109",
+      "hash": "1b0f9ba30c0855af",
+      "version_futura": null
+    },
+    {
+      "id": "a1-73",
+      "titulo": "Artículo 161",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-73.md",
+      "fecha_version": "20171109",
+      "hash": "1c55aa429cad366f",
+      "version_futura": null
+    },
+    {
+      "id": "a1-74",
+      "titulo": "Artículo 162",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-74.md",
+      "fecha_version": "20171109",
+      "hash": "2d9a2ea885cdd3ee",
+      "version_futura": null
+    },
+    {
+      "id": "a1-75",
+      "titulo": "Artículo 163",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-75.md",
+      "fecha_version": "20171109",
+      "hash": "86c8ca0a4535ddad",
+      "version_futura": null
+    },
+    {
+      "id": "a1-76",
+      "titulo": "Artículo 164",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-76.md",
+      "fecha_version": "20171109",
+      "hash": "ec312b6d907a0cf7",
+      "version_futura": null
+    },
+    {
+      "id": "a1-77",
+      "titulo": "Artículo 165",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-77.md",
+      "fecha_version": "20171109",
+      "hash": "c632e4615c12b535",
+      "version_futura": null
+    },
+    {
+      "id": "s4-3",
+      "titulo": "Subsección 4",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s4-3.md",
+      "fecha_version": "20171109",
+      "hash": "e87aff748523a65f",
+      "version_futura": null
+    },
+    {
+      "id": "a1-78",
+      "titulo": "Artículo 166",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-78.md",
+      "fecha_version": "20171109",
+      "hash": "da23dba755562ef1",
+      "version_futura": null
+    },
+    {
+      "id": "a1-79",
+      "titulo": "Artículo 167",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-79.md",
+      "fecha_version": "20171109",
+      "hash": "1660395661253b63",
+      "version_futura": null
+    },
+    {
+      "id": "a1-80",
+      "titulo": "Artículo 168",
+      "fecha_actualizacion": "20221224",
+      "archivo": "a1-80.md",
+      "fecha_version": "20221224",
+      "hash": "c0dec26109045966",
+      "version_futura": null
+    },
+    {
+      "id": "a1-81",
+      "titulo": "Artículo 169",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-81.md",
+      "fecha_version": "20171109",
+      "hash": "9e3b30ccb15ecc42",
+      "version_futura": null
+    },
+    {
+      "id": "a1-82",
+      "titulo": "Artículo 170",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-82.md",
+      "fecha_version": "20171109",
+      "hash": "5f7f9d7a0e1faf41",
+      "version_futura": null
+    },
+    {
+      "id": "a1-83",
+      "titulo": "Artículo 171",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-83.md",
+      "fecha_version": "20171109",
+      "hash": "8316bb7aa5b79079",
+      "version_futura": null
+    },
+    {
+      "id": "s5",
+      "titulo": "Subsección 5",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s5.md",
+      "fecha_version": "20171109",
+      "hash": "76327119890383a3",
+      "version_futura": null
+    },
+    {
+      "id": "a1-84",
+      "titulo": "Artículo 172",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-84.md",
+      "fecha_version": "20171109",
+      "hash": "644139bd0ef45a31",
+      "version_futura": null
+    },
+    {
+      "id": "a1-85",
+      "titulo": "Artículo 173",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-85.md",
+      "fecha_version": "20171109",
+      "hash": "4e859d4f7c581343",
+      "version_futura": null
+    },
+    {
+      "id": "a1-86",
+      "titulo": "Artículo 174",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-86.md",
+      "fecha_version": "20171109",
+      "hash": "2632776375c7b7ea",
+      "version_futura": null
+    },
+    {
+      "id": "a1-87",
+      "titulo": "Artículo 175",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-87.md",
+      "fecha_version": "20171109",
+      "hash": "3348462bd1863571",
+      "version_futura": null
+    },
+    {
+      "id": "a1-88",
+      "titulo": "Artículo 176",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-88.md",
+      "fecha_version": "20171109",
+      "hash": "88fc57538c0054c7",
+      "version_futura": null
+    },
+    {
+      "id": "s6",
+      "titulo": "Subsección 6",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s6.md",
+      "fecha_version": "20171109",
+      "hash": "08bbbebc4c7187a1",
+      "version_futura": null
+    },
+    {
+      "id": "a1-89",
+      "titulo": "Artículo 177",
+      "fecha_actualizacion": "20210423",
+      "archivo": "a1-89.md",
+      "fecha_version": "20210423",
+      "hash": "da59aaa152627eb6",
+      "version_futura": null
+    },
+    {
+      "id": "a1-90",
+      "titulo": "Artículo 178",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-90.md",
+      "fecha_version": "20171109",
+      "hash": "2fd9736f2d288d17",
+      "version_futura": null
+    },
+    {
+      "id": "a1-91",
+      "titulo": "Artículo 179",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-91.md",
+      "fecha_version": "20171109",
+      "hash": "473bdc90f7ec0fc1",
+      "version_futura": null
+    },
+    {
+      "id": "a1-92",
+      "titulo": "Artículo 180",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-92.md",
+      "fecha_version": "20171109",
+      "hash": "7046791ebf202d0e",
+      "version_futura": null
+    },
+    {
+      "id": "a1-93",
+      "titulo": "Artículo 181",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-93.md",
+      "fecha_version": "20171109",
+      "hash": "b19c540e171a5b1a",
+      "version_futura": null
+    },
+    {
+      "id": "a1-94",
+      "titulo": "Artículo 182",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-94.md",
+      "fecha_version": "20171109",
+      "hash": "4a838bdbbe0a3801",
+      "version_futura": null
+    },
+    {
+      "id": "s7",
+      "titulo": "Subsección 7",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s7.md",
+      "fecha_version": "20171109",
+      "hash": "c614fe1cc426745c",
+      "version_futura": null
+    },
+    {
+      "id": "a1-95",
+      "titulo": "Artículo 183",
+      "fecha_actualizacion": "20220615",
+      "archivo": "a1-95.md",
+      "fecha_version": "20220615",
+      "hash": "391db99a61b14970",
+      "version_futura": null
+    },
+    {
+      "id": "a1-96",
+      "titulo": "Artículo 184",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-96.md",
+      "fecha_version": "20171109",
+      "hash": "edcb099eaf7b3bd2",
+      "version_futura": null
+    },
+    {
+      "id": "a1-97",
+      "titulo": "Artículo 185",
+      "fecha_actualizacion": "20210423",
+      "archivo": "a1-97.md",
+      "fecha_version": "20210423",
+      "hash": "82a2d26bf95662c2",
+      "version_futura": null
+    },
+    {
+      "id": "a1-98",
+      "titulo": "Artículo 186",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-98.md",
+      "fecha_version": "20171109",
+      "hash": "51f2a92e5bac8ae3",
+      "version_futura": null
+    },
+    {
+      "id": "a1-99",
+      "titulo": "Artículo 187",
+      "fecha_actualizacion": "20220615",
+      "archivo": "a1-99.md",
+      "fecha_version": "20220615",
+      "hash": "036ea41b523338a0",
+      "version_futura": null
+    },
+    {
+      "id": "s3-6",
+      "titulo": "Sección 3",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s3-6.md",
+      "fecha_version": "20171109",
+      "hash": "458f803e2473af14",
+      "version_futura": null
+    },
+    {
+      "id": "s1-10",
+      "titulo": "Subsección 1",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s1-10.md",
+      "fecha_version": "20171109",
+      "hash": "12bfac6fde5a01fb",
+      "version_futura": null
+    },
+    {
+      "id": "a1-100",
+      "titulo": "Artículo 188",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-100.md",
+      "fecha_version": "20171109",
+      "hash": "32bf27db5b82a2aa",
+      "version_futura": null
+    },
+    {
+      "id": "a1-101",
+      "titulo": "Artículo 189",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-101.md",
+      "fecha_version": "20171109",
+      "hash": "5aae9de4cf35a2f9",
+      "version_futura": null
+    },
+    {
+      "id": "s2-10",
+      "titulo": "Subsección 2",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s2-10.md",
+      "fecha_version": "20171109",
+      "hash": "02246b131393a9b3",
+      "version_futura": null
+    },
+    {
+      "id": "a1-102",
+      "titulo": "Artículo 190",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-102.md",
+      "fecha_version": "20171109",
+      "hash": "48ca690dad949f34",
+      "version_futura": null
+    },
+    {
+      "id": "a1-103",
+      "titulo": "Artículo 191",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-103.md",
+      "fecha_version": "20171109",
+      "hash": "e056fbbb9b4067f5",
+      "version_futura": null
+    },
+    {
+      "id": "s3-7",
+      "titulo": "Subsección 3",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s3-7.md",
+      "fecha_version": "20171109",
+      "hash": "62f5fd7669ff0edd",
+      "version_futura": null
+    },
+    {
+      "id": "a1-104",
+      "titulo": "Artículo 192",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-104.md",
+      "fecha_version": "20171109",
+      "hash": "c76e5d6607a03942",
+      "version_futura": null
+    },
+    {
+      "id": "a1-105",
+      "titulo": "Artículo 193",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-105.md",
+      "fecha_version": "20171109",
+      "hash": "1c25f6decf772d56",
+      "version_futura": null
+    },
+    {
+      "id": "a1-106",
+      "titulo": "Artículo 194",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-106.md",
+      "fecha_version": "20171109",
+      "hash": "40b6735b9716565e",
+      "version_futura": null
+    },
+    {
+      "id": "a1-107",
+      "titulo": "Artículo 195",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-107.md",
+      "fecha_version": "20171109",
+      "hash": "9521bc9ea09203cc",
+      "version_futura": null
+    },
+    {
+      "id": "a1-108",
+      "titulo": "Artículo 196",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-108.md",
+      "fecha_version": "20171109",
+      "hash": "3dd8fdc43d40f337",
+      "version_futura": null
+    },
+    {
+      "id": "a1-109",
+      "titulo": "Artículo 197",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-109.md",
+      "fecha_version": "20171109",
+      "hash": "196a47f3b3707dd8",
+      "version_futura": null
+    },
+    {
+      "id": "a1-110",
+      "titulo": "Artículo 198",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-110.md",
+      "fecha_version": "20171109",
+      "hash": "5ac754bd91afa11e",
+      "version_futura": null
+    },
+    {
+      "id": "a1-111",
+      "titulo": "Artículo 199",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a1-111.md",
+      "fecha_version": "20171109",
+      "hash": "f800210b794af1d3",
+      "version_futura": null
+    },
+    {
+      "id": "a2-12",
+      "titulo": "Artículo 200",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-12.md",
+      "fecha_version": "20171109",
+      "hash": "bf5c4808126c8703",
+      "version_futura": null
+    },
+    {
+      "id": "a2-13",
+      "titulo": "Artículo 201",
+      "fecha_actualizacion": "20261118",
+      "archivo": "a2-13.md",
+      "fecha_version": "20261118",
+      "hash": "03fd38c691e85733",
+      "version_futura": null
+    },
+    {
+      "id": "a2-14",
+      "titulo": "Artículo 202",
+      "fecha_actualizacion": "20250402",
+      "archivo": "a2-14.md",
+      "fecha_version": "20250402",
+      "hash": "9d149d2b83c20a2f",
+      "version_futura": null
+    },
+    {
+      "id": "s4-4",
+      "titulo": "Subsección 4",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s4-4.md",
+      "fecha_version": "20171109",
+      "hash": "68a0ffe43416f432",
+      "version_futura": null
+    },
+    {
+      "id": "a2-15",
+      "titulo": "Artículo 203",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-15.md",
+      "fecha_version": "20171109",
+      "hash": "c1f3a0d38aa17132",
+      "version_futura": null
+    },
+    {
+      "id": "a2-16",
+      "titulo": "Artículo 204",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-16.md",
+      "fecha_version": "20171109",
+      "hash": "040e7e3f4021d012",
+      "version_futura": null
+    },
+    {
+      "id": "a2-17",
+      "titulo": "Artículo 205",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-17.md",
+      "fecha_version": "20171109",
+      "hash": "a887b8e37a00450d",
+      "version_futura": null
+    },
+    {
+      "id": "a2-18",
+      "titulo": "Artículo 206",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-18.md",
+      "fecha_version": "20171109",
+      "hash": "be8480ab06a3e255",
+      "version_futura": null
+    },
+    {
+      "id": "a2-19",
+      "titulo": "Artículo 207",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-19.md",
+      "fecha_version": "20171109",
+      "hash": "85cc00223d2c7ca3",
+      "version_futura": null
+    },
+    {
+      "id": "s5-2",
+      "titulo": "Subsección 5",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s5-2.md",
+      "fecha_version": "20171109",
+      "hash": "9a31000936057ac8",
+      "version_futura": null
+    },
+    {
+      "id": "a2-20",
+      "titulo": "Artículo 208",
+      "fecha_actualizacion": "20201231",
+      "archivo": "a2-20.md",
+      "fecha_version": "20201231",
+      "hash": "f53e9a41a03f4f08",
+      "version_futura": null
+    },
+    {
+      "id": "a2-21",
+      "titulo": "Artículo 209",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-21.md",
+      "fecha_version": "20171109",
+      "hash": "36c0ab5221406a48",
+      "version_futura": null
+    },
+    {
+      "id": "a2-22",
+      "titulo": "Artículo 210",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-22.md",
+      "fecha_version": "20171109",
+      "hash": "99c1fc254d89d3d2",
+      "version_futura": null
+    },
+    {
+      "id": "a2-23",
+      "titulo": "Artículo 211",
+      "fecha_actualizacion": "20261118",
+      "archivo": "a2-23.md",
+      "fecha_version": "20261118",
+      "hash": "194192123fcdbe75",
+      "version_futura": null
+    },
+    {
+      "id": "a2-24",
+      "titulo": "Artículo 212",
+      "fecha_actualizacion": "20261118",
+      "archivo": "a2-24.md",
+      "fecha_version": "20261118",
+      "hash": "3f07392afd41bca2",
+      "version_futura": null
+    },
+    {
+      "id": "a2-25",
+      "titulo": "Artículo 213",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-25.md",
+      "fecha_version": "20171109",
+      "hash": "1d9434b37ef4f69a",
+      "version_futura": null
+    },
+    {
+      "id": "s6-2",
+      "titulo": "Subsección 6",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s6-2.md",
+      "fecha_version": "20171109",
+      "hash": "e49912e9421916ff",
+      "version_futura": null
+    },
+    {
+      "id": "a2-26",
+      "titulo": "Artículo 214",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-26.md",
+      "fecha_version": "20171109",
+      "hash": "7901a9abbb52a63e",
+      "version_futura": null
+    },
+    {
+      "id": "a2-27",
+      "titulo": "Artículo 215",
+      "fecha_actualizacion": "20191105",
+      "archivo": "a2-27.md",
+      "fecha_version": "20191105",
+      "hash": "b5f1f4946f85608c",
+      "version_futura": null
+    },
+    {
+      "id": "a2-28",
+      "titulo": "Artículo 216",
+      "fecha_actualizacion": "20220929",
+      "archivo": "a2-28.md",
+      "fecha_version": "20220929",
+      "hash": "6277e0394e6de571",
+      "version_futura": null
+    },
+    {
+      "id": "a2-29",
+      "titulo": "Artículo 217",
+      "fecha_actualizacion": "20220929",
+      "archivo": "a2-29.md",
+      "fecha_version": "20220929",
+      "hash": "30dfabd893793375",
+      "version_futura": null
+    },
+    {
+      "id": "ci-15",
+      "titulo": "CAPÍTULO II",
+      "fecha_actualizacion": "20171109",
+      "archivo": "ci-15.md",
+      "fecha_version": "20171109",
+      "hash": "e6f39f1c8b093d84",
+      "version_futura": null
+    },
+    {
+      "id": "s1-11",
+      "titulo": "Sección 1",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s1-11.md",
+      "fecha_version": "20171109",
+      "hash": "e194867411cc261c",
+      "version_futura": null
+    },
+    {
+      "id": "a2-30",
+      "titulo": "Artículo 218",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-30.md",
+      "fecha_version": "20171109",
+      "hash": "d857ecbbca9c2bea",
+      "version_futura": null
+    },
+    {
+      "id": "s2-11",
+      "titulo": "Sección 2",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s2-11.md",
+      "fecha_version": "20171109",
+      "hash": "f34a76ee355bb18c",
+      "version_futura": null
+    },
+    {
+      "id": "a2-31",
+      "titulo": "Artículo 219",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-31.md",
+      "fecha_version": "20171109",
+      "hash": "8f66c444a04b7e37",
+      "version_futura": null
+    },
+    {
+      "id": "a2-32",
+      "titulo": "Artículo 220",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-32.md",
+      "fecha_version": "20171109",
+      "hash": "de1959a302eafbc4",
+      "version_futura": null
+    },
+    {
+      "id": "a2-33",
+      "titulo": "Artículo 221",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-33.md",
+      "fecha_version": "20171109",
+      "hash": "e7f6f2f3e2ed555f",
+      "version_futura": null
+    },
+    {
+      "id": "a2-34",
+      "titulo": "Artículo 222",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-34.md",
+      "fecha_version": "20171109",
+      "hash": "19a5bef8d1de680c",
+      "version_futura": null
+    },
+    {
+      "id": "s3-8",
+      "titulo": "Sección 3",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s3-8.md",
+      "fecha_version": "20171109",
+      "hash": "49e76f17eed6e498",
+      "version_futura": null
+    },
+    {
+      "id": "a2-35",
+      "titulo": "Artículo 223",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-35.md",
+      "fecha_version": "20171109",
+      "hash": "2d1cc8df7f436321",
+      "version_futura": null
+    },
+    {
+      "id": "a2-36",
+      "titulo": "Artículo 224",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-36.md",
+      "fecha_version": "20171109",
+      "hash": "9a99f063d25046df",
+      "version_futura": null
+    },
+    {
+      "id": "a2-37",
+      "titulo": "Artículo 225",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-37.md",
+      "fecha_version": "20171109",
+      "hash": "3336b1c4f6bc0731",
+      "version_futura": null
+    },
+    {
+      "id": "a2-38",
+      "titulo": "Artículo 226",
+      "fecha_actualizacion": "20211229",
+      "archivo": "a2-38.md",
+      "fecha_version": "20211229",
+      "hash": "fdd8dfe5e391354d",
+      "version_futura": null
+    },
+    {
+      "id": "s4-5",
+      "titulo": "Sección 4",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s4-5.md",
+      "fecha_version": "20171109",
+      "hash": "f3e17227970b35e8",
+      "version_futura": null
+    },
+    {
+      "id": "s1-12",
+      "titulo": "Subsección 1",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s1-12.md",
+      "fecha_version": "20171109",
+      "hash": "a64f533960dbeb91",
+      "version_futura": null
+    },
+    {
+      "id": "a2-39",
+      "titulo": "Artículo 227",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-39.md",
+      "fecha_version": "20171109",
+      "hash": "7372f982ba7f1bec",
+      "version_futura": null
+    },
+    {
+      "id": "a2-40",
+      "titulo": "Artículo 228",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-40.md",
+      "fecha_version": "20171109",
+      "hash": "9b14e00ba7105b73",
+      "version_futura": null
+    },
+    {
+      "id": "s2-12",
+      "titulo": "Subsección 2",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s2-12.md",
+      "fecha_version": "20171109",
+      "hash": "b9627d0f5dd723ef",
+      "version_futura": null
+    },
+    {
+      "id": "a2-41",
+      "titulo": "Artículo 229",
+      "fecha_actualizacion": "20221224",
+      "archivo": "a2-41.md",
+      "fecha_version": "20221224",
+      "hash": "f91ad9eab6bdf1db",
+      "version_futura": null
+    },
+    {
+      "id": "a2-42",
+      "titulo": "Artículo 230",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-42.md",
+      "fecha_version": "20171109",
+      "hash": "212444c8438c9dde",
+      "version_futura": null
+    },
+    {
+      "id": "ti-6",
+      "titulo": "TÍTULO II",
+      "fecha_actualizacion": "20171109",
+      "archivo": "ti-6.md",
+      "fecha_version": "20171109",
+      "hash": "05c65bce160a6e54",
+      "version_futura": null
+    },
+    {
+      "id": "ci-16",
+      "titulo": "CAPÍTULO I",
+      "fecha_actualizacion": "20171109",
+      "archivo": "ci-16.md",
+      "fecha_version": "20171109",
+      "hash": "af88ba1f52046d45",
+      "version_futura": null
+    },
+    {
+      "id": "s1-13",
+      "titulo": "Sección 1",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s1-13.md",
+      "fecha_version": "20171109",
+      "hash": "237e6518e76ed2b9",
+      "version_futura": null
+    },
+    {
+      "id": "a2-43",
+      "titulo": "Artículo 231",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-43.md",
+      "fecha_version": "20171109",
+      "hash": "15d9a0339091e664",
+      "version_futura": null
+    },
+    {
+      "id": "a2-44",
+      "titulo": "Artículo 232",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-44.md",
+      "fecha_version": "20171109",
+      "hash": "62600d526f242df8",
+      "version_futura": null
+    },
+    {
+      "id": "a2-45",
+      "titulo": "Artículo 233",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-45.md",
+      "fecha_version": "20171109",
+      "hash": "1bb51a94819d7c3d",
+      "version_futura": null
+    },
+    {
+      "id": "a2-46",
+      "titulo": "Artículo 234",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-46.md",
+      "fecha_version": "20171109",
+      "hash": "52bbe74bfb19a049",
+      "version_futura": null
+    },
+    {
+      "id": "a2-47",
+      "titulo": "Artículo 235",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-47.md",
+      "fecha_version": "20171109",
+      "hash": "2de16ce1ab2f7ada",
+      "version_futura": null
+    },
+    {
+      "id": "a2-48",
+      "titulo": "Artículo 236",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-48.md",
+      "fecha_version": "20171109",
+      "hash": "84c017dc23c2170b",
+      "version_futura": null
+    },
+    {
+      "id": "s2-13",
+      "titulo": "Sección 2",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s2-13.md",
+      "fecha_version": "20171109",
+      "hash": "6bc3f772c634fcf4",
+      "version_futura": null
+    },
+    {
+      "id": "a2-49",
+      "titulo": "Artículo 237",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-49.md",
+      "fecha_version": "20171109",
+      "hash": "1e4294f28ae2cd1b",
+      "version_futura": null
+    },
+    {
+      "id": "a2-50",
+      "titulo": "Artículo 238",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-50.md",
+      "fecha_version": "20171109",
+      "hash": "9e23910c5022974b",
+      "version_futura": null
+    },
+    {
+      "id": "a2-51",
+      "titulo": "Artículo 239",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-51.md",
+      "fecha_version": "20171109",
+      "hash": "f5ed711416801977",
+      "version_futura": null
+    },
+    {
+      "id": "a2-52",
+      "titulo": "Artículo 240",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-52.md",
+      "fecha_version": "20171109",
+      "hash": "f052f50b2f6e080f",
+      "version_futura": null
+    },
+    {
+      "id": "a2-53",
+      "titulo": "Artículo 241",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-53.md",
+      "fecha_version": "20171109",
+      "hash": "c26dbc725dd39c57",
+      "version_futura": null
+    },
+    {
+      "id": "s3-9",
+      "titulo": "Sección 3",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s3-9.md",
+      "fecha_version": "20171109",
+      "hash": "9c406faa0345ca97",
+      "version_futura": null
+    },
+    {
+      "id": "a2-54",
+      "titulo": "Artículo 242",
+      "fecha_actualizacion": "20210423",
+      "archivo": "a2-54.md",
+      "fecha_version": "20210423",
+      "hash": "3694a1a54e2553cb",
+      "version_futura": null
+    },
+    {
+      "id": "s4-6",
+      "titulo": "Sección 4",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s4-6.md",
+      "fecha_version": "20171109",
+      "hash": "8493687faa9cbcbd",
+      "version_futura": null
+    },
+    {
+      "id": "a2-55",
+      "titulo": "Artículo 243",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-55.md",
+      "fecha_version": "20171109",
+      "hash": "250dd25ef66326d9",
+      "version_futura": null
+    },
+    {
+      "id": "a2-56",
+      "titulo": "Artículo 244",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-56.md",
+      "fecha_version": "20171109",
+      "hash": "3ad48665e9184fd3",
+      "version_futura": null
+    },
+    {
+      "id": "s5-3",
+      "titulo": "Sección 5",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s5-3.md",
+      "fecha_version": "20171109",
+      "hash": "77845412bc97d087",
+      "version_futura": null
+    },
+    {
+      "id": "a2-57",
+      "titulo": "Artículo 245",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-57.md",
+      "fecha_version": "20171109",
+      "hash": "dfe4a0b04cbd9455",
+      "version_futura": null
+    },
+    {
+      "id": "a2-58",
+      "titulo": "Artículo 246",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-58.md",
+      "fecha_version": "20171109",
+      "hash": "6b939a934a59cccd",
+      "version_futura": null
+    },
+    {
+      "id": "ci-17",
+      "titulo": "CAPÍTULO II",
+      "fecha_actualizacion": "20171109",
+      "archivo": "ci-17.md",
+      "fecha_version": "20171109",
+      "hash": "93cbf04df3b0a0ef",
+      "version_futura": null
+    },
+    {
+      "id": "s1-14",
+      "titulo": "Sección 1",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s1-14.md",
+      "fecha_version": "20171109",
+      "hash": "45614ddd45424f16",
+      "version_futura": null
+    },
+    {
+      "id": "a2-59",
+      "titulo": "Artículo 247",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-59.md",
+      "fecha_version": "20171109",
+      "hash": "933335cbbba5aa11",
+      "version_futura": null
+    },
+    {
+      "id": "a2-60",
+      "titulo": "Artículo 248",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-60.md",
+      "fecha_version": "20171109",
+      "hash": "7c2620798344a425",
+      "version_futura": null
+    },
+    {
+      "id": "a2-61",
+      "titulo": "Artículo 249",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-61.md",
+      "fecha_version": "20171109",
+      "hash": "c9b4055eadf43ef4",
+      "version_futura": null
+    },
+    {
+      "id": "a2-62",
+      "titulo": "Artículo 250",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-62.md",
+      "fecha_version": "20171109",
+      "hash": "57c9d8f427da00c0",
+      "version_futura": null
+    },
+    {
+      "id": "s2-14",
+      "titulo": "Sección 2",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s2-14.md",
+      "fecha_version": "20171109",
+      "hash": "b7ab841e093461b6",
+      "version_futura": null
+    },
+    {
+      "id": "a2-63",
+      "titulo": "Artículo 251",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-63.md",
+      "fecha_version": "20171109",
+      "hash": "603846b65d030bed",
+      "version_futura": null
+    },
+    {
+      "id": "s3-10",
+      "titulo": "Sección 3",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s3-10.md",
+      "fecha_version": "20171109",
+      "hash": "7f2295ddfc78c360",
+      "version_futura": null
+    },
+    {
+      "id": "a2-64",
+      "titulo": "Artículo 252",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-64.md",
+      "fecha_version": "20171109",
+      "hash": "b03f31de6a7edbd4",
+      "version_futura": null
+    },
+    {
+      "id": "a2-65",
+      "titulo": "Artículo 253",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-65.md",
+      "fecha_version": "20171109",
+      "hash": "86c41fd55536d7fc",
+      "version_futura": null
+    },
+    {
+      "id": "a2-66",
+      "titulo": "Artículo 254",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-66.md",
+      "fecha_version": "20171109",
+      "hash": "9f27d43e294bce63",
+      "version_futura": null
+    },
+    {
+      "id": "a2-67",
+      "titulo": "Artículo 255",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-67.md",
+      "fecha_version": "20171109",
+      "hash": "a2d849da423f088f",
+      "version_futura": null
+    },
+    {
+      "id": "a2-68",
+      "titulo": "Artículo 256",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-68.md",
+      "fecha_version": "20171109",
+      "hash": "083ab54323b48968",
+      "version_futura": null
+    },
+    {
+      "id": "s4-7",
+      "titulo": "Sección 4",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s4-7.md",
+      "fecha_version": "20171109",
+      "hash": "57d2122cf540e7f7",
+      "version_futura": null
+    },
+    {
+      "id": "s1-15",
+      "titulo": "Subsección 1",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s1-15.md",
+      "fecha_version": "20171109",
+      "hash": "3b45bc03592e61a6",
+      "version_futura": null
+    },
+    {
+      "id": "a2-69",
+      "titulo": "Artículo 257",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-69.md",
+      "fecha_version": "20171109",
+      "hash": "2e904980e6d9c42f",
+      "version_futura": null
+    },
+    {
+      "id": "a2-70",
+      "titulo": "Artículo 258",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-70.md",
+      "fecha_version": "20171109",
+      "hash": "2584fd15d56dc28b",
+      "version_futura": null
+    },
+    {
+      "id": "a2-71",
+      "titulo": "Artículo 259",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-71.md",
+      "fecha_version": "20171109",
+      "hash": "4ffca8e2f1344548",
+      "version_futura": null
+    },
+    {
+      "id": "a2-72",
+      "titulo": "Artículo 260",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-72.md",
+      "fecha_version": "20171109",
+      "hash": "528ca04761fe8b23",
+      "version_futura": null
+    },
+    {
+      "id": "s2-15",
+      "titulo": "Subsección 2",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s2-15.md",
+      "fecha_version": "20171109",
+      "hash": "031aafffbd2fee38",
+      "version_futura": null
+    },
+    {
+      "id": "a2-73",
+      "titulo": "Artículo 261",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-73.md",
+      "fecha_version": "20171109",
+      "hash": "9c56c5e176a7bc56",
+      "version_futura": null
+    },
+    {
+      "id": "a2-74",
+      "titulo": "Artículo 262",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-74.md",
+      "fecha_version": "20171109",
+      "hash": "111b8d9cba30bb7b",
+      "version_futura": null
+    },
+    {
+      "id": "a2-75",
+      "titulo": "Artículo 263",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-75.md",
+      "fecha_version": "20171109",
+      "hash": "a2a3e23c6d30cebe",
+      "version_futura": null
+    },
+    {
+      "id": "a2-76",
+      "titulo": "Artículo 264",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-76.md",
+      "fecha_version": "20171109",
+      "hash": "18d0fc224542d877",
+      "version_futura": null
+    },
+    {
+      "id": "s5-4",
+      "titulo": "Sección 5",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s5-4.md",
+      "fecha_version": "20171109",
+      "hash": "efa2947bfec78f09",
+      "version_futura": null
+    },
+    {
+      "id": "a2-77",
+      "titulo": "Artículo 265",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-77.md",
+      "fecha_version": "20171109",
+      "hash": "349aff6f67abc14b",
+      "version_futura": null
+    },
+    {
+      "id": "a2-78",
+      "titulo": "Artículo 266",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-78.md",
+      "fecha_version": "20171109",
+      "hash": "76921fb875f6a764",
+      "version_futura": null
+    },
+    {
+      "id": "a2-79",
+      "titulo": "Artículo 267",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-79.md",
+      "fecha_version": "20171109",
+      "hash": "ce6f4fdc9cfb4c27",
+      "version_futura": null
+    },
+    {
+      "id": "a2-80",
+      "titulo": "Artículo 268",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-80.md",
+      "fecha_version": "20171109",
+      "hash": "b2db2fdf57460cfe",
+      "version_futura": null
+    },
+    {
+      "id": "a2-81",
+      "titulo": "Artículo 269",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-81.md",
+      "fecha_version": "20171109",
+      "hash": "0c63b8ca8435358a",
+      "version_futura": null
+    },
+    {
+      "id": "a2-82",
+      "titulo": "Artículo 270",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-82.md",
+      "fecha_version": "20171109",
+      "hash": "5a026a1313d89630",
+      "version_futura": null
+    },
+    {
+      "id": "s6-3",
+      "titulo": "Sección 6",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s6-3.md",
+      "fecha_version": "20171109",
+      "hash": "93485e760c0807f5",
+      "version_futura": null
+    },
+    {
+      "id": "s1-16",
+      "titulo": "Subsección 1",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s1-16.md",
+      "fecha_version": "20171109",
+      "hash": "543af48dcca07e15",
+      "version_futura": null
+    },
+    {
+      "id": "a2-83",
+      "titulo": "Artículo 271",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-83.md",
+      "fecha_version": "20171109",
+      "hash": "30fc666a347a3dc0",
+      "version_futura": null
+    },
+    {
+      "id": "a2-84",
+      "titulo": "Artículo 272",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-84.md",
+      "fecha_version": "20171109",
+      "hash": "481c0d1cf2cec3be",
+      "version_futura": null
+    },
+    {
+      "id": "s2-16",
+      "titulo": "Subsección 2",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s2-16.md",
+      "fecha_version": "20171109",
+      "hash": "cce53460a6967ec4",
+      "version_futura": null
+    },
+    {
+      "id": "a2-85",
+      "titulo": "Artículo 273",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-85.md",
+      "fecha_version": "20171109",
+      "hash": "0860b2fc9a069465",
+      "version_futura": null
+    },
+    {
+      "id": "a2-86",
+      "titulo": "Artículo 274",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-86.md",
+      "fecha_version": "20171109",
+      "hash": "ac58e5d2c775e526",
+      "version_futura": null
+    },
+    {
+      "id": "a2-87",
+      "titulo": "Artículo 275",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-87.md",
+      "fecha_version": "20171109",
+      "hash": "70e4d9fa608a3a60",
+      "version_futura": null
+    },
+    {
+      "id": "a2-88",
+      "titulo": "Artículo 276",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-88.md",
+      "fecha_version": "20171109",
+      "hash": "c530b16e803e2645",
+      "version_futura": null
+    },
+    {
+      "id": "s3-11",
+      "titulo": "Subsección 3",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s3-11.md",
+      "fecha_version": "20171109",
+      "hash": "7a55e15043c8a1a3",
+      "version_futura": null
+    },
+    {
+      "id": "a2-89",
+      "titulo": "Artículo 277",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-89.md",
+      "fecha_version": "20171109",
+      "hash": "0c2ad11dbef56766",
+      "version_futura": null
+    },
+    {
+      "id": "s7-2",
+      "titulo": "Sección 7",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s7-2.md",
+      "fecha_version": "20171109",
+      "hash": "0c0a0f5d2dfd6bad",
+      "version_futura": null
+    },
+    {
+      "id": "a2-90",
+      "titulo": "Artículo 278",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-90.md",
+      "fecha_version": "20171109",
+      "hash": "aafb7615d123f6a8",
+      "version_futura": null
+    },
+    {
+      "id": "a2-91",
+      "titulo": "Artículo 279",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-91.md",
+      "fecha_version": "20171109",
+      "hash": "b54b61c0d79ae108",
+      "version_futura": null
+    },
+    {
+      "id": "a2-92",
+      "titulo": "Artículo 280",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-92.md",
+      "fecha_version": "20171109",
+      "hash": "772bee49beb542b9",
+      "version_futura": null
+    },
+    {
+      "id": "a2-93",
+      "titulo": "Artículo 281",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-93.md",
+      "fecha_version": "20171109",
+      "hash": "6fb63881710e2f70",
+      "version_futura": null
+    },
+    {
+      "id": "a2-94",
+      "titulo": "Artículo 282",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-94.md",
+      "fecha_version": "20171109",
+      "hash": "3839a1a735a0ca6f",
+      "version_futura": null
+    },
+    {
+      "id": "a2-95",
+      "titulo": "Artículo 283",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-95.md",
+      "fecha_version": "20171109",
+      "hash": "2ec3d30044407b03",
+      "version_futura": null
+    },
+    {
+      "id": "ci-18",
+      "titulo": "CAPÍTULO III",
+      "fecha_actualizacion": "20171109",
+      "archivo": "ci-18.md",
+      "fecha_version": "20171109",
+      "hash": "53c0ea206dba01b6",
+      "version_futura": null
+    },
+    {
+      "id": "s1-17",
+      "titulo": "Sección 1",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s1-17.md",
+      "fecha_version": "20171109",
+      "hash": "7be15efd5a7fab8c",
+      "version_futura": null
+    },
+    {
+      "id": "a2-96",
+      "titulo": "Artículo 284",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-96.md",
+      "fecha_version": "20171109",
+      "hash": "acbf64a0d056490c",
+      "version_futura": null
+    },
+    {
+      "id": "s2-17",
+      "titulo": "Sección 2",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s2-17.md",
+      "fecha_version": "20171109",
+      "hash": "bcaab62c3388ab44",
+      "version_futura": null
+    },
+    {
+      "id": "s1-18",
+      "titulo": "Subsección 1",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s1-18.md",
+      "fecha_version": "20171109",
+      "hash": "639444b3eb4a786d",
+      "version_futura": null
+    },
+    {
+      "id": "a2-97",
+      "titulo": "Artículo 285",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-97.md",
+      "fecha_version": "20171109",
+      "hash": "abfa2839f63545fe",
+      "version_futura": null
+    },
+    {
+      "id": "s2-18",
+      "titulo": "Subsección 2",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s2-18.md",
+      "fecha_version": "20171109",
+      "hash": "64dc7c27bdb24b85",
+      "version_futura": null
+    },
+    {
+      "id": "a2-98",
+      "titulo": "Artículo 286",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-98.md",
+      "fecha_version": "20171109",
+      "hash": "fd1c3940d696f2a4",
+      "version_futura": null
+    },
+    {
+      "id": "s3-12",
+      "titulo": "Sección 3",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s3-12.md",
+      "fecha_version": "20171109",
+      "hash": "ecfdaeb1e0f6ef8f",
+      "version_futura": null
+    },
+    {
+      "id": "a2-99",
+      "titulo": "Artículo 287",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-99.md",
+      "fecha_version": "20171109",
+      "hash": "a3473e486a3cfab5",
+      "version_futura": null
+    },
+    {
+      "id": "a2-100",
+      "titulo": "Artículo 288",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-100.md",
+      "fecha_version": "20171109",
+      "hash": "3a23dc9add7eaa89",
+      "version_futura": null
+    },
+    {
+      "id": "a2-101",
+      "titulo": "Artículo 289",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-101.md",
+      "fecha_version": "20171109",
+      "hash": "0023e20a8274258f",
+      "version_futura": null
+    },
+    {
+      "id": "s4-8",
+      "titulo": "Sección 4",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s4-8.md",
+      "fecha_version": "20171109",
+      "hash": "caecca7c8ad4f805",
+      "version_futura": null
+    },
+    {
+      "id": "a2-102",
+      "titulo": "Artículo 290",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-102.md",
+      "fecha_version": "20171109",
+      "hash": "c0585ad4474dd572",
+      "version_futura": null
+    },
+    {
+      "id": "s5-5",
+      "titulo": "Sección 5",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s5-5.md",
+      "fecha_version": "20171109",
+      "hash": "d510122bd8b570e0",
+      "version_futura": null
+    },
+    {
+      "id": "a2-103",
+      "titulo": "Artículo 291",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-103.md",
+      "fecha_version": "20171109",
+      "hash": "893cb7c4dc32cea8",
+      "version_futura": null
+    },
+    {
+      "id": "a2-104",
+      "titulo": "Artículo 292",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-104.md",
+      "fecha_version": "20171109",
+      "hash": "abcc6b03f9aa7aaa",
+      "version_futura": null
+    },
+    {
+      "id": "a2-105",
+      "titulo": "Artículo 293",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-105.md",
+      "fecha_version": "20171109",
+      "hash": "d649a7229a5a26c5",
+      "version_futura": null
+    },
+    {
+      "id": "s6-4",
+      "titulo": "Sección 6",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s6-4.md",
+      "fecha_version": "20171109",
+      "hash": "4a6f880aa876e119",
+      "version_futura": null
+    },
+    {
+      "id": "a2-106",
+      "titulo": "Artículo 294",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-106.md",
+      "fecha_version": "20171109",
+      "hash": "e0533c048768e243",
+      "version_futura": null
+    },
+    {
+      "id": "a2-107",
+      "titulo": "Artículo 295",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-107.md",
+      "fecha_version": "20171109",
+      "hash": "597f0e89368c16c6",
+      "version_futura": null
+    },
+    {
+      "id": "s7-3",
+      "titulo": "Sección 7",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s7-3.md",
+      "fecha_version": "20171109",
+      "hash": "74ad4c43af05c238",
+      "version_futura": null
+    },
+    {
+      "id": "a2-108",
+      "titulo": "Artículo 296",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-108.md",
+      "fecha_version": "20171109",
+      "hash": "e855d8b34de03cda",
+      "version_futura": null
+    },
+    {
+      "id": "s8",
+      "titulo": "Sección 8",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s8.md",
+      "fecha_version": "20171109",
+      "hash": "88e6ec8462224a99",
+      "version_futura": null
+    },
+    {
+      "id": "a2-109",
+      "titulo": "Artículo 297",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-109.md",
+      "fecha_version": "20171109",
+      "hash": "eae372bc2d215913",
+      "version_futura": null
+    },
+    {
+      "id": "ci-19",
+      "titulo": "CAPÍTULO IV",
+      "fecha_actualizacion": "20171109",
+      "archivo": "ci-19.md",
+      "fecha_version": "20171109",
+      "hash": "ca5ab6c6f8a37002",
+      "version_futura": null
+    },
+    {
+      "id": "s1-19",
+      "titulo": "Sección 1",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s1-19.md",
+      "fecha_version": "20171109",
+      "hash": "bb761f62beb6b35d",
+      "version_futura": null
+    },
+    {
+      "id": "a2-110",
+      "titulo": "Artículo 298",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-110.md",
+      "fecha_version": "20171109",
+      "hash": "a7c28f22fc877ce2",
+      "version_futura": null
+    },
+    {
+      "id": "a2-111",
+      "titulo": "Artículo 299",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a2-111.md",
+      "fecha_version": "20171109",
+      "hash": "636f232ba373f239",
+      "version_futura": null
+    },
+    {
+      "id": "s2-19",
+      "titulo": "Sección 2",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s2-19.md",
+      "fecha_version": "20171109",
+      "hash": "932eb1d3c632388e",
+      "version_futura": null
+    },
+    {
+      "id": "a3-12",
+      "titulo": "Artículo 300",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a3-12.md",
+      "fecha_version": "20171109",
+      "hash": "c867066cc4987e67",
+      "version_futura": null
+    },
+    {
+      "id": "a3-13",
+      "titulo": "Artículo 301",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a3-13.md",
+      "fecha_version": "20171109",
+      "hash": "55c612ffc49bf743",
+      "version_futura": null
+    },
+    {
+      "id": "a3-14",
+      "titulo": "Artículo 302",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a3-14.md",
+      "fecha_version": "20171109",
+      "hash": "586dc1f238531776",
+      "version_futura": null
+    },
+    {
+      "id": "a3-15",
+      "titulo": "Artículo 303",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a3-15.md",
+      "fecha_version": "20171109",
+      "hash": "81302c994b3b1b9e",
+      "version_futura": null
+    },
+    {
+      "id": "s3-13",
+      "titulo": "Sección 3",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s3-13.md",
+      "fecha_version": "20171109",
+      "hash": "d94753dcb7e17dc3",
+      "version_futura": null
+    },
+    {
+      "id": "a3-16",
+      "titulo": "Artículo 304",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a3-16.md",
+      "fecha_version": "20171109",
+      "hash": "e406439c075abb30",
+      "version_futura": null
+    },
+    {
+      "id": "a3-17",
+      "titulo": "Artículo 305",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a3-17.md",
+      "fecha_version": "20171109",
+      "hash": "41263c3f39792f20",
+      "version_futura": null
+    },
+    {
+      "id": "s4-9",
+      "titulo": "Sección 4",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s4-9.md",
+      "fecha_version": "20171109",
+      "hash": "d135bd713bad55ce",
+      "version_futura": null
+    },
+    {
+      "id": "a3-18",
+      "titulo": "Artículo 306",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a3-18.md",
+      "fecha_version": "20171109",
+      "hash": "17414f91fd3bf06d",
+      "version_futura": null
+    },
+    {
+      "id": "a3-19",
+      "titulo": "Artículo 307",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a3-19.md",
+      "fecha_version": "20171109",
+      "hash": "74d6b5939c186bcb",
+      "version_futura": null
+    },
+    {
+      "id": "cv-2",
+      "titulo": "CAPÍTULO V",
+      "fecha_actualizacion": "20171109",
+      "archivo": "cv-2.md",
+      "fecha_version": "20171109",
+      "hash": "5f65b180c11b8bda",
+      "version_futura": null
+    },
+    {
+      "id": "s1-20",
+      "titulo": "Sección 1",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s1-20.md",
+      "fecha_version": "20171109",
+      "hash": "821959093b98aafd",
+      "version_futura": null
+    },
+    {
+      "id": "a3-20",
+      "titulo": "Artículo 308",
+      "fecha_actualizacion": "20220615",
+      "archivo": "a3-20.md",
+      "fecha_version": "20220615",
+      "hash": "095ca3c33b1db014",
+      "version_futura": null
+    },
+    {
+      "id": "a3-21",
+      "titulo": "Artículo 309",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a3-21.md",
+      "fecha_version": "20171109",
+      "hash": "790b84f93101ee69",
+      "version_futura": null
+    },
+    {
+      "id": "a3-22",
+      "titulo": "Artículo 310",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a3-22.md",
+      "fecha_version": "20171109",
+      "hash": "32c39802df6578ea",
+      "version_futura": null
+    },
+    {
+      "id": "s2-20",
+      "titulo": "Sección 2",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s2-20.md",
+      "fecha_version": "20171109",
+      "hash": "0f5e0705a64f8ea1",
+      "version_futura": null
+    },
+    {
+      "id": "a3-23",
+      "titulo": "Artículo 311",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a3-23.md",
+      "fecha_version": "20171109",
+      "hash": "1969baa1218349d1",
+      "version_futura": null
+    },
+    {
+      "id": "a3-24",
+      "titulo": "Artículo 312",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a3-24.md",
+      "fecha_version": "20171109",
+      "hash": "dad1743d84f056b7",
+      "version_futura": null
+    },
+    {
+      "id": "s3-14",
+      "titulo": "Sección 3",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s3-14.md",
+      "fecha_version": "20171109",
+      "hash": "12b6b4819bde043c",
+      "version_futura": null
+    },
+    {
+      "id": "a3-25",
+      "titulo": "Artículo 313",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a3-25.md",
+      "fecha_version": "20171109",
+      "hash": "575b65fc53558fdb",
+      "version_futura": null
+    },
+    {
+      "id": "s4-10",
+      "titulo": "Sección 4",
+      "fecha_actualizacion": "20171109",
+      "archivo": "s4-10.md",
+      "fecha_version": "20171109",
+      "hash": "3fc7e0c013a6c97b",
+      "version_futura": null
+    },
+    {
+      "id": "a3-26",
+      "titulo": "Artículo 314",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a3-26.md",
+      "fecha_version": "20171109",
+      "hash": "3bd44621a97d8cb9",
+      "version_futura": null
+    },
+    {
+      "id": "a3-27",
+      "titulo": "Artículo 315",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a3-27.md",
+      "fecha_version": "20171109",
+      "hash": "a7a691d9d8f4dfe3",
+      "version_futura": null
+    },
+    {
+      "id": "lt",
+      "titulo": "LIBRO TERCERO",
+      "fecha_actualizacion": "20171109",
+      "archivo": "lt.md",
+      "fecha_version": "20171109",
+      "hash": "78458963f4d5f971",
+      "version_futura": null
+    },
+    {
+      "id": "ti-7",
+      "titulo": "TÍTULO I",
+      "fecha_actualizacion": "20171109",
+      "archivo": "ti-7.md",
+      "fecha_version": "20171109",
+      "hash": "374be4a592d8933c",
+      "version_futura": null
+    },
+    {
+      "id": "a3-28",
+      "titulo": "Artículo 316",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a3-28.md",
+      "fecha_version": "20171109",
+      "hash": "1f7b5cd65c81e30a",
+      "version_futura": null
+    },
+    {
+      "id": "a3-29",
+      "titulo": "Artículo 317",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a3-29.md",
+      "fecha_version": "20171109",
+      "hash": "ea154081dc4fbabe",
+      "version_futura": null
+    },
+    {
+      "id": "a3-30",
+      "titulo": "Artículo 318",
+      "fecha_actualizacion": "20251226",
+      "archivo": "a3-30.md",
+      "fecha_version": "20251226",
+      "hash": "4ccc6592573860ac",
+      "version_futura": null
+    },
+    {
+      "id": "a3-31",
+      "titulo": "Artículo 319",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a3-31.md",
+      "fecha_version": "20171109",
+      "hash": "39848884e4b0f762",
+      "version_futura": null
+    },
+    {
+      "id": "a3-32",
+      "titulo": "Artículo 320",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a3-32.md",
+      "fecha_version": "20171109",
+      "hash": "fc02bb33933525bd",
+      "version_futura": null
+    },
+    {
+      "id": "ti-8",
+      "titulo": "TÍTULO II",
+      "fecha_actualizacion": "20171109",
+      "archivo": "ti-8.md",
+      "fecha_version": "20171109",
+      "hash": "24bbb3ccfc19c73a",
+      "version_futura": null
+    },
+    {
+      "id": "a3-33",
+      "titulo": "Artículo 321",
+      "fecha_actualizacion": "20201231",
+      "archivo": "a3-33.md",
+      "fecha_version": "20201231",
+      "hash": "c626e2517537784a",
+      "version_futura": null
+    },
+    {
+      "id": "a3-34",
+      "titulo": "Artículo 322",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a3-34.md",
+      "fecha_version": "20171109",
+      "hash": "46c6de909f7756b6",
+      "version_futura": null
+    },
+    {
+      "id": "lc",
+      "titulo": "LIBRO CUARTO",
+      "fecha_actualizacion": "20171109",
+      "archivo": "lc.md",
+      "fecha_version": "20171109",
+      "hash": "29cb0a2eb9c9f3a5",
+      "version_futura": null
+    },
+    {
+      "id": "ti-9",
+      "titulo": "TÍTULO I",
+      "fecha_actualizacion": "20171109",
+      "archivo": "ti-9.md",
+      "fecha_version": "20171109",
+      "hash": "fdd7a3078c8e2a9a",
+      "version_futura": null
+    },
+    {
+      "id": "ci-20",
+      "titulo": "CAPÍTULO I",
+      "fecha_actualizacion": "20171109",
+      "archivo": "ci-20.md",
+      "fecha_version": "20171109",
+      "hash": "2afb766cdc278b55",
+      "version_futura": null
+    },
+    {
+      "id": "a3-35",
+      "titulo": "Artículo 323",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a3-35.md",
+      "fecha_version": "20171109",
+      "hash": "0d9134b41b8071c6",
+      "version_futura": null
+    },
+    {
+      "id": "a3-36",
+      "titulo": "Artículo 324",
+      "fecha_actualizacion": "20211229",
+      "archivo": "a3-36.md",
+      "fecha_version": "20211229",
+      "hash": "4a105a2b34908b73",
+      "version_futura": null
+    },
+    {
+      "id": "a3-37",
+      "titulo": "Artículo 325",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a3-37.md",
+      "fecha_version": "20171109",
+      "hash": "759eebc3127f74c6",
+      "version_futura": null
+    },
+    {
+      "id": "ci-21",
+      "titulo": "CAPÍTULO II",
+      "fecha_actualizacion": "20171109",
+      "archivo": "ci-21.md",
+      "fecha_version": "20171109",
+      "hash": "a8a8e14ae194d360",
+      "version_futura": null
+    },
+    {
+      "id": "a3-38",
+      "titulo": "Artículo 326",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a3-38.md",
+      "fecha_version": "20171109",
+      "hash": "4581e395624a230a",
+      "version_futura": null
+    },
+    {
+      "id": "a3-39",
+      "titulo": "Artículo 327",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a3-39.md",
+      "fecha_version": "20171109",
+      "hash": "ccceb4aceb6b1b9c",
+      "version_futura": null
+    },
+    {
+      "id": "ci-22",
+      "titulo": "CAPÍTULO III",
+      "fecha_actualizacion": "20171109",
+      "archivo": "ci-22.md",
+      "fecha_version": "20171109",
+      "hash": "07f8f6f94b7228d2",
+      "version_futura": null
+    },
+    {
+      "id": "a3-40",
+      "titulo": "Artículo 328",
+      "fecha_actualizacion": "20211103",
+      "archivo": "a3-40.md",
+      "fecha_version": "20211103",
+      "hash": "806cbac3930dc63d",
+      "version_futura": null
+    },
+    {
+      "id": "a3-41",
+      "titulo": "Artículo 329",
+      "fecha_actualizacion": "20221224",
+      "archivo": "a3-41.md",
+      "fecha_version": "20221224",
+      "hash": "d9c8ad97673884ca",
+      "version_futura": null
+    },
+    {
+      "id": "a3-42",
+      "titulo": "Artículo 330",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a3-42.md",
+      "fecha_version": "20171109",
+      "hash": "1a748646b1289bab",
+      "version_futura": null
+    },
+    {
+      "id": "a3-43",
+      "titulo": "Artículo 331",
+      "fecha_actualizacion": "20211103",
+      "archivo": "a3-43.md",
+      "fecha_version": "20211103",
+      "hash": "8ec976387e5fa246",
+      "version_futura": null
+    },
+    {
+      "id": "a3-44",
+      "titulo": "Artículo 332",
+      "fecha_actualizacion": "20221224",
+      "archivo": "a3-44.md",
+      "fecha_version": "20221224",
+      "hash": "ac45eb45df5d8b0f",
+      "version_futura": null
+    },
+    {
+      "id": "a3-45",
+      "titulo": "Artículo 333",
+      "fecha_actualizacion": "20221224",
+      "archivo": "a3-45.md",
+      "fecha_version": "20221224",
+      "hash": "e472c5be27d3cefb",
+      "version_futura": null
+    },
+    {
+      "id": "a3-46",
+      "titulo": "Artículo 334",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a3-46.md",
+      "fecha_version": "20171109",
+      "hash": "111bc1490a3b1885",
+      "version_futura": null
+    },
+    {
+      "id": "ci-23",
+      "titulo": "CAPÍTULO IV",
+      "fecha_actualizacion": "20171109",
+      "archivo": "ci-23.md",
+      "fecha_version": "20171109",
+      "hash": "969ba5a11bd5c1ad",
+      "version_futura": null
+    },
+    {
+      "id": "a3-47",
+      "titulo": "Artículo 335",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a3-47.md",
+      "fecha_version": "20171109",
+      "hash": "0564ac47246cdcda",
+      "version_futura": null
+    },
+    {
+      "id": "a3-48",
+      "titulo": "Artículo 336",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a3-48.md",
+      "fecha_version": "20171109",
+      "hash": "44d263862513e000",
+      "version_futura": null
+    },
+    {
+      "id": "ti-10",
+      "titulo": "TÍTULO II",
+      "fecha_actualizacion": "20171109",
+      "archivo": "ti-10.md",
+      "fecha_version": "20171109",
+      "hash": "4e412fcaac69837b",
+      "version_futura": null
+    },
+    {
+      "id": "ci-24",
+      "titulo": "CAPÍTULO I",
+      "fecha_actualizacion": "20171109",
+      "archivo": "ci-24.md",
+      "fecha_version": "20171109",
+      "hash": "4d0f8069c82374b4",
+      "version_futura": null
+    },
+    {
+      "id": "a3-49",
+      "titulo": "Artículo 337",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a3-49.md",
+      "fecha_version": "20171109",
+      "hash": "17938676413128af",
+      "version_futura": null
+    },
+    {
+      "id": "a3-50",
+      "titulo": "Artículo 338",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a3-50.md",
+      "fecha_version": "20171109",
+      "hash": "8dad517493900944",
+      "version_futura": null
+    },
+    {
+      "id": "a3-51",
+      "titulo": "Artículo 339",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a3-51.md",
+      "fecha_version": "20171109",
+      "hash": "94c60a03d55fa653",
+      "version_futura": null
+    },
+    {
+      "id": "a3-52",
+      "titulo": "Artículo 340",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a3-52.md",
+      "fecha_version": "20171109",
+      "hash": "eb08ab0bb0a52fd0",
+      "version_futura": null
+    },
+    {
+      "id": "a3-53",
+      "titulo": "Artículo 341",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a3-53.md",
+      "fecha_version": "20171109",
+      "hash": "9dc8aa559d1746b5",
+      "version_futura": null
+    },
+    {
+      "id": "a3-54",
+      "titulo": "Artículo 342",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a3-54.md",
+      "fecha_version": "20171109",
+      "hash": "7599da981a4e770d",
+      "version_futura": null
+    },
+    {
+      "id": "a3-55",
+      "titulo": "Artículo 343",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a3-55.md",
+      "fecha_version": "20171109",
+      "hash": "77def20b6d68576e",
+      "version_futura": null
+    },
+    {
+      "id": "a3-56",
+      "titulo": "Artículo 344",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a3-56.md",
+      "fecha_version": "20171109",
+      "hash": "ff2c8ebec5c07d4b",
+      "version_futura": null
+    },
+    {
+      "id": "a3-57",
+      "titulo": "Artículo 345",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a3-57.md",
+      "fecha_version": "20171109",
+      "hash": "e01fd2fb1b4cd635",
+      "version_futura": null
+    },
+    {
+      "id": "ci-25",
+      "titulo": "CAPÍTULO II",
+      "fecha_actualizacion": "20171109",
+      "archivo": "ci-25.md",
+      "fecha_version": "20171109",
+      "hash": "276c6b0c35cfc95f",
+      "version_futura": null
+    },
+    {
+      "id": "a3-58",
+      "titulo": "Artículo 346",
+      "fecha_actualizacion": "20171109",
+      "archivo": "a3-58.md",
+      "fecha_version": "20171109",
+      "hash": "8fc409660f1adaaf",
+      "version_futura": null
+    },
+    {
+      "id": "ti-11",
+      "titulo": "TÍTULO III",
+      "fecha_actualizacion": "20171109",
+      "archivo": "ti-11.md",
+      "fecha_version": "20171109",
+      "hash": "b41fa18cf3f70ae1",
+      "version_futura": null
+    },
+    {
+      "id": "a3-59",
+      "titulo": "Artículo 347",
+      "fecha_actualizacion": "20210423",
+      "archivo": "a3-59.md",
+      "fecha_version": "20210423",
+      "hash": "6481ee699cd41f3a",
+      "version_futura": null
+    },
+    {
+      "id": "da",
+      "titulo": "Disposición adicional primera",
+      "fecha_actualizacion": "20171109",
+      "archivo": "da.md",
+      "fecha_version": "20171109",
+      "hash": "a9e04f03b581d80b",
+      "version_futura": null
+    },
+    {
+      "id": "da-2",
+      "titulo": "Disposición adicional segunda",
+      "fecha_actualizacion": "20171109",
+      "archivo": "da-2.md",
+      "fecha_version": "20171109",
+      "hash": "faa0fc4834f62c12",
+      "version_futura": null
+    },
+    {
+      "id": "da-3",
+      "titulo": "Disposición adicional tercera",
+      "fecha_actualizacion": "20221224",
+      "archivo": "da-3.md",
+      "fecha_version": "20221224",
+      "hash": "1ca5beb2c982d494",
+      "version_futura": null
+    },
+    {
+      "id": "da-4",
+      "titulo": "Disposición adicional cuarta",
+      "fecha_actualizacion": "20260409",
+      "archivo": "da-4.md",
+      "fecha_version": "20260409",
+      "hash": "0dab6f461e4aefa0",
+      "version_futura": null
+    },
+    {
+      "id": "da-5",
+      "titulo": "Disposición adicional quinta",
+      "fecha_actualizacion": "20171109",
+      "archivo": "da-5.md",
+      "fecha_version": "20171109",
+      "hash": "2fe961589f4c56d5",
+      "version_futura": null
+    },
+    {
+      "id": "da-6",
+      "titulo": "Disposición adicional sexta",
+      "fecha_actualizacion": "20171109",
+      "archivo": "da-6.md",
+      "fecha_version": "20171109",
+      "hash": "a07f2df58ba0777d",
+      "version_futura": null
+    },
+    {
+      "id": "da-7",
+      "titulo": "Disposición adicional séptima",
+      "fecha_actualizacion": "20171109",
+      "archivo": "da-7.md",
+      "fecha_version": "20171109",
+      "hash": "af6035875c71a7e4",
+      "version_futura": null
+    },
+    {
+      "id": "da-8",
+      "titulo": "Disposición adicional octava",
+      "fecha_actualizacion": "20221224",
+      "archivo": "da-8.md",
+      "fecha_version": "20221224",
+      "hash": "acc145d20c7a801b",
+      "version_futura": null
+    },
+    {
+      "id": "da-9",
+      "titulo": "Disposición adicional novena",
+      "fecha_actualizacion": "20171109",
+      "archivo": "da-9.md",
+      "fecha_version": "20171109",
+      "hash": "755ee5660f91628d",
+      "version_futura": null
+    },
+    {
+      "id": "da-10",
+      "titulo": "Disposición adicional décima",
+      "fecha_actualizacion": "20171109",
+      "archivo": "da-10.md",
+      "fecha_version": "20171109",
+      "hash": "d09967a6ff1d0570",
+      "version_futura": null
+    },
+    {
+      "id": "da-11",
+      "titulo": "Disposición adicional undécima",
+      "fecha_actualizacion": "20171109",
+      "archivo": "da-11.md",
+      "fecha_version": "20171109",
+      "hash": "4d11f6bad4acf37a",
+      "version_futura": null
+    },
+    {
+      "id": "da-12",
+      "titulo": "Disposición adicional duodécima",
+      "fecha_actualizacion": "20171109",
+      "archivo": "da-12.md",
+      "fecha_version": "20171109",
+      "hash": "d286704e74dfe7f2",
+      "version_futura": null
+    },
+    {
+      "id": "da-13",
+      "titulo": "Disposición adicional decimotercera",
+      "fecha_actualizacion": "20171109",
+      "archivo": "da-13.md",
+      "fecha_version": "20171109",
+      "hash": "cd8860f8a8b8231a",
+      "version_futura": null
+    },
+    {
+      "id": "da-14",
+      "titulo": "Disposición adicional decimocuarta",
+      "fecha_actualizacion": "20171109",
+      "archivo": "da-14.md",
+      "fecha_version": "20171109",
+      "hash": "5af7078b63b5e084",
+      "version_futura": null
+    },
+    {
+      "id": "da-15",
+      "titulo": "Disposición adicional decimoquinta",
+      "fecha_actualizacion": "20171109",
+      "archivo": "da-15.md",
+      "fecha_version": "20171109",
+      "hash": "a399b996a49c35ab",
+      "version_futura": null
+    },
+    {
+      "id": "da-16",
+      "titulo": "Disposición adicional decimosexta",
+      "fecha_actualizacion": "20171109",
+      "archivo": "da-16.md",
+      "fecha_version": "20171109",
+      "hash": "f6a22f361e0b989d",
+      "version_futura": null
+    },
+    {
+      "id": "da-17",
+      "titulo": "Disposición adicional decimoséptima",
+      "fecha_actualizacion": "20171109",
+      "archivo": "da-17.md",
+      "fecha_version": "20171109",
+      "hash": "cc8dd756d1d2c011",
+      "version_futura": null
+    },
+    {
+      "id": "da-18",
+      "titulo": "Disposición adicional decimoctava",
+      "fecha_actualizacion": "20171109",
+      "archivo": "da-18.md",
+      "fecha_version": "20171109",
+      "hash": "3f7ed3d7cf0127f4",
+      "version_futura": null
+    },
+    {
+      "id": "da-19",
+      "titulo": "Disposición adicional decimonovena",
+      "fecha_actualizacion": "20171109",
+      "archivo": "da-19.md",
+      "fecha_version": "20171109",
+      "hash": "6988e9761ba60bcf",
+      "version_futura": null
+    },
+    {
+      "id": "da-20",
+      "titulo": "Disposición adicional vigésima",
+      "fecha_actualizacion": "20171109",
+      "archivo": "da-20.md",
+      "fecha_version": "20171109",
+      "hash": "ca6d1a555a723959",
+      "version_futura": null
+    },
+    {
+      "id": "da-21",
+      "titulo": "Disposición adicional vigésima primera",
+      "fecha_actualizacion": "20171109",
+      "archivo": "da-21.md",
+      "fecha_version": "20171109",
+      "hash": "ce9e68eba6eb3b48",
+      "version_futura": null
+    },
+    {
+      "id": "da-22",
+      "titulo": "Disposición adicional vigésima segunda",
+      "fecha_actualizacion": "20171109",
+      "archivo": "da-22.md",
+      "fecha_version": "20171109",
+      "hash": "8f4cf81b75119e23",
+      "version_futura": null
+    },
+    {
+      "id": "da-23",
+      "titulo": "Disposición adicional vigésima tercera",
+      "fecha_actualizacion": "20171109",
+      "archivo": "da-23.md",
+      "fecha_version": "20171109",
+      "hash": "d940d8e84104ff13",
+      "version_futura": null
+    },
+    {
+      "id": "da-24",
+      "titulo": "Disposición adicional vigésima cuarta",
+      "fecha_actualizacion": "20171109",
+      "archivo": "da-24.md",
+      "fecha_version": "20171109",
+      "hash": "3038c788f0a1d380",
+      "version_futura": null
+    },
+    {
+      "id": "da-25",
+      "titulo": "Disposición adicional vigésima quinta",
+      "fecha_actualizacion": "20171109",
+      "archivo": "da-25.md",
+      "fecha_version": "20171109",
+      "hash": "28eb359fe9489280",
+      "version_futura": null
+    },
+    {
+      "id": "da-26",
+      "titulo": "Disposición adicional vigésima sexta",
+      "fecha_actualizacion": "20171109",
+      "archivo": "da-26.md",
+      "fecha_version": "20171109",
+      "hash": "bcc315123677e015",
+      "version_futura": null
+    },
+    {
+      "id": "da-27",
+      "titulo": "Disposición adicional vigésima séptima",
+      "fecha_actualizacion": "20171109",
+      "archivo": "da-27.md",
+      "fecha_version": "20171109",
+      "hash": "dfdfdea427da2eba",
+      "version_futura": null
+    },
+    {
+      "id": "da-28",
+      "titulo": "Disposición adicional vigésima octava",
+      "fecha_actualizacion": "20171109",
+      "archivo": "da-28.md",
+      "fecha_version": "20171109",
+      "hash": "64363a369d8bf377",
+      "version_futura": null
+    },
+    {
+      "id": "da-29",
+      "titulo": "Disposición adicional vigésima novena",
+      "fecha_actualizacion": "20171109",
+      "archivo": "da-29.md",
+      "fecha_version": "20171109",
+      "hash": "310428cb7bb6ffcf",
+      "version_futura": null
+    },
+    {
+      "id": "da-30",
+      "titulo": "Disposición adicional trigésima",
+      "fecha_actualizacion": "20171109",
+      "archivo": "da-30.md",
+      "fecha_version": "20171109",
+      "hash": "5aeec48d3214b4cb",
+      "version_futura": null
+    },
+    {
+      "id": "da-31",
+      "titulo": "Disposición adicional trigésima primera",
+      "fecha_actualizacion": "20230301",
+      "archivo": "da-31.md",
+      "fecha_version": "20230301",
+      "hash": "8b6344521d265abd",
+      "version_futura": null
+    },
+    {
+      "id": "da-32",
+      "titulo": "Disposición adicional trigésima segunda",
+      "fecha_actualizacion": "20171109",
+      "archivo": "da-32.md",
+      "fecha_version": "20171109",
+      "hash": "0d9f61a0ccd71fe8",
+      "version_futura": null
+    },
+    {
+      "id": "da-33",
+      "titulo": "Disposición adicional trigésima tercera",
+      "fecha_actualizacion": "20171109",
+      "archivo": "da-33.md",
+      "fecha_version": "20171109",
+      "hash": "3c43b074d51733ae",
+      "version_futura": null
+    },
+    {
+      "id": "da-34",
+      "titulo": "Disposición adicional trigésima cuarta",
+      "fecha_actualizacion": "20171109",
+      "archivo": "da-34.md",
+      "fecha_version": "20171109",
+      "hash": "0f8f3767ff2af1f8",
+      "version_futura": null
+    },
+    {
+      "id": "da-35",
+      "titulo": "Disposición adicional trigésima quinta",
+      "fecha_actualizacion": "20171109",
+      "archivo": "da-35.md",
+      "fecha_version": "20171109",
+      "hash": "a32037231be03a0b",
+      "version_futura": null
+    },
+    {
+      "id": "da-36",
+      "titulo": "Disposición adicional trigésima sexta",
+      "fecha_actualizacion": "20171109",
+      "archivo": "da-36.md",
+      "fecha_version": "20171109",
+      "hash": "b9713adf9486ab4c",
+      "version_futura": null
+    },
+    {
+      "id": "da-37",
+      "titulo": "Disposición adicional trigésima séptima",
+      "fecha_actualizacion": "20171109",
+      "archivo": "da-37.md",
+      "fecha_version": "20171109",
+      "hash": "ea2aa7ffb14772cc",
+      "version_futura": null
+    },
+    {
+      "id": "da-38",
+      "titulo": "Disposición adicional trigésima octava",
+      "fecha_actualizacion": "20210423",
+      "archivo": "da-38.md",
+      "fecha_version": "20210423",
+      "hash": "a4bf471b9dd78368",
+      "version_futura": null
+    },
+    {
+      "id": "da-39",
+      "titulo": "Disposición adicional trigésima novena",
+      "fecha_actualizacion": "20171109",
+      "archivo": "da-39.md",
+      "fecha_version": "20171109",
+      "hash": "9e17eee6df7c5973",
+      "version_futura": null
+    },
+    {
+      "id": "da-40",
+      "titulo": "Disposición adicional cuadragésima",
+      "fecha_actualizacion": "20171109",
+      "archivo": "da-40.md",
+      "fecha_version": "20171109",
+      "hash": "c3bf1887cffe18eb",
+      "version_futura": null
+    },
+    {
+      "id": "da-41",
+      "titulo": "Disposición adicional cuadragésima primera",
+      "fecha_actualizacion": "20171109",
+      "archivo": "da-41.md",
+      "fecha_version": "20171109",
+      "hash": "f5397843d2455e29",
+      "version_futura": null
+    },
+    {
+      "id": "da-42",
+      "titulo": "Disposición adicional cuadragésima segunda",
+      "fecha_actualizacion": "20171109",
+      "archivo": "da-42.md",
+      "fecha_version": "20171109",
+      "hash": "95e96e7d4e007b05",
+      "version_futura": null
+    },
+    {
+      "id": "da-43",
+      "titulo": "Disposición adicional cuadragésima tercera",
+      "fecha_actualizacion": "20171109",
+      "archivo": "da-43.md",
+      "fecha_version": "20171109",
+      "hash": "51ad8c3bda13948e",
+      "version_futura": null
+    },
+    {
+      "id": "da-44",
+      "titulo": "Disposición adicional cuadragésima cuarta",
+      "fecha_actualizacion": "20171109",
+      "archivo": "da-44.md",
+      "fecha_version": "20171109",
+      "hash": "b6c406c1c2daee1a",
+      "version_futura": null
+    },
+    {
+      "id": "da-45",
+      "titulo": "Disposición adicional cuadragésima quinta",
+      "fecha_actualizacion": "20171109",
+      "archivo": "da-45.md",
+      "fecha_version": "20171109",
+      "hash": "348539839a701c19",
+      "version_futura": null
+    },
+    {
+      "id": "da-46",
+      "titulo": "Disposición adicional cuadragésima sexta",
+      "fecha_actualizacion": "20171109",
+      "archivo": "da-46.md",
+      "fecha_version": "20171109",
+      "hash": "5e812cb18e911a41",
+      "version_futura": null
+    },
+    {
+      "id": "da-47",
+      "titulo": "Disposición adicional cuadragésima séptima",
+      "fecha_actualizacion": "20171109",
+      "archivo": "da-47.md",
+      "fecha_version": "20171109",
+      "hash": "f97f2962e44866af",
+      "version_futura": null
+    },
+    {
+      "id": "da-48",
+      "titulo": "Disposición adicional cuadragésima octava",
+      "fecha_actualizacion": "20171109",
+      "archivo": "da-48.md",
+      "fecha_version": "20171109",
+      "hash": "cb3e955408941369",
+      "version_futura": null
+    },
+    {
+      "id": "da-49",
+      "titulo": "Disposición adicional cuadragésima novena",
+      "fecha_actualizacion": "20171109",
+      "archivo": "da-49.md",
+      "fecha_version": "20171109",
+      "hash": "a65861d87f3840e6",
+      "version_futura": null
+    },
+    {
+      "id": "da-50",
+      "titulo": "Disposición adicional quincuagésima",
+      "fecha_actualizacion": "20171109",
+      "archivo": "da-50.md",
+      "fecha_version": "20171109",
+      "hash": "f38645ea486d1101",
+      "version_futura": null
+    },
+    {
+      "id": "da-51",
+      "titulo": "Disposición adicional quincuagésima primera",
+      "fecha_actualizacion": "20171109",
+      "archivo": "da-51.md",
+      "fecha_version": "20171109",
+      "hash": "8fa74f936582995b",
+      "version_futura": null
+    },
+    {
+      "id": "da-52",
+      "titulo": "Disposición adicional quincuagésima segunda",
+      "fecha_actualizacion": "20171109",
+      "archivo": "da-52.md",
+      "fecha_version": "20171109",
+      "hash": "d9974c1d47b0dfc6",
+      "version_futura": null
+    },
+    {
+      "id": "da-53",
+      "titulo": "Disposición adicional quincuagésima tercera",
+      "fecha_actualizacion": "20171109",
+      "archivo": "da-53.md",
+      "fecha_version": "20171109",
+      "hash": "dd41740a34358f6f",
+      "version_futura": null
+    },
+    {
+      "id": "da-54",
+      "titulo": "Disposición adicional quincuagésima cuarta",
+      "fecha_actualizacion": "20190209",
+      "archivo": "da-54.md",
+      "fecha_version": "20190209",
+      "hash": "41f28905e69605a8",
+      "version_futura": null
+    },
+    {
+      "id": "da-55",
+      "titulo": "Disposición adicional quincuagésima quinta",
+      "fecha_actualizacion": "20221224",
+      "archivo": "da-55.md",
+      "fecha_version": "20221224",
+      "hash": "bce329f3e8e8df0f",
+      "version_futura": null
+    },
+    {
+      "id": "da-56",
+      "titulo": "Disposición adicional quincuagésima sexta",
+      "fecha_actualizacion": "20221224",
+      "archivo": "da-56.md",
+      "fecha_version": "20221224",
+      "hash": "43251e29812d0316",
+      "version_futura": null
+    },
+    {
+      "id": "da-57",
+      "titulo": "Disposición adicional quincuagésima séptima",
+      "fecha_actualizacion": "20251204",
+      "archivo": "da-57.md",
+      "fecha_version": "20251204",
+      "hash": "da6c4968f4a0b602",
+      "version_futura": null
+    },
+    {
+      "id": "da-58",
+      "titulo": "Disposición adicional quincuagésima séptima [sic]",
+      "fecha_actualizacion": "20260321",
+      "archivo": "da-58.md",
+      "fecha_version": "20260321",
+      "hash": "821c191da9c7c8d7",
+      "version_futura": null
+    },
+    {
+      "id": "da-59",
+      "titulo": "Disposición adicional quincuagésima novena",
+      "fecha_actualizacion": "20261121",
+      "archivo": "da-59.md",
+      "fecha_version": "20261121",
+      "hash": "facc0ea258f637ae",
+      "version_futura": null
+    },
+    {
+      "id": "da-60",
+      "titulo": "Disposición adicional sexagésima",
+      "fecha_actualizacion": "20261121",
+      "archivo": "da-60.md",
+      "fecha_version": "20261121",
+      "hash": "0dc9ab985e2aef3a",
+      "version_futura": null
+    },
+    {
+      "id": "dt",
+      "titulo": "Disposición transitoria primera",
+      "fecha_actualizacion": "20171109",
+      "archivo": "dt.md",
+      "fecha_version": "20171109",
+      "hash": "9118473bf92fa7be",
+      "version_futura": null
+    },
+    {
+      "id": "dt-2",
+      "titulo": "Disposición transitoria segunda",
+      "fecha_actualizacion": "20171109",
+      "archivo": "dt-2.md",
+      "fecha_version": "20171109",
+      "hash": "7a2c31c93ab7f5ce",
+      "version_futura": null
+    },
+    {
+      "id": "dt-3",
+      "titulo": "Disposición transitoria tercera",
+      "fecha_actualizacion": "20171109",
+      "archivo": "dt-3.md",
+      "fecha_version": "20171109",
+      "hash": "8b5043c5eb4da5b7",
+      "version_futura": null
+    },
+    {
+      "id": "dt-4",
+      "titulo": "Disposición transitoria cuarta",
+      "fecha_actualizacion": "20171109",
+      "archivo": "dt-4.md",
+      "fecha_version": "20171109",
+      "hash": "4dd51ee502ec40ee",
+      "version_futura": null
+    },
+    {
+      "id": "dt-5",
+      "titulo": "Disposición transitoria quinta",
+      "fecha_actualizacion": "20171109",
+      "archivo": "dt-5.md",
+      "fecha_version": "20171109",
+      "hash": "e071a4a51ea1927b",
+      "version_futura": null
+    },
+    {
+      "id": "dt-6",
+      "titulo": "Disposición transitoria sexta",
+      "fecha_actualizacion": "20221224",
+      "archivo": "dt-6.md",
+      "fecha_version": "20221224",
+      "hash": "3b8a56e90eaf5e12",
+      "version_futura": null
+    },
+    {
+      "id": "dd",
+      "titulo": "Disposición derogatoria",
+      "fecha_actualizacion": "20171109",
+      "archivo": "dd.md",
+      "fecha_version": "20171109",
+      "hash": "6f4573c040fd335c",
+      "version_futura": null
+    },
+    {
+      "id": "df",
+      "titulo": "Disposición final primera",
+      "fecha_actualizacion": "20210423",
+      "archivo": "df.md",
+      "fecha_version": "20210423",
+      "hash": "ef3f44d7d519f084",
+      "version_futura": null
+    },
+    {
+      "id": "df-2",
+      "titulo": "Disposición final segunda",
+      "fecha_actualizacion": "20171109",
+      "archivo": "df-2.md",
+      "fecha_version": "20171109",
+      "hash": "2c4e0969c2ea2e82",
+      "version_futura": null
+    },
+    {
+      "id": "df-3",
+      "titulo": "Disposición final tercera",
+      "fecha_actualizacion": "20171109",
+      "archivo": "df-3.md",
+      "fecha_version": "20171109",
+      "hash": "7c82d58f8d77542c",
+      "version_futura": null
+    },
+    {
+      "id": "df-4",
+      "titulo": "Disposición final cuarta",
+      "fecha_actualizacion": "20171109",
+      "archivo": "df-4.md",
+      "fecha_version": "20171109",
+      "hash": "2428f64e2044f3f0",
+      "version_futura": null
+    },
+    {
+      "id": "df-5",
+      "titulo": "Disposición final quinta",
+      "fecha_actualizacion": "20171109",
+      "archivo": "df-5.md",
+      "fecha_version": "20171109",
+      "hash": "15b953aa834b95cf",
+      "version_futura": null
+    },
+    {
+      "id": "df-6",
+      "titulo": "Disposición final sexta",
+      "fecha_actualizacion": "20210423",
+      "archivo": "df-6.md",
+      "fecha_version": "20210423",
+      "hash": "5bf067c4b09af1be",
+      "version_futura": null
+    },
+    {
+      "id": "df-7",
+      "titulo": "Disposición final séptima",
+      "fecha_actualizacion": "20171109",
+      "archivo": "df-7.md",
+      "fecha_version": "20171109",
+      "hash": "0b3fad9fb9dd6db4",
+      "version_futura": null
+    },
+    {
+      "id": "df-8",
+      "titulo": "Disposición final octava",
+      "fecha_actualizacion": "20171109",
+      "archivo": "df-8.md",
+      "fecha_version": "20171109",
+      "hash": "863a457f557bc5d8",
+      "version_futura": null
+    },
+    {
+      "id": "df-9",
+      "titulo": "Disposición final novena",
+      "fecha_actualizacion": "20171109",
+      "archivo": "df-9.md",
+      "fecha_version": "20171109",
+      "hash": "5c65deddce42488d",
+      "version_futura": null
+    },
+    {
+      "id": "df-10",
+      "titulo": "Disposición final décima",
+      "fecha_actualizacion": "20171109",
+      "archivo": "df-10.md",
+      "fecha_version": "20171109",
+      "hash": "fbf820a3b138e0d5",
+      "version_futura": null
+    },
+    {
+      "id": "df-11",
+      "titulo": "Disposición final undécima",
+      "fecha_actualizacion": "20171109",
+      "archivo": "df-11.md",
+      "fecha_version": "20171109",
+      "hash": "c148caba91b9a982",
+      "version_futura": null
+    },
+    {
+      "id": "df-12",
+      "titulo": "Disposición final duodécima",
+      "fecha_actualizacion": "20171109",
+      "archivo": "df-12.md",
+      "fecha_version": "20171109",
+      "hash": "4b038f310bbe1af7",
+      "version_futura": null
+    },
+    {
+      "id": "df-13",
+      "titulo": "Disposición final decimotercera",
+      "fecha_actualizacion": "20171109",
+      "archivo": "df-13.md",
+      "fecha_version": "20171109",
+      "hash": "580684ee784d9a6b",
+      "version_futura": null
+    },
+    {
+      "id": "df-14",
+      "titulo": "Disposición final decimocuarta",
+      "fecha_actualizacion": "20171109",
+      "archivo": "df-14.md",
+      "fecha_version": "20171109",
+      "hash": "1069b2e9ce7b50ae",
+      "version_futura": null
+    },
+    {
+      "id": "df-15",
+      "titulo": "Disposición final decimoquinta",
+      "fecha_actualizacion": "20171109",
+      "archivo": "df-15.md",
+      "fecha_version": "20171109",
+      "hash": "c69bdd8aadb1a985",
+      "version_futura": null
+    },
+    {
+      "id": "df-16",
+      "titulo": "Disposición final decimosexta",
+      "fecha_actualizacion": "20221224",
+      "archivo": "df-16.md",
+      "fecha_version": "20221224",
+      "hash": "cae1d7edd27f2f46",
+      "version_futura": null
+    },
+    {
+      "id": "fi",
+      "titulo": "[firma]",
+      "fecha_actualizacion": "20171109",
+      "archivo": "fi.md",
+      "fecha_version": "20171109",
+      "hash": "359a4ea80f5b0916",
+      "version_futura": null
+    },
+    {
+      "id": "ai",
+      "titulo": "ANEXO I",
+      "fecha_actualizacion": "20171109",
+      "archivo": "ai.md",
+      "fecha_version": "20171109",
+      "hash": "7fd70ce0efbd4f81",
+      "version_futura": null
+    },
+    {
+      "id": "ai-2",
+      "titulo": "ANEXO II",
+      "fecha_actualizacion": "20171109",
+      "archivo": "ai-2.md",
+      "fecha_version": "20171109",
+      "hash": "0fd7951b97e995ac",
+      "version_futura": null
+    },
+    {
+      "id": "ai-3",
+      "titulo": "ANEXO III",
+      "fecha_actualizacion": "20171109",
+      "archivo": "ai-3.md",
+      "fecha_version": "20171109",
+      "hash": "139b6c8d9de8b402",
+      "version_futura": null
+    },
+    {
+      "id": "ai-4",
+      "titulo": "ANEXO IV",
+      "fecha_actualizacion": "20171109",
+      "archivo": "ai-4.md",
+      "fecha_version": "20171109",
+      "hash": "40f68c7a6e786457",
+      "version_futura": null
+    },
+    {
+      "id": "av",
+      "titulo": "ANEXO V",
+      "fecha_actualizacion": "20171109",
+      "archivo": "av.md",
+      "fecha_version": "20171109",
+      "hash": "7e609e8f16877c19",
+      "version_futura": null
+    },
+    {
+      "id": "av-2",
+      "titulo": "ANEXO VI",
+      "fecha_actualizacion": "20171109",
+      "archivo": "av-2.md",
+      "fecha_version": "20171109",
+      "hash": "4e889ab065ac1131",
+      "version_futura": null
+    }
+  ]
+}

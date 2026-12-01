@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+*.tmp
+.DS_Store
+datos/borradores/
+informes/semanal.log
+informes/capturas/
+# Material de terceros (tests de academias, etc.): solo en tu ordenador, nunca en git
+fuentes/entrada/*
+!fuentes/entrada/LEEME.md
+datos/preguntas/importadas/
+app/datos/privado.json
+# Tu progreso exportado de la app
+fuentes/progreso/*
+!fuentes/progreso/LEEME.md
+
+# Restos de descargas de agentes
+sasb.html
+.pytest_cache/

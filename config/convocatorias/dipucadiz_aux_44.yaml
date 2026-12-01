@@ -1,0 +1,91 @@
+# Convocatoria actual: 44 plazas de Auxiliar Administrativo/a, Diputación de Cádiz (C2)
+id: dipucadiz_aux_44
+organismo: Diputación Provincial de Cádiz
+plaza: Auxiliar Administrativo/a
+grupo: C2
+plazas: 44            # 37 turno libre + 7 discapacidad
+estado: plazo de solicitudes cerrado (oct. 2026)
+bases:
+  boletin: BOP de Cádiz núm. 28, de 11/02/2026 (Anexo I)
+  url: https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_administrativo/01.-Convocatoria-de-plazas-y-bases-especificas.pdf
+  anuncio_boe: BOE núm. 240, de 29/09/2026
+# VERIFICAR contra las bases oficiales: datos tomados de resúmenes de terceros
+verificado_contra_bases: false
+
+# Qué redacción de las leyes vale (lo dicen las bases; VERIFICAR la cita exacta).
+# criterio: vigente_hoy | vigente_publicacion | vigente_examen | fecha
+normativa:
+  criterio: vigente_examen        # VERIFICAR en las bases
+  fecha_publicacion: 2026-02-11   # BOP núm. 28
+  fecha_examen: null              # se rellena cuando se publique; mientras, se usa la vigente hoy
+  cita_bases: null                # copia literal de la base que lo dice
+
+ejercicios:
+  - id: 1
+    tipo: test
+    preguntas: 50
+    reserva: 10
+    opciones: 4
+    minutos: 60
+    temas: todos
+    puntuacion: {acierto: 0.20, error: -0.075, blanco: 0}   # VERIFICAR (en el examen de jun. 2026 de las 33 plazas fue -0.05)
+    nota_minima: 5
+    escala: [0, 10]
+  - id: 2
+    tipo: test
+    preguntas: 50
+    reserva: 10
+    opciones: 4
+    minutos: 60
+    temas: especificos
+    puntuacion: {acierto: 0.20, error: -0.075, blanco: 0}   # VERIFICAR
+    nota_minima: 5
+    escala: [0, 10]
+  - id: 3
+    tipo: practico
+    formato: cuestionario      # cuestionario de respuestas múltiples sobre supuestos (VERIFICAR en las bases)
+    preguntas: null            # VERIFICAR
+    opciones: 4
+    minutos: 60
+    puntuacion: {acierto: null, error: null, blanco: 0}   # VERIFICAR
+    descripcion: Supuesto práctico sobre funciones del puesto, sin textos legales.
+    nota_minima: 5
+
+# Bloques del temario: son las "ramas" del sistema RPG de la app y la unidad de estudio por bloques.
+bloques:
+  constitucional: {nombre: "Constitución y poderes del Estado", icono: "⚖️", temas: [C01, C02]}
+  territorial: {nombre: "Administraciones y régimen local", icono: "🏛️", temas: [C03, C04, C05, C06, C07]}
+  ciudadania: {nombre: "Ciudadanía, prevención e igualdad", icono: "🤝", temas: [C08, C09, C10]}
+  empleo: {nombre: "Empleo público", icono: "👔", temas: [E01, E02]}
+  procedimiento: {nombre: "Procedimiento y acto administrativo", icono: "📜", temas: [E03, E04, E05, E06, E11]}
+  gestion_local: {nombre: "Órganos, contratos, hacienda y bienes", icono: "💶", temas: [E07, E08, E09, E10]}
+  documentacion: {nombre: "Archivo, datos y ofimática", icono: "💻", temas: [E12, E13, E14]}
+
+# Títulos resumidos. Sustituir por el texto literal del Anexo I (lo puede hacer el investigador).
+temas:
+  comunes:
+    C01: "La Constitución Española de 1978. Principios generales, estructura, derechos y deberes fundamentales, garantías y suspensión."
+    C02: "La Corona. Los poderes del Estado (legislativo, ejecutivo, judicial). El Gobierno y la Administración del Estado."
+    C03: "La Administración Pública en el ordenamiento español. Tipología de entes públicos. Administraciones estatal, autonómica y local."
+    C04: "El Estatuto de Autonomía para Andalucía. Estructura, disposiciones generales y competencias."
+    C05: "El régimen local español. Principios constitucionales, regulación jurídica, organización y competencias municipales."
+    C06: "La provincia. Órganos necesarios y complementarios de las Diputaciones. Elección de diputados y Presidente."
+    C07: "El municipio. Organización, competencias y autonomía municipal."
+    C08: "Derechos de la ciudadanía ante la Administración. El interesado. Colaboración y participación ciudadana."
+    C09: "Prevención de riesgos laborales. Definiciones, derecho a la protección, principios de la acción preventiva."
+    C10: "Igualdad y no discriminación. Principio de igualdad de oportunidades, planes de igualdad, Plan Estratégico de Igualdad de la Diputación."
+  especificos:
+    E01: "El personal al servicio de las Administraciones públicas. Clases. Retribuciones."
+    E02: "Funcionarios. Situaciones administrativas. Responsabilidad y régimen disciplinario. Derechos colectivos."
+    E03: "El procedimiento administrativo común. Registro, días y horas hábiles, cómputo de plazos, presentación de documentos."
+    E04: "Fases del procedimiento: iniciación, ordenación, instrucción y finalización. Derechos del interesado en el procedimiento."
+    E05: "El acto administrativo. Concepto, clases, elementos, motivación, notificación, eficacia y validez."
+    E06: "Recursos administrativos. Revisión de oficio. Recurso contencioso-administrativo."
+    E07: "Funcionamiento de los órganos colegiados locales. Convocatoria, orden del día, actas y certificaciones."
+    E08: "Los contratos administrativos en la esfera local. Selección del contratista."
+    E09: "Haciendas locales. Clasificación de ingresos. Ordenanzas fiscales. Régimen del gasto público local. Control."
+    E10: "Bienes de las entidades locales. Concepto y clases. Dominio público. Bienes patrimoniales."
+    E11: "El interesado: representación, pluralidad, identificación y firma. Relaciones electrónicas con la Administración."
+    E12: "El archivo. Concepto, clases, organización, acceso. Archivo de documentos administrativos."
+    E13: "Protección de datos personales y garantía de los derechos digitales. Principios, derechos, responsable y encargado."
+    E14: "Ofimática: procesadores de texto, hojas de cálculo, otras aplicaciones, redes, Internet y correo electrónico."

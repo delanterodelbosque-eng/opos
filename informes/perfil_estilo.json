@@ -1,0 +1,172 @@
+{
+  "fecha": "2026-12-01",
+  "oficiales_todas": {
+    "n": 1759,
+    "posicion_correcta": {
+      "a": 0.256,
+      "b": 0.279,
+      "c": 0.257,
+      "d": 0.209
+    },
+    "correcta_mas_larga": 0.281,
+    "comodines": 0.051,
+    "negativas": 0.058,
+    "cita_articulo": 0.436,
+    "long_enunciado_mediana": 152,
+    "long_opcion_mediana": 65
+  },
+  "por_organismo": {
+    "Ayuntamiento de Algeciras": {
+      "n": 109,
+      "posicion_correcta": {
+        "a": 0.367,
+        "b": 0.239,
+        "c": 0.202,
+        "d": 0.193
+      },
+      "correcta_mas_larga": 0.578,
+      "comodines": 0.009,
+      "negativas": 0.018,
+      "cita_articulo": 0.028,
+      "long_enunciado_mediana": 126,
+      "long_opcion_mediana": 77
+    },
+    "Ayuntamiento de Cádiz": {
+      "n": 536,
+      "posicion_correcta": {
+        "a": 0.244,
+        "b": 0.265,
+        "c": 0.231,
+        "d": 0.259
+      },
+      "correcta_mas_larga": 0.237,
+      "comodines": 0.075,
+      "negativas": 0.095,
+      "cita_articulo": 0.569,
+      "long_enunciado_mediana": 173,
+      "long_opcion_mediana": 68
+    },
+    "Diputación de Cádiz": {
+      "n": 162,
+      "posicion_correcta": {
+        "a": 0.198,
+        "b": 0.296,
+        "c": 0.272,
+        "d": 0.235
+      },
+      "correcta_mas_larga": 0.321,
+      "comodines": 0.117,
+      "negativas": 0.037,
+      "cita_articulo": 0.278,
+      "long_enunciado_mediana": 127,
+      "long_opcion_mediana": 63
+    },
+    "Ayuntamiento de Jerez": {
+      "n": 115,
+      "posicion_correcta": {
+        "a": 0.287,
+        "b": 0.383,
+        "c": 0.33,
+        "d": 0.0
+      },
+      "correcta_mas_larga": 0.235,
+      "comodines": 0.026,
+      "negativas": 0.035,
+      "cita_articulo": 0.235,
+      "long_enunciado_mediana": 102,
+      "long_opcion_mediana": 41
+    },
+    "Ayuntamiento de Jerez de la Frontera": {
+      "n": 125,
+      "posicion_correcta": {
+        "a": 0.352,
+        "b": 0.36,
+        "c": 0.288,
+        "d": 0.0
+      },
+      "correcta_mas_larga": 0.344,
+      "comodines": 0.024,
+      "negativas": 0.016,
+      "cita_articulo": 0.28,
+      "long_enunciado_mediana": 143,
+      "long_opcion_mediana": 41
+    },
+    "Ayuntamiento de San Fernando": {
+      "n": 50,
+      "posicion_correcta": {
+        "a": 0.3,
+        "b": 0.16,
+        "c": 0.32,
+        "d": 0.22
+      },
+      "correcta_mas_larga": 0.26,
+      "comodines": 0.06,
+      "negativas": 0.06,
+      "cita_articulo": 0.54,
+      "long_enunciado_mediana": 159,
+      "long_opcion_mediana": 57
+    },
+    "Servicio Andaluz de Salud": {
+      "n": 154,
+      "posicion_correcta": {
+        "a": 0.247,
+        "b": 0.234,
+        "c": 0.253,
+        "d": 0.266
+      },
+      "correcta_mas_larga": 0.279,
+      "comodines": 0.032,
+      "negativas": 0.026,
+      "cita_articulo": 0.084,
+      "long_enunciado_mediana": 144,
+      "long_opcion_mediana": 39
+    },
+    "Universidad de Cádiz": {
+      "n": 508,
+      "posicion_correcta": {
+        "a": 0.23,
+        "b": 0.278,
+        "c": 0.262,
+        "d": 0.23
+      },
+      "correcta_mas_larga": 0.25,
+      "comodines": 0.03,
+      "negativas": 0.059,
+      "cita_articulo": 0.614,
+      "long_enunciado_mediana": 156,
+      "long_opcion_mediana": 85
+    }
+  },
+  "generadas_por_convocatoria": {
+    "dipucadiz_admin": {
+      "n": 40,
+      "posicion_correcta": {
+        "a": 0.2,
+        "b": 0.3,
+        "c": 0.275,
+        "d": 0.225
+      },
+      "correcta_mas_larga": 0.3,
+      "comodines": 0.1,
+      "negativas": 0.075,
+      "cita_articulo": 0.7,
+      "long_enunciado_mediana": 185,
+      "long_opcion_mediana": 77
+    },
+    "dipucadiz_aux_44": {
+      "n": 40,
+      "posicion_correcta": {
+        "a": 0.2,
+        "b": 0.3,
+        "c": 0.275,
+        "d": 0.225
+      },
+      "correcta_mas_larga": 0.3,
+      "comodines": 0.1,
+      "negativas": 0.075,
+      "cita_articulo": 0.7,
+      "long_enunciado_mediana": 185,
+      "long_opcion_mediana": 77
+    }
+  }
+}

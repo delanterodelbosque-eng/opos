@@ -1,0 +1,697 @@
+# Exámenes oficiales a descargar con: python3 scripts/descargar_examenes.py
+# tipo: examen | plantilla-prov | plantilla-def | alegaciones | bases | examen+plantilla
+# Si una descarga falla (algunas webs bloquean descargas automáticas), bájalo desde el navegador
+# a fuentes/examenes/ con el mismo nombre de archivo y vuelve a ejecutar el script para registrarlo.
+
+examenes:
+  # --- Diputación de Cádiz: Auxiliar Administrativo, 33 plazas (examen 06/06/2026) ---
+  - archivo: dipucadiz_aux_2026_ej1_examen+plantilla-prov.pdf
+    organismo: Diputación de Cádiz
+    plaza: Auxiliar Administrativo
+    anio: 2026
+    ejercicio: 1
+    tipo: examen+plantilla
+    url: https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/14.-Publicacion-del-examen-y-plantilla-provisional-del-1er-ejercicio.pdf
+  - archivo: dipucadiz_aux_2026_ej1_correccion-plantilla-A.pdf
+    organismo: Diputación de Cádiz
+    plaza: Auxiliar Administrativo
+    anio: 2026
+    ejercicio: 1
+    tipo: plantilla-prov
+    url: https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/15.-Correccion-de-error-en-plantilla-provisional-del-Examen-A.pdf
+  - archivo: dipucadiz_aux_2026_ej1_plantilla-def+alegaciones.pdf
+    organismo: Diputación de Cádiz
+    plaza: Auxiliar Administrativo
+    anio: 2026
+    ejercicio: 1
+    tipo: plantilla-def
+    url: https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/16.-Resultado-de-alegaciones-y-plantillas-definitivas-del-1er-ejercicio.pdf
+
+  # --- Diputación de Cádiz: Administrativo (C1), 18 plazas (examen abr. 2026) ---
+  - archivo: dipucadiz_admin_2026_ej1_examen+plantilla-prov.pdf
+    organismo: Diputación de Cádiz
+    plaza: Administrativo
+    anio: 2026
+    ejercicio: 1
+    tipo: examen+plantilla
+    url: https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/admto_a/11.-Publicacion-examen-y-plantilla-prov.-1er-ej.pdf
+  - archivo: dipucadiz_admin_2026_ej1_plantilla-def+alegaciones.pdf
+    organismo: Diputación de Cádiz
+    plaza: Administrativo
+    anio: 2026
+    ejercicio: 1
+    tipo: plantilla-def
+    url: https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/admto_a/12.-Resolucion-alegaciones-y-plantilla-definitiva-1er-ejercicio.pdf
+
+  # --- Diputación de Cádiz: bases ---
+  - archivo: dipucadiz_aux44_2026_bases.pdf
+    organismo: Diputación de Cádiz
+    plaza: Auxiliar Administrativo (44 plazas)
+    anio: 2026
+    ejercicio: null
+    tipo: bases
+    url: https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_administrativo/01.-Convocatoria-de-plazas-y-bases-especificas.pdf
+  - archivo: dipucadiz_aux33_bases.pdf
+    organismo: Diputación de Cádiz
+    plaza: Auxiliar Administrativo (33 plazas)
+    anio: 2023
+    ejercicio: null
+    tipo: bases
+    url: https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/aux_admvo_a/01.-Convocatoria-de-plazas-y-bases-especificas.pdf
+  - archivo: dipucadiz_admin18_bases.pdf
+    organismo: Diputación de Cádiz
+    plaza: Administrativo (18 plazas)
+    anio: 2024
+    ejercicio: null
+    tipo: bases
+    url: https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/.galeria_de_ficheros/documentos/ope/procesosentramite/admto_a/01.-Convocatoria-de-plazas-y-bases-especificas.pdf
+
+  # --- Ayuntamiento de Chiclana: 13 plazas Auxiliar Administrativo ---
+  - archivo: chiclana_aux_2025_ej1_examen-A.pdf
+    organismo: Ayuntamiento de Chiclana de la Frontera
+    plaza: Auxiliar Administrativo
+    anio: 2025
+    ejercicio: 1
+    tipo: examen
+    url: https://www.chiclana.es/fileadmin/user_upload/personal/para_pagina_web_PLANTILLA_CUESTIONARIO_TIPO_TEST_50__REGUNTAS_TIPO_A.pdf
+    nota: "Examen 10/09/2025 (confirmado en la web de Personal de Chiclana). Plantillas: ver entradas chiclana_aux_2025_ej1_*."
+
+  # --- Ayuntamiento de Jerez (3 opciones por pregunta) ---
+  - archivo: jerez_aux_2023_ej1_examen.pdf
+    organismo: Ayuntamiento de Jerez
+    plaza: Auxiliar Administrativo (OEP 2020)
+    anio: 2023
+    ejercicio: 1
+    tipo: examen
+    url: https://jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Aux-Administ_2020/CUESTIONARIO.pdf
+  - archivo: jerez_admin_2023_ej1_examen.pdf
+    organismo: Ayuntamiento de Jerez
+    plaza: Administrativo (OEP 2019)
+    anio: 2023
+    ejercicio: 1
+    tipo: examen
+    url: https://www.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Administrativo_2019/CUESTIONARIO_1o_EXAMEN_ADMVO.pdf
+  - archivo: jerez_admin_2023_ej2_examen.pdf
+    organismo: Ayuntamiento de Jerez
+    plaza: Administrativo (OEP 2019)
+    anio: 2023
+    ejercicio: 2
+    tipo: examen
+    url: https://web.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Administrativo_2019/CUESTIONARIO_2o_EXAMEN_ADMINISTRATIVO.pdf
+  - archivo: jerez_admin-interino_2021_ej1_examen.pdf
+    organismo: Ayuntamiento de Jerez
+    plaza: Administrativo interino
+    anio: 2021
+    ejercicio: 1
+    tipo: examen
+    url: https://jerez.es/fileadmin/Documentos/OEP_1_FINALIZADOS/OEP-2019-Sel_Interinos/4-Administrativo/CUESTIONARIO_EXAMEN.pdf
+  - archivo: jerez_admin-pi_2026_ej1_examen.pdf
+    organismo: Ayuntamiento de Jerez
+    plaza: Administrativo (promoción interna)
+    anio: 2026
+    ejercicio: 1
+    tipo: examen
+    url: https://www.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/ADMINISTRATIVO_PROM_INTERNA/cuestionario_del_examen.pdf
+
+  # --- Ayuntamiento de Cádiz ---
+  - archivo: cadiz_aux12_ej1-2_plantilla-prov.pdf
+    organismo: Ayuntamiento de Cádiz
+    plaza: Auxiliar Administrativo (12 plazas)
+    anio: 2025
+    ejercicio: 1
+    tipo: plantilla-prov
+    url: https://institucional.cadiz.es/sites/default/files/tablon/archivos/PLANTILLA%20PROVISIONAL%20PRIMER%20Y%20SEGUNDO%20EJERCICIO%2012%20PLAZAS%20AUXILIAR%20ADMINISTRATIVO.PDF
+    nota: "Emitida 28/04/2025. Cubre 1er y 2o ejercicio de 9 plazas (libre) + 3 (discapacidad); los cuestionarios estan en cadiz_aux9_2025_* y cadiz_aux3disc_2025_*."
+  - archivo: cadiz_aux-sae_examen.pdf
+    organismo: Ayuntamiento de Cádiz
+    plaza: Auxiliar Administrativo (SAE)
+    anio: null
+    ejercicio: 1
+    tipo: examen
+    url: https://institucional.cadiz.es/sites/default/files/tablon/archivos/INSTRUCCIONES%20Y%20EXAMEN%203%20AUXILIAR%20ADMINISTRATIVO%20SAE.PDF
+
+  # --- Complementarios: Junta de Andalucía (C2.1000) y SAS ---
+  - archivo: junta_aux_2017-18_ej1_cuadernillo-1.pdf
+    organismo: Junta de Andalucía (IAAP)
+    plaza: Auxiliares Administrativos C2.1000
+    anio: 2019
+    ejercicio: 1
+    tipo: examen
+    url: https://cdn.juntadeandalucia.es/sites/default/files/2024-06/148041.pdf
+  - archivo: junta_aux_2017-18_ej1_cuadernillo-2.pdf
+    organismo: Junta de Andalucía (IAAP)
+    plaza: Auxiliares Administrativos C2.1000
+    anio: 2019
+    ejercicio: 1
+    tipo: examen
+    url: https://juntadeandalucia.es/sites/default/files/2024-06/150699.pdf
+  - archivo: junta_aux_2019-21_unico_examen.pdf
+    organismo: Junta de Andalucía (IAAP)
+    plaza: Auxiliares Administrativos C2.1000
+    anio: null
+    ejercicio: 1
+    tipo: examen
+    url: https://cdn.juntadeandalucia.es/sites/default/files/2024-06/173145.pdf
+  - archivo: sas_aux_2025_examen.pdf
+    organismo: Servicio Andaluz de Salud
+    plaza: Auxiliar Administrativo/a
+    anio: 2025
+    ejercicio: 1
+    tipo: examen
+    url: https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf
+
+  # === Hallazgos del investigador (2026-11-30) ===
+  # --- Jerez: plantillas y acuerdos de los exámenes ya descargados ---
+  - archivo: jerez_aux_2023_ej1_plantilla-prov.pdf
+    organismo: Ayuntamiento de Jerez
+    plaza: Auxiliar Administrativo (OEP 2020)
+    anio: 2023
+    ejercicio: 1
+    tipo: plantilla-prov
+    url: https://www.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Aux-Administ_2020/PLANTILLA_PROVISIONAL.pdf
+  - archivo: jerez_aux_2023_ej1_plantilla-def.pdf
+    organismo: Ayuntamiento de Jerez
+    plaza: Auxiliar Administrativo (OEP 2020)
+    anio: 2023
+    ejercicio: 1
+    tipo: plantilla-def
+    url: https://www.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Aux-Administ_2020/Plantilla_Definitiva_1o_Ejercicio_Auxiliar_Administrativo_JF_2538877_16-02-2023_140659-1_JF_2538903_16-02-2023_141913.pdf
+  - archivo: jerez_aux_2023_ej1_alegaciones.pdf
+    organismo: Ayuntamiento de Jerez
+    plaza: Auxiliar Administrativo (OEP 2020)
+    anio: 2023
+    ejercicio: 1
+    tipo: alegaciones
+    url: https://www.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Aux-Administ_2020/ACUERDO_alegaciones_1o_examen.pdf
+  - archivo: jerez_aux_2023_ej2_examen.pdf
+    organismo: Ayuntamiento de Jerez
+    plaza: Auxiliar Administrativo (OEP 2020)
+    anio: 2023
+    ejercicio: 2
+    tipo: examen
+    url: https://www.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Aux-Administ_2020/2o_EXAMEN.pdf
+    nota: "Comprobar si es test o práctico."
+  - archivo: jerez_admin_2023_ej1_plantilla-prov.pdf
+    organismo: Ayuntamiento de Jerez
+    plaza: Administrativo (OEP 2019)
+    anio: 2023
+    ejercicio: 1
+    tipo: plantilla-prov
+    url: https://www.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Administrativo_2019/PLANTILLA_PROVISIONAL_1o_EXAM._ADTVO..pdf
+  - archivo: jerez_admin_2023_ej1_plantilla-def.pdf
+    organismo: Ayuntamiento de Jerez
+    plaza: Administrativo (OEP 2019)
+    anio: 2023
+    ejercicio: 1
+    tipo: plantilla-def
+    url: https://www.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Administrativo_2019/PLANTILLA_DEFINITIVA_1o_EJERCICIO_ADMINISTRATIVO.pdf
+  - archivo: jerez_admin_2023_ej1_alegaciones.pdf
+    organismo: Ayuntamiento de Jerez
+    plaza: Administrativo (OEP 2019)
+    anio: 2023
+    ejercicio: 1
+    tipo: alegaciones
+    url: https://www.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Administrativo_2019/ACUERDO_DEL_TRIBUNAL_Reclamaciones_1o_ejercicio_FIRMADO.pdf
+  - archivo: jerez_admin_2023_ej2_plantilla-prov.pdf
+    organismo: Ayuntamiento de Jerez
+    plaza: Administrativo (OEP 2019)
+    anio: 2023
+    ejercicio: 2
+    tipo: plantilla-prov
+    url: https://www.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Administrativo_2019/PLANTILLA_PROVISIONAL_2_ejercicio_JF_2576857_13-03-2023_084016.pdf
+  - archivo: jerez_admin_2023_ej2_plantilla-def.pdf
+    organismo: Ayuntamiento de Jerez
+    plaza: Administrativo (OEP 2019)
+    anio: 2023
+    ejercicio: 2
+    tipo: plantilla-def
+    url: https://www.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/0Administrativo_2019/PLANTILLA_DEFINITIVA_2_ejercicio_Adtvo_JF_2634643_11-04-2023_122516_JF_2635690_11-04-2023_154157.pdf
+  - archivo: jerez_admin-interino_2021_ej1_plantilla-prov.pdf
+    organismo: Ayuntamiento de Jerez
+    plaza: Administrativo interino
+    anio: 2021
+    ejercicio: 1
+    tipo: plantilla-prov
+    url: https://www.jerez.es/fileadmin/Documentos/OEP_1_FINALIZADOS/OEP-2019-Sel_Interinos/4-Administrativo/PLANTILLA_PROVISIONAL.docx_JF_1543292_14-06-2021_090310.pdf
+  - archivo: jerez_admin-interino_2021_ej1_plantilla-def.pdf
+    organismo: Ayuntamiento de Jerez
+    plaza: Administrativo interino
+    anio: 2021
+    ejercicio: 1
+    tipo: plantilla-def
+    url: https://www.jerez.es/fileadmin/Documentos/OEP_1_FINALIZADOS/OEP-2019-Sel_Interinos/4-Administrativo/PLANTILLA_DEFINITIVA.docx_JF_1555394_22-06-2021_095707.pdf
+  - archivo: jerez_admin-interino_2021_ej1_alegaciones.pdf
+    organismo: Ayuntamiento de Jerez
+    plaza: Administrativo interino
+    anio: 2021
+    ejercicio: 1
+    tipo: alegaciones
+    url: https://www.jerez.es/fileadmin/Documentos/OEP_1_FINALIZADOS/OEP-2019-Sel_Interinos/4-Administrativo/ACUERDO_PLANTILLA_DEFINITIVA.docx_JF_1534357_03-06-2021_134101.pdf
+  - archivo: jerez_admin-pi_2026_ej2_plantilla.pdf
+    organismo: Ayuntamiento de Jerez
+    plaza: Administrativo (promoción interna)
+    anio: 2026
+    ejercicio: 2
+    tipo: plantilla-prov
+    url: https://www.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/ADMINISTRATIVO_PROM_INTERNA/PLANTILLA_2DO_EJERCICIO_JF_4497257_21-05-2026_133218.pdf
+    nota: "PROVISIONAL, 15 preguntas. OJO: el archivo jerez_admin-pi_2026_ej1_examen.pdf es en realidad el 2o ejercicio (test de 15 preguntas, 21/05/2026); este es su par. No hay test en el 1er ejercicio (desarrollo escrito)."
+  - archivo: jerez_admin-pi_2026_acuerdo-tribunal.pdf
+    organismo: Ayuntamiento de Jerez
+    plaza: Administrativo (promoción interna)
+    anio: 2026
+    ejercicio: 1
+    tipo: alegaciones
+    url: https://www.jerez.es/fileadmin/Documentos/OEP_2_EN_TRAMITE/ADMINISTRATIVO_PROM_INTERNA/acuerdo_administrativo_JF_4432264_17-04-2026_134218__1___1_.pdf
+    nota: "Solo notas del 1er ejercicio (desarrollo, lectura 15/04/2026); sin preguntas. Prescindible."
+
+  # --- Chiclana: 13 plazas Auxiliar Administrativo (1er ejercicio 10/09/2025, 50 preguntas, modelos A y B) ---
+  - archivo: chiclana_aux_2025_ej1_examen-B.pdf
+    organismo: Ayuntamiento de Chiclana de la Frontera
+    plaza: Auxiliar Administrativo (13 plazas)
+    anio: 2025
+    ejercicio: 1
+    tipo: examen
+    url: https://www.chiclana.es/fileadmin/user_upload/personal/para_pagina_web_PLANTILLA_CUESTIONARIO_TIPO_TEST_50__REGUNTAS_TIPO_B.pdf
+  - archivo: chiclana_aux_2025_ej1_plantilla-prov-A.pdf
+    organismo: Ayuntamiento de Chiclana de la Frontera
+    plaza: Auxiliar Administrativo (13 plazas)
+    anio: 2025
+    ejercicio: 1
+    tipo: plantilla-prov
+    url: https://www.chiclana.es/fileadmin/user_upload/personal/para_pagina_web_PLANTILLA_RESPUESTAS_EXAMEN_TIPO_A.pdf
+    nota: "ESCANEADO (sin texto): requiere OCR o transcripcion manual."
+  - archivo: chiclana_aux_2025_ej1_plantilla-prov-B.pdf
+    organismo: Ayuntamiento de Chiclana de la Frontera
+    plaza: Auxiliar Administrativo (13 plazas)
+    anio: 2025
+    ejercicio: 1
+    tipo: plantilla-prov
+    url: https://www.chiclana.es/fileadmin/user_upload/personal/para_pagina_web_PLANTILLA_RESPUESTAS_EXAMEN_TIPO_B.pdf
+    nota: "ESCANEADO (sin texto): requiere OCR o transcripcion manual."
+  - archivo: chiclana_aux_2025_ej1_plantilla-def+alegaciones.pdf
+    organismo: Ayuntamiento de Chiclana de la Frontera
+    plaza: Auxiliar Administrativo (13 plazas)
+    anio: 2025
+    ejercicio: 1
+    tipo: plantilla-def
+    url: https://www.chiclana.es/fileadmin/user_upload/personal/ANUNCIO_firmado_RESOLUCION_ALEGACIONES_Y_PLANTILLA_DEFINTIVA_.pdf
+    nota: "Anuncio 14/10/2025 (16 pag.). Texto con las alegaciones y preguntas anuladas; las TABLAS de plantilla definitiva A y B (pag. 14-15) son imagen: requieren OCR."
+
+  # --- Cádiz capital: Auxiliar Administrativo OEP 2021-22 (9 libre + 3 discapacidad; examen 1-2 ej. abr. 2025) ---
+  - archivo: cadiz_aux9_2025_ej1-2_examen.pdf
+    organismo: Ayuntamiento de Cádiz
+    plaza: Auxiliar Administrativo (9 plazas OEP 2021-22)
+    anio: 2025
+    ejercicio: 1-2
+    tipo: examen
+    url: https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%209%20PLAZAS%20AUXILIAR%20ADMINISTRATIVO-A%2C%20OEP%202021%20Y%202022.pdf
+    nota: "Test 1er ejercicio + supuestos del 2o. Penaliza 0,20."
+  - archivo: cadiz_aux9_2025_ej1-2_plantilla-def+alegaciones.pdf
+    organismo: Ayuntamiento de Cádiz
+    plaza: Auxiliar Administrativo (9 plazas OEP 2021-22)
+    anio: 2025
+    ejercicio: 1-2
+    tipo: plantilla-def
+    url: https://institucional.cadiz.es/sites/default/files/tablon/archivos/ANUNCIO%20RESOLUCI%C3%93N%20DE%20ALEGACIONES%20Y%20PLANTILLA%20DEFINITIVA%209%20AUXILIARES%20ADMINISTRATIVOS.pdf
+    nota: "Anuncio 27/05/2025."
+  - archivo: cadiz_aux3disc_2025_ej1-2_examen.pdf
+    organismo: Ayuntamiento de Cádiz
+    plaza: Auxiliar Administrativo (3 plazas discapacidad OEP 2021-22)
+    anio: 2025
+    ejercicio: 1-2
+    tipo: examen
+    url: https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20AUXILIAR%20ADMINISTRATIVO-A%2C%20OEP%202021%20Y%202022.pdf
+  - archivo: cadiz_aux3disc_2025_ej1-2_plantilla-def+alegaciones.pdf
+    organismo: Ayuntamiento de Cádiz
+    plaza: Auxiliar Administrativo (3 plazas discapacidad OEP 2021-22)
+    anio: 2025
+    ejercicio: 1-2
+    tipo: plantilla-def
+    url: https://institucional.cadiz.es/sites/default/files/tablon/archivos/ANUNCIO%20RESOLUCI%C3%93N%20DE%20ALEGACIONES%20Y%20PLANTILLA%20DEFINITIVA%203%20AUXILIARES%20ADMINISTRATIVOS_0.pdf
+
+  # --- Cádiz capital: 7 Auxiliar Administrativo OEP 2016-17 (examen 2024) ---
+  - archivo: cadiz_aux7_2024_ej1_examen.pdf
+    organismo: Ayuntamiento de Cádiz
+    plaza: Auxiliar Administrativo (7 plazas OEP 2016-17)
+    anio: 2024
+    ejercicio: 1
+    tipo: examen
+    url: https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20PREGUNTAS%20TIPO%20TEST%207%20AUX.%20ADMINISTRATIVO%20OEP%202016-2017.pdf
+    nota: "ESCANEADO (sin texto): requiere OCR."
+  - archivo: cadiz_aux7_2024_ej1_plantilla-prov.pdf
+    organismo: Ayuntamiento de Cádiz
+    plaza: Auxiliar Administrativo (7 plazas OEP 2016-17)
+    anio: 2024
+    ejercicio: 1
+    tipo: plantilla-prov
+    url: https://institucional.cadiz.es/sites/default/files/tablon/archivos/PLANTILLA%20PROVISIONAL%20DE%20RESPUESTAS%20PRIMER%20EJERCICIO%207%20PLAZAS%20AUXILIAR%20ADMINISTRATIVO-A%2C%20OEP%202016%20Y%202017..pdf
+  - archivo: cadiz_aux7_2024_ej1_plantilla-def+alegaciones.pdf
+    organismo: Ayuntamiento de Cádiz
+    plaza: Auxiliar Administrativo (7 plazas OEP 2016-17)
+    anio: 2024
+    ejercicio: 1
+    tipo: plantilla-def
+    url: https://institucional.cadiz.es/sites/default/files/tablon/archivos/ANUNCIO%20RESOLUCI%C3%93N%20DE%20ALEGACIONES%20Y%20PLANTILLA%20DEFINITIVA%207%20PLAZAS%20AUXILIAR%20ADMINISTRATIVO%2C%20OEP%202016-2017.pdf
+    nota: "Anuncio 21/10/2024."
+  - archivo: cadiz_aux7_2024_ej2_examen.pdf
+    organismo: Ayuntamiento de Cádiz
+    plaza: Auxiliar Administrativo (7 plazas OEP 2016-17)
+    anio: 2024
+    ejercicio: 2
+    tipo: examen
+    url: https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf
+  - archivo: cadiz_aux7_2024_ej2_plantilla-prov.pdf
+    organismo: Ayuntamiento de Cádiz
+    plaza: Auxiliar Administrativo (7 plazas OEP 2016-17)
+    anio: 2024
+    ejercicio: 2
+    tipo: plantilla-prov
+    url: https://institucional.cadiz.es/sites/default/files/tablon/archivos/ANUNCIO%20PLANTILLA%20PROVISIONAL%202%C2%BA%20EJERCICIO%2C%207%20AUXILIARES%20ADMINISTRATIVOS%2C%20OEP%202016-2017.PDF
+  - archivo: cadiz_aux7_2024_ej2_plantilla-def+alegaciones.pdf
+    organismo: Ayuntamiento de Cádiz
+    plaza: Auxiliar Administrativo (7 plazas OEP 2016-17)
+    anio: 2024
+    ejercicio: 2
+    tipo: plantilla-def
+    url: https://institucional.cadiz.es/sites/default/files/tablon/archivos/ANUNCIO%20RESOLUCI%C3%93N%20ALEGACIONES%20Y%20PLANTILLA%20DEFINITIVA%202%C2%BA%20EJERCICIO%2C%207%20AUXILIARES%20ADMINISTRATIVOS%2C%20OEP%202016-2017.PDF
+
+  # --- Cádiz capital: 3 Auxiliar Administrativo OEP 2022 estabilización (test teórico-práctico, nov. 2024) ---
+  - archivo: cadiz_aux3estab_2024_ej1_examen.pdf
+    organismo: Ayuntamiento de Cádiz
+    plaza: Auxiliar Administrativo (3 plazas OEP 2022 estabilización)
+    anio: 2024
+    ejercicio: 1
+    tipo: examen
+    url: https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20DE%20AUXILIAR%20ADMINISTRATIVOS-AS%2C%20OEP%202022%20ESTABILIZACI%C3%93N..pdf
+  - archivo: cadiz_aux3estab_2024_ej1_plantilla-prov.pdf
+    organismo: Ayuntamiento de Cádiz
+    plaza: Auxiliar Administrativo (3 plazas OEP 2022 estabilización)
+    anio: 2024
+    ejercicio: 1
+    tipo: plantilla-prov
+    url: https://institucional.cadiz.es/sites/default/files/tablon/archivos/PLANTILLA%20PROVISIONAL%20RESPUESTAS%203%20AUXILIAR%20ADMINISTRATIVOS%2C%20OEP%202022%2C%20CONCURSO-OPOSICI%C3%93N.pdf
+  - archivo: cadiz_aux3estab_2024_ej1_plantilla-def+alegaciones.pdf
+    organismo: Ayuntamiento de Cádiz
+    plaza: Auxiliar Administrativo (3 plazas OEP 2022 estabilización)
+    anio: 2024
+    ejercicio: 1
+    tipo: plantilla-def
+    url: https://institucional.cadiz.es/sites/default/files/tablon/archivos/ANUNCIO%20RESOLUCI%C3%93N%20DE%20ALEGACIONES%20Y%20PLANTILLA%20DEFINITIVA%2C%203%20AUXILIARES%20ADMINISTRATIVOS%2C%20OEP%202022%2C%20CONCURSO-OPOSICI%C3%93N.pdf
+    nota: "Anuncio 08/11/2024. Hay correccion de errores posterior: cadiz_aux3estab_2024_ej1_correccion-plantilla-def.pdf"
+  - archivo: cadiz_aux3estab_2024_ej1_correccion-plantilla-def.pdf
+    organismo: Ayuntamiento de Cádiz
+    plaza: Auxiliar Administrativo (3 plazas OEP 2022 estabilización)
+    anio: 2024
+    ejercicio: 1
+    tipo: plantilla-def
+    url: https://institucional.cadiz.es/sites/default/files/tablon/archivos/ANUNCIO%20CORRECCI%C3%93N%20ERRORES%20PLANTILLA%20DEFINITIVA%20TEST%203%20PLAZAS%20AUXILIAR%20ADMINISTRATIVO.PDF
+    nota: "Correccion de errores 11/11/2024."
+
+  # --- Cádiz capital: 16 Administrativo C1 OEP 2023-25 (examen 1-2 ej. 2026) ---
+  - archivo: cadiz_admin16_2026_ej1-2_examen.pdf
+    organismo: Ayuntamiento de Cádiz
+    plaza: Administrativo (16 plazas OEP 2023-25)
+    anio: 2026
+    ejercicio: 1-2
+    tipo: examen
+    url: https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUADERNILLO%2016%20PLAZAS%20ADMINISTRATIVOS%20OEP%202023-2024-2025.pdf
+  - archivo: cadiz_admin16_2026_ej1-2_plantilla-prov.pdf
+    organismo: Ayuntamiento de Cádiz
+    plaza: Administrativo (16 plazas OEP 2023-25)
+    anio: 2026
+    ejercicio: 1-2
+    tipo: plantilla-prov
+    url: https://institucional.cadiz.es/sites/default/files/tablon/archivos/PLANTILLA%20PROVISIONAL%2016%20ADMINISTRATIVOS.pdf
+  - archivo: cadiz_admin16_2026_ej1-2_plantilla-def+alegaciones.pdf
+    organismo: Ayuntamiento de Cádiz
+    plaza: Administrativo (16 plazas OEP 2023-25)
+    anio: 2026
+    ejercicio: 1-2
+    tipo: plantilla-def
+    url: https://institucional.cadiz.es/sites/default/files/tablon/archivos/ANUNCIO%20RESOLUCION%20ALEGACIONES%20Y%20PLANTILLA%20DEFINITIVA%2016%20PLAZAS%20ADMINISTRATIVO%20OEP%202023-2024-2025.pdf
+    nota: "Anuncio 14/04/2026."
+  - archivo: cadiz_admin16_2026_ej1-2_instrucciones.pdf
+    organismo: Ayuntamiento de Cádiz
+    plaza: Administrativo (16 plazas OEP 2023-25)
+    anio: 2026
+    ejercicio: 1-2
+    tipo: bases
+    url: https://institucional.cadiz.es/sites/default/files/tablon/archivos/INSTRUCCIONES%20PRIMER%20Y%20SEGUNDO%20EJERCICIO%2016%20ADMINISTRATIVOS.PDF
+    nota: "Instrucciones del examen: nº preguntas, tiempo, penalizacion."
+
+  # --- Diputación de Cádiz: Auxiliar Administrativo 21 plazas (proceso finalizado; 1er ejercicio 29/10/2023) ---
+  - archivo: dipucadiz_aux21_2023_ej1_examen+plantilla-prov.pdf
+    organismo: Diputación de Cádiz
+    plaza: Auxiliar Administrativo (21 plazas)
+    anio: 2023
+    ejercicio: 1
+    tipo: examen+plantilla
+    url: https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/procesos-finalizados/ofertas-de-empleo-publico/aux_admvo/24.-Examenes-y-plantillas-provisionales-de-respuestas-correctas-del-1er-ejercicio.pdf
+  - archivo: dipucadiz_aux21_2023_ej1_plantilla-def+alegaciones.pdf
+    organismo: Diputación de Cádiz
+    plaza: Auxiliar Administrativo (21 plazas)
+    anio: 2023
+    ejercicio: 1
+    tipo: plantilla-def
+    url: https://www.dipucadiz.es/export/sites/default/funcion_publica_y_recursos_humanos/procesos-finalizados/ofertas-de-empleo-publico/aux_admvo/26.-Resolucion-alegaciones-y-plantilla-definitiva-1er-ejercicio.pdf
+
+  # --- Universidad de Cádiz (PTGAS): https://personal.uca.es/examenes-de-convocatorias/ ---
+  - archivo: uca_aux-rec233_2024_ej1_examen.pdf
+    organismo: Universidad de Cádiz
+    plaza: Auxiliar Administrativo (UCA/REC233GER/2023, C2)
+    anio: 2024
+    ejercicio: 1
+    tipo: examen
+    url: https://personal.uca.es/wp-content/uploads/2025/01/Cuadernillo-preguntas-1er-ejercicio-UCA_REC233GER_2023.pdf
+  - archivo: uca_aux-rec233_2024_ej1_plantilla-def.pdf
+    organismo: Universidad de Cádiz
+    plaza: Auxiliar Administrativo (UCA/REC233GER/2023, C2)
+    anio: 2024
+    ejercicio: 1
+    tipo: plantilla-def
+    url: https://personal.uca.es/wp-content/uploads/2025/01/TABLA-RESPUESTAS-CORRECTAS-PRIMER-EJERCICIO_CON-ANULADA.pdf
+    nota: "Marca preguntas anuladas."
+  - archivo: uca_aux-rec233_2024_ej2_examen.pdf
+    organismo: Universidad de Cádiz
+    plaza: Auxiliar Administrativo (UCA/REC233GER/2023, C2)
+    anio: 2024
+    ejercicio: 2
+    tipo: examen
+    url: https://personal.uca.es/wp-content/uploads/2025/01/CUADERNILLO-PREGUNTAS-2DO-EJERCICIO-UCA_REC233GER_2023.pdf
+  - archivo: uca_aux-rec233_2024_ej2_plantilla-def.pdf
+    organismo: Universidad de Cádiz
+    plaza: Auxiliar Administrativo (UCA/REC233GER/2023, C2)
+    anio: 2024
+    ejercicio: 2
+    tipo: plantilla-def
+    url: https://personal.uca.es/wp-content/uploads/2025/01/TABLA-RESPUESTAS-CORRECTAS-SEGUNDO-EJERCICIO_1.pdf
+  - archivo: uca_aux-rec262_2023_ej1_examen.pdf
+    organismo: Universidad de Cádiz
+    plaza: Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)
+    anio: 2023
+    ejercicio: 1
+    tipo: examen
+    url: https://personal.uca.es/wp-content/uploads/2023/06/Ejercicio.pdf
+  - archivo: uca_aux-rec262_2023_ej1_plantilla.pdf
+    organismo: Universidad de Cádiz
+    plaza: Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)
+    anio: 2023
+    ejercicio: 1
+    tipo: plantilla-def
+    url: https://personal.uca.es/wp-content/uploads/2023/09/HOJA-DE-RESPUESTAS-PRIMER-EJERCICIO-UCA-REC-262-GER-1.pdf
+    nota: "Comprobar si es definitiva."
+  - archivo: uca_aux-rec262_2023_ej2_examen.pdf
+    organismo: Universidad de Cádiz
+    plaza: Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)
+    anio: 2023
+    ejercicio: 2
+    tipo: examen
+    url: https://personal.uca.es/wp-content/uploads/2023/07/examen2-definitivo2.pdf
+  - archivo: uca_aux-rec262_2023_ej2_plantilla.pdf
+    organismo: Universidad de Cádiz
+    plaza: Auxiliar Administrativo consolidación (UCA/REC262GER/2022, C2)
+    anio: 2023
+    ejercicio: 2
+    tipo: plantilla-def
+    url: https://personal.uca.es/wp-content/uploads/2023/09/HOJA-DE-RESPUESTAS-SEGUNDO-EJERCICIO-UCA-REC-262-GER-1.pdf
+    nota: "Comprobar si es definitiva."
+  - archivo: uca_aux-rec34_2021_ej1_examen.pdf
+    organismo: Universidad de Cádiz
+    plaza: Auxiliar Administrativo turno libre (UCA/REC34GER/2021, C2)
+    anio: 2021
+    ejercicio: 1
+    tipo: examen
+    url: https://personal.uca.es/wp-content/uploads/2022/06/1o-EJERCICIO-PREGUNTAS-SEPTIEMBRE-DEFINITIVO-SIN-RESPUESTAS-071021.pdf
+  - archivo: uca_aux-rec34_2021_ej1_plantilla.pdf
+    organismo: Universidad de Cádiz
+    plaza: Auxiliar Administrativo turno libre (UCA/REC34GER/2021, C2)
+    anio: 2021
+    ejercicio: 1
+    tipo: plantilla-def
+    url: https://personal.uca.es/wp-content/uploads/2023/09/HOJA-DE-RESPUESTAS-PRIMER-EJERCICIO-UCA-REC-34GER-2021.pdf
+    nota: "Comprobar si es definitiva."
+  - archivo: uca_aux-rec34_2021_ej2_examen.pdf
+    organismo: Universidad de Cádiz
+    plaza: Auxiliar Administrativo turno libre (UCA/REC34GER/2021, C2)
+    anio: 2021
+    ejercicio: 2
+    tipo: examen
+    url: https://personal.uca.es/wp-content/uploads/2022/06/2o-EJERCICIO-PROCESO-SELECTIVO-ESCALA-AUXILIAR-ADMINISTRTIVA.pdf
+  - archivo: uca_aux-rec34_2021_ej2_plantilla.pdf
+    organismo: Universidad de Cádiz
+    plaza: Auxiliar Administrativo turno libre (UCA/REC34GER/2021, C2)
+    anio: 2021
+    ejercicio: 2
+    tipo: plantilla-def
+    url: https://personal.uca.es/wp-content/uploads/2023/09/HOJA-DE-RESPUESTAS-SEGUNDO-EJERCICIO-UCA-REC-34GER-2021.pdf
+    nota: "Comprobar si es definitiva."
+  - archivo: uca_admin-pi-rec67_2023_ej1_examen.pdf
+    organismo: Universidad de Cádiz
+    plaza: Administrativo promoción interna (UCA/REC67GER/2023, C1)
+    anio: 2023
+    ejercicio: 1
+    tipo: examen
+    url: https://personal.uca.es/wp-content/uploads/2023/07/Ejercicio-PI-C1-julio-2023-definitivo.pdf
+  - archivo: uca_admin-pi-rec67_2023_ej1_plantilla.pdf
+    organismo: Universidad de Cádiz
+    plaza: Administrativo promoción interna (UCA/REC67GER/2023, C1)
+    anio: 2023
+    ejercicio: 1
+    tipo: plantilla-def
+    url: https://personal.uca.es/wp-content/uploads/2023/09/HOJA-DE-RESPUESTAS-PRIMER-EJERCICIO-UCA-REC-67-GER.pdf
+    nota: "Comprobar si es definitiva."
+  - archivo: uca_admin-pi-rec175_2021_ej1_examen.pdf
+    organismo: Universidad de Cádiz
+    plaza: Administrativo promoción interna (UCA/REC175GER/2020, C1)
+    anio: 2021
+    ejercicio: 1
+    tipo: examen
+    url: https://personal.uca.es/wp-content/uploads/2023/04/Ejercicio-Convocatoria-UCAREC175GER2020-De-15-De-Diciembre-2020-Promocion-Interna-Escala-Administrativa..pdf
+    nota: "Examen 11/05/2021 segun el cuadernillo."
+  - archivo: uca_admin-pi-rec175_2021_ej1_plantilla.pdf
+    organismo: Universidad de Cádiz
+    plaza: Administrativo promoción interna (UCA/REC175GER/2020, C1)
+    anio: 2021
+    ejercicio: 1
+    tipo: plantilla-def
+    url: https://personal.uca.es/wp-content/uploads/2023/09/HOJA-DE-RESPUESTAS-PRIMER-EJERCICIO-UCA-REC-175-GER.pdf
+    nota: "Comprobar si es definitiva."
+
+  # --- Ayuntamiento de Algeciras: 7 plazas Auxiliar Administrativo (1er ejercicio teorico 2023, modelos 1-2-3) ---
+  - archivo: algeciras_aux7_2023_ej1_examen+plantilla-prov.pdf
+    organismo: Ayuntamiento de Algeciras
+    plaza: Auxiliar Administrativo (7 plazas)
+    anio: 2023
+    ejercicio: 1
+    tipo: examen+plantilla
+    url: https://ocms-algeciras.westeurope.cloudapp.azure.com/export/sites/algeciras/.galleries/publicaciones/documentos/1-anuncio-9-junio-23-resolu-y-reclama-ejer-teorico-7-aux.pdf
+    nota: "Anuncio 09/06/2023 con los 3 cuestionarios (modelos 1,2,3) y respuestas correctas, mas preguntas anuladas. Host oficial del CMS de algeciras.es."
+  - archivo: algeciras_aux7_2023_ej1_alegaciones.pdf
+    organismo: Ayuntamiento de Algeciras
+    plaza: Auxiliar Administrativo (7 plazas)
+    anio: 2023
+    ejercicio: 1
+    tipo: alegaciones
+    url: https://ocms-algeciras.westeurope.cloudapp.azure.com/export/sites/algeciras/.galleries/publicaciones/documentos/3-ANUNCIO-25-Julio-23-Nota-Dftva-Teorico-y-Fecha-Practico-Aux-Fdo.pdf
+    nota: "Resolucion de reclamaciones y nota definitiva del examen teorico (25/07/2023)."
+
+  # --- SAS OEP 2025 (examen 28/06/2025; prueba unica teorico-practica) ---
+  - archivo: sas_aux_2025_plantilla-prov.pdf
+    organismo: Servicio Andaluz de Salud
+    plaza: Auxiliar Administrativo/a
+    anio: 2025
+    ejercicio: 1
+    tipo: plantilla-prov
+    url: https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/Plantilla_respuestas_AUXILIAR%20ADMINISTRATIVO-A%20LIBRE.pdf
+  - archivo: sas_aux_2025_plantilla-def.pdf
+    organismo: Servicio Andaluz de Salud
+    plaza: Auxiliar Administrativo/a
+    anio: 2025
+    ejercicio: 1
+    tipo: plantilla-def
+    url: https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2026/plantdef_auxadministrativo_l.pdf
+    nota: "Definitiva (27/01/2026), acceso libre. La de promocion interna (plantdef_auxadministrativo_pi.pdf) comparte cuadernillo."
+  - archivo: sas_admin_2025_examen.pdf
+    organismo: Servicio Andaluz de Salud
+    plaza: Administrativo/a (C1)
+    anio: 2025
+    ejercicio: 1
+    tipo: examen
+    url: https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/ADMINISTRATIVO-A%20LIBRE-PI.pdf
+  - archivo: sas_admin_2025_plantilla-prov.pdf
+    organismo: Servicio Andaluz de Salud
+    plaza: Administrativo/a (C1)
+    anio: 2025
+    ejercicio: 1
+    tipo: plantilla-prov
+    url: https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/Plantilla_respuestas_ADMINISTRATIVO-A%20LIBRE.pdf
+  - archivo: sas_admin_2025_plantilla-def.pdf
+    organismo: Servicio Andaluz de Salud
+    plaza: Administrativo/a (C1)
+    anio: 2025
+    ejercicio: 1
+    tipo: plantilla-def
+    url: https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2026/plantdef_administrativo_l.pdf
+
+  # --- Arcos de la Frontera: bolsa Auxiliar Administrativo (examen 11/09/2024) ---
+  - archivo: arcos_aux-bolsa_2024_ej1_examen.pdf
+    organismo: Ayuntamiento de Arcos de la Frontera
+    plaza: Auxiliar Administrativo (bolsa de trabajo)
+    anio: 2024
+    ejercicio: 1
+    tipo: examen
+    url: https://arcosdelafrontera.es/wp-content/uploads/2024/09/TD102-PREGUNTAS-EXAMEN-BOLSA-AUXILIAR-ADMINISTRATIVO-11092024.pdf
+    nota: "Sin plantilla publicada (no localizada). Bolsa, no oposicion."
+
+  # --- Ayuntamiento de San Fernando: 12 plazas Auxiliar Administrativo (OEP 2019-2021, oposicion libre; 1er ejercicio 25/11/2023, modelos A y B) ---
+  - archivo: sanfernando_aux12_2023_ej1_examen+plantilla-prov.pdf
+    organismo: Ayuntamiento de San Fernando
+    plaza: Auxiliar Administrativo (12 plazas)
+    anio: 2023
+    ejercicio: 1
+    tipo: examen+plantilla
+    url: https://www.sanfernando.es/tramites//Ficheros/RRHH/10536/A.exyplntprov.pdf
+    nota: "Anuncio 30/11/2023 con examenes A y B (50 preguntas + reservas, 4 opciones) y plantillas provisionales. Texto extraible."
+  - archivo: sanfernando_aux12_2023_ej1_plantilla-def+alegaciones.pdf
+    organismo: Ayuntamiento de San Fernando
+    plaza: Auxiliar Administrativo (12 plazas)
+    anio: 2023
+    ejercicio: 1
+    tipo: plantilla-def
+    url: https://www.sanfernando.es/tramites//Ficheros/RRHH/10537/A.Aleg.pdf
+    nota: "Anuncio 22/01/2024: resolucion de alegaciones y Anexos I y II con plantillas DEFINITIVAS de A y B (incluye preguntas ANULADAS)."
+
+  # --- Ayuntamiento de Algeciras: 12 plazas Auxiliar Administrativo (oposicion libre; 1er ejercicio teorico mar. 2026, modelos 1-2-3 de 100 preguntas) ---
+  - archivo: algeciras_aux12_2026_ej1_examen+plantilla-prov.pdf
+    organismo: Ayuntamiento de Algeciras
+    plaza: Auxiliar Administrativo (12 plazas)
+    anio: 2026
+    ejercicio: 1
+    tipo: examen+plantilla
+    url: https://www.algeciras.es/export/sites/algeciras/.galleries/publicaciones/documentos/ANUNCIO-Plantilla-Provisional-Respuestas-Correctas-1-ejercicio-Teorico-12-plazas-AUXILIAR-ADMINISTRATIVO.-Plazo-Reclamaciones-13-al-17-de-marzo-de-2026-ambos-inclusive.pdf
+    nota: "Anuncio 11/03/2026 (66 pags) con los 3 cuestionarios y plantilla PROVISIONAL (modelos 1,2,3). No se ha localizado plantilla definitiva; los resultados provisionales (23/04/2026) y la resolucion de reclamaciones (07/05/2026) no mencionan cambios de respuestas ni preguntas anuladas."
+
+  # --- Ayuntamiento de Cadiz: 6 plazas Administrativo (OEP 2021-2022; 1er ejercicio 13/01/2024, 125 preguntas + 10 reserva) ---
+  - archivo: cadiz_admin6_2024_ej1_examen.pdf
+    organismo: Ayuntamiento de Cádiz
+    plaza: Administrativo (6 plazas)
+    anio: 2024
+    ejercicio: 1
+    tipo: examen
+    url: https://institucional.cadiz.es/sites/default/files/tablon/archivos/PRIMER%20EXAMEN%20%206%20ADMINISTRATIVO-A%20OEP%202021-2022.pdf
+  - archivo: cadiz_admin6_2024_ej1_plantilla-prov.pdf
+    organismo: Ayuntamiento de Cádiz
+    plaza: Administrativo (6 plazas)
+    anio: 2024
+    ejercicio: 1
+    tipo: plantilla-prov
+    url: https://institucional.cadiz.es/sites/default/files/tablon/archivos/PLANTILLA%20PROVIS%20EJERC%206%20ADMINISTRATIVOS-AS%20OEP%202021-2022f.%20pdf.pdf
+    nota: "Plantilla provisional 15/01/2024 (preguntas 1-125 + reservas)."
+  - archivo: cadiz_admin6_2024_ej1_plantilla-def+alegaciones.pdf
+    organismo: Ayuntamiento de Cádiz
+    plaza: Administrativo (6 plazas)
+    anio: 2024
+    ejercicio: 1
+    tipo: plantilla-def
+    url: https://institucional.cadiz.es/sites/default/files/tablon/archivos/PLANTILLA%20DEFINITIVA%20PROCESO%20SELECTIVO.pdf
+    nota: "Resolucion 22/01/2024: unica estimacion = pregunta 8 ANULADA, sustituida por la reserva 126; el resto de alegaciones desestimadas, de modo que la plantilla definitiva es la provisional con ese cambio. La tabla anexa (ADJUNTO PLANTILLA DEFINITIVA...B.pdf) lleva el titulo 'provisional' y coincide con la provisional."

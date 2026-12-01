@@ -1,0 +1,2110 @@
+[
+  {
+    "id": "OF-JEREZ-ADMINT-2021-E1-001",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo interino",
+      "anio": 2021,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 1,
+      "reserva": false,
+      "url": "https://jerez.es/fileadmin/Documentos/OEP_1_FINALIZADOS/OEP-2019-Sel_Interinos/4-Administrativo/CUESTIONARIO_EXAMEN.pdf",
+      "archivo": "jerez_admin-interino_2021_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El reconocimiento, el respeto y la protección de los principios reconocidos en el Capítulo 3º (Título I) de la Constitución informará:",
+    "opciones": {
+      "a": "La legislación positiva",
+      "b": "La práctica judicial",
+      "c": "Todas las contestaciones anteriores son correctas"
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "53",
+        "apartado": "3",
+        "version_boe": "19781229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C01"
+      ],
+      "dipucadiz_admin": [
+        "C01"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "ce art. 53.3",
+      "nivel": "normal",
+      "huella": "7096dc0df74fcb34"
+    },
+    "explicacion": "Art. 53.3 CE: los principios del Capítulo III informan la legislación positiva, la práctica judicial y la actuación de los poderes públicos. Son correctas a y b."
+  },
+  {
+    "id": "OF-JEREZ-ADMINT-2021-E1-002",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo interino",
+      "anio": 2021,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 2,
+      "reserva": false,
+      "url": "https://jerez.es/fileadmin/Documentos/OEP_1_FINALIZADOS/OEP-2019-Sel_Interinos/4-Administrativo/CUESTIONARIO_EXAMEN.pdf",
+      "archivo": "jerez_admin-interino_2021_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Respecto del derecho al trabajo, en ningún caso pueda hacerse discriminación por razón de:",
+    "opciones": {
+      "a": "Sexo",
+      "b": "Raza",
+      "c": "Religión"
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "35",
+        "apartado": "1",
+        "version_boe": "19781229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C01"
+      ],
+      "dipucadiz_admin": [
+        "C01"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "ce art. 35.1",
+      "nivel": "normal",
+      "huella": "e48cabd52f3cc649"
+    },
+    "explicacion": "Art. 35.1 CE: en el derecho al trabajo no puede hacerse discriminación por razón de sexo."
+  },
+  {
+    "id": "OF-JEREZ-ADMINT-2021-E1-003",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo interino",
+      "anio": 2021,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 3,
+      "reserva": false,
+      "url": "https://jerez.es/fileadmin/Documentos/OEP_1_FINALIZADOS/OEP-2019-Sel_Interinos/4-Administrativo/CUESTIONARIO_EXAMEN.pdf",
+      "archivo": "jerez_admin-interino_2021_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Reconoce la Constitución el derecho a la propiedad privada?:",
+    "opciones": {
+      "a": "No",
+      "b": "Sí, y a la comunal",
+      "c": "Sí, y a la herencia"
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "33",
+        "version_boe": "19781229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C01"
+      ],
+      "dipucadiz_admin": [
+        "C01"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "ce art. 33.1",
+      "nivel": "normal",
+      "huella": "93c1d073bc792b2c"
+    },
+    "explicacion": "Art. 33.1 CE: se reconoce el derecho a la propiedad privada y a la herencia."
+  },
+  {
+    "id": "OF-JEREZ-ADMINT-2021-E1-004",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo interino",
+      "anio": 2021,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 4,
+      "reserva": false,
+      "url": "https://jerez.es/fileadmin/Documentos/OEP_1_FINALIZADOS/OEP-2019-Sel_Interinos/4-Administrativo/CUESTIONARIO_EXAMEN.pdf",
+      "archivo": "jerez_admin-interino_2021_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "En relación con la reforma del Estatuto de Autonomía de Andalucía, la Ley Orgánica 2/2007, de 19 de marzo, de reforma del Estatuto de Autonomía para Andalucía, señala que:",
+    "opciones": {
+      "a": "La propuesta de reforma requerirá, en todo caso, la aprobación del Parlamento de Andalucía por mayoría de dos quintos, la aprobación de las Cortes Generales mediante ley orgánica y, finalmente, el referéndum positivo de los electores andaluces y andaluzas.",
+      "b": "La propuesta de reforma requerirá, en todo caso, la aprobación del Parlamento de Andalucía por mayoría de tres quintos, la aprobación de las Cortes Generales mediante ley orgánica y, finalmente, el referéndum positivo de los electores andaluces y andaluzas.",
+      "c": "La propuesta de reforma requerirá, en todo caso, la aprobación del Parlamento de Andalucía por mayoría de dos tercios, la aprobación de las Cortes Generales mediante ley orgánica y, finalmente, el referéndum positivo de los electores andaluces y andaluzas."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "eaa",
+        "articulo": "248",
+        "apartado": "1",
+        "version_boe": "20070320"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C04"
+      ],
+      "dipucadiz_admin": [
+        "C05"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "eaa art. 248.1.b",
+      "nivel": "normal",
+      "huella": "7f7b3cbc796caf4f"
+    },
+    "explicacion": "Art. 248.1.b EAA: la reforma requiere aprobación del Parlamento por mayoría de dos tercios, ley orgánica de las Cortes y referéndum."
+  },
+  {
+    "id": "OF-JEREZ-ADMINT-2021-E1-005",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo interino",
+      "anio": 2021,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 5,
+      "reserva": false,
+      "url": "https://jerez.es/fileadmin/Documentos/OEP_1_FINALIZADOS/OEP-2019-Sel_Interinos/4-Administrativo/CUESTIONARIO_EXAMEN.pdf",
+      "archivo": "jerez_admin-interino_2021_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "La competencia de la Comunidad Autónoma de Andalucía en materia de servicios sociales está contemplada en:",
+    "opciones": {
+      "a": "El artículo 51 de la Ley Orgánica 2/2007, de 19 de marzo, de reforma del Estatuto de Autonomía para Andalucía.",
+      "b": "El artículo 56 de la Ley Orgánica 2/2007, de 19 de marzo, de reforma del Estatuto de Autonomía para Andalucía.",
+      "c": "El artículo 61 de la Ley Orgánica 2/2007, de 19 de marzo, de reforma del Estatuto de Autonomía para Andalucía."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "eaa",
+        "articulo": "61",
+        "version_boe": "20070320"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C04"
+      ],
+      "dipucadiz_admin": [
+        "C05"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "eaa art. 61",
+      "nivel": "normal",
+      "huella": "734a46d81bbeef1a"
+    },
+    "explicacion": "El art. 61 EAA regula la competencia en servicios sociales, voluntariado, menores y familias."
+  },
+  {
+    "id": "OF-JEREZ-ADMINT-2021-E1-006",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo interino",
+      "anio": 2021,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 6,
+      "reserva": false,
+      "url": "https://jerez.es/fileadmin/Documentos/OEP_1_FINALIZADOS/OEP-2019-Sel_Interinos/4-Administrativo/CUESTIONARIO_EXAMEN.pdf",
+      "archivo": "jerez_admin-interino_2021_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según la Ley Orgánica 2/2007, de 19 de marzo, de reforma del Estatuto de Autonomía para Andalucía, el nombramiento de Notarios y Registradores y el establecimiento de demarcaciones notariales y registrales, es una competencia de la Comunidad Autónoma:",
+    "opciones": {
+      "a": "Ejecutiva",
+      "b": "Compartida",
+      "c": "Exclusiva"
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "eaa",
+        "articulo": "77",
+        "apartado": "1",
+        "version_boe": "20070320"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C04"
+      ],
+      "dipucadiz_admin": [
+        "C05"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "eaa art. 77.1.º",
+      "nivel": "normal",
+      "huella": "da25f077dde59fd9"
+    },
+    "explicacion": "Art. 77.1.º EAA: el nombramiento de notarios y registradores es competencia ejecutiva de la Comunidad Autónoma."
+  },
+  {
+    "id": "OF-JEREZ-ADMINT-2021-E1-007",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo interino",
+      "anio": 2021,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 7,
+      "reserva": false,
+      "url": "https://jerez.es/fileadmin/Documentos/OEP_1_FINALIZADOS/OEP-2019-Sel_Interinos/4-Administrativo/CUESTIONARIO_EXAMEN.pdf",
+      "archivo": "jerez_admin-interino_2021_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "La Ley 5/2010 de 11 de junio, de Autonomía Local de Andalucía, fue publicada:",
+    "opciones": {
+      "a": "En BOJA núm. 122 de 23 de Junio de 2010 y BOE núm. 174 de 19 de Julio de 2010",
+      "b": "En BOJA núm. 122 de 22 de Junio de 2010 y BOE núm. 170 de 19 de Julio de 2010",
+      "c": "En BOJA núm. 122 de 23 de Junio de 2010 y BOE núm. 175 de 20 de Julio de 2010"
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "laula"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C05"
+      ],
+      "dipucadiz_admin": [
+        "C06"
+      ]
+    },
+    "estado": "revisar",
+    "notas": "Datos de publicacion (BOJA/BOE) de la Ley 5/2010: no comprobables con fuentes/leyes; verificador debe contrastar con el BOE.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Sin fuente local: los datos de publicación (BOJA/BOE) de la Ley 5/2010 no están en fuentes/leyes; solo constan en la ficha web del BOE.",
+      "texto_comprobado": "",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-JEREZ-ADMINT-2021-E1-008",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo interino",
+      "anio": 2021,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 8,
+      "reserva": false,
+      "url": "https://jerez.es/fileadmin/Documentos/OEP_1_FINALIZADOS/OEP-2019-Sel_Interinos/4-Administrativo/CUESTIONARIO_EXAMEN.pdf",
+      "archivo": "jerez_admin-interino_2021_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Tal como señala la Constitución española, la autonomía de los municipios se garantiza por:",
+    "opciones": {
+      "a": "Los poderes públicos",
+      "b": "El Estado",
+      "c": "La Constitución"
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "140",
+        "version_boe": "19781229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C03",
+        "C05"
+      ],
+      "dipucadiz_admin": [
+        "C04",
+        "C06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "ce art. 140",
+      "nivel": "normal",
+      "huella": "bc22090b761aeda0"
+    },
+    "explicacion": "Art. 140 CE: la Constitución garantiza la autonomía de los municipios."
+  },
+  {
+    "id": "OF-JEREZ-ADMINT-2021-E1-009",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo interino",
+      "anio": 2021,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 9,
+      "reserva": false,
+      "url": "https://jerez.es/fileadmin/Documentos/OEP_1_FINALIZADOS/OEP-2019-Sel_Interinos/4-Administrativo/CUESTIONARIO_EXAMEN.pdf",
+      "archivo": "jerez_admin-interino_2021_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Tal y como señala el Preámbulo de la Ley 7/1985, de 2 de abril, reguladora de las Bases del Régimen Local:",
+    "opciones": {
+      "a": "Como demuestra nuestra historia y proclama hoy la Constitución, decir autonomía es decir régimen local.",
+      "b": "Como demuestra nuestra historia y proclama hoy la Constitución, decir régimen local es decir autonomía.",
+      "c": "Como proclama hoy la Constitución, decir régimen local es decir autonomía"
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "preambulo",
+        "version_boe": "19850403"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C05"
+      ],
+      "dipucadiz_admin": [
+        "C06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "lbrl preámbulo",
+      "nivel": "normal",
+      "huella": "a486474c48359360"
+    },
+    "explicacion": "El preámbulo de la LBRL dice: «decir régimen local es decir autonomía»."
+  },
+  {
+    "id": "OF-JEREZ-ADMINT-2021-E1-010",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo interino",
+      "anio": 2021,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 10,
+      "reserva": false,
+      "url": "https://jerez.es/fileadmin/Documentos/OEP_1_FINALIZADOS/OEP-2019-Sel_Interinos/4-Administrativo/CUESTIONARIO_EXAMEN.pdf",
+      "archivo": "jerez_admin-interino_2021_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según la Ley 7/1985, de 2 de abril, reguladora de las Bases del Régimen Local, en los municipios de gran población, corresponde a la Junta de Gobierno Local:",
+    "opciones": {
+      "a": "La aprobación inicial del planeamiento general y la aprobación que ponga fin a la tramitación municipal de los planes y demás instrumentos de ordenación previstos en la legislación urbanística.",
+      "b": "La concesión de cualquier tipo de licencia, salvo que la legislación sectorial la atribuya expresamente a otro órgano.",
+      "c": "Todas son correctas."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "127",
+        "apartado": "1",
+        "version_boe": "20131230"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C07"
+      ],
+      "dipucadiz_admin": [
+        "C08"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "lbrl art. 127.1.e",
+      "nivel": "normal",
+      "huella": "dd96f1dfa6db5007"
+    },
+    "explicacion": "Art. 127.1.e LBRL: en municipios de gran población, la Junta de Gobierno concede las licencias, salvo atribución expresa a otro órgano. La aprobación inicial del planeamiento es del Pleno."
+  },
+  {
+    "id": "OF-JEREZ-ADMINT-2021-E1-011",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo interino",
+      "anio": 2021,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 11,
+      "reserva": false,
+      "url": "https://jerez.es/fileadmin/Documentos/OEP_1_FINALIZADOS/OEP-2019-Sel_Interinos/4-Administrativo/CUESTIONARIO_EXAMEN.pdf",
+      "archivo": "jerez_admin-interino_2021_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según la Ley 7/1985, de 2 de abril, reguladora de las Bases del Régimen Local, en los municipios de gran población, corresponde al Alcalde:",
+    "opciones": {
+      "a": "Nombrar y separar libremente a los miembros de la Junta de Gobierno Local, cuyo número no podrá exceder de dos tercios del número legal de miembros del Pleno, además del Alcalde.",
+      "b": "Nombrar y separar libremente a los miembros de la Junta de Gobierno Local, cuyo número no podrá exceder de un tercio del número legal de miembros del Pleno, además del Alcalde.",
+      "c": "Nombrar y separar libremente a los miembros de la Junta de Gobierno Local, cuyo número no podrá exceder de un tercio del número legal de miembros del Pleno."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "126",
+        "apartado": "2",
+        "version_boe": "20130523"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C07"
+      ],
+      "dipucadiz_admin": [
+        "C08"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "lbrl art. 126.2",
+      "nivel": "normal",
+      "huella": "47c49fa9f993d843"
+    },
+    "explicacion": "Art. 126.2 LBRL: el número de miembros de la Junta de Gobierno no puede exceder de un tercio del Pleno, además del Alcalde."
+  },
+  {
+    "id": "OF-JEREZ-ADMINT-2021-E1-012",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo interino",
+      "anio": 2021,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 12,
+      "reserva": false,
+      "url": "https://jerez.es/fileadmin/Documentos/OEP_1_FINALIZADOS/OEP-2019-Sel_Interinos/4-Administrativo/CUESTIONARIO_EXAMEN.pdf",
+      "archivo": "jerez_admin-interino_2021_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Conforme al artículo 22 de la Ley 7/1985, de 2 de abril, reguladora de las Bases del Régimen Local, el Pleno puede delegar en el Alcalde y en la Junta de Gobierno Local, el ejercicio de sus siguientes atribuciones:",
+    "opciones": {
+      "a": "El ejercicio de acciones judiciales y administrativas y la defensa de la corporación",
+      "b": "La alteración de la calificación jurídica de los bienes de dominio público.",
+      "c": "El planteamiento de conflictos de competencias a otras entidades locales y demás Administraciones públicas."
+    },
+    "correcta": null,
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "22",
+        "apartado": "4"
+      }
+    ],
+    "temas": {},
+    "estado": "anulada",
+    "notas": "ANULADA por el tribunal (acuerdo 22/06/2021). Sustituida por la reserva 41. La plantilla daba como correcta la a)."
+  },
+  {
+    "id": "OF-JEREZ-ADMINT-2021-E1-013",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo interino",
+      "anio": 2021,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 13,
+      "reserva": false,
+      "url": "https://jerez.es/fileadmin/Documentos/OEP_1_FINALIZADOS/OEP-2019-Sel_Interinos/4-Administrativo/CUESTIONARIO_EXAMEN.pdf",
+      "archivo": "jerez_admin-interino_2021_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Conforme al art. 106.2 de la Ley Reguladora de Bases de Régimen Local 7/1985, de 2 de abril, la potestad reglamentaria de las entidades locales en materia tributaria se ejercerá a través de:",
+    "opciones": {
+      "a": "Ordenanzas fiscales reguladoras de sus tributos propios.",
+      "b": "Ordenanzas generales de gestión, recaudación e inspección.",
+      "c": "A y B son correctas."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "106",
+        "apartado": "2",
+        "version_boe": "19850403"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E09"
+      ],
+      "dipucadiz_admin": [
+        "E23"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "lbrl art. 106.2",
+      "nivel": "normal",
+      "huella": "a392a974dfc4d81b"
+    },
+    "explicacion": "Art. 106.2 LBRL: la potestad reglamentaria tributaria se ejerce por ordenanzas fiscales y por ordenanzas generales de gestión, recaudación e inspección."
+  },
+  {
+    "id": "OF-JEREZ-ADMINT-2021-E1-014",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo interino",
+      "anio": 2021,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 14,
+      "reserva": false,
+      "url": "https://jerez.es/fileadmin/Documentos/OEP_1_FINALIZADOS/OEP-2019-Sel_Interinos/4-Administrativo/CUESTIONARIO_EXAMEN.pdf",
+      "archivo": "jerez_admin-interino_2021_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "La aprobación de las ordenanzas corresponde de conformidad con el art. 22.2.d) de la Ley 7/1985, de 2 de abril, reguladora de bases de régimen local a:",
+    "opciones": {
+      "a": "Pleno municipal, en los Ayuntamientos y Asamblea Vecinal en el régimen de Concejo Abierto.",
+      "b": "Pleno municipal, pudiéndose delegar en el Alcalde.",
+      "c": "Alcalde."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "22",
+        "apartado": "2",
+        "version_boe": "20151031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C07"
+      ],
+      "dipucadiz_admin": [
+        "C08",
+        "E20"
+      ]
+    },
+    "estado": "rechazada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "rechazada",
+      "motivo": "Clave oficial b («pudiéndose delegar en el Alcalde») es contraria al art. 22.4 LBRL, que excluye de la delegación las atribuciones del art. 22.2.d (ordenanzas y reglamento orgánico). La opción literal es a (art. 22.2.d: Pleno, y Asamblea vecinal en Concejo Abierto). Clave errónea.",
+      "texto_comprobado": "ver motivo",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-JEREZ-ADMINT-2021-E1-015",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo interino",
+      "anio": 2021,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 15,
+      "reserva": false,
+      "url": "https://jerez.es/fileadmin/Documentos/OEP_1_FINALIZADOS/OEP-2019-Sel_Interinos/4-Administrativo/CUESTIONARIO_EXAMEN.pdf",
+      "archivo": "jerez_admin-interino_2021_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "En base al art. 49 de la Ley 7/1985, de 2 de abril, reguladora de bases de régimen local, la aprobación de las ordenanzas se ajustará al siguiente procedimiento:",
+    "opciones": {
+      "a": "Aprobación inicial; audiencia a los interesados por el plazo mínimo de siete días para la presentación de reclamaciones y sugerencias; resolución de las reclamaciones y sugerencias dentro del plazo y aprobación definitiva.",
+      "b": "Aprobación inicial; información pública y audiencia a los interesados por el plazo mínimo de treinta días para la presentación de reclamaciones y sugerencias; resolución de las reclamaciones y sugerencias dentro del plazo y aprobación definitiva.",
+      "c": "Aprobación inicial; información pública y audiencia a los interesados por el plazo mínimo de doce días para la presentación de reclamaciones y sugerencias; resolución de las reclamaciones y sugerencias dentro del plazo y aprobación definitiva."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "49",
+        "version_boe": "19990422"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E20"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "lbrl art. 49",
+      "nivel": "normal",
+      "huella": "4ccb8fa8aa30bd8a"
+    },
+    "explicacion": "Art. 49 LBRL: aprobación inicial, información pública y audiencia mínimo de treinta días, y aprobación definitiva por el Pleno."
+  },
+  {
+    "id": "OF-JEREZ-ADMINT-2021-E1-016",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo interino",
+      "anio": 2021,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 16,
+      "reserva": false,
+      "url": "https://jerez.es/fileadmin/Documentos/OEP_1_FINALIZADOS/OEP-2019-Sel_Interinos/4-Administrativo/CUESTIONARIO_EXAMEN.pdf",
+      "archivo": "jerez_admin-interino_2021_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Respecto a la finalización del procedimiento, el artículo 84, apartado 1, de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas establece que pondrá fin al procedimiento:",
+    "opciones": {
+      "a": "La resolución, el desistimiento y la declaración de caducidad exclusivamente",
+      "b": "La resolución, el desistimiento, la renuncia al derecho en que se funda la solicitud, cuando tal renuncia no esté prohibida por el ordenamiento jurídico y la declaración de caducidad",
+      "c": "La resolución, la renuncia al derecho en que se funda la solicitud y la declaración de caducidad exclusivamente."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "84",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E08"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "ley39-2015 art. 84.1",
+      "nivel": "normal",
+      "huella": "a9fa1b9a2801649d"
+    },
+    "explicacion": "Art. 84.1 Ley 39/2015: ponen fin al procedimiento la resolución, el desistimiento, la renuncia al derecho y la declaración de caducidad (además de la imposibilidad material sobrevenida). Las opciones con «exclusivamente» son falsas."
+  },
+  {
+    "id": "OF-JEREZ-ADMINT-2021-E1-017",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo interino",
+      "anio": 2021,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 17,
+      "reserva": false,
+      "url": "https://jerez.es/fileadmin/Documentos/OEP_1_FINALIZADOS/OEP-2019-Sel_Interinos/4-Administrativo/CUESTIONARIO_EXAMEN.pdf",
+      "archivo": "jerez_admin-interino_2021_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El sentido del silencio es estimatorio en...",
+    "opciones": {
+      "a": "En los procedimientos relativos al derecho de petición del art. 29 de la Constitución siempre que la estimación tuviera como consecuencia que se transfirieran al solicitante o a terceros facultades relativas al dominio público o al servicio público.",
+      "b": "Los procedimientos de impugnación de actos y disposiciones.",
+      "c": "El recurso de alzada interpuesto contra la desestimación por silencio administrativo de una solicitud por el transcurso del plazo."
+    },
+    "correcta": null,
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "24"
+      }
+    ],
+    "temas": {},
+    "estado": "anulada",
+    "notas": "ANULADA por el tribunal (acuerdo 22/06/2021). Sustituida por la reserva 42. La plantilla daba como correcta la a)."
+  },
+  {
+    "id": "OF-JEREZ-ADMINT-2021-E1-018",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo interino",
+      "anio": 2021,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 18,
+      "reserva": false,
+      "url": "https://jerez.es/fileadmin/Documentos/OEP_1_FINALIZADOS/OEP-2019-Sel_Interinos/4-Administrativo/CUESTIONARIO_EXAMEN.pdf",
+      "archivo": "jerez_admin-interino_2021_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 58 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, los procedimientos se iniciarán:",
+    "opciones": {
+      "a": "De oficio por acuerdo del órgano competente, bien por propia iniciativa o como consecuencia de orden inferior, a petición razonada de otros órganos o por denuncia.",
+      "b": "De oficio por acuerdo del órgano competente, bien por propia iniciativa o como consecuencia de orden superior, a petición razonada de otros órganos o por denuncia.",
+      "c": "De oficio por acuerdo del órgano interesado en la materia, bien por propia iniciativa o como consecuencia de orden superior."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "58",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "ley39-2015 art. 58",
+      "nivel": "normal",
+      "huella": "ede3ce0731d0d0ca"
+    },
+    "explicacion": "Art. 58 Ley 39/2015: los procedimientos se inician de oficio por acuerdo del órgano competente, por propia iniciativa o por orden superior, petición razonada o denuncia."
+  },
+  {
+    "id": "OF-JEREZ-ADMINT-2021-E1-019",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo interino",
+      "anio": 2021,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 19,
+      "reserva": false,
+      "url": "https://jerez.es/fileadmin/Documentos/OEP_1_FINALIZADOS/OEP-2019-Sel_Interinos/4-Administrativo/CUESTIONARIO_EXAMEN.pdf",
+      "archivo": "jerez_admin-interino_2021_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El recurso extraordinario de revisión:",
+    "opciones": {
+      "a": "Sólo procederá cuando concurra alguna de las circunstancias previstas en el artículo 125.1 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.",
+      "b": "Transcurrido el plazo de 3 meses desde su interposición sin haberse dictado y notificado la resolución, se entender desestimado.",
+      "c": "Todas las anteriores son correctas."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "125",
+        "apartado": "1",
+        "version_boe": "20151002"
+      },
+      {
+        "norma": "ley39-2015",
+        "articulo": "126",
+        "apartado": "3",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E06"
+      ],
+      "dipucadiz_admin": [
+        "E09"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Erratum en el texto oficial: 'se entender desestimado' (sic).",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "ley39-2015 art. 125.1 y 126.3",
+      "nivel": "normal",
+      "huella": "ff7a234412438cfb"
+    },
+    "explicacion": "Art. 125.1: el recurso extraordinario de revisión solo procede en los supuestos que enumera. Art. 126.3: transcurridos tres meses sin resolución se entiende desestimado."
+  },
+  {
+    "id": "OF-JEREZ-ADMINT-2021-E1-020",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo interino",
+      "anio": 2021,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 20,
+      "reserva": false,
+      "url": "https://jerez.es/fileadmin/Documentos/OEP_1_FINALIZADOS/OEP-2019-Sel_Interinos/4-Administrativo/CUESTIONARIO_EXAMEN.pdf",
+      "archivo": "jerez_admin-interino_2021_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según establece el artículo 122.1 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, si el acto fuera expreso, el plazo para la interposición del recurso de alzada será de:",
+    "opciones": {
+      "a": "15 días",
+      "b": "Un mes",
+      "c": "10 días"
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "122",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E06"
+      ],
+      "dipucadiz_admin": [
+        "E09"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "ley39-2015 art. 122.1",
+      "nivel": "normal",
+      "huella": "5c84fa17d45fd76d"
+    },
+    "explicacion": "Art. 122.1 Ley 39/2015: el plazo del recurso de alzada es de un mes si el acto es expreso."
+  },
+  {
+    "id": "OF-JEREZ-ADMINT-2021-E1-021",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo interino",
+      "anio": 2021,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 21,
+      "reserva": false,
+      "url": "https://jerez.es/fileadmin/Documentos/OEP_1_FINALIZADOS/OEP-2019-Sel_Interinos/4-Administrativo/CUESTIONARIO_EXAMEN.pdf",
+      "archivo": "jerez_admin-interino_2021_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 36.1 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, los actos administrativos se producirán:",
+    "opciones": {
+      "a": "Por cualquier medio que permita dejar constancia de su contenido.",
+      "b": "Por escrito a través de medios electrónicos, salvo que su naturaleza exija otra forma más adecuada.",
+      "c": "Por escrito, salvo que su naturaleza exija que sea a través de medios electrónicos."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "36",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E05"
+      ],
+      "dipucadiz_admin": [
+        "E02"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "ley39-2015 art. 36.1",
+      "nivel": "normal",
+      "huella": "95918d4b3d588957"
+    },
+    "explicacion": "Art. 36.1 Ley 39/2015: los actos se producen por escrito a través de medios electrónicos, salvo que su naturaleza exija otra forma más adecuada."
+  },
+  {
+    "id": "OF-JEREZ-ADMINT-2021-E1-022",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo interino",
+      "anio": 2021,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 22,
+      "reserva": false,
+      "url": "https://jerez.es/fileadmin/Documentos/OEP_1_FINALIZADOS/OEP-2019-Sel_Interinos/4-Administrativo/CUESTIONARIO_EXAMEN.pdf",
+      "archivo": "jerez_admin-interino_2021_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Dispondrá/n de un Registro Electrónico General, en el que se hará el correspondiente asiento de todo documento que sea presentado o que se reciba en cualquier órgano administrativo, Organismo público o Entidad vinculado o dependiente a éstos:",
+    "opciones": {
+      "a": "La Administración General del Estado.",
+      "b": "La Administración General del Estado y las Administraciones de las Comunidades Autónomas.",
+      "c": "Cada Administración."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "16",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E03"
+      ],
+      "dipucadiz_admin": [
+        "E06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "ley39-2015 art. 16.1",
+      "nivel": "normal",
+      "huella": "c8e87af987a46ef6"
+    },
+    "explicacion": "Art. 16.1 Ley 39/2015: cada Administración dispone de un Registro Electrónico General."
+  },
+  {
+    "id": "OF-JEREZ-ADMINT-2021-E1-023",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo interino",
+      "anio": 2021,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 23,
+      "reserva": false,
+      "url": "https://jerez.es/fileadmin/Documentos/OEP_1_FINALIZADOS/OEP-2019-Sel_Interinos/4-Administrativo/CUESTIONARIO_EXAMEN.pdf",
+      "archivo": "jerez_admin-interino_2021_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Los documentos presentados de manera presencial ante las Administraciones Públicas, deberán ser digitalizados:",
+    "opciones": {
+      "a": "Por la oficina de asistencia en materia de registros en la que hayan sido presentados para su incorporación al expediente administrativo electrónico, debiendo permanecer los originales en custodia de la Administración.",
+      "b": "Por la Administración u Organismo en que hayan sido presentados para su incorporación al expediente administrativo electrónico, devolviéndose los originales al interesado.",
+      "c": "Por la oficina de asistencia en materia de registros en la que hayan sido presentados para su incorporación al expediente administrativo electrónico, devolviéndose los originales al interesado."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "16",
+        "apartado": "5",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E03"
+      ],
+      "dipucadiz_admin": [
+        "E06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "ley39-2015 art. 16.5",
+      "nivel": "normal",
+      "huella": "39173865d5cdb7d4"
+    },
+    "explicacion": "Art. 16.5 Ley 39/2015: la oficina de asistencia en materia de registros digitaliza los documentos presentados presencialmente y devuelve los originales al interesado, salvo custodia obligatoria."
+  },
+  {
+    "id": "OF-JEREZ-ADMINT-2021-E1-024",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo interino",
+      "anio": 2021,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 24,
+      "reserva": false,
+      "url": "https://jerez.es/fileadmin/Documentos/OEP_1_FINALIZADOS/OEP-2019-Sel_Interinos/4-Administrativo/CUESTIONARIO_EXAMEN.pdf",
+      "archivo": "jerez_admin-interino_2021_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Qué normas regulan la relación de los ciudadanos con la Administración Publica de manera electrónica?",
+    "opciones": {
+      "a": "Las Leyes 39/2015 de Procedimiento Administrativo Común de las Administraciones Públicas y la Ley 40/2015 de Régimen Jurídico del Sector Publico.",
+      "b": "Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector público por medios electrónicos.",
+      "c": "Ambas repuestas anteriores son correctas."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "rd203-2021",
+        "articulo": "1",
+        "apartado": "1",
+        "version_boe": "20210331"
+      },
+      {
+        "norma": "ley39-2015",
+        "articulo": "1",
+        "version_boe": "20151002"
+      },
+      {
+        "norma": "ley40-2015",
+        "articulo": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E11"
+      ],
+      "dipucadiz_admin": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "RD 203/2021 no esta en fuentes/leyes; verificador debe comprobar su vigencia y contenido (en el momento del examen vigente).",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "rd203-2021 art. 1; ley39-2015; ley40-2015",
+      "nivel": "normal",
+      "huella": "de855aeeb4e714dd"
+    },
+    "explicacion": "El RD 203/2021 desarrolla las Leyes 39/2015 y 40/2015 en lo relativo al funcionamiento electrónico del sector público (art. 1.1); por tanto ambas opciones son correctas."
+  },
+  {
+    "id": "OF-JEREZ-ADMINT-2021-E1-025",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo interino",
+      "anio": 2021,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 25,
+      "reserva": false,
+      "url": "https://jerez.es/fileadmin/Documentos/OEP_1_FINALIZADOS/OEP-2019-Sel_Interinos/4-Administrativo/CUESTIONARIO_EXAMEN.pdf",
+      "archivo": "jerez_admin-interino_2021_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "En cuanto al momento que se entiende realizado el hecho imponible:",
+    "opciones": {
+      "a": "El IBI es un impuesto periódico que se devengará el último día del periodo impositivo que coincide con el año natural.",
+      "b": "El IBI es un impuesto periódico que se devengará el primer día del periodo impositivo que coincide con el año natural.",
+      "c": "El IBI es un impuesto instantáneo que se devengará el primer día del periodo impositivo que coincide con el año natural."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "trlrhl",
+        "articulo": "75",
+        "version_boe": "20040309"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E09"
+      ],
+      "dipucadiz_admin": [
+        "E23"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "trlrhl art. 75",
+      "nivel": "normal",
+      "huella": "ed97c0d74fb9e147"
+    },
+    "explicacion": "Art. 75 TRLRHL: el IBI se devenga el primer día del período impositivo, que coincide con el año natural."
+  },
+  {
+    "id": "OF-JEREZ-ADMINT-2021-E1-026",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo interino",
+      "anio": 2021,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 26,
+      "reserva": false,
+      "url": "https://jerez.es/fileadmin/Documentos/OEP_1_FINALIZADOS/OEP-2019-Sel_Interinos/4-Administrativo/CUESTIONARIO_EXAMEN.pdf",
+      "archivo": "jerez_admin-interino_2021_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Al presupuesto general se unirán como anexos, de conformidad con el artículo 166 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales:",
+    "opciones": {
+      "a": "Los planes y programas de inversión y financiación que, para un plazo de cinco años, podrán formular los municipios y demás entidades locales de ámbito supramunicipal.",
+      "b": "Los planes y programas de inversión y financiación que, para un plazo de cuatro años, podrán formular los municipios y demás entidades locales de ámbito supramunicipal.",
+      "c": "Los planes y programas de inversión y financiación que, para un plazo de cinco años, podrán formular los municipios o demás entidades locales de ámbito supramunicipal."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "trlrhl",
+        "articulo": "166",
+        "apartado": "1",
+        "version_boe": "20040309"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E09"
+      ],
+      "dipucadiz_admin": [
+        "E22"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "trlrhl art. 166.1.a",
+      "nivel": "normal",
+      "huella": "5f8d7cbb427b1a11"
+    },
+    "explicacion": "Art. 166.1.a TRLRHL: los planes y programas de inversión y financiación a cuatro años se unen como anexo al presupuesto."
+  },
+  {
+    "id": "OF-JEREZ-ADMINT-2021-E1-027",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo interino",
+      "anio": 2021,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 27,
+      "reserva": false,
+      "url": "https://jerez.es/fileadmin/Documentos/OEP_1_FINALIZADOS/OEP-2019-Sel_Interinos/4-Administrativo/CUESTIONARIO_EXAMEN.pdf",
+      "archivo": "jerez_admin-interino_2021_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Aprobado inicialmente el presupuesto general, se expondrá al público, previo anuncio en el boletín oficial de la provincia o, en su caso, de la comunidad autónoma uniprovincial, durante los cuales los interesados podrán examinarlos y presentar reclamaciones ante el Pleno, por un plazo de:",
+    "opciones": {
+      "a": "30 días.",
+      "b": "1 mes.",
+      "c": "15 días."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "trlrhl",
+        "articulo": "169",
+        "apartado": "1",
+        "version_boe": "20040309"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E09"
+      ],
+      "dipucadiz_admin": [
+        "E22"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "trlrhl art. 169.1",
+      "nivel": "normal",
+      "huella": "d6c790b40ce35aca"
+    },
+    "explicacion": "Art. 169.1 TRLRHL: el presupuesto aprobado inicialmente se expone al público por quince días para reclamaciones ante el Pleno."
+  },
+  {
+    "id": "OF-JEREZ-ADMINT-2021-E1-028",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo interino",
+      "anio": 2021,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 28,
+      "reserva": false,
+      "url": "https://jerez.es/fileadmin/Documentos/OEP_1_FINALIZADOS/OEP-2019-Sel_Interinos/4-Administrativo/CUESTIONARIO_EXAMEN.pdf",
+      "archivo": "jerez_admin-interino_2021_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Los funcionarios de carrera podrán obtener excedencia por interés particular:",
+    "opciones": {
+      "a": "Cuando hayan prestado servicios efectivos en cualquiera de las Administraciones Públicas durante un periodo mínimo de dos años inmediatamente anteriores.",
+      "b": "Cuando hayan prestado servicios efectivos en cualquiera de las Administraciones Públicas durante un periodo mínimo de cinco años inmediatamente anteriores.",
+      "c": "Cuando hayan prestado servicios efectivos en cualquiera de las Administraciones Públicas durante un periodo mínimo de cuatro años inmediatamente anteriores."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "89",
+        "apartado": "2",
+        "version_boe": "20240802"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E02"
+      ],
+      "dipucadiz_admin": [
+        "E17"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "trebep art. 89.2",
+      "nivel": "normal",
+      "huella": "41bb9ffc8e229f54"
+    },
+    "explicacion": "Art. 89.2 TREBEP: la excedencia por interés particular exige cinco años de servicios efectivos inmediatamente anteriores."
+  },
+  {
+    "id": "OF-JEREZ-ADMINT-2021-E1-029",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo interino",
+      "anio": 2021,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 29,
+      "reserva": false,
+      "url": "https://jerez.es/fileadmin/Documentos/OEP_1_FINALIZADOS/OEP-2019-Sel_Interinos/4-Administrativo/CUESTIONARIO_EXAMEN.pdf",
+      "archivo": "jerez_admin-interino_2021_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Es un derecho individual de los empleados públicos que se ejerce de forma colectiva:",
+    "opciones": {
+      "a": "La libre asociación profesional.",
+      "b": "La libertad sindical.",
+      "c": "La adopción de medidas que favorezcan la conciliación de la vida personal, familiar y laboral."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "15",
+        "version_boe": "20151031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E02"
+      ],
+      "dipucadiz_admin": [
+        "E16"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "trebep art. 15",
+      "nivel": "normal",
+      "huella": "24c173024bc09ac7"
+    },
+    "explicacion": "Art. 15 TREBEP: la libertad sindical es un derecho individual ejercido colectivamente; la libre asociación profesional no figura entre ellos."
+  },
+  {
+    "id": "OF-JEREZ-ADMINT-2021-E1-030",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo interino",
+      "anio": 2021,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 30,
+      "reserva": false,
+      "url": "https://jerez.es/fileadmin/Documentos/OEP_1_FINALIZADOS/OEP-2019-Sel_Interinos/4-Administrativo/CUESTIONARIO_EXAMEN.pdf",
+      "archivo": "jerez_admin-interino_2021_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "La Ley de Prevención de Riesgos laborales, tiene por objeto:",
+    "opciones": {
+      "a": "Desarrollar la seguridad de los trabajadores mediante prohibiciones.",
+      "b": "Promover la seguridad y la salud de los trabajadores mediante la aplicación de medidas.",
+      "c": "Ninguna es correcta"
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "lprl",
+        "articulo": "2",
+        "version_boe": "19951110"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C09"
+      ],
+      "dipucadiz_admin": [
+        "C11"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "lprl art. 2.1",
+      "nivel": "normal",
+      "huella": "14fd726122e04627"
+    },
+    "explicacion": "Art. 2.1 LPRL: la ley tiene por objeto promover la seguridad y la salud de los trabajadores mediante la aplicación de medidas de prevención."
+  },
+  {
+    "id": "OF-JEREZ-ADMINT-2021-E1-031",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo interino",
+      "anio": 2021,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 31,
+      "reserva": false,
+      "url": "https://jerez.es/fileadmin/Documentos/OEP_1_FINALIZADOS/OEP-2019-Sel_Interinos/4-Administrativo/CUESTIONARIO_EXAMEN.pdf",
+      "archivo": "jerez_admin-interino_2021_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Los documentos que los interesados dirijan a los órganos de las Administraciones Públicas podrán presentarse conforme al Art. 16.4 de la Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las Administraciones Públicas, entre otros, en:",
+    "opciones": {
+      "a": "En las oficinas de Correos, en la forma que reglamentariamente se establezca.",
+      "b": "En el registro electrónico de la Administración u Organismo al que se dirijan, así como en los restantes registros electrónicos de cualquiera de los sujetos a los que se refiere el art. 2.1 de la citada ley.",
+      "c": "Ambas opciones son correctas."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "16",
+        "apartado": "4",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E03"
+      ],
+      "dipucadiz_admin": [
+        "E06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "ley39-2015 art. 16.4",
+      "nivel": "normal",
+      "huella": "9707d0ba8129e252"
+    },
+    "explicacion": "Art. 16.4 Ley 39/2015: los documentos pueden presentarse en oficinas de Correos (b) y en el registro electrónico de la Administración u Organismo destinatario (a). Ambas son correctas."
+  },
+  {
+    "id": "OF-JEREZ-ADMINT-2021-E1-032",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo interino",
+      "anio": 2021,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 32,
+      "reserva": false,
+      "url": "https://jerez.es/fileadmin/Documentos/OEP_1_FINALIZADOS/OEP-2019-Sel_Interinos/4-Administrativo/CUESTIONARIO_EXAMEN.pdf",
+      "archivo": "jerez_admin-interino_2021_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "En base a lo dispuesto en el Art. 17 de la Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las Administraciones Públicas, cada Administración deberá mantener un:",
+    "opciones": {
+      "a": "Un archivo electrónico común de los documentos electrónicos que correspondan a procedimientos finalizados, en los términos establecidos en la normativa reguladora aplicable.",
+      "b": "Un archivo electrónico único de los documentos electrónicos que correspondan a procedimientos en trámite, en los términos establecidos en la normativa reguladora aplicable.",
+      "c": "Un archivo electrónico único de los documentos electrónicos que correspondan a procedimientos finalizados, en los términos establecidos en la normativa reguladora aplicable."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "17",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E12"
+      ],
+      "dipucadiz_admin": [
+        "E25"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "ley39-2015 art. 17",
+      "nivel": "normal",
+      "huella": "15050fddba370150"
+    },
+    "explicacion": "Art. 17 Ley 39/2015: cada Administración mantiene un archivo electrónico único de los documentos de procedimientos finalizados."
+  },
+  {
+    "id": "OF-JEREZ-ADMINT-2021-E1-033",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo interino",
+      "anio": 2021,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 33,
+      "reserva": false,
+      "url": "https://jerez.es/fileadmin/Documentos/OEP_1_FINALIZADOS/OEP-2019-Sel_Interinos/4-Administrativo/CUESTIONARIO_EXAMEN.pdf",
+      "archivo": "jerez_admin-interino_2021_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "De acuerdo al art. 16.2 de la Ley 39/2015, de 1 de octubre, del procedimiento administrativo común de las Administraciones Públicas, los asientos se anotarán respetando el orden temporal de recepción o salida de los documentos, e indicarán la fecha del día en que se produzcan. Concluido el trámite de registro, los documentos serán cursados a sus destinatarios y a las unidades administrativas correspondientes desde el registro en que hubieran sido recibidas:",
+    "opciones": {
+      "a": "Sin dilación.",
+      "b": "En el plazo de 10 días hábiles.",
+      "c": "En el plazo de 20 días hábiles."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "16",
+        "apartado": "2",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E03"
+      ],
+      "dipucadiz_admin": [
+        "E06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "ley39-2015 art. 16.2",
+      "nivel": "normal",
+      "huella": "90b63c6d2b55028d"
+    },
+    "explicacion": "Art. 16.2 Ley 39/2015: concluido el registro, los documentos se cursan sin dilación a sus destinatarios."
+  },
+  {
+    "id": "OF-JEREZ-ADMINT-2021-E1-034",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo interino",
+      "anio": 2021,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 34,
+      "reserva": false,
+      "url": "https://jerez.es/fileadmin/Documentos/OEP_1_FINALIZADOS/OEP-2019-Sel_Interinos/4-Administrativo/CUESTIONARIO_EXAMEN.pdf",
+      "archivo": "jerez_admin-interino_2021_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Para mover (cortar y pegar) un texto seleccionado puede usar:",
+    "opciones": {
+      "a": "Ctrl + V.",
+      "b": "Ctrl + X.",
+      "c": "Ctrl + E."
+    },
+    "correcta": null,
+    "referencias": [],
+    "temas": {},
+    "estado": "anulada",
+    "notas": "ANULADA por el tribunal (acuerdo 22/06/2021). Sustituida por la reserva 43. La plantilla daba como correcta la b)."
+  },
+  {
+    "id": "OF-JEREZ-ADMINT-2021-E1-035",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo interino",
+      "anio": 2021,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 35,
+      "reserva": false,
+      "url": "https://jerez.es/fileadmin/Documentos/OEP_1_FINALIZADOS/OEP-2019-Sel_Interinos/4-Administrativo/CUESTIONARIO_EXAMEN.pdf",
+      "archivo": "jerez_admin-interino_2021_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Si la barra de herramientas Buscar no está visible, se puede mostrar seleccionado Ver/Barra de Herramientas/Buscar en la barra de menú o bien, presionar:",
+    "opciones": {
+      "a": "Ctrl + T.",
+      "b": "Ctrl + B.",
+      "c": "Ninguna opción es correcta"
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ofimatica-word"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E14"
+      ],
+      "dipucadiz_admin": [
+        "E27"
+      ]
+    },
+    "estado": "rechazada",
+    "notas": "Ofimatica (procesador de texto): no hay fuente local; verificador debe contrastar con ayuda oficial del fabricante. Plantilla: b) Ctrl+B.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "rechazada",
+      "motivo": "Premisa falsa o no identificable: no se dice el programa y la ruta «Ver/Barra de herramientas/Buscar» no existe en Word (ayuda oficial vigente). En Word, Ctrl+B busca texto o abre el panel Navegación (s008, s071, s075), pero no muestra ninguna «barra de herramientas Buscar». La pregunta se basa en una interfaz antigua o en otro programa.",
+      "texto_comprobado": "ofimatica-word s008, s071, s075 (versión 20261130)",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-JEREZ-ADMINT-2021-E1-036",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo interino",
+      "anio": 2021,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 36,
+      "reserva": false,
+      "url": "https://jerez.es/fileadmin/Documentos/OEP_1_FINALIZADOS/OEP-2019-Sel_Interinos/4-Administrativo/CUESTIONARIO_EXAMEN.pdf",
+      "archivo": "jerez_admin-interino_2021_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "La Ley Orgánica de Medidas de Protección Integral contra la violencia de género es la",
+    "opciones": {
+      "a": "Ley Orgánica 2/2204.",
+      "b": "Ley Orgánica 1/2004.",
+      "c": "Ley Orgánica 1/2005."
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {},
+    "estado": "pendiente",
+    "notas": "Erratum en el texto oficial: 'Ley Organica 2/2204' (sic). LO 1/2004 no esta en fuentes/leyes."
+  },
+  {
+    "id": "OF-JEREZ-ADMINT-2021-E1-037",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo interino",
+      "anio": 2021,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 37,
+      "reserva": false,
+      "url": "https://jerez.es/fileadmin/Documentos/OEP_1_FINALIZADOS/OEP-2019-Sel_Interinos/4-Administrativo/CUESTIONARIO_EXAMEN.pdf",
+      "archivo": "jerez_admin-interino_2021_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "De conformidad con artículo 20 de la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno, ¿es posible ampliar el plazo para notificar al solicitante la resolución en la que se le conceda o deniegue el acceso a la información pública?:",
+    "opciones": {
+      "a": "No, el plazo inicial no se puede ampliar.",
+      "b": "Sí, se puede ampliar en un mes más en el caso de que el volumen o la complejidad de la información que se solicita así lo hagan necesario y previa notificación al solicitante.",
+      "c": "Sí, se puede ampliar en 15 días más en el caso de que el volumen o la complejidad de la información que se solicita así lo hagan necesario y previa notificación al solicitante."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley19-2013",
+        "articulo": "20",
+        "apartado": "1",
+        "version_boe": "20131210"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E28"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "ley19-2013 art. 20.1",
+      "nivel": "normal",
+      "huella": "ccfc2cb16061bcfb"
+    },
+    "explicacion": "Art. 20.1 Ley 19/2013: el plazo de un mes puede ampliarse otro mes por volumen o complejidad, previa notificación al solicitante."
+  },
+  {
+    "id": "OF-JEREZ-ADMINT-2021-E1-038",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo interino",
+      "anio": 2021,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 38,
+      "reserva": false,
+      "url": "https://jerez.es/fileadmin/Documentos/OEP_1_FINALIZADOS/OEP-2019-Sel_Interinos/4-Administrativo/CUESTIONARIO_EXAMEN.pdf",
+      "archivo": "jerez_admin-interino_2021_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 18 de la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno, se inadmitirán a trámite, mediante resolución motivada, las solicitudes de acceso a la información pública:",
+    "opciones": {
+      "a": "Relativas a datos cerca del origen racial, la salud o la vida sexual de terceras personas.",
+      "b": "Relativas a creencias religiosas o ideologías políticas de terceras personas.",
+      "c": "Que se refieran a información que esté en curso de elaboración o de publicación general."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley19-2013",
+        "articulo": "18",
+        "apartado": "1",
+        "version_boe": "20131210"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E28"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Erratum en el texto oficial: 'datos cerca del origen racial' (sic).",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "ley19-2013 art. 18.1.a",
+      "nivel": "normal",
+      "huella": "cde43133a088065b"
+    },
+    "explicacion": "Art. 18.1.a Ley 19/2013: se inadmiten las solicitudes sobre información en curso de elaboración o de publicación general."
+  },
+  {
+    "id": "OF-JEREZ-ADMINT-2021-E1-039",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo interino",
+      "anio": 2021,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 39,
+      "reserva": false,
+      "url": "https://jerez.es/fileadmin/Documentos/OEP_1_FINALIZADOS/OEP-2019-Sel_Interinos/4-Administrativo/CUESTIONARIO_EXAMEN.pdf",
+      "archivo": "jerez_admin-interino_2021_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 24 de la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno, el plazo máximo para resolver y notificar la resolución de una reclamación, será de:",
+    "opciones": {
+      "a": "Tres meses, transcurrido el cual, la reclamación se entenderá estimada.",
+      "b": "Un mes, transcurrido el cual, la reclamación se entenderá desestimada.",
+      "c": "Un mes, transcurrido el cual, la reclamación se entenderá estimada."
+    },
+    "correcta": null,
+    "referencias": [
+      {
+        "norma": "ley19-2013",
+        "articulo": "24",
+        "apartado": "4"
+      }
+    ],
+    "temas": {},
+    "estado": "anulada",
+    "notas": "ANULADA por el tribunal (acuerdo 22/06/2021). Sustituida por la reserva 44. La plantilla daba como correcta la b), que no coincide con el art. 24.4 Ley 19/2013 (tres meses, desestimada)."
+  },
+  {
+    "id": "OF-JEREZ-ADMINT-2021-E1-040",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo interino",
+      "anio": 2021,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 40,
+      "reserva": false,
+      "url": "https://jerez.es/fileadmin/Documentos/OEP_1_FINALIZADOS/OEP-2019-Sel_Interinos/4-Administrativo/CUESTIONARIO_EXAMEN.pdf",
+      "archivo": "jerez_admin-interino_2021_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Cuál de las siguientes afirmaciones no sería una nota característica de la discriminación por embarazo o maternidad?",
+    "opciones": {
+      "a": "La discriminación por maternidad es equiparable a la discriminación por paternidad.",
+      "b": "Siempre es discriminación directa por razón de sexo.",
+      "c": "Siempre se corresponde a un trato desfavorable hacia la mujer."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "lo3-2007",
+        "articulo": "8",
+        "version_boe": "20070323"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C10"
+      ],
+      "dipucadiz_admin": [
+        "C12"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "lo3-2007 art. 8",
+      "nivel": "normal",
+      "huella": "546be29e040931a9"
+    },
+    "explicacion": "Art. 8 LO 3/2007: el trato desfavorable a la mujer por embarazo o maternidad es siempre discriminación directa por razón de sexo; no se equipara a la paternidad."
+  },
+  {
+    "id": "OF-JEREZ-ADMINT-2021-E1-R041",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo interino",
+      "anio": 2021,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 41,
+      "reserva": true,
+      "url": "https://jerez.es/fileadmin/Documentos/OEP_1_FINALIZADOS/OEP-2019-Sel_Interinos/4-Administrativo/CUESTIONARIO_EXAMEN.pdf",
+      "archivo": "jerez_admin-interino_2021_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "La igualdad formal entre hombres y mujeres se consagra en nuestra Constitución de 1978 en el artículo:",
+    "opciones": {
+      "a": "14",
+      "b": "15",
+      "c": "9"
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "14",
+        "version_boe": "19781229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C01"
+      ],
+      "dipucadiz_admin": [
+        "C01"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Reserva activada por el tribunal en sustitucion de la pregunta 12 (anulada).",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "ce art. 14",
+      "nivel": "normal",
+      "huella": "97da26eb69bad795"
+    },
+    "explicacion": "La igualdad ante la ley y la prohibición de discriminación se consagran en el art. 14 CE (el art. 9.2 se refiere a la igualdad real)."
+  },
+  {
+    "id": "OF-JEREZ-ADMINT-2021-E1-R042",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo interino",
+      "anio": 2021,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 42,
+      "reserva": true,
+      "url": "https://jerez.es/fileadmin/Documentos/OEP_1_FINALIZADOS/OEP-2019-Sel_Interinos/4-Administrativo/CUESTIONARIO_EXAMEN.pdf",
+      "archivo": "jerez_admin-interino_2021_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Si quiere enviar un correo electrónico pero quiere poner en copia oculta a su compañero/a de trabajo, deberá introducir su dirección de correo electrónico en el campo:",
+    "opciones": {
+      "a": "CC.",
+      "b": "CCO.",
+      "c": "No es posible enviar correos electrónicos ocultos."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ofimatica-correo-internet"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E14"
+      ],
+      "dipucadiz_admin": [
+        "E27"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Reserva activada por el tribunal en sustitucion de la pregunta 17 (anulada).",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "ofimatica-correo-internet s001",
+      "nivel": "normal",
+      "huella": "b7be6d4733fd1848"
+    },
+    "explicacion": "El campo CCO (copia carbón oculta) oculta la dirección al resto de destinatarios."
+  },
+  {
+    "id": "OF-JEREZ-ADMINT-2021-E1-R043",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo interino",
+      "anio": 2021,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 43,
+      "reserva": true,
+      "url": "https://jerez.es/fileadmin/Documentos/OEP_1_FINALIZADOS/OEP-2019-Sel_Interinos/4-Administrativo/CUESTIONARIO_EXAMEN.pdf",
+      "archivo": "jerez_admin-interino_2021_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Sólo en virtud de ley podrá aplicarse como sistema selectivo de los funcionarios de carrera, con carácter excepcional, el sistema de:",
+    "opciones": {
+      "a": "Concurso.",
+      "b": "Oposición.",
+      "c": "Concurso-oposición."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "61",
+        "apartado": "6",
+        "version_boe": "20151031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "verificada",
+    "notas": "Reserva activada por el tribunal en sustitucion de la pregunta 34 (anulada).",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 61.6 TREBEP: solo en virtud de ley podra aplicarse, con caracter excepcional, el sistema de concurso. Clave a correcta.",
+      "texto_comprobado": "trebep art. 61.6 (version 20151031)",
+      "nivel": "normal",
+      "huella": "5ddb1e6db4c02cb9"
+    },
+    "explicacion": "Segun el art. 61.6 TREBEP, los sistemas selectivos de funcionarios de carrera son la oposicion y el concurso-oposicion; solo en virtud de ley puede aplicarse, con caracter excepcional, el concurso.",
+    "explicacion_opciones": {
+      "b": "La oposicion es sistema ordinario y no requiere ley (art. 61.6).",
+      "c": "El concurso-oposicion es sistema ordinario y no requiere ley (art. 61.6)."
+    }
+  },
+  {
+    "id": "OF-JEREZ-ADMINT-2021-E1-R044",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo interino",
+      "anio": 2021,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 44,
+      "reserva": true,
+      "url": "https://jerez.es/fileadmin/Documentos/OEP_1_FINALIZADOS/OEP-2019-Sel_Interinos/4-Administrativo/CUESTIONARIO_EXAMEN.pdf",
+      "archivo": "jerez_admin-interino_2021_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según la Ley de Prevención de Riesgos laborales, se considera recursos preventivos a…",
+    "opciones": {
+      "a": "Uno o varios miembros del servicio de protección propio de la empresa.",
+      "b": "Uno o varios miembros del servicio de prevención propio de la empresa.",
+      "c": "Uno o varios miembros del servicio de protección externo de la empresa."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "lprl",
+        "articulo": "32bis",
+        "apartado": "2",
+        "version_boe": "20031213"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "C11"
+      ],
+      "dipucadiz_aux_44": [
+        "C09"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Reserva activada por el tribunal en sustitucion de la pregunta 39 (anulada).",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 32 bis.2.b LPRL: recursos preventivos incluyen miembros del servicio de prevencion propio. Clave b correcta. Nota: la referencia indica apartado 4, pero el contenido esta en el apartado 2; conviene corregir la referencia.",
+      "texto_comprobado": "lprl art. 32 bis.2 (version 20031213)",
+      "nivel": "normal",
+      "huella": "1d0b0d6e15711175"
+    },
+    "explicacion": "El art. 32 bis.2.b LPRL considera recursos preventivos a uno o varios miembros del servicio de prevencion propio de la empresa.",
+    "explicacion_opciones": {
+      "a": "No existe 'servicio de proteccion propio' en la LPRL; son servicios de prevencion (art. 32 bis.2).",
+      "c": "La ley habla de servicios de prevencion ajenos concertados, no de 'proteccion externo' (art. 32 bis.2.c)."
+    }
+  },
+  {
+    "id": "OF-JEREZ-ADMINT-2021-E1-R045",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Jerez",
+      "plaza": "Administrativo interino",
+      "anio": 2021,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 45,
+      "reserva": true,
+      "url": "https://jerez.es/fileadmin/Documentos/OEP_1_FINALIZADOS/OEP-2019-Sel_Interinos/4-Administrativo/CUESTIONARIO_EXAMEN.pdf",
+      "archivo": "jerez_admin-interino_2021_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según la Ley de Prevención de Riesgos laborales, es obligación del trabajador…",
+    "opciones": {
+      "a": "Cooperar con el empresario para que éste pueda garantizar unas condiciones de trabajo que sean seguras.",
+      "b": "Exigir al empresario que garantice siempre las condiciones de trabajo, sean o no seguras.",
+      "c": "El trabajador no tiene que cooperar con el empresario."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "lprl",
+        "articulo": "29",
+        "version_boe": "19951110"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C09"
+      ],
+      "dipucadiz_admin": [
+        "C11"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Reserva no activada (el tribunal solo sustituyo 4 preguntas con las reservas 41-44).",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial comprobada con el texto vigente; única defendible.",
+      "texto_comprobado": "lprl art. 29.2.6.º",
+      "nivel": "normal",
+      "huella": "282ac3b2b9332800"
+    },
+    "explicacion": "Art. 29.2.6.º LPRL: el trabajador debe cooperar con el empresario para garantizar condiciones de trabajo seguras."
+  }
+]

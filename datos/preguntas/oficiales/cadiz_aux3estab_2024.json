@@ -1,0 +1,2511 @@
+[
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-001",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (3 plazas OEP 2022 estabilización)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 1,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20DE%20AUXILIAR%20ADMINISTRATIVOS-AS%2C%20OEP%202022%20ESTABILIZACI%C3%93N..pdf",
+      "archivo": "cadiz_aux3estab_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Señale la respuesta correcta respecto de la Constitución Española:",
+    "opciones": {
+      "a": "Aprobada por las Cortes Generales el 30 de octubre de 1978, ratificada por el pueblo en referéndum el 6 de diciembre de 1978, sancionada por su Majestad el Rey el día 26 de diciembre de 1978 y publicada en el BOE número 331 de 29 de diciembre de 1978.",
+      "b": "Aprobada por las Cortes Generales el 31 de octubre de 1978, ratificada por el pueblo en referéndum el 16 de diciembre de 1978, sancionada por su Majestad el Rey el día 27 de diciembre de 1978 y publicada en el BOE número 313 de 29 de diciembre de 1978.",
+      "c": "Aprobada por las Cortes Generales el 31 de octubre de 1978, ratificada por el pueblo en referéndum el 6 de diciembre de 1978, sancionada por su Majestad el Rey el día 27 de diciembre de 1978 y publicada en el BOE número 311 de 29 de diciembre de 1978.",
+      "d": "Aprobada por las Cortes Generales el 30 de octubre de 1978, ratificada por el pueblo en referéndum el 16 de diciembre de 1978, sancionada por su Majestad el Rey el día 26 de diciembre de 1978 y publicada en el BOE número 333 de 29 de diciembre de 1978."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "df"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C01"
+      ],
+      "dipucadiz_admin": [
+        "C01"
+      ]
+    },
+    "estado": "revisar",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "sin fuente: fechas de aprobación por las Cortes (31-10-1978), del referéndum (6-12-1978), de la sanción y número de BOE (311). No constan en fuentes/leyes/ce, que no incluye la fórmula de promulgación ni los metadatos de publicación.",
+      "texto_comprobado": "",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-002",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (3 plazas OEP 2022 estabilización)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 2,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20DE%20AUXILIAR%20ADMINISTRATIVOS-AS%2C%20OEP%202022%20ESTABILIZACI%C3%93N..pdf",
+      "archivo": "cadiz_aux3estab_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El Defensor del Pueblo se regula en el siguiente Título y Capítulo de la Constitución Española:",
+    "opciones": {
+      "a": "Cuarto y 1º",
+      "b": "Segundo y 4º",
+      "c": "Segundo y 3º",
+      "d": "Primero y 4º"
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "54",
+        "version_boe": "19781229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C01"
+      ],
+      "dipucadiz_admin": [
+        "C01"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Fila 2 ausente en el texto extraído de la plantilla definitiva del 8/11/2024; respuesta tomada del anuncio de corrección de errores (11/11/2024), que prevalece.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Defensor del Pueblo: art. 54, Titulo I, Capitulo IV. Clave d correcta.",
+      "texto_comprobado": "ce art. 54 (v. 19781229)",
+      "nivel": "normal",
+      "huella": "5b0663bfc37141a3"
+    },
+    "explicacion": "Respuesta correcta: d). El Defensor del Pueblo se regula en el artículo 54 de la Constitución, dentro del Título I, Capítulo IV («De las garantías de las libertades y derechos fundamentales»)."
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-003",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (3 plazas OEP 2022 estabilización)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 3,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20DE%20AUXILIAR%20ADMINISTRATIVOS-AS%2C%20OEP%202022%20ESTABILIZACI%C3%93N..pdf",
+      "archivo": "cadiz_aux3estab_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Podrá interponerse Recurso de Amparo ante el Tribunal constitucional para la tutela de los derechos fundamentales contenidos en:",
+    "opciones": {
+      "a": "La Sección Segunda del Capítulo II del Título I y la Objeción de conciencia del artículo 30.1 de la Constitución Española.",
+      "b": "La Sección Primera del Capítulo I del Título I y la Objeción de conciencia del artículo 30.2 de la Constitución Española.",
+      "c": "La Sección Segunda del Capítulo I del Título I y la Objeción de conciencia del artículo 30.1 de la Constitución Española.",
+      "d": "La Sección Primera del Capítulo II del Título I y la Objeción de conciencia del artículo 30.2 de la Constitución Española."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "53",
+        "version_boe": "19781229"
+      },
+      {
+        "norma": "ce",
+        "articulo": "30",
+        "version_boe": "19781229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C01"
+      ],
+      "dipucadiz_admin": [
+        "C01"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Impugnada (1 alegación), desestimada por el tribunal.",
+    "alegaciones": [
+      {
+        "n": 1,
+        "resultado": "desestimada"
+      }
+    ],
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Amparo: art. 14, Seccion 1.a del Cap. II y objecion de conciencia (art. 30.2). Clave d correcta; a y c citan 30.1 (defensa de Espana).",
+      "texto_comprobado": "ce arts. 53.2 y 30.2 (v. 19781229)",
+      "nivel": "normal",
+      "huella": "04e61f279a07acc4"
+    },
+    "explicacion": "Respuesta correcta: d). Según el artículo 53.2 de la Constitución, el recurso de amparo protege el artículo 14, la Sección 1.ª del Capítulo II y la objeción de conciencia, que se regula en el artículo 30.2 (el 30.1 es el deber de defender a España)."
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-004",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (3 plazas OEP 2022 estabilización)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 4,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20DE%20AUXILIAR%20ADMINISTRATIVOS-AS%2C%20OEP%202022%20ESTABILIZACI%C3%93N..pdf",
+      "archivo": "cadiz_aux3estab_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El artículo 16 de la Constitución Española, garantiza la libertad ideológica, religiosa y de culto:",
+    "opciones": {
+      "a": "De los ciudadanos y las comunidades sin más limitación, en sus manifestaciones, que la necesaria para el mantenimiento de la seguridad pública protegida por la ley.",
+      "b": "De los individuos y las comunidades sin más limitación, en sus manifestaciones, que la necesaria para el mantenimiento del orden público protegido por la ley.",
+      "c": "De los ciudadanos y las comunidades sin más limitación, en sus manifestaciones, que la necesaria para el mantenimiento del orden público protegido por la ley.",
+      "d": "De los individuos y las comunidades sin más limitación, en sus manifestaciones, que la necesaria para el mantenimiento la seguridad pública protegida por la ley."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "16",
+        "version_boe": "19781229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C01"
+      ],
+      "dipucadiz_admin": [
+        "C01"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Individuos y comunidades, orden publico. Clave b correcta.",
+      "texto_comprobado": "ce art. 16.1 (v. 19781229)",
+      "nivel": "normal",
+      "huella": "1722bb2c3ecc7c9f"
+    },
+    "explicacion": "Respuesta correcta: b). El artículo 16.1 de la Constitución garantiza la libertad ideológica, religiosa y de culto de los individuos y las comunidades, sin más limitación que la necesaria para el mantenimiento del orden público protegido por la ley."
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-005",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (3 plazas OEP 2022 estabilización)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 5,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20DE%20AUXILIAR%20ADMINISTRATIVOS-AS%2C%20OEP%202022%20ESTABILIZACI%C3%93N..pdf",
+      "archivo": "cadiz_aux3estab_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "La Constitución Española garantiza:",
+    "opciones": {
+      "a": "La equidad de las normas.",
+      "b": "La publicidad de las normas.",
+      "c": "La vigencia de las normas.",
+      "d": "La retroactividad de las normas."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "9",
+        "apartado": "3",
+        "version_boe": "19781229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C01"
+      ],
+      "dipucadiz_admin": [
+        "C01",
+        "E12"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Garantiza la publicidad de las normas. Clave b correcta.",
+      "texto_comprobado": "ce art. 9.3 (v. 19781229)",
+      "nivel": "normal",
+      "huella": "a090353f71b49eef"
+    },
+    "explicacion": "Respuesta correcta: b). El artículo 9.3 de la Constitución garantiza, entre otros, el principio de legalidad y la publicidad de las normas."
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-006",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (3 plazas OEP 2022 estabilización)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 6,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20DE%20AUXILIAR%20ADMINISTRATIVOS-AS%2C%20OEP%202022%20ESTABILIZACI%C3%93N..pdf",
+      "archivo": "cadiz_aux3estab_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Cuál de las siguientes no es una de las características de nuestra Constitución de 1978?",
+    "opciones": {
+      "a": "Consensuada.",
+      "b": "Formal.",
+      "c": "Extensa.",
+      "d": "Originalidad."
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C01"
+      ],
+      "dipucadiz_admin": [
+        "C01"
+      ]
+    },
+    "estado": "rechazada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "rechazada",
+      "motivo": "La pregunta depende de doctrina. Los «caracteres» de la Constitución (consensuada, formal, extensa, original o no) son una clasificación doctrinal que no recoge el texto constitucional, y la clave d depende de la opinión de autores que la consideran poco original.",
+      "texto_comprobado": "ce (sin precepto aplicable)",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-007",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (3 plazas OEP 2022 estabilización)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 7,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20DE%20AUXILIAR%20ADMINISTRATIVOS-AS%2C%20OEP%202022%20ESTABILIZACI%C3%93N..pdf",
+      "archivo": "cadiz_aux3estab_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El derecho y obligación de relacionarse electrónicamente con las Administraciones Públicas se recoge en:",
+    "opciones": {
+      "a": "Articulo 13 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.",
+      "b": "Articulo 14 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.",
+      "c": "Articulo 13 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.",
+      "d": "Articulo 14 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público"
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "14",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E11"
+      ],
+      "dipucadiz_admin": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Art. 14 Ley 39/2015. Clave b correcta.",
+      "texto_comprobado": "ley39-2015 art. 14 (v. 20151002)",
+      "nivel": "normal",
+      "huella": "82296264a697b7fe"
+    },
+    "explicacion": "Respuesta correcta: b). El derecho y la obligación de relacionarse electrónicamente con las Administraciones Públicas se recogen en el artículo 14 de la Ley 39/2015."
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-008",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (3 plazas OEP 2022 estabilización)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 8,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20DE%20AUXILIAR%20ADMINISTRATIVOS-AS%2C%20OEP%202022%20ESTABILIZACI%C3%93N..pdf",
+      "archivo": "cadiz_aux3estab_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿De qué manera, según la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, podrán establecer las Administraciones la obligación de relacionarse con ellas a través de medios electrónicos para determinados procedimientos y para ciertos colectivos de personas físicas?",
+    "opciones": {
+      "a": "Legalmente.",
+      "b": "Mediante una instrucción.",
+      "c": "Mediante una Orden.",
+      "d": "Reglamentariamente."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "14",
+        "apartado": "3",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E11"
+      ],
+      "dipucadiz_admin": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "14.3: 'Reglamentariamente'. Clave d correcta.",
+      "texto_comprobado": "ley39-2015 art. 14.3 (v. 20151002)",
+      "nivel": "normal",
+      "huella": "f9f4b0ff0c628a11"
+    },
+    "explicacion": "Respuesta correcta: d). Según el artículo 14.3 de la Ley 39/2015, la obligación de relacionarse por medios electrónicos para determinados procedimientos y colectivos de personas físicas se establece reglamentariamente."
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-009",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (3 plazas OEP 2022 estabilización)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 9,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20DE%20AUXILIAR%20ADMINISTRATIVOS-AS%2C%20OEP%202022%20ESTABILIZACI%C3%93N..pdf",
+      "archivo": "cadiz_aux3estab_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Cuál de los siguientes criterios puede determinar que las Administraciones establezcan la obligación de relacionarse con ellas a través de medios electrónicos para determinados procedimientos y para ciertos colectivos de personas físicas?",
+    "opciones": {
+      "a": "Capacidad económica.",
+      "b": "Capacidad profesional.",
+      "c": "Dedicación técnica.",
+      "d": "Idoneidad."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "14",
+        "apartado": "3",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E11"
+      ],
+      "dipucadiz_admin": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "14.3: capacidad economica, tecnica, dedicacion profesional. Solo a es literal. Clave a correcta.",
+      "texto_comprobado": "ley39-2015 art. 14.3 (v. 20151002)",
+      "nivel": "normal",
+      "huella": "c8511ceeba05f9ac"
+    },
+    "explicacion": "Respuesta correcta: a). El artículo 14.3 de la Ley 39/2015 se refiere a la capacidad económica, técnica, la dedicación profesional u otros motivos acreditados. De las opciones, solo «capacidad económica» figura en el texto."
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-010",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (3 plazas OEP 2022 estabilización)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 10,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20DE%20AUXILIAR%20ADMINISTRATIVOS-AS%2C%20OEP%202022%20ESTABILIZACI%C3%93N..pdf",
+      "archivo": "cadiz_aux3estab_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 70.2 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, los expedientes tendrán formato electrónico y se formarán mediante:",
+    "opciones": {
+      "a": "La agregación de actas, informes, acuerdos, pruebas, resolución definitiva y notificaciones.",
+      "b": "La agregación ordenada de cuantos documentos, pruebas, dictámenes, informes, acuerdos, notificaciones y demás diligencias deban integrarlos.",
+      "c": "Un índice numerado de todos los documentos que contenga cuando se remita.",
+      "d": "b) y c) son correctas."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "70",
+        "apartado": "2",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E07"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "70.2: agregacion ordenada de documentos y indice numerado: b y c literales, d correcta.",
+      "texto_comprobado": "ley39-2015 art. 70.2 (v. 20151002)",
+      "nivel": "normal",
+      "huella": "7320dd2b603cdb37"
+    },
+    "explicacion": "Respuesta correcta: d). El artículo 70.2 de la Ley 39/2015 dice que el expediente se forma mediante la agregación ordenada de documentos, pruebas, dictámenes, informes, acuerdos, notificaciones y demás diligencias, y un índice numerado de los documentos. Por tanto, b) y c) son correctas."
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-011",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (3 plazas OEP 2022 estabilización)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 11,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20DE%20AUXILIAR%20ADMINISTRATIVOS-AS%2C%20OEP%202022%20ESTABILIZACI%C3%93N..pdf",
+      "archivo": "cadiz_aux3estab_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Qué ocurre si no se ha enviado el aviso de notificación al dispositivo electrónico y/o a la dirección de correo electrónico del interesado que éste haya comunicado, informándole de la puesta a disposición de una notificación en la sede electrónica de la Administración u Organismo correspondiente o en la dirección electrónica habilitada única?",
+    "opciones": {
+      "a": "Que la notificación será plenamente válida.",
+      "b": "Que la notificación será nula.",
+      "c": "Que el aviso será anulable.",
+      "d": "Que la notificación será defectuosa."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "41",
+        "apartado": "6",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E05"
+      ],
+      "dipucadiz_admin": [
+        "E03"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "La falta de aviso no impide que la notificacion sea plenamente valida. Clave a correcta.",
+      "texto_comprobado": "ley39-2015 art. 41.6 (v. 20151002)",
+      "nivel": "normal",
+      "huella": "74c53dd8ec84b35d"
+    },
+    "explicacion": "Respuesta correcta: a). Según el artículo 41.6 de la Ley 39/2015, la falta de práctica del aviso no impide que la notificación se considere plenamente válida."
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-012",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (3 plazas OEP 2022 estabilización)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 12,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20DE%20AUXILIAR%20ADMINISTRATIVOS-AS%2C%20OEP%202022%20ESTABILIZACI%C3%93N..pdf",
+      "archivo": "cadiz_aux3estab_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 43.2 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, las notificaciones por medios electrónicos se entenderán practicadas:",
+    "opciones": {
+      "a": "Al día siguiente en que se produzca el acceso a su contenido.",
+      "b": "Cuando hayan transcurrido 5 días naturales desde la puesta a disposición.",
+      "c": "En el momento en que se produzca el acceso a su contenido.",
+      "d": "En el momento en que se reciba un aviso en el dispositivo electrónico del interesado informándole de la puesta a disposición de una notificación."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "43",
+        "apartado": "2",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E05"
+      ],
+      "dipucadiz_admin": [
+        "E03"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Practicada en el momento del acceso al contenido. Clave c correcta.",
+      "texto_comprobado": "ley39-2015 art. 43.2 (v. 20151002)",
+      "nivel": "normal",
+      "huella": "d0fa84f82ae47b31"
+    },
+    "explicacion": "Respuesta correcta: c). Según el artículo 43.2 de la Ley 39/2015, las notificaciones electrónicas se entienden practicadas en el momento en que se produce el acceso a su contenido."
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-013",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (3 plazas OEP 2022 estabilización)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 13,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20DE%20AUXILIAR%20ADMINISTRATIVOS-AS%2C%20OEP%202022%20ESTABILIZACI%C3%93N..pdf",
+      "archivo": "cadiz_aux3estab_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 52 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, si el vicio de un acto anulable consistiera en incompetencia no determinante de nulidad:",
+    "opciones": {
+      "a": "Se dispondrá siempre la conservación del acto.",
+      "b": "La convalidación no podrá realizarse.",
+      "c": "La convalidación podrá realizarse por el órgano competente cuando sea superior jerárquico del que dictó el acto viciado.",
+      "d": "La conversión podrá realizarse por el órgano competente."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "52",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E05"
+      ],
+      "dipucadiz_admin": [
+        "E04"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Convalidacion por el superior jerarquico en incompetencia no determinante de nulidad. Clave c correcta. Referencia propuesta: art. 52.3.",
+      "texto_comprobado": "ley39-2015 art. 52.3 (v. 20151002)",
+      "nivel": "normal",
+      "huella": "57a87b46ad816613"
+    },
+    "explicacion": "Respuesta correcta: c). Según el artículo 52.3 de la Ley 39/2015, si el vicio es una incompetencia no determinante de nulidad, la convalidación puede hacerla el órgano competente cuando sea superior jerárquico del que dictó el acto."
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-014",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (3 plazas OEP 2022 estabilización)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 14,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20DE%20AUXILIAR%20ADMINISTRATIVOS-AS%2C%20OEP%202022%20ESTABILIZACI%C3%93N..pdf",
+      "archivo": "cadiz_aux3estab_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Qué sentido otorga al silencio administrativo el artículo 25.1 a) de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, en aquellos procedimientos, iniciados de oficio, de los que pudiera derivarse el reconocimiento o, en su caso, la constitución de derechos u otras situaciones jurídicas favorables?",
+    "opciones": {
+      "a": "Estimatorio.",
+      "b": "Desestimatorio cuando los interesados hubieren comparecido.",
+      "c": "Estimatorio cuando los interesados hubieren comparecido.",
+      "d": "En estos casos se producirá la caducidad."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "25",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E08"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Impugnada (1 alegación), desestimada por el tribunal.",
+    "alegaciones": [
+      {
+        "n": 1,
+        "resultado": "desestimada"
+      }
+    ],
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Procedimientos de oficio con efectos favorables: comparecidos pueden entender desestimadas sus pretensiones. Clave b correcta.",
+      "texto_comprobado": "ley39-2015 art. 25.1.a (v. 20151002)",
+      "nivel": "normal",
+      "huella": "5b83f19ef8472a1c"
+    },
+    "explicacion": "Respuesta correcta: b). Según el artículo 25.1.a de la Ley 39/2015, en los procedimientos iniciados de oficio de los que pudieran derivarse situaciones jurídicas favorables, los interesados que hayan comparecido pueden entender desestimadas sus pretensiones por silencio."
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-015",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (3 plazas OEP 2022 estabilización)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 15,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20DE%20AUXILIAR%20ADMINISTRATIVOS-AS%2C%20OEP%202022%20ESTABILIZACI%C3%93N..pdf",
+      "archivo": "cadiz_aux3estab_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 47 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, ¿Cuál de los siguientes actos administrativos es nulo de pleno derecho?",
+    "opciones": {
+      "a": "Los actos administrativos realizados fuera del tiempo establecido para ellos.",
+      "b": "Los actos que incurran en cualquier defecto de forma.",
+      "c": "Los que tengan un contenido posible.",
+      "d": "Los que sean constitutivos de infracción penal o se dicten como consecuencia de ésta."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "47",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E05"
+      ],
+      "dipucadiz_admin": [
+        "E04"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Nulo: infraccion penal. Resto anulables o no nulos. Clave d correcta.",
+      "texto_comprobado": "ley39-2015 art. 47.1.d (v. 20151002)",
+      "nivel": "normal",
+      "huella": "9d1a65ffbec8e2fa"
+    },
+    "explicacion": "Respuesta correcta: d). El artículo 47.1.d de la Ley 39/2015 declara nulos de pleno derecho los actos constitutivos de infracción penal o dictados como consecuencia de ésta. Los demás supuestos no son causa de nulidad."
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-016",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (3 plazas OEP 2022 estabilización)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 16,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20DE%20AUXILIAR%20ADMINISTRATIVOS-AS%2C%20OEP%202022%20ESTABILIZACI%C3%93N..pdf",
+      "archivo": "cadiz_aux3estab_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 16 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, respecto al funcionamiento del registro electrónico:",
+    "opciones": {
+      "a": "Permitirá la presentación de documentos todos los días hábiles del año entre las 8 y las 22 horas.",
+      "b": "Permitirá la presentación de documentos todos los días del año durante las 24 horas.",
+      "c": "Permitirá la presentación de documentos todos los días hábiles del año durante las 24 horas.",
+      "d": "Permitirá la presentación de documentos todos los días del año entre las 8 y las 20 horas."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "31",
+        "apartado": "2.a",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E03"
+      ],
+      "dipucadiz_admin": [
+        "E06"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Impugnada (1 alegación), desestimada por el tribunal.",
+    "alegaciones": [
+      {
+        "n": 1,
+        "resultado": "desestimada"
+      }
+    ],
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Registro electronico: todos los dias del ano, 24 horas. Clave b correcta. Referencia incorrecta: no es art. 16 sino art. 31.2.a; proponer ley39-2015 art. 31 apartado 2.",
+      "texto_comprobado": "ley39-2015 art. 31.2.a (v. 20151002)",
+      "nivel": "normal",
+      "huella": "85bdcab9de9f2b54"
+    },
+    "explicacion": "Respuesta correcta: b). Según el artículo 31.2.a de la Ley 39/2015, el registro electrónico permite la presentación de documentos todos los días del año durante las veinticuatro horas."
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-017",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (3 plazas OEP 2022 estabilización)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 17,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20DE%20AUXILIAR%20ADMINISTRATIVOS-AS%2C%20OEP%202022%20ESTABILIZACI%C3%93N..pdf",
+      "archivo": "cadiz_aux3estab_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 30 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, por regla general, ¿Cómo se entienden las horas a efectos de cómputo de plazos?",
+    "opciones": {
+      "a": "Hábiles.",
+      "b": "Cierta a), entendiéndose éstas como todas las que formen parte de un día hábil.",
+      "c": "Laborales.",
+      "d": "Cierta c), entendiéndose éstas como todas las que formen parte de un día laborable."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "30",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E03"
+      ],
+      "dipucadiz_admin": [
+        "E06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "El art. 30.1 Ley 39/2015 dice que, cuando los plazos se señalen por horas, «se entiende que éstas son hábiles» y que «son hábiles todas las horas del día que formen parte de un día hábil». La opción b reproduce literalmente ambas frases y responde por completo a cómo se entienden las horas. La a es la misma afirmación incompleta que b incluye expresamente («Cierta a)…»), por lo que en este formato acumulativo la respuesta es b. c y d son falsas.",
+      "texto_comprobado": "ley39-2015 art. 30.1 (versión 20151002)",
+      "nivel": "experto",
+      "huella": "f2ff02f990cb8853"
+    },
+    "explicacion": "Art. 30.1 Ley 39/2015: salvo que una ley o el Derecho de la UE dispongan otro cómputo, las horas se entienden hábiles, y son hábiles todas las horas del día que formen parte de un día hábil. La opción b recoge las dos ideas.",
+    "explicacion_opciones": {
+      "a": "Es cierto pero incompleto. La b añade lo que el art. 30.1 entiende por hora hábil: todas las del día que formen parte de un día hábil.",
+      "c": "La ley no habla de horas laborales sino hábiles (art. 30.1).",
+      "d": "El art. 30.1 no usa el concepto de día laborable: son hábiles las horas que forman parte de un día hábil."
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-018",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (3 plazas OEP 2022 estabilización)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 18,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20DE%20AUXILIAR%20ADMINISTRATIVOS-AS%2C%20OEP%202022%20ESTABILIZACI%C3%93N..pdf",
+      "archivo": "cadiz_aux3estab_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El artículo 25 de la Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-Administrativa, señala que el recurso contencioso-administrativo es admisible:",
+    "opciones": {
+      "a": "En relación con las disposiciones de carácter general.",
+      "b": "En relación a los actos expresos y presuntos de la Administración pública que pongan fin a la vía administrativa, ya sean definitivos o de trámite, si estos últimos deciden directa o indirectamente el fondo del asunto, determinan la imposibilidad de continuar el procedimiento, producen indefensión o perjuicio irreparable a derechos o intereses legítimos.",
+      "c": "Contra la inactividad de la Administración y contra sus actuaciones materiales que constituyan vía de hecho, en los términos establecidos en esta Ley.",
+      "d": "Todas las respuestas son correctas."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ljca",
+        "articulo": "25",
+        "version_boe": "19980714"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "a, b y c reflejan 25.1 y 25.2: d correcta.",
+      "texto_comprobado": "ljca art. 25 (v. 19980714)",
+      "nivel": "normal",
+      "huella": "24ba73b76d573554"
+    },
+    "explicacion": "Respuesta correcta: d). El artículo 25 de la Ley 29/1998 admite el recurso contencioso-administrativo contra las disposiciones generales, los actos que pongan fin a la vía administrativa (incluidos ciertos actos de trámite), la inactividad y la vía de hecho. Por eso las tres opciones son correctas."
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-019",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (3 plazas OEP 2022 estabilización)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 19,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20DE%20AUXILIAR%20ADMINISTRATIVOS-AS%2C%20OEP%202022%20ESTABILIZACI%C3%93N..pdf",
+      "archivo": "cadiz_aux3estab_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿En qué plazo debe dictarse y resolverse un recurso potestativo de reposición?",
+    "opciones": {
+      "a": "Un mes.",
+      "b": "Tres meses, si el acto fuera expreso.",
+      "c": "Quince días, si el acto fuera expreso.",
+      "d": "Tres meses en todo caso."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "124",
+        "apartado": "2",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E06"
+      ],
+      "dipucadiz_admin": [
+        "E09"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Plazo para dictar y notificar el recurso de reposicion: un mes. Clave a correcta.",
+      "texto_comprobado": "ley39-2015 art. 124.2 (v. 20151002)",
+      "nivel": "normal",
+      "huella": "8e467e4e073db1d0"
+    },
+    "explicacion": "Respuesta correcta: a). Según el artículo 124.2 de la Ley 39/2015, el plazo máximo para dictar y notificar la resolución del recurso de reposición es de un mes."
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-020",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (3 plazas OEP 2022 estabilización)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 20,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20DE%20AUXILIAR%20ADMINISTRATIVOS-AS%2C%20OEP%202022%20ESTABILIZACI%C3%93N..pdf",
+      "archivo": "cadiz_aux3estab_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Qué plazo de trámite de audiencia otorga la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, a los interesados en relación con la tramitación de los recursos administrativos?",
+    "opciones": {
+      "a": "No inferior a 10 días ni superior a 15.",
+      "b": "No inferior a 10 días.",
+      "c": "No superior a 20 días.",
+      "d": "No inferior a 10 días, ni superior a 20."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "118",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E06"
+      ],
+      "dipucadiz_admin": [
+        "E09"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Audiencia en recursos: no inferior a 10 dias ni superior a 15. Clave a correcta.",
+      "texto_comprobado": "ley39-2015 art. 118.1 (v. 20151002)",
+      "nivel": "normal",
+      "huella": "3b976173dfb7b7cc"
+    },
+    "explicacion": "Respuesta correcta: a). Según el artículo 118.1 de la Ley 39/2015, el trámite de audiencia en los recursos es de un plazo no inferior a diez días ni superior a quince."
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-021",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (3 plazas OEP 2022 estabilización)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 21,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20DE%20AUXILIAR%20ADMINISTRATIVOS-AS%2C%20OEP%202022%20ESTABILIZACI%C3%93N..pdf",
+      "archivo": "cadiz_aux3estab_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 113 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, contra los actos firmes en vía administrativa, sólo procederá:",
+    "opciones": {
+      "a": "El recurso de alzada.",
+      "b": "El recurso preceptivo de reposición.",
+      "c": "El recurso extraordinario de reposición.",
+      "d": "Ninguna de las anteriores es cierta."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "113",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E06"
+      ],
+      "dipucadiz_admin": [
+        "E09"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Contra actos firmes solo recurso extraordinario de revision; c dice 'reposicion' (no existe), por lo que d es correcta.",
+      "texto_comprobado": "ley39-2015 art. 113 (v. 20151002)",
+      "nivel": "normal",
+      "huella": "512422c5fed655cf"
+    },
+    "explicacion": "Respuesta correcta: d). Según el artículo 113 de la Ley 39/2015, contra los actos firmes en vía administrativa solo procede el recurso extraordinario de revisión. El «recurso extraordinario de reposición» no existe, así que ninguna de las otras opciones es cierta."
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-022",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (3 plazas OEP 2022 estabilización)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 22,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20DE%20AUXILIAR%20ADMINISTRATIVOS-AS%2C%20OEP%202022%20ESTABILIZACI%C3%93N..pdf",
+      "archivo": "cadiz_aux3estab_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "De acuerdo el artículo 112 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, contra las disposiciones administrativas de carácter general:",
+    "opciones": {
+      "a": "Podrá interponerse recurso de alzada.",
+      "b": "Podrá interponerse recurso potestativo de reposición.",
+      "c": "No cabrá recurso en vía administrativa.",
+      "d": "No cabrá recurso en vía contenciosa administrativa."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "112",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E06"
+      ],
+      "dipucadiz_admin": [
+        "E09"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Respuesta tomada del anuncio de corrección de errores (11/11/2024), que prevalece sobre la plantilla definitiva del 8/11/2024.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Contra disposiciones generales no cabe recurso en via administrativa. Clave c correcta.",
+      "texto_comprobado": "ley39-2015 art. 112.3 (v. 20151002)",
+      "nivel": "normal",
+      "huella": "89f2d25aade496b7"
+    },
+    "explicacion": "Respuesta correcta: c). Según el artículo 112.3 de la Ley 39/2015, contra las disposiciones administrativas de carácter general no cabe recurso en vía administrativa."
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-023",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (3 plazas OEP 2022 estabilización)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 23,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20DE%20AUXILIAR%20ADMINISTRATIVOS-AS%2C%20OEP%202022%20ESTABILIZACI%C3%93N..pdf",
+      "archivo": "cadiz_aux3estab_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 116 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, ¿Cuál de las siguientes es causa de inadmisión de un recurso potestativo de reposición?",
+    "opciones": {
+      "a": "Que haya transcurrido el plazo para la interposición del mismo.",
+      "b": "Que el recurso carezca manifiestamente de fundamento.",
+      "c": "Que el recurrente carezca de legitimación.",
+      "d": "Todas las anteriores son ciertas."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "116",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E06"
+      ],
+      "dipucadiz_admin": [
+        "E09"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "a, b y c son causas de inadmision (116 d, e, b). Clave d correcta.",
+      "texto_comprobado": "ley39-2015 art. 116 (v. 20151002)",
+      "nivel": "normal",
+      "huella": "b8fffae16ca7a26e"
+    },
+    "explicacion": "Respuesta correcta: d). Según el artículo 116 de la Ley 39/2015, son causas de inadmisión haber transcurrido el plazo, carecer de legitimación y carecer manifiestamente de fundamento, entre otras. Todas las opciones son ciertas."
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-024",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (3 plazas OEP 2022 estabilización)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 24,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20DE%20AUXILIAR%20ADMINISTRATIVOS-AS%2C%20OEP%202022%20ESTABILIZACI%C3%93N..pdf",
+      "archivo": "cadiz_aux3estab_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Cuándo producen efectos, según Ley 39/2015, de 1 de octubre del Procedimiento Administrativo Común de las Administraciones Públicas, los actos administrativos?",
+    "opciones": {
+      "a": "Inmediatamente o desde la fecha en que se dicten, con arreglo a lo dispuesto en sus normas reguladoras.",
+      "b": "Inmediatamente con arreglo a lo dispuesto en sus normas reguladoras.",
+      "c": "Desde la fecha en que se dicten, salvo que en ellos se disponga otra cosa.",
+      "d": "Inmediatamente con arreglo a lo dispuesto en la LPACAP."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "39",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E05"
+      ],
+      "dipucadiz_admin": [
+        "E03"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Efectos desde la fecha en que se dicten, salvo disposicion en contrario: es 39.1, no 39.2. Clave c correcta. Referencia propuesta: ley39-2015 art. 39 apartado 1.",
+      "texto_comprobado": "ley39-2015 art. 39.1 (v. 20151002)",
+      "nivel": "normal",
+      "huella": "b2d59bad8f5ddf5d"
+    },
+    "explicacion": "Respuesta correcta: c). Según el artículo 39.1 de la Ley 39/2015, los actos producen efectos desde la fecha en que se dicten, salvo que en ellos se disponga otra cosa."
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-025",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (3 plazas OEP 2022 estabilización)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 25,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20DE%20AUXILIAR%20ADMINISTRATIVOS-AS%2C%20OEP%202022%20ESTABILIZACI%C3%93N..pdf",
+      "archivo": "cadiz_aux3estab_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Cómo son, según Ley 39/2015, de 1 de octubre del Procedimiento Administrativo Común de las Administraciones Públicas, los actos administrativos?",
+    "opciones": {
+      "a": "Ejecutivos con arreglo a lo dispuesto en la Ley 39/2015, de 1 de octubre del Procedimiento Administrativo Común de las Administraciones Públicas.",
+      "b": "Ejecutivos con arreglo a lo dispuesto en sus normas reguladoras.",
+      "c": "Ejecutivos con arreglo a lo dispuesto en la Constitución Española.",
+      "d": "Inmediatamente ejecutivos."
+    },
+    "correcta": null,
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "38",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {},
+    "estado": "anulada",
+    "notas": "ANULADA por el tribunal al estimar las alegaciones (8 escritos): dos opciones correctas (a y d). Pasa a ser evaluable la reserva nº 41.",
+    "alegaciones": [
+      {
+        "n": 8,
+        "resultado": "estimada",
+        "efecto": "anulada; la reserva 41 pasa a ordinaria"
+      }
+    ]
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-026",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (3 plazas OEP 2022 estabilización)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 26,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20DE%20AUXILIAR%20ADMINISTRATIVOS-AS%2C%20OEP%202022%20ESTABILIZACI%C3%93N..pdf",
+      "archivo": "cadiz_aux3estab_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 38 del Reglamento Orgánico Municipal del Ayuntamiento de Cádiz, las sesiones del Pleno pueden ser:",
+    "opciones": {
+      "a": "Ordinarias, extraordinarias y de emergencia.",
+      "b": "Ordinarias ó extraordinarias.",
+      "c": "Ordinarias, urgentes ó preferentes.",
+      "d": "Ordinarias, extraordinarias y extraordinarias de carácter urgente."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "rom-cadiz",
+        "articulo": "38",
+        "version_boe": "20261201"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E07"
+      ],
+      "dipucadiz_admin": [
+        "E13"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Norma local (Reglamento Orgánico Municipal del Ayuntamiento de Cádiz) no disponible en fuentes/leyes ni fuentes/local: no verificable; nota para el verificador (importar con fuente_local.py).",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "ROM Cádiz art. 38: «Las sesiones del Pleno pueden ser ordinarias, extraordinarias y extraordinarias de carácter urgente». Coincide con la clave d; las demás enumeraciones no figuran en el Reglamento. La clave del tribunal (2024) coincide con el texto consolidado a 16/03/2021.",
+      "texto_comprobado": "rom-cadiz art. 38 (versión local 20261201: texto del Ayuntamiento consolidado a 16/03/2021, con la 2ª modificación (BOP 111 de 12/06/2018))",
+      "nivel": "normal",
+      "huella": "3d458425ea5c678d"
+    },
+    "explicacion": "El artículo 38 del Reglamento Orgánico Municipal de Cádiz dice que las sesiones del Pleno pueden ser ordinarias, extraordinarias y extraordinarias de carácter urgente.",
+    "explicacion_opciones": {
+      "a": "El ROM no prevé sesiones «de emergencia»: son ordinarias, extraordinarias y extraordinarias de carácter urgente (art. 38).",
+      "b": "Falta el tercer tipo: las extraordinarias de carácter urgente (art. 38).",
+      "c": "No existen sesiones «urgentes» ni «preferentes» como tipos propios: art. 38."
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-027",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (3 plazas OEP 2022 estabilización)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 27,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20DE%20AUXILIAR%20ADMINISTRATIVOS-AS%2C%20OEP%202022%20ESTABILIZACI%C3%93N..pdf",
+      "archivo": "cadiz_aux3estab_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el Reglamento Orgánico del Ayuntamiento de Cádiz, con respecto a las actas de la Junta de Gobierno Local, señale la correcta.",
+    "opciones": {
+      "a": "Las actas de las sesiones de la Junta de Gobierno Local se transcribirán en libro distinto de las sesiones del Pleno.",
+      "b": "En el acta de cada sesión se hará constar, como mínimo, la fecha y hora de comienzo y finalización, los nombres del Presidente y de los demás asistentes, los asuntos tratados, el resultado de los votos emitidos y los acuerdos adoptados.",
+      "c": "Las actas se aprobarán por la Junta de Gobierno en la siguiente sesión que se celebre. En caso de urgencia la aprobación puede darse en el mismo acto.",
+      "d": "Todas son correctas."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "rom-cadiz",
+        "articulo": "90",
+        "apartado": "1",
+        "version_boe": "20261201"
+      },
+      {
+        "norma": "rom-cadiz",
+        "articulo": "90",
+        "apartado": "2",
+        "version_boe": "20261201"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E07"
+      ],
+      "dipucadiz_admin": [
+        "E13"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Norma local (Reglamento Orgánico Municipal del Ayuntamiento de Cádiz) no disponible en fuentes/leyes ni fuentes/local: no verificable; nota para el verificador (importar con fuente_local.py).",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "ROM Cádiz art. 90.1 (libro distinto del Pleno; contenido mínimo del acta) y 90.2 (aprobación en la siguiente sesión; en caso de urgencia, en el mismo acto). Las afirmaciones a, b y c son literales, así que la clave d («Todas son correctas») es la única defendible.",
+      "texto_comprobado": "rom-cadiz art. 90.1 y 90.2 (versión local 20261201: texto del Ayuntamiento consolidado a 16/03/2021, con la 2ª modificación (BOP 111 de 12/06/2018))",
+      "nivel": "normal",
+      "huella": "001b9dbd832c847e"
+    },
+    "explicacion": "El artículo 90 del ROM de Cádiz recoge las tres afirmaciones: las actas de la Junta de Gobierno Local se transcriben en libro distinto del Pleno y tienen un contenido mínimo (90.1), y se aprueban en la siguiente sesión o, si hay urgencia, en el mismo acto (90.2). Por eso todas son correctas.",
+    "explicacion_opciones": {
+      "a": "Es cierta (art. 90.1), pero también lo son b y c: la respuesta es «Todas son correctas».",
+      "b": "Es cierta (art. 90.1), pero también lo son a y c: la respuesta es «Todas son correctas».",
+      "c": "Es cierta (art. 90.2), pero también lo son a y b: la respuesta es «Todas son correctas»."
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-028",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (3 plazas OEP 2022 estabilización)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 28,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20DE%20AUXILIAR%20ADMINISTRATIVOS-AS%2C%20OEP%202022%20ESTABILIZACI%C3%93N..pdf",
+      "archivo": "cadiz_aux3estab_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local recoge como atribuciones del Pleno:",
+    "opciones": {
+      "a": "Dirigir el gobierno y la administración municipal.",
+      "b": "La aprobación de los proyectos de obras y de servicios cuando sea competente para su contratación o concesión y estén previstos en el presupuesto.",
+      "c": "La alteración de la calificación jurídica de los bienes de dominio público.",
+      "d": "Todas son correctas."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "22",
+        "version_boe": "20151031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C07"
+      ],
+      "dipucadiz_admin": [
+        "C08",
+        "E20"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Pleno: alteracion de la calificacion juridica de bienes de dominio publico. a es del Alcalde; b: el Pleno aprueba proyectos aun no previstos en presupuesto (22.2.n). Clave c correcta. Referencia propuesta: 22.2.l.",
+      "texto_comprobado": "lbrl art. 22.2.l (v. 20151031)",
+      "nivel": "normal",
+      "huella": "bb6038c19694714a"
+    },
+    "explicacion": "Respuesta correcta: c). El artículo 22.2.l de la Ley 7/1985 atribuye al Pleno la alteración de la calificación jurídica de los bienes de dominio público. Dirigir el gobierno y la administración corresponde al Alcalde, y el Pleno solo aprueba proyectos de obras y servicios aún no previstos en el presupuesto."
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-029",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (3 plazas OEP 2022 estabilización)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 29,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20DE%20AUXILIAR%20ADMINISTRATIVOS-AS%2C%20OEP%202022%20ESTABILIZACI%C3%93N..pdf",
+      "archivo": "cadiz_aux3estab_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Las sesiones del Pleno son públicas. No obstante, podrá ser secreto el debate y la votación de aquellos asuntos que puedan afectar al derecho fundamental de los ciudadanos a que se refiere el artículo 18.1 de la Constitución Española,",
+    "opciones": {
+      "a": "Cuando así se acuerde por mayoría absoluta.",
+      "b": "Cuando se acuerde por mayoría simple.",
+      "c": "Cuando así lo decidan un tercio de sus miembros.",
+      "d": "Cuando así lo decidan un cuarto de sus miembros"
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "18",
+        "apartado": "1",
+        "version_boe": "19781229"
+      },
+      {
+        "norma": "lbrl",
+        "articulo": "70",
+        "apartado": "1",
+        "version_boe": "20131023"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C01",
+        "C08"
+      ],
+      "dipucadiz_admin": [
+        "C01",
+        "E20"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Secreto por mayoria absoluta. Clave a correcta.",
+      "texto_comprobado": "lbrl art. 70.1 (v. 20131023)",
+      "nivel": "normal",
+      "huella": "6524ec43f34c94c5"
+    },
+    "explicacion": "Respuesta correcta: a). Según el artículo 70.1 de la Ley 7/1985, el debate y la votación pueden ser secretos cuando así se acuerde por mayoría absoluta."
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-030",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (3 plazas OEP 2022 estabilización)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 30,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20DE%20AUXILIAR%20ADMINISTRATIVOS-AS%2C%20OEP%202022%20ESTABILIZACI%C3%93N..pdf",
+      "archivo": "cadiz_aux3estab_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El principio de igualdad por razón de sexo encuentra su fundamento jurídico en:",
+    "opciones": {
+      "a": "El artículo 12 de la Constitución Española de 1978.",
+      "b": "El artículo 13 de la Constitución Española de 1978.",
+      "c": "El artículo 14 de la Constitución Española de 1978.",
+      "d": "El artículo 15 de la Constitución Española de 1978."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "14",
+        "version_boe": "19781229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C01"
+      ],
+      "dipucadiz_admin": [
+        "C01"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave c correcta.",
+      "texto_comprobado": "ce art. 14 (v. 19781229)",
+      "nivel": "normal",
+      "huella": "a3a26cb0274dae36"
+    },
+    "explicacion": "Respuesta correcta: c). El artículo 14 de la Constitución reconoce la igualdad ante la ley y prohíbe la discriminación, entre otras causas, por razón de sexo."
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-031",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (3 plazas OEP 2022 estabilización)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 31,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20DE%20AUXILIAR%20ADMINISTRATIVOS-AS%2C%20OEP%202022%20ESTABILIZACI%C3%93N..pdf",
+      "archivo": "cadiz_aux3estab_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "En cuanto a las “Acciones Positivas” reguladas en el artículo 11 de la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres (señale la correcta):",
+    "opciones": {
+      "a": "Los Poderes Públicos adoptarán medidas generales en favor de las mujeres para corregir situaciones patentes de desigualdad de hecho respecto de los hombres.",
+      "b": "Tales medidas habrán de ser razonables y desproporcionadas en relación con el objetivo perseguido en cada caso.",
+      "c": "Serán aplicables en tanto subsistan dichas situaciones de desigualdad.",
+      "d": "Todas las respuestas anteriores son correctas."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "lo3-2007",
+        "articulo": "11",
+        "version_boe": "20070323"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C10"
+      ],
+      "dipucadiz_admin": [
+        "C12"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Medidas especificas, razonables y proporcionadas, mientras subsistan. Solo c correcta.",
+      "texto_comprobado": "lo3-2007 art. 11.1",
+      "nivel": "normal",
+      "huella": "00d4640f755d784a"
+    },
+    "explicacion": "Respuesta correcta: c). Según el artículo 11.1 de la Ley Orgánica 3/2007, las acciones positivas son medidas específicas, razonables y proporcionadas, aplicables mientras subsistan las situaciones de desigualdad."
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-032",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (3 plazas OEP 2022 estabilización)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 32,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20DE%20AUXILIAR%20ADMINISTRATIVOS-AS%2C%20OEP%202022%20ESTABILIZACI%C3%93N..pdf",
+      "archivo": "cadiz_aux3estab_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El principio de “igualdad de trato entre mujeres y hombres” recogido en el artículo 3 de la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres supone:",
+    "opciones": {
+      "a": "La ausencia de toda discriminación directa por razón de género, y, especialmente las derivadas del embarazo y la maternidad.",
+      "b": "La ausencia de toda discriminación directa e indirecta por razón de sexo, y, especialmente las derivadas de la maternidad, la asunción de obligaciones familiares y el estado civil.",
+      "c": "La ausencia de toda discriminación indirecta por razón de sexo, y, especialmente las derivadas del embarazo, la maternidad, la asunción de obligaciones familiares y el estado civil.",
+      "d": "La ausencia de toda discriminación directa e indirecta por razón de género, y, especialmente las derivadas de la maternidad y el estado civil."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "lo3-2007",
+        "articulo": "3",
+        "version_boe": "20070323"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C10"
+      ],
+      "dipucadiz_admin": [
+        "C12"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Discriminacion directa o indirecta por razon de sexo; maternidad, obligaciones familiares y estado civil. Clave b correcta.",
+      "texto_comprobado": "lo3-2007 art. 3",
+      "nivel": "normal",
+      "huella": "43fb224d3e31b3f2"
+    },
+    "explicacion": "Respuesta correcta: b). Según el artículo 3 de la Ley Orgánica 3/2007, la igualdad de trato supone la ausencia de toda discriminación, directa o indirecta, por razón de sexo, especialmente la derivada de la maternidad, la asunción de obligaciones familiares y el estado civil."
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-033",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (3 plazas OEP 2022 estabilización)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 33,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20DE%20AUXILIAR%20ADMINISTRATIVOS-AS%2C%20OEP%202022%20ESTABILIZACI%C3%93N..pdf",
+      "archivo": "cadiz_aux3estab_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Qué tipo de violencia se aborda específicamente en la Ley Orgánica 1/2004, de 28 de diciembre?",
+    "opciones": {
+      "a": "Violencia familiar en general.",
+      "b": "Violencia de género.",
+      "c": "Violencia laboral.",
+      "d": "Violencia en el ámbito educativo."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "lo1-2004",
+        "articulo": "1",
+        "version_boe": "20210605"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C10"
+      ],
+      "dipucadiz_admin": [
+        "C12"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Violencia de genero. Clave b correcta. Referencia propuesta: lo1-2004 art. 1.",
+      "texto_comprobado": "lo1-2004 art. 1 (v. 20210605)",
+      "nivel": "normal",
+      "huella": "d7fc39e1ed14d865"
+    },
+    "explicacion": "Respuesta correcta: b). La Ley Orgánica 1/2004 trata la violencia de género, es decir, la que se ejerce sobre las mujeres por parte de quienes sean o hayan sido sus parejas (artículo 1)."
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-034",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (3 plazas OEP 2022 estabilización)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 34,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20DE%20AUXILIAR%20ADMINISTRATIVOS-AS%2C%20OEP%202022%20ESTABILIZACI%C3%93N..pdf",
+      "archivo": "cadiz_aux3estab_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 62 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, respecto a la iniciación del procedimiento administrativo, la presentación de una denuncia:",
+    "opciones": {
+      "a": "No confiere, por sí sola, la condición de interesado en el procedimiento.",
+      "b": "Confiere la condición de interesado en el procedimiento cuando aporte elementos de prueba que permitan iniciarlo.",
+      "c": "Confiere, por sí sola, la condición de interesado en el procedimiento.",
+      "d": "Ninguna es correcta."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "62",
+        "apartado": "5",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "La denuncia no confiere por si sola condicion de interesado (apartado 5, no 4). Clave a correcta.",
+      "texto_comprobado": "ley39-2015 art. 62.5 (v. 20151002)",
+      "nivel": "normal",
+      "huella": "37b21241e1ef1c91"
+    },
+    "explicacion": "Respuesta correcta: a). Según el artículo 62.5 de la Ley 39/2015, la presentación de una denuncia no confiere, por sí sola, la condición de interesado en el procedimiento."
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-035",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (3 plazas OEP 2022 estabilización)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 35,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20DE%20AUXILIAR%20ADMINISTRATIVOS-AS%2C%20OEP%202022%20ESTABILIZACI%C3%93N..pdf",
+      "archivo": "cadiz_aux3estab_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Si la solicitud de iniciación de un procedimiento administrativo no reúne los requisitos que señala el artículo 66 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, se requerirá al interesado para que subsane la falta o acompañe los documentos preceptivos en un plazo de:",
+    "opciones": {
+      "a": "10 días.",
+      "b": "15 días.",
+      "c": "20 días",
+      "d": "5 días."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "66",
+        "version_boe": "20151002"
+      },
+      {
+        "norma": "ley39-2015",
+        "articulo": "68",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Subsanacion en 10 dias (art. 68.1, que remite al 66). Clave a correcta. Anadir referencia art. 68.1.",
+      "texto_comprobado": "ley39-2015 art. 68.1 (v. 20151002)",
+      "nivel": "normal",
+      "huella": "c424cd68a236ea71"
+    },
+    "explicacion": "Respuesta correcta: a). Según el artículo 68.1 de la Ley 39/2015, si la solicitud no reúne los requisitos del artículo 66, se requiere al interesado para que subsane en un plazo de diez días."
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-036",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (3 plazas OEP 2022 estabilización)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 36,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20DE%20AUXILIAR%20ADMINISTRATIVOS-AS%2C%20OEP%202022%20ESTABILIZACI%C3%93N..pdf",
+      "archivo": "cadiz_aux3estab_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Qué plazo señala el artículo 77 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas para el periodo de prueba?",
+    "opciones": {
+      "a": "No superior a quince días ni inferior a diez.",
+      "b": "No superior a veinte días ni inferior a diez.",
+      "c": "No superior a treinta días ni inferior a diez.",
+      "d": "No superior a treinta días, ni inferior a quince."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "77",
+        "version_boe": "20220713"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E07"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Prueba: no superior a 30 dias ni inferior a 10. Clave c correcta.",
+      "texto_comprobado": "ley39-2015 art. 77.2 (v. 20151002)",
+      "nivel": "normal",
+      "huella": "831e018d39f3b1cd"
+    },
+    "explicacion": "Respuesta correcta: c). Según el artículo 77.2 de la Ley 39/2015, el período de prueba no será superior a treinta días ni inferior a diez."
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-037",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (3 plazas OEP 2022 estabilización)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 37,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20DE%20AUXILIAR%20ADMINISTRATIVOS-AS%2C%20OEP%202022%20ESTABILIZACI%C3%93N..pdf",
+      "archivo": "cadiz_aux3estab_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, ¿Cómo serán los informes, salvo disposición expresa en contrario?",
+    "opciones": {
+      "a": "Preceptivos y vinculantes.",
+      "b": "Vinculantes y facultativos.",
+      "c": "Facultativos y no vinculantes.",
+      "d": "No vinculantes y preceptivos."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "80",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E07"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Informes facultativos y no vinculantes. Clave c correcta.",
+      "texto_comprobado": "ley39-2015 art. 80.1 (v. 20151002)",
+      "nivel": "normal",
+      "huella": "df5904d560dbfb19"
+    },
+    "explicacion": "Respuesta correcta: c). Según el artículo 80.1 de la Ley 39/2015, salvo disposición expresa en contrario, los informes son facultativos y no vinculantes."
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-038",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (3 plazas OEP 2022 estabilización)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 38,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20DE%20AUXILIAR%20ADMINISTRATIVOS-AS%2C%20OEP%202022%20ESTABILIZACI%C3%93N..pdf",
+      "archivo": "cadiz_aux3estab_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 47 de la Ley 7/1985, de 2 de abril, Reguladora de Bases de Régimen Local, se requiere el voto favorable de la mayoría absoluta del número legal de miembros de las corporaciones para la aprobación:",
+    "opciones": {
+      "a": "Del Reglamento orgánico propio de la corporación.",
+      "b": "De las Ordenanzas locales.",
+      "c": "Del presupuesto municipal.",
+      "d": "Ninguna es correcta."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "47",
+        "version_boe": "20031217"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E07"
+      ],
+      "dipucadiz_admin": [
+        "E13"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Mayoria absoluta para el reglamento organico. Clave a correcta.",
+      "texto_comprobado": "lbrl art. 47.2.f (v. 20031217)",
+      "nivel": "normal",
+      "huella": "79c9ea04ae05867f"
+    },
+    "explicacion": "Respuesta correcta: a). Según el artículo 47.2.f de la Ley 7/1985, la aprobación y modificación del reglamento orgánico requiere mayoría absoluta del número legal de miembros. Las ordenanzas y el presupuesto se aprueban por mayoría simple."
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-039",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (3 plazas OEP 2022 estabilización)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 39,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20DE%20AUXILIAR%20ADMINISTRATIVOS-AS%2C%20OEP%202022%20ESTABILIZACI%C3%93N..pdf",
+      "archivo": "cadiz_aux3estab_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "De acuerdo con el artículo 30 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, si el plazo se fija en meses o años, éstos concluirán:",
+    "opciones": {
+      "a": "El mismo día en que se produjo la notificación, publicación o silencio administrativo en el mes o el año de vencimiento.",
+      "b": "Al día siguiente en que se produjo la notificación, publicación o silencio administrativo en el mes o el año de vencimiento.",
+      "c": "A partir del día siguiente a aquel en que tenga lugar la notificación o publicación del acto de que se trate.",
+      "d": "Ninguna de las anteriores es correcta."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "30",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E03"
+      ],
+      "dipucadiz_admin": [
+        "E06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Plazos en meses o anos concluyen el mismo dia del mes de vencimiento. Clave a correcta. Referencia: 30.4.",
+      "texto_comprobado": "ley39-2015 art. 30.4 (v. 20151002)",
+      "nivel": "normal",
+      "huella": "091357166f94c632"
+    },
+    "explicacion": "Respuesta correcta: a). Según el artículo 30.4 de la Ley 39/2015, el plazo fijado en meses o años concluye el mismo día en que se produjo la notificación, publicación o silencio en el mes o año de vencimiento."
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-040",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (3 plazas OEP 2022 estabilización)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 40,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20DE%20AUXILIAR%20ADMINISTRATIVOS-AS%2C%20OEP%202022%20ESTABILIZACI%C3%93N..pdf",
+      "archivo": "cadiz_aux3estab_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 98 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, los actos de las Administraciones Públicas sujetos al Derecho Administrativo serán inmediatamente ejecutivos, salvo que:",
+    "opciones": {
+      "a": "No se produzca la suspensión de la ejecución del acto.",
+      "b": "Una instrucción establezca lo contrario.",
+      "c": "No necesite aprobación o autorización superior.",
+      "d": "Se trate de una resolución de un procedimiento de naturaleza sancionadora contra la que quepa algún recurso en vía administrativa, incluido el potestativo de reposición."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "98",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E10"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Ejecutividad salvo sancionadora con recurso en via administrativa. Clave d correcta.",
+      "texto_comprobado": "ley39-2015 art. 98.1.b (v. 20151002)",
+      "nivel": "normal",
+      "huella": "0935cd229b28212c"
+    },
+    "explicacion": "Respuesta correcta: d). Según el artículo 98.1.b de la Ley 39/2015, los actos son inmediatamente ejecutivos salvo que se trate de una resolución sancionadora contra la que quepa algún recurso en vía administrativa, incluido el potestativo de reposición."
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-041",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (3 plazas OEP 2022 estabilización)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 41,
+      "reserva": true,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20DE%20AUXILIAR%20ADMINISTRATIVOS-AS%2C%20OEP%202022%20ESTABILIZACI%C3%93N..pdf",
+      "archivo": "cadiz_aux3estab_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "En las actuaciones complementarias reguladas en el artículo 87 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, se le concede a los interesados el siguiente plazo, para formular las alegaciones que tengan por pertinentes tras la finalización de las mismas:",
+    "opciones": {
+      "a": "6 días",
+      "b": "7 días",
+      "c": "8 días",
+      "d": "9 días"
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "87",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E08"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Reserva que pasa a ser ordinaria y evaluable por la anulación de la pregunta 25 (resolución de alegaciones 8/11/2024).",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Siete dias. Clave b correcta.",
+      "texto_comprobado": "ley39-2015 art. 87 (v. 20151002)",
+      "nivel": "normal",
+      "huella": "01b70aef4401e27c"
+    },
+    "explicacion": "Respuesta correcta: b). Según el artículo 87 de la Ley 39/2015, tras acordar actuaciones complementarias se concede a los interesados un plazo de siete días para formular alegaciones."
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-042",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (3 plazas OEP 2022 estabilización)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 42,
+      "reserva": true,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20DE%20AUXILIAR%20ADMINISTRATIVOS-AS%2C%20OEP%202022%20ESTABILIZACI%C3%93N..pdf",
+      "archivo": "cadiz_aux3estab_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Cuál de las siguientes afirmaciones sobre las reformas constitucionales en España es correcta?",
+    "opciones": {
+      "a": "La última reforma de la Constitución Española se realizó en el año 2023.",
+      "b": "La reforma de la Constitución Española requiere únicamente la aprobación del Senado.",
+      "c": "La Constitución Española ha sido reformada en más de una ocasión.",
+      "d": "La Constitución Española permite reformas en tiempos de guerra."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "167-169",
+        "version_boe": "19781229"
+      },
+      {
+        "norma": "ce",
+        "articulo": "49",
+        "version_boe": "20240217"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C01"
+      ],
+      "dipucadiz_admin": [
+        "C01"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Reformas de 1992, 2011 y 2024 (art. 49): c correcta; a falsa (ultima 2024); d falsa (art. 169). Referencia propuesta: ce 167-169.",
+      "texto_comprobado": "ce arts. 13, 49, 135, 169 (notas de reforma)",
+      "nivel": "normal",
+      "huella": "a4bc98bd1f3b193f"
+    },
+    "explicacion": "Respuesta correcta: c). La Constitución se ha reformado en 1992 (art. 13.2), 2011 (art. 135) y 2024 (art. 49), luego ha sido reformada más de una vez. La reforma no puede iniciarse en tiempo de guerra o durante los estados de alarma, excepción o sitio (art. 169)."
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-043",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (3 plazas OEP 2022 estabilización)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 43,
+      "reserva": true,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20DE%20AUXILIAR%20ADMINISTRATIVOS-AS%2C%20OEP%202022%20ESTABILIZACI%C3%93N..pdf",
+      "archivo": "cadiz_aux3estab_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 138 de la Constitución Española, las diferencias entre los Estatutos de las distintas Comunidades Autónomas, no podrán implicar, en ningún caso:",
+    "opciones": {
+      "a": "Privilegios sociales, pero si económicos.",
+      "b": "Privilegios sociales, económicos y culturales.",
+      "c": "Privilegios económicos o sociales.",
+      "d": "Privilegios sociales, económicos y territoriales."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "138",
+        "version_boe": "19781229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C03"
+      ],
+      "dipucadiz_admin": [
+        "C04"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Privilegios economicos o sociales. Clave c correcta.",
+      "texto_comprobado": "ce art. 138.2",
+      "nivel": "normal",
+      "huella": "15bd4e3229c93be0"
+    },
+    "explicacion": "Respuesta correcta: c). Según el artículo 138.2 de la Constitución, las diferencias entre los Estatutos no pueden implicar, en ningún caso, privilegios económicos o sociales."
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-044",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (3 plazas OEP 2022 estabilización)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 44,
+      "reserva": true,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20DE%20AUXILIAR%20ADMINISTRATIVOS-AS%2C%20OEP%202022%20ESTABILIZACI%C3%93N..pdf",
+      "archivo": "cadiz_aux3estab_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Qué sucede si un ciudadano comparece en el trámite de información pública?",
+    "opciones": {
+      "a": "Que tal comparecencia, por sí misma, no le otorga la condición de interesado.",
+      "b": "Que la misma le otorgará la condición de interesado.",
+      "c": "Que la misma le otorga la condición de ciudadano en derechos.",
+      "d": "Que a partir de entonces estará facultado para interponer los recursos procedentes contra la resolución definitiva del procedimiento."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "83",
+        "apartado": "3",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E07"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "La comparecencia no otorga por si misma condicion de interesado. Clave a correcta.",
+      "texto_comprobado": "ley39-2015 art. 83.3 (v. 20151002)",
+      "nivel": "normal",
+      "huella": "2042300615c085f7"
+    },
+    "explicacion": "Respuesta correcta: a). Según el artículo 83.3 de la Ley 39/2015, la comparecencia en el trámite de información pública no otorga por sí misma la condición de interesado."
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-045",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (3 plazas OEP 2022 estabilización)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 45,
+      "reserva": true,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20DE%20AUXILIAR%20ADMINISTRATIVOS-AS%2C%20OEP%202022%20ESTABILIZACI%C3%93N..pdf",
+      "archivo": "cadiz_aux3estab_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Contra el acuerdo que declare la aplicación de la tramitación de urgencia al procedimiento:",
+    "opciones": {
+      "a": "Cabe interponer recurso de alzada.",
+      "b": "Cabe interponer recurso potestativo de reposición.",
+      "c": "Cabe interponer recurso extraordinario de revisión.",
+      "d": "No cabrá recurso alguno, sin perjuicio del procedente contra la resolución que ponga fin al procedimiento."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "33",
+        "apartado": "2",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E03"
+      ],
+      "dipucadiz_admin": [
+        "E06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "No cabe recurso contra la tramitacion de urgencia. Clave d correcta.",
+      "texto_comprobado": "ley39-2015 art. 33.2 (v. 20151002)",
+      "nivel": "normal",
+      "huella": "42da2e8089290474"
+    },
+    "explicacion": "Respuesta correcta: d). Según el artículo 33.2 de la Ley 39/2015, no cabe recurso alguno contra el acuerdo que declare la tramitación de urgencia, sin perjuicio del recurso contra la resolución final."
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-046",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (3 plazas OEP 2022 estabilización)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 46,
+      "reserva": true,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20DE%20AUXILIAR%20ADMINISTRATIVOS-AS%2C%20OEP%202022%20ESTABILIZACI%C3%93N..pdf",
+      "archivo": "cadiz_aux3estab_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 56 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, iniciado el procedimiento, el órgano administrativo competente para resolver, podrá adoptar medidas provisionales:",
+    "opciones": {
+      "a": "De oficio o a instancia de parte, y de forma motivada.",
+      "b": "Sólo de oficio.",
+      "c": "Siempre de oficio.",
+      "d": "Sólo a instancia de parte."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "56",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "De oficio o a instancia de parte, motivadas. Clave a correcta.",
+      "texto_comprobado": "ley39-2015 art. 56.1 (v. 20151002)",
+      "nivel": "normal",
+      "huella": "4c4db5ec01c59359"
+    },
+    "explicacion": "Respuesta correcta: a). Según el artículo 56.1 de la Ley 39/2015, el órgano competente para resolver puede adoptar medidas provisionales de oficio o a instancia de parte, y de forma motivada."
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-047",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (3 plazas OEP 2022 estabilización)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 47,
+      "reserva": true,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20DE%20AUXILIAR%20ADMINISTRATIVOS-AS%2C%20OEP%202022%20ESTABILIZACI%C3%93N..pdf",
+      "archivo": "cadiz_aux3estab_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Cuál de los siguientes es un medio de ejecución forzosa de los actos administrativos?",
+    "opciones": {
+      "a": "Apremio sobre el patrimonio.",
+      "b": "Ejecución directa por el sujeto obligado.",
+      "c": "Sanción pecuniaria.",
+      "d": "Compulsión indirecta sobre las personas."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "100",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E10"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Medios: apremio, ejecucion subsidiaria, multa coercitiva, compulsion sobre las personas. Solo a literal. Clave a correcta.",
+      "texto_comprobado": "ley39-2015 art. 100.1 (v. 20151002)",
+      "nivel": "normal",
+      "huella": "906df7745c122e9a"
+    },
+    "explicacion": "Respuesta correcta: a). Según el artículo 100.1 de la Ley 39/2015, los medios de ejecución forzosa son el apremio sobre el patrimonio, la ejecución subsidiaria, la multa coercitiva y la compulsión sobre las personas."
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-048",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (3 plazas OEP 2022 estabilización)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 48,
+      "reserva": true,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20DE%20AUXILIAR%20ADMINISTRATIVOS-AS%2C%20OEP%202022%20ESTABILIZACI%C3%93N..pdf",
+      "archivo": "cadiz_aux3estab_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 102 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, habrá lugar a la ejecución subsidiaria cuando:",
+    "opciones": {
+      "a": "Así lo autoricen las leyes, y en la forma y cuantía que éstas determinen.",
+      "b": "Se traten de actos que por no ser personalísimos pueden ser realizados por sujetos distintos del obligado.",
+      "c": "Se trate de actos administrativos que impongan una obligación personalísima de no hacer o soportar.",
+      "d": "En virtud de un acto administrativo hubiera de satisfacerse cantidad líquida."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "102",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E10"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Ejecucion subsidiaria: actos no personalisimos. Clave b correcta.",
+      "texto_comprobado": "ley39-2015 art. 102 (v. 20151002)",
+      "nivel": "normal",
+      "huella": "f1f6dcf9c3ad0671"
+    },
+    "explicacion": "Respuesta correcta: b). Según el artículo 102 de la Ley 39/2015, procede la ejecución subsidiaria en los actos que, por no ser personalísimos, pueden ser realizados por sujeto distinto del obligado."
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-049",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (3 plazas OEP 2022 estabilización)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 49,
+      "reserva": true,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20DE%20AUXILIAR%20ADMINISTRATIVOS-AS%2C%20OEP%202022%20ESTABILIZACI%C3%93N..pdf",
+      "archivo": "cadiz_aux3estab_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Las Administraciones Públicas podrán revocar, mientras no haya transcurrido el plazo de prescripción, sus:",
+    "opciones": {
+      "a": "Actos declarativos de derechos.",
+      "b": "Actos expresos o presuntos.",
+      "c": "Actos de gravamen o desfavorables.",
+      "d": "Actos de trámite."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "109",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E06"
+      ],
+      "dipucadiz_admin": [
+        "E04"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Se revocan actos de gravamen o desfavorables. Clave c correcta.",
+      "texto_comprobado": "ley39-2015 art. 109.1 (v. 20151002)",
+      "nivel": "normal",
+      "huella": "a4e3c8c1c357b060"
+    },
+    "explicacion": "Respuesta correcta: c). Según el artículo 109.1 de la Ley 39/2015, las Administraciones pueden revocar sus actos de gravamen o desfavorables mientras no haya transcurrido el plazo de prescripción."
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-050",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (3 plazas OEP 2022 estabilización)",
+      "anio": 2024,
+      "ejercicio": 1,
+      "modelo": "",
+      "numero": 50,
+      "reserva": true,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20EXAMEN%203%20PLAZAS%20DE%20AUXILIAR%20ADMINISTRATIVOS-AS%2C%20OEP%202022%20ESTABILIZACI%C3%93N..pdf",
+      "archivo": "cadiz_aux3estab_2024_ej1_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "En cuanto a la “Discriminación directa e indirecta por razón de sexo” regulada en el artículo 6 de la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres (señale la correcta):",
+    "opciones": {
+      "a": "Se considera discriminación directa por razón de sexo la situación en que se encuentra una persona que sea, haya sido o pudiera ser tratada, en atención a su sexo, de manera menos favorable que otra en situación comparable.",
+      "b": "Se considera discriminación indirecta por razón de sexo la situación en que una disposición, criterio o práctica aparentemente neutros pone a personas de un sexo en desventaja particular con respecto de personas del otro, salvo que dicha disposición, criterio o práctica puedan justificarse subjetivamente en atención a una finalidad legítima y que los medios para alcanzar dicha finalidad sean necesarios y adecuados.",
+      "c": "No se considera discriminatoria toda orden de discriminar directa o indirectamente por razón sexo.",
+      "d": "Las respuestas a) y b) son correctas."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "lo3-2007",
+        "articulo": "6",
+        "version_boe": "20070323"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C10"
+      ],
+      "dipucadiz_admin": [
+        "C12"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "a literal (6.1); b dice 'subjetivamente' (ley: objetivamente); c contradice 6.3. Clave a correcta.",
+      "texto_comprobado": "lo3-2007 art. 6",
+      "nivel": "normal",
+      "huella": "27b7dd62cb287ea2"
+    },
+    "explicacion": "Respuesta correcta: a). Según el artículo 6.1 de la Ley Orgánica 3/2007, la discriminación directa es tratar a una persona, por razón de sexo, de manera menos favorable que a otra en situación comparable. La excepción de la discriminación indirecta se justifica «objetivamente», no «subjetivamente»."
+  }
+]

@@ -1,0 +1,946 @@
+[
+  {
+    "id": "GEN-dipucadiz_admin-E24-001",
+    "origen": "generada",
+    "enunciado": "Según el artículo 2 de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, para que una disposición dineraria tenga la consideración de subvención es necesario, entre otros requisitos, que la entrega se realice:",
+    "opciones": {
+      "a": "Sin contraprestación directa de los beneficiarios.",
+      "b": "Mediante convocatoria pública en régimen de concurrencia competitiva.",
+      "c": "A favor exclusivamente de personas jurídicas privadas sin ánimo de lucro.",
+      "d": "Con una contraprestación del beneficiario equivalente al importe recibido."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 2.1.a) LGS exige, como primer requisito del concepto de subvención, «que la entrega se realice sin contraprestación directa de los beneficiarios».",
+    "explicacion_opciones": {
+      "b": "El art. 2.1 no exige concurrencia competitiva; de hecho, el art. 22.2 admite subvenciones de concesión directa.",
+      "c": "El art. 2.1 habla de disposiciones «a favor de personas públicas o privadas», sin limitarlas a entidades sin ánimo de lucro.",
+      "d": "Es lo contrario de lo que exige el art. 2.1.a): la entrega ha de ser sin contraprestación directa."
+    },
+    "referencias": [
+      {
+        "norma": "lgs",
+        "articulo": "2",
+        "apartado": "1.a",
+        "version_boe": "20261003"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E24"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente: art. 2.1.a exige entrega sin contraprestacion directa; b, c y d no son requisito.",
+      "texto_comprobado": "lgs art. 2.1.a (version 20261003)",
+      "nivel": "normal",
+      "huella": "856d8a7713c365a8"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E24-002",
+    "origen": "generada",
+    "enunciado": "¿Cuál de los siguientes supuestos NO figura entre los que, según el artículo 2.4 de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, no tienen carácter de subvenciones?",
+    "opciones": {
+      "a": "Los beneficios fiscales y los beneficios en la cotización a la Seguridad Social.",
+      "b": "Las prestaciones reconocidas por el Fondo de Garantía Salarial.",
+      "c": "Las ayudas económicas de emergencia o urgencia social gestionadas a través de los servicios sociales.",
+      "d": "El crédito oficial cuando la Administración subvencione al prestatario parte de los intereses de la operación."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 2.4.h) LGS excluye el crédito oficial «salvo en los supuestos en que la Administración pública subvencione al prestatario la totalidad o parte de los intereses u otras contraprestaciones de la operación de crédito». Ese supuesto, por tanto, no está excluido del carácter de subvención.",
+    "explicacion_opciones": {
+      "a": "Sí figura: art. 2.4.g) LGS (beneficios fiscales y en la cotización a la Seguridad Social).",
+      "b": "Sí figura: art. 2.4.f) LGS (prestaciones reconocidas por el Fondo de Garantía Salarial).",
+      "c": "Sí figura: art. 2.4.j) LGS, letra añadida por la Ley 4/2026, de 1 de octubre."
+    },
+    "referencias": [
+      {
+        "norma": "lgs",
+        "articulo": "2",
+        "apartado": "4",
+        "version_boe": "20261003"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E24"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "rechazada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "rechazada",
+      "motivo": "Doble negacion en el enunciado ('NO figura entre los que... no tienen caracter de subvenciones'), prohibida por la guia de estilo. La clave d seria correcta (art. 2.4.h excluye el credito oficial salvo subvencion de intereses) y a, b, c figuran en 2.4.g, f, j, pero hay que reformular en positivo.",
+      "texto_comprobado": "lgs art. 2.4 (version 20261003; letra j anadida por Ley 4/2026)",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E24-003",
+    "origen": "generada",
+    "enunciado": "De acuerdo con el artículo 2 de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, las aportaciones dinerarias que, en concepto de cuotas ordinarias o extraordinarias, realicen las entidades locales a favor de las asociaciones a que se refiere la disposición adicional quinta de la Ley 7/1985, de 2 de abril:",
+    "opciones": {
+      "a": "Tienen la consideración de subvenciones nominativas a todos los efectos.",
+      "b": "No están comprendidas en el ámbito de aplicación de la ley.",
+      "c": "Solo quedan fuera de la ley si son cuotas ordinarias.",
+      "d": "Se conceden en régimen de concurrencia competitiva."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 2.3 LGS dispone que «tampoco estarán comprendidas en el ámbito de aplicación de esta ley» las aportaciones dinerarias que, en concepto de cuotas, tanto ordinarias como extraordinarias, realicen las entidades locales a favor de las asociaciones de la DA 5.ª de la Ley 7/1985.",
+    "explicacion_opciones": {
+      "a": "No son subvenciones: el art. 2.3 las deja fuera del ámbito de aplicación de la LGS.",
+      "c": "El art. 2.3 excluye las cuotas «tanto ordinarias como extraordinarias».",
+      "d": "Al estar excluidas de la LGS (art. 2.3), no se les aplica su procedimiento de concurrencia competitiva."
+    },
+    "referencias": [
+      {
+        "norma": "lgs",
+        "articulo": "2",
+        "apartado": "3",
+        "version_boe": "20261003"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E24"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 2.3: las cuotas ordinarias y extraordinarias a asociaciones de la DA 5 LBRL quedan fuera del ambito de la ley. c es falsa (tambien las extraordinarias); a y d inventadas.",
+      "texto_comprobado": "lgs art. 2.3 (version 20261003)",
+      "nivel": "normal",
+      "huella": "484d731139a2af41"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E24-004",
+    "origen": "generada",
+    "enunciado": "En el procedimiento de concesión de subvenciones en régimen de concurrencia competitiva, conforme al artículo 22.1 de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, la propuesta de concesión se formulará al órgano concedente por:",
+    "opciones": {
+      "a": "El órgano instructor, sin intervención de ningún órgano colegiado.",
+      "b": "Un órgano colegiado a través del órgano instructor.",
+      "c": "La Intervención, previa fiscalización del gasto.",
+      "d": "Una comisión informativa del Pleno de la corporación."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 22.1, párrafo segundo, LGS establece que «la propuesta de concesión se formulará al órgano concedente por un órgano colegiado a través del órgano instructor», cuya composición será la que establezcan las bases reguladoras.",
+    "explicacion_opciones": {
+      "a": "El art. 22.1 exige la intervención de un órgano colegiado; el instructor solo la canaliza.",
+      "c": "El art. 22.1 no atribuye la propuesta a la Intervención, sino a un órgano colegiado a través del instructor.",
+      "d": "La composición del órgano colegiado la fijan las bases reguladoras (art. 22.1); la ley no menciona comisiones informativas."
+    },
+    "referencias": [
+      {
+        "norma": "lgs",
+        "articulo": "22",
+        "apartado": "1",
+        "version_boe": "20121228"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E24"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 22.1 par. 2: propuesta de concesion formulada por un organo colegiado a traves del organo instructor. Distractores falsos.",
+      "texto_comprobado": "lgs art. 22.1 (version 20121228)",
+      "nivel": "normal",
+      "huella": "d310a09af722fcaa"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E24-005",
+    "origen": "generada",
+    "enunciado": "Según el artículo 22.2 de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, podrán concederse de forma directa:",
+    "opciones": {
+      "a": "Las subvenciones previstas nominativamente en los Presupuestos de las Entidades Locales.",
+      "b": "Aquellas cuyo otorgamiento o cuantía venga impuesto a la Administración por una norma de rango legal.",
+      "c": "Con carácter excepcional, aquellas en que se acrediten razones de interés público, social, económico o humanitario que dificulten su convocatoria pública.",
+      "d": "Todas las anteriores son correctas."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 22.2 LGS enumera tres supuestos de concesión directa: a) las previstas nominativamente en los Presupuestos Generales del Estado, de las Comunidades Autónomas o de las Entidades Locales; b) aquellas cuyo otorgamiento o cuantía venga impuesto por una norma de rango legal; y c) con carácter excepcional, aquellas en que se acrediten razones de interés público, social, económico o humanitario, u otras debidamente justificadas que dificulten su convocatoria pública.",
+    "explicacion_opciones": {
+      "a": "Es correcta (art. 22.2.a), pero también lo son b) y c), por lo que la respuesta completa es d).",
+      "b": "Es correcta (art. 22.2.b), pero también lo son a) y c), por lo que la respuesta completa es d).",
+      "c": "Es correcta (art. 22.2.c), pero también lo son a) y b), por lo que la respuesta completa es d)."
+    },
+    "referencias": [
+      {
+        "norma": "lgs",
+        "articulo": "22",
+        "apartado": "2",
+        "version_boe": "20121228"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E24"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 22.2.a, b y c recogen literalmente las tres opciones; 'todas las anteriores' es la unica correcta (un solo comodin).",
+      "texto_comprobado": "lgs art. 22.2 (version 20121228)",
+      "nivel": "normal",
+      "huella": "0c0d09c59b04df44"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E24-006",
+    "origen": "generada",
+    "enunciado": "Conforme al artículo 23.2 de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, la convocatoria de subvenciones en régimen de concurrencia competitiva deberá publicarse en la Base de Datos Nacional de Subvenciones y un extracto de la misma en:",
+    "opciones": {
+      "a": "El «Boletín Oficial del Estado».",
+      "b": "El Boletín Oficial de la Provincia.",
+      "c": "El diario oficial de la comunidad autónoma.",
+      "d": "El tablón de edictos de la sede electrónica."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 23.2 LGS (redacción dada por la Ley 15/2014, aplicable a las subvenciones convocadas a partir del 1 de enero de 2016) dispone que «la convocatoria deberá publicarse en la BDNS y un extracto de la misma, en el \"Boletín Oficial del Estado\" de acuerdo con el procedimiento establecido en el artículo 20.8».",
+    "explicacion_opciones": {
+      "b": "El art. 23.2 exige publicar el extracto en el BOE, no en el boletín provincial.",
+      "c": "El art. 23.2 exige publicar el extracto en el BOE, no en el diario autonómico.",
+      "d": "El art. 23.2 no menciona el tablón de edictos: el extracto se publica en el BOE."
+    },
+    "referencias": [
+      {
+        "norma": "lgs",
+        "articulo": "23",
+        "apartado": "2",
+        "version_boe": "20140917"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E24"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "revisar",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Contenido correcto (art. 23.2: BDNS y extracto en BOE) y unica respuesta a. Pero el apartado 23.2 remite a la Ley 30/1992 derogada y la redaccion vigente solo aplica a convocatorias desde 1/1/2016 (DT 10 Ley 15/2014); se escala segun criterio de remision a la Ley 30/1992.",
+      "texto_comprobado": "lgs art. 23.2 (version 20140917)",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E24-007",
+    "origen": "generada",
+    "enunciado": "Cuando la normativa reguladora de la subvención admita sustituir la presentación de determinados documentos por una declaración responsable del solicitante, según el artículo 23.4 de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, antes de la propuesta de resolución de concesión se deberá requerir la documentación acreditativa en un plazo no superior a:",
+    "opciones": {
+      "a": "10 días.",
+      "b": "Un mes.",
+      "c": "15 días.",
+      "d": "20 días."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 23.4 LGS establece que, con anterioridad a la propuesta de resolución de concesión, «se deberá requerir la presentación de la documentación que acredite la realidad de los datos contenidos en la citada declaración, en un plazo no superior a 15 días».",
+    "explicacion_opciones": {
+      "a": "Diez días es el plazo de subsanación de solicitudes (art. 23.5), no el de este requerimiento, que es de 15 días (art. 23.4).",
+      "b": "El plazo no puede superar 15 días, no un mes (art. 23.4).",
+      "d": "El plazo no puede superar 15 días, no 20 (art. 23.4)."
+    },
+    "referencias": [
+      {
+        "norma": "lgs",
+        "articulo": "23",
+        "apartado": "4",
+        "version_boe": "20140917"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E24"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 23.4: requerir documentacion acreditativa en plazo no superior a 15 dias; el apartado no remite a la Ley 30/1992. Distractores 10, 1 mes y 20 dias falsos.",
+      "texto_comprobado": "lgs art. 23.4 (version 20140917)",
+      "nivel": "normal",
+      "huella": "f6a45b79278fad1a"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E24-008",
+    "origen": "generada",
+    "enunciado": "Una asociación de vecinos presenta su solicitud a una convocatoria de subvenciones de la Diputación sin acompañar uno de los documentos exigidos. De acuerdo con el artículo 23.5 de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, el órgano competente le requerirá para que subsane en el plazo:",
+    "opciones": {
+      "a": "Máximo de 10 días, prorrogable a petición del interesado, con advertencia de caducidad.",
+      "b": "Máximo e improrrogable de 10 días, indicándole que, si no lo hiciese, se le tendrá por desistido de su solicitud.",
+      "c": "Máximo e improrrogable de 15 días, indicándole que, si no lo hiciese, se le tendrá por desistido de su solicitud.",
+      "d": "De 10 días, transcurrido el cual se desestimará la solicitud por silencio administrativo."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 23.5 LGS dispone que, si la solicitud no reúne los requisitos de la convocatoria, se requerirá al interesado para que la subsane «en el plazo máximo e improrrogable de 10 días, indicándole que si no lo hiciese se le tendrá por desistido de su solicitud», previa resolución.",
+    "explicacion_opciones": {
+      "a": "El plazo es improrrogable y la consecuencia es tenerle por desistido, no la caducidad (art. 23.5).",
+      "c": "El plazo de subsanación es de 10 días, no de 15 (art. 23.5).",
+      "d": "La consecuencia de no subsanar es tenerle por desistido, no la desestimación por silencio (art. 23.5)."
+    },
+    "referencias": [
+      {
+        "norma": "lgs",
+        "articulo": "23",
+        "apartado": "5",
+        "version_boe": "20140917"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E24"
+      ]
+    },
+    "dificultad": 3,
+    "estado": "revisar",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Contenido coincide con 23.5 (10 dias maximo e improrrogable, desistimiento; clave b unica). Pero el apartado remite al art. 71 de la Ley 30/1992 derogada; se escala por ese motivo. Caso coherente.",
+      "texto_comprobado": "lgs art. 23.5 (version 20140917)",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E24-009",
+    "origen": "generada",
+    "enunciado": "Según el artículo 24.3 de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, el plazo para la emisión de los informes que se pidan en la instrucción del procedimiento de concesión será de:",
+    "opciones": {
+      "a": "10 días, salvo que el órgano instructor solicite un plazo menor o mayor, que no podrá exceder de un mes.",
+      "b": "10 días, salvo que el órgano instructor solicite un plazo menor o mayor, que no podrá exceder de dos meses.",
+      "c": "15 días, salvo que el órgano instructor solicite un plazo menor o mayor, que no podrá exceder de dos meses.",
+      "d": "15 días, salvo que el órgano instructor solicite un plazo menor o mayor, que no podrá exceder de tres meses."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 24.3.a) LGS fija que el plazo de emisión de los informes «será de 10 días, salvo que el órgano instructor, atendiendo a las características del informe solicitado o del propio procedimiento, solicite su emisión en un plazo menor o mayor, sin que en este último caso pueda exceder de dos meses».",
+    "explicacion_opciones": {
+      "a": "El plazo mayor puede llegar a dos meses, no a uno (art. 24.3.a).",
+      "c": "El plazo general es de 10 días, no de 15 (art. 24.3.a).",
+      "d": "El plazo general es de 10 días y el máximo de dos meses (art. 24.3.a)."
+    },
+    "referencias": [
+      {
+        "norma": "lgs",
+        "articulo": "24",
+        "apartado": "3.a",
+        "version_boe": "20031118"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E24"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 24.3.a: 10 dias, ampliable sin exceder de dos meses. Unica opcion exacta es b.",
+      "texto_comprobado": "lgs art. 24.3.a (version 20031118)",
+      "nivel": "normal",
+      "huella": "b2fe6b1f7c206e50"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E24-010",
+    "origen": "generada",
+    "enunciado": "En la instrucción del procedimiento de concesión de subvenciones, conforme al artículo 24.4 de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, se podrá prescindir del trámite de audiencia cuando no figuren en el procedimiento ni sean tenidos en cuenta otros hechos ni otras alegaciones y pruebas que las aducidas por los interesados. En ese caso:",
+    "opciones": {
+      "a": "La propuesta de resolución formulada tendrá el carácter de definitiva.",
+      "b": "El órgano colegiado deberá emitir un nuevo informe de evaluación.",
+      "c": "La propuesta se someterá a información pública durante un plazo de 10 días.",
+      "d": "Se requerirá informe previo de la Intervención antes de resolver."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 24.4, párrafo tercero, LGS establece que, cuando se prescinda del trámite de audiencia en esos términos, «la propuesta de resolución formulada tendrá el carácter de definitiva».",
+    "explicacion_opciones": {
+      "b": "El art. 24.4 no exige un nuevo informe del órgano colegiado: la propuesta pasa a ser definitiva.",
+      "c": "El art. 24.4 no prevé información pública; los 10 días son el plazo de alegaciones a la propuesta provisional cuando hay audiencia.",
+      "d": "El art. 24.4 no exige informe de la Intervención en este supuesto: la propuesta tiene carácter de definitiva."
+    },
+    "referencias": [
+      {
+        "norma": "lgs",
+        "articulo": "24",
+        "apartado": "4",
+        "version_boe": "20031118"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E24"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 24.4 par. 3: si se prescinde de audiencia la propuesta tiene caracter de definitiva. b, c, d inventados.",
+      "texto_comprobado": "lgs art. 24.4 (version 20031118)",
+      "nivel": "normal",
+      "huella": "f987c75b570bcf4e"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E24-011",
+    "origen": "generada",
+    "enunciado": "De acuerdo con el artículo 24.6 de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, las propuestas de resolución provisional y definitiva:",
+    "opciones": {
+      "a": "Crean derecho a favor del beneficiario propuesto desde que se le notifica la propuesta definitiva.",
+      "b": "Crean derecho a favor del beneficiario propuesto desde que comunica su aceptación.",
+      "c": "No crean derecho alguno a favor del beneficiario propuesto mientras no se le haya notificado la resolución de concesión.",
+      "d": "No crean derecho alguno a favor del beneficiario propuesto mientras no se haya publicado la convocatoria en la BDNS."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 24.6 LGS dispone que «las propuestas de resolución provisional y definitiva no crean derecho alguno a favor del beneficiario propuesto, frente a la Administración, mientras no se le haya notificado la resolución de concesión».",
+    "explicacion_opciones": {
+      "a": "Ni siquiera la propuesta definitiva crea derecho: hace falta que se notifique la resolución de concesión (art. 24.6).",
+      "b": "La aceptación (art. 24.5) no crea derecho; solo la notificación de la resolución de concesión (art. 24.6).",
+      "d": "El momento relevante es la notificación de la resolución de concesión, no la publicación de la convocatoria (art. 24.6)."
+    },
+    "referencias": [
+      {
+        "norma": "lgs",
+        "articulo": "24",
+        "apartado": "6",
+        "version_boe": "20031118"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E24"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 24.6: no crean derecho mientras no se haya notificado la resolucion de concesion. Unica correcta c.",
+      "texto_comprobado": "lgs art. 24.6 (version 20031118)",
+      "nivel": "normal",
+      "huella": "885f91e17471adcc"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E24-012",
+    "origen": "generada",
+    "enunciado": "La Diputación publica el 15 de marzo de 2026 una convocatoria de subvenciones para asociaciones culturales, sin posponer sus efectos. Ni la convocatoria, ni una norma con rango de ley, ni la normativa de la Unión Europea establecen un plazo especial. Una asociación presentó su solicitud el 2 de abril de 2026 y no ha recibido notificación alguna. Según el artículo 25 de la Ley 38/2003, de 17 de noviembre, General de Subvenciones:",
+    "opciones": {
+      "a": "Podrá entender estimada por silencio su solicitud cuando hayan transcurrido seis meses desde la publicación de la convocatoria.",
+      "b": "Podrá entender desestimada su solicitud cuando hayan transcurrido seis meses desde que presentó su solicitud.",
+      "c": "Podrá entender desestimada su solicitud cuando hayan transcurrido seis meses desde la publicación de la convocatoria.",
+      "d": "Podrá entender desestimada su solicitud cuando hayan transcurrido tres meses desde que presentó su solicitud."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 25.4 LGS fija un plazo máximo para resolver y notificar de seis meses, que «se computará a partir de la publicación de la correspondiente convocatoria, salvo que la misma posponga sus efectos a una fecha posterior»; aquí no los pospone, así que el plazo corre desde el 15 de marzo de 2026, no desde la solicitud. El art. 25.5 añade que el vencimiento del plazo sin notificación legitima a los interesados «para entender desestimada por silencio administrativo la solicitud».",
+    "explicacion_opciones": {
+      "a": "El silencio es desestimatorio, no estimatorio (art. 25.5).",
+      "b": "El plazo de seis meses se computa desde la publicación de la convocatoria, no desde la solicitud (art. 25.4).",
+      "d": "El plazo es de seis meses y se computa desde la publicación de la convocatoria (art. 25.4)."
+    },
+    "referencias": [
+      {
+        "norma": "lgs",
+        "articulo": "25",
+        "apartado": "4",
+        "version_boe": "20031118"
+      },
+      {
+        "norma": "lgs",
+        "articulo": "25",
+        "apartado": "5",
+        "version_boe": "20031118"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E24"
+      ]
+    },
+    "dificultad": 3,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Caso: publicacion 15/03/2026, plazo maximo 6 meses desde publicacion (25.4), vencimiento legitima para entender desestimada por silencio (25.5). Solicitud el 2/4 irrelevante (distractores b y d lo usan). El apartado 25.4-5 no remite a la Ley 30/1992 (si lo hace 25.1, no evaluado). Respuesta c unica.",
+      "texto_comprobado": "lgs art. 25.4 y 25.5 (version 20031118)",
+      "nivel": "normal",
+      "huella": "ca2d84e591eaa531"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E24-013",
+    "origen": "generada",
+    "enunciado": "En relación con la reformulación de solicitudes, señale la respuesta correcta según el artículo 27 de la Ley 38/2003, de 17 de noviembre, General de Subvenciones:",
+    "opciones": {
+      "a": "Procede cuando el importe de la propuesta de resolución definitiva sea superior al solicitado.",
+      "b": "Es obligatoria siempre que el importe propuesto sea inferior al que figura en la solicitud.",
+      "c": "Permite modificar los criterios de valoración para ajustarlos a la subvención otorgable.",
+      "d": "Solo puede instarse del beneficiario si así se ha previsto en las bases reguladoras."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 27.1 LGS permite, cuando el importe de la propuesta de resolución provisional sea inferior al solicitado, instar del beneficiario la reformulación de su solicitud «si así se ha previsto en las bases reguladoras».",
+    "explicacion_opciones": {
+      "a": "Procede cuando el importe de la propuesta provisional es inferior, no superior, al solicitado (art. 27.1).",
+      "b": "No es obligatoria: «se podrá instar» y solo si lo prevén las bases reguladoras (art. 27.1).",
+      "c": "La reformulación debe respetar los criterios de valoración establecidos (art. 27.3)."
+    },
+    "referencias": [
+      {
+        "norma": "lgs",
+        "articulo": "27",
+        "apartado": "1",
+        "version_boe": "20031118"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E24"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 27.1: se puede instar la reformulacion si asi se ha previsto en bases y cuando el importe de la propuesta provisional es inferior al solicitado. a, b y c falsos (27.1 y 27.3).",
+      "texto_comprobado": "lgs art. 27.1 (version 20031118)",
+      "nivel": "normal",
+      "huella": "04137328c087412d"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E24-014",
+    "origen": "generada",
+    "enunciado": "Conforme al artículo 36 de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, la carencia o insuficiencia de crédito en la resolución de concesión de una subvención es causa de:",
+    "opciones": {
+      "a": "Anulabilidad de la resolución de concesión.",
+      "b": "Nulidad de la resolución de concesión.",
+      "c": "Reintegro, pero no de invalidez de la resolución.",
+      "d": "Simple irregularidad no invalidante."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 36.1.b) LGS incluye entre las causas de nulidad de la resolución de concesión «la carencia o insuficiencia de crédito».",
+    "explicacion_opciones": {
+      "a": "La anulabilidad (art. 36.2) comprende las demás infracciones; la falta de crédito es causa de nulidad (art. 36.1.b).",
+      "c": "La falta de crédito no figura entre las causas de reintegro del art. 37, sino entre las de nulidad (art. 36.1.b).",
+      "d": "El art. 36.1.b) la califica expresamente como causa de nulidad."
+    },
+    "referencias": [
+      {
+        "norma": "lgs",
+        "articulo": "36",
+        "apartado": "1.b",
+        "version_boe": "20031118"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E24"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 36.1.b: carencia o insuficiencia de credito es causa de nulidad. El apartado tratado no remite a la Ley 30/1992 (si lo hacen 36.1.a, 2 y 3).",
+      "texto_comprobado": "lgs art. 36.1.b (version 20031118)",
+      "nivel": "normal",
+      "huella": "5bee116bda031d4b"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E24-015",
+    "origen": "generada",
+    "enunciado": "¿Cuál de las siguientes constituye una causa de reintegro según el artículo 37.1 de la Ley 38/2003, de 17 de noviembre, General de Subvenciones?",
+    "opciones": {
+      "a": "La falta de presentación de solicitud en la convocatoria del ejercicio siguiente.",
+      "b": "El cambio de domicilio social del beneficiario después del pago.",
+      "c": "La resistencia, excusa, obstrucción o negativa a las actuaciones de comprobación y control financiero.",
+      "d": "La obtención de otra subvención destinada a una finalidad distinta."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 37.1.e) LGS recoge como causa de reintegro la «resistencia, excusa, obstrucción o negativa a las actuaciones de comprobación y control financiero previstas en los artículos 14 y 15 de esta ley».",
+    "explicacion_opciones": {
+      "a": "No figura en el art. 37.1: no solicitar nuevas subvenciones no es causa de reintegro.",
+      "b": "No figura en el art. 37.1: el cambio de domicilio no es causa de reintegro.",
+      "d": "No figura en el art. 37.1: obtener otra subvención para una finalidad distinta no es causa de reintegro."
+    },
+    "referencias": [
+      {
+        "norma": "lgs",
+        "articulo": "37",
+        "apartado": "1.e",
+        "version_boe": "20170628"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E24"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "notas": "Espejo de OF-DIPU-ADM-2026-E1-A-008 (lgs art. 37.1).",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 37.1.e: resistencia, excusa, obstruccion o negativa a comprobacion y control financiero es causa de reintegro. Distractores no son causas. Espejo de la oficial E1-A-008 pero con otra respuesta y enunciado distinto; aceptable.",
+      "texto_comprobado": "lgs art. 37.1.e (version 20170628)",
+      "nivel": "normal",
+      "huella": "b2b9620813511b74"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E24-016",
+    "origen": "generada",
+    "enunciado": "Según el artículo 37.1 de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, cuando proceda el reintegro de las cantidades percibidas se exigirá el interés de demora correspondiente:",
+    "opciones": {
+      "a": "Desde la concesión de la subvención hasta la fecha de notificación de la resolución que acuerde el reintegro.",
+      "b": "Desde el vencimiento del plazo de justificación hasta la fecha del ingreso.",
+      "c": "Desde el acuerdo de inicio del procedimiento de reintegro hasta la fecha del ingreso.",
+      "d": "Desde el pago hasta que se acuerde la procedencia del reintegro o, si es anterior, hasta el ingreso."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 37.1 LGS (redacción de la Ley 3/2017) ordena exigir el interés de demora «desde el momento del pago de la subvención hasta la fecha en que se acuerde la procedencia del reintegro, o la fecha en que el deudor ingrese el reintegro si es anterior a ésta».",
+    "explicacion_opciones": {
+      "a": "El cómputo empieza en el pago, no en la concesión, y termina cuando se acuerda la procedencia del reintegro (art. 37.1).",
+      "b": "El cómputo empieza en el pago de la subvención, no al vencer el plazo de justificación (art. 37.1).",
+      "c": "El cómputo empieza en el pago de la subvención, no en el acuerdo de inicio (art. 37.1)."
+    },
+    "referencias": [
+      {
+        "norma": "lgs",
+        "articulo": "37",
+        "apartado": "1",
+        "version_boe": "20170628"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E24"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "notas": "Espejo de OF-DIPU-ADM-2026-E1-A-008 (lgs art. 37.1).",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 37.1: interes de demora desde el pago hasta el acuerdo de procedencia del reintegro o, si es anterior, hasta el ingreso. Unica correcta d.",
+      "texto_comprobado": "lgs art. 37.1 (version 20170628)",
+      "nivel": "normal",
+      "huella": "075f495531b46086"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E24-017",
+    "origen": "generada",
+    "enunciado": "De conformidad con el artículo 38 de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, el interés de demora aplicable en materia de subvenciones será:",
+    "opciones": {
+      "a": "El interés legal del dinero incrementado en un 25 por ciento, salvo que la Ley de Presupuestos Generales del Estado establezca otro diferente.",
+      "b": "El interés legal del dinero incrementado en un 10 por ciento, salvo que la Ley de Presupuestos Generales del Estado establezca otro diferente.",
+      "c": "El interés legal del dinero, sin incremento alguno, salvo que las bases reguladoras de la subvención establezcan otro diferente.",
+      "d": "El interés legal del dinero incrementado en un 50 por ciento, salvo que las bases reguladoras de cada subvención establezcan otro tipo diferente."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 38.2 LGS dispone que «el interés de demora aplicable en materia de subvenciones será el interés legal del dinero incrementado en un 25 por ciento, salvo que la Ley de Presupuestos Generales del Estado establezca otro diferente».",
+    "explicacion_opciones": {
+      "b": "El incremento es del 25 por ciento, no del 10 (art. 38.2).",
+      "c": "Hay un incremento del 25 por ciento y la excepción la fija la Ley de Presupuestos Generales del Estado, no las bases (art. 38.2).",
+      "d": "El incremento es del 25 por ciento y la excepción corresponde a la Ley de Presupuestos Generales del Estado (art. 38.2)."
+    },
+    "referencias": [
+      {
+        "norma": "lgs",
+        "articulo": "38",
+        "apartado": "2",
+        "version_boe": "20221224"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E24"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 38.2: interes legal incrementado en 25 por ciento salvo que la LPGE disponga otro. Las notas del BOE sobre tipos temporales no afectan a la formula.",
+      "texto_comprobado": "lgs art. 38.2 (version 20221224)",
+      "nivel": "normal",
+      "huella": "c27fc40a1395a0ec"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E24-018",
+    "origen": "generada",
+    "enunciado": "Conforme al artículo 39 de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, el cómputo del plazo de prescripción del derecho de la Administración a reconocer o liquidar el reintegro se interrumpirá:",
+    "opciones": {
+      "a": "Por cualquier acción de la Administración conducente a determinar una causa de reintegro, aunque se realice sin conocimiento formal del beneficiario.",
+      "b": "Únicamente por la notificación al beneficiario del acuerdo de iniciación del procedimiento de reintegro.",
+      "c": "Por la interposición de recursos de cualquier clase.",
+      "d": "Ninguna de las anteriores es correcta."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 39.3.b) LGS prevé que el cómputo del plazo de prescripción se interrumpirá «por la interposición de recursos de cualquier clase, por la remisión del tanto de culpa a la jurisdicción penal o por la presentación de denuncia ante el Ministerio Fiscal».",
+    "explicacion_opciones": {
+      "a": "La acción de la Administración interrumpe la prescripción solo si se realiza «con conocimiento formal del beneficiario» (art. 39.3.a).",
+      "b": "No es la única causa: el art. 39.3 recoge otras, como los recursos o las actuaciones fehacientes del beneficiario.",
+      "d": "La opción c) es correcta según el art. 39.3.b)."
+    },
+    "referencias": [
+      {
+        "norma": "lgs",
+        "articulo": "39",
+        "apartado": "3.b",
+        "version_boe": "20031118"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E24"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 39.3.b: la interposicion de recursos de cualquier clase interrumpe la prescripcion. a es falsa (exige conocimiento formal, 39.3.a), b falsa ('unicamente'), d falsa porque c es correcta.",
+      "texto_comprobado": "lgs art. 39.3 (version 20031118)",
+      "nivel": "normal",
+      "huella": "f995362df4653a38"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E24-019",
+    "origen": "generada",
+    "enunciado": "Una sociedad limitada beneficiaria de una subvención provincial incumple el objetivo que fundamentó la concesión, y su administrador había adoptado los acuerdos que hicieron posible el incumplimiento. Según el artículo 40 de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, respecto de la obligación de reintegro, el administrador:",
+    "opciones": {
+      "a": "No responde, porque la obligación de reintegro corresponde solo al beneficiario.",
+      "b": "Responde solidariamente con la sociedad.",
+      "c": "Responde solidariamente, pero solo hasta el límite de su participación en el capital.",
+      "d": "Responde subsidiariamente."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 40.3 LGS establece que «responderán subsidiariamente de la obligación de reintegro los administradores de las sociedades mercantiles […] que no realizasen los actos necesarios que fueran de su incumbencia para el cumplimiento de las obligaciones infringidas, adoptasen acuerdos que hicieran posibles los incumplimientos o consintieran el de quienes de ellos dependan». El incumplimiento del objetivo es causa de reintegro (art. 37.1.b).",
+    "explicacion_opciones": {
+      "a": "El art. 40.3 hace responder a los administradores que adoptaron acuerdos que hicieron posible el incumplimiento.",
+      "b": "La responsabilidad solidaria del art. 40.2 corresponde a otros sujetos (miembros de agrupaciones, representantes legales de quien carece de capacidad de obrar, comunidades de bienes); la del administrador es subsidiaria (art. 40.3).",
+      "c": "El límite de la cuota se aplica a los socios de sociedades disueltas y liquidadas (art. 40.4); el administrador responde subsidiariamente (art. 40.3)."
+    },
+    "referencias": [
+      {
+        "norma": "lgs",
+        "articulo": "40",
+        "apartado": "3",
+        "version_boe": "20031118"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E24"
+      ]
+    },
+    "dificultad": 3,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Caso coherente: sociedad mercantil, administrador que adopta acuerdos que hacen posible el incumplimiento responde subsidiariamente (art. 40.3). Solidaria es para otros supuestos (40.2, 40.4).",
+      "texto_comprobado": "lgs art. 40.3 (version 20031118)",
+      "nivel": "normal",
+      "huella": "5a48b8972f6aa8fb"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E24-020",
+    "origen": "generada",
+    "enunciado": "Según el artículo 42 de la Ley 38/2003, de 17 de noviembre, General de Subvenciones, el plazo máximo para resolver y notificar la resolución del procedimiento de reintegro, y la consecuencia de su vencimiento sin resolución expresa notificada, son:",
+    "opciones": {
+      "a": "Seis meses desde el acuerdo de iniciación; se produce la caducidad del procedimiento.",
+      "b": "Doce meses desde el acuerdo de iniciación; se produce la caducidad del procedimiento.",
+      "c": "Doce meses desde la notificación al interesado; se produce la prescripción del derecho.",
+      "d": "Seis meses desde la notificación al interesado; se archiva sin efecto alguno sobre la prescripción."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 42.4 LGS fija el plazo máximo de 12 meses «desde la fecha del acuerdo de iniciación» y añade que, si transcurre sin notificarse resolución expresa, «se producirá la caducidad del procedimiento», sin que se considere interrumpida la prescripción por las actuaciones realizadas hasta entonces.",
+    "explicacion_opciones": {
+      "a": "El plazo es de 12 meses, no de seis (art. 42.4).",
+      "c": "El plazo se cuenta desde el acuerdo de iniciación y el efecto es la caducidad, no la prescripción (art. 42.4).",
+      "d": "El plazo es de 12 meses desde el acuerdo de iniciación y se produce la caducidad (art. 42.4)."
+    },
+    "referencias": [
+      {
+        "norma": "lgs",
+        "articulo": "42",
+        "apartado": "4",
+        "version_boe": "20031118"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E24"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "revisar",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "Contenido correcto (art. 42.4: 12 meses desde el acuerdo de iniciacion, caducidad; clave b). Pero el apartado remite a la Ley 30/1992 derogada (suspension y ampliacion, art. 42.5 y 6); se escala por ese motivo.",
+      "texto_comprobado": "lgs art. 42.4 (version 20031118)",
+      "nivel": "normal"
+    }
+  }
+]

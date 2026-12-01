@@ -1,0 +1,977 @@
+[
+  {
+    "id": "GEN-dipucadiz_admin-E19-001",
+    "origen": "generada",
+    "enunciado": "La escala de funcionarios de administración local con habilitación de carácter nacional se subdivide en las subescalas de:",
+    "opciones": {
+      "a": "Secretaría, Intervención y Tesorería.",
+      "b": "Secretaría, Intervención-tesorería y Secretaría-intervención.",
+      "c": "Secretaría general, Intervención general y Tesorería-recaudación.",
+      "d": "Secretaría, Intervención-tesorería y Gestión económico-financiera."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 92 bis.2 LBRL subdivide la escala en tres subescalas: a) Secretaría, b) Intervención-tesorería y c) Secretaría-intervención. Lo reitera el art. 17.1 del RD 128/2018.",
+    "explicacion_opciones": {
+      "a": "Intervención y Tesorería no son subescalas separadas: forman una sola, Intervención-tesorería, y falta la de Secretaría-intervención (art. 92 bis.2 LBRL).",
+      "c": "La ley no habla de Secretaría general, Intervención general ni Tesorería-recaudación como subescalas: son Secretaría, Intervención-tesorería y Secretaría-intervención (art. 92 bis.2 LBRL).",
+      "d": "No existe una subescala de Gestión económico-financiera; la tercera subescala es Secretaría-intervención (art. 92 bis.2 LBRL)."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "92bis",
+        "apartado": "2",
+        "version_boe": "20260603"
+      },
+      {
+        "norma": "rd128-2018",
+        "articulo": "17",
+        "apartado": "1",
+        "version_boe": "20180317"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E19"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Subescalas literales: Secretaría, Intervención-tesorería y Secretaría-intervención. Distractores sin base.",
+      "texto_comprobado": "92 bis.2 (versión 20260603) y rd128-2018 art. 17.1 (20180317)",
+      "nivel": "normal",
+      "huella": "d2a70b6914025522"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E19-002",
+    "origen": "generada",
+    "enunciado": "Los funcionarios de las subescalas de Secretaría e Intervención-tesorería estarán integrados en una de estas categorías:",
+    "opciones": {
+      "a": "Primera, segunda o tercera.",
+      "b": "De acceso o de carrera.",
+      "c": "Entrada o superior.",
+      "d": "Ordinaria o especial."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 92 bis.3 LBRL dispone que los funcionarios de las subescalas de Secretaría e Intervención-tesorería estarán integrados en una de estas dos categorías: entrada o superior (también art. 17.2 y 17.3 RD 128/2018). En la subescala de Secretaría-Intervención no hay categorías (art. 17.4 RD 128/2018).",
+    "explicacion_opciones": {
+      "a": "Primera, segunda y tercera son las clases en que se clasifican los puestos de Secretaría (art. 8.1 RD 128/2018), no las categorías de los funcionarios, que son entrada o superior (art. 92 bis.3 LBRL).",
+      "b": "La ley no distingue categorías de acceso o de carrera: son entrada o superior (art. 92 bis.3 LBRL).",
+      "d": "No existen categorías ordinaria o especial: son entrada o superior (art. 92 bis.3 LBRL)."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "92bis",
+        "apartado": "3",
+        "version_boe": "20260603"
+      },
+      {
+        "norma": "rd128-2018",
+        "articulo": "17",
+        "apartado": "2",
+        "version_boe": "20180317"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E19"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Categorías: entrada o superior, literal. Resto sin base.",
+      "texto_comprobado": "lbrl 92 bis.3 (20260603); rd128-2018 art. 17.2-4 (20180317)",
+      "nivel": "normal",
+      "huella": "a38f791acdf04b04"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E19-003",
+    "origen": "generada",
+    "enunciado": "Según el artículo 92 bis de la Ley 7/1985, en los concursos de provisión de puestos reservados a funcionarios con habilitación de carácter nacional, la puntuación de los méritos correspondientes a las especialidades de la Corporación local alcanzará:",
+    "opciones": {
+      "a": "Hasta un 15 % del total posible.",
+      "b": "Hasta un 20 % del total posible.",
+      "c": "Hasta un 10 % del total posible.",
+      "d": "Hasta un 5 % del total posible."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 92 bis.6 LBRL establece que los méritos de las especialidades de la Corporación local se fijan por esta y su puntuación alcanzará hasta un 5 % del total posible. Los méritos generales alcanzan un mínimo del 80 % y los de la Comunidad Autónoma hasta un 15 %.",
+    "explicacion_opciones": {
+      "a": "Hasta un 15 % pueden alcanzar los méritos de las especialidades de la Comunidad Autónoma, no los de la Corporación local, que llegan hasta un 5 % (art. 92 bis.6 LBRL).",
+      "b": "La ley no fija un 20 % para ningún tipo de mérito; los de la Corporación local alcanzan hasta un 5 % (art. 92 bis.6 LBRL).",
+      "c": "La ley no fija un 10 %; los méritos de la Corporación local alcanzan hasta un 5 % (art. 92 bis.6 LBRL)."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "92bis",
+        "apartado": "6",
+        "version_boe": "20260603"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E19"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Corporación local hasta 5 %; 15 % es CCAA; el párrafo de méritos consta igual en la versión vigente.",
+      "texto_comprobado": "lbrl 92 bis.6 párr. 2 (20260603, redacción RDL 13/2026)",
+      "nivel": "normal",
+      "huella": "cd2340edf1c7e236"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E19-004",
+    "origen": "generada",
+    "enunciado": "Excepcionalmente, en las Diputaciones Provinciales, los puestos de trabajo con funciones reservadas a funcionarios de administración local con habilitación de carácter nacional se podrán cubrir por:",
+    "opciones": {
+      "a": "Libre designación entre funcionarios de la subescala y categoría correspondiente.",
+      "b": "Libre designación entre funcionarios de carrera de cualquier cuerpo o escala del subgrupo A1.",
+      "c": "Nombramiento accidental efectuado por el Presidente de la Diputación Provincial.",
+      "d": "Concurso unitario convocado por la propia Diputación Provincial."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 92 bis.6 LBRL permite que, excepcionalmente, en las Diputaciones Provinciales (entre otras entidades) los puestos con funciones reservadas se cubran por el sistema de libre designación entre funcionarios de la subescala y categoría correspondiente.",
+    "explicacion_opciones": {
+      "b": "La libre designación no se abre a cualquier funcionario del subgrupo A1, sino a los de la subescala y categoría correspondiente (art. 92 bis.6 LBRL).",
+      "c": "Los nombramientos de personal accidental los efectúan las Comunidades Autónomas (art. 92 bis.7 LBRL), y no son el sistema excepcional previsto para las Diputaciones, que es la libre designación (art. 92 bis.6).",
+      "d": "El concurso unitario lo convoca la Administración del Estado, no la Diputación (art. 92 bis.6 LBRL)."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "92bis",
+        "apartado": "6",
+        "version_boe": "20260603"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E19"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Libre designación excepcional en Diputaciones entre funcionarios de la subescala y categoría correspondiente; distractores falsos.",
+      "texto_comprobado": "lbrl 92 bis.6 párr. 4 (20260603, redacción RDL 13/2026)",
+      "nivel": "normal",
+      "huella": "a06b156559474955"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E19-005",
+    "origen": "generada",
+    "enunciado": "De los dos concursos anuales de provisión de puestos reservados a funcionarios con habilitación de carácter nacional, el concurso unitario:",
+    "opciones": {
+      "a": "Es convocado por cada Comunidad Autónoma en su ámbito territorial.",
+      "b": "Tiene naturaleza supletoria y es convocado por la Administración del Estado.",
+      "c": "Es convocado por las Corporaciones locales que tengan puestos vacantes.",
+      "d": "Tiene carácter preferente respecto del concurso ordinario."
+    },
+    "correcta": "b",
+    "explicacion": "Según el art. 92 bis.6 LBRL existen dos concursos anuales, el ordinario y el unitario, «que tendrá naturaleza supletoria». «El concurso unitario será convocado por la Administración del Estado».",
+    "explicacion_opciones": {
+      "a": "Las Comunidades Autónomas no convocan el concurso unitario: lo convoca la Administración del Estado (art. 92 bis.6 LBRL).",
+      "c": "Las Corporaciones locales con vacantes convocan el concurso ordinario, no el unitario, que convoca la Administración del Estado (art. 92 bis.6 LBRL).",
+      "d": "El concurso unitario no es preferente: tiene naturaleza supletoria (art. 92 bis.6 LBRL)."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "92bis",
+        "apartado": "6",
+        "version_boe": "20260603"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E19"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Concurso unitario: naturaleza supletoria y convocado por la Administración del Estado; única opción correcta.",
+      "texto_comprobado": "lbrl 92 bis.6 párr. 3 (20260603, redacción RDL 13/2026)",
+      "nivel": "normal",
+      "huella": "f283c360ea39fbf9"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E19-006",
+    "origen": "generada",
+    "enunciado": "Según el artículo 92 bis.8 de la Ley 7/1985, con carácter general, para poder participar en los concursos de provisión de puestos de trabajo, los funcionarios con habilitación de carácter nacional deberán permanecer en cada puesto obtenido por concurso un mínimo de:",
+    "opciones": {
+      "a": "Un año.",
+      "b": "Dos años.",
+      "c": "Tres años.",
+      "d": "Cinco años."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 92 bis.8 LBRL exige permanecer en cada puesto obtenido por concurso un mínimo de dos años para poder participar en los concursos de provisión o ser nombrado con carácter provisional en otro puesto, salvo en el ámbito de una misma Entidad Local.",
+    "explicacion_opciones": {
+      "a": "El mínimo no es de un año, sino de dos (art. 92 bis.8 LBRL).",
+      "c": "Tres años es la duración máxima de la suspensión de funciones por falta grave (art. 92 bis.11), no el plazo de permanencia, que es de dos años (art. 92 bis.8 LBRL).",
+      "d": "El mínimo no es de cinco años, sino de dos (art. 92 bis.8 LBRL)."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "92bis",
+        "apartado": "8",
+        "version_boe": "20260603"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E19"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Dos años literal. Referencia al art. 92 bis.11 en explicación c exacta (suspensión máx. 3 años por faltas graves).",
+      "texto_comprobado": "lbrl 92 bis.8 (20260603)",
+      "nivel": "normal",
+      "huella": "de40b1a026c92754"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E19-007",
+    "origen": "generada",
+    "enunciado": "Al Interventor de un ayuntamiento gaditano de 8.000 habitantes se le imputan unos hechos que podrían ser constitutivos de falta muy grave tipificada en la normativa básica estatal. Según la Ley 7/1985, el órgano competente para incoar el expediente disciplinario es:",
+    "opciones": {
+      "a": "La Comunidad Autónoma de Andalucía.",
+      "b": "El Alcalde del Ayuntamiento donde se cometieron los hechos.",
+      "c": "El Ministerio de Hacienda y Administraciones Públicas.",
+      "d": "La Diputación Provincial de Cádiz."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 92 bis.10.c) LBRL atribuye la incoación al Ministerio de Hacienda y Administraciones Públicas cuando los hechos pudieran ser constitutivos de faltas muy graves tipificadas en la normativa básica estatal.",
+    "explicacion_opciones": {
+      "a": "La Comunidad Autónoma es competente salvo cuando los hechos pudieran ser faltas muy graves tipificadas en la normativa básica estatal, que es justo este caso (art. 92 bis.10.b LBRL).",
+      "b": "El órgano de la Corporación solo incoa cuando los hechos pudieran ser constitutivos de falta leve (art. 92 bis.10.a LBRL).",
+      "d": "La Diputación Provincial no figura entre los órganos competentes para incoar estos expedientes (art. 92 bis.10 LBRL)."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "92bis",
+        "apartado": "10",
+        "version_boe": "20260603"
+      }
+    ],
+    "dificultad": 3,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E19"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Falta muy grave tipificada en normativa básica estatal: incoa el Ministerio de Hacienda y AAPP (denominación literal de la ley). Supuesto coherente.",
+      "texto_comprobado": "lbrl 92 bis.10.c (20260603)",
+      "nivel": "normal",
+      "huella": "ded7a2d7c397cf81"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E19-008",
+    "origen": "generada",
+    "enunciado": "Corresponde a las Comunidades Autónomas, de acuerdo con la normativa establecida por la Administración del Estado, efectuar respecto de los funcionarios con habilitación de carácter nacional:",
+    "opciones": {
+      "a": "Los nombramientos provisionales.",
+      "b": "Las comisiones de servicios y las acumulaciones.",
+      "c": "Los nombramientos de personal interino y de personal accidental.",
+      "d": "Todas las anteriores son correctas."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 92 bis.7 LBRL dispone que las Comunidades Autónomas efectuarán, de acuerdo con la normativa establecida por la Administración del Estado, los nombramientos provisionales, las comisiones de servicios, las acumulaciones y los nombramientos de personal interino y de personal accidental. Las tres opciones son correctas.",
+    "explicacion_opciones": {
+      "a": "Es correcta pero incompleta: también corresponden a la Comunidad Autónoma las comisiones de servicios, acumulaciones y nombramientos de interinos y accidentales (art. 92 bis.7 LBRL).",
+      "b": "Es correcta pero incompleta: también le corresponden los nombramientos provisionales y los de personal interino y accidental (art. 92 bis.7 LBRL).",
+      "c": "Es correcta pero incompleta: también le corresponden los nombramientos provisionales, las comisiones de servicios y las acumulaciones (art. 92 bis.7 LBRL)."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "92bis",
+        "apartado": "7",
+        "version_boe": "20260603"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E19"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Los tres supuestos son literales; la opción comodín es la única defendible.",
+      "texto_comprobado": "lbrl 92 bis.7 (20260603)",
+      "nivel": "normal",
+      "huella": "a1c1becc59c075f9"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E19-009",
+    "origen": "generada",
+    "enunciado": "El Real Decreto 128/2018, de 16 de marzo, tiene por objeto el desarrollo del régimen jurídico de la escala de funcionarios de Administración Local con habilitación de carácter nacional, de conformidad con lo previsto en:",
+    "opciones": {
+      "a": "El artículo 92 bis de la Ley 7/1985 y el texto refundido de la Ley del Estatuto Básico del Empleado Público.",
+      "b": "El artículo 92 de la Ley 7/1985 y el texto refundido de las disposiciones legales vigentes en materia de Régimen Local.",
+      "c": "El artículo 130 de la Ley 7/1985 y el texto refundido de la Ley del Estatuto Básico del Empleado Público.",
+      "d": "El artículo 213 del texto refundido de la Ley reguladora de las Haciendas Locales y la Ley 7/1985."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 1 del RD 128/2018 señala que su objeto es el desarrollo del régimen jurídico de la escala «de conformidad con lo previsto en el artículo 92 bis de la Ley 7/1985 [...] y en el texto refundido de la Ley del Estatuto Básico del Empleado Público, aprobado por Real Decreto Legislativo 5/2015».",
+    "explicacion_opciones": {
+      "b": "El RD 128/2018 se dicta conforme al art. 92 bis LBRL, no al art. 92, y junto al TREBEP, no al texto refundido de Régimen Local (art. 1 RD 128/2018).",
+      "c": "El art. 130 LBRL regula los órganos directivos; la norma desarrollada es el art. 92 bis (art. 1 RD 128/2018).",
+      "d": "El art. 213 TRLRHL se cita en el art. 4 del RD a propósito del control interno, pero el objeto se fija conforme al art. 92 bis LBRL y al TREBEP (art. 1 RD 128/2018)."
+    },
+    "referencias": [
+      {
+        "norma": "rd128-2018",
+        "articulo": "1",
+        "version_boe": "20180317"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E19"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Objeto: art. 92 bis LBRL y TREBEP; distractores falsos.",
+      "texto_comprobado": "rd128-2018 art. 1 (20180317)",
+      "nivel": "normal",
+      "huella": "bdf2ef5f55f5cc22"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E19-010",
+    "origen": "generada",
+    "enunciado": "De acuerdo con el Real Decreto 128/2018, a la Secretaría-Intervención le corresponden:",
+    "opciones": {
+      "a": "Únicamente las funciones de fe pública y asesoramiento legal preceptivo.",
+      "b": "Únicamente las funciones de control y fiscalización interna, contabilidad, tesorería y recaudación.",
+      "c": "Las funciones de fe pública y asesoramiento legal preceptivo y las de control y fiscalización interna, contabilidad, tesorería y recaudación.",
+      "d": "Las funciones de fe pública y de contabilidad, pero no las de tesorería y recaudación."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 2.1.c) del RD 128/2018 atribuye a la Secretaría-Intervención las funciones de fe pública y asesoramiento legal preceptivo y las de control y fiscalización interna de la gestión económico-financiera y presupuestaria, y la contabilidad, tesorería y recaudación (igual en el art. 92 bis.2.c LBRL).",
+    "explicacion_opciones": {
+      "a": "Solo fe pública y asesoramiento legal es la función de Secretaría (art. 2.1.a RD 128/2018); la Secretaría-Intervención suma también las de Intervención-Tesorería (art. 2.1.c).",
+      "b": "Solo control, contabilidad, tesorería y recaudación es la Intervención-Tesorería (art. 2.1.b RD 128/2018); la Secretaría-Intervención añade la fe pública y el asesoramiento legal (art. 2.1.c).",
+      "d": "La Secretaría-Intervención comprende también la tesorería y la recaudación (art. 2.1.c RD 128/2018)."
+    },
+    "referencias": [
+      {
+        "norma": "rd128-2018",
+        "articulo": "2",
+        "apartado": "1",
+        "version_boe": "20180317"
+      },
+      {
+        "norma": "lbrl",
+        "articulo": "92bis",
+        "apartado": "2",
+        "version_boe": "20260603"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E19"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Secretaría-Intervención reúne ambas funciones; literal.",
+      "texto_comprobado": "rd128-2018 art. 2.1.c (20180317); lbrl 92 bis.2.c",
+      "nivel": "normal",
+      "huella": "6ce26ef6f3479ceb"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E19-011",
+    "origen": "generada",
+    "enunciado": "Según el artículo 2.2 del Real Decreto 128/2018, quien ostente la responsabilidad administrativa de cada una de las funciones públicas necesarias reservadas a funcionarios con habilitación de carácter nacional:",
+    "opciones": {
+      "a": "Asumirá las atribuciones de los órganos de gobierno en materia de organización de los servicios administrativos.",
+      "b": "Tendrá atribuida la dirección de los servicios encargados de su realización.",
+      "c": "Dependerá jerárquicamente del Interventor en la organización de los servicios.",
+      "d": "Necesitará autorización del Pleno para dirigir los servicios encargados de su realización."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 2.2 del RD 128/2018 dispone que quien ostente la responsabilidad administrativa de cada función «tendrá atribuida la dirección de los servicios encargados de su realización, sin perjuicio de las atribuciones de los órganos de gobierno de la Corporación Local en materia de organización de los servicios administrativos».",
+    "explicacion_opciones": {
+      "a": "Al contrario: la dirección de los servicios se atribuye sin perjuicio de las atribuciones de los órganos de gobierno en materia de organización, que no asume el funcionario (art. 2.2 RD 128/2018).",
+      "c": "El art. 2.2 no establece dependencia del Interventor; atribuye a cada responsable la dirección de sus servicios (art. 2.2 RD 128/2018).",
+      "d": "La dirección de los servicios la tiene atribuida directamente, sin necesidad de autorización del Pleno (art. 2.2 RD 128/2018)."
+    },
+    "referencias": [
+      {
+        "norma": "rd128-2018",
+        "articulo": "2",
+        "apartado": "2",
+        "version_boe": "20180317"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E19"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Dirección de los servicios encargados; literal.",
+      "texto_comprobado": "rd128-2018 art. 2.2 (20180317)",
+      "nivel": "normal",
+      "huella": "14957ecd75b3c6d1"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E19-012",
+    "origen": "generada",
+    "enunciado": "Un municipio de la provincia de Cádiz tiene 4.200 habitantes y un presupuesto de 3.400.000 euros. Conforme al artículo 8.1 del Real Decreto 128/2018, el puesto de Secretaría de su Ayuntamiento se clasificará en:",
+    "opciones": {
+      "a": "Clase primera.",
+      "b": "Clase tercera.",
+      "c": "Clase segunda.",
+      "d": "Clase primera, por superar el presupuesto los 3.000.000 de euros."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 8.1.b) del RD 128/2018 incluye en la clase segunda las Secretarías de municipios de entre 5.001 y 20.000 habitantes «así como los de población inferior a 5.001 habitantes, cuyo presupuesto supere los 3.000.000 de euros». Con 4.200 habitantes y 3.400.000 euros de presupuesto, es clase segunda.",
+    "explicacion_opciones": {
+      "a": "La clase primera es para Diputaciones, capitales de provincia y municipios de más de 20.000 habitantes (art. 8.1.a RD 128/2018).",
+      "b": "La clase tercera exige población inferior a 5.001 habitantes y presupuesto que no exceda de 3.000.000 de euros; aquí el presupuesto lo supera (art. 8.1.c RD 128/2018).",
+      "d": "Superar los 3.000.000 de euros con menos de 5.001 habitantes lleva a la clase segunda, no a la primera (art. 8.1.b RD 128/2018)."
+    },
+    "referencias": [
+      {
+        "norma": "rd128-2018",
+        "articulo": "8",
+        "apartado": "1",
+        "version_boe": "20180317"
+      }
+    ],
+    "dificultad": 3,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E19"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "4.200 hab. y 3.400.000 EUR: población inferior a 5.001 con presupuesto superior a 3.000.000, clase segunda. Datos coherentes.",
+      "texto_comprobado": "rd128-2018 art. 8.1.b (20180317)",
+      "nivel": "normal",
+      "huella": "3bb030f289969ae5"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E19-013",
+    "origen": "generada",
+    "enunciado": "Según el Real Decreto 128/2018, las Diputaciones Provinciales garantizarán en todo caso la prestación de los servicios de secretaría e intervención y tesorería y recaudación en los municipios de:",
+    "opciones": {
+      "a": "Menos de 1.000 habitantes.",
+      "b": "Menos de 5.001 habitantes.",
+      "c": "Menos de 500 habitantes y presupuesto inferior a 200.000 euros.",
+      "d": "Menos de 20.000 habitantes."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 16.1 del RD 128/2018 dispone que las Diputaciones Provinciales garantizarán en todo caso en los municipios de menos de 1.000 habitantes la prestación de los servicios de secretaría e intervención y tesorería y recaudación.",
+    "explicacion_opciones": {
+      "b": "5.001 habitantes es el umbral de clasificación de las Secretarías de clase segunda y tercera (art. 8.1), no el de la garantía de la Diputación, que es de menos de 1.000 habitantes (art. 16.1 RD 128/2018).",
+      "c": "Menos de 500 habitantes y presupuesto inferior a 200.000 euros son los requisitos para eximir del puesto de Secretaría (art. 10.1), no los de la garantía del art. 16.1, que se refiere a municipios de menos de 1.000 habitantes.",
+      "d": "20.000 habitantes es el umbral de la clase primera (art. 8.1.a); la garantía de la Diputación se refiere a municipios de menos de 1.000 habitantes (art. 16.1 RD 128/2018)."
+    },
+    "referencias": [
+      {
+        "norma": "rd128-2018",
+        "articulo": "16",
+        "apartado": "1",
+        "version_boe": "20180317"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E19"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Menos de 1.000 habitantes literal; 500 hab/200.000 EUR es art. 10.1.",
+      "texto_comprobado": "rd128-2018 art. 16.1 (20180317)",
+      "nivel": "normal",
+      "huella": "5dcfc2064cbc6c67"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E19-014",
+    "origen": "generada",
+    "enunciado": "Cuando el Libro de Actas de una Corporación local se lleve en soporte electrónico, el Secretario:",
+    "opciones": {
+      "a": "No tendrá que redactar ningún documento en papel, al bastar la firma electrónica del acta.",
+      "b": "Deberá redactar en todo caso un extracto en papel con los datos esenciales de la sesión.",
+      "c": "Deberá imprimir el acta íntegra y someterla a la firma de todos los miembros asistentes.",
+      "d": "Remitirá una copia en papel del acta a la Comunidad Autónoma para su custodia."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 3.2.d) del RD 128/2018 dispone que, si el soporte es electrónico, «será preciso que se redacte en todo caso por el Secretario de la Corporación extracto en papel» con el lugar, fecha y hora, carácter de la sesión, asistentes y excusados, acuerdos, opiniones sintetizadas y sentido del voto.",
+    "explicacion_opciones": {
+      "a": "Aunque el soporte sea electrónico, el Secretario debe redactar en todo caso un extracto en papel (art. 3.2.d RD 128/2018).",
+      "c": "No se exige imprimir el acta íntegra ni la firma de todos los asistentes; el acta se autoriza con la firma del Secretario y el visto bueno del Alcalde o Presidente, y lo que se redacta en papel es un extracto (art. 3.2.d RD 128/2018).",
+      "d": "El art. 3.2.d no prevé remitir una copia en papel a la Comunidad Autónoma; exige un extracto en papel redactado por el Secretario."
+    },
+    "referencias": [
+      {
+        "norma": "rd128-2018",
+        "articulo": "3",
+        "apartado": "2.d",
+        "version_boe": "20180317"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E19"
+      ],
+      "dipucadiz_aux_44": [
+        "E07"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Extracto en papel en todo caso si soporte electrónico; literal.",
+      "texto_comprobado": "rd128-2018 art. 3.2.d (20180317)",
+      "nivel": "normal",
+      "huella": "5afbcb985bfc73e0"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E19-015",
+    "origen": "generada",
+    "enunciado": "Según el Real Decreto 128/2018, la transcripción en el Libro de Resoluciones de las dictadas por la Presidencia:",
+    "opciones": {
+      "a": "Es requisito para que la resolución produzca efectos.",
+      "b": "Corresponde al Alcalde, con la asistencia del Secretario.",
+      "c": "Solo procede cuando el Libro se lleve en soporte papel.",
+      "d": "Constituye exclusivamente garantía de su autenticidad e integridad."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 3.2.e) del RD 128/2018 atribuye al Secretario transcribir en el Libro de Resoluciones, cualquiera que sea su soporte, las dictadas por la Presidencia, y añade que «dicha trascripción constituirá exclusivamente garantía de la autenticidad e integridad de las mismas».",
+    "explicacion_opciones": {
+      "a": "La transcripción no condiciona la eficacia: constituye exclusivamente garantía de autenticidad e integridad (art. 3.2.e RD 128/2018).",
+      "b": "La transcripción corresponde al Secretario, como parte de la función de fe pública (art. 3.2.e RD 128/2018).",
+      "c": "La transcripción procede cualquiera que sea el soporte del Libro de Resoluciones (art. 3.2.e RD 128/2018)."
+    },
+    "referencias": [
+      {
+        "norma": "rd128-2018",
+        "articulo": "3",
+        "apartado": "2.e",
+        "version_boe": "20180317"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E19"
+      ],
+      "dipucadiz_aux_44": [
+        "E07"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Transcripción 'exclusivamente garantía de autenticidad e integridad'; literal.",
+      "texto_comprobado": "rd128-2018 art. 3.2.e (20180317)",
+      "nivel": "normal",
+      "huella": "dde554126c2f755f"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E19-016",
+    "origen": "generada",
+    "enunciado": "El Secretario de la Corporación custodiará la documentación íntegra de los expedientes incluidos en el orden del día de las sesiones del Pleno:",
+    "opciones": {
+      "a": "Desde el momento en que se celebre la sesión.",
+      "b": "Desde el momento de la convocatoria.",
+      "c": "Desde las cuarenta y ocho horas anteriores a la sesión.",
+      "d": "Desde que la Comisión Informativa emite su dictamen."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 3.2.c) del RD 128/2018 incluye en la fe pública «custodiar, desde el momento de la convocatoria, la documentación íntegra de los expedientes incluidos en el orden del día» y tenerla a disposición de los miembros del órgano colegiado.",
+    "explicacion_opciones": {
+      "a": "La custodia empieza antes, desde la convocatoria, para que los miembros puedan examinar la documentación (art. 3.2.c RD 128/2018).",
+      "c": "El RD 128/2018 no fija un plazo de cuarenta y ocho horas: la custodia empieza desde la convocatoria (art. 3.2.c).",
+      "d": "El momento no es el dictamen de la Comisión Informativa, sino la convocatoria (art. 3.2.c RD 128/2018)."
+    },
+    "referencias": [
+      {
+        "norma": "rd128-2018",
+        "articulo": "3",
+        "apartado": "2.c",
+        "version_boe": "20180317"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E19"
+      ],
+      "dipucadiz_aux_44": [
+        "E07"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Custodia desde la convocatoria; literal.",
+      "texto_comprobado": "rd128-2018 art. 3.2.c (20180317)",
+      "nivel": "normal",
+      "huella": "52dd953ba16ca0f3"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E19-017",
+    "origen": "generada",
+    "enunciado": "Conforme al Real Decreto 128/2018, la superior dirección de los archivos y registros de la Entidad Local forma parte de la función de:",
+    "opciones": {
+      "a": "Fe pública.",
+      "b": "Tesorería.",
+      "c": "Control y fiscalización interna.",
+      "d": "Gestión y recaudación."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 3.2.l) del RD 128/2018 incluye en la función de fe pública, propia de la Secretaría, «la superior dirección de los archivos y registros de la Entidad Local».",
+    "explicacion_opciones": {
+      "b": "La tesorería (art. 5.1 RD 128/2018) comprende el manejo y custodia de fondos, no la dirección de archivos y registros, que es fe pública (art. 3.2.l).",
+      "c": "El control y fiscalización interna (art. 4.1 RD 128/2018) no incluye la dirección de archivos y registros, que es fe pública (art. 3.2.l).",
+      "d": "La gestión y recaudación (art. 5.2 RD 128/2018) se refiere a los ingresos; la dirección de archivos y registros es fe pública (art. 3.2.l)."
+    },
+    "referencias": [
+      {
+        "norma": "rd128-2018",
+        "articulo": "3",
+        "apartado": "2.l",
+        "version_boe": "20180317"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E19"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Superior dirección de archivos y registros es fe pública; literal.",
+      "texto_comprobado": "rd128-2018 art. 3.2.l (20180317)",
+      "nivel": "normal",
+      "huella": "4dfc3053c7e06464"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E19-018",
+    "origen": "generada",
+    "enunciado": "Según el artículo 3.2 del Real Decreto 128/2018, actuar como fedatario en la formalización de todos los contratos, convenios y documentos análogos en que intervenga la Entidad Local corresponde:",
+    "opciones": {
+      "a": "Al Interventor, dentro de la función de control y fiscalización interna.",
+      "b": "Al Alcalde o Presidente de la Corporación.",
+      "c": "Al Secretario, dentro de la función de fe pública.",
+      "d": "Al Secretario, dentro de la función de asesoramiento legal preceptivo."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 3.2.i) del RD 128/2018 incluye en la función de fe pública de la Secretaría «actuar como fedatario en la formalización de todos los contratos, convenios y documentos análogos en que intervenga la Entidad Local».",
+    "explicacion_opciones": {
+      "a": "La fe pública en la formalización de contratos no es función de la Intervención, sino de la Secretaría (art. 3.2.i RD 128/2018).",
+      "b": "El Alcalde o Presidente no actúa como fedatario; la fe pública está reservada a la Secretaría (arts. 2.1.a y 3.2.i RD 128/2018).",
+      "d": "Corresponde al Secretario, pero como fe pública (art. 3.2.i), no como asesoramiento legal preceptivo, que regula el art. 3.3."
+    },
+    "referencias": [
+      {
+        "norma": "rd128-2018",
+        "articulo": "3",
+        "apartado": "2.i",
+        "version_boe": "20180317"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E19"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Fedatario en contratos y convenios: fe pública; literal.",
+      "texto_comprobado": "rd128-2018 art. 3.2.i (20180317)",
+      "nivel": "normal",
+      "huella": "0299dcc3db772ec6"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E19-019",
+    "origen": "generada",
+    "enunciado": "Según el Real Decreto 128/2018, NO forma parte de la función de fe pública:",
+    "opciones": {
+      "a": "Certificar los acuerdos de los órganos colegiados decisorios.",
+      "b": "Llevar y custodiar el Inventario de Bienes de la Entidad Local.",
+      "c": "Transcribir en el Libro de Resoluciones las dictadas por la Presidencia.",
+      "d": "Suscribir las actas de arqueo."
+    },
+    "correcta": "d",
+    "explicacion": "La suscripción de las actas de arqueo forma parte de la función de tesorería (art. 5.1.b.4.º RD 128/2018), no de la fe pública. Las demás sí son fe pública: certificar acuerdos (art. 3.2.f), llevar el Inventario de Bienes (art. 3.2.k) y transcribir resoluciones (art. 3.2.e).",
+    "explicacion_opciones": {
+      "a": "Certificar los acuerdos de los órganos colegiados decisorios sí es fe pública (art. 3.2.f RD 128/2018).",
+      "b": "Llevar y custodiar el Inventario de Bienes sí es fe pública (art. 3.2.k RD 128/2018).",
+      "c": "Transcribir en el Libro de Resoluciones las dictadas por la Presidencia sí es fe pública (art. 3.2.e RD 128/2018)."
+    },
+    "referencias": [
+      {
+        "norma": "rd128-2018",
+        "articulo": "3",
+        "apartado": "2",
+        "version_boe": "20180317"
+      },
+      {
+        "norma": "rd128-2018",
+        "articulo": "5",
+        "apartado": "1.b",
+        "version_boe": "20180317"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E19"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Actas de arqueo son tesorería; las otras tres son fe pública. Una sola negativa, sin ambigüedad.",
+      "texto_comprobado": "rd128-2018 art. 3.2.e,f,k y 5.1.b.4º (20180317)",
+      "nivel": "normal",
+      "huella": "bf2d6b98d161ec03"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E19-020",
+    "origen": "generada",
+    "enunciado": "Según el Real Decreto 128/2018, el Secretario remitirá copia o, en su caso, extracto de los actos y acuerdos de los órganos decisorios de la Corporación:",
+    "opciones": {
+      "a": "A la Administración General del Estado.",
+      "b": "A la Administración de la Comunidad Autónoma.",
+      "c": "A la Diputación Provincial correspondiente.",
+      "d": "Las respuestas a) y b) son correctas."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 3.2.g) del RD 128/2018 incluye en la fe pública remitir «a la Administración General del Estado y a la de la Comunidad Autónoma», en los plazos y formas de la normativa aplicable, copia o extracto de los actos y acuerdos de los órganos decisorios, colegiados y unipersonales, sin perjuicio de la obligación del Alcalde o Presidente.",
+    "explicacion_opciones": {
+      "a": "Es correcta pero incompleta: la remisión también se hace a la Comunidad Autónoma (art. 3.2.g RD 128/2018).",
+      "b": "Es correcta pero incompleta: la remisión también se hace a la Administración General del Estado (art. 3.2.g RD 128/2018).",
+      "c": "El art. 3.2.g no prevé la remisión a la Diputación Provincial, sino a la Administración General del Estado y a la Comunidad Autónoma."
+    },
+    "referencias": [
+      {
+        "norma": "rd128-2018",
+        "articulo": "3",
+        "apartado": "2.g",
+        "version_boe": "20180317"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E19"
+      ],
+      "dipucadiz_aux_44": [
+        "E07"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Remisión a AGE y CCAA; la opción d (a y b) es la única correcta; Diputación no figura.",
+      "texto_comprobado": "rd128-2018 art. 3.2.g (20180317)",
+      "nivel": "normal",
+      "huella": "3a916fe920c9f6cb"
+    }
+  }
+]

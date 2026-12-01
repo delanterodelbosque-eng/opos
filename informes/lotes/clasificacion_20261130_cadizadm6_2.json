@@ -1,0 +1,592 @@
+[
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-056",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E08"
+    ],
+    "dipucadiz_aux_44": [
+     "E04"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-057",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E08"
+    ],
+    "dipucadiz_aux_44": [
+     "E04"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-058",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E09"
+    ],
+    "dipucadiz_aux_44": [
+     "E06"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-059",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E09"
+    ],
+    "dipucadiz_aux_44": [
+     "E06"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-060",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E09"
+    ],
+    "dipucadiz_aux_44": [
+     "E06"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-061",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E09"
+    ],
+    "dipucadiz_aux_44": [
+     "E06"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-062",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E21"
+    ],
+    "dipucadiz_aux_44": [
+     "E06"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-063",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E21"
+    ],
+    "dipucadiz_aux_44": [
+     "E06"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-064",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E21"
+    ],
+    "dipucadiz_aux_44": [
+     "E06"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-065",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E06"
+    ],
+    "dipucadiz_aux_44": [
+     "E04"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-066",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E08"
+    ],
+    "dipucadiz_aux_44": [
+     "E04"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-067",
+  "clasificacion": {
+   "temas": {}
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-068",
+  "clasificacion": {
+   "temas": {}
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-069",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E11"
+    ],
+    "dipucadiz_aux_44": [
+     "E04"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-070",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E11"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-071",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E11"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-073",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E14"
+    ],
+    "dipucadiz_aux_44": [
+     "E08"
+    ]
+   },
+   "referencias": [
+    {
+     "norma": "lcsp",
+     "articulo": "11",
+     "apartado": "1"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-074",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E14"
+    ],
+    "dipucadiz_aux_44": [
+     "E08"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-075",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [
+     "E08"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-076",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E14"
+    ],
+    "dipucadiz_aux_44": [
+     "E08"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-077",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E14"
+    ],
+    "dipucadiz_aux_44": [
+     "E08"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-078",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [
+     "E08"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-079",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [
+     "E08"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-080",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [
+     "E08"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-081",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [
+     "E08"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-082",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [
+     "E08"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-083",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E14"
+    ],
+    "dipucadiz_aux_44": [
+     "E08"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-084",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E15"
+    ],
+    "dipucadiz_aux_44": [
+     "E10"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-085",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E15"
+    ],
+    "dipucadiz_aux_44": [
+     "E10"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-086",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E15"
+    ],
+    "dipucadiz_aux_44": [
+     "E10"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-087",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E18"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-088",
+  "clasificacion": {
+   "temas": {}
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-089",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E18"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-090",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E17"
+    ],
+    "dipucadiz_aux_44": [
+     "E02"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-091",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E17"
+    ],
+    "dipucadiz_aux_44": [
+     "E02"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-092",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E16"
+    ],
+    "dipucadiz_aux_44": [
+     "E01"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-093",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E16"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-094",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E16"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-095",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E17"
+    ],
+    "dipucadiz_aux_44": [
+     "E02"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-096",
+  "clasificacion": {
+   "temas": {}
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-097",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_aux_44": [
+     "E02"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-098",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E17"
+    ],
+    "dipucadiz_aux_44": [
+     "E02"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-099",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "C08"
+    ],
+    "dipucadiz_aux_44": [
+     "C07"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-100",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "C08"
+    ],
+    "dipucadiz_aux_44": [
+     "C07"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-101",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "C08"
+    ],
+    "dipucadiz_aux_44": [
+     "C07"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-102",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "C08"
+    ],
+    "dipucadiz_aux_44": [
+     "C07"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-103",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E13"
+    ],
+    "dipucadiz_aux_44": [
+     "E07"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-104",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E13"
+    ],
+    "dipucadiz_aux_44": [
+     "E07"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-105",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "E13"
+    ],
+    "dipucadiz_aux_44": [
+     "E07"
+    ]
+   }
+  }
+ },
+ {
+  "id": "OF-CADIZ-ADM6-2024-E1-106",
+  "clasificacion": {
+   "temas": {
+    "dipucadiz_admin": [
+     "C08"
+    ],
+    "dipucadiz_aux_44": [
+     "C07"
+    ]
+   }
+  }
+ }
+]

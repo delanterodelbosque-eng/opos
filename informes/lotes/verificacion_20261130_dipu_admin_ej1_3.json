@@ -1,0 +1,32 @@
+[
+  {"id": "OF-DIPU-ADM-2026-E1-A-003", "verificacion": {
+    "resultado": "verificada",
+    "motivo": "Resuelta desde el texto antes de ver la clave: el art. 4.8 RGPD define el «encargado del tratamiento» como «la persona física o jurídica, autoridad pública, servicio u otro organismo que trate datos personales por cuenta del responsable del tratamiento», que es literalmente la opción c, la misma que dio el tribunal. a) es la definición de responsable (art. 4.7), b) es la de autoridad de control (art. 4.21, art. 51) y d) no figura en el art. 4. Ningún distractor es defendible. El texto local del RGPD no tiene versión futura.",
+    "texto_comprobado": "rgpd art. 4.8 (fuentes/local/rgpd, versión 20261130, DOUE-L-2016-80807)",
+    "nivel": "experto",
+    "explicacion": "El art. 4.8 del RGPD define el encargado del tratamiento como la persona física o jurídica, autoridad pública, servicio u otro organismo que trate datos personales por cuenta del responsable del tratamiento.",
+    "explicacion_opciones": {
+      "a": "Es la definición de «responsable del tratamiento» (art. 4.7 RGPD): quien determina los fines y medios. El encargado trata los datos por cuenta del responsable.",
+      "b": "Es la «autoridad de control» (art. 4.21 y art. 51 RGPD), no el encargado del tratamiento.",
+      "d": "El art. 4 RGPD no define así al encargado. El encargado es quien trata los datos por cuenta del responsable (art. 4.8)."
+    }
+  }},
+  {"id": "OF-DIPU-ADM-2026-E1-A-037", "verificacion": {
+    "resultado": "verificada",
+    "motivo": "Resuelta desde el texto antes de ver la clave: el enunciado reproduce el art. 5.1.f RGPD, que termina con la denominación («integridad y confidencialidad»). Es la opción b, la misma que dio el tribunal. Los distractores son otros principios del mismo apartado: a) art. 5.1.e, c) art. 5.1.c y d) art. 5.1.a. Ninguno es defendible. El texto local del RGPD no tiene versión futura.",
+    "texto_comprobado": "rgpd art. 5.1.f (fuentes/local/rgpd, versión 20261130, DOUE-L-2016-80807)",
+    "nivel": "experto",
+    "explicacion": "El art. 5.1.f del RGPD exige tratar los datos garantizando una seguridad adecuada, con protección contra el tratamiento no autorizado o ilícito y contra su pérdida, destrucción o daño accidental, mediante medidas técnicas u organizativas apropiadas. El propio artículo denomina este principio «integridad y confidencialidad».",
+    "explicacion_opciones": {
+      "a": "La «limitación del plazo de conservación» es el art. 5.1.e: no conservar los datos que permiten identificar a los interesados más tiempo del necesario. No trata de la seguridad de los datos.",
+      "c": "La «minimización de datos» es el art. 5.1.c: datos adecuados, pertinentes y limitados a lo necesario para los fines.",
+      "d": "«Licitud, lealtad y transparencia» es el art. 5.1.a: tratamiento lícito, leal y transparente en relación con el interesado."
+    }
+  }},
+  {"id": "OF-DIPU-ADM-2026-E1-A-006", "verificacion": {
+    "resultado": "escalar",
+    "motivo": "El RD 500/1990 no resuelve la pregunta. Ningún artículo regula las fases de ejecución del presupuesto de ingresos. La sección 1 del capítulo III (arts. 52-68) y el art. 184 TRLRHL regulan solo las fases del gasto (A-D-O-P). En el RD el ingreso solo aparece de forma indirecta: compromiso de ingreso (arts. 44-45), «reconocimiento del derecho» (art. 44) y «derechos reconocidos» (art. 93.1.b). Además el RD usa «derechos liquidados» como equivalente de los reconocidos (arts. 2, 3, 11, 92.2, 96, 101) y el art. 104.5 menciona juntos «reconocimiento» y «liquidación de derechos». Por eso, con estas fuentes, el distractor b) «Liquidación» se puede defender (fue alegado y desestimado). Para verificarla falta la Instrucción del modelo normal de contabilidad local (Orden HAP/1781/2013), que define las fases de gestión del presupuesto de ingresos (compromiso de ingreso, reconocimiento del derecho, anulación/cancelación, recaudación). Hay que importarla en fuentes/local con fuente_local.py o añadirla a config/leyes.yaml y descargarla del BOE. La clave c es la más probable, pero no se verifica sin texto. Cuando se verifique, la referencia (ahora solo «trlrhl», sin artículo) debe apuntar a la regla de la ICAL que corresponda, no al TRLRHL ni al RD 500/1990.",
+    "texto_comprobado": "rd500-1990 arts. 2, 3, 11, 44, 45, 52-68, 92, 93, 96, 104 (versión 19900427); trlrhl art. 184. Ninguno regula las fases del presupuesto de ingresos.",
+    "nivel": "experto"
+  }}
+]

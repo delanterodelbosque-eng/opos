@@ -1,0 +1,76 @@
+[
+ {
+  "id": "OF-DIPU-ADM-2026-E1-A-R008",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Respuesta del tribunal correcta con el texto vigente de fuentes/leyes.",
+   "texto_comprobado": "laula art. 68 (v20100623)",
+   "explicacion": "Art. 68 LAULA: el acuerdo inicial requiere voto favorable de la mayoría absoluta del número legal de miembros de los plenos de cada ayuntamiento promotor.",
+   "explicacion_opciones": {
+    "a": "No basta la mayoría simple de presentes (art. 68).",
+    "c": "No se exigen dos tercios (art. 68).",
+    "d": "No se calcula sobre asistentes sino sobre el número legal de miembros (art. 68)."
+   }
+  }
+ },
+ {
+  "id": "OF-DIPU-ADM-2026-E1-A-R009",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Respuesta del tribunal correcta con el texto vigente de fuentes/leyes.",
+   "texto_comprobado": "trebep art. 8.2 (v20151031)",
+   "explicacion": "Art. 8.2 TREBEP: los empleados públicos se clasifican en funcionarios de carrera, interinos, personal laboral y personal eventual.",
+   "explicacion_opciones": {
+    "b": "No es solo funcionario de carrera y estatutario: también interinos, laborales y eventual (art. 8.2).",
+    "c": "El personal contratado mercantilmente no es clase de empleado público (art. 8.2).",
+    "d": "Hay también funcionarios de carrera e interinos (art. 8.2)."
+   }
+  }
+ },
+ {
+  "id": "OF-DIPU-ADM-2026-E1-A-R010",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Respuesta del tribunal correcta con el texto vigente de fuentes/leyes.",
+   "texto_comprobado": "lbrl art. 47.1 (v20031217)",
+   "explicacion": "Art. 47.1 LBRL: regla general, mayoría simple de los miembros presentes.",
+   "explicacion_opciones": {
+    "a": "La mayoría absoluta del número legal solo se exige en los supuestos del art. 47.2.",
+    "b": "No se exige dos tercios como regla general (art. 47.1).",
+    "d": "No se exige unanimidad (art. 47.1)."
+   }
+  }
+ },
+ {
+  "id": "OF-DIPU-ADM-2026-E1-A-003",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "RGPD (Reglamento UE 2016/679) no está en fuentes/leyes ni fuentes/local; falta el texto (art. 4.8) importado desde EUR-Lex con fuente_local.py. Clave c coherente con la definición conocida, pero no se verifica sin texto.",
+   "texto_comprobado": "rgpd art. 4.8 (sin fuente)"
+  }
+ },
+ {
+  "id": "OF-DIPU-ADM-2026-E1-A-006",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "Fases del presupuesto de ingresos (reconocimiento del derecho): no hay norma descargada. Falta RD 500/1990 y/o Instrucción de Contabilidad local (Orden HAP/1781/2013) en fuentes/local. La opción c es casi tautológica y a/b/d son fases distintas; no se verifica sin texto.",
+   "texto_comprobado": "sin fuente (trlrhl no regula las fases)"
+  }
+ },
+ {
+  "id": "OF-DIPU-ADM-2026-E1-A-037",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "RGPD (Reglamento UE 2016/679) no está en fuentes/leyes ni fuentes/local; falta el art. 5.1.f importado desde EUR-Lex con fuente_local.py.",
+   "texto_comprobado": "rgpd art. 5.1.f (sin fuente)"
+  }
+ },
+ {
+  "id": "OF-DIPU-ADM-2026-E1-A-R004",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "Ofimática/Internet (URL): falta documento oficial en fuentes/local (p. ej. glosario/ayuda oficial); clave solo de plantilla provisional. No se verifica de memoria.",
+   "texto_comprobado": "ofimatica-correo-internet (sin fuente)"
+  }
+ }
+]

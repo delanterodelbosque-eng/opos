@@ -1,0 +1,4372 @@
+[
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-001",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 1,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Conforme al artículo 163 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, el ejercicio presupuestario coincidirá con el año natural y a el se imputarán:",
+    "opciones": {
+      "a": "Los derechos liquidados en el ejercicio, cualquiera que sea el período de que deriven.",
+      "b": "Las obligaciones reconocidas durante el ejercicio.",
+      "c": "Los derechos liquidados en el ejercicio.",
+      "d": "A y b son correctas"
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "trlrhl",
+        "articulo": "163",
+        "version_boe": "20040309"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E09"
+      ],
+      "dipucadiz_admin": [
+        "E22"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "a y b literales; clave d correcta.",
+      "texto_comprobado": "trlrhl art. 163 (v. 20040309)",
+      "nivel": "normal",
+      "huella": "f48f7d0491cc75f1"
+    },
+    "explicacion": "Respuesta correcta: d). Según el artículo 163 del texto refundido de la Ley Reguladora de las Haciendas Locales, al ejercicio se imputan los derechos liquidados y las obligaciones reconocidas durante el mismo. Son correctas a) y b)."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-002",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 2,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El presupuesto general aprobado inicialmente, según el artículo 169 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, se expondrá al publico:",
+    "opciones": {
+      "a": "Previo anuncio en el boletín oficial de la provincia o, en su caso, de la comunidad autónoma uniprovincial, por 20 días, durante los cuales los interesados podrán examinarlos y presentar reclamaciones ante el Pleno.",
+      "b": "Previo anuncio en el boletín oficial de la provincia o, en su caso, de la comunidad autónoma uniprovincial, por 10 días, durante los cuales los interesados podrán examinarlos y presentar reclamaciones ante el Pleno.",
+      "c": "Previo anuncio en el boletín oficial de la provincia o, en su caso, de la comunidad autónoma uniprovincial, por 30 días, durante los cuales los interesados podrán examinarlos y presentar reclamaciones ante el Pleno.",
+      "d": "Previo anuncio en el boletín oficial de la provincia o, en su caso, de la comunidad autónoma uniprovincial, por 15 días, durante los cuales los interesados podrán examinarlos y presentar reclamaciones ante el Pleno."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "trlrhl",
+        "articulo": "169",
+        "version_boe": "20040309"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E09"
+      ],
+      "dipucadiz_admin": [
+        "E22"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "15 dias. Clave d correcta.",
+      "texto_comprobado": "trlrhl art. 169.1 (v. 20040309)",
+      "nivel": "normal",
+      "huella": "b5964dafb741e1c1"
+    },
+    "explicacion": "Respuesta correcta: d). Según el artículo 169.1 del texto refundido de la Ley Reguladora de las Haciendas Locales, el presupuesto aprobado inicialmente se expone al público durante quince días."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-003",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 3,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El artículo 168 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales señala:",
+    "opciones": {
+      "a": "El acuerdo de aprobación, que será único, habrá de detallar los presupuestos que integran el presupuesto general, pudiendo aprobarse de manera separada.",
+      "b": "El acuerdo de aprobación, que será único, habrá de detallar los presupuestos que integran el presupuesto general, no pudiendo aprobarse ninguno de ellos separadamente.",
+      "c": "El acuerdo de aprobación, que será único, habrá de detallar los presupuestos que integran los presupuestos parciales, no pudiendo aprobarse ninguno de ellos separadamente.",
+      "d": "Ninguna de las respuestas es correcta."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "trlrhl",
+        "articulo": "168",
+        "apartado": "5",
+        "version_boe": "20141230"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E09"
+      ],
+      "dipucadiz_admin": [
+        "E22"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "El enunciado cita el art. 168 TRLRHL; la frase de la respuesta correcta consta en el art. 168.5 (comprobado en fuentes/leyes).",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Acuerdo unico, sin aprobacion separada. Clave b correcta. Referencia propuesta: 168.5.",
+      "texto_comprobado": "trlrhl art. 168.5 (v. 20141230)",
+      "nivel": "normal",
+      "huella": "28383cd2f9d14f4f"
+    },
+    "explicacion": "Respuesta correcta: b). Según el artículo 168.5 del texto refundido de la Ley Reguladora de las Haciendas Locales, el acuerdo de aprobación es único, detalla los presupuestos que integran el general y no permite aprobar ninguno separadamente."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-004",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 4,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, establece en el artículo 169:",
+    "opciones": {
+      "a": "El presupuesto general, inicialmente aprobado, será insertado en el boletín oficial de la corporación, si lo tuviera, y, resumido por capítulos de cada uno de los presupuestos que lo integran, en el de la provincia o, en su caso, de la comunidad autónoma uniprovincial.",
+      "b": "El presupuesto general, definitivamente aprobado, será insertado en el boletín oficial de la corporación, si lo tuviera, y, resumido por capítulos de cada uno de los presupuestos que lo integran, en el de la provincia, de la comunidad autónoma uniprovincial o en su caso, en el Boletín Oficial del Estado.",
+      "c": "El presupuesto general, definitivamente aprobado, será insertado en el boletín oficial de la corporación, si lo tuviera, y, resumido por capítulos de cada uno de los presupuestos que lo integran, en el de la provincia o, en su caso, de la comunidad autónoma uniprovincial.",
+      "d": "El presupuesto general, definitivamente aprobado, será insertado en el boletín oficial de la corporación, si lo tuviera, y, resumido por capítulos de cada uno de los presupuestos que lo integran, en el de la provincia o, en su caso en el Boletín Oficial del Estado."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "trlrhl",
+        "articulo": "169",
+        "apartado": "3",
+        "version_boe": "20040309"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E09"
+      ],
+      "dipucadiz_admin": [
+        "E22"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave c correcta.",
+      "texto_comprobado": "trlrhl art. 169.3 (v. 20040309)",
+      "nivel": "normal",
+      "huella": "4323157ce956e57d"
+    },
+    "explicacion": "Respuesta correcta: c). Según el artículo 169.3 del texto refundido de la Ley Reguladora de las Haciendas Locales, el presupuesto definitivo se inserta en el boletín de la corporación y, resumido por capítulos, en el de la provincia o de la comunidad autónoma uniprovincial."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-005",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 5,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Cabe interponer recurso contra la aprobación definitiva del presupuesto de conformidad con el artículo 171 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales?",
+    "opciones": {
+      "a": "No cabe ningún recurso.",
+      "b": "Contra la aprobación definitiva del presupuesto podrá interponerse indirectamente recurso contencioso-administrativo, en la forma y plazos que establecen las normas de dicha jurisdicción.",
+      "c": "Contra la aprobación definitiva del presupuesto podrá interponerse directamente recurso contencioso-administrativo, en la forma y plazos que establecen las normas de dicha jurisdicción.",
+      "d": "Contra la aprobación definitiva del presupuesto podrá interponerse directamente recurso extraordinario de revisión, en la forma y plazos que establecen las normas de dicha jurisdicción."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "trlrhl",
+        "articulo": "171",
+        "version_boe": "20040309"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E09"
+      ],
+      "dipucadiz_admin": [
+        "E22"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Contencioso directo. Clave c correcta.",
+      "texto_comprobado": "trlrhl art. 171.1 (v. 20040309)",
+      "nivel": "normal",
+      "huella": "ca1fe96740584944"
+    },
+    "explicacion": "Respuesta correcta: c). Según el artículo 171.1 del texto refundido de la Ley Reguladora de las Haciendas Locales, contra la aprobación definitiva del presupuesto cabe directamente recurso contencioso-administrativo."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-006",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 6,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El artículo 184 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales señala que la gestión del procedimiento del presupuesto de gasto se realizará en las siguientes fases:",
+    "opciones": {
+      "a": "Autorización de gasto, disposición o compromiso de gasto y ordenación de pago.",
+      "b": "Autorización de gasto y ordenación de pago.",
+      "c": "Autorización de gasto, disposición o compromiso de gasto y reconocimiento o liquidación de la obligación.",
+      "d": "Autorización de gasto, disposición o compromiso de gasto, reconocimiento o liquidación de la obligación y ordenación de pago."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "trlrhl",
+        "articulo": "184",
+        "version_boe": "20040309"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E09"
+      ],
+      "dipucadiz_admin": [
+        "E22"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Cuatro fases. Clave d correcta.",
+      "texto_comprobado": "trlrhl art. 184.1 (v. 20040309)",
+      "nivel": "normal",
+      "huella": "6f6e13ac9ebed832"
+    },
+    "explicacion": "Respuesta correcta: d). Según el artículo 184.1 del texto refundido de la Ley Reguladora de las Haciendas Locales, las fases son: autorización, disposición o compromiso, reconocimiento o liquidación de la obligación y ordenación del pago."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-007",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 7,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 185 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, ¿a quien corresponde el reconocimiento y liquidación de las obligaciones derivadas de compromisos de gastos legalmente adquiridos?",
+    "opciones": {
+      "a": "Al pleno.",
+      "b": "A la Junta de Gobierno Local.",
+      "c": "Al Presidente de la Corporación.",
+      "d": "Al Presidente de la Corporación, previa autorización del pleno."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "trlrhl",
+        "articulo": "185",
+        "version_boe": "20040309"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E09"
+      ],
+      "dipucadiz_admin": [
+        "E22"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Presidente. Clave c correcta. Referencia: 185.2.",
+      "texto_comprobado": "trlrhl art. 185.2",
+      "nivel": "normal",
+      "huella": "7d6b2b1f4cbae131"
+    },
+    "explicacion": "Respuesta correcta: c). Según el artículo 185.2 del texto refundido de la Ley Reguladora de las Haciendas Locales, el reconocimiento y la liquidación de las obligaciones corresponde al presidente de la corporación."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-008",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 8,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El artículo 167 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales en relación a la clasificación económica de los estados de gastos, establece:",
+    "opciones": {
+      "a": "La clasificación económica constará de tres niveles, el primero relativo al capítulo, el segundo al artículo y el tercero al concepto. Esta clasificación podrá ampliarse en un nivel relativo a la partida.",
+      "b": "La clasificación económica constará de dos niveles, el primero relativo al capítulo y el segundo al artículo. Esta clasificación podrá ampliarse en uno o dos niveles, relativos al subconcepto y la partida respectivamente",
+      "c": "La clasificación económica constará de dos niveles, el primero relativo al capítulo, el segundo al concepto. Esta clasificación podrá ampliarse en uno o dos niveles, relativos al subconcepto y la partida respectivamente.",
+      "d": "La clasificación económica constará de tres niveles, el primero relativo al capítulo, el segundo al artículo y el tercero al concepto. Esta clasificación podrá ampliarse en uno o dos niveles, relativos al subconcepto y la partida respectivamente."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "trlrhl",
+        "articulo": "167",
+        "version_boe": "20130627"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E09"
+      ],
+      "dipucadiz_admin": [
+        "E22"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Tres niveles, ampliable en subconcepto y partida. Clave d correcta. Referencia: 167.3.c.",
+      "texto_comprobado": "trlrhl art. 167.3.c (v. 20130627)",
+      "nivel": "normal",
+      "huella": "c664ac36385750ea"
+    },
+    "explicacion": "Respuesta correcta: d). Según el artículo 167.3.c del texto refundido de la Ley Reguladora de las Haciendas Locales, la clasificación económica tiene tres niveles (capítulo, artículo y concepto) y puede ampliarse en subconcepto y partida."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-009",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 9,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Conforme al artículo 2 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, la hacienda de las entidades locales estará constituida por los siguientes recursos:",
+    "opciones": {
+      "a": "Las participaciones en los tributos del Estado y de las provincias",
+      "b": "Las subvenciones.",
+      "c": "Los percibidos en concepto de precios privados.",
+      "d": "Ninguna de las respuestas son correctas."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "trlrhl",
+        "articulo": "2",
+        "version_boe": "20040309"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E09"
+      ],
+      "dipucadiz_admin": [
+        "C10",
+        "E23"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Subvenciones (2.1.d). a dice 'provincias' (ley: comunidades autonomas), c 'precios privados' (publicos). Clave b correcta.",
+      "texto_comprobado": "trlrhl art. 2.1",
+      "nivel": "normal",
+      "huella": "4031e609c71887e0"
+    },
+    "explicacion": "Respuesta correcta: b). El artículo 2.1 del texto refundido de la Ley Reguladora de las Haciendas Locales incluye las subvenciones entre los recursos. Las participaciones lo son en tributos del Estado y de las comunidades autónomas (no de las provincias), y los precios son públicos, no privados."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-010",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 10,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Entre los principios recogidos en el artículo 6 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, no se encuentra:",
+    "opciones": {
+      "a": "Someter a gravamen bienes situados, actividades desarrolladas, rendimientos originados ni gastos realizados fuera del territorio de la respectiva entidad.",
+      "b": "No someter a gravamen bienes situados, actividades desarrolladas, rendimientos originados ni gastos realizados fuera del territorio de la respectiva entidad.",
+      "c": "No gravar, como tales, negocios, actos o hechos celebrados o realizados fuera del territorio de la Entidad impositora, ni el ejercicio o la transmisión de bienes, derechos u obligaciones que no hayan nacido ni hubieran de cumplirse en dicho territorio.",
+      "d": "No implicar obstáculo alguno para la libre circulación de personas, mercancías o servicios y capitales, ni afectar de manera efectiva a la fijación de la residencia de las personas o la ubicación de empresas y capitales dentro del territorio español, sin que ello obste para que las entidades locales puedan instrumentar la ordenación urbanística de su territorio."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "trlrhl",
+        "articulo": "6",
+        "version_boe": "20040309"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E09"
+      ],
+      "dipucadiz_admin": [
+        "C10"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Principio es NO someter a gravamen; a lo enuncia en positivo. Clave a correcta.",
+      "texto_comprobado": "trlrhl art. 6",
+      "nivel": "normal",
+      "huella": "1822d65c7ebfb581"
+    },
+    "explicacion": "Respuesta correcta: a). El artículo 6 del texto refundido de la Ley Reguladora de las Haciendas Locales establece el principio de no someter a gravamen bienes, actividades o rendimientos situados fuera del territorio. «Someter a gravamen» lo contradice, por lo que no es un principio recogido."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-011",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 11,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El contenido de las ordenanzas fiscales se regulan en el siguiente artículo del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales:",
+    "opciones": {
+      "a": "Articulo 15",
+      "b": "Articulo 16",
+      "c": "Articulo 17",
+      "d": "Articulo 18"
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "trlrhl",
+        "articulo": "16",
+        "version_boe": "20040309"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E09"
+      ],
+      "dipucadiz_admin": [
+        "E23"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Impugnada (1 alegación/es), desestimada por el tribunal (Acta nº 8, 19/12/2024).",
+    "alegaciones": [
+      {
+        "n": 1,
+        "resultado": "desestimada"
+      }
+    ],
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave b correcta.",
+      "texto_comprobado": "trlrhl art. 16",
+      "nivel": "normal",
+      "huella": "c6bf9ec01cf2d6eb"
+    },
+    "explicacion": "Respuesta correcta: b). El contenido de las ordenanzas fiscales se regula en el artículo 16 del texto refundido de la Ley Reguladora de las Haciendas Locales."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-012",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 12,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 17.2 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, las entidades locales, en todo caso, publicaran los anuncios de exposición en:",
+    "opciones": {
+      "a": "Boletín oficial de la provincia.",
+      "b": "Boletín oficial de la provincia, y en el de la comunidad autónoma uniprovincial",
+      "c": "Boletín oficial de la comunidad autónoma uniprovincial",
+      "d": "Boletín oficial de la provincia, o, en su caso, en el de la comunidad autónoma uniprovincial"
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "trlrhl",
+        "articulo": "17",
+        "apartado": "2",
+        "version_boe": "20040309"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E09"
+      ],
+      "dipucadiz_admin": [
+        "E23"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "BOP o, en su caso, boletin de la comunidad uniprovincial. Clave d correcta.",
+      "texto_comprobado": "trlrhl art. 17.2",
+      "nivel": "normal",
+      "huella": "aed7c39d3ba9724e"
+    },
+    "explicacion": "Respuesta correcta: d). Según el artículo 17.2 del texto refundido de la Ley Reguladora de las Haciendas Locales, los anuncios de exposición se publican en el boletín oficial de la provincia o, en su caso, en el de la comunidad autónoma uniprovincial."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-013",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 13,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El artículo 59 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, establece que los ayuntamientos exigirán los siguientes impuestos:",
+    "opciones": {
+      "a": "Impuesto sobre Bienes Inmuebles e Impuesto sobre Actividades Económicas.",
+      "b": "Impuesto sobre Bienes Inmuebles, Impuesto sobre Actividades Económicas e Impuesto sobre Vehículos de Tracción Mecánica.",
+      "c": "Impuesto sobre Bienes Inmuebles, Impuesto sobre Construcciones, Instalaciones y Obras e Impuesto sobre Actividades Económicas.",
+      "d": "Impuesto sobre Construcciones, Instalaciones y Obras e Impuesto sobre Actividades Económicas."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "trlrhl",
+        "articulo": "59",
+        "version_boe": "20040309"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E23"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "IBI, IAE e IVTM. Clave b correcta.",
+      "texto_comprobado": "trlrhl art. 59.1",
+      "nivel": "normal",
+      "huella": "ad45db78d65ce96c"
+    },
+    "explicacion": "Respuesta correcta: b). Según el artículo 59.1 del texto refundido de la Ley Reguladora de las Haciendas Locales, los ayuntamientos exigen el IBI, el IAE y el Impuesto sobre Vehículos de Tracción Mecánica."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-014",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 14,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Los tributos propios recogidos en el artículo 2 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, se clasifican en:",
+    "opciones": {
+      "a": "Tasas, contribuciones especiales y recargos exigibles sobre los impuestos de las comunidades autónomas o de otras entidades locales.",
+      "b": "Tasas e impuestos.",
+      "c": "Tasas, contribuciones especiales e impuestos.",
+      "d": "Tasas, contribuciones especiales y recargos exigibles sobre los impuestos de las comunidades autónomas y provincias."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "trlrhl",
+        "articulo": "2",
+        "version_boe": "20040309"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E09"
+      ],
+      "dipucadiz_admin": [
+        "C10",
+        "E23"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Tasas, contribuciones especiales e impuestos. Clave c correcta. Referencia: 2.1.b.",
+      "texto_comprobado": "trlrhl art. 2.1.b",
+      "nivel": "normal",
+      "huella": "276655e3eba8e409"
+    },
+    "explicacion": "Respuesta correcta: c). Según el artículo 2.1.b del texto refundido de la Ley Reguladora de las Haciendas Locales, los tributos propios se clasifican en tasas, contribuciones especiales e impuestos."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-015",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 15,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Los ingresos de derecho privado regulados en el artículo 3 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales se definen como:",
+    "opciones": {
+      "a": "Los rendimientos o productos de cualquier naturaleza derivados de su patrimonio.",
+      "b": "Los rendimientos o productos de cualquier naturaleza derivados de su patrimonio, así como las adquisiciones a título de herencia, legado o donación.",
+      "c": "Los rendimientos o productos de cualquier naturaleza derivados de su patrimonio, de carácter material o inmaterial.",
+      "d": "Ninguna de las respuestas es correcta."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "trlrhl",
+        "articulo": "3",
+        "version_boe": "20040309"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E09"
+      ],
+      "dipucadiz_admin": [
+        "C10"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave b correcta.",
+      "texto_comprobado": "trlrhl art. 3.1",
+      "nivel": "normal",
+      "huella": "686a61b7923d8ae7"
+    },
+    "explicacion": "Respuesta correcta: b). Según el artículo 3.1 del texto refundido de la Ley Reguladora de las Haciendas Locales, son ingresos de derecho privado los rendimientos del patrimonio y las adquisiciones a título de herencia, legado o donación."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-016",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 16,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Conforme al articulo 14 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales , contra los actos de aplicación y efectividad de los tributos y restantes ingresos de derecho publico de las entidades locales:",
+    "opciones": {
+      "a": "Solo podrá interponerse recurso de reposición.",
+      "b": "No cabe ningún recurso",
+      "c": "Solo podrá interponerse recurso de alzada.",
+      "d": "Podrá interponerse recurso de alzada y recurso de reposición."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "trlrhl",
+        "articulo": "14",
+        "version_boe": "20040309"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E09"
+      ],
+      "dipucadiz_admin": [
+        "E23"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Solo reposicion. Clave a correcta. Referencia: 14.2.",
+      "texto_comprobado": "trlrhl art. 14.2",
+      "nivel": "normal",
+      "huella": "280335840b28cf78"
+    },
+    "explicacion": "Respuesta correcta: a). Según el artículo 14.2 del texto refundido de la Ley Reguladora de las Haciendas Locales, contra los actos de aplicación y efectividad de los tributos locales solo cabe el recurso de reposición."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-017",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 17,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "No forma parte del tratamiento de la documentación de los archivos de gestión:",
+    "opciones": {
+      "a": "Detección de datos.",
+      "b": "Formación de expedientes.",
+      "c": "Clasificación.",
+      "d": "Transferencia de fondos."
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E12"
+      ],
+      "dipucadiz_admin": [
+        "E25"
+      ]
+    },
+    "estado": "revisar",
+    "notas": "Impugnada (1 alegación/es), desestimada por el tribunal (Acta nº 8, 19/12/2024).",
+    "alegaciones": [
+      {
+        "n": 1,
+        "resultado": "desestimada"
+      }
+    ],
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "sin fuente: archivística y gestión documental (no hay texto oficial en fuentes/leyes ni fuentes/local).",
+      "texto_comprobado": "",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-018",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 18,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "De los siguientes, es un documento de decisión:",
+    "opciones": {
+      "a": "El acuerdo",
+      "b": "El acta.",
+      "c": "La notificación.",
+      "d": "La publicación."
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E12"
+      ],
+      "dipucadiz_admin": [
+        "E25"
+      ]
+    },
+    "estado": "revisar",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "sin fuente: archivística y gestión documental (no hay texto oficial en fuentes/leyes ni fuentes/local).",
+      "texto_comprobado": "",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-019",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 19,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Las normas de clasificación que permiten ordenar un archivo deben cumplir con el requisito de:",
+    "opciones": {
+      "a": "Economía",
+      "b": "Sencillez",
+      "c": "Rapidez de localización",
+      "d": "Todas las respuestas son correctas."
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E12"
+      ],
+      "dipucadiz_admin": [
+        "E25"
+      ]
+    },
+    "estado": "revisar",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "sin fuente: archivística y gestión documental (no hay texto oficial en fuentes/leyes ni fuentes/local).",
+      "texto_comprobado": "",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-020",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 20,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Señale la opción incorrecta. Es un elemento esencial del documento:",
+    "opciones": {
+      "a": "El objeto físico que sirve de soporte de la información",
+      "b": "El mensaje que se comunica.",
+      "c": "El receptor del mensaje.",
+      "d": "El sistema de información al que pertenece."
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E12"
+      ],
+      "dipucadiz_admin": [
+        "E25"
+      ]
+    },
+    "estado": "revisar",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "sin fuente: archivística y gestión documental (no hay texto oficial en fuentes/leyes ni fuentes/local).",
+      "texto_comprobado": "",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-021",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 21,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Las características de un documento de archivo, que servirán para identificarlo y diferenciarlo de otras modalidades documentales, son:",
+    "opciones": {
+      "a": "Objetividad, seriación y sistematización",
+      "b": "Seriación, unicidad y objetividad",
+      "c": "Sistematización, unicidad y seriación",
+      "d": "Unicidad, subjetividad y seriación"
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E12"
+      ],
+      "dipucadiz_admin": [
+        "E25"
+      ]
+    },
+    "estado": "revisar",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "sin fuente: archivística y gestión documental (no hay texto oficial en fuentes/leyes ni fuentes/local).",
+      "texto_comprobado": "",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-022",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 22,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El valor secundario de un documento se refiere a:",
+    "opciones": {
+      "a": "El origen del documento",
+      "b": "La misión del documento",
+      "c": "El valor legal del documento",
+      "d": "La capacidad de información del documento"
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E12"
+      ],
+      "dipucadiz_admin": [
+        "E25"
+      ]
+    },
+    "estado": "revisar",
+    "notas": "Impugnada (1 alegación/es), desestimada por el tribunal (Acta nº 8, 19/12/2024).",
+    "alegaciones": [
+      {
+        "n": 1,
+        "resultado": "desestimada"
+      }
+    ],
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "sin fuente: archivística y gestión documental (no hay texto oficial en fuentes/leyes ni fuentes/local).",
+      "texto_comprobado": "",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-023",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 23,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Los documentos se clasifican, según su forma y confección, en:",
+    "opciones": {
+      "a": "Históricos, jurídico-administrativo y documentales.",
+      "b": "Gráficos, tipográficos, iconográficos, plásticos",
+      "c": "Libros, folletos, publicaciones seriadas, tesis doctoriales.",
+      "d": "Primarios, secundarios y terciarios."
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E12"
+      ],
+      "dipucadiz_admin": [
+        "E25"
+      ]
+    },
+    "estado": "revisar",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "sin fuente: archivística y gestión documental (no hay texto oficial en fuentes/leyes ni fuentes/local).",
+      "texto_comprobado": "",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-024",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 24,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Es una característica del documento de archivo.",
+    "opciones": {
+      "a": "Es único e irrepetible.",
+      "b": "Refleja relaciones entre personas y Administración de forma subjetiva.",
+      "c": "Carece de carácter seriado.",
+      "d": "La reproducción en numerosos ejemplares."
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E12"
+      ],
+      "dipucadiz_admin": [
+        "E25"
+      ]
+    },
+    "estado": "revisar",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "sin fuente: archivística y gestión documental (no hay texto oficial en fuentes/leyes ni fuentes/local).",
+      "texto_comprobado": "",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-025",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 25,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Los documentos de decisión:",
+    "opciones": {
+      "a": "Son aquellos que comunican la existencia de hechos o actos a otras personas, órganos o entidades.",
+      "b": "Contienen una declaración de conocimiento de un órgano administrativo cuya finalidad es la acreditación de actos, hechos o efectos.",
+      "c": "Contienen una declaración de juicio de un órgano administrativo, persona o entidad pública o privada, sobre las cuestiones de hecho o de derecho que sean objeto de un procedimiento administrativo.",
+      "d": "Contienen una declaración de voluntad de un órgano administrativo sobre materias de su competencia."
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E12"
+      ],
+      "dipucadiz_admin": [
+        "E25"
+      ]
+    },
+    "estado": "revisar",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "sin fuente: archivística y gestión documental (no hay texto oficial en fuentes/leyes ni fuentes/local).",
+      "texto_comprobado": "",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-026",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 26,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Cómo se identifican las filas y columnas en una hoja de Excel?",
+    "opciones": {
+      "a": "Horizontal para las columnas y vertical para las filas",
+      "b": "Enumeradas horizontalmente las filas y alfabéticamente vertical las columnas",
+      "c": "Enumeradas verticalmente las filas y alfabéticamente horizontal las columnas",
+      "d": "Horizontal para las filas y vertical para las columnas"
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E14"
+      ],
+      "dipucadiz_admin": [
+        "E27"
+      ]
+    },
+    "estado": "rechazada",
+    "notas": "Plantilla provisional daba c; el tribunal estimó 11 alegaciones y la plantilla definitiva fija b (error de transcripción de la plantilla provisional).",
+    "alegaciones": [
+      {
+        "n": 11,
+        "resultado": "estimada",
+        "efecto": "se sustituye en la plantilla la opción c por la b (error de transcripción de la plantilla provisional)"
+      }
+    ],
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "rechazada",
+      "motivo": "La ayuda oficial de Excel (ofimatica-excel) dice que columnas = letras y filas = numeros. La clave b ('filas enumeradas horizontalmente') es incorrecta; c describe el estilo A1 y a tambien es defendible.",
+      "texto_comprobado": "",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-027",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 27,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Cuál de la siguiente dirección de correo es válida?",
+    "opciones": {
+      "a": "personaproveedorcom",
+      "b": "www.proveedor.com",
+      "c": "persona.proveedor.com",
+      "d": "Ninguna es correcta"
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E14"
+      ],
+      "dipucadiz_admin": [
+        "E27"
+      ]
+    },
+    "estado": "revisar",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "sin fuente: informática básica (conceptos de hardware, teclado y correo electrónico); las fuentes locales de Microsoft (Word, Excel, Outlook) no contienen el dato.",
+      "texto_comprobado": "",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-028",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 28,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Cuando utilizamos el término QWERTY, se refiere a:",
+    "opciones": {
+      "a": "A un tipo de impresora.",
+      "b": "A un tipo de teclado.",
+      "c": "A las teclas de función del teclado.",
+      "d": "Al módem."
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E14"
+      ],
+      "dipucadiz_admin": [
+        "E27"
+      ]
+    },
+    "estado": "revisar",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "sin fuente: informática básica (conceptos de hardware, teclado y correo electrónico); las fuentes locales de Microsoft (Word, Excel, Outlook) no contienen el dato.",
+      "texto_comprobado": "",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-029",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 29,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "La cantidad mínima de información que podemos representar en un ordenador se denomina:",
+    "opciones": {
+      "a": "Binario",
+      "b": "Byte",
+      "c": "Bit",
+      "d": "Megabyte"
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E14"
+      ],
+      "dipucadiz_admin": [
+        "E27"
+      ]
+    },
+    "estado": "revisar",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "sin fuente: informática básica (conceptos de hardware, teclado y correo electrónico); las fuentes locales de Microsoft (Word, Excel, Outlook) no contienen el dato.",
+      "texto_comprobado": "",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-030",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 30,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El conjunto de componentes y dispositivos físicos de un sistema informático se denomina:",
+    "opciones": {
+      "a": "Hardware",
+      "b": "Linux",
+      "c": "Software",
+      "d": "Protocolo"
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E14"
+      ],
+      "dipucadiz_admin": [
+        "E27"
+      ]
+    },
+    "estado": "revisar",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "sin fuente: informática básica (conceptos de hardware, teclado y correo electrónico); las fuentes locales de Microsoft (Word, Excel, Outlook) no contienen el dato.",
+      "texto_comprobado": "",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-031",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 31,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El artículo 4 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, establece que se consideran interesados en el procedimiento administrativo:",
+    "opciones": {
+      "a": "Quienes lo promuevan como cotitulares de derechos o intereses legítimos individuales o colectivos.",
+      "b": "Los que, sin haber iniciado el procedimiento, tengan intereses que puedan resultar afectados por la decisión que en el mismo se adopte.",
+      "c": "Aquellos cuyos intereses legítimos, individuales o colectivos, puedan resultar afectados por la resolución y se personen en el procedimiento en tanto no haya recaído resolución definitiva.",
+      "d": "Aquellos cuyos intereses legítimos, individuales o colectivos, puedan resultar afectados por la resolución y se personen en el procedimiento en tanto haya recaído resolución definitiva."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "4",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C08",
+        "E11"
+      ],
+      "dipucadiz_admin": [
+        "E01"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "c literal; a ('cotitulares') y b ('intereses') alteran el texto. Clave correcta.",
+      "texto_comprobado": "ley39-2015 art. 4.1.c (v. 20151002)",
+      "nivel": "normal",
+      "huella": "517096531fceb4de"
+    },
+    "explicacion": "Respuesta correcta: c). El artículo 4.1.c de la Ley 39/2015 considera interesados a quienes tengan intereses legítimos que puedan resultar afectados por la resolución y se personen en el procedimiento mientras no haya recaído resolución definitiva."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-032",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 32,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 7 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Publicas, cuando en una solicitud, escrito o comunicación figuren varios interesados, las actuaciones a que den lugar se efectuarán:",
+    "opciones": {
+      "a": "Con el que figure en primer término.",
+      "b": "Con el representante o el interesado que expresamente hayan señalado, y, en su defecto, con el que figure en segundo término.",
+      "c": "Con el representante o el interesado que expresamente hayan señalado, y, en su defecto, con el que figure en primer término.",
+      "d": "Con el representante o el interesado que expresamente hayan señalado."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "7",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E11"
+      ],
+      "dipucadiz_admin": [
+        "E01"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave c correcta.",
+      "texto_comprobado": "ley39-2015 art. 7",
+      "nivel": "normal",
+      "huella": "adb2aac1db2be363"
+    },
+    "explicacion": "Respuesta correcta: c). Según el artículo 7 de la Ley 39/2015, con varios interesados se actúa con el representante o interesado que hayan señalado expresamente y, en su defecto, con el que figure en primer término."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-033",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 33,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Conforme al artículo 45 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas:",
+    "opciones": {
+      "a": "Los actos administrativos serán objeto de publicación cuando así lo establezcan las normas reguladoras de cada procedimiento o cuando lo aconsejen razones de interés general apreciadas por el órgano competente",
+      "b": "Los actos administrativos serán objeto de notificación cuando así lo establezcan las normas reguladoras de cada procedimiento o cuando lo aconsejen razones de interés general apreciadas por el órgano competente.",
+      "c": "Los actos administrativos serán objeto de publicación cuando así lo establezcan las normas reguladoras de cada procedimiento o cuando lo aconsejen razones de interés publico apreciadas por el órgano competente.",
+      "d": "Los actos administrativos serán objeto de notificación cuando así lo establezcan las normas reguladoras de cada procedimiento o cuando lo aconsejen razones de interés público apreciadas por el órgano competente."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "45",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E05"
+      ],
+      "dipucadiz_admin": [
+        "E03"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "'Interes publico'. Clave c correcta.",
+      "texto_comprobado": "ley39-2015 art. 45.1",
+      "nivel": "normal",
+      "huella": "b9ddc3c1866a38ed"
+    },
+    "explicacion": "Respuesta correcta: c). Según el artículo 45.1 de la Ley 39/2015, los actos se publican cuando lo establezcan las normas del procedimiento o lo aconsejen razones de interés público apreciadas por el órgano competente."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-034",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 34,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El articulo 43 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas dispone:",
+    "opciones": {
+      "a": "Las notificaciones por medios electrónicos se entenderán practicadas en el día en que se produzca el acceso a su contenido.",
+      "b": "Las notificaciones por medios electrónicos se entenderán practicadas en el momento en que se produzca el acceso a su contenido.",
+      "c": "Las notificaciones por medios electrónicos se entenderán practicadas al día siguiente al que se produzca el acceso a su contenido.",
+      "d": "Las notificaciones por medios electrónicos se entenderán practicadas el primer día hábil siguiente en que se produzca el acceso a su contenido."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "43",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E05"
+      ],
+      "dipucadiz_admin": [
+        "E03"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "'En el momento'. Clave b correcta.",
+      "texto_comprobado": "ley39-2015 art. 43.2",
+      "nivel": "normal",
+      "huella": "82fd5ed07f362899"
+    },
+    "explicacion": "Respuesta correcta: b). Según el artículo 43.2 de la Ley 39/2015, las notificaciones electrónicas se entienden practicadas en el momento en que se produce el acceso a su contenido."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-035",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 35,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "De conformidad con el artículo 16 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, los documentos que los interesados dirijan a los órganos de las Administraciones Públicas podrán presentarse:",
+    "opciones": {
+      "a": "En las oficinas de Correos, en la forma que reglamentariamente se establezca.",
+      "b": "En las representaciones diplomáticas u oficinas consulares de España en el extranjero.",
+      "c": "En cualquier otro que establezcan las disposiciones vigentes",
+      "d": "Todas son correctas."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "16",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E03"
+      ],
+      "dipucadiz_admin": [
+        "E06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Correos, representaciones diplomaticas y otros: d correcta.",
+      "texto_comprobado": "ley39-2015 art. 16.4 (v. 20151002)",
+      "nivel": "normal",
+      "huella": "c3699c97fa9cdda6"
+    },
+    "explicacion": "Respuesta correcta: d). El artículo 16.4 de la Ley 39/2015 permite presentar documentos en oficinas de Correos, en representaciones diplomáticas o consulares y en cualquier otro lugar que establezcan las disposiciones vigentes. Todas son correctas."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-036",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 36,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Cabe recurso contra la ampliación del plazo máximo para resolver y notificar regulado en el artículo 23 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Publicas?",
+    "opciones": {
+      "a": "Si, recurso de alzada.",
+      "b": "Si, recurso potestativo de reposición.",
+      "c": "Si, recurso de alzada y recurso potestativo de reposición.",
+      "d": "No cabrá recurso alguno."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "23",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E08"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "No cabe recurso. Clave d correcta. Referencia: 23.2.",
+      "texto_comprobado": "ley39-2015 art. 23.2",
+      "nivel": "normal",
+      "huella": "9fd9d1179c71b205"
+    },
+    "explicacion": "Respuesta correcta: d). Según el artículo 23.2 de la Ley 39/2015, contra el acuerdo de ampliación del plazo máximo para resolver no cabe recurso alguno."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-037",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 37,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Señale la respuesta incorrecta.",
+    "opciones": {
+      "a": "Salvo que por Ley o en el Derecho de la Unión Europea se disponga otro cómputo, cuando los plazos se señalen por horas, se entiende que éstas son hábiles. Son hábiles todas las horas del día que formen parte de un día hábil.",
+      "b": "Los plazos expresados en días se contarán a partir del día en que tenga lugar la notificación o publicación del acto de que se trate, o desde el siguiente a aquel en que se produzca la estimación o la desestimación por silencio administrativo.",
+      "c": "Cuando el último día del plazo sea inhábil, se entenderá prorrogado al primer día hábil siguiente.",
+      "d": "Cuando un día fuese hábil en el municipio o Comunidad Autónoma en que residiese el interesado, e inhábil en la sede del órgano administrativo, o a la inversa, se considerará inhábil en todo caso."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "30",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E03"
+      ],
+      "dipucadiz_admin": [
+        "E06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "La incorrecta es b: dias desde el DIA SIGUIENTE. Clave b correcta.",
+      "texto_comprobado": "ley39-2015 art. 30.3 (v. 20151002)",
+      "nivel": "normal",
+      "huella": "ca57b4245342ea78"
+    },
+    "explicacion": "Respuesta correcta: b). Según el artículo 30.3 de la Ley 39/2015, los plazos en días se cuentan a partir del día siguiente a la notificación o publicación, no desde el mismo día. Por eso b) es la incorrecta."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-038",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 38,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "La ejecutividad se regula en el siguiente artículo:",
+    "opciones": {
+      "a": "Articulo 38 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Publicas.",
+      "b": "Articulo 39 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Publicas.",
+      "c": "Artículo 38 de la Ley 40/2015, de1 de octubre, de Régimen Jurídico del Sector Público.",
+      "d": "Artículo 39 de la Ley 40/2015, de1 de octubre, de Régimen Jurídico del Sector Público."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "38",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E05"
+      ],
+      "dipucadiz_admin": [
+        "E03"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Ejecutividad. Clave a correcta.",
+      "texto_comprobado": "ley39-2015 art. 38",
+      "nivel": "normal",
+      "huella": "6285ab0b13c7d8a3"
+    },
+    "explicacion": "Respuesta correcta: a). La ejecutividad se regula en el artículo 38 de la Ley 39/2015 (el 39 regula los efectos)."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-039",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 39,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Conforme al artículo 40 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Publicas, las notificaciones que, conteniendo el texto íntegro del acto, omitiesen alguno de los demás requisitos previstos legalmente:",
+    "opciones": {
+      "a": "No producirán efecto alguno.",
+      "b": "Surtirán efecto a partir de la fecha en que el interesado realice actuaciones que supongan el conocimiento del contenido y alcance de la resolución o acto objeto de la notificación, o interponga cualquier recurso que proceda.",
+      "c": "Producirá efectos en todo caso.",
+      "d": "Solo producirán efectos si el interesado así lo solicita."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "40",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E05"
+      ],
+      "dipucadiz_admin": [
+        "E03"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave b correcta.",
+      "texto_comprobado": "ley39-2015 art. 40.3",
+      "nivel": "normal",
+      "huella": "e7f6f3df3aa217be"
+    },
+    "explicacion": "Respuesta correcta: b). Según el artículo 40.3 de la Ley 39/2015, la notificación que contenga el texto íntegro pero omita otros requisitos surte efecto desde que el interesado realice actuaciones que supongan conocimiento del acto o interponga recurso."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-040",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 40,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El articulo 41 señala que las Administraciones podrán establecer la obligación de practicar electrónicamente las notificaciones para determinados procedimientos y para ciertos colectivos de personas físicas que por razón de su capacidad económica, técnica, dedicación profesional u otros motivos quede acreditado que tienen acceso y disponibilidad de los medios electrónicos necesarios:",
+    "opciones": {
+      "a": "Por ley.",
+      "b": "Por decreto.",
+      "c": "Por reglamento.",
+      "d": "Por orden."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "41",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E05"
+      ],
+      "dipucadiz_admin": [
+        "E03"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Impugnada (1 alegación/es), desestimada por el tribunal (Acta nº 8, 19/12/2024).",
+    "alegaciones": [
+      {
+        "n": 1,
+        "resultado": "desestimada"
+      }
+    ],
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "'Reglamentariamente'. Clave c correcta.",
+      "texto_comprobado": "ley39-2015 art. 41.1",
+      "nivel": "normal",
+      "huella": "e4559979be59e49a"
+    },
+    "explicacion": "Respuesta correcta: c). Según el artículo 41.1 de la Ley 39/2015, la obligación de practicar electrónicamente las notificaciones a determinados colectivos se establece reglamentariamente."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-041",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 41,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 61 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, se entiende por iniciación del procedimiento de oficio a petición razonada de otros órganos:",
+    "opciones": {
+      "a": "La propuesta de iniciación del procedimiento formulada por cualquier órgano administrativo que no tiene competencia para iniciar el mismo y que ha tenido conocimiento de las circunstancias, conductas o hechos objeto del procedimiento.",
+      "b": "La propuesta de iniciación del procedimiento formulada por cualquier órgano administrativo que tiene competencia para iniciar el mismo y que ha tenido conocimiento de las circunstancias, conductas o hechos objeto del procedimiento.",
+      "c": "La propuesta de iniciación del procedimiento formulada por un órgano administrativo superior jerárquico del competente para la iniciación del procedimiento.",
+      "d": "La propuesta de iniciación del procedimiento formulada por cualquier personal, en cumplimiento o no de una obligación legal."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "61",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave a correcta. Referencia: 61.1.",
+      "texto_comprobado": "ley39-2015 art. 61.1",
+      "nivel": "normal",
+      "huella": "a8cb2c0fa99a2bd3"
+    },
+    "explicacion": "Respuesta correcta: a). Según el artículo 61.1 de la Ley 39/2015, la petición razonada es la propuesta de iniciación formulada por un órgano administrativo que no tiene competencia para iniciar el procedimiento."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-042",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 42,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿A quién corresponde adoptar medidas provisionales antes de la iniciación del procedimiento, según la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas?",
+    "opciones": {
+      "a": "Al órgano competente para iniciar o instruir el procedimiento.",
+      "b": "Al superior jerárquico del órgano competente para resolverlo.",
+      "c": "Al órgano administrativo competente para resolverlo.",
+      "d": "Al instructor del procedimiento."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "56",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Organo competente para iniciar o instruir. Clave a correcta. Referencia: 56.2.",
+      "texto_comprobado": "ley39-2015 art. 56.2",
+      "nivel": "normal",
+      "huella": "6069e8213901a440"
+    },
+    "explicacion": "Respuesta correcta: a). Según el artículo 56.2 de la Ley 39/2015, antes de iniciarse el procedimiento, las medidas provisionales las adopta el órgano competente para iniciar o instruir el procedimiento."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-043",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 43,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Señala la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas que, durante la tramitación del procedimiento, de oficio o a instancia de parte, en virtud de circunstancias sobrevenidas o que no pudieron ser tenidas en cuenta en el momento de adopción de las medidas provisionales:",
+    "opciones": {
+      "a": "Las mismas podrán ser confirmadas.",
+      "b": "Las mismas podrán ser alzadas.",
+      "c": "Las mismas podrán ser modificadas.",
+      "d": "b) y c) son ciertas"
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "56",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Alzadas o modificadas. Clave d correcta. Referencia: 56.5.",
+      "texto_comprobado": "ley39-2015 art. 56.5",
+      "nivel": "normal",
+      "huella": "0a82ffc624a44e25"
+    },
+    "explicacion": "Respuesta correcta: d). Según el artículo 56.5 de la Ley 39/2015, las medidas provisionales pueden ser alzadas o modificadas durante la tramitación si hay circunstancias sobrevenidas."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-044",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 44,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Prevé la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas en el artículo 57, la figura de la acumulación en la iniciación o tramitación de un procedimiento, ¿Cabe recurso ante el acuerdo de acumulación?",
+    "opciones": {
+      "a": "No",
+      "b": "Sí, recurso potestativo de reposición.",
+      "c": "Sí, recurso de alzada.",
+      "d": "Si, en vía contencioso administrativa."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "57",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Sin recurso. Clave a correcta.",
+      "texto_comprobado": "ley39-2015 art. 57",
+      "nivel": "normal",
+      "huella": "eef5fe997649bfc8"
+    },
+    "explicacion": "Respuesta correcta: a). Según el artículo 57 de la Ley 39/2015, contra el acuerdo de acumulación no procede recurso alguno."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-045",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 45,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 66 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, ¿qué posibilidades técnicas ofrecen los sistemas normalizados de solicitud?",
+    "opciones": {
+      "a": "Dotan de una mayor eficiencia administrativa en la gestión.",
+      "b": "Evitan duplicidades en la tramitación y pérdidas de información.",
+      "c": "Podrán incluir comprobaciones automáticas de la información aportada respecto de datos almacenados en sistemas propios o pertenecientes a otras Administraciones u ofrecer el formulario cumplimentado, en todo o en parte, con objeto de que el interesado verifique la información y, en todo caso, la modifique o complete.",
+      "d": "Presentar la solicitud a través de medios electrónicos sin la intervención directa de un empleado público."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "66",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E06"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Impugnada (1 alegación/es), desestimada por el tribunal (Acta nº 8, 19/12/2024).",
+    "alegaciones": [
+      {
+        "n": 1,
+        "resultado": "desestimada"
+      }
+    ],
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave c correcta. Referencia: 66.5.",
+      "texto_comprobado": "ley39-2015 art. 66.5",
+      "nivel": "normal",
+      "huella": "f4b2079221a87ef3"
+    },
+    "explicacion": "Respuesta correcta: c). Según el artículo 66.5 de la Ley 39/2015, los sistemas normalizados de solicitud pueden incluir comprobaciones automáticas de los datos o ofrecer el formulario cumplimentado para que el interesado lo verifique, modifique o complete."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-046",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 46,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, el procedimiento está sometido al principio de celeridad y se impulsará de oficio en todos sus trámites y a través de medios electrónicos. ¿Que principios deberán respetarse?",
+    "opciones": {
+      "a": "Los de eficacia y transparencia.",
+      "b": "Los de eficiencia y publicidad.",
+      "c": "Los de transparencia y publicidad.",
+      "d": "Los de eficacia y publicidad."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "71",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E07"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Transparencia y publicidad. Clave c correcta.",
+      "texto_comprobado": "ley39-2015 art. 71.1",
+      "nivel": "normal",
+      "huella": "2c329c8032922438"
+    },
+    "explicacion": "Respuesta correcta: c). Según el artículo 71.1 de la Ley 39/2015, el procedimiento se impulsa de oficio y por medios electrónicos, respetando los principios de transparencia y publicidad."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-047",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 47,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Qué plazo señala el artículo 73 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas para la realización de los trámites que deban ser cumplimentados por los interesados?",
+    "opciones": {
+      "a": "10 días naturales a partir del siguiente al de la notificación, salvo en el caso de que en la norma correspondiente se fije plazo superior.",
+      "b": "15 días naturales a partir del siguiente al de la notificación, salvo en el caso de que en la norma correspondiente se fije plazo distinto.",
+      "c": "10 días a partir del siguiente al de la notificación, salvo en el caso de que en la norma correspondiente se fije plazo distinto.",
+      "d": "15 días a partir del siguiente al de la notificación, salvo en el caso de que en la norma correspondiente se fije plazo superior."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "73",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E07"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "10 dias salvo plazo distinto. Clave c correcta.",
+      "texto_comprobado": "ley39-2015 art. 73.1",
+      "nivel": "normal",
+      "huella": "981d483fe7c7fb8a"
+    },
+    "explicacion": "Respuesta correcta: c). Según el artículo 73.1 de la Ley 39/2015, los trámites de los interesados se realizan en diez días desde el siguiente a la notificación, salvo que la norma fije un plazo distinto."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-048",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 48,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 83 de la ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas. ¿Cuál de las siguientes opciones es incorrecta en relación con los elementos que deberá contener el anuncio relativo al periodo de información pública?",
+    "opciones": {
+      "a": "Debe indicar el lugar de exhibición.",
+      "b": "Debe señalar el plazo para formular alegaciones.",
+      "c": "Cierta la b), que no podrá ser inferior a 15 días.",
+      "d": "Que el mismo deberá estar en todo caso a disposición de las personas que lo soliciten a través de medios electrónicos en la sede electrónica correspondiente."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "83",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E07"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Impugnada (1 alegación/es), desestimada por el tribunal (Acta nº 8, 19/12/2024).",
+    "alegaciones": [
+      {
+        "n": 1,
+        "resultado": "desestimada"
+      }
+    ],
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Plazo no inferior a 20 dias; c (15) es la incorrecta. Clave c correcta. Referencia: 83.2.",
+      "texto_comprobado": "ley39-2015 art. 83.2 (v. 20151002)",
+      "nivel": "normal",
+      "huella": "8b010726175b0fc5"
+    },
+    "explicacion": "Respuesta correcta: c). Según el artículo 83.2 de la Ley 39/2015, el plazo de alegaciones en la información pública no puede ser inferior a veinte días, no a quince. Por eso c) es la incorrecta."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-049",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 49,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Qué sucede si un ciudadano comparece en el trámite de información pública?",
+    "opciones": {
+      "a": "Que tal comparecencia, por sí misma, no le otorga la condición de interesado.",
+      "b": "Que la misma le otorgará la condición de interesado.",
+      "c": "Que la misma le otorga la condición de ciudadano en derechos.",
+      "d": "Que a partir de entonces estará facultado para interponer los recursos procedentes contra la resolución definitiva del procedimiento."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "83",
+        "apartado": "3",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E07"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave a correcta.",
+      "texto_comprobado": "ley39-2015 art. 83.3",
+      "nivel": "normal",
+      "huella": "2042300615c085f7"
+    },
+    "explicacion": "Respuesta correcta: a). Según el artículo 83.3 de la Ley 39/2015, la comparecencia en el trámite de información pública no otorga por sí misma la condición de interesado."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-050",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 50,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Cuál de las siguientes es medio de ejecución forzosa contemplado en la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas?",
+    "opciones": {
+      "a": "La ejecución subsidiaria.",
+      "b": "El apremio sobre el patrimonio.",
+      "c": "La multa coercitiva.",
+      "d": "Todas las anteriores lo son, así como la compulsión sobre las personas."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "100",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E10"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Cuatro medios; d correcta.",
+      "texto_comprobado": "ley39-2015 art. 100.1",
+      "nivel": "normal",
+      "huella": "22420eb973a95a22"
+    },
+    "explicacion": "Respuesta correcta: d). Según el artículo 100.1 de la Ley 39/2015, son medios de ejecución forzosa el apremio sobre el patrimonio, la ejecución subsidiaria, la multa coercitiva y la compulsión sobre las personas."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-051",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 51,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 97 la ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, ¿pueden las Administraciones Públicas iniciar una acción material de ejecución de resoluciones que limite derechos de los particulares?",
+    "opciones": {
+      "a": "No, sin que previamente haya sido adoptada la resolución que le sirva de fundamento jurídico.",
+      "b": "Sí, salvo que previamente haya sido adoptada la resolución que le sirva de fundamento jurídico.",
+      "c": "Sí, aunque previamente haya sido adoptada la apertura de un periodo de alegaciones a la resolución que le sirva de fundamento jurídico por un plazo no inferior a 10 días, ni superior a 15.",
+      "d": "No, salvo que se hubiera concedido trámite de audiencia finalizada la instrucción por un plazo no inferior a 10 días, ni superior a 15."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "97",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E10"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Impugnada (1 alegación/es), desestimada por el tribunal (Acta nº 8, 19/12/2024).",
+    "alegaciones": [
+      {
+        "n": 1,
+        "resultado": "desestimada"
+      }
+    ],
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave a correcta. Referencia: 97.1.",
+      "texto_comprobado": "ley39-2015 art. 97.1",
+      "nivel": "normal",
+      "huella": "d382405634243c86"
+    },
+    "explicacion": "Respuesta correcta: a). Según el artículo 97.1 de la Ley 39/2015, la Administración no puede iniciar una actuación material de ejecución que limite derechos sin que antes se haya adoptado la resolución que la fundamente."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-052",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 52,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 97 la ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, ¿Qué obligación recae en el órgano que ordene un acto de ejecución material de resoluciones?",
+    "opciones": {
+      "a": "Debe notificar al particular interesado la resolución que autorice la actuación administrativa con una antelación mínima de 5 días.",
+      "b": "Debe notificar al particular interesado la resolución que autorice la actuación administrativa con una antelación mínima de 10 días.",
+      "c": "Debe notificar al particular interesado la resolución que autorice la actuación administrativa.",
+      "d": "Debe notificar con antelación suficiente al particular interesado la resolución que autorice la actuación administrativa."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "97",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E10"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Impugnada (1 alegación/es), desestimada por el tribunal (Acta nº 8, 19/12/2024).",
+    "alegaciones": [
+      {
+        "n": 1,
+        "resultado": "desestimada"
+      }
+    ],
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Notificar la resolucion, sin antelacion fija. Clave c correcta. Referencia: 97.2.",
+      "texto_comprobado": "ley39-2015 art. 97.2",
+      "nivel": "normal",
+      "huella": "88411f89df225820"
+    },
+    "explicacion": "Respuesta correcta: c). Según el artículo 97.2 de la Ley 39/2015, el órgano que ordene el acto de ejecución material debe notificar al interesado la resolución que lo autoriza; la ley no fija antelación mínima."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-053",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 53,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 100 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, la ejecución forzosa por las Administraciones Públicas se efectuará, respetando siempre el principio de:",
+    "opciones": {
+      "a": "Igualdad de trato.",
+      "b": "Necesidad.",
+      "c": "Equidad.",
+      "d": "Proporcionalidad."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "100",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E10"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Proporcionalidad. Clave d correcta.",
+      "texto_comprobado": "ley39-2015 art. 100.1",
+      "nivel": "normal",
+      "huella": "98eec3a184167124"
+    },
+    "explicacion": "Respuesta correcta: d). Según el artículo 100.1 de la Ley 39/2015, la ejecución forzosa se efectúa respetando siempre el principio de proporcionalidad."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-054",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 54,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Las Administraciones Públicas pueden, para la ejecución de determinados actos, imponer multas coercitivas. ¿Pueden reiterarse las mismas según el artículo 103 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas?",
+    "opciones": {
+      "a": "No para una misma infracción administrativa.",
+      "b": "No para un mismo interesado.",
+      "c": "Si, por lapsos de tiempos que sean suficientes para cumplir lo ordenado.",
+      "d": "Si, al tratarse de actos cuya ejecución no pueda el obligado encargar a otra persona."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "103",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E10"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Reiteradas por lapsos suficientes. Clave c correcta. Referencia: 103.1.",
+      "texto_comprobado": "ley39-2015 art. 103.1",
+      "nivel": "normal",
+      "huella": "5a08bc71dd7bb0dd"
+    },
+    "explicacion": "Respuesta correcta: c). Según el artículo 103.1 de la Ley 39/2015, las multas coercitivas pueden reiterarse por lapsos de tiempo suficientes para cumplir lo ordenado."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-055",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 55,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "En relación con los distintos medios de ejecución forzosa contemplados en la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, ¿cuál de ellos puede emplear una Administración Pública para aquellos actos administrativos que impongan una obligación personalísima de no hacer o soportar, en los casos en que la ley expresamente lo autorice, y dentro siempre del respeto debido a su dignidad y a los derechos reconocidos en la Constitución?",
+    "opciones": {
+      "a": "La compulsión sobre las personas.",
+      "b": "La multa coercitiva.",
+      "c": "El apremio sobre el patrimonio.",
+      "d": "La ejecución subsidiaria."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "104",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E05"
+      ],
+      "dipucadiz_admin": [
+        "E10"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Compulsion sobre las personas. Clave a correcta. Referencia: 104.1.",
+      "texto_comprobado": "ley39-2015 art. 104.1",
+      "nivel": "normal",
+      "huella": "b2a78abf9a338d50"
+    },
+    "explicacion": "Respuesta correcta: a). Según el artículo 104.1 de la Ley 39/2015, las obligaciones personalísimas de no hacer o soportar pueden ejecutarse por compulsión directa sobre las personas cuando la ley lo autorice expresamente."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-056",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 56,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Cómo debe actuar la Administración Pública, según el artículo 94 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, cuando el interesado hubiera desistido o renunciado al derecho, pero sin embargo la cuestión suscitada por la incoación del procedimiento debiera sustanciarse para su definición y esclarecimiento?",
+    "opciones": {
+      "a": "Podría suspender los efectos del desistimiento o renuncia, por un plazo máximo de 20 días.",
+      "b": "Podría suspender los efectos del desistimiento o renuncia, por un plazo máximo de 10 días.",
+      "c": "Podría limitar los efectos del desistimiento o renuncia, y seguirá el procedimiento.",
+      "d": "Podría limitar los efectos del desistimiento o renuncia, ampliando el plazo máximo de resolución del mismo."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "94",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E08"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Impugnada (1 alegación/es), desestimada por el tribunal (Acta nº 8, 19/12/2024).",
+    "alegaciones": [
+      {
+        "n": 1,
+        "resultado": "desestimada"
+      }
+    ],
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Limitar efectos y seguir. Clave c correcta. Referencia: 94.5.",
+      "texto_comprobado": "ley39-2015 art. 94.5",
+      "nivel": "normal",
+      "huella": "78018de8ebe41093"
+    },
+    "explicacion": "Respuesta correcta: c). Según el artículo 94.5 de la Ley 39/2015, si la cuestión entraña interés general o conviene sustanciarla, la Administración puede limitar los efectos del desistimiento o la renuncia y seguir el procedimiento."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-057",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 57,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Si en un determinado procedimiento administrativo, concurre un interesado solicitando la tramitación simplificada, pero no se dieran las razones de interés público o de falta de complejidad señaladas en la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, ¿qué sucede si la Administración no resuelve?",
+    "opciones": {
+      "a": "Que si transcurren 5 días se entenderá desestimada la solicitud, abriéndose un plazo de 10 días para formular alegaciones.",
+      "b": "Que si transcurren 5 días se entenderá desestimada la solicitud, sin que exista posibilidad de recurso por parte del interesado.",
+      "c": "Que si transcurren 10 días se entenderá desestimada la solicitud, sin que exista posibilidad de recurso por parte del interesado.",
+      "d": "Que si transcurren 5 días se entenderá desestimada la solicitud, abriéndose un plazo de un mes para interponer el oportuno recurso administrativo."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "96",
+        "apartado": "3",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E08"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Cinco dias, desestimada, sin recurso. Clave b correcta.",
+      "texto_comprobado": "ley39-2015 art. 96.3",
+      "nivel": "normal",
+      "huella": "255aa7dac85bed3c"
+    },
+    "explicacion": "Respuesta correcta: b). Según el artículo 96.3 de la Ley 39/2015, transcurridos cinco días desde la solicitud de tramitación simplificada se entiende desestimada, sin posibilidad de recurso."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-058",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 58,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Dentro de las facultades de revisión de que gozan las Administraciones Públicas, ¿qué actos puedes ser revocados por las mismas según el artículo 109 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas?",
+    "opciones": {
+      "a": "Los desfavorables o de gravamen en todo caso.",
+      "b": "Los favorables a los interesados, que sean perjudiciales para el interés general.",
+      "c": "Los no revocables.",
+      "d": "Los de gravamen o desfavorables, con una serie de limitaciones."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "109",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E06"
+      ],
+      "dipucadiz_admin": [
+        "E04"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Impugnada (2 alegación/es), desestimada por el tribunal (Acta nº 8, 19/12/2024).",
+    "alegaciones": [
+      {
+        "n": 2,
+        "resultado": "desestimada"
+      }
+    ],
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave d correcta.",
+      "texto_comprobado": "ley39-2015 art. 109.1",
+      "nivel": "normal",
+      "huella": "f53b245f100a41dd"
+    },
+    "explicacion": "Respuesta correcta: d). Según el artículo 109.1 de la Ley 39/2015, solo pueden revocarse los actos de gravamen o desfavorables, y con las limitaciones que fija el precepto."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-059",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 59,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 112 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, ¿qué recursos pueden interponerse contra aquellos actos de trámite que determinen la posibilidad de continuar el procedimiento?",
+    "opciones": {
+      "a": "El recurso de alzada o potestativo de revisión.",
+      "b": "El recurso de alzada o potestativo de reposición.",
+      "c": "El recurso extraordinario de revisión.",
+      "d": "Todas las anteriores no son correctas."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "112",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E06"
+      ],
+      "dipucadiz_admin": [
+        "E09"
+      ]
+    },
+    "estado": "rechazada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "rechazada",
+      "motivo": "La pregunta es ambigua y parece tener una errata. El art. 112.1 Ley 39/2015 abre la alzada o la reposición frente a actos de trámite que determinan «la imposibilidad de continuar el procedimiento». El enunciado dice «posibilidad», y la clave d («Todas las anteriores no son correctas») tiene dos lecturas: «no todas son correctas» o «ninguna es correcta». La opción b es la respuesta al supuesto legal.",
+      "texto_comprobado": "ley39-2015 art. 112.1 (versión 20151002)",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-060",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 60,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, ¿qué puede decirse de los acuerdos, pactos, convenios o contratos que tengan la consideración de finalizadores del procedimiento?",
+    "opciones": {
+      "a": "Que no son aplicables en el ámbito local.",
+      "b": "Que no cabrá contra ellos recursos en vía administrativa.",
+      "c": "Que son actos firmes en vía administrativa, al emanar de la libre voluntad de las partes.",
+      "d": "Que ponen fin a la vía administrativa."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "114",
+        "apartado": "1.d",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E06"
+      ],
+      "dipucadiz_admin": [
+        "E09"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Ponen fin a la via administrativa. Clave d correcta.",
+      "texto_comprobado": "ley39-2015 art. 114.1.d",
+      "nivel": "normal",
+      "huella": "62c7a46e02edf4bd"
+    },
+    "explicacion": "Respuesta correcta: d). Según el artículo 114.1.d de la Ley 39/2015, los acuerdos, pactos, convenios o contratos que finalizan el procedimiento ponen fin a la vía administrativa."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-061",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 61,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Que plazo establece la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, para que la Administración pueda declarar de oficio, la nulidad de un acto administrativo dictado por ella misma si se ha puesto fin a la vía administrativa o no se ha recurrido en plazo?",
+    "opciones": {
+      "a": "Un año.",
+      "b": "Dos años.",
+      "c": "Cuatro años.",
+      "d": "No existe plazo alguno."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "106",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E06"
+      ],
+      "dipucadiz_admin": [
+        "E04"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "En cualquier momento. Clave d correcta.",
+      "texto_comprobado": "ley39-2015 art. 106.1",
+      "nivel": "normal",
+      "huella": "bf65813a8134a871"
+    },
+    "explicacion": "Respuesta correcta: d). Según el artículo 106.1 de la Ley 39/2015, la nulidad de oficio puede declararse en cualquier momento, por lo que no existe plazo."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-062",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 62,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Qué recurso es susceptible de interponerse contra la aprobación definitiva del Reglamento Orgánico Municipal?",
+    "opciones": {
+      "a": "El recurso de alzada y potestativo de reposición.",
+      "b": "El recurso extraordinario de revisión.",
+      "c": "El recurso preceptivo de reposición.",
+      "d": "No cabrá recurso en vía administrativa."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "112",
+        "apartado": "3",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E06"
+      ],
+      "dipucadiz_admin": [
+        "E09"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Disposicion general: sin recurso administrativo. Clave d correcta.",
+      "texto_comprobado": "ley39-2015 art. 112.3",
+      "nivel": "normal",
+      "huella": "d690641346aab04d"
+    },
+    "explicacion": "Respuesta correcta: d). Según el artículo 112.3 de la Ley 39/2015, contra las disposiciones administrativas de carácter general, como el reglamento orgánico, no cabe recurso en vía administrativa."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-063",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 63,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Qué recurso es susceptible de interponerse contra la aprobación definitiva del presupuesto municipal?",
+    "opciones": {
+      "a": "El recurso de alzada.",
+      "b": "No cabrá recurso en vía administrativa.",
+      "c": "El recurso preceptivo de reposición.",
+      "d": "El recurso potestativo de reposición."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "trlrhl",
+        "articulo": "171",
+        "version_boe": "20040309"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E09"
+      ],
+      "dipucadiz_admin": [
+        "E22"
+      ]
+    },
+    "estado": "rechazada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "rechazada",
+      "motivo": "Dos respuestas defendibles. El art. 171.1 TRLRHL dice que contra la aprobación definitiva del presupuesto «podrá interponerse directamente recurso contencioso-administrativo». El adverbio «directamente» es el mismo que usa el art. 123.1 Ley 39/2015 como alternativa a la reposición potestativa, así que no excluye por sí solo la opción d. La clave b exige calificar el presupuesto como disposición general, algo que las fuentes no establecen.",
+      "texto_comprobado": "trlrhl art. 171.1 (versión 20040309); ley39-2015 art. 123.1",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-064",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 64,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 117 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, ¿Cuál de las siguientes circunstancias no permitiría suspender la ejecución de un acto administrativo impugnado con la interposición del oportuno recurso administrativo?",
+    "opciones": {
+      "a": "Que la ejecución pudiera causar perjuicios de imposible o difícil reparación.",
+      "b": "Que la impugnación se fundamente en alguna de las causas de anulabilidad de pleno derecho previstas en el artículo 48 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas.",
+      "c": "Ciertas a) y b).",
+      "d": "Que el recurrente solicitara la retroactividad del acto impugnado a su estado inicial."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "117",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E06"
+      ],
+      "dipucadiz_admin": [
+        "E09"
+      ]
+    },
+    "estado": "rechazada",
+    "notas": "Impugnada (3 alegación/es), desestimada por el tribunal (Acta nº 8, 19/12/2024).",
+    "alegaciones": [
+      {
+        "n": 3,
+        "resultado": "desestimada"
+      }
+    ],
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "rechazada",
+      "motivo": "'No permitiria suspender': b es una variante erronea de 117.2.b, pero d ('retroactividad') tampoco es causa de suspension del art. 117.2. Dos respuestas defendibles.",
+      "texto_comprobado": "ley39-2015 art. 117.2 (v. 20151002)",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-065",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 65,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Qué plazo señala la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas para que, desde la iniciación del procedimiento sin que se hubiera declarado la lesividad, se produzca la caducidad del mismo?",
+    "opciones": {
+      "a": "Seis meses.",
+      "b": "Un año.",
+      "c": "Tres meses.",
+      "d": "Cuatro años."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "107",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E06"
+      ],
+      "dipucadiz_admin": [
+        "E04"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Seis meses. Clave a correcta. Referencia: 107.3.",
+      "texto_comprobado": "ley39-2015 art. 107.3",
+      "nivel": "normal",
+      "huella": "1e4861143633239d"
+    },
+    "explicacion": "Respuesta correcta: a). Según el artículo 107.3 de la Ley 39/2015, el procedimiento de lesividad caduca a los seis meses de su iniciación si no se ha declarado la lesividad."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-066",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 66,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "De conformidad con el artículo 109 la ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, dentro de las facultades de revisión de que gozan las Administraciones Públicas, ¿qué limitación es exigible a las mismas para la revocación de los actos administrativos?",
+    "opciones": {
+      "a": "Que tal revocación no constituya dispensa o exención no permitida por las leyes, ni sea contraria al principio de igualdad, al interés público o al ordenamiento jurídico.",
+      "b": "Que tal revocación no constituya dispensa o exención no permitida por las leyes, ni sea contraria al principio de equidad, a la buena fe, al derecho de los particulares o a las leyes.",
+      "c": "Que sean actos favorables o declarativos de derechos.",
+      "d": "Todas las anteriores no son correctas."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "109",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E06"
+      ],
+      "dipucadiz_admin": [
+        "E04"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave a correcta.",
+      "texto_comprobado": "ley39-2015 art. 109.1",
+      "nivel": "normal",
+      "huella": "d538d10f1777cef7"
+    },
+    "explicacion": "Respuesta correcta: a). Según el artículo 109.1 de la Ley 39/2015, la revocación no puede constituir dispensa o exención no permitida por las leyes, ni ser contraria al principio de igualdad, al interés público o al ordenamiento jurídico."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-067",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 67,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, si el acto proviniera de la Administración Local, la declaración de lesividad de un acto se efectúa a través:",
+    "opciones": {
+      "a": "Del Presidente de la Corporación Local.",
+      "b": "De la Junta de Gobierno Local.",
+      "c": "Del Concejal competente en la materia.",
+      "d": "Del Pleno de la Corporación Local, o en defecto de éste, por el órgano colegiado superior de la entidad."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "107",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E06"
+      ],
+      "dipucadiz_admin": [
+        "E04"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Impugnada (1 alegación/es), desestimada por el tribunal (Acta nº 8, 19/12/2024).",
+    "alegaciones": [
+      {
+        "n": 1,
+        "resultado": "desestimada"
+      }
+    ],
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Pleno o, en su defecto, organo colegiado superior. Clave d correcta. Referencia: 107.5.",
+      "texto_comprobado": "ley39-2015 art. 107.5 (v. 20151002)",
+      "nivel": "normal",
+      "huella": "57e7ccad3ccaceec"
+    },
+    "explicacion": "Respuesta correcta: d). Según el artículo 107.5 de la Ley 39/2015, en la Administración Local la lesividad la declara el Pleno o, en su defecto, el órgano colegiado superior de la entidad."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-068",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 68,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Si se solicita la suspensión de un acto administrativo impugnado con la interposición del oportuno recurso administrativo, ¿en qué plazo se produce el silencio administrativo y cuál es el sentido del mismo?",
+    "opciones": {
+      "a": "Treinta días, estimado.",
+      "b": "Un mes, estimado.",
+      "c": "Treinta días, desestimado.",
+      "d": "Un mes, desestimado."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "117",
+        "apartado": "3",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E06"
+      ],
+      "dipucadiz_admin": [
+        "E09"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Impugnada (3 alegación/es), desestimada por el tribunal (Acta nº 8, 19/12/2024).",
+    "alegaciones": [
+      {
+        "n": 3,
+        "resultado": "desestimada"
+      }
+    ],
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Un mes, suspension concedida (estimado). Clave b correcta. Referencia: 117.3.",
+      "texto_comprobado": "ley39-2015 art. 117.3",
+      "nivel": "normal",
+      "huella": "19ab1c31df7db9a6"
+    },
+    "explicacion": "Respuesta correcta: b). Según el artículo 117.3 de la Ley 39/2015, si transcurre un mes desde la solicitud de suspensión sin resolución expresa, la suspensión se entiende concedida (silencio estimatorio)."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-069",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 69,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 25 de la Ley 29/1998, de 13 de julio, reguladodora de la Jurisdicción Contencioso-administrativa, el recurso contencioso administratico es admisible en relación con:",
+    "opciones": {
+      "a": "La inactividad de la Administración.",
+      "b": "Actuaciones materiales de la Administración que no constituyan vía de hecho.",
+      "c": "Disposiciones de carácter particular.",
+      "d": "Actos definitivos expresos y tácitos de la Administración Pública, que no pongan fin a la vía administrativa."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ljca",
+        "articulo": "25",
+        "version_boe": "19980714"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Inactividad. Clave a correcta. Referencia: 25.2.",
+      "texto_comprobado": "ljca art. 25.2 (v. 19980714)",
+      "nivel": "normal",
+      "huella": "18526216779e0403"
+    },
+    "explicacion": "Respuesta correcta: a). Según el artículo 25.2 de la Ley 29/1998, también es admisible el recurso contencioso-administrativo contra la inactividad de la Administración."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-070",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 70,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 28 de la Ley 29/1998, de 13 de julio, reguladodora de la Jurisdicción Contencioso-administrativa, el recurso contencioso administratico no es admisible respecto:",
+    "opciones": {
+      "a": "Actos que sean reproducción de otros anteriores definitivos y firmes.",
+      "b": "Actos confirmatorios de actos consentidos por no haber sido recurridos en tiempo y forma.",
+      "c": "Disposiciones de carácter general.",
+      "d": "Ciertas a) y b)."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ljca",
+        "articulo": "28",
+        "version_boe": "19980714"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E06"
+      ],
+      "dipucadiz_admin": [
+        "E21"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave d correcta.",
+      "texto_comprobado": "ljca art. 28",
+      "nivel": "normal",
+      "huella": "93789014725f4257"
+    },
+    "explicacion": "Respuesta correcta: d). Según el artículo 28 de la Ley 29/1998, no es admisible el recurso contra los actos reproducción de otros anteriores definitivos y firmes ni contra los confirmatorios de actos consentidos. Son correctas a) y b)."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-071",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 71,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 46 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, el funcionamiento del Pleno celebra sesión ordinaria como mínimo cada mes:",
+    "opciones": {
+      "a": "En los Ayuntamientos de los municipios de más de 20.000 habitantes.",
+      "b": "En los Ayuntamientos de los municipios de una población entre 5001 habitantes y 15.000 habitantes.",
+      "c": "En las Diputaciones Provinciales.",
+      "d": "Son correctas la a) y c)."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "46",
+        "version_boe": "20200401"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E07"
+      ],
+      "dipucadiz_admin": [
+        "E13"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Mensual en municipios de mas de 20.000 hab. y Diputaciones (b dice 5.001-15.000). Clave d correcta.",
+      "texto_comprobado": "lbrl art. 46.2.a (v. 20200401)",
+      "nivel": "normal",
+      "huella": "e8995aac3ecbbf20"
+    },
+    "explicacion": "Respuesta correcta: d). Según el artículo 46.2.a de la Ley 7/1985, el Pleno celebra sesión ordinaria como mínimo cada mes en los municipios de más de 20.000 habitantes y en las Diputaciones Provinciales."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-072",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 72,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Respecto a las sesiones del Pleno, la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, dispone que:",
+    "opciones": {
+      "a": "Se constituyen validamente con la asistencia de un tercio del mínimo legal de miembros del mismo, que nunca podrá ser inferior a cinco.",
+      "b": "Se constituyen validamente con la asistencia de la mitad más uno del mínimo legal de miembros del mismo, que nunca podrá ser inferior a tres.",
+      "c": "Se constituyen validamente con la asistencia de la mitad más uno del mínimo legal de miembros del mismo, que nunca podrá ser inferior a cinco.",
+      "d": "Se constituye validamente con la asistencia de un tercio del mínimo legal de miembros del mismo, que nunca podrá ser inferior a tres."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "46",
+        "apartado": "2",
+        "version_boe": "20200401"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E07"
+      ],
+      "dipucadiz_admin": [
+        "E13"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Un tercio, nunca inferior a tres. Clave d correcta.",
+      "texto_comprobado": "lbrl art. 46.2.c (v. 20200401)",
+      "nivel": "normal",
+      "huella": "c4177e5056a9408b"
+    },
+    "explicacion": "Respuesta correcta: d). Según el artículo 46.2.c de la Ley 7/1985, el Pleno se constituye válidamente con la asistencia de un tercio del número legal de miembros, que nunca puede ser inferior a tres."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-073",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 73,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿A quién corresponde levantar acta de las sesiones del Pleno y publicarla en la sede electrónica de la Corporación de acuerdo con la normativa de protección de datos?",
+    "opciones": {
+      "a": "Al Alcalde o Presidente de la Corporación.",
+      "b": "Al Secretario de la Corporación.",
+      "c": "Al Secretario de la Corporación, junto con el Interventor.",
+      "d": "A los Concejales de la Corporación."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "rd128-2018",
+        "articulo": "3",
+        "apartado": "2.d",
+        "version_boe": "20180317"
+      },
+      {
+        "norma": "rof",
+        "articulo": "109",
+        "apartado": "1",
+        "version_boe": "19861222"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E07"
+      ],
+      "dipucadiz_admin": [
+        "E13"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Verificar contra la normativa vigente sobre actas del Pleno y sede electrónica (LBRL art. 46.2.e / RD 128/2018 y normativa de protección de datos); no comprobado por el extractor.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Secretario levanta acta y la publica en sede electronica segun proteccion de datos (RD 128/2018 art. 3.2.d). Clave b correcta. Referencias propuestas: rd128-2018 3.2.d y rof 109.",
+      "texto_comprobado": "rof art. 109.1; rd128-2018 art. 3.2.d",
+      "nivel": "normal",
+      "huella": "6e71a88f3fe0f529"
+    },
+    "explicacion": "Respuesta correcta: b). El Secretario levanta el acta de las sesiones y la publica en la sede electrónica de acuerdo con la normativa de protección de datos (artículo 3.2.d del Real Decreto 128/2018; artículo 109 del ROF)."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-074",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 74,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "De conformidad con el artículo 189 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, los contratos deberán cumplirse a tenor de sus cláusulas, sin perjuicio de:",
+    "opciones": {
+      "a": "Las prerrogativas establecidas por la legislación en favor de las Administraciones Públicas.",
+      "b": "Lo que libremente decidan las partes.",
+      "c": "Lo que disponga de manera discrecional el órgano de contratación.",
+      "d": "Dictamen del tribunal de recursos contractuales."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "lcsp",
+        "articulo": "189",
+        "version_boe": "20171109"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E08"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave a correcta.",
+      "texto_comprobado": "lcsp art. 189 (v. 20171109)",
+      "nivel": "normal",
+      "huella": "b1478577e35fe1ac"
+    },
+    "explicacion": "Respuesta correcta: a). Según el artículo 189 de la Ley 9/2017, los contratos se cumplen a tenor de sus cláusulas, sin perjuicio de las prerrogativas de las Administraciones Públicas."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-075",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 75,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 188 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, los efectos de los contratos administrativos se regirán por:",
+    "opciones": {
+      "a": "Los pliegos de cláusulas administrativas, generales y particulares.",
+      "b": "Los pliegos de prescripciones técnicas, generales y particulares.",
+      "c": "Ciertas a) y b), o documento descriptivo que sustituya a éstos.",
+      "d": "Las normas a que hace referencia el artículo 24 de la Ley 9/2017, de 8 de noviembre."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "lcsp",
+        "articulo": "188",
+        "version_boe": "20171109"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E08"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Art. 188 remite al 25.2 y a pliegos (PCAP y PPT) o documento descriptivo. c es la mejor y d cita art. 24 (erroneo). Clave c correcta.",
+      "texto_comprobado": "lcsp art. 188 (v. 20171109)",
+      "nivel": "normal",
+      "huella": "b9d06676aad149cf"
+    },
+    "explicacion": "Respuesta correcta: c). Según el artículo 188 de la Ley 9/2017, los efectos de los contratos se rigen por las normas del artículo 25.2 y por los pliegos de cláusulas administrativas y de prescripciones técnicas, o el documento descriptivo que los sustituya."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-076",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 76,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Dentro de los límites y con sujeción a los requisitos y efectos señalados en la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, el órgano de contratación ostenta la prerrogativa de:",
+    "opciones": {
+      "a": "Suspender la ejecución del contrato.",
+      "b": "Acordar la resolución del contrato y determinar los efectos de esta.",
+      "c": "Declarar la responsabilidad imputable al contratista a raíz de la ejecución del contrato.",
+      "d": "Todas las anteriores son correctas."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "lcsp",
+        "articulo": "190",
+        "version_boe": "20171109"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E08"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave d correcta. Referencia propuesta: lcsp art. 190.",
+      "texto_comprobado": "lcsp art. 190 (v. 20171109)",
+      "nivel": "normal",
+      "huella": "fc8cfd7ec5b692d2"
+    },
+    "explicacion": "Respuesta correcta: d). Según el artículo 190 de la Ley 9/2017, el órgano de contratación puede suspender el contrato, acordar su resolución y determinar sus efectos, y declarar la responsabilidad del contratista. Todas son correctas."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-077",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 77,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Los documentos en los que se formalicen los contratos que celebren las entidades del sector público, salvo que ya se encuentren recogidas en los pliegos, deberán incluir, necesariamente (señale la incorrecta):",
+    "opciones": {
+      "a": "La identificación de las partes, salvo en el caso de contratos menores que bastará con la identificación de la parte contratante.",
+      "b": "La acreditación de la capacidad de los firmantes para suscribir el contrato.",
+      "c": "La definición del objeto y tipo de contrato.",
+      "d": "La referencia a la legislación aplicable al contrato."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "lcsp",
+        "articulo": "35",
+        "version_boe": "20191105"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E08"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "35.1.a sin excepcion de contratos menores: a es la incorrecta. Clave a correcta.",
+      "texto_comprobado": "lcsp art. 35.1.a (v. 20191105)",
+      "nivel": "normal",
+      "huella": "b00f62b4abcbd24c"
+    },
+    "explicacion": "Respuesta correcta: a). El artículo 35.1.a de la Ley 9/2017 exige siempre la identificación de las partes, sin excepción para los contratos menores. Por eso a) es la incorrecta."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-078",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 78,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, los contratos administrativos se regirán, en cuanto a su preparación, adjudicación, efectos, modificación y extinción por:",
+    "opciones": {
+      "a": "La Ley 9/2017, de 8 de noviembre y sus disposiciones de desarrollo.",
+      "b": "Supletoriamente se aplicarán las restantes normas de derecho administrativo y, en su defecto, las normas de derecho privado.",
+      "c": "Sus normas sectoriales.",
+      "d": "Son correctas la a) y b)."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "lcsp",
+        "articulo": "25",
+        "version_boe": "20171109"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E08"
+      ],
+      "dipucadiz_admin": [
+        "E14"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave d correcta. Referencia: 25.2.",
+      "texto_comprobado": "lcsp art. 25.2 (v. 20171109)",
+      "nivel": "normal",
+      "huella": "6ae53ba15b22e014"
+    },
+    "explicacion": "Respuesta correcta: d). Según el artículo 25.2 de la Ley 9/2017, los contratos administrativos se rigen por la Ley y sus normas de desarrollo y, supletoriamente, por el resto del derecho administrativo y, en su defecto, por el derecho privado."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-079",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 79,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 210 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, el contrato se entenderá cumplido por el contratista:",
+    "opciones": {
+      "a": "Cuando este haya realizado, de acuerdo con los términos del mismo y a satisfacción de la Administración, la totalidad de la prestación.",
+      "b": "Cuando este haya realizado, de acuerdo con los términos del mismo y a satisfacción de la Administración, modificaciones no previstas en el pliego de cláusulas administrativas particulares.",
+      "c": "Cuando este haya realizado, de acuerdo con los términos del mismo y a satisfacción de la Administración, modificaciones previstas en el pliego de cláusulas administrativas particulares.",
+      "d": "Cuando el contratista, de acuerdo con los términos del mismo y a satisfacción de la Administración, perciba el precio del contrato dentro de los veinte días siguientes al acto formal de la entrega de la prestación."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "lcsp",
+        "articulo": "210",
+        "version_boe": "20171109"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E08"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave a correcta.",
+      "texto_comprobado": "lcsp art. 210.1 (v. 20171109)",
+      "nivel": "normal",
+      "huella": "4d2ba9082de026d0"
+    },
+    "explicacion": "Respuesta correcta: a). Según el artículo 210.1 de la Ley 9/2017, el contrato se entiende cumplido cuando el contratista ha realizado la totalidad de la prestación conforme a sus términos y a satisfacción de la Administración."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-080",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 80,
+      "reserva": false,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "De conformidad con el artículo 191 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, en los procedimientos que se instruyan relativos a las prerrogativas que ostenta el órgano de contratación, los acuerdos que se adopten:",
+    "opciones": {
+      "a": "Pondrán fin a la vía administrativa y serán inmediatamente ejecutivos.",
+      "b": "Su eficacia quedará demorada cuando así lo exija el pliego de cláusulas administrativas particulares.",
+      "c": "Se presumen válidos y podrá otorgarse eficacia retroactiva a los mismos.",
+      "d": "Son correctas a) y c)."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "lcsp",
+        "articulo": "191",
+        "version_boe": "20171109"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E08"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Ponen fin a la via administrativa y son inmediatamente ejecutivos. Clave a correcta. Referencia: 191.4.",
+      "texto_comprobado": "lcsp art. 191.4 (v. 20171109)",
+      "nivel": "normal",
+      "huella": "a06e701ce8bd475b"
+    },
+    "explicacion": "Respuesta correcta: a). Según el artículo 191.4 de la Ley 9/2017, los acuerdos del órgano de contratación ponen fin a la vía administrativa y son inmediatamente ejecutivos."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-081",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 81,
+      "reserva": true,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El artículo 25 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas señala que en los procedimientos iniciados de oficio, el vencimiento del plazo máximo establecido sin que se haya dictado y notificado resolución expresa, produce los siguientes efectos:",
+    "opciones": {
+      "a": "En el caso de procedimientos de los que pudiera derivarse el reconocimiento o, en su caso, la constitución de derechos u otras situaciones jurídicas desfavorables, los interesados que hubieren comparecido podrán entender desestimadas sus pretensiones por silencio administrativo.",
+      "b": "En el caso de procedimientos de los que pudiera derivarse el reconocimiento o, en su caso, la constitución de derechos u otras situaciones jurídicas favorables, los interesados que hubieren comparecido podrán entender desestimadas sus pretensiones por silencio administrativo.",
+      "c": "En el caso de procedimientos de los que pudiera derivarse el reconocimiento o, en su caso, la constitución de derechos u otras situaciones jurídicas favorables, los interesados que hubieren comparecido podrán entender estimadas sus pretensiones por silencio administrativo.",
+      "d": "En el caso de procedimientos de los que pudiera derivarse el reconocimiento o, en su caso, la constitución de derechos u otras situaciones jurídicas desfavorables, los interesados que hubieren comparecido podrán entender estimadas sus pretensiones por silencio administrativo."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "25",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E08"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave b correcta.",
+      "texto_comprobado": "ley39-2015 art. 25.1.a (v. 20151002)",
+      "nivel": "normal",
+      "huella": "c20af0496d6394d3"
+    },
+    "explicacion": "Respuesta correcta: b). Según el artículo 25.1.a de la Ley 39/2015, en los procedimientos de oficio con efectos favorables, los interesados que hayan comparecido pueden entender desestimadas sus pretensiones por silencio."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-082",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 82,
+      "reserva": true,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 62 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, respecto a la iniciación del procedimiento administrativo, la presentación de una denuncia:",
+    "opciones": {
+      "a": "No confiere, por sí sola, la condición de interesado en el procedimiento.",
+      "b": "Confiere la condición de interesado en el procedimiento cuando aporte elementos de prueba que permitan iniciarlo.",
+      "c": "Confiere, por sí sola, la condición de interesado en el procedimiento.",
+      "d": "Todas las opciones son incorrectas."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "62",
+        "apartado": "5",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Apartado 5. Clave a correcta. Referencia: 62.5.",
+      "texto_comprobado": "ley39-2015 art. 62.5",
+      "nivel": "normal",
+      "huella": "f7904519923ffe11"
+    },
+    "explicacion": "Respuesta correcta: a). Según el artículo 62.5 de la Ley 39/2015, la presentación de una denuncia no confiere, por sí sola, la condición de interesado."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-083",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 83,
+      "reserva": true,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Si la solicitud de iniciación no reúne los requisitos que señala el artículo 66 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, se requerirá al interesado para que subsane la falta o acompañe los documentos preceptivos en un plazo de:",
+    "opciones": {
+      "a": "10 días.",
+      "b": "15 días.",
+      "c": "20 días.",
+      "d": "5 días."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "66",
+        "version_boe": "20151002"
+      },
+      {
+        "norma": "ley39-2015",
+        "articulo": "68",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "10 dias. Clave a correcta. Referencia: 68.1.",
+      "texto_comprobado": "ley39-2015 art. 68.1",
+      "nivel": "normal",
+      "huella": "940be569fd4bf371"
+    },
+    "explicacion": "Respuesta correcta: a). Según el artículo 68.1 de la Ley 39/2015, el plazo para subsanar la solicitud que no reúne los requisitos del artículo 66 es de diez días."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-084",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 84,
+      "reserva": true,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Según el artículo 68 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, ¿Cómo debe actuar la Administración cuando aquellos sujetos que se encuentren obligados a presentar electrónicamente una solicitud de iniciación opten por realizarla presencialmente?",
+    "opciones": {
+      "a": "Les requerirá que la subsanen a través de su presentación electrónica.",
+      "b": "Considerará como fecha de presentación de la solicitud aquella en la que haya sido realizada la subsanación.",
+      "c": "Ciertas a. y b.",
+      "d": "En estos casos se dará por inadmitida de oficio."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "68",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave c correcta. Referencia: 68.4.",
+      "texto_comprobado": "ley39-2015 art. 68.4",
+      "nivel": "normal",
+      "huella": "559afbc7f87b6e54"
+    },
+    "explicacion": "Respuesta correcta: c). Según el artículo 68.4 de la Ley 39/2015, si un sujeto obligado presenta la solicitud presencialmente, se le requiere para que la subsane electrónicamente y se considera fecha de presentación la de la subsanación."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-085",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 85,
+      "reserva": true,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "La terminación convencional señalada en el artículo 86 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, tiene por objeto:",
+    "opciones": {
+      "a": "Satisfacer el interés general que tienen encomendado, con el alcance, efectos y régimen jurídico específico que, en su caso, prevea la disposición que lo regule.",
+      "b": "Satisfacer el interés público que tienen encomendado, con el alcance, efectos y régimen jurídico específico que, en su caso, prevea la disposición que lo regule.",
+      "c": "Buscar la eficiencia administrativa mediante vías contractuales de finalización con entidades interesadas.",
+      "d": "Facilitar la resolución de conflictos en el ámbito administrativo."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "86",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E08"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Erratas de maquetación del PDF (guion de fin de línea en 'octu- bre' y 'ré- gimen') eliminadas al transcribir.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Interes publico. Clave b correcta.",
+      "texto_comprobado": "ley39-2015 art. 86.1",
+      "nivel": "normal",
+      "huella": "60e852a437d6a652"
+    },
+    "explicacion": "Respuesta correcta: b). Según el artículo 86.1 de la Ley 39/2015, los acuerdos que terminan el procedimiento tienen por objeto satisfacer el interés público que las Administraciones tienen encomendado."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-086",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 86,
+      "reserva": true,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "El Capítulo II del Título III del Reglamento Orgánico del Excmo. Ayuntamiento de Cádiz, se denomina:",
+    "opciones": {
+      "a": "Derecho a la información.",
+      "b": "De las comisiones informativas del Pleno.",
+      "c": "Del funcionamiento del Pleno.",
+      "d": "Participación telemática."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "rom-cadiz",
+        "articulo": "31",
+        "version_boe": "20261201"
+      },
+      {
+        "norma": "rom-cadiz",
+        "articulo": "32",
+        "version_boe": "20261201"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E07"
+      ],
+      "dipucadiz_admin": [
+        "E13"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Norma local (Reglamento Orgánico Municipal del Ayuntamiento de Cádiz) no disponible en fuentes/leyes ni fuentes/local: no verificable; nota para el verificador.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "En el texto del ROM, tras el art. 31 figura el epígrafe «CAPÍTULO II. DEL FUNCIONAMIENTO DEL PLENO» (Título III. El Pleno), que empieza en el art. 32. «Derecho a la información» es el Cap. II del Título II; «De las comisiones informativas del Pleno» es el Cap. III del Título III; «Participación telemática» no es denominación de capítulo. Clave c correcta y única.",
+      "texto_comprobado": "rom-cadiz epígrafes del Título III (bloques a29, a31 y a73) (versión local 20261201: texto del Ayuntamiento consolidado a 16/03/2021, con la 2ª modificación (BOP 111 de 12/06/2018))",
+      "nivel": "normal",
+      "huella": "c2dc5721433140bb"
+    },
+    "explicacion": "El Título III del ROM de Cádiz («El Pleno») tiene un Capítulo I (Composición y atribuciones), un Capítulo II «Del funcionamiento del Pleno», que empieza en el artículo 32, y un Capítulo III (De las comisiones informativas del Pleno).",
+    "explicacion_opciones": {
+      "a": "«Derecho a la información» es el Capítulo II del Título II, no del Título III.",
+      "b": "«De las comisiones informativas del Pleno» es el Capítulo III del Título III, no el II.",
+      "d": "Ningún capítulo del ROM se llama «Participación telemática»; el Capítulo II del Título III es «Del funcionamiento del Pleno»."
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-087",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 87,
+      "reserva": true,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "La parte derecha de una dirección de correo electrónico, ¿Cómo se denomina?",
+    "opciones": {
+      "a": "Dominio",
+      "b": "Organización",
+      "c": "Nombre de usuario",
+      "d": "Login"
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E14"
+      ],
+      "dipucadiz_admin": [
+        "E27"
+      ]
+    },
+    "estado": "revisar",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "sin fuente: informática básica (conceptos de hardware, teclado y correo electrónico); las fuentes locales de Microsoft (Word, Excel, Outlook) no contienen el dato.",
+      "texto_comprobado": "",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-088",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 88,
+      "reserva": true,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "¿Cuál no es una opción correcta en Notes para Responder a mensajes de correo?",
+    "opciones": {
+      "a": "Responder.",
+      "b": "Responder a todos.",
+      "c": "Remitir.",
+      "d": "Reenviar."
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E14"
+      ],
+      "dipucadiz_admin": [
+        "E27"
+      ]
+    },
+    "estado": "rechazada",
+    "notas": "Pregunta de informática/ofimática (Notes): comprobar con documentación oficial del fabricante en fuentes/local si se aprovecha.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "rechazada",
+      "motivo": "El enunciado es ambiguo y no hay fuente. «Remitir» (c) y «Reenviar» (d) son sinónimos de reenviar un mensaje, que no es una forma de responder, así que ambas pueden ser «no opción de Responder». Además, no hay documentación oficial de Notes en fuentes/local.",
+      "texto_comprobado": "",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-089",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 89,
+      "reserva": true,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "Se unirán como anexos al presupuesto general, según el artículo 166 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales:",
+    "opciones": {
+      "a": "Los planes y programas de inversión y financiación que, para un plazo de tres años, podrán formular los municipios y demás entidades locales de ámbito supramunicipal.",
+      "b": "Los programas plurianuales de actuación, inversiones y financiación de las sociedades mercantiles de cuyo capital social sea titular único o partícipe mayoritario la entidad local.",
+      "c": "El estado de consolidación del presupuesto de la propia entidad con el de todos los presupuestos y estados de previsión de sus organismos autónomos y sociedades mercantiles.",
+      "d": "Ninguna de las respuestas es correcta."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "trlrhl",
+        "articulo": "166",
+        "version_boe": "20040309"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E09"
+      ],
+      "dipucadiz_admin": [
+        "E22"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "a dice tres anos (ley: cuatro); b 'plurianuales' (ley: anuales); c literal. Clave c correcta.",
+      "texto_comprobado": "trlrhl art. 166.1.c (v. 20040309)",
+      "nivel": "normal",
+      "huella": "fb4f5b1f757af1d7"
+    },
+    "explicacion": "Respuesta correcta: c). Según el artículo 166.1.c del texto refundido de la Ley Reguladora de las Haciendas Locales, se une como anexo el estado de consolidación del presupuesto con el de sus organismos autónomos y sociedades mercantiles. Los planes de inversión son a cuatro años (no tres) y los programas de las sociedades son anuales (no plurianuales)."
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-090",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Ayuntamiento de Cádiz",
+      "plaza": "Auxiliar Administrativo (7 plazas OEP 2016-17)",
+      "anio": 2024,
+      "ejercicio": 2,
+      "modelo": "",
+      "numero": 90,
+      "reserva": true,
+      "url": "https://institucional.cadiz.es/sites/default/files/tablon/archivos/CUESTIONARIO%20DE%20SEGUNDO%20EXAMEN%207%20PLAZAS%20AUXILIARES%20ADMINISTRATIVO.pdf",
+      "archivo": "cadiz_aux7_2024_ej2_examen.pdf",
+      "plantilla": "definitiva"
+    },
+    "enunciado": "La norma ISO 5127/1-1983 (PNE 50-113/1) define documento como:",
+    "opciones": {
+      "a": "Información registrada que puede considerarse como una unidad en un proceso de documentación.",
+      "b": "Todo soporte de información que trata de enseñar algo a alguien.",
+      "c": "Todo elemento de información fijado en soporte material.",
+      "d": "Toda expresión del pensamiento fijada materialmente y susceptible de ser utilizada para consulta, estudio o prueba."
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E12"
+      ],
+      "dipucadiz_admin": [
+        "E25"
+      ]
+    },
+    "estado": "revisar",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "sin fuente: archivística y gestión documental (no hay texto oficial en fuentes/leyes ni fuentes/local).",
+      "texto_comprobado": "",
+      "nivel": "experto"
+    }
+  }
+]

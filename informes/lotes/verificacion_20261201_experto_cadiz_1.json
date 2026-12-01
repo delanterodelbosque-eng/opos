@@ -1,0 +1,430 @@
+[
+  {
+    "id": "OF-CADIZ-ADM-2026-E1-012",
+    "verificacion": {
+      "resultado": "escalar",
+      "motivo": "sin fuente: Tratado de la Unión Europea (EUR-Lex) no importado en fuentes/local; no verificable contra texto oficial.",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-ADM-2026-E1-013",
+    "verificacion": {
+      "resultado": "escalar",
+      "motivo": "sin fuente: Tratado de la Unión Europea (EUR-Lex) no importado en fuentes/local; no verificable contra texto oficial.",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-ADM-2026-E1-014",
+    "verificacion": {
+      "resultado": "escalar",
+      "motivo": "sin fuente: Tratado de la Unión Europea (EUR-Lex) no importado en fuentes/local; no verificable contra texto oficial.",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-ADM-2026-E1-026",
+    "clasificacion": {
+      "referencias": [
+        {
+          "norma": "ley39-2015",
+          "articulo": "72",
+          "apartado": "2"
+        }
+      ]
+    }
+  },
+  {
+    "id": "OF-CADIZ-ADM-2026-E1-026",
+    "verificacion": {
+      "resultado": "rechazada",
+      "motivo": "Dos respuestas defendibles. El art. 72.2 Ley 39/2015 exige consignar en la comunicación «el plazo legal establecido al efecto». La opción b solo añade «o reglamentariamente»; la clave d («todas incorrectas») depende de esa adición, que no contradice el sentido del precepto. La pregunta se decide por un matiz literal discutible y la referencia original (art. 73) era errónea.",
+      "nivel": "experto",
+      "texto_comprobado": "ley39-2015 art. 72 (versión 20151002)"
+    }
+  },
+  {
+    "id": "OF-CADIZ-ADM-2026-E1-107",
+    "clasificacion": {
+      "referencias": [
+        {
+          "norma": "rscl",
+          "articulo": "1"
+        },
+        {
+          "norma": "rscl",
+          "articulo": "23"
+        }
+      ]
+    }
+  },
+  {
+    "id": "OF-CADIZ-ADM-2026-E1-107",
+    "verificacion": {
+      "resultado": "verificada",
+      "motivo": "El RSCL se estructura en Título I «Intervención administrativa en la actividad privada» (art. 1, que habla de «función de policía»), Título II «Acción de fomento» y Título III «Servicios de las Corporaciones locales», como resume su preámbulo. Solo la opción b recoge esa tríada; las demás no tienen apoyo.",
+      "nivel": "experto",
+      "texto_comprobado": "rscl preámbulo, títulos I-III, art. 1 (versión 19550715)",
+      "explicacion": "El Reglamento de Servicios de las Corporaciones Locales (Decreto de 17 de junio de 1955) ordena la acción local en tres títulos: intervención en la actividad privada o policía (art. 1, «función de policía»), acción de fomento (Título II) y servicios (Título III). Por eso la respuesta correcta es policía, fomento y servicio público.",
+      "explicacion_opciones": {
+        "a": "Lo sancionador y lo contractual no son títulos del RSCL. Sus tres formas son policía, fomento y servicio público.",
+        "c": "Planificación, coordinación y ejecución no aparecen en el RSCL como formas de acción.",
+        "d": "Lo tributario, lo sancionador y lo subvencional no son la tríada del RSCL. Las subvenciones forman parte del fomento (Título II)."
+      }
+    }
+  },
+  {
+    "id": "OF-CADIZ-ADM-2026-E1-109",
+    "clasificacion": {
+      "referencias": [
+        {
+          "norma": "rscl",
+          "articulo": "23"
+        }
+      ]
+    }
+  },
+  {
+    "id": "OF-CADIZ-ADM-2026-E1-109",
+    "verificacion": {
+      "resultado": "verificada",
+      "motivo": "El art. 23 RSCL, que regula las subvenciones de las Corporaciones locales, está en el Título II, titulado «Acción de fomento». La clave c es la única defendible.",
+      "nivel": "experto",
+      "texto_comprobado": "rscl Título II, art. 23 (versión 19550715)",
+      "explicacion": "En el RSCL las subvenciones se regulan en el art. 23, dentro del Título II, «Acción de fomento». Por tanto, son actividad de fomento.",
+      "explicacion_opciones": {
+        "a": "La policía (intervención en la actividad privada) es el Título I y no incluye las subvenciones.",
+        "b": "El servicio público es el Título III. Las subvenciones están en el Título II, «Acción de fomento» (art. 23).",
+        "d": "La sanción no es una de las formas de acción del RSCL. Las subvenciones son fomento (art. 23)."
+      }
+    }
+  },
+  {
+    "id": "OF-CADIZ-ADM-2026-E2-137",
+    "verificacion": {
+      "resultado": "escalar",
+      "motivo": "depende del régimen de gran población: con el régimen común (art. 21 LBRL y DA 2.ª.1-2 LCSP) la clave es correcta, pero si Cádiz está acogida al Título X LBRL la competencia es de la Junta de Gobierno Local (art. 127 LBRL; DA 2.ª.4 LCSP). Ninguna fuente prueba el régimen de Cádiz.",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-ADM-2026-E2-139",
+    "verificacion": {
+      "resultado": "escalar",
+      "motivo": "depende del régimen de gran población: con el régimen común (art. 21 LBRL y DA 2.ª.1-2 LCSP) la clave es correcta, pero si Cádiz está acogida al Título X LBRL la competencia es de la Junta de Gobierno Local (art. 127 LBRL; DA 2.ª.4 LCSP). Ninguna fuente prueba el régimen de Cádiz.",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-ADM-2026-E2-148",
+    "clasificacion": {
+      "referencias": [
+        {
+          "norma": "lcsp",
+          "articulo": "25",
+          "apartado": "1"
+        },
+        {
+          "norma": "lcsp",
+          "articulo": "26"
+        }
+      ]
+    }
+  },
+  {
+    "id": "OF-CADIZ-ADM-2026-E2-148",
+    "verificacion": {
+      "resultado": "verificada",
+      "motivo": "El art. 25.1.a).2.º LCSP da carácter privado a los contratos «cuyo objeto sea la suscripción a revistas, publicaciones periódicas y bases de datos», y el art. 26 (contratos privados), en su apartado 2, párrafo segundo, regula expresamente esos contratos. La clave a es correcta. Las opciones b, c y d atribuyen a la suscripción una naturaleza administrativa típica que el art. 25.1.a) excluye.",
+      "nivel": "experto",
+      "texto_comprobado": "lcsp arts. 25.1.a).2.º y 26.2 (versión 20171109)",
+      "explicacion": "Según el art. 25.1.a).2.º LCSP, la suscripción a bases de datos tiene carácter privado aunque la celebre una Administración. Su régimen está en el art. 26 (contratos privados), que en el apartado 2 se refiere expresamente a estos contratos.",
+      "explicacion_opciones": {
+        "b": "No es un suministro administrativo. El art. 25.1.a).2.º LCSP califica la suscripción a bases de datos como contrato privado.",
+        "c": "No hay transferencia del riesgo operacional ni concesión. Es un contrato privado (arts. 25.1.a).2.º y 26 LCSP).",
+        "d": "Aunque se parezca a un servicio, la LCSP la excluye de los contratos administrativos y la califica como privada (art. 25.1.a).2.º)."
+      }
+    }
+  },
+  {
+    "id": "OF-CADIZ-ADM-2026-E2-156",
+    "verificacion": {
+      "resultado": "rechazada",
+      "motivo": "Dos respuestas defendibles. El art. 4.1.a) LBRL atribuye a los municipios «las potestades reglamentaria y de autoorganización». El Reglamento Orgánico, cuyo objeto es regular la organización y el funcionamiento municipal, es una manifestación de ambas. La opción d (organización y funcionamiento) es defendible frente a la clave c.",
+      "nivel": "experto",
+      "texto_comprobado": "lbrl art. 4.1.a) (versión 20031217)"
+    }
+  },
+  {
+    "id": "OF-CADIZ-ADM-2026-E2-157",
+    "verificacion": {
+      "resultado": "rechazada",
+      "motivo": "La pregunta depende de doctrina discutible. El art. 133.4 Ley 39/2015 permite prescindir de la consulta, la audiencia y la información públicas en normas organizativas de la Administración local. La clave b exige además aplicar al Reglamento Orgánico el art. 49 LBRL, que el texto refiere solo a las «Ordenanzas locales»; el art. 22.2.d) LBRL distingue reglamento orgánico y ordenanzas. La opción d también es defendible.",
+      "nivel": "experto",
+      "texto_comprobado": "ley39-2015 art. 133.4 (versión 20180622); lbrl arts. 49 (versión 19990422) y 22.2.d)"
+    }
+  },
+  {
+    "id": "OF-CADIZ-ADM-2026-E2-164",
+    "clasificacion": {
+      "referencias": [
+        {
+          "norma": "ley39-2015",
+          "articulo": "57"
+        },
+        {
+          "norma": "trebep",
+          "articulo": "70",
+          "apartado": "1"
+        }
+      ]
+    }
+  },
+  {
+    "id": "OF-CADIZ-ADM-2026-E2-164",
+    "verificacion": {
+      "resultado": "verificada",
+      "motivo": "El art. 57 Ley 39/2015 permite acumular procedimientos con identidad sustancial o íntima conexión cuando los tramita y resuelve el mismo órgano, como ocurre con los procesos de Policía Local de las OEP 2024 y 2025. El art. 70.1 TREBEP no prohíbe la acumulación: solo fija el plazo improrrogable de tres años para ejecutar la oferta, que se respeta. El art. 57 Ley 40/2015 regula los Ministerios. La clave d es la única defendible.",
+      "nivel": "experto",
+      "texto_comprobado": "ley39-2015 art. 57 (versión 20151002); trebep art. 70.1; ley40-2015 art. 57",
+      "explicacion": "El art. 57 Ley 39/2015 permite al órgano que tramita un procedimiento acumularlo a otros con identidad sustancial o íntima conexión si es el mismo órgano el que tramita y resuelve. Los procesos de Policía Local de las OEP 2024 y 2025 cumplen esos requisitos. El art. 70.1 TREBEP solo exige ejecutar cada oferta en el plazo improrrogable de tres años.",
+      "explicacion_opciones": {
+        "a": "El art. 57 Ley 39/2015 no impide la acumulación: la permite cuando hay identidad sustancial o íntima conexión.",
+        "b": "El art. 70 TREBEP no prohíbe acumular ofertas. Solo fija el plazo improrrogable de tres años para ejecutarlas.",
+        "c": "El art. 57 Ley 40/2015 regula los Ministerios, no la acumulación. La acumulación está en el art. 57 Ley 39/2015."
+      }
+    }
+  },
+  {
+    "id": "OF-CADIZ-ADM-2026-E2-167",
+    "verificacion": {
+      "resultado": "escalar",
+      "motivo": "depende del régimen de gran población: con el régimen común (art. 21 LBRL y DA 2.ª.1-2 LCSP) la clave es correcta, pero si Cádiz está acogida al Título X LBRL la competencia es de la Junta de Gobierno Local (art. 127 LBRL; DA 2.ª.4 LCSP). Ninguna fuente prueba el régimen de Cádiz. Además, el caso dice que la OEP la aprueba una Concejala Delegada, lo que encaja en ambos regímenes.",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-ADM-2026-E2-168",
+    "verificacion": {
+      "resultado": "rechazada",
+      "motivo": "La clave no se apoya en el texto vigente. El art. 46.1 LJCA fija un plazo de seis meses desde el acto presunto, y el art. 46.4 remite a la desestimación presunta de la reposición. La clave b («en cualquier momento») procede de jurisprudencia constitucional sobre el silencio negativo que no está en las fuentes, y la opción a (tres meses) tampoco coincide con la ley. Ninguna opción reproduce el texto legal.",
+      "nivel": "experto",
+      "texto_comprobado": "ljca art. 46.1 y 46.4 (versión 19980714)"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-001",
+    "verificacion": {
+      "resultado": "escalar",
+      "motivo": "sin fuente: fechas de aprobación por las Cortes (31-10-1978), del referéndum (6-12-1978), de la sanción y número de BOE (311). No constan en fuentes/leyes/ce, que no incluye la fórmula de promulgación ni los metadatos de publicación.",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-006",
+    "verificacion": {
+      "resultado": "rechazada",
+      "motivo": "La pregunta depende de doctrina. Los «caracteres» de la Constitución (consensuada, formal, extensa, original o no) son una clasificación doctrinal que no recoge el texto constitucional, y la clave d depende de la opinión de autores que la consideran poco original.",
+      "nivel": "experto",
+      "texto_comprobado": "ce (sin precepto aplicable)"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-017",
+    "clasificacion": {
+      "referencias": [
+        {
+          "norma": "ley39-2015",
+          "articulo": "30",
+          "apartado": "1"
+        }
+      ]
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-017",
+    "verificacion": {
+      "resultado": "verificada",
+      "motivo": "El art. 30.1 Ley 39/2015 dice que, cuando los plazos se señalen por horas, «se entiende que éstas son hábiles» y que «son hábiles todas las horas del día que formen parte de un día hábil». La opción b reproduce literalmente ambas frases y responde por completo a cómo se entienden las horas. La a es la misma afirmación incompleta que b incluye expresamente («Cierta a)…»), por lo que en este formato acumulativo la respuesta es b. c y d son falsas.",
+      "nivel": "experto",
+      "texto_comprobado": "ley39-2015 art. 30.1 (versión 20151002)",
+      "explicacion": "Art. 30.1 Ley 39/2015: salvo que una ley o el Derecho de la UE dispongan otro cómputo, las horas se entienden hábiles, y son hábiles todas las horas del día que formen parte de un día hábil. La opción b recoge las dos ideas.",
+      "explicacion_opciones": {
+        "a": "Es cierto pero incompleto. La b añade lo que el art. 30.1 entiende por hora hábil: todas las del día que formen parte de un día hábil.",
+        "c": "La ley no habla de horas laborales sino hábiles (art. 30.1).",
+        "d": "El art. 30.1 no usa el concepto de día laborable: son hábiles las horas que forman parte de un día hábil."
+      }
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-026",
+    "verificacion": {
+      "resultado": "escalar",
+      "motivo": "sin fuente: Reglamento Orgánico Municipal del Ayuntamiento de Cádiz no importado en fuentes/local.",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX3E-2024-E1-027",
+    "verificacion": {
+      "resultado": "escalar",
+      "motivo": "sin fuente: Reglamento Orgánico Municipal del Ayuntamiento de Cádiz no importado en fuentes/local.",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-017",
+    "verificacion": {
+      "resultado": "escalar",
+      "motivo": "sin fuente: archivística y gestión documental (no hay texto oficial en fuentes/leyes ni fuentes/local).",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-018",
+    "verificacion": {
+      "resultado": "escalar",
+      "motivo": "sin fuente: archivística y gestión documental (no hay texto oficial en fuentes/leyes ni fuentes/local).",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-019",
+    "verificacion": {
+      "resultado": "escalar",
+      "motivo": "sin fuente: archivística y gestión documental (no hay texto oficial en fuentes/leyes ni fuentes/local).",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-020",
+    "verificacion": {
+      "resultado": "escalar",
+      "motivo": "sin fuente: archivística y gestión documental (no hay texto oficial en fuentes/leyes ni fuentes/local).",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-021",
+    "verificacion": {
+      "resultado": "escalar",
+      "motivo": "sin fuente: archivística y gestión documental (no hay texto oficial en fuentes/leyes ni fuentes/local).",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-022",
+    "verificacion": {
+      "resultado": "escalar",
+      "motivo": "sin fuente: archivística y gestión documental (no hay texto oficial en fuentes/leyes ni fuentes/local).",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-023",
+    "verificacion": {
+      "resultado": "escalar",
+      "motivo": "sin fuente: archivística y gestión documental (no hay texto oficial en fuentes/leyes ni fuentes/local).",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-024",
+    "verificacion": {
+      "resultado": "escalar",
+      "motivo": "sin fuente: archivística y gestión documental (no hay texto oficial en fuentes/leyes ni fuentes/local).",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-025",
+    "verificacion": {
+      "resultado": "escalar",
+      "motivo": "sin fuente: archivística y gestión documental (no hay texto oficial en fuentes/leyes ni fuentes/local).",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-090",
+    "verificacion": {
+      "resultado": "escalar",
+      "motivo": "sin fuente: archivística y gestión documental (no hay texto oficial en fuentes/leyes ni fuentes/local).",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-027",
+    "verificacion": {
+      "resultado": "escalar",
+      "motivo": "sin fuente: informática básica (conceptos de hardware, teclado y correo electrónico); las fuentes locales de Microsoft (Word, Excel, Outlook) no contienen el dato.",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-028",
+    "verificacion": {
+      "resultado": "escalar",
+      "motivo": "sin fuente: informática básica (conceptos de hardware, teclado y correo electrónico); las fuentes locales de Microsoft (Word, Excel, Outlook) no contienen el dato.",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-029",
+    "verificacion": {
+      "resultado": "escalar",
+      "motivo": "sin fuente: informática básica (conceptos de hardware, teclado y correo electrónico); las fuentes locales de Microsoft (Word, Excel, Outlook) no contienen el dato.",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-030",
+    "verificacion": {
+      "resultado": "escalar",
+      "motivo": "sin fuente: informática básica (conceptos de hardware, teclado y correo electrónico); las fuentes locales de Microsoft (Word, Excel, Outlook) no contienen el dato.",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-087",
+    "verificacion": {
+      "resultado": "escalar",
+      "motivo": "sin fuente: informática básica (conceptos de hardware, teclado y correo electrónico); las fuentes locales de Microsoft (Word, Excel, Outlook) no contienen el dato.",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-059",
+    "verificacion": {
+      "resultado": "rechazada",
+      "motivo": "La pregunta es ambigua y parece tener una errata. El art. 112.1 Ley 39/2015 abre la alzada o la reposición frente a actos de trámite que determinan «la imposibilidad de continuar el procedimiento». El enunciado dice «posibilidad», y la clave d («Todas las anteriores no son correctas») tiene dos lecturas: «no todas son correctas» o «ninguna es correcta». La opción b es la respuesta al supuesto legal.",
+      "nivel": "experto",
+      "texto_comprobado": "ley39-2015 art. 112.1 (versión 20151002)"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-063",
+    "verificacion": {
+      "resultado": "rechazada",
+      "motivo": "Dos respuestas defendibles. El art. 171.1 TRLRHL dice que contra la aprobación definitiva del presupuesto «podrá interponerse directamente recurso contencioso-administrativo». El adverbio «directamente» es el mismo que usa el art. 123.1 Ley 39/2015 como alternativa a la reposición potestativa, así que no excluye por sí solo la opción d. La clave b exige calificar el presupuesto como disposición general, algo que las fuentes no establecen.",
+      "nivel": "experto",
+      "texto_comprobado": "trlrhl art. 171.1 (versión 20040309); ley39-2015 art. 123.1"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-086",
+    "verificacion": {
+      "resultado": "escalar",
+      "motivo": "sin fuente: Reglamento Orgánico Municipal del Ayuntamiento de Cádiz no importado en fuentes/local.",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-CADIZ-AUX7-2024-E2-088",
+    "verificacion": {
+      "resultado": "rechazada",
+      "motivo": "El enunciado es ambiguo y no hay fuente. «Remitir» (c) y «Reenviar» (d) son sinónimos de reenviar un mensaje, que no es una forma de responder, así que ambas pueden ser «no opción de Responder». Además, no hay documentación oficial de Notes en fuentes/local.",
+      "nivel": "experto"
+    }
+  }
+]

@@ -1,0 +1,2989 @@
+[
+  {
+    "id": "OF-SAS-AUX-2025-E1-001",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 1,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "¿En qué artículo de la Constitución Española de 1978 viene regulado el derecho a la protección de la salud?",
+    "opciones": {
+      "a": "Artículo 55.",
+      "b": "Artículo 50.",
+      "c": "Artículo 43.",
+      "d": "Artículo 22."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "43",
+        "version_boe": "19781229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C01"
+      ],
+      "dipucadiz_admin": [
+        "C01"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Comprobada contra fuentes/leyes: coincide con la clave oficial. Nota del lote: la cabecera de la plantilla dice 'AUXILIAR ADMINISTRATIVO/A 2024 - TURNO LIBRE' (errata del SAS; el cuadernillo es de la OEP 2025).",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ce art. 43",
+      "texto_comprobado": "ce art. 43",
+      "nivel": "normal",
+      "huella": "7a27c00e0fa77a07"
+    },
+    "explicacion": "Art. 43 CE: se reconoce el derecho a la protección de la salud."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-002",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 2,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "De conformidad con lo previsto en el artículo 107 de la Constitución Española de 1978, ¿cuál es el supremo órgano consultivo del Gobierno?",
+    "opciones": {
+      "a": "El Consejo de Estado.",
+      "b": "El Consejo Económico y Social.",
+      "c": "El Consejo Asesor.",
+      "d": "La Comisión Suprema Nacional."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "107",
+        "version_boe": "19781229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C02"
+      ],
+      "dipucadiz_admin": [
+        "C03"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Comprobada contra fuentes/leyes: coincide con la clave oficial.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ce art. 107",
+      "texto_comprobado": "ce art. 107",
+      "nivel": "normal",
+      "huella": "cae51970797f9f53"
+    },
+    "explicacion": "Art. 107 CE: el Consejo de Estado es el supremo órgano consultivo del Gobierno."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-003",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 3,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "Según el artículo 62 de la Constitución Española de 1978, corresponde al Rey:",
+    "opciones": {
+      "a": "Representar al pueblo español.",
+      "b": "Impulsar la reforma constitucional.",
+      "c": "Ejercer la potestad ejecutiva del estado.",
+      "d": "Sancionar y promulgar las leyes."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ce",
+        "articulo": "62",
+        "apartado": "a",
+        "version_boe": "19781229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C02"
+      ],
+      "dipucadiz_admin": [
+        "C02"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Comprobada contra fuentes/leyes: coincide con la clave oficial. Art. 62.a) CE.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ce art. 62.a",
+      "texto_comprobado": "ce art. 62.a",
+      "nivel": "normal",
+      "huella": "cd81210e5af1fee1"
+    },
+    "explicacion": "Art. 62.a CE: corresponde al Rey sancionar y promulgar las leyes. El Rey no ejerce la potestad ejecutiva (la tiene el Gobierno, art. 97) ni impulsa la reforma constitucional."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-004",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 4,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "¿En qué artículo del Estatuto de Autonomía para Andalucía vienen recogidas las competencias en salud, sanidad y farmacia?",
+    "opciones": {
+      "a": "Artículo 22.",
+      "b": "Artículo 43.",
+      "c": "Artículo 55.",
+      "d": "Artículo 58."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "eaa",
+        "articulo": "55",
+        "version_boe": "20070320"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C04"
+      ],
+      "dipucadiz_admin": [
+        "C05"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Comprobada contra fuentes/leyes: coincide con la clave oficial.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: eaa art. 55",
+      "texto_comprobado": "eaa art. 55",
+      "nivel": "normal",
+      "huella": "62e61c75c017f156"
+    },
+    "explicacion": "Art. 55 EAA: «Salud, sanidad y farmacia»."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-005",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 5,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "Según establece el Estatuto de Autonomía para Andalucía, los Decretos-Leyes dictados por el Consejo de Gobierno de la Junta de Andalucía, quedarán derogados si no son convalidados expresamente por el parlamento en el plazo de:",
+    "opciones": {
+      "a": "20 días subsiguientes a su promulgación.",
+      "b": "30 días subsiguientes a su promulgación.",
+      "c": "2 meses subsiguientes a su promulgación.",
+      "d": "3 meses subsiguientes a su promulgación."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "eaa",
+        "articulo": "110",
+        "apartado": "2"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Comprobada contra fuentes/leyes: coincide con la clave oficial."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-006",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 6,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "La responsabilidad civil en que hubiera incurrido el Presidente de la Junta de Andalucía con ocasión del ejercicio de su cargo será exigible ante:",
+    "opciones": {
+      "a": "El Tribunal Superior de Justicia de Andalucía.",
+      "b": "La Sala de lo Penal del Tribunal Superior de Justicia de Andalucía.",
+      "c": "La Sala de lo Penal del Tribunal Supremo.",
+      "d": "No es exigible esa responsabilidad al Presidente de la Junta."
+    },
+    "correcta": null,
+    "referencias": [
+      {
+        "norma": "eaa",
+        "articulo": "118",
+        "apartado": "5"
+      }
+    ],
+    "temas": {},
+    "estado": "anulada",
+    "notas": "ANULADA por el tribunal en la plantilla definitiva (sin clave). El texto de EAA art. 118.5 coincide con la opción c, pero no se asigna respuesta."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-007",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 7,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "De conformidad con la Ley de Salud de Andalucía, la aprobación del Plan Andaluz de Salud corresponde:",
+    "opciones": {
+      "a": "A la Consejería de Sanidad y Salud Pública.",
+      "b": "Al Servicio Andaluz de Salud.",
+      "c": "Al Consejo de Gobierno de la Junta de Andalucía.",
+      "d": "A la Consejería de Salud y Consumo."
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Norma no incluida en config/leyes.yaml (Ley 2/1998 de Salud de Andalucía): referencias vacías; el verificador debe contrastarla con fuente oficial."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-008",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 8,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "Según el art. 12 de la Ley General de Sanidad, los poderes públicos orientarán sus políticas de gasto sanitario a:",
+    "opciones": {
+      "a": "Establecer tanto programas dirigidos a grupos de mayor riesgo como a la prevención de deficiencias congénitas y adquiridas.",
+      "b": "Al control sanitario y prevención de riesgos para la salud derivados de los productos alimentarios.",
+      "c": "Ampliar la atención primaria integral de la Salud y a la prevención de la enfermedad del individuo y de la comunidad.",
+      "d": "Corregir desigualdades sanitarias y garantizar la igualdad de acceso a los Servicios Sanitarios Públicos."
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Norma no incluida en config/leyes.yaml (Ley 14/1986 General de Sanidad; ojo: la clave 'lgs' de leyes.yaml es la Ley General de Subvenciones, NO esta): referencias vacías; el verificador debe contrastarla con fuente oficial."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-009",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 9,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "El artículo 1 de la Ley 2/1998, de Salud de Andalucía, tiene por objeto:",
+    "opciones": {
+      "a": "La regulación general de las actuaciones, que permitan hacer efectivo el derecho a la protección de la salud, previsto en la Constitución Española.",
+      "b": "La elaboración y divulgación de estudios, investigaciones y estadísticas relacionadas con la salud de los trabajadores.",
+      "c": "El control sanitario del medio ambiente: contaminación atmosférica, ruidos, abastecimiento y saneamiento de aguas.",
+      "d": "La colaboración con la Administración del Estado en la farmacovigilancia y control de las reacciones adversas de los medicamentos."
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Norma no incluida en config/leyes.yaml (Ley 2/1998 de Salud de Andalucía): referencias vacías; el verificador debe contrastarla con fuente oficial."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-010",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 10,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "¿En qué Decreto se establece la actual estructura orgánica de la Consejería de Salud y Consumo?",
+    "opciones": {
+      "a": "Decreto 105/2019.",
+      "b": "Decreto 198/2024.",
+      "c": "Decreto 208/2020.",
+      "d": "Decreto 156/2022."
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Norma no incluida en config/leyes.yaml (Decreto de estructura orgánica de la Consejería de Salud y Consumo; DEPENDE DEL MOMENTO: 'actual estructura' puede haber cambiado tras la reorganización del gobierno andaluz de 2026; verificar vigencia): referencias vacías; el verificador debe contrastarla con fuente oficial."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-011",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 11,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "¿Qué Decreto regula la estructura, organización y funcionamiento de los servicios de Atención Primaria de Salud en el ámbito del Servicio Andaluz de Salud?",
+    "opciones": {
+      "a": "Decreto 197/2007.",
+      "b": "Decreto 75/2007.",
+      "c": "Decreto 181/2007.",
+      "d": "Decreto 162/2007."
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Norma no incluida en config/leyes.yaml (Decreto 197/2007): referencias vacías; el verificador debe contrastarla con fuente oficial."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-012",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 12,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "El dispositivo asistencial de salud mental que tiene por objeto la recuperación de habilidades sociales y la reinserción social y laboral en régimen ambulatorio de pacientes con trastorno mental grave es la:",
+    "opciones": {
+      "a": "Unidad de salud mental comunitaria.",
+      "b": "Unidad de hospitalización de salud mental.",
+      "c": "Unidad de salud mental infanto-juvenil.",
+      "d": "Unidad de rehabilitación de salud mental."
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Norma no incluida en config/leyes.yaml (normativa de salud mental de Andalucía): referencias vacías; el verificador debe contrastarla con fuente oficial."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-013",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 13,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "Entre los principios de protección de datos recogidos en la Ley Orgánica 3/2018, se encuentran:",
+    "opciones": {
+      "a": "Transparencia y tratamiento basado en el consentimiento del afectado.",
+      "b": "Exactitud de los datos y deber de confidencialidad.",
+      "c": "Exactitud de los datos y transparencia.",
+      "d": "Derecho al retracto y deber de confidencialidad."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "lopdgdd",
+        "articulo": "4",
+        "version_boe": "20181206"
+      },
+      {
+        "norma": "lopdgdd",
+        "articulo": "5",
+        "version_boe": "20181206"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E13"
+      ],
+      "dipucadiz_admin": [
+        "E26"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Principios de exactitud (art. 4) y confidencialidad (art. 5) LO 3/2018, comprobados en fuentes/leyes.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: lopdgdd arts. 4 y 5",
+      "texto_comprobado": "lopdgdd arts. 4 y 5",
+      "nivel": "normal",
+      "huella": "6e76458bcb19480d"
+    },
+    "explicacion": "Arts. 4 y 5 LOPDGDD: los principios de protección de datos incluyen la exactitud de los datos (art. 4) y el deber de confidencialidad (art. 5). La transparencia se regula en el Título III (derechos)."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-014",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 14,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "Entre los principios básicos recogidos en el artículo 6 de la Ley 1/2014, de 24 de junio, de Transparencia Pública de Andalucía, están:",
+    "opciones": {
+      "a": "Utilidad, gratuidad, interoperabilidad y reutilización.",
+      "b": "Publicidad activa y derecho a la información.",
+      "c": "Reserva de las deliberaciones y derecho al honor.",
+      "d": "No discriminación de género y corresponsabilidad."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley1-2014-and",
+        "articulo": "6",
+        "version_boe": "20140630"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": [
+        "E28"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Comprobada contra fuentes/leyes: coincide con la clave oficial.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ley1-2014-and art. 6",
+      "texto_comprobado": "ley1-2014-and art. 6",
+      "nivel": "normal",
+      "huella": "6e3055cb2dafe752"
+    },
+    "explicacion": "Art. 6 Ley 1/2014 de Transparencia de Andalucía: entre los principios básicos figuran la utilidad (f), la gratuidad (g), la interoperabilidad (j) y la reutilización (k)."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-015",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 15,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "Según la Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales, una empresa que tenga entre 2.001 y 3.000 trabajadores contará con:",
+    "opciones": {
+      "a": "7 Delegados de Prevención.",
+      "b": "6 Delegados de Prevención.",
+      "c": "5 Delegados de Prevención.",
+      "d": "4 Delegados de Prevención."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "lprl",
+        "articulo": "35",
+        "apartado": "2"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Comprobada contra fuentes/leyes: coincide con la clave oficial."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-016",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 16,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "En los centros asistenciales del Servicio Andaluz de Salud, la comunicación de Accidente de Trabajo se realiza a través del documento:",
+    "opciones": {
+      "a": "CACT.",
+      "b": "CATR.",
+      "c": "CATI.",
+      "d": "Cualquier documento donde quede completamente aclarado el lugar, la hora y la forma en que se produjo el accidente."
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Norma no incluida en config/leyes.yaml (procedimiento interno del SAS (documento CATI)): referencias vacías; el verificador debe contrastarla con fuente oficial."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-017",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 17,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "Según se establece en la normativa para la promoción de la igualdad de género en Andalucía, el Plan estratégico para la igualdad de mujeres y hombres se aprobará por:",
+    "opciones": {
+      "a": "El Parlamento de Andalucía.",
+      "b": "El Consejo de Gobierno de la Junta de Andalucía.",
+      "c": "La Consejería de Igualdad y Políticas Sociales.",
+      "d": "La Consejería de la Presidencia."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley12-2007-and",
+        "articulo": "7",
+        "apartado": "1",
+        "version_boe": "20181015"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C10"
+      ],
+      "dipucadiz_admin": [
+        "C12"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Comprobada contra fuentes/leyes: coincide con la clave oficial.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ley12-2007-and art. 7.1 (versión 20181015)",
+      "texto_comprobado": "ley12-2007-and art. 7.1 (versión 20181015)",
+      "nivel": "normal",
+      "huella": "53e9b1b34763eaab"
+    },
+    "explicacion": "Art. 7.1 Ley 12/2007: el Consejo de Gobierno de la Junta de Andalucía formula y aprueba el Plan Estratégico para la Igualdad de Mujeres y Hombres en Andalucía, a propuesta de la Consejería competente."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-018",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 18,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "La principal fuente de información para la obtención de indicadores de seguimiento y evaluación del Plan de Igualdad de la Administración General de la Junta de Andalucía 2023-2027 será:",
+    "opciones": {
+      "a": "El Comité de Igualdad del Instituto Andaluz de Administración Pública.",
+      "b": "El Sistema de Información de Recursos Humanos.",
+      "c": "El informe semestral de la Oficina Técnica de Seguimiento y Evaluación.",
+      "d": "El Grupo de Evaluación de Políticas Públicas del IAAP."
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Norma no incluida en config/leyes.yaml (Plan de Igualdad de la Administración de la Junta 2023-2027): referencias vacías; el verificador debe contrastarla con fuente oficial."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-019",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 19,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "Según la Ley 55/2003, del Estatuto Marco del personal estatutario de los servicios de salud (en adelante Estatuto Marco), las faltas muy graves prescribirán:",
+    "opciones": {
+      "a": "No prescriben nunca.",
+      "b": "A los 2 años.",
+      "c": "A los 5 años.",
+      "d": "A los 4 años."
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Norma no incluida en config/leyes.yaml (Ley 55/2003 Estatuto Marco (prescripción de faltas); verificar plazo y versión vigente): referencias vacías; el verificador debe contrastarla con fuente oficial."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-020",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 20,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "Según el Estatuto Marco, la carrera profesional:",
+    "opciones": {
+      "a": "Es un deber de todos los profesionales.",
+      "b": "Es un derecho colectivo exclusivo de los profesionales sanitarios.",
+      "c": "Es un derecho colectivo de todos los profesionales, aunque en primer lugar se reconocerá a los profesionales sanitarios.",
+      "d": "Supondrá el derecho de los profesionales a progresar, de forma individualizada, como reconocimiento a su desarrollo profesional, experiencia y cumplimiento de objetivos de la organización a la cual prestan servicios."
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Norma no incluida en config/leyes.yaml (Ley 55/2003 Estatuto Marco): referencias vacías; el verificador debe contrastarla con fuente oficial."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-021",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 21,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "El art. 48.2 del Estatuto Marco dispone que la duración máxima conjunta de los tiempos de trabajo correspondientes a la jornada complementaria y a la jornada ordinaria será de cuarenta y ocho horas semanales de trabajo efectivo de promedio en cómputo:",
+    "opciones": {
+      "a": "Mensual.",
+      "b": "Trimestral.",
+      "c": "Semestral.",
+      "d": "Anual."
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Norma no incluida en config/leyes.yaml (Ley 55/2003 Estatuto Marco art. 48.2): referencias vacías; el verificador debe contrastarla con fuente oficial."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-022",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 22,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "Según el Estatuto Marco, el personal estatutario fijo que acceda a una plaza de formación sanitaria especializada mediante residencia será declarado en la situación administrativa de:",
+    "opciones": {
+      "a": "Servicios especiales.",
+      "b": "Servicio bajo otro régimen jurídico.",
+      "c": "Excedencia por prestar servicios en el sector público.",
+      "d": "Servicios de gestión clínica."
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Norma no incluida en config/leyes.yaml (Ley 55/2003 Estatuto Marco (servicios especiales); verificar versión vigente): referencias vacías; el verificador debe contrastarla con fuente oficial."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-023",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 23,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "Según la Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica, ¿cómo debe darse la información clínica a los usuarios de los servicios de salud?",
+    "opciones": {
+      "a": "Siempre por escrito.",
+      "b": "Como regla general se proporcionará verbalmente.",
+      "c": "De manera comprensible y adecuada, y solamente la dará el personal médico responsable del paciente.",
+      "d": "De manera escueta y resumida."
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Norma no incluida en config/leyes.yaml (Ley 41/2002): referencias vacías; el verificador debe contrastarla con fuente oficial."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-024",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 24,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "Tal y como se recoge en la página web del Servicio Andaluz de Salud, deben disponer de tarjeta sanitaria:",
+    "opciones": {
+      "a": "Todos los andaluces, independientemente de su edad.",
+      "b": "Todos los andaluces, independientemente de su domicilio.",
+      "c": "Las personas con cobertura sanitaria pública que residen en Andalucía.",
+      "d": "Los mayores de 14 años que residen en Andalucía."
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Norma no incluida en config/leyes.yaml (web del SAS (tarjeta sanitaria): fuente web mutable, verificar vigencia): referencias vacías; el verificador debe contrastarla con fuente oficial."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-025",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 25,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "Según la Ley 41/2002, de 14 de noviembre, básica reguladora de la autonomía del paciente y de derechos y obligaciones en materia de información y documentación clínica, la definición legal de “usuario” es:",
+    "opciones": {
+      "a": "La persona que utiliza los servicios sanitarios de educación y promoción de la salud, de prevención de enfermedades y de información sanitaria.",
+      "b": "Toda aquella persona que promueve el uso de los medios sanitarios adecuada y racionalmente.",
+      "c": "La persona que solicita los servicios que han sido puestos a su disposición por las autoridades sanitarias.",
+      "d": "Toda aquella persona que requiere asistencia sanitaria y está sometida a cuidados profesionales para el mantenimiento o recuperación de su salud."
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Norma no incluida en config/leyes.yaml (Ley 41/2002 art. 3): referencias vacías; el verificador debe contrastarla con fuente oficial."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-026",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 26,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "El documento maestro en el que el Servicio Andaluz de Salud define las líneas generales, propósitos y objetivos para proteger la información de los usuarios y profesionales se denomina:",
+    "opciones": {
+      "a": "Política de seguridad TIC.",
+      "b": "Código de conducta TIC.",
+      "c": "E-AyudaDIGITAL TIC.",
+      "d": "Guía del buen uso TIC."
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Norma no incluida en config/leyes.yaml (documento Política de Seguridad TIC del SAS): referencias vacías; el verificador debe contrastarla con fuente oficial."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-027",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 27,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "¿A través de qué Dirección General pone el Servicio Andaluz de Salud a disposición de sus profesionales el Soporte Integral TIC (Ayuda Digital)?",
+    "opciones": {
+      "a": "Dirección General de Comunicaciones.",
+      "b": "Dirección General de Tecnología de la Información.",
+      "c": "Dirección General para la Administración Pública.",
+      "d": "Dirección General de Sistemas de Información y Comunicaciones."
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Norma no incluida en config/leyes.yaml (web/Ayuda Digital del SAS: dependencia orgánica mutable, verificar vigencia): referencias vacías; el verificador debe contrastarla con fuente oficial."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-028",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 28,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "Entre los principios y criterios generales que regirán la selección de personal estatutario temporal, nos encontramos:",
+    "opciones": {
+      "a": "Simultaneidad del proceso en todos los Centros del Servicio Andaluz de Salud.",
+      "b": "Coordinación de los sistemas de selección de personal estatutario temporal en el ámbito del Sistema Nacional de Salud.",
+      "c": "Participación de todas las Organizaciones Sindicales.",
+      "d": "El proceso de selección se soporta en un aplicativo informático único para cada una de las áreas de salud."
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Norma no incluida en config/leyes.yaml (Pacto de Mesa Sectorial de selección de personal temporal del SAS: verificar que sigue vigente la versión citada): referencias vacías; el verificador debe contrastarla con fuente oficial."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-029",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 29,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "Según el Pacto de Mesa Sectorial de Sanidad sobre sistema de selección de personal estatutario temporal para puestos básicos en el Servicio Andaluz de Salud, y respecto a las reuniones de Comisiones de Control y Seguimiento:",
+    "opciones": {
+      "a": "Con carácter ordinario, la comisión central se reunirá, al menos una vez al mes.",
+      "b": "Con carácter ordinario, la comisión central se reunirá, al menos una vez al semestre y las comisiones de centro, una vez al trimestre.",
+      "c": "Con carácter ordinario, la comisión central se reunirá, al menos una vez al trimestre, y las comisiones de centro, una vez al mes.",
+      "d": "Con carácter ordinario, las comisiones de centro se reunirán al menos una vez al trimestre."
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Norma no incluida en config/leyes.yaml (Pacto de Mesa Sectorial del SAS: verificar que sigue vigente la versión citada): referencias vacías; el verificador debe contrastarla con fuente oficial."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-030",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 30,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "En un puesto de trabajo administrativo, y con respecto a las pantallas de visualización de datos (PVD), debe tenerse en cuenta alguna de las siguientes afirmaciones:",
+    "opciones": {
+      "a": "Las ventanas deben quedar detrás de la pantalla para evitar el deslumbramiento del trabajador.",
+      "b": "Las pantallas no podrán colocarse sobre un pedestal independiente.",
+      "c": "No debe importar la ubicación, ya que las pantallas actuales eliminan los reflejos.",
+      "d": "La pantalla deberá ser orientable e inclinable a voluntad, con facilidad para adaptarse a las necesidades del usuario."
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Norma no incluida en config/leyes.yaml (RD 488/1997 y RD 486/1997): referencias vacías; el verificador debe contrastarla con fuente oficial."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-031",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 31,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "Según el Anexo del Decreto 488/1997, de 14 de abril, sobre disposiciones mínimas de seguridad y salud relativas al trabajo con equipos que incluyen pantallas de visualización, cuando hablamos de “entorno” NO nos referimos a:",
+    "opciones": {
+      "a": "Iluminación.",
+      "b": "Mesa o superficie de trabajo.",
+      "c": "Ruido.",
+      "d": "Calor."
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Norma no incluida en config/leyes.yaml (RD 488/1997 Anexo): referencias vacías; el verificador debe contrastarla con fuente oficial."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-032",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 32,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "Según la Ley 39/2015, del Procedimiento Administrativo Común de las Administraciones Públicas (en adelante Ley 39/2015), son interesados en un procedimiento administrativo:",
+    "opciones": {
+      "a": "Quienes lo promuevan como titulares de obligaciones e intereses individuales o colectivos.",
+      "b": "Los que, sin haber iniciado el procedimiento, tengan derechos que pueden resultar afectados por la decisión que en el mismo se adopte.",
+      "c": "Los que, sin haber iniciado procedimiento, tengan intereses.",
+      "d": "Cualquier ciudadano independientemente de su capacidad de obrar."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "4",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C08",
+        "E11"
+      ],
+      "dipucadiz_admin": [
+        "E01"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Comprobada contra fuentes/leyes: coincide con la clave oficial.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ley39-2015 art. 4.1",
+      "texto_comprobado": "ley39-2015 art. 4.1",
+      "nivel": "normal",
+      "huella": "4f007f5cb69a70e8"
+    },
+    "explicacion": "Art. 4.1.b LPAC: son interesados quienes, sin haber iniciado el procedimiento, tengan derechos que puedan resultar afectados por la decisión. Los promotores lo son como titulares de derechos o intereses legítimos (no «obligaciones»)."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-033",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 33,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "La Ley 39/2015, respecto al silencio administrativo en procedimientos iniciados a solicitud del interesado, indica que:",
+    "opciones": {
+      "a": "El silencio tendrá efecto estimatorio en los procedimientos de responsabilidad patrimonial de las Administraciones Públicas.",
+      "b": "La desestimación por silencio administrativo tiene los solos efectos de permitir a los interesados la interposición del recurso administrativo o contencioso-administrativo que resulte procedente.",
+      "c": "La desestimación por silencio administrativo tiene a todos los efectos la consideración de acto administrativo finalizador del procedimiento.",
+      "d": "El silencio tendrá efecto estimatorio en los procedimientos relativos al ejercicio del derecho de petición, a que se refiere el artículo 29 de la Constitución."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "24",
+        "apartado": "2",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E08"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Comprobada contra fuentes/leyes: coincide con la clave oficial.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ley39-2015 art. 24",
+      "texto_comprobado": "ley39-2015 art. 24",
+      "nivel": "normal",
+      "huella": "a380e719024350ff"
+    },
+    "explicacion": "Art. 24.2 LPAC: la desestimación por silencio tiene los solos efectos de permitir al interesado interponer el recurso administrativo o contencioso-administrativo procedente. En responsabilidad patrimonial y derecho de petición el silencio es desestimatorio (24.1)."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-034",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 34,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "Según la Ley 39/2015, son anulables los actos de la Administración que:",
+    "opciones": {
+      "a": "Lesionen el derecho a la huelga de los trabajadores para la defensa de sus intereses.",
+      "b": "Tengan un contenido imposible.",
+      "c": "Se dicten como consecuencia de infracción penal.",
+      "d": "Incurran en cualquier infracción del ordenamiento jurídico, incluso la desviación de poder."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "48",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E05"
+      ],
+      "dipucadiz_admin": [
+        "E04"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Comprobada contra fuentes/leyes: coincide con la clave oficial.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ley39-2015 art. 48.1",
+      "texto_comprobado": "ley39-2015 art. 48.1",
+      "nivel": "normal",
+      "huella": "3340f919456b95c5"
+    },
+    "explicacion": "Art. 48.1 LPAC: son anulables los actos que incurran en cualquier infracción del ordenamiento jurídico, incluso la desviación de poder. Las otras opciones son causas de nulidad de pleno derecho (art. 47.1.a, c y d)."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-035",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 35,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "Según la Ley 39/2015, los interesados podrán solicitar la tramitación simplificada del procedimiento. ¿Qué plazo tiene la Administración para desestimar dicha solicitud?",
+    "opciones": {
+      "a": "10 días desde la presentación.",
+      "b": "3 días naturales desde la presentación.",
+      "c": "10 días hábiles desde la presentación.",
+      "d": "5 días desde su presentación."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "96",
+        "apartado": "3",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": []
+    },
+    "estado": "verificada",
+    "notas": "Comprobada contra fuentes/leyes: coincide con la clave oficial.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ley39-2015 art. 96.3",
+      "texto_comprobado": "ley39-2015 art. 96.3",
+      "nivel": "normal",
+      "huella": "0b41b918584639bd"
+    },
+    "explicacion": "Art. 96.3 LPAC: si el órgano no considera que concurran las razones para la tramitación simplificada, puede desestimar la solicitud en el plazo de cinco días desde su presentación, sin recurso posible."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-036",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 36,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "Según la Ley 39/2015, el recurso potestativo de reposición será resuelto por:",
+    "opciones": {
+      "a": "El órgano superior jerárquico del que lo dictó.",
+      "b": "El mismo órgano que lo hubiera dictado.",
+      "c": "Un órgano jerárquicamente igual al que lo hubiera dictado.",
+      "d": "Un Juzgado de lo Contencioso-Administrativo."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "123",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E06"
+      ],
+      "dipucadiz_admin": [
+        "E09"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Comprobada contra fuentes/leyes: coincide con la clave oficial.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ley39-2015 art. 123.1",
+      "texto_comprobado": "ley39-2015 art. 123.1",
+      "nivel": "normal",
+      "huella": "000dd2ce0a3efbce"
+    },
+    "explicacion": "Art. 123.1 LPAC: los actos que ponen fin a la vía administrativa pueden recurrirse potestativamente en reposición ante el mismo órgano que los dictó."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-037",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 37,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "La Ley 39/2015, y respecto a las alegaciones, recoge que:",
+    "opciones": {
+      "a": "Los interesados podrán, en cualquier momento del procedimiento, aducir alegaciones y aportar documentos u otros elementos de juicio cuando así lo consideren necesario.",
+      "b": "Las alegaciones no serán tenidas en cuenta por el órgano competente al redactar la correspondiente propuesta de resolución, sino por el órgano superior en la fase de recurso.",
+      "c": "Los interesados podrán, en cualquier momento del procedimiento anterior al trámite de audiencia, aducir alegaciones y aportar documentos u otros elementos de juicio.",
+      "d": "Una vez iniciado el procedimiento, no procede la aducción de alegaciones hasta la finalización del mismo en el correspondiente recurso administrativo."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "76",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ],
+      "dipucadiz_admin": [
+        "E07"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Comprobada contra fuentes/leyes: coincide con la clave oficial.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ley39-2015 art. 76.1",
+      "texto_comprobado": "ley39-2015 art. 76.1",
+      "nivel": "normal",
+      "huella": "b5f4136b5aabd8a9"
+    },
+    "explicacion": "Art. 76.1 LPAC: los interesados pueden aducir alegaciones y aportar documentos en cualquier momento del procedimiento anterior al trámite de audiencia, y el órgano las tendrá en cuenta al redactar la propuesta de resolución."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-038",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 38,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "En la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público (en adelante Ley 40/2015), se recoge entre los principios generales:",
+    "opciones": {
+      "a": "El principio de proporcionalidad.",
+      "b": "Economía, suficiencia y adecuación estricta de los medios a los fines institucionales.",
+      "c": "El principio de contradicción e igualdad de los interesados en el procedimiento.",
+      "d": "El principio de necesidad y eficacia."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "ley40-2015",
+        "articulo": "3",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C03"
+      ],
+      "dipucadiz_admin": [
+        "C04",
+        "E12"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Comprobada contra fuentes/leyes: coincide con la clave oficial. Principio en art. 3.1.i) Ley 40/2015.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ley40-2015 art. 3.1.i",
+      "texto_comprobado": "ley40-2015 art. 3.1.i",
+      "nivel": "normal",
+      "huella": "38abdd5cca192c68"
+    },
+    "explicacion": "Art. 3.1.i Ley 40/2015: entre los principios generales de actuación está la economía, suficiencia y adecuación estricta de los medios a los fines institucionales. Proporcionalidad y necesidad son principios del art. 4 y de la LPAC."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-039",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 39,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "Según la Ley 40/2015, la delegación de competencias será revocable:",
+    "opciones": {
+      "a": "Nunca.",
+      "b": "En cualquier momento por el órgano que la haya conferido, pero con el visto bueno del órgano superior.",
+      "c": "En cualquier momento por el órgano que la haya conferido.",
+      "d": "En cualquier momento por el órgano superior al que la haya conferido."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley40-2015",
+        "articulo": "9",
+        "apartado": "6"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Comprobada contra fuentes/leyes: coincide con la clave oficial. Art. 9.6 Ley 40/2015."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-040",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 40,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "Según la Ley 40/2015, para la valida constitución del órgano colegiado a efectos de la celebración de sesiones, deliberaciones y toma de acuerdos, se requerirá:",
+    "opciones": {
+      "a": "La asistencia presencial o a distancia del Presidente y el Secretario o en su caso, de quienes les suplan y la tercera parte de sus miembros.",
+      "b": "La asistencia presencial o a distancia del Presidente y el Secretario o en su caso, de quienes les suplan, y la de la mitad más uno, al menos, de sus miembros.",
+      "c": "La asistencia presencial o a distancia del Presidente y el Secretario o en su caso, de quienes les suplan, y la de la mitad, al menos, de sus miembros.",
+      "d": "La asistencia del Presidente y Secretario o en su caso, de quienes les suplan, y la tercera parte, al menos, de sus miembros."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley40-2015",
+        "articulo": "17",
+        "apartado": "2",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E07"
+      ],
+      "dipucadiz_admin": [
+        "E13"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Comprobada contra fuentes/leyes: coincide con la clave oficial.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ley40-2015 art. 17",
+      "texto_comprobado": "ley40-2015 art. 17",
+      "nivel": "normal",
+      "huella": "2bde94c88055fdc6"
+    },
+    "explicacion": "Art. 17.1 Ley 40/2015: para la válida constitución del órgano colegiado se requiere la asistencia, presencial o a distancia, del Presidente y Secretario (o suplentes) y de la mitad, al menos, de sus miembros."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-041",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 41,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "Según la Ley 39/2015, y en relación al archivo de documentos, se establece que:",
+    "opciones": {
+      "a": "Cada Administración Pública deberá mantener un archivo electrónico único de los documentos electrónicos que correspondan a procedimientos finalizados.",
+      "b": "Los documentos electrónicos deberán conservarse en un formato que permita garantizar la autenticidad, integridad y conservación del documento, así como su consulta en un plazo de 5 años desde su emisión.",
+      "c": "La eliminación de los documentos administrativos se hará, en todo caso, cuando finalice el procedimiento administrativo.",
+      "d": "Las notificaciones electrónicas permanecerán en el sistema como mínimo un plazo de 4 años."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "17",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E12"
+      ],
+      "dipucadiz_admin": [
+        "E25"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Comprobada contra fuentes/leyes: coincide con la clave oficial.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ley39-2015 art. 17.1",
+      "texto_comprobado": "ley39-2015 art. 17.1",
+      "nivel": "normal",
+      "huella": "526af31e6b032fff"
+    },
+    "explicacion": "Art. 17.1 Ley 39/2015: cada Administración mantiene un archivo electrónico único de los documentos electrónicos que correspondan a procedimientos finalizados."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-042",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 42,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "En el ámbito de la Administración de la Junta de Andalucía, respecto a la eliminación del lenguaje sexista en los textos y documentos administrativos:",
+    "opciones": {
+      "a": "Se redactarán de tal forma que hombres y mujeres se encuentren reflejados sin ambigüedad.",
+      "b": "El lenguaje utilizado en las disposiciones y textos administrativos no contendrá discriminación alguna por motivo de sexo.",
+      "c": "En documentos abiertos, la mención a la condición, carácter o calidad de las personas que intervienen en el procedimiento administrativo, se formulará en femenino y masculino conjuntamente.",
+      "d": "Todas las respuestas son correctas."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ley12-2007-and",
+        "articulo": "9"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C10"
+      ],
+      "dipucadiz_admin": [
+        "C12"
+      ]
+    },
+    "estado": "revisar",
+    "notas": "Basada en art. 9 Ley 12/2007; la respuesta 'todas correctas' implica otras normas andaluzas de lenguaje no sexista: verificar.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "sin fuente: las opciones a y c proceden de la normativa andaluza específica sobre eliminación del lenguaje sexista en textos administrativos (Orden de la Junta de 24/11/1992 o similar), no descargada; el art. 9 de la Ley 12/2007 no las recoge.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-043",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 43,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "La Resolución del SAS 15/2015, de 4 de febrero, establece la creación de una Comisión de Participación Ciudadana de Centro, que estará constituida por un máximo de:",
+    "opciones": {
+      "a": "20 miembros.",
+      "b": "15 miembros.",
+      "c": "12 miembros.",
+      "d": "8 miembros."
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Norma no incluida en config/leyes.yaml (Resolución SAS 15/2015): referencias vacías; el verificador debe contrastarla con fuente oficial."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-044",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 44,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "El control de las denuncias formuladas en el Libro de Sugerencias y Reclamaciones de la Junta de Andalucía se lleva a cabo por:",
+    "opciones": {
+      "a": "La Dirección General de Consumo.",
+      "b": "La persona titular de la Consejería de Gobernación.",
+      "c": "La Inspección General de Servicios.",
+      "d": "La Cámara de Cuentas."
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Norma no incluida en config/leyes.yaml (normativa andaluza de sugerencias y reclamaciones): referencias vacías; el verificador debe contrastarla con fuente oficial."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-045",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 45,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "Según el Manual de Estilo del SAS vigente, ¿Cuál es el activo más importante del Servicio Andaluz de Salud?",
+    "opciones": {
+      "a": "El paciente, como centro del sistema.",
+      "b": "Las personas que trabajan en el Servicio Andaluz de Salud.",
+      "c": "El usuario objeto de la prestación de servicios.",
+      "d": "Los centros hospitalarios, distritos sanitarios, centros y demás dependencias donde se debe prestar una atención adecuada a las necesidades de cada usuario."
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Norma no incluida en config/leyes.yaml (Manual de Estilo del SAS): referencias vacías; el verificador debe contrastarla con fuente oficial."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-046",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 46,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "Según el Manual de Estilo del SAS, actuar con equidad en la práctica diaria y desde el punto de vista profesional:",
+    "opciones": {
+      "a": "Es organizar bien el tiempo de atención a los usuarios, de forma que no exista discriminación en la asistencia.",
+      "b": "Es actuar asegurando que las intervenciones que se realizan obtengan el máximo beneficio terapéutico para los pacientes.",
+      "c": "Es contar con la opinión de los usuarios sobre la atención que reciben, buscando la satisfacción que resulta de una buena atención sanitaria.",
+      "d": "Implica utilizar más medios con aquellos pacientes que, por su proceso, precisan una asistencia técnicamente más compleja o con más recursos."
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Norma no incluida en config/leyes.yaml (Manual de Estilo del SAS): referencias vacías; el verificador debe contrastarla con fuente oficial."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-047",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 47,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "La inscripción en el Registro de Voluntades Vitales Anticipadas, de persona que lo solicite, deberá ser:",
+    "opciones": {
+      "a": "Presencial en las sedes habilitadas.",
+      "b": "Presencial ante su médico de familia.",
+      "c": "Presencial en el registro del Hospital o Centro de Salud que le corresponda.",
+      "d": "Podrá realizarse presencial o bien a través de nota dirigida a la sede habilitada siempre que se acompañe de copia de DNI."
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Norma no incluida en config/leyes.yaml (normativa andaluza de voluntades vitales anticipadas): referencias vacías; el verificador debe contrastarla con fuente oficial."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-048",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 48,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "La norma que regula la libre elección de Médico Especialista y de Hospital en el Sistema Sanitario Público de Andalucía es:",
+    "opciones": {
+      "a": "Ley 5/2001, de 8 de abril.",
+      "b": "Decreto 5/2001, de 8 de abril.",
+      "c": "Decreto 128/1997, de 6 de mayo.",
+      "d": "Decreto 22/1993, de 8 de abril."
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Norma no incluida en config/leyes.yaml (Decreto 128/1997): referencias vacías; el verificador debe contrastarla con fuente oficial."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-049",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 49,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "El Decreto que regula la libre elección de médico general y pediatra en la Comunidad Autónoma de Andalucía es:",
+    "opciones": {
+      "a": "Decreto 60/1999.",
+      "b": "Decreto 128/1997.",
+      "c": "Decreto 60/2000.",
+      "d": "Decreto 60/2019."
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Norma no incluida en config/leyes.yaml (Decreto 60/1999): referencias vacías; el verificador debe contrastarla con fuente oficial."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-050",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 50,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "Establece la Ley General de la Seguridad Social en su artículo 144 que no existirá obligación de cotizar:",
+    "opciones": {
+      "a": "Durante el período de prueba.",
+      "b": "Durante la situación de incapacidad temporal.",
+      "c": "Durante la situación especial de incapacidad temporal por riesgo durante la lactancia natural.",
+      "d": "Cuando el trabajador desempeñe cargos de representación sindical que conlleven la excedencia en el trabajo."
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Norma no incluida en config/leyes.yaml (LGSS (RDL 8/2015) art. 144; verificar redacción vigente): referencias vacías; el verificador debe contrastarla con fuente oficial."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-051",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 51,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "La base reguladora diaria en la incapacidad temporal en los casos de enfermedad común o accidente no laboral será:",
+    "opciones": {
+      "a": "La que resulte de dividir la suma de las bases de cotización a tiempo parcial acreditadas desde la última alta laboral con un máximo de tres meses inmediatamente anteriores al del hecho causante, entre el número de días naturales en dicho período.",
+      "b": "La base mínima de cotización del Régimen General.",
+      "c": "El cociente de dividir la base de cotización por contingencias profesionales del trabajador del mes anterior a la fecha de la baja, por el número de días a que corresponde dicha cotización.",
+      "d": "El cociente de dividir la base de cotización por contingencias comunes del trabajador del mes anterior a la fecha de baja, por el número de días a que corresponde dicha cotización."
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Norma no incluida en config/leyes.yaml (LGSS (RDL 8/2015), incapacidad temporal; verificar redacción vigente): referencias vacías; el verificador debe contrastarla con fuente oficial."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-052",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 52,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "La base máxima de cotización mensual al Régimen General de la Seguridad Social de un Auxiliar Administrativo durante el año 2025 es de:",
+    "opciones": {
+      "a": "4.909,50 euros.",
+      "b": "2.820,30 euros.",
+      "c": "1.850,20 euros.",
+      "d": "1.050,00 euros."
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Norma no incluida en config/leyes.yaml (Orden de cotización 2025: dato anual, válido para 2025 pero no para otros años): referencias vacías; el verificador debe contrastarla con fuente oficial."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-053",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 53,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "En el Servicio Andaluz de Salud, las retribuciones básicas son:",
+    "opciones": {
+      "a": "Sueldo, trienios y continuidad asistencial.",
+      "b": "Continuidad asistencial, complemento rendimiento profesional y trienios.",
+      "c": "Sueldo, trienios y pagas extraordinarias.",
+      "d": "Atención continuada A, atención continuada B y complemento rendimiento profesional."
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Norma no incluida en config/leyes.yaml (normativa retributiva del SAS): referencias vacías; el verificador debe contrastarla con fuente oficial."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-054",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 54,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "El tipo de retención del Impuesto sobre la Renta de las Personas Físicas, cuando se trate de contratos o relaciones de duración inferior al año, no podrá ser inferior:",
+    "opciones": {
+      "a": "Al 0,8 por ciento.",
+      "b": "Al 2 por ciento.",
+      "c": "Al 10 por ciento.",
+      "d": "Al 15 por ciento."
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Norma no incluida en config/leyes.yaml (Reglamento del IRPF art. 86; verificar porcentaje vigente): referencias vacías; el verificador debe contrastarla con fuente oficial."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-055",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 55,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "La carrera profesional en el ámbito del Servicio Andaluz de Salud se compone de cinco niveles, de los cuales:",
+    "opciones": {
+      "a": "Sólo son retribuidos los niveles II, III, IV y V.",
+      "b": "Sólo son retribuidos los niveles III, IV y V.",
+      "c": "Sólo son retribuidos los niveles IV y V.",
+      "d": "Son retribuidos los cinco niveles."
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Norma no incluida en config/leyes.yaml (normativa de carrera profesional del SAS): referencias vacías; el verificador debe contrastarla con fuente oficial."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-056",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 56,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "Según establece el Decreto Legislativo 1/2010, de 2 de marzo, por el que se aprueba el texto refundido de la Ley General de La Hacienda Pública de la Junta de Andalucía, la ejecución del presupuesto de gastos se realizará a través de las siguientes fases:",
+    "opciones": {
+      "a": "Aprobación del presupuesto de ingresos y gastos, recepción de la factura correspondiente al gasto, y transferencia bancaria.",
+      "b": "Aprobación del presupuesto de ingresos y gastos, reconocimiento de la obligación, y pago de la misma.",
+      "c": "Aprobación de la realización del gasto, recepción de la factura, y pago material.",
+      "d": "Aprobación de la realización del gasto, disposición, reconocimiento de la obligación, y ordenación del pago y pago material."
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Norma no incluida en config/leyes.yaml (DL 1/2010 Hacienda Pública de la Junta): referencias vacías; el verificador debe contrastarla con fuente oficial."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-057",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 57,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "El estado de ingresos del Presupuesto de la Junta de Andalucía será elaborado por:",
+    "opciones": {
+      "a": "La Consejería competente en materia de Hacienda.",
+      "b": "El Consejo de Gobierno.",
+      "c": "Las Consejerías y los distintos órganos, instituciones, agencias administrativas, de régimen especial públicas empresariales y consorcios adscritos.",
+      "d": "El Parlamento de Andalucía."
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Norma no incluida en config/leyes.yaml (DL 1/2010 Hacienda Pública de la Junta): referencias vacías; el verificador debe contrastarla con fuente oficial."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-058",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 58,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "Atendiendo a la Ley de Contratos del Sector Público, son contratos de obras aquellos que tienen por objeto uno de los siguientes:",
+    "opciones": {
+      "a": "La ejecución de una obra, aislada o conjuntamente con la redacción del proyecto.",
+      "b": "La conservación y mantenimiento de los elementos construidos.",
+      "c": "La adecuación, reforma y modernización de la obra para adaptarla a las características técnicas y funcionales requeridas.",
+      "d": "La ejecución de una obra completa, entendiendo por ésta la susceptible de ser entregada al uso general."
+    },
+    "correcta": "a",
+    "referencias": [
+      {
+        "norma": "lcsp",
+        "articulo": "13",
+        "apartado": "1",
+        "version_boe": "20171109"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E08"
+      ],
+      "dipucadiz_admin": [
+        "E14"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Comprobada contra fuentes/leyes: coincide con la clave oficial.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: lcsp art. 13.1",
+      "texto_comprobado": "lcsp art. 13.1",
+      "nivel": "normal",
+      "huella": "6a9391a50d055189"
+    },
+    "explicacion": "Art. 13.1.a LCSP: son contratos de obras los que tienen por objeto la ejecución de una obra, aislada o conjuntamente con la redacción del proyecto, o la realización de alguno de los trabajos del Anexo I. Las demás opciones no son los supuestos del art. 13.1."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-059",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 59,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "Atendiendo a la Ley de Contratos del Sector Público, los contratos que tienen por objeto la adquisición, el arrendamiento financiero, el arrendamiento, con o sin opción de compra, de productos o bienes muebles, son:",
+    "opciones": {
+      "a": "Contrato de servicios.",
+      "b": "Contrato de concesión de servicios.",
+      "c": "Contrato de suministros.",
+      "d": "Contrato mixto."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "lcsp",
+        "articulo": "16",
+        "apartado": "1",
+        "version_boe": "20171109"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E08"
+      ],
+      "dipucadiz_admin": [
+        "E14"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Comprobada contra fuentes/leyes: coincide con la clave oficial.",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: lcsp art. 16.1",
+      "texto_comprobado": "lcsp art. 16.1",
+      "nivel": "normal",
+      "huella": "6a8c9015fd420a5c"
+    },
+    "explicacion": "Art. 16.1 LCSP: son contratos de suministro los que tienen por objeto la adquisición, el arrendamiento financiero o el arrendamiento, con o sin opción de compra, de productos o bienes muebles."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-060",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 60,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "La aprobación de los modelos de Pliego de Cláusulas Administrativas que deban regir en la contratación administrativa del SAS, está delegada en:",
+    "opciones": {
+      "a": "La Dirección Gerencia de cada Área de Gestión Sanitaria, Centro de Transfusiones, Hospital o Distrito de Atención Primaria.",
+      "b": "La Dirección General de Gestión Económica y Servicios.",
+      "c": "La Dirección General de Patrimonio de la Junta de Andalucía.",
+      "d": "La Dirección de la Plataforma Logística Sanitaria de cada provincia."
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Norma no incluida en config/leyes.yaml (delegación de competencias en contratación del SAS; verificar vigencia de la resolución): referencias vacías; el verificador debe contrastarla con fuente oficial."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-061",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 61,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "¿De qué se encarga el Sistema Unificado de Recursos (SUR)?",
+    "opciones": {
+      "a": "De la gestión y recaudación de los tributos propios o cedidos de la Administración General del Estado, Comunidades Autónomas y Entidades Locales.",
+      "b": "De la gestión y recaudación de los tributos propios de la Comunidad Autónoma de Andalucía.",
+      "c": "De la gestión, liquidación y recaudación de los tributos propios o cedidos de la Administración General del Estado, Comunidades Autónomas y Entidades Locales, así como de otros ingresos tributarios.",
+      "d": "De la gestión, liquidación y recaudación de los tributos propios o cedidos de la Comunidad Autónoma de Andalucía, así como de otros ingresos no tributarios."
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Norma no incluida en config/leyes.yaml (sistemas corporativos de la Junta (SUR)): referencias vacías; el verificador debe contrastarla con fuente oficial."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-062",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 62,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "El control de la ejecución del presupuesto de gastos en sus distintas fases contables (retención, autorización, disposición, reconocimiento, obligación y pago), se lleva a cabo:",
+    "opciones": {
+      "a": "En GIRO - Módulo Contabilidad y Gestión Presupuestaria.",
+      "b": "En GIRO - Módulo Elaboración Presupuestaria.",
+      "c": "En SUR - Módulo Contable.",
+      "d": "En SUR - Módulo Presupuestario."
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Norma no incluida en config/leyes.yaml (aplicaciones corporativas (GIRO)): referencias vacías; el verificador debe contrastarla con fuente oficial."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-063",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 63,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "Según la aplicación SIGLO, un pedido puede estar en distintos estados. Señale el estado INCORRECTO:",
+    "opciones": {
+      "a": "Pendiente de procesar por compras.",
+      "b": "Con propuesta de compra asignada.",
+      "c": "Sin oferta asociada.",
+      "d": "Recepcionado parcialmente."
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Norma no incluida en config/leyes.yaml (aplicación SIGLO): referencias vacías; el verificador debe contrastarla con fuente oficial."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-064",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 64,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "¿Qué bloque de DIRAYA tiene como función dotar a cada ciudadano de un Número Único de Historia de Salud de Andalucía (NUHSA), al que se vincula toda su información sanitaria?",
+    "opciones": {
+      "a": "MACO.",
+      "b": "GERHONTE.",
+      "c": "Base de Datos de Usuario (BDU).",
+      "d": "SIGLO."
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Norma no incluida en config/leyes.yaml (sistemas DIRAYA): referencias vacías; el verificador debe contrastarla con fuente oficial."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-065",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 65,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "¿Qué trámites se pueden realizar con la tarjeta sanitaria en el Sistema Sanitario Público de Andalucía?",
+    "opciones": {
+      "a": "Acceder a la Historia Clínica Digital del Ciudadano.",
+      "b": "Hacer uso de la receta electrónica y retirar los medicamentos prescritos por el personal sanitario directamente en la farmacia presentando la receta impresa.",
+      "c": "Identificar a los profesionales sanitarios del Sistema Sanitario Público de Andalucía.",
+      "d": "Acceder a las prestaciones sanitarias en todo el ámbito de la Unión Europea, excepto Islandia, Liechtenstein, Noruega y Suiza."
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Norma no incluida en config/leyes.yaml (servicios del SSPA): referencias vacías; el verificador debe contrastarla con fuente oficial."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-066",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 66,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "Si quiero acceder a mi historia de salud electrónica, puedo hacerlo a través de la aplicación:",
+    "opciones": {
+      "a": "Salud Responde.",
+      "b": "ClicSalud+.",
+      "c": "DIRAYA.",
+      "d": "BDU."
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Norma no incluida en config/leyes.yaml (servicios del SAS (ClicSalud+)): referencias vacías; el verificador debe contrastarla con fuente oficial."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-067",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 67,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "El Certificado Electrónico FNMT de Ciudadano, también conocido como Certificado de persona física o de usuario, cuando está próxima su fecha de caducidad, puede renovarse:",
+    "opciones": {
+      "a": "Desde 10 días antes hasta el mismo día.",
+      "b": "Desde 15 días antes hasta el mismo día.",
+      "c": "Desde 30 días antes hasta el mismo día.",
+      "d": "Desde 60 días antes hasta el mismo día."
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E11"
+      ],
+      "dipucadiz_admin": [
+        "E01"
+      ]
+    },
+    "estado": "revisar",
+    "notas": "Norma no incluida en config/leyes.yaml (documentación oficial FNMT: plazo mutable, verificar): referencias vacías; el verificador debe contrastarla con fuente oficial.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "sin fuente: plazo de renovación del certificado FNMT de ciudadano; falta la documentación oficial de la FNMT (dato que puede cambiar).",
+      "texto_comprobado": "sin fuente",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-068",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 68,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "¿Desde qué sección de la Carpeta Ciudadana de la Junta de Andalucía se pueden consultar o solicitar citas para alguno de los organismos relacionados en dicha sección?",
+    "opciones": {
+      "a": "Diraya.",
+      "b": "Mis datos.",
+      "c": "Cit@ción.",
+      "d": "Mi agenda."
+    },
+    "correcta": "d",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [],
+      "dipucadiz_admin": []
+    },
+    "estado": "pendiente",
+    "notas": "Norma no incluida en config/leyes.yaml (Carpeta Ciudadana de la Junta: web mutable, verificar): referencias vacías; el verificador debe contrastarla con fuente oficial."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-069",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 69,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "¿Qué sistema utiliza la Junta de Andalucía para la práctica de las notificaciones electrónicas?",
+    "opciones": {
+      "a": "Notific@.",
+      "b": "Avis@s.",
+      "c": "Cl@ve.",
+      "d": "@firma."
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E11"
+      ],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "Norma no incluida en config/leyes.yaml (Notific@ de la Junta): referencias vacías; el verificador debe contrastarla con fuente oficial.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "sin fuente: sistema Notific@ de la Junta de Andalucía; falta la norma o documentación de la Junta (Decreto 622/2019).",
+      "texto_comprobado": "sin fuente",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-070",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 70,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "¿Cómo se llama el programa dañino que restringe el acceso a determinadas partes o archivos del sistema operativo infectado, y pide un rescate a cambio de quitar esta restricción?",
+    "opciones": {
+      "a": "Botnet o red de bots.",
+      "b": "Backdoors.",
+      "c": "Spyware.",
+      "d": "Ransomware."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "informatica-basica",
+        "articulo": "s138",
+        "version_boe": "20261201"
+      },
+      {
+        "norma": "informatica-basica",
+        "articulo": "s065",
+        "version_boe": "20261201"
+      },
+      {
+        "norma": "informatica-basica",
+        "articulo": "s137",
+        "version_boe": "20261201"
+      },
+      {
+        "norma": "informatica-basica",
+        "articulo": "s155",
+        "version_boe": "20261201"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E14"
+      ],
+      "dipucadiz_admin": [
+        "E27"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Norma no incluida en config/leyes.yaml (informática general): referencias vacías; el verificador debe contrastarla con fuente oficial.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Glosario INCIBE, entrada Ransomware: el ciberdelincuente toma el control del equipo, «secuestra» la información cifrándola y pide un rescate económico a cambio (s138). Botnet (s065), puerta trasera o backdoor (s137) y spyware (s155) tienen definiciones distintas. Clave d única.",
+      "texto_comprobado": "informatica-basica s138, s065, s137 y s155 (glosario INCIBE, versión local 20261201)",
+      "nivel": "normal",
+      "huella": "6474257bcff2d7cd"
+    },
+    "explicacion": "El ransomware secuestra la información del equipo infectado (la cifra o bloquea el acceso) y pide un rescate a cambio de liberarla (glosario INCIBE).",
+    "explicacion_opciones": {
+      "a": "Una botnet es una red de equipos controlados a distancia por un atacante; no pide rescate.",
+      "b": "Una puerta trasera (backdoor) permite acceder a un sistema sin autorización; no pide rescate.",
+      "c": "El spyware recopila información del equipo sin consentimiento; no pide rescate."
+    }
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-071",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 71,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "La parte de un sistema informático o una red informática (hardware, software, o en una combinación de ambos) que está diseñada para bloquear el acceso no autorizado, permitiendo al mismo tiempo comunicaciones autorizadas y que se utiliza con frecuencia para evitar que otros usuarios de internet no autorizados tengan acceso a las redes privadas conectadas a Internet, se denomina:",
+    "opciones": {
+      "a": "Firmware.",
+      "b": "Firewall.",
+      "c": "Ransomware.",
+      "d": "Firewire."
+    },
+    "correcta": "b",
+    "referencias": [
+      {
+        "norma": "informatica-basica",
+        "articulo": "s083",
+        "version_boe": "20261201"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E14"
+      ],
+      "dipucadiz_admin": [
+        "E27"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Norma no incluida en config/leyes.yaml (informática general): referencias vacías; el verificador debe contrastarla con fuente oficial.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Glosario INCIBE, entrada Cortafuegos (sinónimo: Firewall): sistema de software o hardware situado en los límites de una red que permite y limita el tráfico según unas normas, para que las comunicaciones entre la red e Internet sigan la política de seguridad. Clave b; ransomware es malware (s138); firmware y FireWire no son sistemas de seguridad.",
+      "texto_comprobado": "informatica-basica s083 (glosario INCIBE, versión local 20261201)",
+      "nivel": "normal",
+      "huella": "e8c2a917b3faafbc"
+    },
+    "explicacion": "El cortafuegos o firewall es un sistema de software o hardware situado en los límites de una red que permite o bloquea el tráfico según unas normas de seguridad (glosario INCIBE).",
+    "explicacion_opciones": {
+      "a": "El firmware es el software interno de un dispositivo, no un sistema para bloquear accesos; ese es el firewall.",
+      "c": "El ransomware es un programa malicioso que pide un rescate, no una protección.",
+      "d": "FireWire es un tipo de conexión de dispositivos, no un sistema de seguridad: la respuesta es firewall."
+    }
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-072",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 72,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "¿Identifica LibreOffice Calc los errores ortográficos de forma automática?",
+    "opciones": {
+      "a": "Sí, subrayándolo con una línea de ondas de color rojo.",
+      "b": "Sí, subrayándolo con una línea continua de color rojo.",
+      "c": "Sí, rodeando la palabra con un círculo de color rojo.",
+      "d": "No."
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E14"
+      ],
+      "dipucadiz_admin": [
+        "E27"
+      ]
+    },
+    "estado": "revisar",
+    "notas": "Norma no incluida en config/leyes.yaml (LibreOffice Calc: ayuda oficial del fabricante, comprobar versión): referencias vacías; el verificador debe contrastarla con fuente oficial.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "sin fuente: falta la ayuda oficial de LibreOffice Calc (revisión ortográfica automática).",
+      "texto_comprobado": "sin fuente",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-073",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 73,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "¿Qué es una interfaz gráfica de usuario?",
+    "opciones": {
+      "a": "Es el medio que permite comunicarse a la UCP con la RAM.",
+      "b": "Es un programa informático que proporciona un entorno visual sencillo que permite la comunicación con el sistema operativo de un ordenador.",
+      "c": "Es un programa informático que permite ocultar determinadas gráficas.",
+      "d": "Es el bus de comunicación de la placa gráfica."
+    },
+    "correcta": "b",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E14"
+      ],
+      "dipucadiz_admin": [
+        "E27"
+      ]
+    },
+    "estado": "revisar",
+    "notas": "Norma no incluida en config/leyes.yaml (informática general): referencias vacías; el verificador debe contrastarla con fuente oficial.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "sin fuente: interfaz gráfica de usuario; no hay documentación oficial en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-074",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 74,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "¿Cuál de las siguientes opciones corresponde con una herramienta o entorno para compartir recursos de la denominada web social (o web 2.0)?",
+    "opciones": {
+      "a": "ExFat 2.0 Social Media.",
+      "b": "NTFS WS box.",
+      "c": "Youtube.",
+      "d": "Fat32 drive."
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E14"
+      ],
+      "dipucadiz_admin": [
+        "E27"
+      ]
+    },
+    "estado": "revisar",
+    "notas": "Norma no incluida en config/leyes.yaml (informática general): referencias vacías; el verificador debe contrastarla con fuente oficial.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "sin fuente: web 2.0; no hay documentación oficial en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-075",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 75,
+      "reserva": false,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "En informática, un sitio diseñado para que grupos de usuarios puedan crear páginas sencillas y vincularlas entre sí para capturar y compartir ideas rápidamente se denomina:",
+    "opciones": {
+      "a": "Wiki.",
+      "b": "Cookie.",
+      "c": "Servidor web.",
+      "d": "URL."
+    },
+    "correcta": "a",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E14"
+      ],
+      "dipucadiz_admin": [
+        "E27"
+      ]
+    },
+    "estado": "revisar",
+    "notas": "Norma no incluida en config/leyes.yaml (informática general): referencias vacías; el verificador debe contrastarla con fuente oficial.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "sin fuente: wiki; no hay documentación oficial en fuentes/local.",
+      "texto_comprobado": "sin fuente",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-R151",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 151,
+      "reserva": true,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "Según el Decreto 622/2019, de 29 de diciembre, de administración electrónica, simplificación de procedimientos y racionalización organizativa de la Junta de Andalucía, respecto a los puntos de acceso electrónico implementados por la Administración de la Junta de Andalucía pueden ser de los siguientes tipos:",
+    "opciones": {
+      "a": "Sedes electrónicas.",
+      "b": "Ventana electrónica.",
+      "c": "Las respuestas A) y D) con correctas.",
+      "d": "Portales de internet específicos."
+    },
+    "correcta": "c",
+    "referencias": [],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E11"
+      ],
+      "dipucadiz_admin": []
+    },
+    "estado": "revisar",
+    "notas": "Norma no incluida en config/leyes.yaml (Decreto 622/2019; verificar vigencia): referencias vacías; el verificador debe contrastarla con fuente oficial. Erratas del original conservadas: 'con correctas' en lugar de 'son correctas'.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "escalar",
+      "motivo": "sin fuente: falta el Decreto 622/2019 de la Junta de Andalucía (puntos de acceso electrónico).",
+      "texto_comprobado": "sin fuente",
+      "nivel": "experto"
+    }
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-R152",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 152,
+      "reserva": true,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "Según la Ley 39/2015, ¿qué actos dictados por la Administración deberán ser motivados?",
+    "opciones": {
+      "a": "Los acuerdos de aplicación de la tramitación de emergencia.",
+      "b": "Los actos por los que se admitan pruebas propuestas por los interesados.",
+      "c": "Los actos que resuelvan procedimientos de arbitraje.",
+      "d": "Las respuestas A) y C) son correctas."
+    },
+    "correcta": "c",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "35",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E05"
+      ],
+      "dipucadiz_admin": [
+        "E02"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Preguntas de reserva con clave en la plantilla definitiva. Referencia Ley 39/2015 art. 35 (motivación); la opción A) y C) deben comprobarse contra el artículo completo (no comprobado).",
+    "verificacion": {
+      "fecha": "2026-11-30",
+      "resultado": "verificada",
+      "motivo": "Clave oficial confirmada con el texto vigente: ley39-2015 art. 35.1",
+      "texto_comprobado": "ley39-2015 art. 35.1",
+      "nivel": "normal",
+      "huella": "018d852b01aa3656"
+    },
+    "explicacion": "Art. 35.1.b LPAC: deben motivarse los actos que resuelvan procedimientos de revisión de oficio, recursos administrativos y procedimientos de arbitraje. La tramitación de emergencia no está en el art. 35 (sí la de urgencia) y la admisión de pruebas no se motiva (solo el rechazo, 35.1.f)."
+  },
+  {
+    "id": "OF-SAS-AUX-2025-E1-R153",
+    "origen": "oficial",
+    "fuente": {
+      "organismo": "Servicio Andaluz de Salud",
+      "plaza": "Auxiliar Administrativo/a",
+      "anio": 2025,
+      "ejercicio": 1,
+      "numero": 153,
+      "reserva": true,
+      "url": "https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/sites/default/files/sincfiles/wsas-media-mediafile_sasdocumento/2025/AUXILIAR%20ADMINISTRATIVO-A%20LIBRE-PI.pdf",
+      "archivo": "sas_aux_2025_examen.pdf",
+      "plantilla": "definitiva",
+      "ejercicio_descripcion": "Cuestionario teórico-práctico, prueba única, acceso libre: 75 preguntas (1-75) + 3 de reserva (151-153). Plantilla DEFINITIVA de acceso libre (27/01/2026). El mismo PDF contiene además el cuadernillo de promoción interna, no extraído (sin plantilla propia)."
+    },
+    "enunciado": "Un documento firmado en el portafirmas de la Junta de Andalucía, genera electrónicamente un código que permite contrastar la integridad y autenticidad accediendo por medios telemáticos al documento. Dicho código se denomina:",
+    "opciones": {
+      "a": "Código not@rio.",
+      "b": "Código único de seguridad.",
+      "c": "Código @firma.",
+      "d": "Código seguro de verificación."
+    },
+    "correcta": "d",
+    "referencias": [
+      {
+        "norma": "ley40-2015",
+        "articulo": "42",
+        "apartado": "b",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E11"
+      ],
+      "dipucadiz_admin": [
+        "E01"
+      ]
+    },
+    "estado": "verificada",
+    "notas": "Norma no incluida en config/leyes.yaml (procedimiento de firma electrónica de la Junta de Andalucía): referencias vacías; el verificador debe contrastarla con fuente oficial.",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 42.b Ley 40/2015: el código seguro de verificación permite «en todo caso la comprobación de la integridad del documento mediante el acceso a la sede electrónica». Las demás opciones no son figuras legales (not@rio y @firma son plataformas; «código único de seguridad» no existe en la ley). Única respuesta defendible aunque el enunciado se refiera al portafirmas de la Junta.",
+      "texto_comprobado": "ley40-2015 art. 42.b (versión 20151002)",
+      "nivel": "experto",
+      "huella": "2215162fcec88c93"
+    },
+    "explicacion": "El código que permite contrastar la integridad y autenticidad de un documento firmado accediendo a la sede electrónica es el código seguro de verificación (CSV), sistema de firma previsto en el art. 42.b) de la Ley 40/2015."
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "id": "GEN-EJEMPLO-E03-001",
+    "origen": "generada",
+    "enunciado": "Según el artículo 30 de la Ley 39/2015, cuando los plazos se señalen por días, se entiende que estos son:",
+    "opciones": {
+      "a": "Naturales, salvo que por ley se disponga otro cómputo.",
+      "b": "Hábiles, excluyéndose del cómputo los sábados, los domingos y los declarados festivos, salvo que por ley o Derecho de la Unión Europea se disponga otro cómputo.",
+      "c": "Hábiles, excluyéndose solo los domingos y los declarados festivos.",
+      "d": "Naturales cuando el plazo sea inferior a diez días y hábiles en el resto de casos."
+    },
+    "correcta": "b",
+    "explicacion": "EJEMPLO DE FORMATO (no verificado). El art. 30.2 establece que los plazos por días son hábiles y excluye sábados, domingos y festivos. a) invierte la regla; c) olvida los sábados (redacción anterior a la Ley 39/2015); d) es una distinción que no existe en la ley.",
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "30",
+        "apartado": "2",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E03"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "pendiente",
+    "notas": "Archivo de ejemplo del formato. Bórralo cuando haya preguntas reales.",
+    "generacion": {
+      "agente": "ejemplo",
+      "modelo": "-",
+      "fecha": "2026-11-30"
+    },
+    "explicacion_opciones": {
+      "a": "Invierte la regla: por días son hábiles, no naturales.",
+      "c": "Es la redacción de la Ley 30/1992, que no excluía los sábados.",
+      "d": "La ley no distingue según la duración del plazo."
+    }
+  }
+]

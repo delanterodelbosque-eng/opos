@@ -1,0 +1,406 @@
+[
+ {
+  "id": "OF-UCA-AUX-2021-E1-001",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave c contrastada con el texto vigente; los distractores contradicen el artículo.",
+   "texto_comprobado": "ce art. 25 (versión 19781229)"
+  },
+  "explicacion": "CE art. 25.2: las penas privativas de libertad y las medidas de seguridad estarán orientadas hacia la reeducación y reinserción social."
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-002",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave d contrastada con el texto vigente; los distractores contradicen el artículo.",
+   "texto_comprobado": "ce art. 3 (versión 19781229)"
+  },
+  "explicacion": "CE art. 3.1: todos los españoles tienen el deber de conocer el castellano y el derecho a usarlo; no existe deber de usarlo."
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-003",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave c contrastada con el texto vigente; los distractores contradicen el artículo.",
+   "texto_comprobado": "ce art. 7 (versión 19781229)"
+  },
+  "explicacion": "CE art. 7: la estructura interna y el funcionamiento de sindicatos y asociaciones empresariales deberán ser democráticos."
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-004",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave b contrastada con el texto vigente; los distractores contradicen el artículo.",
+   "texto_comprobado": "ce art. 11 (versión 19781229)"
+  },
+  "explicacion": "CE art. 11.1: la nacionalidad española se adquiere, se conserva y se pierde de acuerdo con lo establecido por la ley."
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-005",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave c contrastada con el texto vigente; los distractores contradicen el artículo.",
+   "texto_comprobado": "ce art. 58 (versión 19781229)"
+  },
+  "explicacion": "CE art. 58: la Reina consorte o el consorte de la Reina no podrán asumir funciones constitucionales, salvo lo dispuesto para la Regencia."
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-006",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave a contrastada con el texto vigente; los distractores contradicen el artículo.",
+   "texto_comprobado": "ce art. 67 (versión 19781229)"
+  },
+  "explicacion": "CE art. 67.1: nadie podrá ser miembro de las dos Cámaras simultáneamente, ni acumular el acta de una Asamblea de Comunidad Autónoma con la de Diputado al Congreso."
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-007",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave b contrastada con el texto vigente; los distractores contradicen el artículo.",
+   "texto_comprobado": "ce art. 69 (versión 20260520)"
+  },
+  "explicacion": "CE art. 69.1: el Senado es la Cámara de representación territorial."
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-008",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave d contrastada con el texto vigente; los distractores contradicen el artículo.",
+   "texto_comprobado": "ce art. 103 (versión 19781229)"
+  },
+  "explicacion": "CE art. 103.3: la ley regulará el estatuto de los funcionarios públicos, el acceso a la función pública, la sindicación, las incompatibilidades y las garantías de imparcialidad."
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-009",
+  "verificacion": {
+   "resultado": "rechazada",
+   "motivo": "Opción d fusionada en la c por error de parseo ('c) Tres quintos de los Diputados' dentro de c): la pregunta queda con 3 opciones y una corrupta. La clave a (CE art. 112: mayoría simple) es correcta. Reimportar con las cuatro opciones separadas.",
+   "texto_comprobado": "ce art. 112 (versión 19781229)"
+  }
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-010",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave a contrastada con el texto vigente; los distractores contradicen el artículo.",
+   "texto_comprobado": "ce art. 119 (versión 19781229)"
+  },
+  "explicacion": "CE art. 119: la justicia será gratuita cuando lo disponga la ley y, en todo caso, para quienes acrediten insuficiencia de recursos para litigar."
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-011",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave c contrastada con el texto vigente; los distractores contradicen el artículo.",
+   "texto_comprobado": "ce art. 147 (versión 19781229)"
+  },
+  "explicacion": "CE art. 147.3: la reforma de los Estatutos requerirá, en todo caso, la aprobación por las Cortes Generales mediante ley orgánica."
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-014",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave c contrastada con el texto vigente; los distractores contradicen el artículo.",
+   "texto_comprobado": "eaa art. 53 (versión 20070320)"
+  },
+  "explicacion": "Estatuto de Autonomía de Andalucía art. 53.1.e): es competencia exclusiva de la Comunidad el marco jurídico de los títulos propios de las universidades. La elección del Rector y los reglamentos departamentales no figuran en ese apartado, y el acceso es coordinación (art. 53.1.d), no gestión."
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-015",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave a contrastada con el texto vigente; los distractores contradicen el artículo.",
+   "texto_comprobado": "lo3-2007 art. 5 (versión 20070323)"
+  },
+  "explicacion": "LO 3/2007 art. 5, párrafo segundo: no es discriminación la diferencia de trato cuando la característica sea un requisito profesional esencial y determinante y el objetivo sea legítimo y el requisito proporcionado."
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-016",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave b contrastada con el texto vigente; los distractores contradicen el artículo.",
+   "texto_comprobado": "lo3-2007 art. 6 (versión 20070323)"
+  },
+  "explicacion": "LO 3/2007 art. 6: la discriminación por razón de sexo puede ser directa (apartado 1) o indirecta (apartado 2)."
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-017",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave a contrastada con el texto vigente; los distractores contradicen el artículo.",
+   "texto_comprobado": "lo3-2007 art. 13 (versión 20070323)"
+  },
+  "explicacion": "LO 3/2007 art. 13.1: si la parte actora alega actuaciones discriminatorias por razón de sexo, corresponde a la persona demandada probar la ausencia de discriminación y la proporcionalidad de las medidas. El apartado 2 excluye los procesos penales."
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-018",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave a contrastada con el texto vigente; los distractores contradicen el artículo.",
+   "texto_comprobado": "lopdgdd art. 6 (versión 20181206)"
+  },
+  "explicacion": "LOPDGDD art. 6.1: consentimiento del afectado es toda manifestación de voluntad libre, específica, informada e inequívoca, mediante declaración o clara acción afirmativa."
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-019",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave b contrastada con el texto vigente; los distractores contradicen el artículo.",
+   "texto_comprobado": "lopdgdd art. 7 (versión 20181206)"
+  },
+  "explicacion": "LOPDGDD art. 7.1: el tratamiento de datos de un menor solo puede fundarse en su consentimiento cuando sea mayor de catorce años."
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-020",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave c contrastada con el texto vigente; los distractores contradicen el artículo.",
+   "texto_comprobado": "lopdgdd art. 12 (versión 20181206)"
+  },
+  "explicacion": "LOPDGDD art. 12.2: el responsable debe informar sobre los medios para ejercer los derechos, y el ejercicio no puede denegarse por el solo motivo de optar el afectado por otro medio."
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-021",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave a contrastada con el texto vigente; los distractores contradicen el artículo.",
+   "texto_comprobado": "lopdgdd art. 13 (versión 20181206); lopdgdd art. 14 (versión 20181206)"
+  },
+  "explicacion": "LOPDGDD arts. 13 y 14: entre los derechos del Capítulo II están el de acceso (art. 13) y el de rectificación (art. 14)."
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-022",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave c contrastada con el texto vigente; los distractores contradicen el artículo.",
+   "texto_comprobado": "ley40-2015 art. 1 (versión 20151002)"
+  },
+  "explicacion": "Ley 40/2015 art. 1: regula las bases del régimen jurídico de las Administraciones Públicas, los principios de responsabilidad y potestad sancionadora y la organización y funcionamiento de la AGE y de su sector público institucional."
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-023",
+  "clasificacion": {
+   "referencias": [
+    {
+     "norma": "ley40-2015",
+     "articulo": "2",
+     "apartado": "3"
+    }
+   ]
+  }
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-023",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave b contrastada con el texto vigente; los distractores contradicen el artículo. Referencia corregida de art. 3 a art. 2.3 (Ley 40/2015).",
+   "texto_comprobado": "ley40-2015 art. 2 (versión 20151002)"
+  },
+  "explicacion": "Ley 40/2015 art. 2.3 (la pregunta cita el art. 3 por error): son Administraciones Públicas la AGE, las de las Comunidades Autónomas, las Entidades Locales y los organismos públicos y entidades de derecho público del art. 2.2.a)."
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-024",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave d contrastada con el texto vigente; los distractores contradicen el artículo.",
+   "texto_comprobado": "ley40-2015 art. 11 (versión 20151002)"
+  },
+  "explicacion": "Ley 40/2015 art. 11.1: las actividades materiales o técnicas pueden encomendarse a otros órganos o Entidades de Derecho Público de la misma o de distinta Administración, por razones de eficacia o falta de medios técnicos."
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-025",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave b contrastada con el texto vigente; los distractores contradicen el artículo.",
+   "texto_comprobado": "ley40-2015 art. 24 (versión 20151002)"
+  },
+  "explicacion": "Ley 40/2015 art. 24.4: si el recusado niega la causa, el superior resuelve en el plazo de tres días."
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-026",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave c contrastada con el texto vigente; los distractores contradicen el artículo.",
+   "texto_comprobado": "ley40-2015 art. 38 (versión 20151002)"
+  },
+  "explicacion": "Ley 40/2015 art. 38.3: cada Administración Pública determinará las condiciones e instrumentos de creación de sus sedes electrónicas."
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-027",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave d contrastada con el texto vigente; los distractores contradicen el artículo. Art. 10 TREBEP reformado por Ley 20/2021 (posterior al examen), sin efecto en la clave.",
+   "texto_comprobado": "ley40-2015 art. 38 (versión 20151002)"
+  },
+  "explicacion": "Ley 40/2015 art. 38.1: la sede electrónica es aquella dirección electrónica, disponible para los ciudadanos a través de redes de telecomunicaciones, cuya titularidad corresponde a una Administración Pública o a organismos públicos o entidades de Derecho Público en el ejercicio de sus competencias."
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-028",
+  "verificacion": {
+   "resultado": "rechazada",
+   "motivo": "Opciones c y d fusionadas con texto residual ('Estado, en los términos...'): falta la opción d y la c está corrupta. La clave a es correcta con ley40-2015 art. 42. Reimportar con opciones limpias.",
+   "texto_comprobado": "ley40-2015 art. 42 (versión 20151002)"
+  }
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-029",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave c contrastada con el texto vigente; los distractores contradicen el artículo.",
+   "texto_comprobado": "ley40-2015 art. 46 (versión 20151002)"
+  },
+  "explicacion": "Ley 40/2015 art. 46.2: deben conservarse en soporte electrónico los documentos electrónicos que contengan actos administrativos que afecten a derechos o intereses de los particulares."
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-030",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave b contrastada con el texto vigente; los distractores contradicen el artículo.",
+   "texto_comprobado": "ley39-2015 art. 4 (versión 20151002)"
+  },
+  "explicacion": "Ley 39/2015 art. 4.1.b): son interesados quienes, sin haber iniciado el procedimiento, tengan derechos que puedan resultar afectados por la decisión que se adopte."
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-031",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "La opción a ('Las entidades con personalidad.') está truncada y es defendible: el art. 14.2.a) obliga a las personas jurídicas y el b) a las entidades sin personalidad jurídica. La clave c es correcta (art. 14.2.e) pero hay riesgo de doble respuesta.",
+   "texto_comprobado": "ley39-2015 art. 14 (versión 20151002)"
+  }
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-032",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave b contrastada con el texto vigente; los distractores contradicen el artículo.",
+   "texto_comprobado": "ley39-2015 art. 21 (versión 20151002)"
+  },
+  "explicacion": "Ley 39/2015 art. 21.3: si la norma reguladora no fija plazo máximo, este es de tres meses, no de seis; por eso la opción b es la incorrecta."
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-033",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave b contrastada con el texto vigente; los distractores contradicen el artículo.",
+   "texto_comprobado": "ley39-2015 art. 37 (versión 20151002)"
+  },
+  "explicacion": "Ley 39/2015 art. 37.1: las resoluciones de carácter particular no pueden vulnerar una disposición de carácter general, aunque procedan de un órgano de igual o superior jerarquía."
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-034",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave a contrastada con el texto vigente; los distractores contradicen el artículo.",
+   "texto_comprobado": "ley39-2015 art. 39 (versión 20151002)"
+  },
+  "explicacion": "Ley 39/2015 art. 39.3: excepcionalmente puede otorgarse eficacia retroactiva si se sustituyen actos anulados o se producen efectos favorables, siempre que los supuestos de hecho existieran ya y no se lesionen derechos de terceros."
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-035",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave c contrastada con el texto vigente; los distractores contradicen el artículo.",
+   "texto_comprobado": "ley39-2015 art. 40 (versión 20151002)"
+  },
+  "explicacion": "Ley 39/2015 art. 40.3: la notificación con el texto íntegro que omita otros requisitos surte efecto desde que el interesado realiza actuaciones que supongan conocimiento del acto o interpone recurso."
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-036",
+  "verificacion": {
+   "resultado": "escalar",
+   "motivo": "El art. 43.2 dice 'diez días naturales desde la puesta a disposición' (opción a, literal). La opción c añade 'contados a partir del día siguiente', que coincide con el cómputo del art. 30.4: dos opciones defendibles. Clave oficial a.",
+   "texto_comprobado": "ley39-2015 art. 43 (versión 20151002)"
+  }
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-037",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave a contrastada con el texto vigente; los distractores contradicen el artículo.",
+   "texto_comprobado": "ley39-2015 art. 68 (versión 20151002)"
+  },
+  "explicacion": "Ley 39/2015 art. 68.2: salvo en procedimientos selectivos o de concurrencia competitiva, el plazo de subsanación puede ampliarse prudencialmente hasta cinco días."
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-038",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave b contrastada con el texto vigente; los distractores contradicen el artículo.",
+   "texto_comprobado": "ley39-2015 art. 80 (versión 20151002)"
+  },
+  "explicacion": "Ley 39/2015 art. 80.2: los informes se emiten por medios electrónicos en el plazo de diez días, salvo que una disposición o los plazos del procedimiento exijan otro mayor o menor. Por defecto son facultativos y no vinculantes (art. 80.1)."
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-039",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave c contrastada con el texto vigente; los distractores contradicen el artículo.",
+   "texto_comprobado": "ley39-2015 art. 77 (versión 20220713)"
+  },
+  "explicacion": "Ley 39/2015 art. 77.2: el periodo de prueba no será superior a treinta días ni inferior a diez."
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-040",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave a contrastada con el texto vigente; los distractores contradicen el artículo.",
+   "texto_comprobado": "ley39-2015 art. 106 (versión 20151002)"
+  },
+  "explicacion": "Ley 39/2015 art. 106.1: la declaración de oficio de nulidad exige dictamen favorable del Consejo de Estado u órgano consultivo equivalente. La lesividad (art. 107) se refiere a actos anulables (art. 48), con caducidad a los seis meses."
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-041",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave b contrastada con el texto vigente; los distractores contradicen el artículo.",
+   "texto_comprobado": "ley39-2015 art. 112 (versión 20151002)"
+  },
+  "explicacion": "Ley 39/2015 art. 112.1: contra las resoluciones y los actos de trámite cualificados caben los recursos de alzada y potestativo de reposición, fundados en los motivos de nulidad o anulabilidad de los arts. 47 y 48. Contra disposiciones generales no cabe recurso administrativo (art. 112.3)."
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-042",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave c contrastada con el texto vigente; los distractores contradicen el artículo.",
+   "texto_comprobado": "ley39-2015 art. 121 (versión 20151002)"
+  },
+  "explicacion": "Ley 39/2015 art. 121.2: el órgano que dictó el acto remite el recurso al competente en el plazo de diez días, no de quince."
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-043",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave c contrastada con el texto vigente; los distractores contradicen el artículo.",
+   "texto_comprobado": "ley39-2015 art. 122 (versión 20151002)"
+  },
+  "explicacion": "Ley 39/2015 art. 122.2: el plazo máximo para dictar y notificar la resolución del recurso de alzada es de tres meses; transcurrido, puede entenderse desestimado. Si el acto es expreso, el plazo para recurrir es de un mes (art. 122.1)."
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-044",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave c contrastada con el texto vigente; los distractores contradicen el artículo.",
+   "texto_comprobado": "trebep art. 8 (versión 20151031)"
+  },
+  "explicacion": "TREBEP art. 8.2.c): el personal laboral puede ser fijo, por tiempo indefinido o temporal."
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-045",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave a contrastada con el texto vigente; los distractores contradicen el artículo.",
+   "texto_comprobado": "trebep art. 12 (versión 20151031)"
+  },
+  "explicacion": "TREBEP art. 12.4: la condición de personal eventual no podrá constituir mérito para el acceso a la función pública ni para la promoción interna."
+ },
+ {
+  "id": "OF-UCA-AUX-2021-E1-046",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Clave b contrastada con el texto vigente; los distractores contradicen el artículo.",
+   "texto_comprobado": "trebep art. 12 (versión 20151031)"
+  },
+  "explicacion": "TREBEP art. 12.3: el nombramiento y cese del personal eventual son libres, y el cese tiene lugar en todo caso cuando cesa la autoridad a la que se presta la función de confianza."
+ }
+]
