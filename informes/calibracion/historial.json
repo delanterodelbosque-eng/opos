@@ -1,0 +1,9 @@
+[
+  {
+    "fecha": "2026-12-01",
+    "aciertos": 54,
+    "total": 60,
+    "tasa": 0.9,
+    "fallos_seguridad_alta": 0
+  }
+]

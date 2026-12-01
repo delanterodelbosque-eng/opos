@@ -1,0 +1,205 @@
+{
+  "generado": "2026-12-01T14:46:25",
+  "articulos": {
+    "ofimatica-libreoffice-calc:s031": {
+      "norma": "ofimatica-libreoffice-calc",
+      "norma_nombre": "LibreOffice Calc · ayuda oficial (español)",
+      "titulo": "Apartado 31. Referencia absoluta",
+      "texto": "En oposición a las referencias relativas existen las referencias absolutas que se escriben de la siguiente forma: $A$1:$B$2. Delante de cada dato usado como absoluto deberá figurar el signo del dólar.\nLibreOffice puede convertir la referencia actual, en la que está posicionado el cursor en la línea de entrada, de relativa a absoluta y viceversa pulsandoF4. Si comienza con una dirección relativa como A1, la primera vez que pulsa esta combinación de teclas, tanto la fila como la columna se configuran como referencias absolutas ($A$1). La segunda vez, solo la fila (A$1), y la tercera vez, solo la columna ($A1). Si pulsa una vez más, las referencias de columnas y filas vuelven a ser relativas (A1)\nLibreOffice Calc le muestra de manera esquemática las referencias a una fórmula. Si pulsa p.ej. en una celda sobre la fórmula =SUMA(A1:C5;D15:D24), ambas áreas referenciadas se destacarán en color. La parte de la fórmula «A1:C5» puede, p. ej., aparecer en azul, y el intervalo de celdas referenciado en el mismo tono de azul. La siguiente parte de la fórmula, «D15:D24» puede aparecer marcada de forma semejante en rojo.",
+      "version": "20261201",
+      "url": null,
+      "examenes": 1,
+      "ultimo_examen": 2026
+    },
+    "ofimatica-libreoffice-calc:s014": {
+      "norma": "ofimatica-libreoffice-calc",
+      "norma_nombre": "LibreOffice Calc · ayuda oficial (español)",
+      "titulo": "Apartado 14. Otras teclas utilizadas en hojas de cálculo",
+      "texto": "Efecto\nAtajos de teclado\nCon una celda seleccionada, presione F2 para abrir el contenido de la celda para su edición. Si la celda contiene una fórmula, use las teclas de flecha para navegar por la hoja e ingresar fácilmente direcciones del intervalo en la fórmula.\nPresione F2 nuevamente para activar el uso de las teclas de flecha para mover el cursor en el texto de la fórmula.\nCada uso adicional del atajo F2 cambia entre los dos estados descritos anteriormente.\nAlgunos diálogos tienen campos de entrada con un botón Reducir. Al presionar F2 con el cursor dentro de dicho campo, se ejecuta la orden Reducir.\nF2\nReorganiza las referencias relativas o absolutas (por ejemplo, A1, $A$1, $A1, A$1) en el campo de entrada.\nF4\nRevisa la ortografía de la hoja actual.\nF7\nAbre el diccionario de sinónimos si la celda actual contiene texto.\n⌘F7Ctrl + F7\nDestaca las celdas que contienen valores.\n⌘F8Ctrl + F8\nRecalcula cambios de las formulas en las hojas actuales.\nF9\nRecalcula todas las formulas en todas las hojas.\n⌘Ctrl + F9\nActualiza el gráfico seleccionado.\n⌘Ctrl + F9\nCrea una plantilla de documento.\nMayús + F11\nActualiza las plantillas.\n⇧⌘F11Mayús + Ctrl + F11\nAgrupa el intervalo de datos seleccionado.\nF12\nDesagrupa el área de datos seleccionada.\n⌘Ctrl + F12",
+      "version": "20261201",
+      "url": null,
+      "examenes": 1,
+      "ultimo_examen": 2026
+    },
+    "ofimatica-libreoffice-calc:s027": {
+      "norma": "ofimatica-libreoffice-calc",
+      "norma_nombre": "LibreOffice Calc · ayuda oficial (español)",
+      "titulo": "Apartado 27. Referencias a celdas",
+      "texto": "Una celda individual se identifica completamente por la hoja a la que pertenece, el identificador de columna (letra) ubicado en la parte superior de las columnas y un identificador de fila (número) que se encuentra en el lado izquierdo de la hoja de cálculo. En las hojas de cálculo leídas de izquierda a derecha, la referencia completa de la celda superior izquierda de la hoja es Hoja.A1.",
+      "version": "20261201",
+      "url": null,
+      "examenes": 1,
+      "ultimo_examen": 2026
+    },
+    "ofimatica-libreoffice-calc:s496": {
+      "norma": "ofimatica-libreoffice-calc",
+      "norma_nombre": "LibreOffice Calc · ayuda oficial (español)",
+      "titulo": "Apartado 496. Ejemplo",
+      "texto": "=HOJA(Hoja2.A1) devuelve 2 si la Hoja2 es la segunda hoja en el documento de hoja de cálculo.\n=HOJA(\"Hoja3\") devuelve 3 si la Hoja3 es la tercera hoja en el documento de hoja de cálculo.",
+      "version": "20261201",
+      "url": null,
+      "examenes": 1,
+      "ultimo_examen": 2026
+    },
+    "ofimatica-libreoffice-calc:s045": {
+      "norma": "ofimatica-libreoffice-calc",
+      "norma_nombre": "LibreOffice Calc · ayuda oficial (español)",
+      "titulo": "Apartado 45. SUMA",
+      "texto": "Suma un conjunto de números.",
+      "version": "20261201",
+      "url": null,
+      "examenes": 1,
+      "ultimo_examen": 2026
+    },
+    "ofimatica-libreoffice-calc:s037": {
+      "norma": "ofimatica-libreoffice-calc",
+      "norma_nombre": "LibreOffice Calc · ayuda oficial (español)",
+      "titulo": "Apartado 37. Combinar celdas",
+      "texto": "Se pueden producir errores de cálculo al combinar celdas con fórmulas.\nPara acceder a esta orden…\nPulse y arrastre para seleccionar las celdas que desea combinar y luego realice una de las siguientes acciones:\nPulse, en la barra de herramientas Formato, en:\nCombinar celdas\nO bien, pulse con el botón secundario del ratón sobre la selección para abrir el menú contextual y seleccione Combinar celdas.Si en su lugar ve Separar celdas, la selección contiene celdas combinadas que no pueden combinarse más.\nO bien, en la barra lateral Propiedades, marque la casilla Combinar celdas.\nO bien, elija Formato ▸ Combinar y separar celdas ▸ Combinar celdas\nO bien, elija Formato ▸ Combinar y separar celdas ▸ Combinar y centrar celdas\nSe fusionarán las celdas y el contenido se centrará en la celda fusionada resultante.\nNo es posible combinar nuevamente las celdas sin primero separarlas.\nLa combinación de una selección de celdas que incluye parcialmente las celdas combinadas es generalmente posible conSeparar Celdasseguido porCombinar Celdassin alterar la selección inicial. El resultado dependerá en gran medida de las elecciones anteriores al combinar celdas realizadas por elCuadro de dialogo y Combinar Celdasopciones que se describen a continuación.\nNo se admite la selección múltiple, es decir, la selección debe ser rectangular.\nLa celda combinada recibe el nombre y el contenido de la primera celda de selección.\nSi más de una celda a combinar tiene contenido, se abre el diálogo Combinar celdas.",
+      "version": "20261201",
+      "url": null,
+      "examenes": 1,
+      "ultimo_examen": 2026
+    },
+    "ofimatica-libreoffice-calc:s038": {
+      "norma": "ofimatica-libreoffice-calc",
+      "norma_nombre": "LibreOffice Calc · ayuda oficial (español)",
+      "titulo": "Apartado 38. Opciones del diálogo Combinar celdas",
+      "texto": "Hay tres opciones disponibles:\nMover el contenido de las celdas ocultas a la primera celda. El contenido de las celdas ocultas se concatena en la primera celda y las celdas ocultas se vacían; se actualizan los resultados de todas aquellas fórmulas que hagan referencia a las celdas ocultas o a la primera celda.\nMantener el contenido de las celdas ocultas. El contenido de las celdas ocultas se conserva; los resultados de cualesquier fórmulas que hagan referencia a las celdas ocultas no se modificará.\nVaciar el contenido de las celdas ocultas. Se suprime el contenido de las celdas ocultas y se actualizan los resultados de cualesquier fórmulas que hagan referencia a las celdas ocultas.",
+      "version": "20261201",
+      "url": null,
+      "examenes": 1,
+      "ultimo_examen": 2026
+    },
+    "ofimatica-libreoffice-calc:s015": {
+      "norma": "ofimatica-libreoffice-calc",
+      "norma_nombre": "LibreOffice Calc · ayuda oficial (español)",
+      "titulo": "Apartado 15. Formato numérico a través de atajos de teclado",
+      "texto": "Los siguientes formatos de celda se pueden aplicar desde el teclado:\nEfecto\nAtajos de teclado (no en el teclado numérico)\nAbrir el diálogo Formato de celdas\n⌘Ctrl+1\nDos decimales, separador de miles\n⌘Ctrl+Mayús+1\nFormato exponencial estándar\n⌘Ctrl+Mayús+2\nFormato de fecha estándar\n⌘Ctrl+Mayús+3\nFormato monetario estándar\n⌘Ctrl+Mayús+4\nFormato porcentual estándar (con dos decimales)\n⌘Ctrl+Mayús+5\nFormato predeterminado\n⌘Ctrl+Mayús+6",
+      "version": "20261201",
+      "url": null,
+      "examenes": 1,
+      "ultimo_examen": 2026
+    },
+    "ofimatica-libreoffice-calc:s066": {
+      "norma": "ofimatica-libreoffice-calc",
+      "norma_nombre": "LibreOffice Calc · ayuda oficial (español)",
+      "titulo": "Apartado 66. Sintaxis",
+      "texto": "ALEATORIO.ENTRE (menor; mayor)\nDevuelve un entero de números aleatorios entre enterosInferior y Superior (ambos inclusive).\nEsta función produce un número aleatorio nuevo cada vez que Calc hace un recálculo. Para forzar un recálculo manual en Calc, oprima F9.\nPara generar números aleatorios que nunca se recalculen, copie aquellas celdas que contengan esta función y use Editar ▸ Pegado especial (con Pegar todo y Fórmulas desmarcadas y Números marcada).",
+      "version": "20261201",
+      "url": null,
+      "examenes": 1,
+      "ultimo_examen": 2025
+    },
+    "ofimatica-libreoffice-calc:s064": {
+      "norma": "ofimatica-libreoffice-calc",
+      "norma_nombre": "LibreOffice Calc · ayuda oficial (español)",
+      "titulo": "Apartado 64. Sintaxis",
+      "texto": "ALEATORIO()\nEsta función produce un número aleatorio nuevo cada vez que Calc hace un recálculo. Para forzar un recálculo manual en Calc, oprima F9.\nPara generar números aleatorios que no se recalculen nunca:\nCopie las celdas que contengan =ALEATORIO() y utilice Editar ▸ Pegado especial (con Pegar todo y Fórmulas sin marcar y Números marcada).\nUtilice la orden Rellenar celdas con números aleatorios (Hoja ▸ Rellenar celdas ▸ Rellenar números aleatorios).\nUtilice la función ALEATORIO.NV() para números aleatorios no volátiles.",
+      "version": "20261201",
+      "url": null,
+      "examenes": 1,
+      "ultimo_examen": 2025
+    },
+    "ofimatica-libreoffice-calc:s017": {
+      "norma": "ofimatica-libreoffice-calc",
+      "norma_nombre": "LibreOffice Calc · ayuda oficial (español)",
+      "titulo": "Apartado 17. Cambiar la altura de filas o la anchura de columnas",
+      "texto": "##\nModificar altura de fila o ancho de columna\nPodrá modificar la altura de las filas mediante el ratón o mediante un diálogo.\nLo que aquí se describe sobre filas y altura de filas también es válido para las columnas y ancho de columnas.",
+      "version": "20261201",
+      "url": null,
+      "examenes": 1,
+      "ultimo_examen": 2023
+    },
+    "ofimatica-libreoffice-calc:s019": {
+      "norma": "ofimatica-libreoffice-calc",
+      "norma_nombre": "LibreOffice Calc · ayuda oficial (español)",
+      "titulo": "Apartado 19. Modificar la altura de filas o la anchura de columnas mediante diálogo",
+      "texto": "Pulse en la fila para que esta se convierta en el foco.\nActive el menú contextual en el encabezado de fila a la izquierda.\nVerá las órdenes Altura de fila y Altura óptima de fila. Al seleccionar alguna de estas órdenes se abrirá un diálogo.\nTemas relacionados\nAltura de fila\nAltura óptima de fila\nAnchura de columna\nAnchura óptima de columna\n\nFuente: https://help.libreoffice.org/latest/es/text/scalc/guide/row_height.html (consultada 01/12/2026; Ayuda de LibreOffice, es)",
+      "version": "20261201",
+      "url": null,
+      "examenes": 1,
+      "ultimo_examen": 2023
+    },
+    "ofimatica-libreoffice-calc:s032": {
+      "norma": "ofimatica-libreoffice-calc",
+      "norma_nombre": "LibreOffice Calc · ayuda oficial (español)",
+      "titulo": "Apartado 32. ¿Cuándo usar referencias relativas y cuándo absolutas?",
+      "texto": "¿Cómo se distingue una referencia relativa? Supongamos que desea calcular en la celda E1 la suma de las celdas en el área A1:B2. La fórmula que debe introducir en E1 debe ser: =SUMA(A1:B2). Si más tarde decide insertar una columna nueva delante de la columna A, los elementos que quiere sumar aparecerán entonces en B1:C2 y la fórmula en F1, en lugar de en E1. Por consiguiente, tras insertar la nueva columna, debería comprobar y corregir todas las fórmulas de la hoja, y posiblemente en otras hojas.\nAfortunadamente, LibreOffice se encarga de ello. Después de insertar una nueva columna A, la fórmula =SUMA(A1:B2) se actualiza a =SUMA(B1:C2) de forma automática. Los números de fila también se ajustan automáticamente al insertar una nueva fila 1. Las referencias absolutas y relativas se ajustan en LibreOffice Calc siempre que se desplaza el área a la que se hace referencia. Tenga cuidado, no obstante, al copiar una fórmula, ya que en ese caso únicamente se ajustan las referencias relativas, no las absolutas.\nLas referencias absolutas se utilizan cuando un cálculo hace referencia a una celda específica de la hoja. Si una fórmula que hace referencia precisamente a esa celda se copia a una celda situada más abajo que la original, la referencia se desplazará hacia abajo si no se han definido las coordenadas como absolutas.\nAparte de con la inserción de nuevas filas y columnas, las referencias también pueden cambiar si una fórmula que hace referencia a celdas específicas se copia en otra área de la hoja. Suponiendo que ha introducido la fórmula =SUMA(A1:A9) en la fila 10, si desea calcular la suma de la columna adyacente a la derecha, solo tiene que copiar esta fórmula en la celda de la derecha. La copia de la fórmula en la columna B se ajustará automáticamente para obtener =SUMA(B1:B9).\nTemas relacionados\nDar nombre a celdas\nReconocer un nombre como referencia\nSintaxis de referencia R1C1 para fórmulas de Calc\n\nFuente: https://help.libreoffice.org/latest/es/text/scalc/guide/relativ_absolut_ref.html (consultada 01/12/2026; Ayuda de LibreOffice, es)",
+      "version": "20261201",
+      "url": null
+    },
+    "ofimatica-libreoffice-calc:s035": {
+      "norma": "ofimatica-libreoffice-calc",
+      "norma_nombre": "LibreOffice Calc · ayuda oficial (español)",
+      "titulo": "Apartado 35. Aplicar filtro automático",
+      "texto": "##\nAplicación del filtro automático\nLa función Filtro automático inserta en una o más columnas de datos un cuadro combinado que permite seleccionar los registros (filas) que se deben mostrar.\nSeleccione las columnas en las que desee utilizar el filtro automático.\nVaya a Datos ▸ Filtro automático. Las flechas del cuadro combinado se muestran en la primera fila del intervalo seleccionado.\nPara ejecutar el filtro pulse la flecha de la cabecera de la columna y elija un elemento.\nSolo se muestran las filas cuyo contenido cumple los criterios de filtro. Las otras filas se filtran. Es posible ver si las filas se han filtrado a partir de números de fila discontinuos. La columna que se ha utilizado para el filtro se identifica mediante un botón de flecha de color distinto.\nCuando no se selecciona ningún intervalo de celdas, el filtro automático se aplicará a la columna hasta la primera celda vacía. Asegúrese de seleccionar el intervalo adecuado antes de aplicar el filtro automático.\nCuando se amplía el intervalo de celdas para incluir celdas adicionales que no están vacías, el filtro automático ajusta automáticamente el intervalo del filtro para abarcar estas celdas nuevas.\nAl aplicar un filtro automático adicional a otra columna de un intervalo de datos filtrado, el resto de los cuadros combinados enumerarán solamente los datos filtrados.\nPara mostrar todos los registros de nuevo, seleccione la entrada Todo del cuadro combinado Filtro automático. Si elige Estándar, aparecerá el diálogo Filtro estándar, que permite configurar un filtro estándar. Seleccione «10 primeros» para mostrar únicamente los 10 valores más altos.\nPara dejar de utilizar el filtro automático, vuelva a seleccionar todas las celdas seleccionadas en el paso 1 y elija de nuevo Datos ▸ Filtro automático.\nPara asignar diferentes filtros automáticos a hojas distintas, debe primero definir el intervalo de la base de datos en cada hoja.\nLas funciones aritméticas también tienen en cuenta las celdas que no están visibles debido a la aplicación de un filtro. Por ejemplo, la suma total una columna incluye también los valores que se encuentran en celdas filtradas. Aplique la función SUBTOTALES si solo se deben tener en cuenta las celdas visibles tras la aplicación de un filtro.\nTemas relacionados\nFiltro automático\nAplicar filtros\nAplicar filtros avanzados\nCopiar solo celdas visibles\nDatos ▸ Filtro automático\nSUBTOTALES\n\nFuente: https://help.libreoffice.org/latest/es/text/scalc/guide/autofilter.html (consultada 01/12/2026; Ayuda de LibreOffice, es)",
+      "version": "20261201",
+      "url": null
+    },
+    "ofimatica-libreoffice-calc:s185": {
+      "norma": "ofimatica-libreoffice-calc",
+      "norma_nombre": "LibreOffice Calc · ayuda oficial (español)",
+      "titulo": "Apartado 185. Sintaxis",
+      "texto": "REDONDEAR(Número [; Contar])\nDevuelve el Número redondeado a Contar posiciones decimales. Si Contar se omite o es cero, la función redondea al entero más cercano. Si Contar es negativo, la función redondea a 10, 100, 1000, etc., más cercano.\nEsta función redondea al número más próximo. Vea también las funciones alternativas REDONDEAR.MENOS y REDONDEAR.MAS.",
+      "version": "20261201",
+      "url": null
+    },
+    "ofimatica-libreoffice-calc:s186": {
+      "norma": "ofimatica-libreoffice-calc",
+      "norma_nombre": "LibreOffice Calc · ayuda oficial (español)",
+      "titulo": "Apartado 186. Ejemplo",
+      "texto": "=REDONDEAR(2,348;2) devuelve 2,35.\n=REDONDEAR(-32.4834;3) devuelve -32.483. Cambie el formato de la celda para ver todos los decimales.\n=REDONDEAR(2,348;0) devuelve 2.\n=REDONDEAR(2,5) devuelve 3.\n=REDONDEAR(987,65;-2) devuelve 1000.",
+      "version": "20261201",
+      "url": null
+    },
+    "ofimatica-libreoffice-calc:s427": {
+      "norma": "ofimatica-libreoffice-calc",
+      "norma_nombre": "LibreOffice Calc · ayuda oficial (español)",
+      "titulo": "Apartado 427. Sintaxis",
+      "texto": "SI(Prueba[; [ValorSiVerdadero] [; [SiNoValor]]])\nPrueba es cualquier valor o expresión que pueda ser VERDADERO o FALSO.\nValorSiVerdadero (opcional) es el valor que se devuelve si la prueba lógica da como resultado VERDADERO.\nSiNoValor (opcional) es el valor que se devuelve si la prueba lógica es FALSO.\nEn las funciones de LibreOffice Calc, los parámetros marcados como «opcionales» pueden omitirse siempre y cuando no haya ningún parámetro inmediatamente después. Por ejemplo, en una función de cuatro parámetros cuyos dos últimos están marcados como «opcionales», puede omitirse el parámetro 4 o los parámetros 3 y 4; sin embargo, no se puede omitir solamente el parámetro 3.",
+      "version": "20261201",
+      "url": null
+    },
+    "ofimatica-libreoffice-calc:s428": {
+      "norma": "ofimatica-libreoffice-calc",
+      "norma_nombre": "LibreOffice Calc · ayuda oficial (español)",
+      "titulo": "Apartado 428. Ejemplo",
+      "texto": "=SI(A1>5;100;\"demasiado pequeño\") Si el valor en A1 es mayor que 5, devuelve 100; de lo contrario, devuelve el texto demasiado pequeño.\n=SI(A1>5;;\"demasiado pequeño\") Si el valor en A1 es mayor que 5, devuelve 0 porque los parámetros vacíos se consideran 0; de lo contrario, devuelve el texto demasiado pequeño.\n=SI(A1>5;100;) Si el valor en A1 es menor que 5, devuelver 0 porque SiNoValor vacío se interpreta como 0; de lo contrario, devuelve 100.",
+      "version": "20261201",
+      "url": null
+    },
+    "ofimatica-libreoffice-calc:s449": {
+      "norma": "ofimatica-libreoffice-calc",
+      "norma_nombre": "LibreOffice Calc · ayuda oficial (español)",
+      "titulo": "Apartado 449. BUSCARV",
+      "texto": "Búsqueda vertical con referencia a las celdas adyacentes a la derecha. Esta función comprueba si un valor específico se encuentra en la primera columna de una matriz. A continuación, la función devuelve el valor de la misma fila de la columna indicada por Índice. Si se omite el parámetro Búsqueda por intervalos ordenados o se establece en VERDADERO o en uno, se supone que los datos están ordenados en orden ascendente. En este caso, si no se encuentra la Búsqueda exacta, se devolverá el último valor que sea menor que el criterio. Si Búsqueda por intervalos ordenados se establece en FALSO o cero, se debe encontrar una coincidencia exacta; de lo contrario, se producirá el error Error: valor no disponible. Por lo tanto, con un valor de cero, no es necesario que los datos estén ordenados en orden ascendente.\nLa búsqueda admite tanto comodines como expresiones regulares. Si activa las expresiones regulares, puede introducir «tod.*», por ejemplo, para encontrar la primera localización de «tod» seguido de cualesquier caracteres. Si desea localizar un texto que es también una expresión regular, debe anteponer a cada uno de los metacaracteres u operadores de la expresión una contrabarra «\\», o circundarlo con \\Q...\\E. Puede activar o desactivar la valoración automática de los comodines o las expresiones regulares en LibreOffice ▸ PreferenciasHerramientas ▸ Opciones ▸ LibreOffice Calc ▸ Calcular.\nAl utilizar funciones en las que uno o más argumentos son cadenas de criterios de búsqueda que representan una expresión regular, en primer lugar se intentará convertir los criterios de la cadena en números. Por ejemplo, «.0» se convertirá en 0.0 y así sucesivamente. Si el intento es fructuoso, la correspondencia no será por expresión regular, sino numérica. No obstante, si se cambia a una configuración regional en la cual el separador decimal no es el punto, pasará a valer la expresión regular. Para forzar la evaluación de la expresión regular en lugar de una expresión numérica, utilice una expresión que no pueda confundirse con un número, como por ejemplo «.\\0» o «(?i).0».",
+      "version": "20261201",
+      "url": null
+    },
+    "ofimatica-libreoffice-calc:s450": {
+      "norma": "ofimatica-libreoffice-calc",
+      "norma_nombre": "LibreOffice Calc · ayuda oficial (español)",
+      "titulo": "Apartado 450. Sintaxis",
+      "texto": "=BUSCARV(CriterioBúsqueda; Matriz; Índice [; BúsquedaIntervaloOrdenado])\nCriterioBúsqueda es el valor de cualquier tipo buscado en la primera columna de la matriz.\nMatriz es la referencia, la cual debe contener como mínimo la cantidad de columnas correspondiente al número pasado en el argumento Índice.\nÍndice es el número de la columna en la matriz que contiene el valor que se va a devolver. La primera columna tiene el número 1.\nEn el caso de los argumentos de tipo entero, los valores que no sean enteros se truncan al entero.\nBúsquedaIntervaloOrdenado es un parámetro opcional que indica si la primera columna de la matriz contiene límites de intervalo en lugar de valores simples. En este modo, la búsqueda devuelve el valor de la fila con la primera columna que tiene un valor igual o menor que CriterioBúsqueda. P.ej., podría contener fechas en las que se haya cambiado algún valor fiscal, por lo que los valores representan las fechas de inicio de un período en el que un valor fiscal específico estaba en vigor. Por lo tanto, la búsqueda de una fecha que está ausente en la primera columna de la matriz, pero que se encuentra entre algunas fechas límite existentes, daría la menor de ellas, permitiendo averiguar los datos siendo efectivos a la fecha buscada. Ingrese el valor booleano FALSO o cero si la primera columna no es una lista de límite de intervalo. Cuando este parámetro es VERDADERO o no se proporciona, la primera columna de la matriz debe ordenarse en orden ascendente. Las columnas ordenadas se pueden buscar mucho más rápido y la función siempre devuelve un valor, incluso si el valor de búsqueda no coincide exactamente, si es mayor que el valor más bajo de la lista ordenada. En listas desordenadas, el valor de búsqueda debe coincidir exactamente. De lo contrario, la función devolverá #N/A con el mensaje: Error: Valor no disponible.\nTratamiento de celdas vacías",
+      "version": "20261201",
+      "url": null
+    },
+    "ofimatica-libreoffice-calc:s029": {
+      "norma": "ofimatica-libreoffice-calc",
+      "norma_nombre": "LibreOffice Calc · ayuda oficial (español)",
+      "titulo": "Apartado 29. Operadores de referencia",
+      "texto": "Estos operadores devuelven un intervalo de cero, una o más celdas.\nEl intervalo tiene la mayor precedencia, seguido de la intersección y, por último, la unión.\nOperador\nNombre\nEjemplo\n:\nIntervalo\nA1:C108, A:D o 3:13\n!\nIntersección\nSUMA(A1:B6!B5:C12)\nEn este ejemplo B5 y B6 están en la intersección y se calcula su suma.\n~\nConcatenación o unión\nTakes two references and returns a reference list, which is a concatenation of the left reference followed by the right reference. Double entries are referenced twice.\n=COUNT(A1:B2~B2:C3) counts values of A1:B2 and B2:C3. Note that the cell B2 is counted twice.\n=INDEX(A1:B2~C1:D2;2;1;2) selects cell C2, that is, the first cell of the second row, first column, of the second range (C1:D2) of the range list.\nNo se permiten las listas de referencias dentro de una expresión matricial.",
+      "version": "20261201",
+      "url": null
+    },
+    "ofimatica-libreoffice-calc:s028": {
+      "norma": "ofimatica-libreoffice-calc",
+      "norma_nombre": "LibreOffice Calc · ayuda oficial (español)",
+      "titulo": "Apartado 28. Intervalos de celdas",
+      "texto": "Puede hacer referencia a un conjunto de celdas haciéndolas referencia en intervalos. Los intervalos pueden ser un bloque de celdas, un conjunto completo de columnas y un conjunto completo de filas. El intervalo A1:B2 son las primeras cuatro celdas en la esquina superior izquierda de la hoja. El intervalo A:E contiene todas las celdas de las columnas A, B, C, D y E. El intervalo 2:5 contiene todas las celdas de las filas 2, 3, 4 y 5.\nLa referencia a una celda de otro documento contiene el nombre completo del otro documento entre comillas simples ('), una almohadilla #, el nombre de la hoja del otro documento, seguido de un punto y el nombre o referencia de la celda.\nPor ejemplo, 'file:///C:/Users/user/Documents/Lista de precios.ods'#$'Información SKU'.H51'file:///home/user/Documents/Lista de precios.ods'#$'Información SKU'.H51.\nLa ruta y el URI del nombre del documento deben estar siempre entre comillas simples rectas. Si el nombre contiene comillas simples ('), deben codificarse escapadas por medio de dos comillas simples (''). Únicamente el nombre de una hoja puede no estar entrecomillado si no contiene espacios ni caracteres que puedan ser operadores, o si el nombre es puramente numérico (por ejemplo, «123» debe estar entre comillas).",
+      "version": "20261201",
+      "url": null
+    }
+  }
+}

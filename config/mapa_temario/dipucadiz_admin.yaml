@@ -263,7 +263,7 @@ temas:
       - {norma: lbrl, articulos: ["4", "20-22", "47", "49", "70", "123"], nota: "Potestad reglamentaria, reglamento orgánico, bandos del Alcalde, mayorías, procedimiento de aprobación de ordenanzas, publicación y Pleno en gran población"}
       - {norma: ley39-2015, articulos: ["128-133"], nota: "Potestad reglamentaria, buena regulación, publicidad, planificación y participación"}
       - {norma: rof, articulos: ["41"], nota: "Atribuciones del Alcalde, incluido dictar bandos"}
-      - {norma: rom-dipucadiz, articulos: ["1-2", "136"], nota: "El reglamento orgánico propio: objeto, prelación de fuentes y modificación (art. 140, en el bloque 136)"}
+      - {norma: rom-dipucadiz, articulos: ["1-2", "140"], nota: "El reglamento orgánico propio: objeto, prelación de fuentes y modificación (art. 140)"}
     # Cambios: + lbrl 20, 47, 123; + ley39-2015 128-133; + rof 41. (ce 18 y rof 80, 82, clasificados aquí, no encajan)
 
   E21:

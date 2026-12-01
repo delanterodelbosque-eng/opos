@@ -154,6 +154,15 @@ async def recorrido(t: Prueba):
         t.comprobar(hechas > 0, "al acabar una sala el avance de la mazmorra queda guardado")
         await t.foto("05b_mazmorra")
 
+    # Mapa con niebla: una casilla por tema; las ya practicadas dejan de estar «sin explorar»
+    await t.ir("mapa")
+    casillas = await t.pg.query_selector_all("button.casilla")
+    t.comprobar(len(casillas) > 0, "el mapa con niebla muestra una casilla por tema")
+    t.comprobar(await t.pg.query_selector("button.casilla:not(.inexplorado)") is not None, "lo practicado despeja la niebla")
+    await t.foto("05c_mapa_niebla")
+    await t.ir("estudiar")
+    t.comprobar("Errores seguros" in await t.texto(), "estudiar ofrece el modo de errores seguros")
+
     await t.ir("inicio")
     simu = await t.pg.query_selector("button.accion:has-text('Simulacro')")
     t.comprobar(simu is not None, "inicio ofrece simulacro")

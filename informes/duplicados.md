@@ -1,18 +1,90 @@
 # Posibles duplicados (2026-12-01)
 
-320 pares con similitud ≥ 0.6. Si dos preguntas evalúan lo mismo con la misma trampa, rechaza la generada (o la de peor calidad) con `marcar.py estado <id> rechazada --motivo 'duplicada de …'`.
+347 pares con similitud ≥ 0.6. Si dos preguntas evalúan lo mismo con la misma trampa, rechaza la generada (o la de peor calidad) con `marcar.py estado <id> rechazada --motivo 'duplicada de …'`.
+
+## 1.10 · OF-CADIZ-ADM6-2024-E1-132 ↔ OF-CADIZ-AUX9-2025-E1-084
+- OF-CADIZ-ADM6-2024-E1-132 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): Según el artículo 52 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común, ¿podrá la Administración convalidar los actos anulables?
+- OF-CADIZ-AUX9-2025-E1-084 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): Según el artículo 52 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común, ¿podrá la Administración convalidar los actos anulables?
+
+## 1.10 · OF-CADIZ-ADM-2026-E1-112 ↔ OF-CADIZ-AUX7-2024-E2-002
+- OF-CADIZ-ADM-2026-E1-112 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): El presupuesto general aprobado inicialmente, según el artículo 169 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, se expondrá al publico:
+- OF-CADIZ-AUX7-2024-E2-002 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): El presupuesto general aprobado inicialmente, según el artículo 169 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, se expondrá al publico:
+
+## 1.10 · OF-SAS-ADM-2025-E1-028 ↔ OF-SAS-AUX-2025-E1-038
+- OF-SAS-ADM-2025-E1-028 (oficial, datos\preguntas\oficiales\sas_admin_2025.json): En la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público (en adelante Ley 40/2015), se recoge entre los principios generales:
+- OF-SAS-AUX-2025-E1-038 (oficial, datos\preguntas\oficiales\sas_aux_2025.json): En la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público (en adelante Ley 40/2015), se recoge entre los principios generales:
+
+## 1.10 · OF-CADIZ-ADM6-2024-E1-131 ↔ OF-CADIZ-AUX7-2024-E2-049
+- OF-CADIZ-ADM6-2024-E1-131 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): ¿Qué sucede si un ciudadano comparece en el trámite de información pública?
+- OF-CADIZ-AUX7-2024-E2-049 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): ¿Qué sucede si un ciudadano comparece en el trámite de información pública?
+
+## 1.10 · OF-CADIZ-ADM-2026-E1-111 ↔ OF-CADIZ-AUX7-2024-E2-089
+- OF-CADIZ-ADM-2026-E1-111 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): Se unirán como anexos al presupuesto general, según el artículo 166 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales:
+- OF-CADIZ-AUX7-2024-E2-089 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): Se unirán como anexos al presupuesto general, según el artículo 166 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales:
+
+## 1.10 · OF-CADIZ-AUX3E-2024-E1-044 ↔ OF-CADIZ-AUX9-2025-E1-089
+- OF-CADIZ-AUX3E-2024-E1-044 (oficial, datos\preguntas\oficiales\cadiz_aux3estab_2024.json): ¿Qué sucede si un ciudadano comparece en el trámite de información pública?
+- OF-CADIZ-AUX9-2025-E1-089 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): ¿Qué sucede si un ciudadano comparece en el trámite de información pública?
+
+## 1.10 · OF-CADIZ-ADM-2026-E1-011 ↔ OF-CADIZ-ADM6-2024-E1-021
+- OF-CADIZ-ADM-2026-E1-011 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): En materia de régimen local, el artículo 60 de la Ley Orgánica 2/2007, de 19 de marzo, de reforma del Estatuto de Autonomía para Andalucía, menciona lo siguiente:
+- OF-CADIZ-ADM6-2024-E1-021 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): En materia de régimen local, el articulo 60 de la Ley Orgánica 2/2007, de 19 de marzo, de reforma del Estatuto de Autonomía para Andalucía, menciona lo siguiente:
+
+## 1.10 · OF-UCA-AUX-2021-E1-015 ↔ OF-UCA-AUX-2024-E1-016
+- OF-UCA-AUX-2021-E1-015 (oficial, datos\preguntas\oficiales\uca_aux_2021_ej1.json): Según la Ley Orgánica 3/2007 de 22 de marzo para la igualdad efectiva de mujeres y hombres, en su art. 5, se establece que no constituirá discriminación en el acceso al empleo una diferencia de trato basada en una característica relacionada con el sexo cuando:
+- OF-UCA-AUX-2024-E1-016 (oficial, datos\preguntas\oficiales\uca_aux_2024_ej1.json): Según la Ley Orgánica 3/2007 de 22 de marzo para la igualdad efectiva de mujeres y hombres, en su art. 5, se establece que NO constituirá discriminación en el acceso al empleo una diferencia de trato basada en una característica relacionada con el sexo cuando:
+
+## 1.10 · OF-CADIZ-ADM-2026-E1-116 ↔ OF-CADIZ-AUX7-2024-E2-014
+- OF-CADIZ-ADM-2026-E1-116 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): Los tributos propios recogidos en el artículo 2 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, se clasifican en:
+- OF-CADIZ-AUX7-2024-E2-014 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): Los tributos propios recogidos en el artículo 2 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, se clasifican en:
+
+## 1.10 · OF-CADIZ-ADM6-2024-E1-131 ↔ OF-CADIZ-AUX9-2025-E1-089
+- OF-CADIZ-ADM6-2024-E1-131 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): ¿Qué sucede si un ciudadano comparece en el trámite de información pública?
+- OF-CADIZ-AUX9-2025-E1-089 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): ¿Qué sucede si un ciudadano comparece en el trámite de información pública?
+
+## 1.10 · OF-UCA-AUX-2021-E1-016 ↔ OF-UCA-AUX-2024-E1-017
+- OF-UCA-AUX-2021-E1-016 (oficial, datos\preguntas\oficiales\uca_aux_2021_ej1.json): La LO 3/2007 para la igualdad efectiva de mujeres y hombres determina en su art. 6 las formas de discriminación por razón de sexo, que podrán ser:
+- OF-UCA-AUX-2024-E1-017 (oficial, datos\preguntas\oficiales\uca_aux_2024_ej1.json): La LO 3/2007 para la igualdad efectiva de mujeres y hombres determina en su art. 6 las formas de discriminación por razón de sexo, que podrán ser:
+
+## 1.10 · OF-CADIZ-ADM6-2024-E1-043 ↔ OF-CADIZ-AUX9-2025-E1-085
+- OF-CADIZ-ADM6-2024-E1-043 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): La Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas al señalar que la nulidad o anulabilidad de un acto no implicara la de los sucesivos en el procedimiento que sean independientes del primero, se refiere a:
+- OF-CADIZ-AUX9-2025-E1-085 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): La Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas al señalar que la nulidad o anulabilidad de un acto no implicara la de los sucesivos en el procedimiento que sean independientes del primero, se refiere a:
+
+## 1.10 · OF-CADIZ-ADM6-2024-E1-062 ↔ OF-CADIZ-AUX3E-2024-E1-018
+- OF-CADIZ-ADM6-2024-E1-062 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): El articulo 25 de la Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-Administrativa, señala que el recurso contencioso-administrativo es admisible:
+- OF-CADIZ-AUX3E-2024-E1-018 (oficial, datos\preguntas\oficiales\cadiz_aux3estab_2024.json): El artículo 25 de la Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-Administrativa, señala que el recurso contencioso-administrativo es admisible:
+
+## 1.10 · OF-CADIZ-ADM-2026-E1-027 ↔ OF-CADIZ-AUX7-2024-E2-042
+- OF-CADIZ-ADM-2026-E1-027 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): ¿A quién corresponde adoptar medidas provisionales antes de la iniciación del procedimiento, según la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas?
+- OF-CADIZ-AUX7-2024-E2-042 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): ¿A quién corresponde adoptar medidas provisionales antes de la iniciación del procedimiento, según la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas?
+
+## 1.10 · OF-CADIZ-ADM-2026-E1-041 ↔ OF-CADIZ-ADM6-2024-E1-055
+- OF-CADIZ-ADM-2026-E1-041 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): Es causa para proceder al archivo de las actuaciones en los procedimientos de carácter sancionador, conforme al artículo 89 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas:
+- OF-CADIZ-ADM6-2024-E1-055 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): Es causa para proceder al archivo de las actuaciones en los procedimientos de carácter sancionador, conforme al articulo 89 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas:
+
+## 1.10 · OF-SAS-ADM-2025-E1-074 ↔ OF-SAS-AUX-2025-E1-068
+- OF-SAS-ADM-2025-E1-074 (oficial, datos\preguntas\oficiales\sas_admin_2025.json): ¿Desde qué sección de la Carpeta Ciudadana de la Junta de Andalucía se pueden consultar o solicitar citas para alguno de los organismos relacionados en dicha sección?
+- OF-SAS-AUX-2025-E1-068 (oficial, datos\preguntas\oficiales\sas_aux_2025.json): ¿Desde qué sección de la Carpeta Ciudadana de la Junta de Andalucía se pueden consultar o solicitar citas para alguno de los organismos relacionados en dicha sección?
+
+## 1.10 · OF-CADIZ-ADM-2026-E1-117 ↔ OF-CADIZ-AUX7-2024-E2-015
+- OF-CADIZ-ADM-2026-E1-117 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): Los ingresos de derecho privado regulados en el artículo 3 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales se definen como:
+- OF-CADIZ-AUX7-2024-E2-015 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): Los ingresos de derecho privado regulados en el artículo 3 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales se definen como:
+
+## 1.10 · OF-CADIZ-ADM6-2024-E1-059 ↔ OF-CADIZ-AUX9-2025-E1-094
+- OF-CADIZ-ADM6-2024-E1-059 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): El plazo para interponer el recurso de alzada regulado en el articulo 122 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, si el acto no fuera expreso será:
+- OF-CADIZ-AUX9-2025-E1-094 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): El plazo para interponer el recurso de alzada regulado en el artículo 122 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, si el acto no fuera expreso será:
 
 ## 1.10 · OF-CADIZ-ADM6-2024-E1-131 ↔ OF-CADIZ-AUX3E-2024-E1-044
 - OF-CADIZ-ADM6-2024-E1-131 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): ¿Qué sucede si un ciudadano comparece en el trámite de información pública?
 - OF-CADIZ-AUX3E-2024-E1-044 (oficial, datos\preguntas\oficiales\cadiz_aux3estab_2024.json): ¿Qué sucede si un ciudadano comparece en el trámite de información pública?
 
+## 1.10 · OF-UCA-AUX-2021-E1-019 ↔ OF-UCA-AUX-2024-E1-021
+- OF-UCA-AUX-2021-E1-019 (oficial, datos\preguntas\oficiales\uca_aux_2021_ej1.json): Con respecto al consentimiento de los menores de edad para el tratamiento de los datos personales que les afecten, la LO 3/2018 de 5 de diciembre de protección de datos personales y garantía de los derechos digitales, establece que (art. 7):
+- OF-UCA-AUX-2024-E1-021 (oficial, datos\preguntas\oficiales\uca_aux_2024_ej1.json): Con respecto al consentimiento de los menores de edad para el tratamiento de los datos personales que les afecten, la LO 3/2018 de 5 de diciembre de protección de datos personales y garantía de los derechos digitales, establece que (art. 7):
+
 ## 1.10 · OF-CADIZ-ADM-2026-E1-078 ↔ OF-CADIZ-AUX9-2025-E1-031
 - OF-CADIZ-ADM-2026-E1-078 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): Conforme el artículo 56 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, para poder participar en los procesos selectivos será necesario reunir los siguientes requisitos:
 - OF-CADIZ-AUX9-2025-E1-031 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): Conforme el artículo 56 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, para poder participar en los procesos selectivos será necesario reunir los siguientes requisitos:
-
-## 1.10 · OF-CADIZ-ADM6-2024-E1-059 ↔ OF-CADIZ-AUX9-2025-E1-094
-- OF-CADIZ-ADM6-2024-E1-059 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): El plazo para interponer el recurso de alzada regulado en el articulo 122 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, si el acto no fuera expreso será:
-- OF-CADIZ-AUX9-2025-E1-094 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): El plazo para interponer el recurso de alzada regulado en el artículo 122 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, si el acto no fuera expreso será:
 
 ## 1.10 · OF-CADIZ-ADM6-2024-E1-030 ↔ OF-CADIZ-AUX3E-2024-E1-007
 - OF-CADIZ-ADM6-2024-E1-030 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): El derecho y obligación de relacionarse electrónicamente con las Administraciones Publicas se recoge en:
@@ -30,89 +102,69 @@
 - OF-CADIZ-ADM6-2024-E1-081 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): De conformidad con el artículo 189 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, los contratos deberán cumplirse a tenor de sus cláusulas, sin perjuicio de:
 - OF-CADIZ-AUX7-2024-E2-074 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): De conformidad con el artículo 189 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, los contratos deberán cumplirse a tenor de sus cláusulas, sin perjuicio de:
 
-## 1.10 · OF-SAS-ADM-2025-E1-034 ↔ OF-SAS-AUX-2025-E1-044
-- OF-SAS-ADM-2025-E1-034 (oficial, datos\preguntas\oficiales\sas_admin_2025.json): El control de las denuncias formuladas en el Libro de Sugerencias y Reclamaciones de la Junta de Andalucía se lleva a cabo por:
-- OF-SAS-AUX-2025-E1-044 (oficial, datos\preguntas\oficiales\sas_aux_2025.json): El control de las denuncias formuladas en el Libro de Sugerencias y Reclamaciones de la Junta de Andalucía se lleva a cabo por:
-
-## 1.10 · OF-UCA-AUX-2021-E1-020 ↔ OF-UCA-AUX-2024-E1-022
-- OF-UCA-AUX-2021-E1-020 (oficial, datos\preguntas\oficiales\uca_aux_2021_ej1.json): En relación con el ejercicio de los derechos reconocidos en el Título III, Capítulo II (Ejercicio de los derechos) por la LO 3/2018 de 5 de diciembre de protección de datos personales y garantía de los derechos digitales, será obligación del responsable del tratamiento de datos (art. 12):
-- OF-UCA-AUX-2024-E1-022 (oficial, datos\preguntas\oficiales\uca_aux_2024_ej1.json): En relación con el ejercicio de los derechos reconocidos en el Título III, Capítulo II (Ejercicio de los derechos) por la LO 3/2018 de 5 de diciembre de protección de datos personales y garantía de los derechos digitales, será obligación del responsable del tratamiento de datos (art. 12):
-
 ## 1.10 · OF-CADIZ-ADM-2026-E1-079 ↔ OF-CADIZ-AUX9-2025-E1-032
 - OF-CADIZ-ADM-2026-E1-079 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): Los órganos de selección regulados en el artículo 60 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, serán:
 - OF-CADIZ-AUX9-2025-E1-032 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): Los órganos de selección regulados en el artículo 60 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, serán:
+
+## 1.10 · OF-SAS-ADM-2025-E1-014 ↔ OF-SAS-AUX-2025-E1-024
+- OF-SAS-ADM-2025-E1-014 (oficial, datos\preguntas\oficiales\sas_admin_2025.json): Tal y como se recoge en la página web del Servicio Andaluz de Salud, deben disponer de tarjeta sanitaria:
+- OF-SAS-AUX-2025-E1-024 (oficial, datos\preguntas\oficiales\sas_aux_2025.json): Tal y como se recoge en la página web del Servicio Andaluz de Salud, deben disponer de tarjeta sanitaria:
 
 ## 1.10 · OF-SAS-ADM-2025-E1-040 ↔ OF-SAS-AUX-2025-E1-028
 - OF-SAS-ADM-2025-E1-040 (oficial, datos\preguntas\oficiales\sas_admin_2025.json): Entre los principios y criterios generales que regirán la selección de personal estatutario temporal, nos encontramos:
 - OF-SAS-AUX-2025-E1-028 (oficial, datos\preguntas\oficiales\sas_aux_2025.json): Entre los principios y criterios generales que regirán la selección de personal estatutario temporal, nos encontramos:
 
-## 1.10 · OF-CADIZ-ADM-2026-E1-114 ↔ OF-CADIZ-AUX7-2024-E2-006
-- OF-CADIZ-ADM-2026-E1-114 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): El artículo 184 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales señala que la gestión del procedimiento del presupuesto de gasto se realizará en las siguientes fases:
-- OF-CADIZ-AUX7-2024-E2-006 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): El artículo 184 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales señala que la gestión del procedimiento del presupuesto de gasto se realizará en las siguientes fases:
+## 1.10 · OF-UCA-AUX-2021-E1-020 ↔ OF-UCA-AUX-2024-E1-022
+- OF-UCA-AUX-2021-E1-020 (oficial, datos\preguntas\oficiales\uca_aux_2021_ej1.json): En relación con el ejercicio de los derechos reconocidos en el Título III, Capítulo II (Ejercicio de los derechos) por la LO 3/2018 de 5 de diciembre de protección de datos personales y garantía de los derechos digitales, será obligación del responsable del tratamiento de datos (art. 12):
+- OF-UCA-AUX-2024-E1-022 (oficial, datos\preguntas\oficiales\uca_aux_2024_ej1.json): En relación con el ejercicio de los derechos reconocidos en el Título III, Capítulo II (Ejercicio de los derechos) por la LO 3/2018 de 5 de diciembre de protección de datos personales y garantía de los derechos digitales, será obligación del responsable del tratamiento de datos (art. 12):
 
 ## 1.10 · OF-CADIZ-ADM-2026-E1-118 ↔ OF-CADIZ-AUX7-2024-E2-009
 - OF-CADIZ-ADM-2026-E1-118 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): Conforme al artículo 2 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, la hacienda de las entidades locales estará constituida por los siguientes recursos:
 - OF-CADIZ-AUX7-2024-E2-009 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): Conforme al artículo 2 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, la hacienda de las entidades locales estará constituida por los siguientes recursos:
 
-## 1.10 · OF-CADIZ-AUX7-2024-E2-082 ↔ OF-CADIZ-AUX9-2025-E1-083
-- OF-CADIZ-AUX7-2024-E2-082 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): Según el artículo 62 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, respecto a la iniciación del procedimiento administrativo, la presentación de una denuncia:
-- OF-CADIZ-AUX9-2025-E1-083 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): Según el artículo 62 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, respecto a la iniciación del procedimiento administrativo, la presentación de una denuncia:
-
-## 1.10 · OF-CADIZ-AUX3E-2024-E1-044 ↔ OF-CADIZ-AUX7-2024-E2-049
-- OF-CADIZ-AUX3E-2024-E1-044 (oficial, datos\preguntas\oficiales\cadiz_aux3estab_2024.json): ¿Qué sucede si un ciudadano comparece en el trámite de información pública?
-- OF-CADIZ-AUX7-2024-E2-049 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): ¿Qué sucede si un ciudadano comparece en el trámite de información pública?
-
 ## 1.10 · OF-CADIZ-AUX7-2024-E2-018 ↔ OF-CADIZ-AUX9-2025-E1-055
 - OF-CADIZ-AUX7-2024-E2-018 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): De los siguientes, es un documento de decisión:
 - OF-CADIZ-AUX9-2025-E1-055 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): De los siguientes, es un documento de decisión:
 
-## 1.10 · OF-CADIZ-ADM6-2024-E1-053 ↔ OF-CADIZ-AUX7-2024-E2-085
-- OF-CADIZ-ADM6-2024-E1-053 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): La terminación convencional señalada en el articulo 86 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, tiene por objeto:
-- OF-CADIZ-AUX7-2024-E2-085 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): La terminación convencional señalada en el artículo 86 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, tiene por objeto:
+## 1.10 · OF-CADIZ-AUX7-2024-E2-082 ↔ OF-CADIZ-AUX9-2025-E1-083
+- OF-CADIZ-AUX7-2024-E2-082 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): Según el artículo 62 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, respecto a la iniciación del procedimiento administrativo, la presentación de una denuncia:
+- OF-CADIZ-AUX9-2025-E1-083 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): Según el artículo 62 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, respecto a la iniciación del procedimiento administrativo, la presentación de una denuncia:
+
+## 1.10 · OF-SAS-ADM-2025-E1-026 ↔ OF-SAS-AUX-2025-E1-035
+- OF-SAS-ADM-2025-E1-026 (oficial, datos\preguntas\oficiales\sas_admin_2025.json): Según la Ley 39/2015, los interesados podrán solicitar la tramitación simplificada del procedimiento. ¿Qué plazo tiene la Administración para desestimar dicha solicitud?
+- OF-SAS-AUX-2025-E1-035 (oficial, datos\preguntas\oficiales\sas_aux_2025.json): Según la Ley 39/2015, los interesados podrán solicitar la tramitación simplificada del procedimiento. ¿Qué plazo tiene la Administración para desestimar dicha solicitud?
 
 ## 1.10 · OF-CADIZ-ADM6-2024-E1-051 ↔ OF-CADIZ-AUX3E-2024-E1-036
 - OF-CADIZ-ADM6-2024-E1-051 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): ¿Qué plazo señala el artículo 77 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas para el periodo de prueba?
 - OF-CADIZ-AUX3E-2024-E1-036 (oficial, datos\preguntas\oficiales\cadiz_aux3estab_2024.json): ¿Qué plazo señala el artículo 77 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas para el periodo de prueba?
 
+## 1.10 · OF-CADIZ-ADM6-2024-E1-053 ↔ OF-CADIZ-AUX7-2024-E2-085
+- OF-CADIZ-ADM6-2024-E1-053 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): La terminación convencional señalada en el articulo 86 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, tiene por objeto:
+- OF-CADIZ-AUX7-2024-E2-085 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): La terminación convencional señalada en el artículo 86 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, tiene por objeto:
+
 ## 1.10 · OF-SAS-ADM-2025-E1-049 ↔ OF-SAS-AUX-2025-E1-051
 - OF-SAS-ADM-2025-E1-049 (oficial, datos\preguntas\oficiales\sas_admin_2025.json): La base reguladora diaria en la incapacidad temporal en los casos de enfermedad común o accidente no laboral será:
 - OF-SAS-AUX-2025-E1-051 (oficial, datos\preguntas\oficiales\sas_aux_2025.json): La base reguladora diaria en la incapacidad temporal en los casos de enfermedad común o accidente no laboral será:
 
-## 1.10 · OF-CADIZ-ADM-2026-E1-115 ↔ OF-CADIZ-AUX7-2024-E2-013
-- OF-CADIZ-ADM-2026-E1-115 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): El artículo 59 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, establece que los ayuntamientos exigirán los siguientes impuestos:
-- OF-CADIZ-AUX7-2024-E2-013 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): El artículo 59 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, establece que los ayuntamientos exigirán los siguientes impuestos:
-
-## 1.10 · OF-CADIZ-ADM6-2024-E1-132 ↔ OF-CADIZ-AUX9-2025-E1-084
-- OF-CADIZ-ADM6-2024-E1-132 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): Según el artículo 52 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común, ¿podrá la Administración convalidar los actos anulables?
-- OF-CADIZ-AUX9-2025-E1-084 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): Según el artículo 52 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común, ¿podrá la Administración convalidar los actos anulables?
-
-## 1.10 · OF-SAS-ADM-2025-E1-047 ↔ OF-SAS-AUX-2025-E1-054
-- OF-SAS-ADM-2025-E1-047 (oficial, datos\preguntas\oficiales\sas_admin_2025.json): El tipo de retención del Impuesto sobre la Renta de las Personas Físicas, cuando se trate de contratos o relaciones de duración inferior al año, no podrá ser inferior:
-- OF-SAS-AUX-2025-E1-054 (oficial, datos\preguntas\oficiales\sas_aux_2025.json): El tipo de retención del Impuesto sobre la Renta de las Personas Físicas, cuando se trate de contratos o relaciones de duración inferior al año, no podrá ser inferior:
-
-## 1.10 · OF-CADIZ-AUX3E-2024-E1-044 ↔ OF-CADIZ-AUX9-2025-E1-089
-- OF-CADIZ-AUX3E-2024-E1-044 (oficial, datos\preguntas\oficiales\cadiz_aux3estab_2024.json): ¿Qué sucede si un ciudadano comparece en el trámite de información pública?
-- OF-CADIZ-AUX9-2025-E1-089 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): ¿Qué sucede si un ciudadano comparece en el trámite de información pública?
+## 1.10 · OF-SAS-ADM-2025-E1-034 ↔ OF-SAS-AUX-2025-E1-044
+- OF-SAS-ADM-2025-E1-034 (oficial, datos\preguntas\oficiales\sas_admin_2025.json): El control de las denuncias formuladas en el Libro de Sugerencias y Reclamaciones de la Junta de Andalucía se lleva a cabo por:
+- OF-SAS-AUX-2025-E1-044 (oficial, datos\preguntas\oficiales\sas_aux_2025.json): El control de las denuncias formuladas en el Libro de Sugerencias y Reclamaciones de la Junta de Andalucía se lleva a cabo por:
 
 ## 1.10 · OF-SAS-ADM-2025-E1-066 ↔ OF-SAS-AUX-2025-E1-064
 - OF-SAS-ADM-2025-E1-066 (oficial, datos\preguntas\oficiales\sas_admin_2025.json): ¿Qué bloque de DIRAYA tiene como función dotar a cada ciudadano de un Número Único de Historia de Salud de Andalucía (NUHSA), al que se vincula toda su información sanitaria?
 - OF-SAS-AUX-2025-E1-064 (oficial, datos\preguntas\oficiales\sas_aux_2025.json): ¿Qué bloque de DIRAYA tiene como función dotar a cada ciudadano de un Número Único de Historia de Salud de Andalucía (NUHSA), al que se vincula toda su información sanitaria?
 
-## 1.10 · OF-CADIZ-AUX7-2024-E2-049 ↔ OF-CADIZ-AUX9-2025-E1-089
-- OF-CADIZ-AUX7-2024-E2-049 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): ¿Qué sucede si un ciudadano comparece en el trámite de información pública?
-- OF-CADIZ-AUX9-2025-E1-089 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): ¿Qué sucede si un ciudadano comparece en el trámite de información pública?
+## 1.10 · OF-CADIZ-ADM-2026-E1-115 ↔ OF-CADIZ-AUX7-2024-E2-013
+- OF-CADIZ-ADM-2026-E1-115 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): El artículo 59 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, establece que los ayuntamientos exigirán los siguientes impuestos:
+- OF-CADIZ-AUX7-2024-E2-013 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): El artículo 59 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, establece que los ayuntamientos exigirán los siguientes impuestos:
 
 ## 1.10 · OF-CADIZ-AUX3E-2024-E1-034 ↔ OF-CADIZ-AUX9-2025-E1-083
 - OF-CADIZ-AUX3E-2024-E1-034 (oficial, datos\preguntas\oficiales\cadiz_aux3estab_2024.json): Según el artículo 62 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, respecto a la iniciación del procedimiento administrativo, la presentación de una denuncia:
 - OF-CADIZ-AUX9-2025-E1-083 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): Según el artículo 62 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, respecto a la iniciación del procedimiento administrativo, la presentación de una denuncia:
 
-## 1.10 · OF-CADIZ-ADM6-2024-E1-052 ↔ OF-CADIZ-AUX9-2025-E1-090
-- OF-CADIZ-ADM6-2024-E1-052 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): Según el articulo 75 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, en relación con la instrucción del procedimiento, ¿que medidas debe adoptar el órgano instructor?
-- OF-CADIZ-AUX9-2025-E1-090 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): Según el articulo 75 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, en relación con la instrucción del procedimiento, ¿que medidas debe adoptar el órgano instructor?
-
-## 1.10 · OF-SAS-ADM-2025-E1-052 ↔ OF-SAS-AUX-2025-E1-057
-- OF-SAS-ADM-2025-E1-052 (oficial, datos\preguntas\oficiales\sas_admin_2025.json): El estado de ingresos del Presupuesto de la Junta de Andalucía será elaborado por:
-- OF-SAS-AUX-2025-E1-057 (oficial, datos\preguntas\oficiales\sas_aux_2025.json): El estado de ingresos del Presupuesto de la Junta de Andalucía será elaborado por:
+## 1.10 · OF-SAS-ADM-2025-E1-047 ↔ OF-SAS-AUX-2025-E1-054
+- OF-SAS-ADM-2025-E1-047 (oficial, datos\preguntas\oficiales\sas_admin_2025.json): El tipo de retención del Impuesto sobre la Renta de las Personas Físicas, cuando se trate de contratos o relaciones de duración inferior al año, no podrá ser inferior:
+- OF-SAS-AUX-2025-E1-054 (oficial, datos\preguntas\oficiales\sas_aux_2025.json): El tipo de retención del Impuesto sobre la Renta de las Personas Físicas, cuando se trate de contratos o relaciones de duración inferior al año, no podrá ser inferior:
 
 ## 1.10 · OF-SAS-ADM-2025-E1-015 ↔ OF-SAS-AUX-2025-E1-026
 - OF-SAS-ADM-2025-E1-015 (oficial, datos\preguntas\oficiales\sas_admin_2025.json): El documento maestro en el que el Servicio Andaluz de Salud define las líneas generales, propósitos y objetivos para proteger la información de los usuarios y profesionales se denomina:
@@ -122,13 +174,25 @@
 - OF-UCA-AUX-2021-E1-017 (oficial, datos\preguntas\oficiales\uca_aux_2021_ej1.json): En cuanto a la “prueba” la LO 3/2007 para la igualdad efectiva entre mujeres y hombres, establece en su art. 13 lo siguiente:
 - OF-UCA-AUX-2024-E1-019 (oficial, datos\preguntas\oficiales\uca_aux_2024_ej1.json): En cuanto a la “prueba” la LO 3/2007 para la igualdad efectiva entre mujeres y hombres, establece en su art. 13 lo siguiente:
 
-## 1.10 · OF-CADIZ-ADM-2026-E1-116 ↔ OF-CADIZ-AUX7-2024-E2-014
-- OF-CADIZ-ADM-2026-E1-116 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): Los tributos propios recogidos en el artículo 2 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, se clasifican en:
-- OF-CADIZ-AUX7-2024-E2-014 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): Los tributos propios recogidos en el artículo 2 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, se clasifican en:
+## 1.10 · OF-CADIZ-AUX7-2024-E2-049 ↔ OF-CADIZ-AUX9-2025-E1-089
+- OF-CADIZ-AUX7-2024-E2-049 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): ¿Qué sucede si un ciudadano comparece en el trámite de información pública?
+- OF-CADIZ-AUX9-2025-E1-089 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): ¿Qué sucede si un ciudadano comparece en el trámite de información pública?
+
+## 1.10 · OF-CADIZ-ADM6-2024-E1-052 ↔ OF-CADIZ-AUX9-2025-E1-090
+- OF-CADIZ-ADM6-2024-E1-052 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): Según el articulo 75 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, en relación con la instrucción del procedimiento, ¿que medidas debe adoptar el órgano instructor?
+- OF-CADIZ-AUX9-2025-E1-090 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): Según el articulo 75 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, en relación con la instrucción del procedimiento, ¿que medidas debe adoptar el órgano instructor?
+
+## 1.10 · OF-SAS-ADM-2025-E1-052 ↔ OF-SAS-AUX-2025-E1-057
+- OF-SAS-ADM-2025-E1-052 (oficial, datos\preguntas\oficiales\sas_admin_2025.json): El estado de ingresos del Presupuesto de la Junta de Andalucía será elaborado por:
+- OF-SAS-AUX-2025-E1-057 (oficial, datos\preguntas\oficiales\sas_aux_2025.json): El estado de ingresos del Presupuesto de la Junta de Andalucía será elaborado por:
 
 ## 1.10 · OF-SAS-ADM-2025-E1-069 ↔ OF-SAS-AUX-2025-E1-070
 - OF-SAS-ADM-2025-E1-069 (oficial, datos\preguntas\oficiales\sas_admin_2025.json): ¿Cómo se llama el programa dañino que restringe el acceso a determinadas partes o archivos del sistema operativo infectado, y pide un rescate a cambio de quitar esta restricción?
 - OF-SAS-AUX-2025-E1-070 (oficial, datos\preguntas\oficiales\sas_aux_2025.json): ¿Cómo se llama el programa dañino que restringe el acceso a determinadas partes o archivos del sistema operativo infectado, y pide un rescate a cambio de quitar esta restricción?
+
+## 1.10 · OF-CADIZ-ADM-2026-E1-114 ↔ OF-CADIZ-AUX7-2024-E2-006
+- OF-CADIZ-ADM-2026-E1-114 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): El artículo 184 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales señala que la gestión del procedimiento del presupuesto de gasto se realizará en las siguientes fases:
+- OF-CADIZ-AUX7-2024-E2-006 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): El artículo 184 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales señala que la gestión del procedimiento del presupuesto de gasto se realizará en las siguientes fases:
 
 ## 1.10 · OF-CADIZ-ADM6-2024-E1-037 ↔ OF-CADIZ-AUX9-2025-E1-082
 - OF-CADIZ-ADM6-2024-E1-037 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): Según el articulo 38 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, los actos de las Administraciones Publicas sujetos al Derecho Administrativo serán:
@@ -142,81 +206,21 @@
 - OF-CADIZ-ADM6-2024-E1-054 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): En las actuaciones complementarias reguladas en el articulo 87 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, se le concede a los interesados el siguiente plazo, para formular las alegaciones que tengan por pertinentes tras la finalización de las mismas:
 - OF-CADIZ-AUX3E-2024-E1-041 (oficial, datos\preguntas\oficiales\cadiz_aux3estab_2024.json): En las actuaciones complementarias reguladas en el artículo 87 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, se le concede a los interesados el siguiente plazo, para formular las alegaciones que tengan por pertinentes tras la finalización de las mismas:
 
-## 1.10 · OF-UCA-AUX-2021-E1-018 ↔ OF-UCA-AUX-2024-E1-020
-- OF-UCA-AUX-2021-E1-018 (oficial, datos\preguntas\oficiales\uca_aux_2021_ej1.json): En cuanto al tratamiento de datos basado en el consentimiento del afectado y según establece la LO 3/2018 de 5 de diciembre de protección de datos personales y garantía de los derechos digitales (art. 6):
-- OF-UCA-AUX-2024-E1-020 (oficial, datos\preguntas\oficiales\uca_aux_2024_ej1.json): En cuanto al tratamiento de datos basado en el consentimiento del afectado y según establece la LO 3/2018 de 5 de diciembre de protección de datos personales y garantía de los derechos digitales (art. 6):
-
 ## 1.10 · OF-CADIZ-AUX3E-2024-E1-034 ↔ OF-CADIZ-AUX7-2024-E2-082
 - OF-CADIZ-AUX3E-2024-E1-034 (oficial, datos\preguntas\oficiales\cadiz_aux3estab_2024.json): Según el artículo 62 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, respecto a la iniciación del procedimiento administrativo, la presentación de una denuncia:
 - OF-CADIZ-AUX7-2024-E2-082 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): Según el artículo 62 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, respecto a la iniciación del procedimiento administrativo, la presentación de una denuncia:
 
-## 1.10 · OF-CADIZ-ADM6-2024-E1-043 ↔ OF-CADIZ-AUX9-2025-E1-085
-- OF-CADIZ-ADM6-2024-E1-043 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): La Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas al señalar que la nulidad o anulabilidad de un acto no implicara la de los sucesivos en el procedimiento que sean independientes del primero, se refiere a:
-- OF-CADIZ-AUX9-2025-E1-085 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): La Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas al señalar que la nulidad o anulabilidad de un acto no implicara la de los sucesivos en el procedimiento que sean independientes del primero, se refiere a:
+## 1.10 · GEN-dipucadiz_admin-E25-016 ↔ GEN-dipucadiz_aux_44-E12-014
+- GEN-dipucadiz_admin-E25-016 (generada, datos\preguntas\generadas\dipucadiz_admin_E25.json): Según el artículo 2 de la Ley 7/2011, de 3 de noviembre, de Documentos, Archivos y Patrimonio Documental de Andalucía, la unidad administrativa cuya función es la gestión documental aplicada a los documentos de los organismos a los que está adscrita, transferidos desde las unidades productoras o desde los archivos de oficina, hasta su transferencia al archivo intermedio, es el:
+- GEN-dipucadiz_aux_44-E12-014 (generada, datos\preguntas\generadas\dipucadiz_aux_44_E12.json): Según el artículo 2 de la Ley 7/2011, de 3 de noviembre, de Documentos, Archivos y Patrimonio Documental de Andalucía, la unidad administrativa cuya función es la gestión documental aplicada a los documentos de los organismos a los que está adscrita, transferidos desde las unidades productoras o desde los archivos de oficina, hasta su transferencia al archivo intermedio, es el:
 
-## 1.10 · OF-CADIZ-ADM6-2024-E1-131 ↔ OF-CADIZ-AUX7-2024-E2-049
-- OF-CADIZ-ADM6-2024-E1-131 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): ¿Qué sucede si un ciudadano comparece en el trámite de información pública?
+## 1.10 · OF-CADIZ-AUX3E-2024-E1-044 ↔ OF-CADIZ-AUX7-2024-E2-049
+- OF-CADIZ-AUX3E-2024-E1-044 (oficial, datos\preguntas\oficiales\cadiz_aux3estab_2024.json): ¿Qué sucede si un ciudadano comparece en el trámite de información pública?
 - OF-CADIZ-AUX7-2024-E2-049 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): ¿Qué sucede si un ciudadano comparece en el trámite de información pública?
 
-## 1.10 · OF-CADIZ-ADM-2026-E1-027 ↔ OF-CADIZ-AUX7-2024-E2-042
-- OF-CADIZ-ADM-2026-E1-027 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): ¿A quién corresponde adoptar medidas provisionales antes de la iniciación del procedimiento, según la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas?
-- OF-CADIZ-AUX7-2024-E2-042 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): ¿A quién corresponde adoptar medidas provisionales antes de la iniciación del procedimiento, según la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas?
-
-## 1.10 · OF-CADIZ-ADM-2026-E1-112 ↔ OF-CADIZ-AUX7-2024-E2-002
-- OF-CADIZ-ADM-2026-E1-112 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): El presupuesto general aprobado inicialmente, según el artículo 169 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, se expondrá al publico:
-- OF-CADIZ-AUX7-2024-E2-002 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): El presupuesto general aprobado inicialmente, según el artículo 169 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, se expondrá al publico:
-
-## 1.10 · OF-SAS-ADM-2025-E1-028 ↔ OF-SAS-AUX-2025-E1-038
-- OF-SAS-ADM-2025-E1-028 (oficial, datos\preguntas\oficiales\sas_admin_2025.json): En la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público (en adelante Ley 40/2015), se recoge entre los principios generales:
-- OF-SAS-AUX-2025-E1-038 (oficial, datos\preguntas\oficiales\sas_aux_2025.json): En la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público (en adelante Ley 40/2015), se recoge entre los principios generales:
-
-## 1.10 · OF-CADIZ-ADM-2026-E1-011 ↔ OF-CADIZ-ADM6-2024-E1-021
-- OF-CADIZ-ADM-2026-E1-011 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): En materia de régimen local, el artículo 60 de la Ley Orgánica 2/2007, de 19 de marzo, de reforma del Estatuto de Autonomía para Andalucía, menciona lo siguiente:
-- OF-CADIZ-ADM6-2024-E1-021 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): En materia de régimen local, el articulo 60 de la Ley Orgánica 2/2007, de 19 de marzo, de reforma del Estatuto de Autonomía para Andalucía, menciona lo siguiente:
-
-## 1.10 · OF-UCA-AUX-2021-E1-019 ↔ OF-UCA-AUX-2024-E1-021
-- OF-UCA-AUX-2021-E1-019 (oficial, datos\preguntas\oficiales\uca_aux_2021_ej1.json): Con respecto al consentimiento de los menores de edad para el tratamiento de los datos personales que les afecten, la LO 3/2018 de 5 de diciembre de protección de datos personales y garantía de los derechos digitales, establece que (art. 7):
-- OF-UCA-AUX-2024-E1-021 (oficial, datos\preguntas\oficiales\uca_aux_2024_ej1.json): Con respecto al consentimiento de los menores de edad para el tratamiento de los datos personales que les afecten, la LO 3/2018 de 5 de diciembre de protección de datos personales y garantía de los derechos digitales, establece que (art. 7):
-
-## 1.10 · OF-UCA-AUX-2021-E1-015 ↔ OF-UCA-AUX-2024-E1-016
-- OF-UCA-AUX-2021-E1-015 (oficial, datos\preguntas\oficiales\uca_aux_2021_ej1.json): Según la Ley Orgánica 3/2007 de 22 de marzo para la igualdad efectiva de mujeres y hombres, en su art. 5, se establece que no constituirá discriminación en el acceso al empleo una diferencia de trato basada en una característica relacionada con el sexo cuando:
-- OF-UCA-AUX-2024-E1-016 (oficial, datos\preguntas\oficiales\uca_aux_2024_ej1.json): Según la Ley Orgánica 3/2007 de 22 de marzo para la igualdad efectiva de mujeres y hombres, en su art. 5, se establece que NO constituirá discriminación en el acceso al empleo una diferencia de trato basada en una característica relacionada con el sexo cuando:
-
-## 1.10 · OF-CADIZ-ADM-2026-E1-111 ↔ OF-CADIZ-AUX7-2024-E2-089
-- OF-CADIZ-ADM-2026-E1-111 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): Se unirán como anexos al presupuesto general, según el artículo 166 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales:
-- OF-CADIZ-AUX7-2024-E2-089 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): Se unirán como anexos al presupuesto general, según el artículo 166 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales:
-
-## 1.10 · OF-CADIZ-ADM6-2024-E1-131 ↔ OF-CADIZ-AUX9-2025-E1-089
-- OF-CADIZ-ADM6-2024-E1-131 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): ¿Qué sucede si un ciudadano comparece en el trámite de información pública?
-- OF-CADIZ-AUX9-2025-E1-089 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): ¿Qué sucede si un ciudadano comparece en el trámite de información pública?
-
-## 1.10 · OF-SAS-ADM-2025-E1-014 ↔ OF-SAS-AUX-2025-E1-024
-- OF-SAS-ADM-2025-E1-014 (oficial, datos\preguntas\oficiales\sas_admin_2025.json): Tal y como se recoge en la página web del Servicio Andaluz de Salud, deben disponer de tarjeta sanitaria:
-- OF-SAS-AUX-2025-E1-024 (oficial, datos\preguntas\oficiales\sas_aux_2025.json): Tal y como se recoge en la página web del Servicio Andaluz de Salud, deben disponer de tarjeta sanitaria:
-
-## 1.10 · OF-UCA-AUX-2021-E1-016 ↔ OF-UCA-AUX-2024-E1-017
-- OF-UCA-AUX-2021-E1-016 (oficial, datos\preguntas\oficiales\uca_aux_2021_ej1.json): La LO 3/2007 para la igualdad efectiva de mujeres y hombres determina en su art. 6 las formas de discriminación por razón de sexo, que podrán ser:
-- OF-UCA-AUX-2024-E1-017 (oficial, datos\preguntas\oficiales\uca_aux_2024_ej1.json): La LO 3/2007 para la igualdad efectiva de mujeres y hombres determina en su art. 6 las formas de discriminación por razón de sexo, que podrán ser:
-
-## 1.10 · OF-CADIZ-ADM6-2024-E1-062 ↔ OF-CADIZ-AUX3E-2024-E1-018
-- OF-CADIZ-ADM6-2024-E1-062 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): El articulo 25 de la Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-Administrativa, señala que el recurso contencioso-administrativo es admisible:
-- OF-CADIZ-AUX3E-2024-E1-018 (oficial, datos\preguntas\oficiales\cadiz_aux3estab_2024.json): El artículo 25 de la Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-Administrativa, señala que el recurso contencioso-administrativo es admisible:
-
-## 1.10 · OF-CADIZ-ADM-2026-E1-117 ↔ OF-CADIZ-AUX7-2024-E2-015
-- OF-CADIZ-ADM-2026-E1-117 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): Los ingresos de derecho privado regulados en el artículo 3 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales se definen como:
-- OF-CADIZ-AUX7-2024-E2-015 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): Los ingresos de derecho privado regulados en el artículo 3 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales se definen como:
-
-## 1.10 · OF-CADIZ-ADM-2026-E1-041 ↔ OF-CADIZ-ADM6-2024-E1-055
-- OF-CADIZ-ADM-2026-E1-041 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): Es causa para proceder al archivo de las actuaciones en los procedimientos de carácter sancionador, conforme al artículo 89 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas:
-- OF-CADIZ-ADM6-2024-E1-055 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): Es causa para proceder al archivo de las actuaciones en los procedimientos de carácter sancionador, conforme al articulo 89 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas:
-
-## 1.10 · OF-SAS-ADM-2025-E1-026 ↔ OF-SAS-AUX-2025-E1-035
-- OF-SAS-ADM-2025-E1-026 (oficial, datos\preguntas\oficiales\sas_admin_2025.json): Según la Ley 39/2015, los interesados podrán solicitar la tramitación simplificada del procedimiento. ¿Qué plazo tiene la Administración para desestimar dicha solicitud?
-- OF-SAS-AUX-2025-E1-035 (oficial, datos\preguntas\oficiales\sas_aux_2025.json): Según la Ley 39/2015, los interesados podrán solicitar la tramitación simplificada del procedimiento. ¿Qué plazo tiene la Administración para desestimar dicha solicitud?
-
-## 1.10 · OF-SAS-ADM-2025-E1-074 ↔ OF-SAS-AUX-2025-E1-068
-- OF-SAS-ADM-2025-E1-074 (oficial, datos\preguntas\oficiales\sas_admin_2025.json): ¿Desde qué sección de la Carpeta Ciudadana de la Junta de Andalucía se pueden consultar o solicitar citas para alguno de los organismos relacionados en dicha sección?
-- OF-SAS-AUX-2025-E1-068 (oficial, datos\preguntas\oficiales\sas_aux_2025.json): ¿Desde qué sección de la Carpeta Ciudadana de la Junta de Andalucía se pueden consultar o solicitar citas para alguno de los organismos relacionados en dicha sección?
+## 1.10 · OF-UCA-AUX-2021-E1-018 ↔ OF-UCA-AUX-2024-E1-020
+- OF-UCA-AUX-2021-E1-018 (oficial, datos\preguntas\oficiales\uca_aux_2021_ej1.json): En cuanto al tratamiento de datos basado en el consentimiento del afectado y según establece la LO 3/2018 de 5 de diciembre de protección de datos personales y garantía de los derechos digitales (art. 6):
+- OF-UCA-AUX-2024-E1-020 (oficial, datos\preguntas\oficiales\uca_aux_2024_ej1.json): En cuanto al tratamiento de datos basado en el consentimiento del afectado y según establece la LO 3/2018 de 5 de diciembre de protección de datos personales y garantía de los derechos digitales (art. 6):
 
 ## 1.10 · OF-CADIZ-ADM-2026-E1-077 ↔ OF-CADIZ-AUX9-2025-E1-030
 - OF-CADIZ-ADM-2026-E1-077 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): Señale la respuesta incorrecta. El Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, reconoce en su artículo 53 entre los principios éticos:
@@ -238,17 +242,13 @@
 - OF-CADIZ-AUX3E-2024-E1-035 (oficial, datos\preguntas\oficiales\cadiz_aux3estab_2024.json): Si la solicitud de iniciación de un procedimiento administrativo no reúne los requisitos que señala el artículo 66 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, se requerirá al interesado para que subsane la falta o acompañe los documentos preceptivos en un plazo de:
 - OF-CADIZ-AUX7-2024-E2-083 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): Si la solicitud de iniciación no reúne los requisitos que señala el artículo 66 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, se requerirá al interesado para que subsane la falta o acompañe los documentos preceptivos en un plazo de:
 
-## 1.00 · OF-CADIZ-AUX7-2024-E2-021 ↔ OF-CADIZ-AUX9-2025-E1-058
-- OF-CADIZ-AUX7-2024-E2-021 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): Las características de un documento de archivo, que servirán para identificarlo y diferenciarlo de otras modalidades documentales, son:
-- OF-CADIZ-AUX9-2025-E1-058 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): Las características de un documento de archivo, que servirán para identificarlo y diferenciarlo de otras modalidades documentales, son:
+## 1.03 · GEN-dipucadiz_admin-E25-005 ↔ GEN-dipucadiz_aux_44-E12-017
+- GEN-dipucadiz_admin-E25-005 (generada, datos\preguntas\generadas\dipucadiz_admin_E25.json): De acuerdo con el artículo 26.1 de la Ley 39/2015, las Administraciones Públicas emitirán los documentos administrativos:
+- GEN-dipucadiz_aux_44-E12-017 (generada, datos\preguntas\generadas\dipucadiz_aux_44_E12.json): De acuerdo con el artículo 26.1 de la Ley 39/2015, de 1 de octubre, las Administraciones Públicas emitirán los documentos administrativos:
 
-## 1.00 · OF-CADIZ-ADM6-2024-E1-036 ↔ OF-CADIZ-AUX9-2025-E1-081
-- OF-CADIZ-ADM6-2024-E1-036 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): Según el artículo 35 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, ¿cual de los siguientes actos administrativos no precisa ser motivado?
-- OF-CADIZ-AUX9-2025-E1-081 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): Según el artículo 35 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, ¿cual de los siguientes actos administrativos no precisa ser motivado?
-
-## 1.00 · OF-JEREZ-ADM-2023-E1-048 ↔ OF-JEREZ-AUX-2023-E1-025
-- OF-JEREZ-ADM-2023-E1-048 (oficial, datos\preguntas\oficiales\jerez_admin_2023_ej1.json): Se entenderá como riesgo laboral:
-- OF-JEREZ-AUX-2023-E1-025 (oficial, datos\preguntas\oficiales\jerez_aux_2023_ej1.json): Se entenderá como riesgo laboral:
+## 1.01 · GEN-dipucadiz_admin-E25-003 ↔ GEN-dipucadiz_aux_44-E12-020
+- GEN-dipucadiz_admin-E25-003 (generada, datos\preguntas\generadas\dipucadiz_admin_E25.json): Según el artículo 17.2 de la Ley 39/2015, la eliminación de los documentos electrónicos:
+- GEN-dipucadiz_aux_44-E12-020 (generada, datos\preguntas\generadas\dipucadiz_aux_44_E12.json): Según el artículo 17.2 de la Ley 39/2015, de 1 de octubre, la eliminación de los documentos electrónicos:
 
 ## 1.00 · OF-DIPU-ADM-2026-E1-A-032 ↔ OF-DIPU-AUX-2026-E1-A-R007
 - OF-DIPU-ADM-2026-E1-A-032 (oficial, datos\preguntas\oficiales\dipucadiz_admin_2026_ej1.json): En su calidad de Administraciones públicas de carácter territorial, y dentro de la esfera de sus competencias, corresponden en todo caso a los municipios, las provincias y las islas:
@@ -258,20 +258,32 @@
 - OF-UCA-AUX262-2023-E1-037 (oficial, datos\preguntas\oficiales\uca_aux262_2023_ej1.json): Según el artículo 95.2 del Texto Refundido de la Ley del Estatuto Básico del Empleado Público constituye falta muy grave:
 - OF-UCA-AUX262-2023-E1-038 (oficial, datos\preguntas\oficiales\uca_aux262_2023_ej1.json): Según el artículo 95.2 del Texto Refundido de la Ley del Estatuto Básico del Empleado Público constituye falta muy grave:
 
+## 1.00 · OF-JEREZ-ADM-2023-E1-002 ↔ OF-JEREZ-AUX-2023-E1-003
+- OF-JEREZ-ADM-2023-E1-002 (oficial, datos\preguntas\oficiales\jerez_admin_2023_ej1.json): La forma política del Estado español es:
+- OF-JEREZ-AUX-2023-E1-003 (oficial, datos\preguntas\oficiales\jerez_aux_2023_ej1.json): La forma política del Estado español es:
+
+## 1.00 · OF-CADIZ-AUX7-2024-E2-021 ↔ OF-CADIZ-AUX9-2025-E1-058
+- OF-CADIZ-AUX7-2024-E2-021 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): Las características de un documento de archivo, que servirán para identificarlo y diferenciarlo de otras modalidades documentales, son:
+- OF-CADIZ-AUX9-2025-E1-058 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): Las características de un documento de archivo, que servirán para identificarlo y diferenciarlo de otras modalidades documentales, son:
+
+## 1.00 · OF-CADIZ-AUX3E-2024-E1-041 ↔ OF-CADIZ-AUX9-2025-E1-088
+- OF-CADIZ-AUX3E-2024-E1-041 (oficial, datos\preguntas\oficiales\cadiz_aux3estab_2024.json): En las actuaciones complementarias reguladas en el artículo 87 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, se le concede a los interesados el siguiente plazo, para formular las alegaciones que tengan por pertinentes tras la finalización de las mismas:
+- OF-CADIZ-AUX9-2025-E1-088 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): En las actuaciones complementarias reguladas en el articulo 87 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, se le concede a los interesados el siguiente plazo, para formular las alegaciones que tengan por pertinentes tras la finalización de las mismas:
+
+## 1.00 · OF-JEREZ-ADM-2023-E1-048 ↔ OF-JEREZ-AUX-2023-E1-025
+- OF-JEREZ-ADM-2023-E1-048 (oficial, datos\preguntas\oficiales\jerez_admin_2023_ej1.json): Se entenderá como riesgo laboral:
+- OF-JEREZ-AUX-2023-E1-025 (oficial, datos\preguntas\oficiales\jerez_aux_2023_ej1.json): Se entenderá como riesgo laboral:
+
+## 1.00 · OF-CADIZ-ADM6-2024-E1-036 ↔ OF-CADIZ-AUX9-2025-E1-081
+- OF-CADIZ-ADM6-2024-E1-036 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): Según el artículo 35 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, ¿cual de los siguientes actos administrativos no precisa ser motivado?
+- OF-CADIZ-AUX9-2025-E1-081 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): Según el artículo 35 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, ¿cual de los siguientes actos administrativos no precisa ser motivado?
+
 ## 1.00 · OF-CADIZ-AUX3E-2024-E1-009 ↔ OF-CADIZ-AUX9-2025-E1-070
 - OF-CADIZ-AUX3E-2024-E1-009 (oficial, datos\preguntas\oficiales\cadiz_aux3estab_2024.json): ¿Cuál de los siguientes criterios puede determinar que las Administraciones establezcan la obligación de relacionarse con ellas a través de medios electrónicos para determinados procedimientos y para ciertos colectivos de personas físicas?
 - OF-CADIZ-AUX9-2025-E1-070 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): ¿Cuál de los siguientes criterios puede determinar que las Administraciones establezcan la obligación de relacionarse con ellas a través de medios electrónicos para determinados procedimientos y para ciertos colectivos de personas físicas?
 
 ## 1.00 · OF-CADIZ-ADM6-2024-E1-054 ↔ OF-CADIZ-AUX9-2025-E1-088
 - OF-CADIZ-ADM6-2024-E1-054 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): En las actuaciones complementarias reguladas en el articulo 87 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, se le concede a los interesados el siguiente plazo, para formular las alegaciones que tengan por pertinentes tras la finalización de las mismas:
-- OF-CADIZ-AUX9-2025-E1-088 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): En las actuaciones complementarias reguladas en el articulo 87 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, se le concede a los interesados el siguiente plazo, para formular las alegaciones que tengan por pertinentes tras la finalización de las mismas:
-
-## 1.00 · OF-JEREZ-ADM-2023-E1-002 ↔ OF-JEREZ-AUX-2023-E1-003
-- OF-JEREZ-ADM-2023-E1-002 (oficial, datos\preguntas\oficiales\jerez_admin_2023_ej1.json): La forma política del Estado español es:
-- OF-JEREZ-AUX-2023-E1-003 (oficial, datos\preguntas\oficiales\jerez_aux_2023_ej1.json): La forma política del Estado español es:
-
-## 1.00 · OF-CADIZ-AUX3E-2024-E1-041 ↔ OF-CADIZ-AUX9-2025-E1-088
-- OF-CADIZ-AUX3E-2024-E1-041 (oficial, datos\preguntas\oficiales\cadiz_aux3estab_2024.json): En las actuaciones complementarias reguladas en el artículo 87 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, se le concede a los interesados el siguiente plazo, para formular las alegaciones que tengan por pertinentes tras la finalización de las mismas:
 - OF-CADIZ-AUX9-2025-E1-088 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): En las actuaciones complementarias reguladas en el articulo 87 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, se le concede a los interesados el siguiente plazo, para formular las alegaciones que tengan por pertinentes tras la finalización de las mismas:
 
 ## 0.99 · OF-UCA-AUX262-2023-E2-012 ↔ OF-UCA-AUX262-2023-E2-013
@@ -293,10 +305,6 @@
 ## 0.98 · OF-UCA-AUX-2021-E1-014 ↔ OF-UCA-AUX-2024-E1-015
 - OF-UCA-AUX-2021-E1-014 (oficial, datos\preguntas\oficiales\uca_aux_2021_ej1.json): Según el Estatuto de Autonomía de Andalucía (art. 53), corresponde a la Comunidad Autónoma, en materia de enseñanza universitaria, sin perjuicio de la autonomía universitaria, la competencia exclusiva sobre:
 - OF-UCA-AUX-2024-E1-015 (oficial, datos\preguntas\oficiales\uca_aux_2024_ej1.json): Según el Estatuto de Autonomía de Andalucía, corresponde a la Comunidad Autónoma, en materia de enseñanza universitaria, sin perjuicio de la autonomía universitaria, la competencia exclusiva sobre:
-
-## 0.97 · GEN-dipucadiz_admin-C05-019 ↔ OF-SANFER-AUX-2023-E1-049
-- GEN-dipucadiz_admin-C05-019 (generada, datos\preguntas\generadas\dipucadiz_admin_C05.json): Según el artículo 44 del Estatuto de Autonomía para Andalucía, todas las actuaciones de las Administraciones andaluzas en materia competencial se regirán por el principio de:
-- OF-SANFER-AUX-2023-E1-049 (oficial, datos\preguntas\oficiales\sanfernando_aux_2023_ej1.json): Según el artículo 44 del Estatuto de Autonomía de Andalucía, todas las actuaciones de las Administraciones andaluzas en materia competencial se regirán por los principios de:
 
 ## 0.97 · OF-UCA-AUX-2021-E1-007 ↔ OF-UCA-AUX-2024-E1-008
 - OF-UCA-AUX-2021-E1-007 (oficial, datos\preguntas\oficiales\uca_aux_2021_ej1.json): Según la Constitución Española (art. 69), la Cámara de representación territorial es:
@@ -358,6 +366,14 @@
 - OF-JEREZ-ADMINT-2021-E1-005 (oficial, datos\preguntas\oficiales\jerez_admin-interino_2021_ej1.json): La competencia de la Comunidad Autónoma de Andalucía en materia de servicios sociales está contemplada en:
 - OF-JEREZ-AUX-2023-E1-065 (oficial, datos\preguntas\oficiales\jerez_aux_2023_ej1.json): La Competencia de la Comunidad Autónoma de Andalucía en materia de Régimen Local está contemplada en:
 
+## 0.92 · OF-CADIZ-ADM6-2024-E1-037 ↔ OF-CADIZ-AUX3E-2024-E1-040
+- OF-CADIZ-ADM6-2024-E1-037 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): Según el articulo 38 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, los actos de las Administraciones Publicas sujetos al Derecho Administrativo serán:
+- OF-CADIZ-AUX3E-2024-E1-040 (oficial, datos\preguntas\oficiales\cadiz_aux3estab_2024.json): Según el artículo 98 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, los actos de las Administraciones Públicas sujetos al Derecho Administrativo serán inmediatamente ejecutivos, salvo que:
+
+## 0.92 · OF-CADIZ-AUX3E-2024-E1-040 ↔ OF-CADIZ-AUX9-2025-E1-082
+- OF-CADIZ-AUX3E-2024-E1-040 (oficial, datos\preguntas\oficiales\cadiz_aux3estab_2024.json): Según el artículo 98 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, los actos de las Administraciones Públicas sujetos al Derecho Administrativo serán inmediatamente ejecutivos, salvo que:
+- OF-CADIZ-AUX9-2025-E1-082 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): Según el artículo 38 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, los actos de las Administraciones Públicas sujetos al Derecho Administrativo serán:
+
 ## 0.91 · OF-SAS-ADM-2025-E1-012 ↔ OF-SAS-AUX-2025-E1-019
 - OF-SAS-ADM-2025-E1-012 (oficial, datos\preguntas\oficiales\sas_admin_2025.json): Según la Ley 55/2003 del Estatuto Marco del personal estatutario de los servicios de salud (en adelante Estatuto Marco), las sanciones impuestas por faltas graves prescribirán:
 - OF-SAS-AUX-2025-E1-019 (oficial, datos\preguntas\oficiales\sas_aux_2025.json): Según la Ley 55/2003, del Estatuto Marco del personal estatutario de los servicios de salud (en adelante Estatuto Marco), las faltas muy graves prescribirán:
@@ -385,6 +401,10 @@
 ## 0.88 · OF-CADIZ-ADM-2026-E2-137 ↔ OF-CADIZ-ADM-2026-E2-139
 - OF-CADIZ-ADM-2026-E2-137 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): De conformidad con la Disposición Adicional Segunda de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público (LCSP), ¿cuál es el órgano competente para la tramitación y adjudicación del contrato relativo a la redacción del proyecto técnico de la obra del edificio?
 - OF-CADIZ-ADM-2026-E2-139 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): De conformidad con la Disposición Adicional Segunda de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público (LCSP), ¿cuál es el órgano competente para la tramitación y adjudicación del contrato para la ejecución de la obra del edificio?
+
+## 0.88 · GEN-dipucadiz_admin-E25-007 ↔ GEN-dipucadiz_aux_44-E12-013
+- GEN-dipucadiz_admin-E25-007 (generada, datos\preguntas\generadas\dipucadiz_admin_E25.json): Conforme al artículo 26.3 de la Ley 39/2015, no requerirán de firma electrónica los documentos electrónicos emitidos por las Administraciones Públicas que:
+- GEN-dipucadiz_aux_44-E12-013 (generada, datos\preguntas\generadas\dipucadiz_aux_44_E12.json): De acuerdo con el artículo 26.3 de la Ley 39/2015, de 1 de octubre, no requerirán de firma electrónica los documentos electrónicos emitidos por las Administraciones Públicas:
 
 ## 0.88 · OF-CADIZ-ADM-2026-E1-036 ↔ OF-CADIZ-ADM6-2024-E1-065
 - OF-CADIZ-ADM-2026-E1-036 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): Según la la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, el acuerdo de iniciación en los procedimientos de naturaleza sancionadora se comunicará:
@@ -454,21 +474,21 @@
 - OF-CADIZ-ADM6-2024-E1-044 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): El articulo 57 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas dispone que contra el acuerdo de acumulación:
 - OF-UCA-ADMPI-2021-E1-017 (oficial, datos\preguntas\oficiales\uca_admin-pi_2021_ej1.json): De conformidad con la Ley 39/2015, del Procedimiento Administrativo Común de las Administraciones Públicas, contra el acuerdo de acumulación:
 
+## 0.79 · OF-UCA-AUX-2024-E1-049 ↔ OF-UCA-AUX-2024-E1-052
+- OF-UCA-AUX-2024-E1-049 (oficial, datos\preguntas\oficiales\uca_aux_2024_ej1.json): Según el art. 22.2 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, ¿qué comprenden las retribuciones básicas según el TREBEP?
+- OF-UCA-AUX-2024-E1-052 (oficial, datos\preguntas\oficiales\uca_aux_2024_ej1.json): Según el art. 60.1 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, ¿cómo serán los órganos de selección?
+
 ## 0.79 · OF-CADIZ-ADM-2026-E1-044 ↔ OF-UCA-AUX262-2023-E1-015
 - OF-CADIZ-ADM-2026-E1-044 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): Según el artículo 41 de la Ley 40/2015, de 1 de octubre, del Régimen Jurídico del Sector Público, se entiende por actuación administrativa automatizada:
 - OF-UCA-AUX262-2023-E1-015 (oficial, datos\preguntas\oficiales\uca_aux262_2023_ej1.json): Según el artículo 41.1 de la Ley de Régimen Jurídico del Sector Público, se entiende por actuación administrativa automatizada, cualquier acto o actuación realizada íntegramente a través de medios electrónicos por una Administración Pública en el marco de un procedimiento administrativo y en la que no haya intervenido de forma directa:
-
-## 0.79 · OF-CADIZ-ADM-2026-E1-116 ↔ OF-CADIZ-AUX9-2025-E1-041
-- OF-CADIZ-ADM-2026-E1-116 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): Los tributos propios recogidos en el artículo 2 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, se clasifican en:
-- OF-CADIZ-AUX9-2025-E1-041 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): Entre los recursos enumerados en el artículo 2 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales no se encuentra:
 
 ## 0.79 · OF-CADIZ-AUX7-2024-E2-014 ↔ OF-CADIZ-AUX9-2025-E1-041
 - OF-CADIZ-AUX7-2024-E2-014 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): Los tributos propios recogidos en el artículo 2 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, se clasifican en:
 - OF-CADIZ-AUX9-2025-E1-041 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): Entre los recursos enumerados en el artículo 2 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales no se encuentra:
 
-## 0.78 · GEN-dipucadiz_admin-E13-006 ↔ OF-DIPU-AUX-2026-E1-A-008
-- GEN-dipucadiz_admin-E13-006 (generada, datos\preguntas\generadas\dipucadiz_admin_E13.json): De acuerdo con el artículo 46.2.b) de la Ley 7/1985, de 2 de abril, las sesiones plenarias han de convocarse:
-- OF-DIPU-AUX-2026-E1-A-008 (oficial, datos\preguntas\oficiales\dipucadiz_aux_2026_ej1.json): De conformidad con el artículo 46.2.b) de la Ley 7/1985, de 2 de abril, reguladora de las Bases del Régimen Local, las sesiones plenarias han de convocarse:
+## 0.79 · OF-CADIZ-ADM-2026-E1-116 ↔ OF-CADIZ-AUX9-2025-E1-041
+- OF-CADIZ-ADM-2026-E1-116 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): Los tributos propios recogidos en el artículo 2 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, se clasifican en:
+- OF-CADIZ-AUX9-2025-E1-041 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): Entre los recursos enumerados en el artículo 2 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales no se encuentra:
 
 ## 0.78 · OF-CADIZ-ADM-2026-E1-123 ↔ OF-CADIZ-ADM-2026-E1-124
 - OF-CADIZ-ADM-2026-E1-123 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): Según el artículo 2 de la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, ésta no será de aplicación a:
@@ -493,6 +513,14 @@
 ## 0.77 · OF-CADIZ-AUX3E-2024-E1-012 ↔ OF-CADIZ-AUX7-2024-E2-034
 - OF-CADIZ-AUX3E-2024-E1-012 (oficial, datos\preguntas\oficiales\cadiz_aux3estab_2024.json): Según el artículo 43.2 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, las notificaciones por medios electrónicos se entenderán practicadas:
 - OF-CADIZ-AUX7-2024-E2-034 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): El articulo 43 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas dispone:
+
+## 0.77 · GEN-dipucadiz_admin-E25-020 ↔ GEN-dipucadiz_aux_44-E12-003
+- GEN-dipucadiz_admin-E25-020 (generada, datos\preguntas\generadas\dipucadiz_admin_E25.json): De acuerdo con el artículo 10.1 de la Ley 7/2011, de 3 de noviembre, de Documentos, Archivos y Patrimonio Documental de Andalucía, los documentos de titularidad pública que forman parte del Patrimonio Documental de Andalucía son:
+- GEN-dipucadiz_aux_44-E12-003 (generada, datos\preguntas\generadas\dipucadiz_aux_44_E12.json): Conforme al artículo 10.1 de la Ley 7/2011, de Documentos, Archivos y Patrimonio Documental de Andalucía, los documentos de titularidad pública que forman parte del Patrimonio Documental de Andalucía son:
+
+## 0.77 · OF-UCA-AUX-2024-E1-048 ↔ OF-UCA-AUX-2024-E1-052
+- OF-UCA-AUX-2024-E1-048 (oficial, datos\preguntas\oficiales\uca_aux_2024_ej1.json): Según el art. 15 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, ¿cómo podrán los empleados públicos plantear conflictos colectivos de trabajo?
+- OF-UCA-AUX-2024-E1-052 (oficial, datos\preguntas\oficiales\uca_aux_2024_ej1.json): Según el art. 60.1 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, ¿cómo serán los órganos de selección?
 
 ## 0.76 · OF-UCA-AUX262-2023-E1-015 ↔ OF-UCA-AUX-2024-E1-029
 - OF-UCA-AUX262-2023-E1-015 (oficial, datos\preguntas\oficiales\uca_aux262_2023_ej1.json): Según el artículo 41.1 de la Ley de Régimen Jurídico del Sector Público, se entiende por actuación administrativa automatizada, cualquier acto o actuación realizada íntegramente a través de medios electrónicos por una Administración Pública en el marco de un procedimiento administrativo y en la que no haya intervenido de forma directa:
@@ -526,6 +554,10 @@
 - OF-CADIZ-ADM6-2024-E1-070 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): De conformidad con el artículo 34 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público en caso de responsabilidad patrimonial de una Administración Pública, la indemnización se calculará con arreglo a los criterios de valoración establecidos en:
 - OF-SAS-ADM-2025-E1-031 (oficial, datos\preguntas\oficiales\sas_admin_2025.json): La indemnización por responsabilidad patrimonial de las Administraciones Públicas se calculará con arreglo a los criterios de valoración establecidos en:
 
+## 0.75 · OF-CADIZ-ADM6-2024-E1-088 ↔ OF-UCA-AUX-2024-E1-052
+- OF-CADIZ-ADM6-2024-E1-088 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): Según el artículo 52 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, ¿qué configura el Código de Conducta de los Empleados Públicos?
+- OF-UCA-AUX-2024-E1-052 (oficial, datos\preguntas\oficiales\uca_aux_2024_ej1.json): Según el art. 60.1 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, ¿cómo serán los órganos de selección?
+
 ## 0.75 · OF-CADIZ-AUX9-2025-E1-041 ↔ OF-CADIZ-AUX9-2025-E1-043
 - OF-CADIZ-AUX9-2025-E1-041 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): Entre los recursos enumerados en el artículo 2 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales no se encuentra:
 - OF-CADIZ-AUX9-2025-E1-043 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): Entre el contenido de las ordenanzas fiscales reguladas en el artículo 16 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales no se encuentra:
@@ -533,6 +565,10 @@
 ## 0.75 · OF-CADIZ-AUX9-2025-E1-034 ↔ OF-UCA-AUX-2021-E1-051
 - OF-CADIZ-AUX9-2025-E1-034 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): Conforme al artículo 60 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la ley del Estatuto Básico del Empleado Público:
 - OF-UCA-AUX-2021-E1-051 (oficial, datos\preguntas\oficiales\uca_aux_2021_ej1.json): Según el Real Decreto Legislativo 5/2015 (artículo 60), de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, no podrán formar parte de los órganos de selección:
+
+## 0.75 · GEN-dipucadiz_admin-E25-012 ↔ GEN-dipucadiz_aux_44-E12-018
+- GEN-dipucadiz_admin-E25-012 (generada, datos\preguntas\generadas\dipucadiz_admin_E25.json): Conforme al artículo 46.2 de la Ley 40/2015, los documentos electrónicos que contengan actos administrativos que afecten a derechos o intereses de los particulares deberán conservarse en soportes de esta naturaleza:
+- GEN-dipucadiz_aux_44-E12-018 (generada, datos\preguntas\generadas\dipucadiz_aux_44_E12.json): Según el artículo 46.2 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, los documentos electrónicos que contengan actos administrativos que afecten a derechos o intereses de los particulares deberán conservarse en soportes electrónicos:
 
 ## 0.75 · OF-CADIZ-AUX9-2025-E1-029 ↔ OF-UCA-AUX-2021-E1-044
 - OF-CADIZ-AUX9-2025-E1-029 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): El artículo 8 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, clasifica a los empleados públicos en:
@@ -578,6 +614,10 @@
 - OF-SAS-AUX-2025-E1-040 (oficial, datos\preguntas\oficiales\sas_aux_2025.json): Según la Ley 40/2015, para la valida constitución del órgano colegiado a efectos de la celebración de sesiones, deliberaciones y toma de acuerdos, se requerirá:
 - OF-UCA-AUX-2024-E1-026 (oficial, datos\preguntas\oficiales\uca_aux_2024_ej1.json): En relación al artículo 17 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, para la válida constitución del órgano, a efectos de la celebración de sesiones, deliberaciones y toma de acuerdos se requerirá:
 
+## 0.74 · OF-UCA-AUX-2024-E1-046 ↔ OF-UCA-AUX-2024-E1-052
+- OF-UCA-AUX-2024-E1-046 (oficial, datos\preguntas\oficiales\uca_aux_2024_ej1.json): Según el art.11.1 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, en función de la duración del contrato del personal laboral, éste podrá ser:
+- OF-UCA-AUX-2024-E1-052 (oficial, datos\preguntas\oficiales\uca_aux_2024_ej1.json): Según el art. 60.1 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, ¿cómo serán los órganos de selección?
+
 ## 0.73 · OF-CADIZ-ADM-2026-E1-084 ↔ OF-UCA-AUX-2021-E1-059
 - OF-CADIZ-ADM-2026-E1-084 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): La potestad disciplinaria, regulada en el artículo 94 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, se ejercerá de acuerdo con los siguientes principios:
 - OF-UCA-AUX-2021-E1-059 (oficial, datos\preguntas\oficiales\uca_aux_2021_ej1.json): Según el Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público (artículo 95), el acoso laboral es una falta:
@@ -601,6 +641,10 @@
 ## 0.73 · OF-CADIZ-ADM6-2024-E1-040 ↔ OF-CADIZ-AUX3E-2024-E1-015
 - OF-CADIZ-ADM6-2024-E1-040 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): ¿Cuál de los siguientes actos de las Administraciones Publicas es considerado por la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas como nulo de pleno derecho?
 - OF-CADIZ-AUX3E-2024-E1-015 (oficial, datos\preguntas\oficiales\cadiz_aux3estab_2024.json): Según el artículo 47 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, ¿Cuál de los siguientes actos administrativos es nulo de pleno derecho?
+
+## 0.72 · OF-UCA-AUX-2021-E1-048 ↔ OF-UCA-AUX-2024-E1-052
+- OF-UCA-AUX-2021-E1-048 (oficial, datos\preguntas\oficiales\uca_aux_2021_ej1.json): Según el artículo 48 del Real Decreto Legislativo 5/2015, de 30 de octubre por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, por traslado de domicilio sin cambio de residencia se tendrá un permiso de:
+- OF-UCA-AUX-2024-E1-052 (oficial, datos\preguntas\oficiales\uca_aux_2024_ej1.json): Según el art. 60.1 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, ¿cómo serán los órganos de selección?
 
 ## 0.72 · OF-UCA-ADMPI-2023-E1-030 ↔ OF-UCA-AUX-2021-E1-049
 - OF-UCA-ADMPI-2023-E1-030 (oficial, datos\preguntas\oficiales\uca_adminpi_2023_ej1.json): ¿Cuál de las siguientes es una causa de pérdida de la condición de funcionario de carrera, de acuerdo con lo previsto en el artículo 63 del EBEP?
@@ -654,9 +698,21 @@
 - OF-CADIZ-ADM-2026-E1-095 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): El artículo 19 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases de Régimen Local señala:
 - OF-DIPU-AUX21-2023-E1-A-R002 (oficial, datos\preguntas\oficiales\dipucadiz_aux21_2023_ej1.json): De acuerdo con la Ley de Bases de Régimen Local:
 
+## 0.71 · OF-CADIZ-ADM6-2024-E1-094 ↔ OF-UCA-AUX-2024-E1-052
+- OF-CADIZ-ADM6-2024-E1-094 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): Según el Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, ¿en qué modalidad de carrera profesional no es necesario cambiar de puesto de trabajo?
+- OF-UCA-AUX-2024-E1-052 (oficial, datos\preguntas\oficiales\uca_aux_2024_ej1.json): Según el art. 60.1 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, ¿cómo serán los órganos de selección?
+
 ## 0.71 · OF-UCA-ADMPI-2021-E1-061 ↔ OF-UCA-AUX-2021-E1-065
 - OF-UCA-ADMPI-2021-E1-061 (oficial, datos\preguntas\oficiales\uca_admin-pi_2021_ej1.json): Las Universidades públicas estarán integradas por:
 - OF-UCA-AUX-2021-E1-065 (oficial, datos\preguntas\oficiales\uca_aux_2021_ej1.json): El art. 7 de la Ley Orgánica de Universidades establece que las Universidades Públicas están integradas por:
+
+## 0.71 · GEN-dipucadiz_admin-E25-018 ↔ GEN-dipucadiz_aux_44-E12-009
+- GEN-dipucadiz_admin-E25-018 (generada, datos\preguntas\generadas\dipucadiz_admin_E25.json): Conforme al artículo 49.3 de la Ley 7/2011, de 3 de noviembre, de Documentos, Archivos y Patrimonio Documental de Andalucía, deberán estar a cargo de personal con la cualificación y nivel técnico que sea necesario los archivos de las diputaciones provinciales y los de los ayuntamientos de municipios con más de:
+- GEN-dipucadiz_aux_44-E12-009 (generada, datos\preguntas\generadas\dipucadiz_aux_44_E12.json): Conforme al artículo 49.3 de la Ley 7/2011, de Documentos, Archivos y Patrimonio Documental de Andalucía, deberán estar a cargo de personal con la cualificación y nivel técnico necesarios los archivos de las diputaciones provinciales y de los ayuntamientos de municipios con más de:
+
+## 0.71 · OF-UCA-AUX-2024-E1-050 ↔ OF-UCA-AUX-2024-E1-052
+- OF-UCA-AUX-2024-E1-050 (oficial, datos\preguntas\oficiales\uca_aux_2024_ej1.json): ¿Quiénes serán los responsables del normal desarrollo de las reuniones en el centro de trabajo según el art. 46.2 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público?
+- OF-UCA-AUX-2024-E1-052 (oficial, datos\preguntas\oficiales\uca_aux_2024_ej1.json): Según el art. 60.1 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, ¿cómo serán los órganos de selección?
 
 ## 0.70 · OF-ALGEC-AUX-2026-E1-015 ↔ OF-JEREZ-ADM-2023-E1-017
 - OF-ALGEC-AUX-2026-E1-015 (oficial, datos\preguntas\oficiales\algeciras_aux_2026_ej1.json): De acuerdo con la Ley 7/1985 (LBRL), son elementos del Municipio:
@@ -690,6 +746,10 @@
 - GEN-dipucadiz_admin-C01-009 (generada, datos\preguntas\generadas\dipucadiz_admin_C01.json): Según el artículo 24.1 de la Constitución Española, todas las personas tienen derecho a obtener la tutela efectiva de los jueces y tribunales:
 - OF-CADIZ-ADM6-2024-E1-003 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): El articulo 24 de la Constitución Española señala:
 
+## 0.69 · OF-UCA-AUX-2021-E1-048 ↔ OF-UCA-AUX-2024-E1-049
+- OF-UCA-AUX-2021-E1-048 (oficial, datos\preguntas\oficiales\uca_aux_2021_ej1.json): Según el artículo 48 del Real Decreto Legislativo 5/2015, de 30 de octubre por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, por traslado de domicilio sin cambio de residencia se tendrá un permiso de:
+- OF-UCA-AUX-2024-E1-049 (oficial, datos\preguntas\oficiales\uca_aux_2024_ej1.json): Según el art. 22.2 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, ¿qué comprenden las retribuciones básicas según el TREBEP?
+
 ## 0.69 · OF-CADIZ-AUX9-2025-E1-043 ↔ OF-CADIZ-AUX9-2025-E1-047
 - OF-CADIZ-AUX9-2025-E1-043 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): Entre el contenido de las ordenanzas fiscales reguladas en el artículo 16 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales no se encuentra:
 - OF-CADIZ-AUX9-2025-E1-047 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): El artículo 168 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales reconoce que el presupuesto de la Entidad Local, será formado por:
@@ -706,13 +766,17 @@
 - OF-CADIZ-ADM-2026-E1-118 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): Conforme al artículo 2 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, la hacienda de las entidades locales estará constituida por los siguientes recursos:
 - OF-CADIZ-AUX9-2025-E1-041 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): Entre los recursos enumerados en el artículo 2 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales no se encuentra:
 
+## 0.69 · OF-UCA-AUX-2024-E1-052 ↔ OF-UCA-AUX-2024-E1-053
+- OF-UCA-AUX-2024-E1-052 (oficial, datos\preguntas\oficiales\uca_aux_2024_ej1.json): Según el art. 60.1 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, ¿cómo serán los órganos de selección?
+- OF-UCA-AUX-2024-E1-053 (oficial, datos\preguntas\oficiales\uca_aux_2024_ej1.json): Según el art. 61.6 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, ¿qué carácter tendrá la aplicación el sistema de concurso cuando se trate de seleccionar a los funcionarios de carrera?
+
+## 0.68 · OF-CADIZ-ADM-2026-E1-082 ↔ OF-UCA-AUX-2024-E1-052
+- OF-CADIZ-ADM-2026-E1-082 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): Los órganos específicos de representación de los funcionarios, según detalla el Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público:
+- OF-UCA-AUX-2024-E1-052 (oficial, datos\preguntas\oficiales\uca_aux_2024_ej1.json): Según el art. 60.1 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, ¿cómo serán los órganos de selección?
+
 ## 0.68 · OF-CADIZ-ADM6-2024-E1-123 ↔ OF-CADIZ-ADM6-2024-E1-125
 - OF-CADIZ-ADM6-2024-E1-123 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): Conforme al Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, es preceptivo para el Ayuntamiento, el establecimiento y exigencia del Impuesto sobre:
 - OF-CADIZ-ADM6-2024-E1-125 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): Conforme al Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, el municipio podrá exigir tasas por los servicios siguientes:
-
-## 0.68 · OF-CADIZ-AUX7-2024-E2-009 ↔ OF-CADIZ-AUX7-2024-E2-014
-- OF-CADIZ-AUX7-2024-E2-009 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): Conforme al artículo 2 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, la hacienda de las entidades locales estará constituida por los siguientes recursos:
-- OF-CADIZ-AUX7-2024-E2-014 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): Los tributos propios recogidos en el artículo 2 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, se clasifican en:
 
 ## 0.68 · OF-CADIZ-ADM-2026-E1-118 ↔ OF-CADIZ-AUX7-2024-E2-014
 - OF-CADIZ-ADM-2026-E1-118 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): Conforme al artículo 2 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, la hacienda de las entidades locales estará constituida por los siguientes recursos:
@@ -726,12 +790,16 @@
 - OF-CADIZ-ADM-2026-E1-116 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): Los tributos propios recogidos en el artículo 2 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, se clasifican en:
 - OF-CADIZ-AUX7-2024-E2-009 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): Conforme al artículo 2 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, la hacienda de las entidades locales estará constituida por los siguientes recursos:
 
-## 0.68 · OF-CADIZ-AUX7-2024-E2-014 ↔ OF-CADIZ-AUX9-2025-E1-047
+## 0.68 · OF-CADIZ-AUX7-2024-E2-009 ↔ OF-CADIZ-AUX7-2024-E2-014
+- OF-CADIZ-AUX7-2024-E2-009 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): Conforme al artículo 2 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, la hacienda de las entidades locales estará constituida por los siguientes recursos:
 - OF-CADIZ-AUX7-2024-E2-014 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): Los tributos propios recogidos en el artículo 2 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, se clasifican en:
-- OF-CADIZ-AUX9-2025-E1-047 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): El artículo 168 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales reconoce que el presupuesto de la Entidad Local, será formado por:
 
 ## 0.68 · OF-CADIZ-ADM-2026-E1-116 ↔ OF-CADIZ-AUX9-2025-E1-047
 - OF-CADIZ-ADM-2026-E1-116 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): Los tributos propios recogidos en el artículo 2 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, se clasifican en:
+- OF-CADIZ-AUX9-2025-E1-047 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): El artículo 168 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales reconoce que el presupuesto de la Entidad Local, será formado por:
+
+## 0.68 · OF-CADIZ-AUX7-2024-E2-014 ↔ OF-CADIZ-AUX9-2025-E1-047
+- OF-CADIZ-AUX7-2024-E2-014 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): Los tributos propios recogidos en el artículo 2 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, se clasifican en:
 - OF-CADIZ-AUX9-2025-E1-047 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): El artículo 168 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales reconoce que el presupuesto de la Entidad Local, será formado por:
 
 ## 0.68 · OF-UCA-AUX-2021-E1-033 ↔ OF-UCA-AUX-2024-E1-036
@@ -762,6 +830,10 @@
 - OF-CADIZ-AUX7-2024-E2-011 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): El contenido de las ordenanzas fiscales se regulan en el siguiente artículo del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales:
 - OF-CADIZ-AUX9-2025-E1-041 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): Entre los recursos enumerados en el artículo 2 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales no se encuentra:
 
+## 0.67 · OF-UCA-AUX-2024-E1-049 ↔ OF-UCA-AUX-2024-E1-050
+- OF-UCA-AUX-2024-E1-049 (oficial, datos\preguntas\oficiales\uca_aux_2024_ej1.json): Según el art. 22.2 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, ¿qué comprenden las retribuciones básicas según el TREBEP?
+- OF-UCA-AUX-2024-E1-050 (oficial, datos\preguntas\oficiales\uca_aux_2024_ej1.json): ¿Quiénes serán los responsables del normal desarrollo de las reuniones en el centro de trabajo según el art. 46.2 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público?
+
 ## 0.67 · OF-CADIZ-AUX9-2025-E1-047 ↔ OF-JEREZ-ADM-2023-E2-030
 - OF-CADIZ-AUX9-2025-E1-047 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): El artículo 168 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales reconoce que el presupuesto de la Entidad Local, será formado por:
 - OF-JEREZ-ADM-2023-E2-030 (oficial, datos\preguntas\oficiales\jerez_admin_2023_ej2.json): Según el art. 174 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, no son posibles los gastos plurianuales para sufragar:
@@ -774,12 +846,12 @@
 - OF-CADIZ-AUX7-2024-E2-001 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): Conforme al artículo 163 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, el ejercicio presupuestario coincidirá con el año natural y a el se imputarán:
 - OF-CADIZ-AUX7-2024-E2-009 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): Conforme al artículo 2 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, la hacienda de las entidades locales estará constituida por los siguientes recursos:
 
-## 0.67 · OF-CADIZ-ADM-2026-E1-114 ↔ OF-JEREZ-ADM-2023-E2-023
-- OF-CADIZ-ADM-2026-E1-114 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): El artículo 184 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales señala que la gestión del procedimiento del presupuesto de gasto se realizará en las siguientes fases:
-- OF-JEREZ-ADM-2023-E2-023 (oficial, datos\preguntas\oficiales\jerez_admin_2023_ej2.json): Una vez formalizado el contrato con la entidad mercantil Gestión S.L., según el Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, ¿cuáles son las fases del gasto?:
-
 ## 0.67 · OF-CADIZ-AUX7-2024-E2-006 ↔ OF-JEREZ-ADM-2023-E2-023
 - OF-CADIZ-AUX7-2024-E2-006 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): El artículo 184 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales señala que la gestión del procedimiento del presupuesto de gasto se realizará en las siguientes fases:
+- OF-JEREZ-ADM-2023-E2-023 (oficial, datos\preguntas\oficiales\jerez_admin_2023_ej2.json): Una vez formalizado el contrato con la entidad mercantil Gestión S.L., según el Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, ¿cuáles son las fases del gasto?:
+
+## 0.67 · OF-CADIZ-ADM-2026-E1-114 ↔ OF-JEREZ-ADM-2023-E2-023
+- OF-CADIZ-ADM-2026-E1-114 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): El artículo 184 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales señala que la gestión del procedimiento del presupuesto de gasto se realizará en las siguientes fases:
 - OF-JEREZ-ADM-2023-E2-023 (oficial, datos\preguntas\oficiales\jerez_admin_2023_ej2.json): Una vez formalizado el contrato con la entidad mercantil Gestión S.L., según el Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, ¿cuáles son las fases del gasto?:
 
 ## 0.67 · OF-CADIZ-AUX9-2025-E1-041 ↔ OF-CADIZ-AUX9-2025-E1-042
@@ -826,18 +898,6 @@
 - OF-CADIZ-ADM6-2024-E1-124 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): Conforme al Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, por el aprovechamiento especial de dominio público, los municipios podrán establecer un/una:
 - OF-CADIZ-ADM6-2024-E1-125 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): Conforme al Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, el municipio podrá exigir tasas por los servicios siguientes:
 
-## 0.67 · OF-CADIZ-ADM-2026-E1-025 ↔ OF-CADIZ-ADM6-2024-E1-048
-- OF-CADIZ-ADM-2026-E1-025 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): Según la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, ¿En qué consiste la concentración de trámites?
-- OF-CADIZ-ADM6-2024-E1-048 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): ¿En que consiste la concentración de trámites a la que alude el artículo 72 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas?
-
-## 0.67 · OF-CADIZ-ADM-2026-E1-116 ↔ OF-CADIZ-AUX7-2024-E2-011
-- OF-CADIZ-ADM-2026-E1-116 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): Los tributos propios recogidos en el artículo 2 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, se clasifican en:
-- OF-CADIZ-AUX7-2024-E2-011 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): El contenido de las ordenanzas fiscales se regulan en el siguiente artículo del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales:
-
-## 0.67 · OF-UCA-ADMPI-2021-E1-050 ↔ OF-UCA-AUX262-2023-E1-086
-- OF-UCA-ADMPI-2021-E1-050 (oficial, datos\preguntas\oficiales\uca_admin-pi_2021_ej1.json): Conforme a lo establecido en las Normas de Ejecución del Presupuesto de la Universidad de Cádiz, la competencia para la aprobación de expedientes de transferencias de crédito, siempre que su importe no supere los 600.000 euros, corresponde al:
-- OF-UCA-AUX262-2023-E1-086 (oficial, datos\preguntas\oficiales\uca_aux262_2023_ej1.json): Según se establece en el artículo 43.1 de las Normas de Ejecución del Presupuesto de la Universidad de Cádiz para el ejercicio 2023, la competencia para la aprobación de expedientes de transferencias de crédito, siempre que su importe no supere los 600.000 euros, corresponde:
-
 ## 0.67 · OF-UCA-AUX262-2023-E1-063 ↔ OF-UCA-AUX-2021-E1-069
 - OF-UCA-AUX262-2023-E1-063 (oficial, datos\preguntas\oficiales\uca_aux262_2023_ej1.json): De acuerdo con el artículo 20 de la Ley Orgánica de Universidades, el Rector será elegido por:
 - OF-UCA-AUX-2021-E1-069 (oficial, datos\preguntas\oficiales\uca_aux_2021_ej1.json): En cuanto a la elección del Rector, el art. 20 de la Ley Orgánica de Universidades establece que:
@@ -850,6 +910,18 @@
 - OF-JEREZ-ADM-2023-E1-035 (oficial, datos\preguntas\oficiales\jerez_admin_2023_ej1.json): Las fuentes del derecho son:
 - OF-JEREZ-AUX-2023-E1-014 (oficial, datos\preguntas\oficiales\jerez_aux_2023_ej1.json): Según el Código Civil, son fuentes del Derecho:
 
+## 0.67 · OF-CADIZ-ADM-2026-E1-025 ↔ OF-CADIZ-ADM6-2024-E1-048
+- OF-CADIZ-ADM-2026-E1-025 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): Según la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, ¿En qué consiste la concentración de trámites?
+- OF-CADIZ-ADM6-2024-E1-048 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): ¿En que consiste la concentración de trámites a la que alude el artículo 72 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas?
+
+## 0.67 · OF-UCA-ADMPI-2021-E1-050 ↔ OF-UCA-AUX262-2023-E1-086
+- OF-UCA-ADMPI-2021-E1-050 (oficial, datos\preguntas\oficiales\uca_admin-pi_2021_ej1.json): Conforme a lo establecido en las Normas de Ejecución del Presupuesto de la Universidad de Cádiz, la competencia para la aprobación de expedientes de transferencias de crédito, siempre que su importe no supere los 600.000 euros, corresponde al:
+- OF-UCA-AUX262-2023-E1-086 (oficial, datos\preguntas\oficiales\uca_aux262_2023_ej1.json): Según se establece en el artículo 43.1 de las Normas de Ejecución del Presupuesto de la Universidad de Cádiz para el ejercicio 2023, la competencia para la aprobación de expedientes de transferencias de crédito, siempre que su importe no supere los 600.000 euros, corresponde:
+
+## 0.67 · OF-CADIZ-ADM-2026-E1-116 ↔ OF-CADIZ-AUX7-2024-E2-011
+- OF-CADIZ-ADM-2026-E1-116 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): Los tributos propios recogidos en el artículo 2 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, se clasifican en:
+- OF-CADIZ-AUX7-2024-E2-011 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): El contenido de las ordenanzas fiscales se regulan en el siguiente artículo del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales:
+
 ## 0.67 · OF-CADIZ-ADM-2026-E1-118 ↔ OF-CADIZ-AUX7-2024-E2-001
 - OF-CADIZ-ADM-2026-E1-118 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): Conforme al artículo 2 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, la hacienda de las entidades locales estará constituida por los siguientes recursos:
 - OF-CADIZ-AUX7-2024-E2-001 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): Conforme al artículo 163 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, el ejercicio presupuestario coincidirá con el año natural y a el se imputarán:
@@ -861,6 +933,10 @@
 ## 0.66 · OF-CADIZ-ADM-2026-E1-120 ↔ OF-DIPU-AUX-2026-E1-A-R003
 - OF-CADIZ-ADM-2026-E1-120 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): La Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres, define en su artículo 6 la discriminación directa como:
 - OF-DIPU-AUX-2026-E1-A-R003 (oficial, datos\preguntas\oficiales\dipucadiz_aux_2026_ej1.json): A tenor de lo dispuesto en el artículo 6.1 de la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres ¿cuál es la definición de discriminación directa por razón de sexo?
+
+## 0.66 · OF-CADIZ-ADM6-2024-E1-097 ↔ OF-UCA-AUX-2024-E1-052
+- OF-CADIZ-ADM6-2024-E1-097 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): Conforme al artículo 37 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, queda excluida de la obligatoriedad de la negociación, las siguientes materias:
+- OF-UCA-AUX-2024-E1-052 (oficial, datos\preguntas\oficiales\uca_aux_2024_ej1.json): Según el art. 60.1 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, ¿cómo serán los órganos de selección?
 
 ## 0.66 · OF-CADIZ-ADM-2026-E1-086 ↔ OF-UCA-AUX-2024-E1-057
 - OF-CADIZ-ADM-2026-E1-086 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): La prescripción de las infracciones por faltas graves, según el artículo 97 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público es:
@@ -926,6 +1002,10 @@
 - OF-CADIZ-ADM6-2024-E1-126 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): Según el Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, las ordenanzas fiscales de un Ayuntamiento se aprueban definitivamente, en su caso, por el/la:
 - OF-JEREZ-ADM-2023-E2-030 (oficial, datos\preguntas\oficiales\jerez_admin_2023_ej2.json): Según el art. 174 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, no son posibles los gastos plurianuales para sufragar:
 
+## 0.65 · OF-CADIZ-ADM-2026-E1-082 ↔ OF-UCA-AUX-2024-E1-049
+- OF-CADIZ-ADM-2026-E1-082 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): Los órganos específicos de representación de los funcionarios, según detalla el Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público:
+- OF-UCA-AUX-2024-E1-049 (oficial, datos\preguntas\oficiales\uca_aux_2024_ej1.json): Según el art. 22.2 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, ¿qué comprenden las retribuciones básicas según el TREBEP?
+
 ## 0.65 · OF-CADIZ-ADM6-2024-E1-095 ↔ OF-UCA-AUX-2024-E1-059
 - OF-CADIZ-ADM6-2024-E1-095 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): Conforme a lo señalado en el Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, ¿cuándo prescriben las faltas tipificadas como graves?
 - OF-UCA-AUX-2024-E1-059 (oficial, datos\preguntas\oficiales\uca_aux_2024_ej1.json): Según el art. 94.3 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, ¿qué sucede con los hechos declarados probados por resoluciones judiciales firmes?
@@ -946,12 +1026,12 @@
 - OF-CADIZ-ADM-2026-E1-082 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): Los órganos específicos de representación de los funcionarios, según detalla el Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público:
 - OF-CADIZ-ADM6-2024-E1-095 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): Conforme a lo señalado en el Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, ¿cuándo prescriben las faltas tipificadas como graves?
 
-## 0.65 · OF-CADIZ-ADM-2026-E1-114 ↔ OF-CADIZ-AUX9-2025-E1-048
-- OF-CADIZ-ADM-2026-E1-114 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): El artículo 184 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales señala que la gestión del procedimiento del presupuesto de gasto se realizará en las siguientes fases:
-- OF-CADIZ-AUX9-2025-E1-048 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): El artículo 184 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, reconoce que La gestión del presupuesto de gastos se realizará en las siguientes fases cuyo contenido se establecerá reglamentariamente:
-
 ## 0.65 · OF-CADIZ-AUX7-2024-E2-006 ↔ OF-CADIZ-AUX9-2025-E1-048
 - OF-CADIZ-AUX7-2024-E2-006 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): El artículo 184 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales señala que la gestión del procedimiento del presupuesto de gasto se realizará en las siguientes fases:
+- OF-CADIZ-AUX9-2025-E1-048 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): El artículo 184 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, reconoce que La gestión del presupuesto de gastos se realizará en las siguientes fases cuyo contenido se establecerá reglamentariamente:
+
+## 0.65 · OF-CADIZ-ADM-2026-E1-114 ↔ OF-CADIZ-AUX9-2025-E1-048
+- OF-CADIZ-ADM-2026-E1-114 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): El artículo 184 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales señala que la gestión del procedimiento del presupuesto de gasto se realizará en las siguientes fases:
 - OF-CADIZ-AUX9-2025-E1-048 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): El artículo 184 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, reconoce que La gestión del presupuesto de gastos se realizará en las siguientes fases cuyo contenido se establecerá reglamentariamente:
 
 ## 0.65 · OF-CADIZ-ADM6-2024-E1-123 ↔ OF-CADIZ-ADM6-2024-E1-124
@@ -966,10 +1046,6 @@
 - OF-DIPU-ADM-2026-E1-A-028 (oficial, datos\preguntas\oficiales\dipucadiz_admin_2026_ej1.json): ¿Cuál de las siguientes NO es una sanción disciplinaria prevista en el Real Decreto Legislativo 5/2015 de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público?
 - OF-UCA-AUX-2024-E1-048 (oficial, datos\preguntas\oficiales\uca_aux_2024_ej1.json): Según el art. 15 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, ¿cómo podrán los empleados públicos plantear conflictos colectivos de trabajo?
 
-## 0.64 · OF-CADIZ-ADM-2026-E1-116 ↔ OF-CADIZ-ADM6-2024-E1-126
-- OF-CADIZ-ADM-2026-E1-116 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): Los tributos propios recogidos en el artículo 2 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, se clasifican en:
-- OF-CADIZ-ADM6-2024-E1-126 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): Según el Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, las ordenanzas fiscales de un Ayuntamiento se aprueban definitivamente, en su caso, por el/la:
-
 ## 0.64 · OF-CADIZ-ADM6-2024-E1-126 ↔ OF-CADIZ-AUX7-2024-E2-014
 - OF-CADIZ-ADM6-2024-E1-126 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): Según el Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, las ordenanzas fiscales de un Ayuntamiento se aprueban definitivamente, en su caso, por el/la:
 - OF-CADIZ-AUX7-2024-E2-014 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): Los tributos propios recogidos en el artículo 2 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, se clasifican en:
@@ -977,6 +1053,10 @@
 ## 0.64 · OF-CADIZ-ADM6-2024-E1-126 ↔ OF-DIPU-ADM-2026-E1-A-048
 - OF-CADIZ-ADM6-2024-E1-126 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): Según el Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, las ordenanzas fiscales de un Ayuntamiento se aprueban definitivamente, en su caso, por el/la:
 - OF-DIPU-ADM-2026-E1-A-048 (oficial, datos\preguntas\oficiales\dipucadiz_admin_2026_ej1.json): ¿Cuál es el hecho imponible de las contribuciones especiales según el Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales?
+
+## 0.64 · OF-CADIZ-ADM-2026-E1-116 ↔ OF-CADIZ-ADM6-2024-E1-126
+- OF-CADIZ-ADM-2026-E1-116 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): Los tributos propios recogidos en el artículo 2 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, se clasifican en:
+- OF-CADIZ-ADM6-2024-E1-126 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): Según el Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, las ordenanzas fiscales de un Ayuntamiento se aprueban definitivamente, en su caso, por el/la:
 
 ## 0.64 · OF-CADIZ-AUX9-2025-E1-043 ↔ OF-JEREZ-ADM-2023-E2-030
 - OF-CADIZ-AUX9-2025-E1-043 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): Entre el contenido de las ordenanzas fiscales reguladas en el artículo 16 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales no se encuentra:
@@ -1010,6 +1090,14 @@
 - OF-CADIZ-AUX9-2025-E1-042 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): La revisión de actos en vía administrativa se regula en el siguiente artículo del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales:
 - OF-CADIZ-AUX9-2025-E1-047 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): El artículo 168 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales reconoce que el presupuesto de la Entidad Local, será formado por:
 
+## 0.64 · OF-CADIZ-ADM-2026-E1-078 ↔ OF-UCA-AUX-2024-E1-052
+- OF-CADIZ-ADM-2026-E1-078 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): Conforme el artículo 56 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, para poder participar en los procesos selectivos será necesario reunir los siguientes requisitos:
+- OF-UCA-AUX-2024-E1-052 (oficial, datos\preguntas\oficiales\uca_aux_2024_ej1.json): Según el art. 60.1 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, ¿cómo serán los órganos de selección?
+
+## 0.64 · OF-CADIZ-AUX9-2025-E1-031 ↔ OF-UCA-AUX-2024-E1-052
+- OF-CADIZ-AUX9-2025-E1-031 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): Conforme el artículo 56 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, para poder participar en los procesos selectivos será necesario reunir los siguientes requisitos:
+- OF-UCA-AUX-2024-E1-052 (oficial, datos\preguntas\oficiales\uca_aux_2024_ej1.json): Según el art. 60.1 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, ¿cómo serán los órganos de selección?
+
 ## 0.64 · OF-CADIZ-ADM6-2024-E1-123 ↔ OF-CADIZ-AUX9-2025-E1-041
 - OF-CADIZ-ADM6-2024-E1-123 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): Conforme al Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, es preceptivo para el Ayuntamiento, el establecimiento y exigencia del Impuesto sobre:
 - OF-CADIZ-AUX9-2025-E1-041 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): Entre los recursos enumerados en el artículo 2 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales no se encuentra:
@@ -1018,13 +1106,13 @@
 - OF-CADIZ-ADM-2026-E1-082 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): Los órganos específicos de representación de los funcionarios, según detalla el Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público:
 - OF-CADIZ-ADM6-2024-E1-088 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): Según el artículo 52 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, ¿qué configura el Código de Conducta de los Empleados Públicos?
 
-## 0.64 · OF-CADIZ-ADM-2026-E1-086 ↔ OF-CADIZ-ADM6-2024-E1-097
-- OF-CADIZ-ADM-2026-E1-086 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): La prescripción de las infracciones por faltas graves, según el artículo 97 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público es:
-- OF-CADIZ-ADM6-2024-E1-097 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): Conforme al artículo 37 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, queda excluida de la obligatoriedad de la negociación, las siguientes materias:
-
 ## 0.64 · OF-CADIZ-ADM6-2024-E1-123 ↔ OF-CADIZ-AUX7-2024-E2-001
 - OF-CADIZ-ADM6-2024-E1-123 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): Conforme al Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, es preceptivo para el Ayuntamiento, el establecimiento y exigencia del Impuesto sobre:
 - OF-CADIZ-AUX7-2024-E2-001 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): Conforme al artículo 163 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, el ejercicio presupuestario coincidirá con el año natural y a el se imputarán:
+
+## 0.64 · OF-CADIZ-ADM-2026-E1-086 ↔ OF-CADIZ-ADM6-2024-E1-097
+- OF-CADIZ-ADM-2026-E1-086 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): La prescripción de las infracciones por faltas graves, según el artículo 97 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público es:
+- OF-CADIZ-ADM6-2024-E1-097 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): Conforme al artículo 37 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, queda excluida de la obligatoriedad de la negociación, las siguientes materias:
 
 ## 0.64 · OF-CADIZ-ADM6-2024-E1-123 ↔ OF-JEREZ-ADM-2023-E2-030
 - OF-CADIZ-ADM6-2024-E1-123 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): Conforme al Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, es preceptivo para el Ayuntamiento, el establecimiento y exigencia del Impuesto sobre:
@@ -1037,6 +1125,10 @@
 ## 0.64 · OF-DIPU-ADM-2026-E1-A-028 ↔ OF-UCA-AUX-2024-E1-059
 - OF-DIPU-ADM-2026-E1-A-028 (oficial, datos\preguntas\oficiales\dipucadiz_admin_2026_ej1.json): ¿Cuál de las siguientes NO es una sanción disciplinaria prevista en el Real Decreto Legislativo 5/2015 de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público?
 - OF-UCA-AUX-2024-E1-059 (oficial, datos\preguntas\oficiales\uca_aux_2024_ej1.json): Según el art. 94.3 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, ¿qué sucede con los hechos declarados probados por resoluciones judiciales firmes?
+
+## 0.64 · OF-CADIZ-ADM-2026-E1-082 ↔ OF-CADIZ-ADM6-2024-E1-094
+- OF-CADIZ-ADM-2026-E1-082 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): Los órganos específicos de representación de los funcionarios, según detalla el Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público:
+- OF-CADIZ-ADM6-2024-E1-094 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): Según el Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, ¿en qué modalidad de carrera profesional no es necesario cambiar de puesto de trabajo?
 
 ## 0.64 · OF-CADIZ-ADM6-2024-E1-123 ↔ OF-CADIZ-AUX7-2024-E2-009
 - OF-CADIZ-ADM6-2024-E1-123 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): Conforme al Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, es preceptivo para el Ayuntamiento, el establecimiento y exigencia del Impuesto sobre:
@@ -1094,13 +1186,13 @@
 - OF-UCA-ADMPI-2023-E1-005 (oficial, datos\preguntas\oficiales\uca_adminpi_2023_ej1.json): La delegación de firma
 - OF-UCA-AUX262-2023-E1-010 (oficial, datos\preguntas\oficiales\uca_aux262_2023_ej1.json): Según el artículo 12.2 de la Ley de Régimen Jurídico del Sector Público, la delegación de firma:
 
-## 0.62 · OF-CADIZ-ADM6-2024-E1-124 ↔ OF-CADIZ-AUX7-2024-E2-014
-- OF-CADIZ-ADM6-2024-E1-124 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): Conforme al Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, por el aprovechamiento especial de dominio público, los municipios podrán establecer un/una:
-- OF-CADIZ-AUX7-2024-E2-014 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): Los tributos propios recogidos en el artículo 2 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, se clasifican en:
-
 ## 0.62 · OF-CADIZ-ADM-2026-E1-116 ↔ OF-CADIZ-ADM6-2024-E1-124
 - OF-CADIZ-ADM-2026-E1-116 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): Los tributos propios recogidos en el artículo 2 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, se clasifican en:
 - OF-CADIZ-ADM6-2024-E1-124 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): Conforme al Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, por el aprovechamiento especial de dominio público, los municipios podrán establecer un/una:
+
+## 0.62 · OF-CADIZ-ADM6-2024-E1-124 ↔ OF-CADIZ-AUX7-2024-E2-014
+- OF-CADIZ-ADM6-2024-E1-124 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): Conforme al Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, por el aprovechamiento especial de dominio público, los municipios podrán establecer un/una:
+- OF-CADIZ-AUX7-2024-E2-014 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): Los tributos propios recogidos en el artículo 2 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, se clasifican en:
 
 ## 0.62 · OF-DIPU-ADM-2026-E1-A-028 ↔ OF-UCA-AUX-2024-E1-050
 - OF-DIPU-ADM-2026-E1-A-028 (oficial, datos\preguntas\oficiales\dipucadiz_admin_2026_ej1.json): ¿Cuál de las siguientes NO es una sanción disciplinaria prevista en el Real Decreto Legislativo 5/2015 de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público?
@@ -1118,6 +1210,18 @@
 - OF-UCA-AUX-2024-E1-057 (oficial, datos\preguntas\oficiales\uca_aux_2024_ej1.json): ¿Cómo se aprecia la idoneidad de los candidatos en la libre designación con convocatoria pública según el art. 80.1 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público?
 - OF-UCA-AUX-2024-E1-058 (oficial, datos\preguntas\oficiales\uca_aux_2024_ej1.json): Según el art. 82.1 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, ¿qué deberá protegerse en las actuaciones y procedimientos relacionados con la violencia de género?
 
+## 0.62 · GEN-dipucadiz_admin-E25-008 ↔ GEN-dipucadiz_aux_44-E12-012
+- GEN-dipucadiz_admin-E25-008 (generada, datos\preguntas\generadas\dipucadiz_admin_E25.json): Según el artículo 27.4 de la Ley 39/2015, salvo las excepciones derivadas de la aplicación de la Ley 19/2013, las copias auténticas de documentos públicos administrativos solicitadas por los interesados deberán expedirse en el plazo de:
+- GEN-dipucadiz_aux_44-E12-012 (generada, datos\preguntas\generadas\dipucadiz_aux_44_E12.json): Según el artículo 27.4 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, salvo las excepciones derivadas de la aplicación de la Ley 19/2013, las copias auténticas solicitadas por los interesados deberán expedirse en el plazo de:
+
+## 0.62 · OF-CADIZ-ADM6-2024-E1-097 ↔ OF-CADIZ-AUX9-2025-E1-031
+- OF-CADIZ-ADM6-2024-E1-097 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): Conforme al artículo 37 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, queda excluida de la obligatoriedad de la negociación, las siguientes materias:
+- OF-CADIZ-AUX9-2025-E1-031 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): Conforme el artículo 56 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, para poder participar en los procesos selectivos será necesario reunir los siguientes requisitos:
+
+## 0.62 · OF-CADIZ-ADM-2026-E1-078 ↔ OF-CADIZ-ADM6-2024-E1-097
+- OF-CADIZ-ADM-2026-E1-078 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): Conforme el artículo 56 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, para poder participar en los procesos selectivos será necesario reunir los siguientes requisitos:
+- OF-CADIZ-ADM6-2024-E1-097 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): Conforme al artículo 37 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, queda excluida de la obligatoriedad de la negociación, las siguientes materias:
+
 ## 0.62 · OF-CADIZ-ADM6-2024-E1-126 ↔ OF-CADIZ-AUX9-2025-E1-047
 - OF-CADIZ-ADM6-2024-E1-126 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): Según el Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, las ordenanzas fiscales de un Ayuntamiento se aprueban definitivamente, en su caso, por el/la:
 - OF-CADIZ-AUX9-2025-E1-047 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): El artículo 168 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales reconoce que el presupuesto de la Entidad Local, será formado por:
@@ -1133,6 +1237,10 @@
 ## 0.62 · OF-DIPU-AUX-2026-E1-A-007 ↔ OF-DIPU-AUX-2026-E1-A-037
 - OF-DIPU-AUX-2026-E1-A-007 (oficial, datos\preguntas\oficiales\dipucadiz_aux_2026_ej1.json): Cuando la declaración responsable referida en el artículo 140 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público por la que se transponen al ordenamiento jurídico español las Directivas del Parlamento Europeo y del Consejo 2014/23/UE y 2014/24/UE, de 26 de febrero de 2014, tenga defectos que se aprecien subsanables:
 - OF-DIPU-AUX-2026-E1-A-037 (oficial, datos\preguntas\oficiales\dipucadiz_aux_2026_ej1.json): Según el artículo 151 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público por la que se transponen al ordenamiento jurídico español las Directivas del Parlamento Europeo y del Consejo 2014/23/UE y 2014/24/UE, de 26 de febrero de 2014, la resolución de adjudicación deberá ser motivada y se notificará a los candidatos y licitadores, debiendo ser publicada en el perfil de contratante en el plazo de:
+
+## 0.62 · OF-CADIZ-ADM6-2024-E1-094 ↔ OF-CADIZ-ADM6-2024-E1-097
+- OF-CADIZ-ADM6-2024-E1-094 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): Según el Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, ¿en qué modalidad de carrera profesional no es necesario cambiar de puesto de trabajo?
+- OF-CADIZ-ADM6-2024-E1-097 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): Conforme al artículo 37 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, queda excluida de la obligatoriedad de la negociación, las siguientes materias:
 
 ## 0.62 · OF-CADIZ-ADM-2026-E1-082 ↔ OF-CADIZ-ADM6-2024-E1-097
 - OF-CADIZ-ADM-2026-E1-082 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): Los órganos específicos de representación de los funcionarios, según detalla el Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público:
@@ -1222,20 +1330,16 @@
 - OF-CADIZ-ADM-2026-E1-086 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): La prescripción de las infracciones por faltas graves, según el artículo 97 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público es:
 - OF-UCA-AUX-2024-E1-050 (oficial, datos\preguntas\oficiales\uca_aux_2024_ej1.json): ¿Quiénes serán los responsables del normal desarrollo de las reuniones en el centro de trabajo según el art. 46.2 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público?
 
-## 0.61 · OF-CADIZ-AUX7-2024-E2-009 ↔ OF-CADIZ-AUX9-2025-E1-042
-- OF-CADIZ-AUX7-2024-E2-009 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): Conforme al artículo 2 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, la hacienda de las entidades locales estará constituida por los siguientes recursos:
-- OF-CADIZ-AUX9-2025-E1-042 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): La revisión de actos en vía administrativa se regula en el siguiente artículo del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales:
-
 ## 0.61 · OF-CADIZ-ADM-2026-E1-118 ↔ OF-CADIZ-AUX9-2025-E1-042
 - OF-CADIZ-ADM-2026-E1-118 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): Conforme al artículo 2 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, la hacienda de las entidades locales estará constituida por los siguientes recursos:
 - OF-CADIZ-AUX9-2025-E1-042 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): La revisión de actos en vía administrativa se regula en el siguiente artículo del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales:
 
+## 0.61 · OF-CADIZ-AUX7-2024-E2-009 ↔ OF-CADIZ-AUX9-2025-E1-042
+- OF-CADIZ-AUX7-2024-E2-009 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): Conforme al artículo 2 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, la hacienda de las entidades locales estará constituida por los siguientes recursos:
+- OF-CADIZ-AUX9-2025-E1-042 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): La revisión de actos en vía administrativa se regula en el siguiente artículo del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales:
+
 ## 0.61 · OF-CADIZ-ADM6-2024-E1-124 ↔ OF-CADIZ-AUX9-2025-E1-047
 - OF-CADIZ-ADM6-2024-E1-124 (oficial, datos\preguntas\oficiales\cadiz_admin6_2024_ej1.json): Conforme al Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, por el aprovechamiento especial de dominio público, los municipios podrán establecer un/una:
-- OF-CADIZ-AUX9-2025-E1-047 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): El artículo 168 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales reconoce que el presupuesto de la Entidad Local, será formado por:
-
-## 0.61 · OF-CADIZ-ADM-2026-E1-118 ↔ OF-CADIZ-AUX9-2025-E1-047
-- OF-CADIZ-ADM-2026-E1-118 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): Conforme al artículo 2 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, la hacienda de las entidades locales estará constituida por los siguientes recursos:
 - OF-CADIZ-AUX9-2025-E1-047 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): El artículo 168 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales reconoce que el presupuesto de la Entidad Local, será formado por:
 
 ## 0.61 · OF-CADIZ-ADM6-2024-E1-126 ↔ OF-CADIZ-AUX9-2025-E1-043
@@ -1244,6 +1348,10 @@
 
 ## 0.61 · OF-CADIZ-AUX7-2024-E2-009 ↔ OF-CADIZ-AUX9-2025-E1-047
 - OF-CADIZ-AUX7-2024-E2-009 (oficial, datos\preguntas\oficiales\cadiz_aux7_2024_ej2.json): Conforme al artículo 2 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, la hacienda de las entidades locales estará constituida por los siguientes recursos:
+- OF-CADIZ-AUX9-2025-E1-047 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): El artículo 168 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales reconoce que el presupuesto de la Entidad Local, será formado por:
+
+## 0.61 · OF-CADIZ-ADM-2026-E1-118 ↔ OF-CADIZ-AUX9-2025-E1-047
+- OF-CADIZ-ADM-2026-E1-118 (oficial, datos\preguntas\oficiales\cadiz_admin16_2026.json): Conforme al artículo 2 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales, la hacienda de las entidades locales estará constituida por los siguientes recursos:
 - OF-CADIZ-AUX9-2025-E1-047 (oficial, datos\preguntas\oficiales\cadiz_aux9_2025.json): El artículo 168 del Real Decreto Legislativo 2/2004, de 5 de marzo, por el que se aprueba el texto refundido de la Ley Reguladora de las Haciendas Locales reconoce que el presupuesto de la Entidad Local, será formado por:
 
 ## 0.61 · OF-CADIZ-ADM6-2024-E1-124 ↔ OF-CADIZ-AUX7-2024-E2-011

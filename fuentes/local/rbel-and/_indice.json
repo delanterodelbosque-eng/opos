@@ -2,10 +2,10 @@
   "clave": "rbel-and",
   "nombre": "Decreto 18/2006, de 24 de enero, Reglamento de Bienes de las Entidades Locales de Andalucía",
   "tipo": "local",
-  "url": "https://www.juntadeandalucia.es/boja/2006/31/d1.pdf",
+  "url": "https://www.juntadeandalucia.es/boja/2006/31/1",
   "autoridad": "Junta de Andalucía (BOJA núm. 31, de 15/02/2006)",
   "fecha_actualizacion": "20060215",
-  "descargado": "2026-12-01T11:22:26",
+  "descargado": "2026-12-01T14:40:41",
   "bloques": [
     {
       "id": "pr",
@@ -13,471 +13,119 @@
       "archivo": "pr.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "b3750af49a0a222b"
-    },
-    {
-      "id": "ddúnica",
-      "titulo": "Disposición derogatoria única. Derogación normativa. Quedan derogadas cuantas disposiciones de igual o inferior rango se opongan a lo dispuesto en el presente R",
-      "archivo": "ddúnica.md",
-      "fecha_version": "20060215",
-      "fecha_actualizacion": "20060215",
-      "hash": "0735ec60391be098"
-    },
-    {
-      "id": "a1",
-      "titulo": "Artículo 1. Regulación jurídica de los bienes. 1. El patrimonio de las Entidades Locales de Andalucía está constituido por el conjunto de bienes, derechos y acc",
-      "archivo": "a1.md",
-      "fecha_version": "20060215",
-      "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
-    },
-    {
-      "id": "a2",
-      "titulo": "Artículo 2. Clasificación de los bienes. Los bienes de las Entidades Locales de Andalucía se clasifican en bienes de dominio público y bienes patrimoniales.",
-      "archivo": "a2.md",
-      "fecha_version": "20060215",
-      "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
-    },
-    {
-      "id": "a3",
-      "titulo": "Artículo 3. Bienes de dominio público. 1. Son bienes de dominio público local los destinados a un uso o servicio público y los comunales. 2. Son bienes de uso p",
-      "archivo": "a3.md",
-      "fecha_version": "20060215",
-      "fecha_actualizacion": "20060215",
-      "hash": "038cb3a7ea5214bf"
-    },
-    {
-      "id": "a4",
-      "titulo": "Artículo 4. Carácter de los bienes de dominio público. Los bienes de dominio público local incluidos los comunales son inalienables, inembargables e imprescript",
-      "archivo": "a4.md",
-      "fecha_version": "20060215",
-      "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
-    },
-    {
-      "id": "a5",
-      "titulo": "Artículo 5. Bienes patrimoniales. 1. Son bienes patrimoniales los de titularidad local que no estén destinados directamente al uso público o afectados a un serv",
-      "archivo": "a5.md",
-      "fecha_version": "20060215",
-      "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
-    },
-    {
-      "id": "a6",
-      "titulo": "Artículo 6. Parcelas sobrantes. 1. Son parcelas sobrantes las porciones de terreno de propiedad de la Entidad Local que, por su reducida extensión, forma irregu",
-      "archivo": "a6.md",
-      "fecha_version": "20060215",
-      "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
-    },
-    {
-      "id": "a7",
-      "titulo": "Artículo 7. Bienes o efectos no utilizables. Son bienes o efectos no utilizables aquellos que por su deterioro, depreciación o deficiente estado de conservación",
-      "archivo": "a7.md",
-      "fecha_version": "20060215",
-      "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
-    },
-    {
-      "id": "a8",
-      "titulo": "Artículo 8. Centros docentes. 1. Los edificios públicos destinados a centros de educación infantil, primaria o especial, son de titularidad de las Entidades Loc",
-      "archivo": "a8.md",
-      "fecha_version": "20060215",
-      "fecha_actualizacion": "20060215",
-      "hash": "0e66e4041fdd257e"
-    },
-    {
-      "id": "a9",
-      "titulo": "Artículo 9. Procedimiento de alteración de la calificación jurídica de los bienes de las Entidades Locales. 1. Corresponderá al Pleno de la Entidad Local acorda",
-      "archivo": "a9.md",
-      "fecha_version": "20060215",
-      "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
-    },
-    {
-      "id": "a10",
-      "titulo": "Artículo 10. Desafectación de bienes comunales. Los bienes comunales sólo podrán desafectarse cuando no hayan sido objeto de disfrute de esta índole por un tiem",
-      "archivo": "a10.md",
-      "fecha_version": "20060215",
-      "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
-    },
-    {
-      "id": "a11",
-      "titulo": "Artículo 11. Mutaciones demaniales. 1. La mutación demanial objetiva se produce automáticamente por el cambio de destino público del bien, en los siguientes sup",
-      "archivo": "a11.md",
-      "fecha_version": "20060215",
-      "fecha_actualizacion": "20060215",
-      "hash": "f045eab140388a7d"
-    },
-    {
-      "id": "a12",
-      "titulo": "Artículo 12. Reglas para la adquisición y disposición onerosas de bienes inmuebles patrimoniales.",
-      "archivo": "a12.md",
-      "fecha_version": "20060215",
-      "fecha_actualizacion": "20060215",
-      "hash": "6ffa080848b6fedf"
-    },
-    {
-      "id": "a13",
-      "titulo": "Artículo 13. Reglas para la adquisición y disposición onerosas de bienes y derechos de naturaleza no inmobiliaria. 1. Los actos de adquisición y disposición one",
-      "archivo": "a13.md",
-      "fecha_version": "20060215",
-      "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
-    },
-    {
-      "id": "a14",
-      "titulo": "Artículo 14. Contenido del expediente administrativo. 1. Cualquier acto de adquisición y disposición onerosas de bienes y derechos patrimoniales de la Entidad L",
-      "archivo": "a14.md",
-      "fecha_version": "20060215",
-      "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
-    },
-    {
-      "id": "a15",
-      "titulo": "Artículo 15. Contenido de los pliegos de condiciones. Los pliegos deberán contener los siguientes extremos: a) Definición del objeto del contrato y de las carac",
-      "archivo": "a15.md",
-      "fecha_version": "20060215",
-      "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
-    },
-    {
-      "id": "a16",
-      "titulo": "Artículo 16. Garantías. La constitución, régimen, extensión y cancelación de las garantías será el establecido en la legislación de contratos de las Administrac",
-      "archivo": "a16.md",
-      "fecha_version": "20060215",
-      "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
-    },
-    {
-      "id": "a17",
-      "titulo": "Artículo 17. Formas de pago. 1. El pago del precio resultante de la licitación se efectuará en el momento que determine el pliego de condiciones. 2. El pliego d",
-      "archivo": "a17.md",
-      "fecha_version": "20060215",
-      "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
-    },
-    {
-      "id": "a18",
-      "titulo": "Artículo 18. Subasta. 1. Cuando el procedimiento de licitación sea la subasta, si tras la lectura de las ofertas económicas se produjese un empate entre las mis",
-      "archivo": "a18.md",
-      "fecha_version": "20060215",
-      "fecha_actualizacion": "20060215",
-      "hash": "3f3dc2783f1d3f54"
-    },
-    {
-      "id": "a19",
-      "titulo": "Artículo 19. Adquisición de bienes y derechos. Las Entidades Locales podrán adquirir y poseer toda clase de bienes y derechos, debiendo ejercitar las acciones p",
-      "archivo": "a19.md",
-      "fecha_version": "20060215",
-      "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
-    },
-    {
-      "id": "a20",
-      "titulo": "Artículo 20. Adquisición onerosa o lucrativa. Las Entidades Locales pueden adquirir bienes y derechos por cualquier título, oneroso o lucrativo, de derecho públ",
-      "archivo": "a20.md",
-      "fecha_version": "20060215",
-      "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
-    },
-    {
-      "id": "a21",
-      "titulo": "Artículo 21. Procedimiento de adquisición de bienes y derechos a título oneroso. 1. La adquisición de bienes y derechos a título oneroso se regirá, en cuanto a ",
-      "archivo": "a21.md",
-      "fecha_version": "20060215",
-      "fecha_actualizacion": "20060215",
-      "hash": "9e5a062b7f3eb348"
-    },
-    {
-      "id": "a22",
-      "titulo": "Artículo 22. Adquisición de bienes y derechos a título gratuito.",
-      "archivo": "a22.md",
-      "fecha_version": "20060215",
-      "fecha_actualizacion": "20060215",
-      "hash": "77f30c39791899c1"
-    },
-    {
-      "id": "a23",
-      "titulo": "Artículo 23. Adquisición condicional y modal. 1. Si las Entidades Locales hubieran adquirido bienes y derechos bajo condición o modalidad de su afectación perma",
-      "archivo": "a23.md",
-      "fecha_version": "20060215",
-      "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
-    },
-    {
-      "id": "a24",
-      "titulo": "Artículo 24. Adquisición por expropiación. La adquisición de bienes y derechos y su incorporación al patrimonio de la Entidad Local por expropiación forzosa se ",
-      "archivo": "a24.md",
-      "fecha_version": "20060215",
-      "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
-    },
-    {
-      "id": "a25",
-      "titulo": "Artículo 25. Adquisición por cesión de naturaleza urbanística. Las adquisiciones por cesión de naturaleza urbanística se regirán por su normativa específica.",
-      "archivo": "a25.md",
-      "fecha_version": "20060215",
-      "fecha_actualizacion": "20060215",
-      "hash": "b0532017b2744bf9"
-    },
-    {
-      "id": "a26",
-      "titulo": "Artículo 26. Adquisición por prescripción y por ocupación.",
-      "archivo": "a26.md",
-      "fecha_version": "20060215",
-      "fecha_actualizacion": "20060215",
-      "hash": "02473a6439e995e1"
-    },
-    {
-      "id": "a27",
-      "titulo": "Artículo 27. Adquisición por procedimiento judicial o administrativo.",
-      "archivo": "a27.md",
-      "fecha_version": "20060215",
-      "fecha_actualizacion": "20060215",
-      "hash": "c38469f204ecc98b"
-    },
-    {
-      "id": "a28",
-      "titulo": "Artículo 28. Sucesión administrativa. 1. Se producirá sucesión administrativa en la titularidad de los bienes y derechos de las Entidades Locales cuando: a) Se ",
-      "archivo": "a28.md",
-      "fecha_version": "20060215",
-      "fecha_actualizacion": "20060215",
-      "hash": "1d28348dff97234f"
-    },
-    {
-      "id": "a29",
-      "titulo": "Artículo 29. Aceptación de Patrocinios. 1. Las Entidades Locales podrán aceptar Patrocinios con el fin de promover la participación de iniciativas privadas en e",
-      "archivo": "a29.md",
-      "fecha_version": "20060215",
-      "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
-    },
-    {
-      "id": "a30",
-      "titulo": "Artículo 30. Formas de Patrocinio. Las formas de Patrocinio podrán ser: a) Aportaciones económicas, contribuyendo a los gastos de la actividad patrocinada. b) A",
-      "archivo": "a30.md",
-      "fecha_version": "20060215",
-      "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
-    },
-    {
-      "id": "a31",
-      "titulo": "Artículo 31. Contenido mínimo de las Ordenanzas de Patrocinio. Las Ordenanzas reguladoras de los Patrocinios contendrán, entre otras, las siguientes determinaci",
-      "archivo": "a31.md",
-      "fecha_version": "20060215",
-      "fecha_actualizacion": "20060215",
-      "hash": "6a4625c15bc172c2"
-    },
-    {
-      "id": "a32",
-      "titulo": "Artículo 32. Régimen jurídico de la disposición onerosa de bienes y derechos patrimoniales. 1. La disposición de bienes y derechos patrimoniales se regirá, en c",
-      "archivo": "a32.md",
-      "fecha_version": "20060215",
-      "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
-    },
-    {
-      "id": "a33",
-      "titulo": "Artículo 33. Enajenación, gravamen, aportación y permuta de bienes inmuebles. La enajenación, gravamen, aportación o permutas de bienes inmuebles se regirán por",
-      "archivo": "a33.md",
-      "fecha_version": "20060215",
-      "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
-    },
-    {
-      "id": "a34",
-      "titulo": "Artículo 34. Destino del importe de las disposiciones onerosas. El importe obtenido por la disposición onerosa de bienes patrimoniales no podrá destinarse a fin",
-      "archivo": "a34.md",
-      "fecha_version": "20060215",
-      "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
-    },
-    {
-      "id": "a35",
-      "titulo": "Artículo 35. Disposición de bienes litigiosos. 1. No podrá disponerse de bienes que se hallaren en litigio, o cuya titularidad esté controvertida, sin que se ad",
-      "archivo": "a35.md",
-      "fecha_version": "20060215",
-      "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
-    },
-    {
-      "id": "a36",
-      "titulo": "Artículo 36. Disposición de bienes y derechos del Patrimonio Municipal del Suelo. 1. La enajenación, gravamen, aportación o permuta de los bienes y derechos int",
-      "archivo": "a36.md",
-      "fecha_version": "20060215",
-      "fecha_actualizacion": "20060215",
-      "hash": "64c06eab8347c92c"
-    },
-    {
-      "id": "a37",
-      "titulo": "Artículo 37. Enajenación de bienes patrimoniales mediante subasta o concurso.",
-      "archivo": "a37.md",
-      "fecha_version": "20060215",
-      "fecha_actualizacion": "20060215",
-      "hash": "25cb2a4e177d37a0"
-    },
-    {
-      "id": "a38",
-      "titulo": "Artículo 38. Enajenación de bienes y derechos patrimoniales por procedimiento negociado.",
-      "archivo": "a38.md",
-      "fecha_version": "20060215",
-      "fecha_actualizacion": "20060215",
-      "hash": "2cb915c854c6f3a4"
-    },
-    {
-      "id": "a39",
-      "titulo": "Artículo 39. Disposiciones de bienes y derechos entre Administraciones Públicas.",
-      "archivo": "a39.md",
-      "fecha_version": "20060215",
-      "fecha_actualizacion": "20060215",
-      "hash": "2db9d63658567188"
-    },
-    {
-      "id": "a40",
-      "titulo": "Artículo 40. Disposición de parcelas sobrantes. 1. Las parcelas sobrantes serán enajenadas al propietario o propietarios colindantes, o permutadas con terrenos ",
-      "archivo": "a40.md",
-      "fecha_version": "20060215",
-      "fecha_actualizacion": "20060215",
-      "hash": "42fbe74b8ab8aa2f"
-    },
-    {
-      "id": "a41",
-      "titulo": "Artículo 41. Patrimonio de los entes públicos dependientes o vinculados. 1. Los entes públicos con personalidad jurídica creados por las Entidades Locales y dep",
-      "archivo": "a41.md",
-      "fecha_version": "20060215",
-      "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
-    },
-    {
-      "id": "a42",
-      "titulo": "Artículo 42. Reincorporación de bienes adscritos. Los bienes y derechos adscritos al ente por la Entidad Local de la que éste depende y que resulten innecesario",
-      "archivo": "a42.md",
-      "fecha_version": "20060215",
-      "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
-    },
-    {
-      "id": "a43",
-      "titulo": "Artículo 43. Destino del patrimonio en caso de disolución. En caso de disolución de estos entes y una vez practicada la liquidación de su patrimonio, los bienes",
-      "archivo": "a43.md",
-      "fecha_version": "20060215",
-      "fecha_actualizacion": "20060215",
-      "hash": "8368846dde547cef"
+      "hash": "d2a59e728f67f4be"
     },
     {
       "id": "a44",
-      "titulo": "Artículo 44. Aportaciones al capital social. 1. Las aportaciones dinerarias de las Entidades Locales a las sociedades mercantiles en cuyo capital social partici",
+      "titulo": "Artículo 44. Aportaciones al capital social.",
       "archivo": "a44.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "3b95874524bf338f"
     },
     {
       "id": "a45",
-      "titulo": "Artículo 45. Aportación de concesión demanial. 1. La aportación de una concesión demanial dará lugar a la fijación de un canon, previa valoración técnica, que d",
+      "titulo": "Artículo 45. Aportación de concesión demanial.",
       "archivo": "a45.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "f8bb27517a80027a"
     },
     {
       "id": "a46",
-      "titulo": "Artículo 46. Memoria justificativa de la aportación. El expediente que se tramite conforme al artículo 23, apartado 4, de la Ley 7/1999, deberá contener una mem",
+      "titulo": "Artículo 46. Memoria justificativa de la aportación.",
       "archivo": "a46.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "4d20127e9ad37b18"
+      "hash": "e80d726df578787e"
     },
     {
       "id": "a47",
-      "titulo": "Artículo 47. Permuta de bienes. 1. Las Entidades Locales podrán permutar sus bienes inmuebles patrimoniales previa tramitación de expediente en el que se acredi",
+      "titulo": "Artículo 47. Permuta de bienes.",
       "archivo": "a47.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "144a13986bfc4d7d"
+      "hash": "05d065d5b77665e3"
     },
     {
       "id": "a48",
-      "titulo": "Artículo 48. Permuta de cosa futura. 1. Las Entidades Locales podrán permutar bienes inmuebles patrimoniales, a cambio de otros futuros, siempre que estos últim",
+      "titulo": "Artículo 48. Permuta de cosa futura.",
       "archivo": "a48.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "4cf9496708b2692d"
     },
     {
       "id": "a49",
-      "titulo": "Artículo 49. Procedimiento para la permuta. 1. La permuta de bienes, excepto en lo dispuesto en la normativa urbanística, se someterá en cuanto a su preparación",
+      "titulo": "Artículo 49. Procedimiento para la permuta.",
       "archivo": "a49.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "27703840435ca812"
+      "hash": "3e29bd435116d408"
     },
     {
       "id": "a50",
-      "titulo": "Artículo 50. Cesión de bienes patrimoniales. 1. La cesión total o parcialmente gratuita de bienes patrimoniales por las Entidades Locales requerirá, tras la ins",
+      "titulo": "Artículo 50. Cesión de bienes patrimoniales.",
       "archivo": "a50.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "77dd03b9e49961a6"
+      "hash": "990b042585cef802"
     },
     {
       "id": "a51",
-      "titulo": "Artículo 51. Expediente administrativo de la cesión. El expediente deberá contener los siguientes documentos: a) Memoria que justifique que los fines que se per",
+      "titulo": "Artículo 51. Expediente administrativo de la cesión.",
       "archivo": "a51.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "0febb76ecdb527ee"
     },
     {
       "id": "a52",
-      "titulo": "Artículo 52. Formalización e inscripción. 1. La cesión deberá formalizarse en escritura pública o documento administrativo, la cual se inscribirá en el Registro",
+      "titulo": "Artículo 52. Formalización e inscripción.",
       "archivo": "a52.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "287bc2e62c0491c0"
     },
     {
       "id": "a53",
-      "titulo": "Artículo 53. Reversión de los bienes patrimoniales cedidos. 1. Si los bienes inmuebles cedidos no se destinasen al uso previsto dentro del plazo señalado en el ",
+      "titulo": "Artículo 53. Reversión de los bienes patrimoniales cedidos.",
       "archivo": "a53.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "cfd9b409e1c28817"
+      "hash": "00e6a9e59000ee0a"
     },
     {
       "id": "a54",
-      "titulo": "Artículo 54. Normativa aplicable. 1. La utilización de los bienes de dominio público destinados a un uso público se regirá por lo dispuesto en la Ley 7/1999, y ",
+      "titulo": "Artículo 54. Normativa aplicable.",
       "archivo": "a54.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "62097f9f8aca09e5"
     },
     {
       "id": "a55",
-      "titulo": "Artículo 55. Modalidades de uso. 1. De conformidad con el artículo 29 de la Ley 7/1999, la utilización de los bienes de dominio público puede adoptar las modali",
+      "titulo": "Artículo 55. Modalidades de uso.",
       "archivo": "a55.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "aa30b55a7f0afd3d"
     },
     {
       "id": "a56",
-      "titulo": "Artículo 56. Ejercicio del uso común general. El uso común general de los bienes de dominio público se ejercerá libremente con arreglo a su naturaleza, a los ac",
+      "titulo": "Artículo 56. Ejercicio del uso común general.",
       "archivo": "a56.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "939770ddff546d39"
     },
     {
       "id": "a57",
-      "titulo": "Artículo 57. Ejercicio del uso común especial. 1. El uso común especial normal se sujetará a la licencia municipal, de conformidad con lo previsto en el present",
+      "titulo": "Artículo 57. Ejercicio del uso común especial.",
       "archivo": "a57.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "c2c869c9ce3c9434"
+      "hash": "0acf251a3fb2c6db"
     },
     {
       "id": "a58",
@@ -485,7 +133,7 @@
       "archivo": "a58.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "3da8f4c0befbae58"
+      "hash": "e8745275d1a53c9c"
     },
     {
       "id": "a59",
@@ -493,31 +141,31 @@
       "archivo": "a59.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "ac2561ea5dc767cd"
+      "hash": "c066a623164883b8"
     },
     {
       "id": "a60",
-      "titulo": "Artículo 60. Normas específicas sobre las concesiones. Los pliegos de condiciones económico-administrativas que rijan el otorgamiento de concesiones sobre biene",
+      "titulo": "Artículo 60. Normas específicas sobre las concesiones.",
       "archivo": "a60.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e4585c3d40458209"
+      "hash": "8b5ba032df65e962"
     },
     {
       "id": "a61",
-      "titulo": "Artículo 61. Solicitud de uso común especial o privativo de un bien de dominio público. 1. Cuando alguna persona, por propia iniciativa, pretendiere un uso comú",
+      "titulo": "Artículo 61. Solicitud de uso común especial o privativo de un bien de dominio público.",
       "archivo": "a61.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "e60689af952fa4ba"
     },
     {
       "id": "a62",
-      "titulo": "Artículo 62. Formulación y contenido del Proyecto técnico de la actividad proyectada. 1. Admitida la conveniencia de la ocupación, el órgano competente si a la ",
+      "titulo": "Artículo 62. Formulación y contenido del Proyecto técnico de la actividad proyectada.",
       "archivo": "a62.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "ce0ba68037761f00"
+      "hash": "d9552ca69d1b3420"
     },
     {
       "id": "a63",
@@ -525,7 +173,7 @@
       "archivo": "a63.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "b504de7254986b0c"
+      "hash": "89de68248e1e6a8e"
     },
     {
       "id": "a64",
@@ -533,127 +181,127 @@
       "archivo": "a64.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "3f25f5a0773f8038"
+      "hash": "c1d1fa2c88bfe655"
     },
     {
       "id": "a65",
-      "titulo": "Artículo 65. Derecho de tanteo del solicitante inicial. 1. El solicitante inicial tendrá derecho de tanteo si participare en la licitación y entre su oferta y l",
+      "titulo": "Artículo 65. Derecho de tanteo del solicitante inicial.",
       "archivo": "a65.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "6e27d0321d2751e3"
     },
     {
       "id": "a66",
-      "titulo": "Artículo 66. Concesión por uso anormal de los bienes de dominio público. Cuando se pretendiere una ocupación anormal de bienes de dominio público se procederá c",
+      "titulo": "Artículo 66. Concesión por uso anormal de los bienes de dominio público.",
       "archivo": "a66.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "eb8e1dd3ab69bb66"
     },
     {
       "id": "a67",
-      "titulo": "Artículo 67. Gestión y modificación de la concesión. 1. La persona adjudicataria ejecutará las obras y gestionará la concesión respetando el proyecto aprobado c",
+      "titulo": "Artículo 67. Gestión y modificación de la concesión.",
       "archivo": "a67.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "0355446d5140567f"
+      "hash": "2b1f661f66da3488"
     },
     {
       "id": "a68",
-      "titulo": "Artículo 68. Extinción de la concesión. La extinción de la concesión por alguna de las causas recogidas en el artículo 32 de la Ley 7/1999 requerirá la incoació",
+      "titulo": "Artículo 68. Extinción de la concesión.",
       "archivo": "a68.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "1c354044f85d1481"
     },
     {
       "id": "a69",
-      "titulo": "Artículo 69. Caducidad. La caducidad por vencimiento del plazo es la causa normal de extinción de la concesión. La totalidad de los bienes e instalaciones rever",
+      "titulo": "Artículo 69. Caducidad.",
       "archivo": "a69.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "2df4a43462680257"
     },
     {
       "id": "a70",
-      "titulo": "Artículo 70. Pérdida física y jurídica del bien sobre el que ha sido otorgada la concesión. 1. La pérdida física del bien por caso fortuito o fuerza mayor no da",
+      "titulo": "Artículo 70. Pérdida física y jurídica del bien sobre el que ha sido otorgada la concesión.",
       "archivo": "a70.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "91cc61e746e4fc31"
     },
     {
       "id": "a71",
-      "titulo": "Artículo 71. Desafectación del bien. La pérdida de la condición demanial del bien objeto de la concesión determinará su extinción con la obligación por parte de",
+      "titulo": "Artículo 71. Desafectación del bien.",
       "archivo": "a71.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "37af1eed4f22065a"
     },
     {
       "id": "a72",
-      "titulo": "Artículo 72. Mutuo acuerdo. La extinción por mutuo acuerdo procederá, cuando sin concurrir causa imputable al concesionario, razones de interés público u otras ",
+      "titulo": "Artículo 72. Mutuo acuerdo.",
       "archivo": "a72.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "27d6fd296387a3ba"
     },
     {
       "id": "a73",
-      "titulo": "Artículo 73. Renuncia del concesionario. 1. La renuncia del concesionario requerirá la previa aceptación por parte de la Entidad Local concedente. 2. Si la conc",
+      "titulo": "Artículo 73. Renuncia del concesionario.",
       "archivo": "a73.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "f27e770bd3975954"
+      "hash": "0bafc177b15902ae"
     },
     {
       "id": "a74",
-      "titulo": "Artículo 74. Revocación. 1. El incumplimiento grave por parte del concesionario de alguna de las obligaciones establecidas en el pliego de cláusulas administrat",
+      "titulo": "Artículo 74. Revocación.",
       "archivo": "a74.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "83ac0018902e769e"
     },
     {
       "id": "a75",
-      "titulo": "Artículo 75. Extinción de las licencias. Las licencias otorgadas sobre el dominio público se extinguirán y revocarán por las causas establecidas en el artículo ",
+      "titulo": "Artículo 75. Extinción de las licencias.",
       "archivo": "a75.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "91875c5a8e6655c7"
+      "hash": "4a268a46db067ce9"
     },
     {
       "id": "a76",
-      "titulo": "Artículo 76. Criterios de utilización. 1. Los bienes patrimoniales de las Entidades Locales deben ser administrados de acuerdo con los criterios de máxima renta",
+      "titulo": "Artículo 76. Criterios de utilización.",
       "archivo": "a76.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "56eecf5f251e55eb"
     },
     {
       "id": "a77",
-      "titulo": "Artículo 77. Régimen general de las cesiones de uso. 1. El arrendamiento y cualquier otra forma de cesión de uso de bienes patrimoniales de las Entidades Locale",
+      "titulo": "Artículo 77. Régimen general de las cesiones de uso.",
       "archivo": "a77.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "8c126b140930b702"
+      "hash": "4af663c29f5a6ea8"
     },
     {
       "id": "a78",
-      "titulo": "Artículo 78. Cesiones temporales a otras Entidades o instituciones públicas y Entidades privadas sin ánimo de lucro.",
+      "titulo": "Artículo 78. Cesiones temporales a otras Entidades o.",
       "archivo": "a78.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "ac0ad1d1e40ef356"
+      "hash": "29855aecc8063311"
     },
     {
       "id": "a79",
-      "titulo": "Artículo 79. Cesiones gratuitas en precario. 1. La Presidencia de la Entidad Local podrá excepcionalmente y por razones de interés público realizar cesiones en ",
+      "titulo": "Artículo 79. Cesiones gratuitas en precario.",
       "archivo": "a79.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "a882ce0faf02e0b6"
+      "hash": "4ad7ff750113f03c"
     },
     {
       "id": "a80",
@@ -661,15 +309,15 @@
       "archivo": "a80.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "9caa5d6f8ddfe1fa"
+      "hash": "66e331a8abc23c99"
     },
     {
       "id": "a81",
-      "titulo": "Artículo 81. Resolución de las cesiones temporales. 1. Las Entidades Locales cedentes podrán en cualquier momento comprobar el adecuado uso de los bienes cedido",
+      "titulo": "Artículo 81. Resolución de las cesiones temporales.",
       "archivo": "a81.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "4cebc10535bcd1ba"
+      "hash": "395ad2f82dee2826"
     },
     {
       "id": "a82",
@@ -677,7 +325,7 @@
       "archivo": "a82.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "a2f8bc1e349a8391"
+      "hash": "520e996b8ff5d854"
     },
     {
       "id": "a83",
@@ -685,271 +333,335 @@
       "archivo": "a83.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "f7e0e37f130dd565"
+      "hash": "cd55a7fae395d443"
     },
     {
       "id": "a84",
-      "titulo": "Artículo 84. Ejercicio del derecho de tanteo y retracto. El derecho de tanteo y retracto establecido en el artículo 48 de la Ley 7/1999, se ejercerá por la Pres",
+      "titulo": "Artículo 84. Ejercicio del derecho de tanteo y retracto.",
       "archivo": "a84.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "2c6fe59501ff6700"
+      "hash": "8e695f62fc61d216"
     },
     {
       "id": "a85",
-      "titulo": "Artículo 85. Ambito subjetivo. Tienen la obligación de conservar, proteger, defender y mejorar sus bienes, de acuerdo con lo dispuesto en el Título III de la Le",
+      "titulo": "Artículo 85. Ambito subjetivo.",
       "archivo": "a85.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "484b23555584352d"
+      "hash": "3ba2965e67e23862"
     },
     {
       "id": "a86",
-      "titulo": "Artículo 86. Legislación sectorial aplicable. 1. Los actos de conservación, defensa y mejora de bienes que se rijan por una legislación sectorial, se someterán ",
+      "titulo": "Artículo 86. Legislación sectorial aplicable.",
       "archivo": "a86.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "fc058b12c741838e"
     },
     {
       "id": "a87",
-      "titulo": "Artículo 87. Actos de conservación. 1. Las Entidades Locales determinarán, mediante acuerdo del Pleno, los criterios para la conservación de los bienes de su ti",
+      "titulo": "Artículo 87. Actos de conservación.",
       "archivo": "a87.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "18bf856b962f4eb0"
     },
     {
       "id": "a88",
-      "titulo": "Artículo 88. Actos de mejora. 1. Los actos de mejora se orientarán a aumentar las características funcionales o el valor del bien, sin alterar su destino. 2. La",
+      "titulo": "Artículo 88. Actos de mejora.",
       "archivo": "a88.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "34da673f266b4cc3"
     },
     {
       "id": "a89",
-      "titulo": "Artículo 89. Bienes fungibles. Las obligaciones de conservación de los bienes fungibles que carezcan de características singulares tienen como límite el que los",
+      "titulo": "Artículo 89. Bienes fungibles.",
       "archivo": "a89.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "50cde7dbcca0dba1"
+    },
+    {
+      "id": "a90",
+      "titulo": "Artículo 90. Bienes muebles de características singulares.",
+      "archivo": "a90.md",
+      "fecha_version": "20060215",
+      "fecha_actualizacion": "20060215",
+      "hash": "3323a28e9fabcfd3"
     },
     {
       "id": "a91",
-      "titulo": "Artículo 91. Valores mobiliarios. Los valores mobiliarios se custodiarán en la caja de la Entidad Local pudiendo la Presidencia de la misma acordar su depósito ",
+      "titulo": "Artículo 91. Valores mobiliarios.",
       "archivo": "a91.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "980fe273575a4d24"
+      "hash": "39ba3c68b2861e81"
     },
     {
       "id": "a92",
-      "titulo": "Artículo 92. Repoblación de terrenos forestales. 1. Además de la explotación, la conservación y el fomento de los montes de su propiedad corresponde a las Entid",
+      "titulo": "Artículo 92. Repoblación de terrenos forestales.",
       "archivo": "a92.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "6d265e5c3e0e6857"
+      "hash": "d0892c6b43da9554"
     },
     {
       "id": "a93",
-      "titulo": "Artículo 93. Repoblación mediante consorcio con particulares.",
+      "titulo": "Artículo 93. Repoblación mediante consorcio con.",
       "archivo": "a93.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "be88ea1479082c0e"
+      "hash": "46f5c8e7e4ab6b3b"
     },
     {
       "id": "a94",
-      "titulo": "Artículo 94. Aprovechamiento de otras riquezas. 1. El aprovechamiento de la riqueza cinegética o piscícola, rústica o forestal, se regulará por la legislación s",
+      "titulo": "Artículo 94. Aprovechamiento de otras riquezas.",
       "archivo": "a94.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "8929548673196c86"
+      "hash": "05c4e4d363703f74"
     },
     {
       "id": "a95",
-      "titulo": "Artículo 95. Inventario general consolidado. 1. Las Entidades Locales están obligadas a formar un inventario general consolidado de todos sus bienes y derechos,",
+      "titulo": "Artículo 95. Inventario general consolidado.",
       "archivo": "a95.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "92533642a97a361c"
     },
     {
       "id": "a96",
-      "titulo": "Artículo 96. Inventarios parciales. El Inventario general consolidado estará integrado por los siguientes inventarios parciales:.",
+      "titulo": "Artículo 96. Inventarios parciales.",
       "archivo": "a96.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "6a95f3d4e9855dcd"
+      "hash": "60b150d711b4a33a"
     },
     {
       "id": "a97",
-      "titulo": "Artículo 97. Actualización del inventario. Las Entidades Locales deberán tener actualizado su inventario, sin perjuicio de su rectificación y comprobación. La P",
+      "titulo": "Artículo 97. Actualización del inventario.",
       "archivo": "a97.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "af8c0d71e2ef9a69"
     },
     {
       "id": "a98",
-      "titulo": "Artículo 98. Rectificación del inventario. La rectificación del inventario general consolidado se verificará anualmente reflejando las incidencias habidas en lo",
+      "titulo": "Artículo 98. Rectificación del inventario.",
       "archivo": "a98.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "e20a506d499a84be"
     },
     {
       "id": "a99",
-      "titulo": "Artículo 99. Comprobación del inventario. El inventario general deberá comprobarse por el Pleno de la Entidad Local siempre que se renueve la Corporación. A tal",
+      "titulo": "Artículo 99. Comprobación del inventario.",
       "archivo": "a99.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "0e50f04dfa2ec0e1"
     },
     {
       "id": "a100",
-      "titulo": "Artículo 100. Competencia sobre el inventario. 1. Corresponde al Pleno de la Entidad Local la aprobación, rectificación y actualización del inventario general c",
+      "titulo": "Artículo 100. Competencia sobre el inventario.",
       "archivo": "a100.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "29ff45aab63a9df5"
     },
     {
       "id": "a101",
-      "titulo": "Artículo 101. Utilización de medios técnicos. Las Entidades Locales promoverán la utilización de medios técnicos, informáticos y telemáticos para la elaboración",
+      "titulo": "Artículo 101. Utilización de medios técnicos.",
       "archivo": "a101.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "ae79b17ef78a7f70"
+      "hash": "3089e9c9b704f991"
     },
     {
       "id": "a102",
-      "titulo": "Artículo 102. Anotación de los bienes y derechos. La anotación de los bienes y derechos en el inventario se efectuará con una numeración correlativa dentro del ",
+      "titulo": "Artículo 102. Anotación de los bienes y derechos.",
       "archivo": "a102.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "ed2c2f748bb0416c"
     },
     {
       "id": "a103",
-      "titulo": "Artículo 103. Epígrafes del inventario general consolidado. En el inventario general consolidado los bienes y derechos se anotarán por separado, según su natura",
+      "titulo": "Artículo 103. Epígrafes del inventario general consolidado.",
       "archivo": "a103.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "fc95894023278bbb"
+      "hash": "7c2b75c1ea5b262b"
     },
     {
       "id": "a104",
-      "titulo": "Artículo 104. Epígrafe de bienes inmuebles. 1. El inventario de los bienes inmuebles contendrá los siguientes datos: a) Nombre con el que fuere conocido el bien",
+      "titulo": "Artículo 104. Epígrafe de bienes inmuebles.",
       "archivo": "a104.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "80e79f82efd3eeb3"
+    },
+    {
+      "id": "daúnica",
+      "titulo": "Disposición adicional única. Referencias y formulación del primer plan de adecuación.",
+      "archivo": "daúnica.md",
+      "fecha_version": "20060215",
+      "fecha_actualizacion": "20060215",
+      "hash": "576a94bd2dad1b05"
+    },
+    {
+      "id": "dtsegund",
+      "titulo": "Disposición transitoria segunda. Ocupaciones en precario. Las ocupaciones y usos del dominio público local existentes a la entrada en vigor del presente Decreto",
+      "archivo": "dtsegund.md",
+      "fecha_version": "20060215",
+      "fecha_actualizacion": "20060215",
+      "hash": "5d0bc510b00acd03"
+    },
+    {
+      "id": "ddúnica",
+      "titulo": "Disposición derogatoria única. Derogación normativa.",
+      "archivo": "ddúnica.md",
+      "fecha_version": "20060215",
+      "fecha_actualizacion": "20060215",
+      "hash": "dc4f2f5feced2e71"
+    },
+    {
+      "id": "dfsegund",
+      "titulo": "Disposición final segunda. Entrada en vigor.",
+      "archivo": "dfsegund.md",
+      "fecha_version": "20060215",
+      "fecha_actualizacion": "20060215",
+      "hash": "d8b127d055feb7a9"
+    },
+    {
+      "id": "a1",
+      "titulo": "Artículo 1. Regulación jurídica de los bienes.",
+      "archivo": "a1.md",
+      "fecha_version": "20060215",
+      "fecha_actualizacion": "20060215",
+      "hash": "23c977a8a9d32da0"
+    },
+    {
+      "id": "a2",
+      "titulo": "Artículo 2. Clasificación de los bienes.",
+      "archivo": "a2.md",
+      "fecha_version": "20060215",
+      "fecha_actualizacion": "20060215",
+      "hash": "15ff1d27596745d8"
+    },
+    {
+      "id": "a3",
+      "titulo": "Artículo 3. Bienes de dominio público.",
+      "archivo": "a3.md",
+      "fecha_version": "20060215",
+      "fecha_actualizacion": "20060215",
+      "hash": "1f82ea65a5076a9f"
     },
     {
       "id": "a105",
-      "titulo": "Artículo 105. Epígrafe de derechos reales sobre inmuebles. El inventario de los derechos reales sobre inmuebles comprenderá las circunstancias siguientes: a) Na",
+      "titulo": "Artículo 105. Epígrafe de derechos reales sobre inmuebles.",
       "archivo": "a105.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "95ab62fbb34108c9"
     },
     {
       "id": "a106",
-      "titulo": "Artículo 106. Epígrafe de bienes muebles de carácter histórico, artístico o de considerable valor económico. 1. El inventario de los bienes muebles de carácter ",
+      "titulo": "Artículo 106. Epígrafe de bienes muebles de carácter.",
       "archivo": "a106.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "be6f5ec57124cfc9"
+      "hash": "af64a21e77b76726"
     },
     {
       "id": "a107",
-      "titulo": "Artículo 107. Epígrafe de valores mobiliarios. 1. El inventario de valores mobiliarios deberá contener las determinaciones siguientes: a) Clase. b) Número y val",
+      "titulo": "Artículo 107. Epígrafe de valores mobiliarios.",
       "archivo": "a107.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "0543e63896699f24"
     },
     {
       "id": "a108",
-      "titulo": "Artículo 108. Epígrafe de derechos personales. El inventario de los derechos personales expresará los siguientes datos: a) Concepto. b) Identificación del oblig",
+      "titulo": "Artículo 108. Epígrafe de derechos personales.",
       "archivo": "a108.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "edef7b7c1396e029"
     },
     {
       "id": "a109",
-      "titulo": "Artículo 109. Epígrafe de vehículos. El inventario de vehículos detallará: a) Clase y modelo. b) Matrícula. c) Título de adquisición. d) Destino. e) Cuantía de ",
+      "titulo": "Artículo 109. Epígrafe de vehículos.",
       "archivo": "a109.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "1ab04c0136719927"
     },
     {
       "id": "a110",
-      "titulo": "Artículo 110. Epígrafe de bienes semovientes. El inventario de los bienes semovientes consignará: a) Número, especie y rasgos identificativos. b) Unidad adminis",
+      "titulo": "Artículo 110. Epígrafe de bienes semovientes.",
       "archivo": "a110.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "78eaae35cb859bf5"
     },
     {
       "id": "a111",
-      "titulo": "Artículo 111. Epígrafe de otros bienes muebles. 1. El inventario de los bienes muebles no comprendidos en artículos anteriores, los describirá sucintamente en l",
+      "titulo": "Artículo 111. Epígrafe de otros bienes muebles.",
       "archivo": "a111.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "c75cb3f1e5d46f02"
     },
     {
       "id": "a112",
-      "titulo": "Artículo 112. Epígrafe de bienes y derechos revertibles. 1. Bajo el epígrafe de bienes y derechos revertibles, se anotarán con el detalle suficiente, según su n",
+      "titulo": "Artículo 112. Epígrafe de bienes y derechos revertibles.",
       "archivo": "a112.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "6189cb07e6f846e3"
+      "hash": "4975b989b4bc648f"
     },
     {
       "id": "a113",
-      "titulo": "Artículo 113. Epígrafe de propiedades inmateriales. El epígrafe de propiedades inmateriales describirá las creaciones originales literarias, artísticas o cientí",
+      "titulo": "Artículo 113. Epígrafe de propiedades inmateriales.",
       "archivo": "a113.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "a538326e43b9567f"
     },
     {
       "id": "a114",
-      "titulo": "Artículo 114. Archivo de la documentación. 1. En el Archivo de cada Entidad Local deberá haber una división específica con el título de Patrimonio, subdividida ",
+      "titulo": "Artículo 114. Archivo de la documentación.",
       "archivo": "a114.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "ed9514435428af65"
+      "hash": "cd135608918df6d5"
     },
     {
       "id": "a115",
-      "titulo": "Artículo 115. Obligación de inscribir. 1. Las Entidades Locales deberán inscribir en el Registro de la Propiedad sus bienes inmuebles y derechos reales así como",
+      "titulo": "Artículo 115. Obligación de inscribir.",
       "archivo": "a115.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "9e000b6aa01bcc23"
     },
     {
       "id": "a116",
-      "titulo": "Artículo 116. Alteración de la calificación de los bienes. 1. Deberá hacerse constar en el Registro de la Propiedad y demás registros públicos cualquier alterac",
+      "titulo": "Artículo 116. Alteración de la calificación de los bienes.",
       "archivo": "a116.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "bdf2fb6c5140f221"
     },
     {
       "id": "a117",
-      "titulo": "Artículo 117. Régimen de determinadas inscripciones. 1. La inscripción de bienes procedentes de actuaciones urbanísticas, se regulará por su legislación específ",
+      "titulo": "Artículo 117. Régimen de determinadas inscripciones.",
       "archivo": "a117.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "ede2634711bab633"
     },
     {
       "id": "a118",
@@ -957,127 +669,127 @@
       "archivo": "a118.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "c565acbaab163363"
+      "hash": "1149836c4b1b274c"
     },
     {
       "id": "a119",
-      "titulo": "Artículo 119. Enumeración de las potestades. 1. Las Entidades Locales tendrán respecto de sus bienes y derechos las siguientes potestades: a) De investigación. ",
+      "titulo": "Artículo 119. Enumeración de las potestades.",
       "archivo": "a119.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "b590495cf3d3fad2"
     },
     {
       "id": "a120",
-      "titulo": "Artículo 120. Reglas generales sobre competencia. 1. Con carácter general la competencia para los actos de iniciación e instrucción de los procedimientos relati",
+      "titulo": "Artículo 120. Reglas generales sobre competencia.",
       "archivo": "a120.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "b62ed00d553d0035"
     },
     {
       "id": "a121",
-      "titulo": "Artículo 121. Bienes situados en el territorio de otra Entidad Local. Las Entidades Locales podrán ejercitar en vía administrativa las potestades en defensa de ",
+      "titulo": "Artículo 121. Bienes situados en el territorio de otra.",
       "archivo": "a121.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "4baf8b62794a01a3"
     },
     {
       "id": "a122",
-      "titulo": "Artículo 122. Impugnación de acuerdos. 1. Las personas interesadas podrán impugnar la resolución que ponga fin al procedimiento correspondiente para el ejercici",
+      "titulo": "Artículo 122. Impugnación de acuerdos.",
       "archivo": "a122.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "63d938c433042090"
     },
     {
       "id": "a123",
-      "titulo": "Artículo 123. Plazo para resolver. 1. El plazo para resolver y notificar los procedimientos previstos en el presente Título será de seis meses desde su iniciaci",
+      "titulo": "Artículo 123. Plazo para resolver.",
       "archivo": "a123.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e1bf7e1f0eb2d319"
+      "hash": "dfa29abf0c4caa65"
     },
     {
       "id": "a124",
-      "titulo": "Artículo 124. Extensión de la potestad. Las Entidades Locales tienen la obligación de investigar la situación física y jurídica de los bienes y derechos que pre",
+      "titulo": "Artículo 124. Extensión de la potestad.",
       "archivo": "a124.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "b06d9172e6827929"
     },
     {
       "id": "a125",
-      "titulo": "Artículo 125. Inicio del procedimiento. 1. El procedimiento para el ejercicio de la potestad de investigación de los bienes y derechos se iniciará de oficio por",
+      "titulo": "Artículo 125. Inicio del procedimiento.",
       "archivo": "a125.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "3d7f165f7feec33c"
     },
     {
       "id": "a126",
-      "titulo": "Artículo 126. Información pública y emplazamiento a las personas interesadas. 1. El acuerdo de inicio del procedimiento se publicará en el plazo de veinte días ",
+      "titulo": "Artículo 126. Información pública y emplazamiento a las personas interesadas.",
       "archivo": "a126.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "86a65b4c3dc6be1f"
     },
     {
       "id": "a127",
-      "titulo": "Artículo 127. Período y práctica de la prueba. 1. Cumplidos los trámites previstos en el artículo anterior podrá acordarse la apertura de un período de prueba, ",
+      "titulo": "Artículo 127. Período y práctica de la prueba.",
       "archivo": "a127.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "db2ed114892b4549"
+      "hash": "8075a3e1037df6f0"
     },
     {
       "id": "a128",
-      "titulo": "Artículo 128. Informes. 1. Transcurrido el plazo de alegaciones y, en su caso, el período de prueba, se evacuarán en el plazo de diez días informes técnico y ju",
+      "titulo": "Artículo 128. Informes.",
       "archivo": "a128.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "c46b5d6416ac4588"
     },
     {
       "id": "a129",
-      "titulo": "Artículo 129. Audiencia a las personas interesadas. 1. Emitidos los informes anteriores el expediente se pondrá de manifiesto a las personas interesadas por pla",
+      "titulo": "Artículo 129. Audiencia a las personas interesadas.",
       "archivo": "a129.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "8a956a4534bffd4b"
     },
     {
       "id": "a130",
-      "titulo": "Artículo 130. Resolución del procedimiento. 1. El procedimiento terminará mediante acuerdo adoptado por el Pleno de la Entidad Local. 2. El acuerdo que resuelva",
+      "titulo": "Artículo 130. Resolución del procedimiento.",
       "archivo": "a130.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "b2f672afb456ad72"
+      "hash": "bdf196962007746e"
     },
     {
       "id": "a131",
-      "titulo": "Artículo 131. Extensión de la potestad. 1. Las Entidades Locales tienen la facultad de promover, acordar y ejecutar el deslinde total o parcial de los bienes in",
+      "titulo": "Artículo 131. Extensión de la potestad.",
       "archivo": "a131.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "0d18e32126738ceb"
     },
     {
       "id": "a132",
-      "titulo": "Artículo 132. Inicio del procedimiento. 1. El procedimiento para el ejercicio de la potestad de deslinde podrá iniciarse: a) De oficio, en virtud de las actuaci",
+      "titulo": "Artículo 132. Inicio del procedimiento.",
       "archivo": "a132.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "f215f52f3a7beaff"
+      "hash": "69583a64e21dc2ca"
     },
     {
       "id": "a133",
-      "titulo": "Artículo 133. Presupuesto de gastos. 1. Acordada por el Pleno de la Entidad Local el inicio del procedimiento, se elaborará un presupuesto provisional de gastos",
+      "titulo": "Artículo 133. Presupuesto de gastos.",
       "archivo": "a133.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "1d2406965db185f0"
     },
     {
       "id": "a134",
@@ -1085,303 +797,623 @@
       "archivo": "a134.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "1e4702fa8ed488c4"
+      "hash": "d1ab50bf3c2a99cb"
     },
     {
       "id": "a135",
-      "titulo": "Artículo 135. Alegaciones. 1. Las personas interesadas podrán presentar cuantas alegaciones y documentos estimen convenientes a su derecho hasta diez días antes",
+      "titulo": "Artículo 135. Alegaciones.",
       "archivo": "a135.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "555f1f33b5e68fe9"
     },
     {
       "id": "a136",
-      "titulo": "Artículo 136. Acto de apeo. 1. El acto de apeo consistirá en fijar con precisión sobre el terreno los linderos de la finca y extender el acta. 2. Al acto asisti",
+      "titulo": "Artículo 136. Acto de apeo.",
       "archivo": "a136.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "35b740c8328157af"
+      "hash": "23b1e229fcb6bc5e"
     },
     {
       "id": "a137",
-      "titulo": "Artículo 137. Resolución. El expediente será elevado al Pleno de la Entidad Local para su aprobación, previo informe de los servicios técnicos o jurídicos si la",
+      "titulo": "Artículo 137. Resolución.",
       "archivo": "a137.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "0249d5934f558bfa"
     },
     {
       "id": "a138",
-      "titulo": "Artículo 138. Efectos del deslinde. 1. La aprobación del deslinde producirá los siguientes efectos:.",
+      "titulo": "Artículo 138. Efectos del deslinde.",
       "archivo": "a138.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "bf2912d6b47dfd33"
+      "hash": "e5cb8e9b040ba2db"
     },
     {
       "id": "a139",
-      "titulo": "Artículo 139. Amojonamiento. 1. El amojonamiento consiste en la colocación de hitos, señales o cualquier referencia física para reflejar sobre el terreno los lí",
+      "titulo": "Artículo 139. Amojonamiento.",
       "archivo": "a139.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "eadff4cccf601ece"
+      "hash": "121fc1002526a59d"
     },
     {
       "id": "a140",
-      "titulo": "Artículo 140. Bienes de dominio público. Las Entidades Locales deberán recuperar por sí mismas, en cualquier momento y siguiendo el procedimiento establecido, l",
+      "titulo": "Artículo 140. Bienes de dominio público.",
       "archivo": "a140.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "b761d78105cbb130"
     },
     {
       "id": "a141",
-      "titulo": "Artículo 141. Bienes patrimoniales. 1. Las Entidades Locales deberán recobrar por sí mismas, siguiendo el procedimiento establecido, la posesión de sus bienes p",
+      "titulo": "Artículo 141. Bienes patrimoniales.",
       "archivo": "a141.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "aa99505ead66f7ad"
     },
     {
       "id": "a142",
-      "titulo": "Artículo 142. Inicio del procedimiento. 1. El procedimiento se iniciará por cualquiera de las formas previstas en el artículo 125 de este Reglamento. 2. Corresp",
+      "titulo": "Artículo 142. Inicio del procedimiento.",
       "archivo": "a142.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "560b7e78f94639d3"
     },
     {
       "id": "a143",
-      "titulo": "Artículo 143. Audiencia a las personas interesadas y prueba. 1. El acuerdo de inicio del procedimiento se notificará al usurpador o perturbador y a quienes pudi",
+      "titulo": "Artículo 143. Audiencia a las personas interesadas y prueba.",
       "archivo": "a143.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "f0624076183f5cf5"
+      "hash": "6cbcf34ad5947889"
     },
     {
       "id": "a144",
-      "titulo": "Artículo 144. Propuesta de resolución. 1. A la vista de las alegaciones, documentos aportados y prueba practicada, se formulará la propuesta de resolución por e",
+      "titulo": "Artículo 144. Propuesta de resolución.",
       "archivo": "a144.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "7a330e48e50bbf4d"
     },
     {
       "id": "a145",
-      "titulo": "Artículo 145. Resolución. 1. La resolución del procedimiento se adoptará por el Pleno de la Entidad Local y declarará, en su caso, la procedencia de la recupera",
+      "titulo": "Artículo 145. Resolución.",
       "archivo": "a145.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "972b34fe406625e1"
     },
     {
       "id": "a146",
-      "titulo": "Artículo 146. Usurpaciones manifiestas o recientes. 1. No será necesario tramitar el procedimiento regulado en los artículos anteriores cuando se trate de repel",
+      "titulo": "Artículo 146. Usurpaciones manifiestas o recientes.",
       "archivo": "a146.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "eadee89a004fdc50"
+      "hash": "7d19462c6e25d4e5"
     },
     {
       "id": "a147",
-      "titulo": "Artículo 147. Objeto. Las Entidades Locales pueden recuperar la plena disponibilidad de los bienes cuyo uso tengan cedido o adscrito a otras Administraciones Pú",
+      "titulo": "Artículo 147. Objeto.",
       "archivo": "a147.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "38fa4e716c7a4730"
     },
     {
       "id": "a148",
-      "titulo": "Artículo 148. Procedimiento. 1. El acuerdo del Pleno de la Entidad Local de inicio del procedimiento deberá comunicarse a la Administración o Entidad cesionaria",
+      "titulo": "Artículo 148. Procedimiento.",
       "archivo": "a148.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "41c1ee13f8f28740"
     },
     {
       "id": "a149",
-      "titulo": "Artículo 149. Prórroga de la cesión. 1. La Administración o Entidad cesionaria podrá proponer la continuidad de la cesión del bien para otros usos o fines que r",
+      "titulo": "Artículo 149. Prórroga de la cesión.",
       "archivo": "a149.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "13e5daa45304b9f7"
+      "hash": "67c17e10c47e0714"
     },
     {
       "id": "a150",
-      "titulo": "Artículo 150. Competencia. 1. Las Entidades Locales tienen la facultad de promover y ejecutar el desahucio en vía administrativa de los bienes inmuebles de su p",
+      "titulo": "Artículo 150. Competencia.",
       "archivo": "a150.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "8c8debd3d2cea01b"
     },
     {
       "id": "a151",
-      "titulo": "Artículo 151. Extinción del derecho de ocupación sobre bienes inmuebles de dominio público. 1. La extinción del derecho de ocupación sobre bienes inmuebles de d",
+      "titulo": "Artículo 151. Extinción del derecho de ocupación sobre.",
       "archivo": "a151.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "dd3103cd318f901f"
     },
     {
       "id": "a152",
-      "titulo": "Artículo 152. Extinción del derecho a ocupar bienes inmuebles de las Entidades Locales por razón del puesto de trabajo. 1. La extinción del derecho de los funci",
+      "titulo": "Artículo 152. Extinción del derecho a ocupar bienes.",
       "archivo": "a152.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "af224c1a54106cf5"
     },
     {
       "id": "a153",
-      "titulo": "Artículo 153. Extinción del derecho a ocupar bienes por motivo de su expropiación forzosa. 1. La extinción del derecho de ocupación sobre bienes inmuebles de la",
+      "titulo": "Artículo 153. Extinción del derecho a ocupar bienes por motivo de su expropiación forzosa.",
       "archivo": "a153.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "a161925377dee7bd"
+      "hash": "7fae1b55541d3c6f"
     },
     {
       "id": "a154",
-      "titulo": "Artículo 154. Reglas para determinar la indemnización. La indemnización por la extinción de los derechos de ocupación de los bienes recogida en los artículos an",
+      "titulo": "Artículo 154. Reglas para determinar la indemnización.",
       "archivo": "a154.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "87ef261e5dd27e04"
     },
     {
       "id": "a155",
-      "titulo": "Artículo 155. Pago de la indemnización. 1. En los supuestos en que la extinción del derecho comporte la obligación de abonar a la persona ocupante una indemniza",
+      "titulo": "Artículo 155. Pago de la indemnización.",
       "archivo": "a155.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "fa5352f9dd58c099"
     },
     {
       "id": "a156",
-      "titulo": "Artículo 156. Requerimiento para el desalojo y entrega del bien. 1. Declarado extinguido el derecho a la ocupación de bienes sin que proceda indemnización o, en",
+      "titulo": "Artículo 156. Requerimiento para el desalojo y entrega del bien.",
       "archivo": "a156.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "98092266bfbfafbd"
     },
     {
       "id": "a157",
-      "titulo": "Artículo 157. Gastos del lanzamiento. 1. Serán de cuenta del desahuciado los gastos que se originen como consecuencia del desalojo en los supuestos en que no se",
+      "titulo": "Artículo 157. Gastos del lanzamiento.",
       "archivo": "a157.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "862083e6b280ebf4"
+      "hash": "6ded58d117465dd3"
     },
     {
       "id": "a158",
-      "titulo": "Artículo 158. Desahucio en caso de usurpaciones. 1. La competencia para acordar el desahucio cuando los bienes hayan sido usurpados y ocupados por los particula",
+      "titulo": "Artículo 158. Desahucio en caso de usurpaciones.",
       "archivo": "a158.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "a56fa9a65b2e6339"
     },
     {
       "id": "a159",
-      "titulo": "Artículo 159. Desalojo en caso de usurpaciones. 1. La recuperación de los bienes en los supuestos previstos en el artículo anterior se llevará a cabo mediante r",
+      "titulo": "Artículo 159. Desalojo en caso de usurpaciones.",
       "archivo": "a159.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "4474e86ada7ad6e1"
+      "hash": "b3f3305c91dc5bb1"
     },
     {
       "id": "a160",
-      "titulo": "Artículo 160. Obligación del ejercicio de acciones. Las Entidades Locales están obligadas a ejercitar las acciones e interponer los recursos que sean procedente",
+      "titulo": "Artículo 160. Obligación del ejercicio de acciones.",
       "archivo": "a160.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "396e602ee8348118"
     },
     {
       "id": "a161",
-      "titulo": "Artículo 161. Competencia para el ejercicio. 1. El ejercicio de acciones judiciales y la interposición de recursos corresponde al Pleno de la Entidad Local en m",
+      "titulo": "Artículo 161. Competencia para el ejercicio.",
       "archivo": "a161.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "bd311353f19b5d69"
+      "hash": "ae50e789588795ba"
     },
     {
       "id": "a162",
-      "titulo": "Artículo 162. Ejercicio de acción por el vecindario. 1. Cualquier vecino o vecina que se halle en pleno goce de sus derechos civiles y políticos podrá requerir ",
+      "titulo": "Artículo 162. Ejercicio de acción por el vecindario.",
       "archivo": "a162.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "be15ec07bffe199b"
     },
     {
       "id": "a163",
-      "titulo": "Artículo 163. Informes preceptivos. Los acuerdos para el ejercicio de acciones necesarias para la defensa de los bienes y derechos de las Entidades Locales debe",
+      "titulo": "Artículo 163. Informes preceptivos.",
       "archivo": "a163.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "25441fae1d1dba17"
     },
     {
       "id": "a164",
-      "titulo": "Artículo 164. Allanamiento, transacción y arbitraje. 1. Las Entidades Locales podrán allanarse a las demandas y celebrar transacciones sobre sus bienes y derech",
+      "titulo": "Artículo 164. Allanamiento, transacción y arbitraje.",
       "archivo": "a164.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "6c857ae4628ff0e4"
+      "hash": "68246097ea9d19f7"
     },
     {
       "id": "a165",
-      "titulo": "Artículo 165. Responsabilidad patrimonial de las autoridades y del personal de las Entidades Locales. 1. Las autoridades y el personal al servicio de las Entida",
+      "titulo": "Artículo 165. Responsabilidad patrimonial de las autoridades y del personal de las Entidades Locales.",
       "archivo": "a165.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "99694f060723ff29"
+      "hash": "7629bf8291044cb8"
     },
     {
       "id": "a166",
-      "titulo": "Artículo 166. Responsabilidad administrativa de la ciudadanía.",
+      "titulo": "Artículo 166. Responsabilidad administrativa de la.",
       "archivo": "a166.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "ad6d5f1f7e74ac1a"
+      "hash": "719c706a6e62f183"
     },
     {
       "id": "a167",
-      "titulo": "Artículo 167. Criterios generales del régimen sancionador. 1. Corresponde a las Entidades Locales la potestad de sancionar a quienes contravengan lo establecido",
+      "titulo": "Artículo 167. Criterios generales del régimen sancionador.",
       "archivo": "a167.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "a20fa1b5cb8db7e4"
     },
     {
       "id": "a168",
-      "titulo": "Artículo 168. Infracciones y sanciones. 1. Tendrán la consideración de infracciones en materia de bienes de las Entidades Locales las siguientes: a) Ocupar bien",
+      "titulo": "Artículo 168. Infracciones y sanciones.",
       "archivo": "a168.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "a1122a7174ec17e2"
+      "hash": "c740a9c6717decf0"
     },
     {
       "id": "a169",
-      "titulo": "Artículo 169. Procedimiento sancionador. 1. La imposición de sanciones a los infractores exigirá la apertura y tramitación del procedimiento sancionador con arr",
+      "titulo": "Artículo 169. Procedimiento sancionador.",
       "archivo": "a169.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "aeafb22b09869c4d"
     },
     {
       "id": "a170",
-      "titulo": "Artículo 170. Medidas provisionales. 1. En el acuerdo de inicio del procedimiento sancionador y durante su tramitación, el instructor del expediente podrá propo",
+      "titulo": "Artículo 170. Medidas provisionales.",
       "archivo": "a170.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "35f79af89471cb97"
     },
     {
       "id": "a171",
-      "titulo": "Artículo 171. Responsabilidad penal. 1. Cuando los hechos a que se refieren los artículos anteriores puedan ser constitutivos de delito o falta, la Entidad Loca",
+      "titulo": "Artículo 171. Responsabilidad penal.",
       "archivo": "a171.md",
       "fecha_version": "20060215",
       "fecha_actualizacion": "20060215",
-      "hash": "e3b0c44298fc1c14"
+      "hash": "c1fa32cd78e6170d"
+    },
+    {
+      "id": "a4",
+      "titulo": "Artículo 4. Carácter de los bienes de dominio público.",
+      "archivo": "a4.md",
+      "fecha_version": "20060215",
+      "fecha_actualizacion": "20060215",
+      "hash": "7e4700dfe9cbaabd"
+    },
+    {
+      "id": "a5",
+      "titulo": "Artículo 5. Bienes patrimoniales.",
+      "archivo": "a5.md",
+      "fecha_version": "20060215",
+      "fecha_actualizacion": "20060215",
+      "hash": "4c2694447efc0706"
+    },
+    {
+      "id": "a6",
+      "titulo": "Artículo 6. Parcelas sobrantes.",
+      "archivo": "a6.md",
+      "fecha_version": "20060215",
+      "fecha_actualizacion": "20060215",
+      "hash": "a400903c2f3d531e"
+    },
+    {
+      "id": "a7",
+      "titulo": "Artículo 7. Bienes o efectos no utilizables.",
+      "archivo": "a7.md",
+      "fecha_version": "20060215",
+      "fecha_actualizacion": "20060215",
+      "hash": "78e529b359d3cccb"
+    },
+    {
+      "id": "a8",
+      "titulo": "Artículo 8. Centros docentes.",
+      "archivo": "a8.md",
+      "fecha_version": "20060215",
+      "fecha_actualizacion": "20060215",
+      "hash": "d2b77a1f4e21f40b"
+    },
+    {
+      "id": "a9",
+      "titulo": "Artículo 9. Procedimiento de alteración de la calificación jurídica de los bienes de las Entidades Locales.",
+      "archivo": "a9.md",
+      "fecha_version": "20060215",
+      "fecha_actualizacion": "20060215",
+      "hash": "bd55618eab4539f6"
+    },
+    {
+      "id": "a10",
+      "titulo": "Artículo 10. Desafectación de bienes comunales.",
+      "archivo": "a10.md",
+      "fecha_version": "20060215",
+      "fecha_actualizacion": "20060215",
+      "hash": "4fc948ff334e2358"
+    },
+    {
+      "id": "a11",
+      "titulo": "Artículo 11. Mutaciones demaniales.",
+      "archivo": "a11.md",
+      "fecha_version": "20060215",
+      "fecha_actualizacion": "20060215",
+      "hash": "0db51f02753db618"
+    },
+    {
+      "id": "a12",
+      "titulo": "Artículo 12. Reglas para la adquisición y disposición.",
+      "archivo": "a12.md",
+      "fecha_version": "20060215",
+      "fecha_actualizacion": "20060215",
+      "hash": "18ac5d87757457a8"
+    },
+    {
+      "id": "a13",
+      "titulo": "Artículo 13. Reglas para la adquisición y disposición.",
+      "archivo": "a13.md",
+      "fecha_version": "20060215",
+      "fecha_actualizacion": "20060215",
+      "hash": "2fbe5b0db06491a3"
+    },
+    {
+      "id": "a14",
+      "titulo": "Artículo 14. Contenido del expediente administrativo.",
+      "archivo": "a14.md",
+      "fecha_version": "20060215",
+      "fecha_actualizacion": "20060215",
+      "hash": "593ecc0eb7397efc"
+    },
+    {
+      "id": "a15",
+      "titulo": "Artículo 15. Contenido de los pliegos de condiciones.",
+      "archivo": "a15.md",
+      "fecha_version": "20060215",
+      "fecha_actualizacion": "20060215",
+      "hash": "3a9a0fca94bb5bb4"
+    },
+    {
+      "id": "a16",
+      "titulo": "Artículo 16. Garantías.",
+      "archivo": "a16.md",
+      "fecha_version": "20060215",
+      "fecha_actualizacion": "20060215",
+      "hash": "b85afd87d2ae99ed"
+    },
+    {
+      "id": "a17",
+      "titulo": "Artículo 17. Formas de pago.",
+      "archivo": "a17.md",
+      "fecha_version": "20060215",
+      "fecha_actualizacion": "20060215",
+      "hash": "a691c5466638e094"
+    },
+    {
+      "id": "a18",
+      "titulo": "Artículo 18. Subasta.",
+      "archivo": "a18.md",
+      "fecha_version": "20060215",
+      "fecha_actualizacion": "20060215",
+      "hash": "bf81b566ce502894"
+    },
+    {
+      "id": "a19",
+      "titulo": "Artículo 19. Adquisición de bienes y derechos.",
+      "archivo": "a19.md",
+      "fecha_version": "20060215",
+      "fecha_actualizacion": "20060215",
+      "hash": "e5a3cfc4b33e8b44"
+    },
+    {
+      "id": "a20",
+      "titulo": "Artículo 20. Adquisición onerosa o lucrativa.",
+      "archivo": "a20.md",
+      "fecha_version": "20060215",
+      "fecha_actualizacion": "20060215",
+      "hash": "0004704b90aeb387"
+    },
+    {
+      "id": "a21",
+      "titulo": "Artículo 21. Procedimiento de adquisición de bienes y.",
+      "archivo": "a21.md",
+      "fecha_version": "20060215",
+      "fecha_actualizacion": "20060215",
+      "hash": "e59e7b11ad96c25b"
+    },
+    {
+      "id": "a22",
+      "titulo": "Artículo 22. Adquisición de bienes y derechos a título.",
+      "archivo": "a22.md",
+      "fecha_version": "20060215",
+      "fecha_actualizacion": "20060215",
+      "hash": "c0b4b341f5020685"
+    },
+    {
+      "id": "a23",
+      "titulo": "Artículo 23. Adquisición condicional y modal.",
+      "archivo": "a23.md",
+      "fecha_version": "20060215",
+      "fecha_actualizacion": "20060215",
+      "hash": "f8a61facbca5c850"
+    },
+    {
+      "id": "a24",
+      "titulo": "Artículo 24. Adquisición por expropiación.",
+      "archivo": "a24.md",
+      "fecha_version": "20060215",
+      "fecha_actualizacion": "20060215",
+      "hash": "f96668c510efb7b8"
+    },
+    {
+      "id": "a25",
+      "titulo": "Artículo 25. Adquisición por cesión de naturaleza.",
+      "archivo": "a25.md",
+      "fecha_version": "20060215",
+      "fecha_actualizacion": "20060215",
+      "hash": "6ce3254a74ec10e1"
+    },
+    {
+      "id": "a26",
+      "titulo": "Artículo 26. Adquisición por prescripción y por ocupación.",
+      "archivo": "a26.md",
+      "fecha_version": "20060215",
+      "fecha_actualizacion": "20060215",
+      "hash": "a0d2b1c8d6f8f16f"
+    },
+    {
+      "id": "a27",
+      "titulo": "Artículo 27. Adquisición por procedimiento judicial o.",
+      "archivo": "a27.md",
+      "fecha_version": "20060215",
+      "fecha_actualizacion": "20060215",
+      "hash": "3b6c4f9c91ea63a3"
+    },
+    {
+      "id": "a28",
+      "titulo": "Artículo 28. Sucesión administrativa.",
+      "archivo": "a28.md",
+      "fecha_version": "20060215",
+      "fecha_actualizacion": "20060215",
+      "hash": "a38741d8ba18da46"
+    },
+    {
+      "id": "a29",
+      "titulo": "Artículo 29. Aceptación de Patrocinios.",
+      "archivo": "a29.md",
+      "fecha_version": "20060215",
+      "fecha_actualizacion": "20060215",
+      "hash": "8c59d6ddb2a46e5d"
+    },
+    {
+      "id": "a30",
+      "titulo": "Artículo 30. Formas de Patrocinio.",
+      "archivo": "a30.md",
+      "fecha_version": "20060215",
+      "fecha_actualizacion": "20060215",
+      "hash": "2f35ba353c4616fc"
+    },
+    {
+      "id": "a31",
+      "titulo": "Artículo 31. Contenido mínimo de las Ordenanzas de.",
+      "archivo": "a31.md",
+      "fecha_version": "20060215",
+      "fecha_actualizacion": "20060215",
+      "hash": "fa95d76c5a294da1"
+    },
+    {
+      "id": "a32",
+      "titulo": "Artículo 32. Régimen jurídico de la disposición onerosa de bienes y derechos patrimoniales.",
+      "archivo": "a32.md",
+      "fecha_version": "20060215",
+      "fecha_actualizacion": "20060215",
+      "hash": "9f1a684a4df9e1c4"
+    },
+    {
+      "id": "a33",
+      "titulo": "Artículo 33. Enajenación, gravamen, aportación y permuta de bienes inmuebles.",
+      "archivo": "a33.md",
+      "fecha_version": "20060215",
+      "fecha_actualizacion": "20060215",
+      "hash": "3fe1534c6306e082"
+    },
+    {
+      "id": "a34",
+      "titulo": "Artículo 34. Destino del importe de las disposiciones.",
+      "archivo": "a34.md",
+      "fecha_version": "20060215",
+      "fecha_actualizacion": "20060215",
+      "hash": "39a81dec5011dc00"
+    },
+    {
+      "id": "a35",
+      "titulo": "Artículo 35. Disposición de bienes litigiosos.",
+      "archivo": "a35.md",
+      "fecha_version": "20060215",
+      "fecha_actualizacion": "20060215",
+      "hash": "3579fd8192d42d42"
+    },
+    {
+      "id": "a36",
+      "titulo": "Artículo 36. Disposición de bienes y derechos del Patrimonio Municipal del Suelo.",
+      "archivo": "a36.md",
+      "fecha_version": "20060215",
+      "fecha_actualizacion": "20060215",
+      "hash": "e53b4b75e1c9d845"
+    },
+    {
+      "id": "a37",
+      "titulo": "Artículo 37. Enajenación de bienes patrimoniales mediante subasta o concurso.",
+      "archivo": "a37.md",
+      "fecha_version": "20060215",
+      "fecha_actualizacion": "20060215",
+      "hash": "2acbf07a440c6eb5"
+    },
+    {
+      "id": "a38",
+      "titulo": "Artículo 38. Enajenación de bienes y derechos patrimoniales por procedimiento negociado.",
+      "archivo": "a38.md",
+      "fecha_version": "20060215",
+      "fecha_actualizacion": "20060215",
+      "hash": "7b4e5133d1ba5f59"
+    },
+    {
+      "id": "a39",
+      "titulo": "Artículo 39. Disposiciones de bienes y derechos entre.",
+      "archivo": "a39.md",
+      "fecha_version": "20060215",
+      "fecha_actualizacion": "20060215",
+      "hash": "a19d2330015072f1"
+    },
+    {
+      "id": "a40",
+      "titulo": "Artículo 40. Disposición de parcelas sobrantes.",
+      "archivo": "a40.md",
+      "fecha_version": "20060215",
+      "fecha_actualizacion": "20060215",
+      "hash": "4ec0f6212b1f97d4"
+    },
+    {
+      "id": "a41",
+      "titulo": "Artículo 41. Patrimonio de los entes públicos dependientes o vinculados.",
+      "archivo": "a41.md",
+      "fecha_version": "20060215",
+      "fecha_actualizacion": "20060215",
+      "hash": "0e7330ea7e37b8fd"
+    },
+    {
+      "id": "a42",
+      "titulo": "Artículo 42. Reincorporación de bienes adscritos.",
+      "archivo": "a42.md",
+      "fecha_version": "20060215",
+      "fecha_actualizacion": "20060215",
+      "hash": "4d006a35b3256246"
+    },
+    {
+      "id": "a43",
+      "titulo": "Artículo 43. Destino del patrimonio en caso de disolución.",
+      "archivo": "a43.md",
+      "fecha_version": "20060215",
+      "fecha_actualizacion": "20060215",
+      "hash": "2974b4cb28d24453"
     }
   ]
 }

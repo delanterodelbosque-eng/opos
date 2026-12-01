@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "GEN-dipucadiz_aux_44-E14-001",
+    "origen": "generada",
+    "enunciado": "En LibreOffice Calc, ¿qué combinación de teclas aplica a las celdas seleccionadas el formato porcentual estándar (con dos decimales)?",
+    "opciones": {
+      "a": "Ctrl + Mayús + 4",
+      "b": "Ctrl + Mayús + 5",
+      "c": "Ctrl + Mayús + 3",
+      "d": "Ctrl + Mayús + 1"
+    },
+    "correcta": "b",
+    "explicacion": "La ayuda de Calc (formato numérico mediante atajos) asigna a Ctrl+Mayús+5 el «Formato porcentual estándar (con dos decimales)».",
+    "explicacion_opciones": {
+      "a": "Ctrl+Mayús+4 aplica el formato monetario estándar.",
+      "c": "Ctrl+Mayús+3 aplica el formato de fecha estándar.",
+      "d": "Ctrl+Mayús+1 aplica dos decimales con separador de miles."
+    },
+    "referencias": [
+      {
+        "norma": "ofimatica-libreoffice-calc",
+        "articulo": "s015",
+        "version_boe": "20261201"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E14"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta con la ayuda oficial importada; la respuesta es la misma en las versiones actuales del programa y los distractores contradicen la fuente.",
+      "texto_comprobado": "ofimatica-libreoffice-calc s015",
+      "nivel": "normal",
+      "huella": "617f0225d7848b20"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E14-002",
+    "origen": "generada",
+    "enunciado": "En LibreOffice Writer, la combinación de teclas Ctrl + 1 sirve para:",
+    "opciones": {
+      "a": "Abrir el diálogo Formato de celdas.",
+      "b": "Aplicar el estilo de párrafo «Cuerpo de texto».",
+      "c": "Aplicar el estilo de párrafo «Título 1».",
+      "d": "Insertar un salto de página manual."
+    },
+    "correcta": "c",
+    "explicacion": "En la lista de atajos de Writer, Ctrl+1 aplica el estilo de párrafo Título 1 (Ctrl+2 el Título 2, etc.).",
+    "explicacion_opciones": {
+      "a": "Ctrl+1 abre el diálogo Formato de celdas en Calc, no en Writer.",
+      "b": "El estilo «Cuerpo de texto» se aplica con Ctrl+0 (cero).",
+      "d": "El salto de página manual se inserta con Ctrl+Intro."
+    },
+    "referencias": [
+      {
+        "norma": "ofimatica-libreoffice-writer",
+        "articulo": "s007",
+        "version_boe": "20261201"
+      },
+      {
+        "norma": "ofimatica-libreoffice-writer",
+        "articulo": "s006",
+        "version_boe": "20261201"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E14"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta con la ayuda oficial importada; la respuesta es la misma en las versiones actuales del programa y los distractores contradicen la fuente.",
+      "texto_comprobado": "ofimatica-libreoffice-writer s007",
+      "nivel": "normal",
+      "huella": "6b7695b30918fbb2"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E14-003",
+    "origen": "generada",
+    "enunciado": "En LibreOffice Calc, con el cursor sobre la referencia relativa A1 en la línea de entrada, ¿qué referencia se obtiene al pulsar F4 dos veces seguidas?",
+    "opciones": {
+      "a": "$A$1",
+      "b": "A$1",
+      "c": "$A1",
+      "d": "A1"
+    },
+    "correcta": "b",
+    "explicacion": "Según la ayuda de Calc, desde A1 la primera pulsación de F4 hace absolutas fila y columna ($A$1), la segunda solo la fila (A$1), la tercera solo la columna ($A1) y la cuarta vuelve a A1.",
+    "explicacion_opciones": {
+      "a": "$A$1 se obtiene con la primera pulsación, no con la segunda.",
+      "c": "$A1 se obtiene con la tercera pulsación.",
+      "d": "A1 se recupera con la cuarta pulsación."
+    },
+    "referencias": [
+      {
+        "norma": "ofimatica-libreoffice-calc",
+        "articulo": "s031",
+        "version_boe": "20261201"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E14"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta con la ayuda oficial importada; la respuesta es la misma en las versiones actuales del programa y los distractores contradicen la fuente.",
+      "texto_comprobado": "ofimatica-libreoffice-calc s031",
+      "nivel": "normal",
+      "huella": "1f91fabbae5a477d"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E14-004",
+    "origen": "generada",
+    "enunciado": "En LibreOffice Calc, al combinar un intervalo de celdas, la celda combinada resultante recibe el nombre y el contenido de:",
+    "opciones": {
+      "a": "La última celda de la selección.",
+      "b": "La celda con mayor cantidad de datos.",
+      "c": "La primera celda de la selección.",
+      "d": "Ninguna: queda vacía hasta que se escriba en ella."
+    },
+    "correcta": "c",
+    "explicacion": "La ayuda de Calc indica que «la celda combinada recibe el nombre y el contenido de la primera celda de selección».",
+    "explicacion_opciones": {
+      "a": "No es la última sino la primera celda de la selección.",
+      "b": "Calc no elige por cantidad de datos: toma la primera celda de la selección.",
+      "d": "No queda vacía: recibe el contenido de la primera celda."
+    },
+    "referencias": [
+      {
+        "norma": "ofimatica-libreoffice-calc",
+        "articulo": "s037",
+        "version_boe": "20261201"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E14"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta con la ayuda oficial importada; la respuesta es la misma en las versiones actuales del programa y los distractores contradicen la fuente.",
+      "texto_comprobado": "ofimatica-libreoffice-calc s037",
+      "nivel": "normal",
+      "huella": "a71034f1e7a9ecb2"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E14-005",
+    "origen": "generada",
+    "enunciado": "En LibreOffice Calc, la celda A10 contiene la fórmula =SUMA(A1:A9). Si se copia esa fórmula en la celda B10, la fórmula resultante será:",
+    "opciones": {
+      "a": "=SUMA(B1:B9)",
+      "b": "=SUMA(A1:A9)",
+      "c": "=SUMA(A2:A10)",
+      "d": "=SUMA(B2:B10)"
+    },
+    "correcta": "a",
+    "explicacion": "Las referencias relativas se ajustan al copiar: la ayuda de Calc pone este mismo caso, en el que la copia en la columna B se ajusta a =SUMA(B1:B9).",
+    "explicacion_opciones": {
+      "b": "La fórmula solo quedaría igual si las referencias fueran absolutas ($A$1:$A$9).",
+      "c": "Al copiar a la derecha cambia la columna, no la fila.",
+      "d": "Al copiar en la misma fila no cambian los números de fila."
+    },
+    "referencias": [
+      {
+        "norma": "ofimatica-libreoffice-calc",
+        "articulo": "s032",
+        "version_boe": "20261201"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E14"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta con la ayuda oficial importada; la respuesta es la misma en las versiones actuales del programa y los distractores contradicen la fuente.",
+      "texto_comprobado": "ofimatica-libreoffice-calc s032",
+      "nivel": "normal",
+      "huella": "870f9bbfade25a0b"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E14-006",
+    "origen": "generada",
+    "enunciado": "En LibreOffice Calc, tras aplicar un filtro automático, ¿qué función debe utilizarse para que el cálculo tenga en cuenta solo las celdas visibles?",
+    "opciones": {
+      "a": "SUMA",
+      "b": "SUMAR.SI",
+      "c": "CONTAR.SI.CONJUNTO",
+      "d": "SUBTOTALES"
+    },
+    "correcta": "d",
+    "explicacion": "La ayuda del filtro automático advierte que las funciones aritméticas también tienen en cuenta las celdas ocultas por el filtro y que se aplique SUBTOTALES si solo deben considerarse las visibles.",
+    "explicacion_opciones": {
+      "a": "Según la ayuda, la suma de una columna incluye también los valores de las celdas filtradas.",
+      "b": "SUMAR.SI suma según un criterio, no según la visibilidad; la ayuda remite a SUBTOTALES.",
+      "c": "CONTAR.SI.CONJUNTO cuenta según criterios, no según la visibilidad; la ayuda remite a SUBTOTALES."
+    },
+    "referencias": [
+      {
+        "norma": "ofimatica-libreoffice-calc",
+        "articulo": "s035",
+        "version_boe": "20261201"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E14"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta con la ayuda oficial importada; la respuesta es la misma en las versiones actuales del programa y los distractores contradicen la fuente.",
+      "texto_comprobado": "ofimatica-libreoffice-calc s035",
+      "nivel": "normal",
+      "huella": "ed7ec31c55c8bbbb"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E14-007",
+    "origen": "generada",
+    "enunciado": "En LibreOffice Calc, ¿qué resultado devuelve la fórmula =REDONDEAR(987,65;-2)?",
+    "opciones": {
+      "a": "987,7",
+      "b": "1000",
+      "c": "900",
+      "d": "987,65"
+    },
+    "correcta": "b",
+    "explicacion": "Con un número de decimales negativo, REDONDEAR redondea a la decena, centena, etc., más próxima; la ayuda de Calc recoge que =REDONDEAR(987,65;-2) devuelve 1000.",
+    "explicacion_opciones": {
+      "a": "987,7 sería el redondeo a un decimal (argumento 1), no a -2.",
+      "c": "REDONDEAR redondea al más próximo, no hacia abajo: 987,65 queda más cerca de 1000.",
+      "d": "Con -2 sí hay redondeo, a la centena más próxima."
+    },
+    "referencias": [
+      {
+        "norma": "ofimatica-libreoffice-calc",
+        "articulo": "s185",
+        "version_boe": "20261201"
+      },
+      {
+        "norma": "ofimatica-libreoffice-calc",
+        "articulo": "s186",
+        "version_boe": "20261201"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E14"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta con la ayuda oficial importada; la respuesta es la misma en las versiones actuales del programa y los distractores contradicen la fuente.",
+      "texto_comprobado": "ofimatica-libreoffice-calc s185-s186",
+      "nivel": "normal",
+      "huella": "30a947818c4f4975"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E14-008",
+    "origen": "generada",
+    "enunciado": "En LibreOffice Calc, la celda A1 contiene el valor 3. ¿Qué devuelve la fórmula =SI(A1>5;100;)?",
+    "opciones": {
+      "a": "100",
+      "b": "FALSO",
+      "c": "0",
+      "d": "Un mensaje de error"
+    },
+    "correcta": "c",
+    "explicacion": "La prueba A1>5 es falsa y el parámetro SiNoValor está vacío; según la ayuda de Calc, un SiNoValor vacío se interpreta como 0.",
+    "explicacion_opciones": {
+      "a": "100 se devuelve solo si la prueba es verdadera, y 3 no es mayor que 5.",
+      "b": "Con el parámetro vacío tras el punto y coma, la ayuda indica que se devuelve 0.",
+      "d": "La fórmula es válida: los parámetros vacíos se consideran 0."
+    },
+    "referencias": [
+      {
+        "norma": "ofimatica-libreoffice-calc",
+        "articulo": "s427",
+        "version_boe": "20261201"
+      },
+      {
+        "norma": "ofimatica-libreoffice-calc",
+        "articulo": "s428",
+        "version_boe": "20261201"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E14"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta con la ayuda oficial importada; la respuesta es la misma en las versiones actuales del programa y los distractores contradicen la fuente.",
+      "texto_comprobado": "ofimatica-libreoffice-calc s427-s428",
+      "nivel": "normal",
+      "huella": "175945d7a00f6ea7"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E14-009",
+    "origen": "generada",
+    "enunciado": "En la función BUSCARV de LibreOffice Calc, si el último argumento (búsqueda por intervalos ordenados) se establece en FALSO o cero:",
+    "opciones": {
+      "a": "Debe encontrarse una coincidencia exacta; si no, se produce el error de valor no disponible.",
+      "b": "Se supone que la primera columna está ordenada en orden ascendente.",
+      "c": "Se devuelve el último valor menor que el criterio buscado.",
+      "d": "La búsqueda se hace en la primera fila en lugar de en la primera columna."
+    },
+    "correcta": "a",
+    "explicacion": "La ayuda de BUSCARV: con FALSO o cero «se debe encontrar una coincidencia exacta; de lo contrario, se producirá el error Error: valor no disponible», y no es necesario que los datos estén ordenados.",
+    "explicacion_opciones": {
+      "b": "La ordenación ascendente se presupone cuando el argumento se omite o es VERDADERO.",
+      "c": "Devolver el último valor menor es el comportamiento con VERDADERO u omitido.",
+      "d": "BUSCARV siempre busca en la primera columna; la búsqueda por filas es la de BUSCARH."
+    },
+    "referencias": [
+      {
+        "norma": "ofimatica-libreoffice-calc",
+        "articulo": "s449",
+        "version_boe": "20261201"
+      },
+      {
+        "norma": "ofimatica-libreoffice-calc",
+        "articulo": "s450",
+        "version_boe": "20261201"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E14"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta con la ayuda oficial importada; la respuesta es la misma en las versiones actuales del programa y los distractores contradicen la fuente.",
+      "texto_comprobado": "ofimatica-libreoffice-calc s449-s450",
+      "nivel": "normal",
+      "huella": "d7c5a6502f149300"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E14-010",
+    "origen": "generada",
+    "enunciado": "De acuerdo con la ayuda de LibreOffice Calc, ¿cómo se referencia la celda B3 de la hoja llamada Hoja2 desde otra hoja del mismo documento?",
+    "opciones": {
+      "a": "Hoja2!B3",
+      "b": "Hoja2:B3",
+      "c": "Hoja2#B3",
+      "d": "Hoja2.B3"
+    },
+    "correcta": "d",
+    "explicacion": "En Calc la celda se identifica por la hoja, un punto y la columna y fila (la celda superior izquierda es Hoja.A1); por tanto, Hoja2.B3.",
+    "explicacion_opciones": {
+      "a": "En Calc el signo ! es el operador de intersección, no el separador entre hoja y celda.",
+      "b": "Los dos puntos son el operador de intervalo (A1:B2).",
+      "c": "La almohadilla separa el nombre de otro documento de la hoja; entre hoja y celda va un punto."
+    },
+    "referencias": [
+      {
+        "norma": "ofimatica-libreoffice-calc",
+        "articulo": "s027",
+        "version_boe": "20261201"
+      },
+      {
+        "norma": "ofimatica-libreoffice-calc",
+        "articulo": "s029",
+        "version_boe": "20261201"
+      },
+      {
+        "norma": "ofimatica-libreoffice-calc",
+        "articulo": "s028",
+        "version_boe": "20261201"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E14"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta con la ayuda oficial importada; la respuesta es la misma en las versiones actuales del programa y los distractores contradicen la fuente.",
+      "texto_comprobado": "ofimatica-libreoffice-calc s027-s029 (sintaxis nativa Hoja.A1; en ella '!' es el operador de intersección)",
+      "nivel": "normal",
+      "huella": "a6b073d0ce461a1c"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E14-011",
+    "origen": "generada",
+    "enunciado": "En LibreOffice Writer, la combinación de teclas Mayús + Intro produce:",
+    "opciones": {
+      "a": "Un salto de página manual.",
+      "b": "Un salto de renglón sin cambio de párrafo.",
+      "c": "Un salto de columna en textos de varias columnas.",
+      "d": "Un nuevo párrafo con el mismo estilo."
+    },
+    "correcta": "b",
+    "explicacion": "En los atajos de saltos de Writer, Mayús+Intro es «Salto de renglón sin cambio de párrafo».",
+    "explicacion_opciones": {
+      "a": "El salto de página manual es Ctrl+Intro.",
+      "c": "El salto de columna es Ctrl+Mayús+Intro.",
+      "d": "Mayús+Intro precisamente no cambia de párrafo."
+    },
+    "referencias": [
+      {
+        "norma": "ofimatica-libreoffice-writer",
+        "articulo": "s006",
+        "version_boe": "20261201"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E14"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta con la ayuda oficial importada; la respuesta es la misma en las versiones actuales del programa y los distractores contradicen la fuente.",
+      "texto_comprobado": "ofimatica-libreoffice-writer s006",
+      "nivel": "normal",
+      "huella": "bfdf59e191c505b3"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E14-012",
+    "origen": "generada",
+    "enunciado": "En LibreOffice Writer, ¿en qué menú se encuentra el Asistente para combinar correspondencia?",
+    "opciones": {
+      "a": "Insertar",
+      "b": "Formato",
+      "c": "Herramientas",
+      "d": "Tabla"
+    },
+    "correcta": "c",
+    "explicacion": "La ayuda de Writer indica: «Vaya a Herramientas ▸ Asistente para combinar correspondencia».",
+    "explicacion_opciones": {
+      "a": "El asistente no está en Insertar sino en Herramientas.",
+      "b": "El asistente no está en Formato sino en Herramientas.",
+      "d": "El menú Tabla sirve para tablas (insertar, combinar o dividir celdas), no para la combinación de correspondencia."
+    },
+    "referencias": [
+      {
+        "norma": "ofimatica-libreoffice-writer",
+        "articulo": "s028",
+        "version_boe": "20261201"
+      },
+      {
+        "norma": "ofimatica-libreoffice-writer",
+        "articulo": "s026",
+        "version_boe": "20261201"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E14"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta con la ayuda oficial importada; la respuesta es la misma en las versiones actuales del programa y los distractores contradicen la fuente.",
+      "texto_comprobado": "ofimatica-libreoffice-writer s026 y s028",
+      "nivel": "normal",
+      "huella": "870c09118c0f7562"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E14-013",
+    "origen": "generada",
+    "enunciado": "Según la ayuda de LibreOffice Writer, un sumario ya insertado en el documento se puede actualizar:",
+    "opciones": {
+      "a": "Pulsando con el botón secundario sobre el sumario y eligiendo Actualizar índice o sumario.",
+      "b": "Desde Herramientas ▸ Actualizar ▸ Índices y sumarios.",
+      "c": "Únicamente eliminándolo y volviéndolo a insertar.",
+      "d": "Las respuestas a) y b) son correctas."
+    },
+    "correcta": "d",
+    "explicacion": "La ayuda de Writer recoge ambos procedimientos para actualizar un sumario: el menú contextual (Actualizar índice o sumario) y Herramientas ▸ Actualizar ▸ Índices y sumarios.",
+    "explicacion_opciones": {
+      "a": "Es un procedimiento válido, pero también lo es b), por lo que la respuesta completa es d).",
+      "b": "Es un procedimiento válido, pero también lo es a), por lo que la respuesta completa es d).",
+      "c": "No hace falta eliminarlo: puede actualizarse por los dos procedimientos de a) y b)."
+    },
+    "referencias": [
+      {
+        "norma": "ofimatica-libreoffice-writer",
+        "articulo": "s059",
+        "version_boe": "20261201"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E14"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta con la ayuda oficial importada; la respuesta es la misma en las versiones actuales del programa y los distractores contradicen la fuente.",
+      "texto_comprobado": "ofimatica-libreoffice-writer s059",
+      "nivel": "normal",
+      "huella": "d3ed9e496268831c"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E14-014",
+    "origen": "generada",
+    "enunciado": "En LibreOffice Impress, ¿qué tecla o combinación inicia el pase de diapositivas a partir de la diapositiva actual?",
+    "opciones": {
+      "a": "Mayús + F5",
+      "b": "F5",
+      "c": "Esc",
+      "d": "Barra espaciadora"
+    },
+    "correcta": "a",
+    "explicacion": "Según la ayuda de Impress, F5 inicia el pase desde el principio y Mayús+F5 a partir de la diapositiva actual.",
+    "explicacion_opciones": {
+      "b": "F5 inicia el pase desde el principio, no desde la diapositiva actual.",
+      "c": "Esc detiene o interrumpe el pase de diapositivas.",
+      "d": "La barra espaciadora avanza a la siguiente diapositiva o efecto durante el pase."
+    },
+    "referencias": [
+      {
+        "norma": "ofimatica-libreoffice-impress",
+        "articulo": "s006",
+        "version_boe": "20261201"
+      },
+      {
+        "norma": "ofimatica-libreoffice-impress",
+        "articulo": "s007",
+        "version_boe": "20261201"
+      },
+      {
+        "norma": "ofimatica-libreoffice-impress",
+        "articulo": "s011",
+        "version_boe": "20261201"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E14"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta con la ayuda oficial importada; la respuesta es la misma en las versiones actuales del programa y los distractores contradicen la fuente.",
+      "texto_comprobado": "ofimatica-libreoffice-impress s006",
+      "nivel": "normal",
+      "huella": "924cd2553402576d"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E14-015",
+    "origen": "generada",
+    "enunciado": "Según la ayuda de LibreOffice Impress, existe un área de cabecera predefinida:",
+    "opciones": {
+      "a": "En todas las diapositivas.",
+      "b": "Para las notas y los folletos únicamente.",
+      "c": "Solo en la primera diapositiva de la presentación.",
+      "d": "En las diapositivas y en las notas, pero no en los folletos."
+    },
+    "correcta": "b",
+    "explicacion": "La ayuda de Impress indica: «Existe un área de cabecera predefinida para las notas y los folletos únicamente»; para tener cabecera en las diapositivas puede desplazarse el área de pie a la parte superior del patrón.",
+    "explicacion_opciones": {
+      "a": "Las diapositivas no tienen área de cabecera predefinida; solo notas y folletos.",
+      "c": "La ayuda no la vincula a la primera diapositiva: existe solo para notas y folletos.",
+      "d": "Es al revés: existe en notas y folletos, no en las diapositivas."
+    },
+    "referencias": [
+      {
+        "norma": "ofimatica-libreoffice-impress",
+        "articulo": "s030",
+        "version_boe": "20261201"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E14"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta con la ayuda oficial importada; la respuesta es la misma en las versiones actuales del programa y los distractores contradicen la fuente.",
+      "texto_comprobado": "ofimatica-libreoffice-impress s030",
+      "nivel": "normal",
+      "huella": "07592463bba2cdae"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E14-016",
+    "origen": "generada",
+    "enunciado": "Según el glosario de términos de ciberseguridad de INCIBE, las URL permiten acceder a los recursos colgados en una red gracias a la dirección única y a un servicio que permite localizar la dirección IP del contenido. Ese servicio es:",
+    "opciones": {
+      "a": "FTP",
+      "b": "SMTP",
+      "c": "VPN",
+      "d": "DNS"
+    },
+    "correcta": "d",
+    "explicacion": "El glosario de INCIBE (URL) dice que las URL permiten el acceso «gracias a la dirección única y al servicio de DNS que permite localizar la dirección IP del contenido»; el DNS traduce nombres en direcciones IP.",
+    "explicacion_opciones": {
+      "a": "FTP es un servicio de transferencia de ficheros.",
+      "b": "SMTP es el protocolo para enviar correo electrónico.",
+      "c": "Una VPN extiende de forma segura una red local sobre una red pública; no localiza direcciones IP."
+    },
+    "referencias": [
+      {
+        "norma": "informatica-basica",
+        "articulo": "s160",
+        "version_boe": "20261201"
+      },
+      {
+        "norma": "informatica-basica",
+        "articulo": "s095",
+        "version_boe": "20261201"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E14"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta con la ayuda oficial importada; la respuesta es la misma en las versiones actuales del programa y los distractores contradicen la fuente.",
+      "texto_comprobado": "informatica-basica s160 y s095",
+      "nivel": "normal",
+      "huella": "4ad44641b2eb2bc6"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E14-017",
+    "origen": "generada",
+    "enunciado": "Según el glosario de ciberseguridad de INCIBE, la dirección MAC o dirección física de un dispositivo de red es un valor de:",
+    "opciones": {
+      "a": "32 bits, asignado por el proveedor de acceso a Internet.",
+      "b": "128 bits, asignado por el router de la red local.",
+      "c": "64 bits, que el usuario puede elegir libremente.",
+      "d": "48 bits, escrito en el hardware del interfaz de red al fabricarlo."
+    },
+    "correcta": "d",
+    "explicacion": "El glosario de INCIBE define la dirección MAC como «un valor de 48 bits único e irrepetible» escrito «en el hardware del interfaz de red en el momento de su fabricación».",
+    "explicacion_opciones": {
+      "a": "La MAC es de 48 bits y la fija el fabricante en el hardware, no el proveedor.",
+      "b": "La MAC es de 48 bits y no la asigna el router: se graba en la fabricación.",
+      "c": "La MAC es de 48 bits y viene escrita en el hardware al fabricarlo."
+    },
+    "referencias": [
+      {
+        "norma": "informatica-basica",
+        "articulo": "s093",
+        "version_boe": "20261201"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E14"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta con la ayuda oficial importada; la respuesta es la misma en las versiones actuales del programa y los distractores contradicen la fuente.",
+      "texto_comprobado": "informatica-basica s093",
+      "nivel": "normal",
+      "huella": "6c26610cabde73f5"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E14-018",
+    "origen": "generada",
+    "enunciado": "Según el glosario de ciberseguridad de INCIBE, el protocolo SMTP tiene como tarea específica:",
+    "opciones": {
+      "a": "Transferir ficheros entre un equipo cliente y un servidor.",
+      "b": "Enviar mensajes de correo electrónico.",
+      "c": "Traducir nombres de dominio en direcciones IP.",
+      "d": "Cifrar el tráfico de las páginas web."
+    },
+    "correcta": "b",
+    "explicacion": "El glosario define SMTP como protocolo para el intercambio de correo y explica que, con la aparición de POP e IMAP, se otorgó a SMTP «la tarea específica de enviar correo».",
+    "explicacion_opciones": {
+      "a": "Transferir ficheros es la función de FTP.",
+      "c": "Traducir nombres de dominio en direcciones IP es la función del DNS.",
+      "d": "Cifrar el tráfico web corresponde a HTTPS, la versión segura de HTTP."
+    },
+    "referencias": [
+      {
+        "norma": "informatica-basica",
+        "articulo": "s151",
+        "version_boe": "20261201"
+      },
+      {
+        "norma": "informatica-basica",
+        "articulo": "s101",
+        "version_boe": "20261201"
+      },
+      {
+        "norma": "informatica-basica",
+        "articulo": "s095",
+        "version_boe": "20261201"
+      },
+      {
+        "norma": "informatica-basica",
+        "articulo": "s105",
+        "version_boe": "20261201"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E14"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta con la ayuda oficial importada; la respuesta es la misma en las versiones actuales del programa y los distractores contradicen la fuente.",
+      "texto_comprobado": "informatica-basica s151",
+      "nivel": "normal",
+      "huella": "cd491bcb7bb481c7"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E14-019",
+    "origen": "generada",
+    "enunciado": "En relación con el campo CCO (copia carbón oculta) de un mensaje de correo electrónico en Outlook, señale la respuesta incorrecta:",
+    "opciones": {
+      "a": "El destinatario incluido en CCO recibe una copia del mensaje.",
+      "b": "Los demás destinatarios no ven las direcciones incluidas en CCO.",
+      "c": "El destinatario de un mensaje puede comprobar si el remitente añadió destinatarios en CCO.",
+      "d": "El remitente puede ver los destinatarios en CCO abriendo el mensaje en Elementos enviados."
+    },
+    "correcta": "c",
+    "explicacion": "La ayuda de Outlook indica que, si se es destinatario de un mensaje, «no podrá ver si el remitente agregó destinatarios CCO»; solo el remitente puede verlos. Por eso c) es la incorrecta.",
+    "explicacion_opciones": {
+      "a": "Es correcta: al agregar a alguien en CCO se le envía una copia del mensaje.",
+      "b": "Es correcta: las demás personas no ven la dirección de la línea CCO.",
+      "d": "Es correcta: solo el remitente puede ver los CCO abriendo el mensaje en Elementos enviados."
+    },
+    "referencias": [
+      {
+        "norma": "ofimatica-correo-internet",
+        "articulo": "s001",
+        "version_boe": "20261130"
+      },
+      {
+        "norma": "ofimatica-correo-internet",
+        "articulo": "s003",
+        "version_boe": "20261130"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E14"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta con la ayuda oficial importada; la respuesta es la misma en las versiones actuales del programa y los distractores contradicen la fuente.",
+      "texto_comprobado": "ofimatica-correo-internet s001 y s003 (la opción d es cierta en Outlook clásico según s003; la incorrecta es la c en cualquier versión)",
+      "nivel": "normal",
+      "huella": "544916adcac18383"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E14-020",
+    "origen": "generada",
+    "enunciado": "Según el glosario de ciberseguridad de INCIBE, el programa malicioso que realiza copias de sí mismo y se propaga automáticamente por la red, independientemente de la acción humana, se denomina:",
+    "opciones": {
+      "a": "Gusano.",
+      "b": "Virus.",
+      "c": "Troyano.",
+      "d": "Ninguna de las anteriores."
+    },
+    "correcta": "a",
+    "explicacion": "El glosario de INCIBE define el gusano (worm) como malware que realiza copias de sí mismo y se propaga automáticamente en una red independientemente de la acción humana.",
+    "explicacion_opciones": {
+      "b": "A diferencia de los gusanos, el virus necesita acción humana para propagarse.",
+      "c": "El troyano carece de capacidad de autorreplicación.",
+      "d": "Hay una opción correcta: el gusano."
+    },
+    "referencias": [
+      {
+        "norma": "informatica-basica",
+        "articulo": "s102",
+        "version_boe": "20261201"
+      },
+      {
+        "norma": "informatica-basica",
+        "articulo": "s162",
+        "version_boe": "20261201"
+      },
+      {
+        "norma": "informatica-basica",
+        "articulo": "s159",
+        "version_boe": "20261201"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E14"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta con la ayuda oficial importada; la respuesta es la misma en las versiones actuales del programa y los distractores contradicen la fuente.",
+      "texto_comprobado": "informatica-basica s102",
+      "nivel": "normal",
+      "huella": "2a1ee52706ccbf47"
+    }
+  }
+]

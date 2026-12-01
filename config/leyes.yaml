@@ -318,6 +318,8 @@ leyes:
     boe_id: null
     autoridad: Junta de Andalucía (BOJA núm. 31, de 15/02/2006)
     # Texto original del BOJA (no consolidado). Comprobar si hay modificaciones posteriores antes de dar por vigente.
-    url: https://www.juntadeandalucia.es/boja/2006/31/d1.pdf
+    # Importado de la versión HTML del BOJA (el PDF va a dos columnas y se trocea mal); corregidas dos erratas de
+    # encabezado del original («84.» y «Artículos 90.»).
+    url: https://www.juntadeandalucia.es/boja/2006/31/1
     actualizable: false
     temas: [E10, E15]

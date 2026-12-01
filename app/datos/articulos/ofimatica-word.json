@@ -1,0 +1,15 @@
+{
+  "generado": "2026-12-01T14:46:25",
+  "articulos": {
+    "ofimatica-word:s003": {
+      "norma": "ofimatica-word",
+      "norma_nombre": "Microsoft Word (Microsoft 365) · ayuda oficial",
+      "titulo": "Apartado 3. Métodos abreviados de teclado más usados",
+      "texto": "Esta tabla muestra los métodos abreviados de teclado que se usan con más frecuencia en Microsoft.\n\n| Para ello\n| Pulse\n\n| Abrir un documento.\n| Ctrl+A\n\n| Crear un nuevo documento.\n| Ctrl+U\n\n| Guardar el documento.\n| Ctrl+S\n\n| Cerrar el documento.\n| Ctrl+W\n\n| Cortar el contenido seleccionado en el Portapapeles.\n| Ctrl+X\n\n| Copiar el contenido seleccionado en el Portapapeles.\n| Ctrl+C\n\n| Pegar el contenido del Portapapeles.\n| Ctrl+V\n\n| Pegar solo texto.\n| Ctrl+Mayús+V\n\n| Seleccionar todo el contenido de documento.\n| Ctrl+A\n\n| Aplicar formato en negrita al texto.\n| Ctrl+N\n\n| Aplicar formato en cursiva al texto.\n| Ctrl+I\n\n| Aplicar subrayado al texto\n| Ctrl+U\n\n| Disminuir en 1 punto el tamaño de fuente.\n| Ctrl+corchete de apertura ([)\n\n| Aumentar en 1 punto el tamaño de fuente.\n| Ctrl+corchete de cierre (])\n\n| Centrar el texto.\n| Ctrl+E\n\n| Alinear el texto a la izquierda.\n| Ctrl+L\n\n| Alinear el texto a la derecha.\n| Ctrl+R\n\n| Cancelar un comando.\n| Esc\n\n| Deshacer la acción anterior.\n| Ctrl+Z\n\n| Rehacer la acción anterior, si es posible.\n| Ctrl+Y\n\n| Acercar.\n| Ctrl+Signo más (+)\n\n| Alejar.\n| Ctrl+signo menos (-)\n\n| Volver al zoom al 100 %.\n| Ctrl+0\n\n| Acercar y alejar con el ratón.\n| Ctrl+Desplazamiento\n\n| Dividir la ventana de documento.\n| Ctrl+Alt+S\n\n| Quitar la división de la ventana de documento.\n| Alt+Shift+C o Ctrl+Alt+S",
+      "version": "20261130",
+      "url": null,
+      "examenes": 1,
+      "ultimo_examen": 2023
+    }
+  }
+}

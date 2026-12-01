@@ -55,8 +55,17 @@ def test_vigilar_paginas_solo_avisa_de_lo_nuevo(proy, tmp_path, monkeypatch, cap
     web = tmp_path / "procesos.html"
     web.write_text('<a href="bases.pdf">Bases Auxiliar Administrativo</a><a href="x.pdf">Arquitecto</a>', encoding="utf-8")
     cfg = proy.raiz / "config" / "vigilancia.yaml"
-    cfg.write_text(cfg.read_text(encoding="utf-8").replace(
-        "    url: null   # página de Función Pública", f"    url: {web.as_uri()}  #", 1), encoding="utf-8")
+    # Solo la página de prueba: sin red en los tests, aunque el archivo real tenga URL oficiales
+    original = cfg.read_text(encoding="utf-8")
+    cabeza = original.split("\npaginas:", 1)[0]
+    cfg.write_text(cabeza + f"""
+paginas:
+  - nombre: Diputación de Cádiz · procesos selectivos en trámite
+    url: {web.as_uri()}
+    tipo: enlaces
+    prioridad: alta
+    filtro: ["auxiliar", "administrativ"]
+""", encoding="utf-8")
     vp = proy.mod("vigilar_paginas")
     monkeypatch.setattr("sys.argv", ["vigilar_paginas.py"])
     with pytest.raises(SystemExit) as e:
@@ -116,3 +125,31 @@ def test_tipos_de_ejercicio(proy):
     ruta.write_text(ruta.read_text(encoding="utf-8").replace("tipo: psicotecnico", "tipo: rarisimo", 1), encoding="utf-8")
     err, _ = proy.mod("validar_config").validar()
     assert any("rarisimo" in e for e in err)
+
+
+def test_vigilancia_descomprime_gzip(proy):
+    import gzip
+    vp = proy.mod("vigilar_paginas")
+    html = "<a href='/x.pdf'>Auxiliar Administrativo</a>".encode()
+    assert vp.descomprimir(gzip.compress(html), "gzip") == html
+    assert vp.descomprimir(gzip.compress(html), None) == html  # gzip sin cabecera
+    assert vp.descomprimir(html, None) == html
+
+
+def test_fuente_local_titulo_y_texto_en_la_misma_linea(proy):
+    fl = proy.mod("fuente_local")
+    texto = ("Artículo 1. Regulación. Los bienes se rigen por esta ley y por las demás normas aplicables.\n"
+             "Artículo 2. Clasificación de los bienes. Los bienes se clasifican en dominio público y patrimoniales.\n"
+             "Artículo 3. El Diputado perderá su condición por las siguientes\n"
+             "causas: renuncia y fallecimiento.\n")
+    b = {x["id"]: x for x in fl.trocear(texto)}
+    assert b["a2"]["titulo"] == "Artículo 2. Clasificación de los bienes."
+    assert "dominio público y patrimoniales" in b["a2"]["texto"]
+    assert b["a3"]["texto"].startswith("El Diputado perderá") and "renuncia" in b["a3"]["texto"]
+
+
+def test_fuente_local_art_sin_espacio(proy):
+    fl = proy.mod("fuente_local")
+    texto = "Art. 1. Objeto del reglamento.\nTexto uno.\nArt.120.\n1. El Pleno debatirá la moción.\nArt.121.\n1. El Presidente podrá plantear la cuestión.\n"
+    ids = [b["id"] for b in fl.trocear(texto)]
+    assert "a120" in ids and "a121" in ids

@@ -57,10 +57,22 @@ class _Enlaces(HTMLParser):
             self._txt.append(data)
 
 
+def descomprimir(datos: bytes, codificacion: str | None) -> bytes:
+    """Algunas sedes (dipucadiz.es) envían gzip aunque no se pida."""
+    if (codificacion or "").lower() == "gzip" or datos[:2] == bytes([0x1F, 0x8B]):
+        import gzip
+        return gzip.decompress(datos)
+    if (codificacion or "").lower() == "deflate":
+        import zlib
+        return zlib.decompress(datos)
+    return datos
+
+
 def leer(url: str) -> bytes:
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (oposiciones-cadiz; uso personal)"})
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (oposiciones-cadiz; uso personal)",
+                                               "Accept-Encoding": "gzip"})
     with urllib.request.urlopen(req, timeout=60) as r:
-        return r.read()
+        return descomprimir(r.read(), r.headers.get("Content-Encoding"))
 
 
 def analizar(pagina: dict, datos: bytes) -> tuple[list[dict], str]:

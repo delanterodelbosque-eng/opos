@@ -65,7 +65,7 @@ async function cargarDatos() {
 const RUTAS = {
   inicio: V.inicio, estudiar: V.estudiar, ramas: V.ramasVista, misiones: V.misionesVista, liga: V.ligaVista,
   stats: V.statsVista, ajustes: V.ajustesVista, sesion: J.sesionVista, resultado: J.resultadoVista,
-  audio: audioVista, papel: papelVista, elegir: V.elegirVista, mazmorra: V.mazmorraVista,
+  audio: audioVista, papel: papelVista, elegir: V.elegirVista, mazmorra: V.mazmorraVista, mapa: V.mapaVista,
 };
 
 function render() {

@@ -20,7 +20,7 @@ Leyenda: 👤 la haces tú · 🤖 la hace Claude Code · 💰 gasta bastante us
 
 ## Fase 1 · Puesta en marcha 👤 (una tarde)
 - [ ] F1.1 👤 Python 3.10+ y Node 20+ instalados; `pip install -r scripts/requirements.txt`
-- [ ] F1.2 👤 `git init`, `git config core.hooksPath .githooks` y primer commit
+- [x] F1.2 👤 `git init`, `git config core.hooksPath .githooks` y primer commit
 - [ ] F1.3 👤 Abrir la carpeta con `claude`, confiar en ella y ejecutar `python3 -m pytest -q tests`
 - [ ] F1.4 👤 `pip install playwright && playwright install chromium` y `/probar-app`
 - [ ] F1.5 🤖👤 `/prueba-humo`: Ley 39/2015, un examen de la Diputación y el RGPD reales. Tú comparas 3 preguntas con el PDF y el art. 21 con boe.es
@@ -32,12 +32,12 @@ Leyenda: 👤 la haces tú · 🤖 la hace Claude Code · 💰 gasta bastante us
 **Aceptación:** tests, E2E y prueba de humo en verde en tu ordenador.
 
 ## Fase 2 · Configuración contra las bases 👤🤖
-- [ ] F2.1 🤖 Descargar las bases de las 44 plazas (BOP núm. 28 de 11/02/2026) y proponer el temario **literal** del Anexo I
+- [x] F2.1 🤖 Descargar las bases de las 44 plazas (BOP núm. 28 de 11/02/2026) y proponer el temario **literal** del Anexo I
 - [ ] F2.2 👤 Confirmar temario, penalización (−0,075 o −0,05), tiempo y nº de preguntas → `verificado_contra_bases: true`
 - [ ] F2.3 👤 Rellenar `normativa:` (qué fecha de la ley vale, con la cita literal de la base) en `dipucadiz_aux_44.yaml`
 - [ ] F2.4 👤 Declarar el 3er ejercicio con su tipo y formato reales (cuestionario sobre supuesto, ¿ofimática práctica?)
 - [ ] F2.5 🤖👤 Revisar `config/mapa_temario/dipucadiz_aux_44.yaml` tema a tema (Claude propone, tú decides) → `estado: revisado`
-- [ ] F2.6 🤖 Buscar las URL de `config/vigilancia.yaml → paginas:` (BOP, procesos de la Diputación, sede y tablón de Chiclana, BOJA) y probarlas con `vigilar_paginas.py --probar`
+- [x] F2.6 🤖 Buscar las URL de `config/vigilancia.yaml → paginas:` (BOP, procesos de la Diputación, sede y tablón de Chiclana, BOJA) y probarlas con `vigilar_paginas.py --probar`
 - [ ] F2.7 👤 Confirmar esas URL en `config/vigilancia.yaml`
 - [ ] F2.8 👤 Ajustar `config/presupuesto.yaml` a tu plan (límite mensual y objetivo de preguntas por tema)
 

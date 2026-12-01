@@ -78,6 +78,17 @@ def frases(texto: str) -> list[str]:
     return res
 
 
+def frase_util(frase: str) -> bool:
+    """Descarta frases que, con el hueco, no se entienden solas: encabezados, letras de una
+    enumeración cortadas de su contexto y frases que terminan en dos puntos."""
+    f = frase.strip()
+    if f.endswith(":") or re.search(r"(Sección|Capítulo|Título)\s+\d|Sección\s+\w+ª", f):
+        return False
+    if re.match(r"^[a-zñ]\)\s", f) and len(f) < 90:
+        return False
+    return len(f.split()) >= 7
+
+
 def variantes_plazo(valor: str) -> list[str]:
     m = re.match(rf"({NUM})\s+(\w+)(\s+(?:hábiles|naturales))?", valor, re.I)
     if not m:
@@ -111,10 +122,12 @@ def main():
                 c = carpeta_norma(norma)
                 texto = (c / b["archivo"]).read_text(encoding="utf-8")
                 for fr in frases(texto):
+                    util = frase_util(fr)
                     for tipo, pat in PATRONES.items():
                         for m in pat.finditer(fr):
                             pool[tipo].add(m.group(0))
-                            candidatos.append((tema, norma, b, fr, tipo, m))
+                            if util:
+                                candidatos.append((tema, norma, b, fr, tipo, m))
         # 2ª pasada: construir tarjetas
         tarjetas, por_art = [], defaultdict(int)
         for tema, norma, b, fr, tipo, m in candidatos:

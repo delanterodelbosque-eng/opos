@@ -1,0 +1,1027 @@
+[
+  {
+    "id": "GEN-dipucadiz_aux_44-E12-001",
+    "origen": "generada",
+    "enunciado": "Según el artículo 1 de la Ley 7/2011, de 3 de noviembre, de Documentos, Archivos y Patrimonio Documental de Andalucía, constituye su objeto regular, entre otros aspectos:",
+    "opciones": {
+      "a": "La gestión, la protección, el acceso y la difusión de los documentos de titularidad pública y del Patrimonio Documental de Andalucía.",
+      "b": "La gestión, la protección y la difusión de los documentos de titularidad privada que no formen parte del Patrimonio Documental de Andalucía.",
+      "c": "La organización y el funcionamiento de las bibliotecas y museos de titularidad pública radicados en el territorio de Andalucía.",
+      "d": "La protección de los datos personales contenidos en los registros administrativos de la Administración de la Junta de Andalucía."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 1 de la Ley 7/2011 dispone que la ley «tiene por objeto regular la gestión, la protección, el acceso y la difusión de los documentos de titularidad pública y del Patrimonio Documental de Andalucía», además de la coordinación, planificación, organización y funcionamiento del Sistema Archivístico de Andalucía.",
+    "explicacion_opciones": {
+      "b": "El art. 1 se refiere a los documentos de titularidad pública y al Patrimonio Documental de Andalucía, no a documentos privados ajenos a dicho Patrimonio.",
+      "c": "Bibliotecas y museos no forman parte del objeto del art. 1, que se limita a los documentos, el Patrimonio Documental y el Sistema Archivístico de Andalucía.",
+      "d": "La protección de datos personales no es el objeto de la Ley 7/2011 según su art. 1."
+    },
+    "referencias": [
+      {
+        "norma": "ley7-2011-and",
+        "articulo": "1",
+        "version_boe": "20111111"
+      }
+    ],
+    "dificultad": 1,
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E12"
+      ],
+      "dipucadiz_admin": [
+        "E25"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal; coincide con la clave y los distractores no son defendibles.",
+      "texto_comprobado": "ley7-2011-and art. 1 (versión 20111111)",
+      "nivel": "normal",
+      "huella": "b79c5bbbbe080e7f"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E12-002",
+    "origen": "generada",
+    "enunciado": "De acuerdo con el artículo 9.2 de la Ley 7/2011, de 3 de noviembre, de Documentos, Archivos y Patrimonio Documental de Andalucía, son documentos de titularidad pública:",
+    "opciones": {
+      "a": "Los de las personas privadas gestoras de servicios públicos, respecto de todos los documentos que produzcan en su actividad.",
+      "b": "Los de las entidades locales de la Comunidad Autónoma y sus entes, organismos o empresas de ellas dependientes.",
+      "c": "Los de las corporaciones de derecho público de Andalucía, también en lo relativo a su actividad privada.",
+      "d": "Los de las notarías y registros públicos, con independencia del lugar en que radiquen."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 9.2.f) de la Ley 7/2011 incluye entre los documentos de titularidad pública «los de las entidades locales de la Comunidad Autónoma y sus entes, organismos o empresas de ellas dependientes».",
+    "explicacion_opciones": {
+      "a": "El art. 9.2.m) solo incluye los documentos de las gestoras privadas de servicios públicos «generados en la prestación de dichos servicios», no todos.",
+      "c": "El art. 9.2.e) limita los de las corporaciones de derecho público a lo «relativo a sus funciones públicas atribuidas».",
+      "d": "El art. 9.2.j) se refiere a las notarías y registros públicos «radicados en Andalucía»."
+    },
+    "referencias": [
+      {
+        "norma": "ley7-2011-and",
+        "articulo": "9",
+        "apartado": "2",
+        "version_boe": "20111111"
+      }
+    ],
+    "dificultad": 2,
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E12"
+      ],
+      "dipucadiz_admin": [
+        "E25"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal; coincide con la clave y los distractores no son defendibles.",
+      "texto_comprobado": "ley7-2011-and art. 9.2 (versión 20111111)",
+      "nivel": "normal",
+      "huella": "9812e7c8dc8c4548"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E12-003",
+    "origen": "generada",
+    "enunciado": "Conforme al artículo 10.1 de la Ley 7/2011, de Documentos, Archivos y Patrimonio Documental de Andalucía, los documentos de titularidad pública que forman parte del Patrimonio Documental de Andalucía son:",
+    "opciones": {
+      "a": "Inalienables, prescriptibles e inembargables.",
+      "b": "Alienables, imprescriptibles e inembargables.",
+      "c": "Inalienables, imprescriptibles e inembargables.",
+      "d": "Inalienables, imprescriptibles y embargables."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 10.1 de la Ley 7/2011 establece que estos documentos «son inalienables, imprescriptibles e inembargables».",
+    "explicacion_opciones": {
+      "a": "Son imprescriptibles, no prescriptibles (art. 10.1).",
+      "b": "Son inalienables, no alienables (art. 10.1).",
+      "d": "Son inembargables, no embargables (art. 10.1)."
+    },
+    "referencias": [
+      {
+        "norma": "ley7-2011-and",
+        "articulo": "10",
+        "apartado": "1",
+        "version_boe": "20111111"
+      }
+    ],
+    "dificultad": 1,
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E12"
+      ],
+      "dipucadiz_admin": [
+        "E25"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal; coincide con la clave y los distractores no son defendibles.",
+      "texto_comprobado": "ley7-2011-and art. 10.1 (versión 20111111)",
+      "nivel": "normal",
+      "huella": "c516705d5944a5ec"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E12-004",
+    "origen": "generada",
+    "enunciado": "Según el artículo 11.1 de la Ley 7/2011, de 3 de noviembre, a efectos de su validez los documentos de titularidad pública han de cumplir los requisitos de autenticidad, fiabilidad, integridad, disponibilidad y:",
+    "opciones": {
+      "a": "Accesibilidad universal.",
+      "b": "Contextualización.",
+      "c": "Gratuidad.",
+      "d": "Publicidad."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 11.1 de la Ley 7/2011 exige los requisitos de «autenticidad, fiabilidad, integridad, disponibilidad y contextualización».",
+    "explicacion_opciones": {
+      "a": "La accesibilidad universal no figura entre los requisitos de validez del art. 11.1; el quinto es la contextualización.",
+      "c": "La gratuidad no es un requisito de validez del documento (art. 11.1).",
+      "d": "La publicidad no figura en el art. 11.1; el quinto requisito es la contextualización."
+    },
+    "referencias": [
+      {
+        "norma": "ley7-2011-and",
+        "articulo": "11",
+        "apartado": "1",
+        "version_boe": "20111111"
+      }
+    ],
+    "dificultad": 1,
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E12"
+      ],
+      "dipucadiz_admin": [
+        "E25"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal; coincide con la clave y los distractores no son defendibles.",
+      "texto_comprobado": "ley7-2011-and art. 11.1 (versión 20111111)",
+      "nivel": "normal",
+      "huella": "ddab00d056ffd6c5"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E12-005",
+    "origen": "generada",
+    "enunciado": "De conformidad con el artículo 12.2 de la Ley 7/2011, de Documentos, Archivos y Patrimonio Documental de Andalucía, ¿qué no se considera salida de los documentos de titularidad pública de sus unidades administrativas, sistemas de información y archivos?",
+    "opciones": {
+      "a": "El préstamo administrativo y el requerimiento por órganos jurisdiccionales.",
+      "b": "La entrega del original del expediente a la persona interesada que lo solicite.",
+      "c": "El traslado de los documentos a una empresa privada para su digitalización.",
+      "d": "Ninguna de las respuestas anteriores."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 12.2 de la Ley 7/2011 dispone: «El préstamo administrativo y el requerimiento por órganos jurisdiccionales no se considerarán a estos efectos como salida».",
+    "explicacion_opciones": {
+      "b": "El art. 12.2 solo excluye del concepto de salida el préstamo administrativo y el requerimiento judicial; la entrega a un particular no está entre esas excepciones.",
+      "c": "El traslado a una empresa no figura entre las excepciones del art. 12.2, que solo cita el préstamo administrativo y el requerimiento judicial.",
+      "d": "Sí hay respuesta correcta: la a) reproduce el art. 12.2."
+    },
+    "referencias": [
+      {
+        "norma": "ley7-2011-and",
+        "articulo": "12",
+        "apartado": "2",
+        "version_boe": "20111111"
+      }
+    ],
+    "dificultad": 2,
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E12"
+      ],
+      "dipucadiz_admin": [
+        "E25"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal; coincide con la clave y los distractores no son defendibles.",
+      "texto_comprobado": "ley7-2011-and art. 12.2 (versión 20111111)",
+      "nivel": "normal",
+      "huella": "1c60595041cd1c2a"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E12-006",
+    "origen": "generada",
+    "enunciado": "Según el artículo 12.3 de la Ley 7/2011, de 3 de noviembre, la persona responsable de un órgano administrativo que tenga bajo su custodia documentos de titularidad pública deberá entregarlos, al cesar en sus funciones:",
+    "opciones": {
+      "a": "Al archivo histórico provincial que corresponda por razón del territorio.",
+      "b": "A la consejería competente en materia de documentos y archivos.",
+      "c": "Al Secretario General de la entidad, que levantará la correspondiente acta.",
+      "d": "A quien le suceda en el cargo o, en su defecto, al archivo público que corresponda."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 12.3 de la Ley 7/2011 obliga a entregar los documentos «al cesar en sus funciones a quien les suceda en el cargo, o, en su defecto, al archivo público que corresponda».",
+    "explicacion_opciones": {
+      "a": "El art. 12.3 no menciona el archivo histórico provincial: la entrega es a quien le suceda o, en su defecto, al archivo público que corresponda.",
+      "b": "La entrega no se hace a la consejería, sino al sucesor en el cargo o, en su defecto, al archivo público (art. 12.3).",
+      "c": "El art. 12.3 no prevé la entrega al Secretario General: se entregan al sucesor o, en su defecto, al archivo público."
+    },
+    "referencias": [
+      {
+        "norma": "ley7-2011-and",
+        "articulo": "12",
+        "apartado": "3",
+        "version_boe": "20111111"
+      }
+    ],
+    "dificultad": 1,
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E12"
+      ],
+      "dipucadiz_admin": [
+        "E25"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal; coincide con la clave y los distractores no son defendibles.",
+      "texto_comprobado": "ley7-2011-and art. 12.3 (versión 20111111)",
+      "nivel": "normal",
+      "huella": "0c069dac0616a32e"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E12-007",
+    "origen": "generada",
+    "enunciado": "De acuerdo con el artículo 38.2 de la Ley 7/2011, de Documentos, Archivos y Patrimonio Documental de Andalucía, si la Comisión Andaluza de Valoración y Acceso a los Documentos no ha establecido plazos, los archivos de oficina transferirán los documentos al archivo correspondiente:",
+    "opciones": {
+      "a": "A los seis meses de finalizado el correspondiente procedimiento.",
+      "b": "Al año de finalizado el correspondiente procedimiento.",
+      "c": "A los cinco años de iniciado el correspondiente procedimiento.",
+      "d": "A los dos años de finalizado el correspondiente procedimiento."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 38.2 de la Ley 7/2011 fija la transferencia según los plazos de la Comisión Andaluza de Valoración y Acceso a los Documentos «o, en su defecto, al año de finalizado el correspondiente procedimiento».",
+    "explicacion_opciones": {
+      "a": "El plazo supletorio es de un año, no de seis meses (art. 38.2).",
+      "c": "Se cuenta desde la finalización del procedimiento y es de un año (art. 38.2).",
+      "d": "Es un año, no dos (art. 38.2)."
+    },
+    "referencias": [
+      {
+        "norma": "ley7-2011-and",
+        "articulo": "38",
+        "apartado": "2",
+        "version_boe": "20111111"
+      }
+    ],
+    "dificultad": 2,
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E12"
+      ],
+      "dipucadiz_admin": [
+        "E25"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal; coincide con la clave y los distractores no son defendibles.",
+      "texto_comprobado": "ley7-2011-and art. 38.2 (versión 20111111)",
+      "nivel": "normal",
+      "huella": "3cf1bc98ba181280"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E12-008",
+    "origen": "generada",
+    "enunciado": "Según el artículo 38.4 de la Ley 7/2011, de 3 de noviembre, en los procedimientos tramitados electrónicamente tienen, en esta fase procedimental, el carácter de archivos de oficina:",
+    "opciones": {
+      "a": "Los archivos centrales de cada organismo.",
+      "b": "El archivo electrónico único de cada Administración.",
+      "c": "Los propios sistemas de tramitación.",
+      "d": "Ninguna de las respuestas anteriores es correcta."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 38.4 de la Ley 7/2011 dispone que en los procedimientos tramitados electrónicamente «los propios sistemas de tramitación tendrán, en esta fase procedimental, el carácter de archivos de oficina».",
+    "explicacion_opciones": {
+      "a": "El archivo central recibe los documentos transferidos desde los archivos de oficina (art. 2.h); no es el archivo de oficina (art. 38.4).",
+      "b": "El archivo electrónico único es el de los procedimientos finalizados (art. 17.1 Ley 39/2015); el art. 38.4 atribuye ese carácter a los sistemas de tramitación.",
+      "d": "La c) reproduce literalmente el art. 38.4."
+    },
+    "referencias": [
+      {
+        "norma": "ley7-2011-and",
+        "articulo": "38",
+        "apartado": "4",
+        "version_boe": "20111111"
+      }
+    ],
+    "dificultad": 1,
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E12"
+      ],
+      "dipucadiz_admin": [
+        "E25"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal; coincide con la clave y los distractores no son defendibles.",
+      "texto_comprobado": "ley7-2011-and art. 38.4 (versión 20111111)",
+      "nivel": "normal",
+      "huella": "a0ff8d19864dd0c6"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E12-009",
+    "origen": "generada",
+    "enunciado": "Conforme al artículo 49.3 de la Ley 7/2011, de Documentos, Archivos y Patrimonio Documental de Andalucía, deberán estar a cargo de personal con la cualificación y nivel técnico necesarios los archivos de las diputaciones provinciales y de los ayuntamientos de municipios con más de:",
+    "opciones": {
+      "a": "5.000 habitantes.",
+      "b": "10.000 habitantes.",
+      "c": "20.000 habitantes.",
+      "d": "15.000 habitantes."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 49.3 de la Ley 7/2011 se refiere a «los archivos de las diputaciones provinciales y de los ayuntamientos de municipios con más de 15.000 habitantes».",
+    "explicacion_opciones": {
+      "a": "La cifra es 15.000, no 5.000 (art. 49.3).",
+      "b": "La cifra es 15.000, no 10.000 (art. 49.3).",
+      "c": "La cifra es 15.000, no 20.000 (art. 49.3)."
+    },
+    "referencias": [
+      {
+        "norma": "ley7-2011-and",
+        "articulo": "49",
+        "apartado": "3",
+        "version_boe": "20111111"
+      }
+    ],
+    "dificultad": 1,
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E12"
+      ],
+      "dipucadiz_admin": [
+        "E25"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal; coincide con la clave y los distractores no son defendibles.",
+      "texto_comprobado": "ley7-2011-and art. 49.3 (versión 20111111)",
+      "nivel": "normal",
+      "huella": "e819abd9ccf8826e"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E12-010",
+    "origen": "generada",
+    "enunciado": "¿Cuál de las siguientes no figura entre las funciones archivísticas que integran la gestión documental según el artículo 54.1 de la Ley 7/2011, de 3 de noviembre?",
+    "opciones": {
+      "a": "La valoración.",
+      "b": "La descripción.",
+      "c": "La eliminación.",
+      "d": "El servicio."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 54.1 de la Ley 7/2011 enumera como funciones archivísticas de la gestión documental «la identificación, la valoración, la organización, la descripción, la conservación, la custodia, el acceso y el servicio». La eliminación no aparece en esa lista.",
+    "explicacion_opciones": {
+      "a": "La valoración sí figura en el art. 54.1.",
+      "b": "La descripción sí figura en el art. 54.1.",
+      "d": "El servicio sí figura en el art. 54.1."
+    },
+    "referencias": [
+      {
+        "norma": "ley7-2011-and",
+        "articulo": "54",
+        "apartado": "1",
+        "version_boe": "20111111"
+      }
+    ],
+    "dificultad": 2,
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E12"
+      ],
+      "dipucadiz_admin": [
+        "E25"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal; coincide con la clave y los distractores no son defendibles.",
+      "texto_comprobado": "ley7-2011-and art. 54.1 (versión 20111111)",
+      "nivel": "normal",
+      "huella": "703c827ad80c670a"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E12-011",
+    "origen": "generada",
+    "enunciado": "Según el artículo 62.3 de la Ley 7/2011, de Documentos, Archivos y Patrimonio Documental de Andalucía, se denegará la consulta directa de los documentos originales a las personas que:",
+    "opciones": {
+      "a": "Hayan sido condenadas por sentencia firme por delitos contra la seguridad y conservación del Patrimonio Documental.",
+      "b": "Hayan sido sancionadas en vía administrativa por cualquier infracción tipificada en materia de archivos y documentos.",
+      "c": "No acrediten la condición de persona interesada en el procedimiento al que pertenecen los documentos.",
+      "d": "No figuren inscritas como investigadoras en el registro de la consejería competente en materia de archivos."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 62.3 de la Ley 7/2011 dispone que «se denegará la consulta directa de los documentos originales a las personas que hayan sido condenadas por sentencia firme por la comisión de delitos contra la seguridad y conservación del Patrimonio Documental».",
+    "explicacion_opciones": {
+      "b": "El art. 62.3 exige condena por sentencia firme por delito, no una sanción administrativa.",
+      "c": "El art. 62.3 no exige ser interesado para la consulta; al contrario, la condición de parte interesada exceptúa la limitación a los condenados.",
+      "d": "El art. 62.3 no condiciona la consulta a la inscripción como investigador."
+    },
+    "referencias": [
+      {
+        "norma": "ley7-2011-and",
+        "articulo": "62",
+        "apartado": "3",
+        "version_boe": "20140630"
+      }
+    ],
+    "dificultad": 2,
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E12"
+      ],
+      "dipucadiz_admin": [
+        "E25"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal; coincide con la clave y los distractores no son defendibles.",
+      "texto_comprobado": "ley7-2011-and art. 62.3 (versión 20140630; redacción de la Ley 1/2014 en vigor desde 30/06/2015, apartado 3 sin cambio sustancial)",
+      "nivel": "normal",
+      "huella": "c9f61251643d9487"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E12-012",
+    "origen": "generada",
+    "enunciado": "Según el artículo 27.4 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, salvo las excepciones derivadas de la aplicación de la Ley 19/2013, las copias auténticas solicitadas por los interesados deberán expedirse en el plazo de:",
+    "opciones": {
+      "a": "Diez días hábiles a contar desde la recepción de la solicitud en el registro electrónico de la Administración competente.",
+      "b": "Quince días a contar desde la recepción de la solicitud en el registro electrónico de la Administración competente.",
+      "c": "Un mes a contar desde la presentación de la solicitud en cualquiera de los registros de la Administración.",
+      "d": "Veinte días a contar desde la fecha en que se emitió el documento original cuya copia se solicita."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 27.4 de la Ley 39/2015 dispone que las copias auténticas deben expedirse «en el plazo de quince días a contar desde la recepción de la solicitud en el registro electrónico de la Administración u Organismo competente».",
+    "explicacion_opciones": {
+      "a": "El plazo es de quince días, no de diez (art. 27.4).",
+      "c": "Son quince días desde la recepción en el registro electrónico del órgano competente, no un mes (art. 27.4).",
+      "d": "Son quince días y se cuentan desde la recepción de la solicitud, no desde la emisión del original (art. 27.4)."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "27",
+        "apartado": "4",
+        "version_boe": "20151002"
+      }
+    ],
+    "dificultad": 2,
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E12"
+      ],
+      "dipucadiz_admin": [
+        "E25"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal; coincide con la clave y los distractores no son defendibles.",
+      "texto_comprobado": "ley39-2015 art. 27.4 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "a8f5db5091e4b0c0"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E12-013",
+    "origen": "generada",
+    "enunciado": "De acuerdo con el artículo 26.3 de la Ley 39/2015, de 1 de octubre, no requerirán de firma electrónica los documentos electrónicos emitidos por las Administraciones Públicas:",
+    "opciones": {
+      "a": "Que se remitan a otra Administración Pública a través de las redes de comunicación interadministrativas.",
+      "b": "Que contengan actos de trámite que no decidan directa ni indirectamente el fondo del asunto.",
+      "c": "Que se emitan mediante una actuación administrativa automatizada del órgano competente.",
+      "d": "Que se publiquen con carácter meramente informativo y los que no formen parte de un expediente."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 26.3 de la Ley 39/2015 establece que no requerirán firma electrónica «los documentos electrónicos emitidos por las Administraciones Públicas que se publiquen con carácter meramente informativo, así como aquellos que no formen parte de un expediente administrativo»; en todo caso, habrá que identificar su origen.",
+    "explicacion_opciones": {
+      "a": "El art. 26.3 no exime de firma a los documentos remitidos a otra Administración.",
+      "b": "El art. 26.3 no exime a los actos de trámite; el art. 26.2.e) exige las firmas electrónicas que correspondan.",
+      "c": "La actuación administrativa automatizada no figura entre las exenciones de firma del art. 26.3."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "26",
+        "apartado": "3",
+        "version_boe": "20151002"
+      }
+    ],
+    "dificultad": 2,
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E12"
+      ],
+      "dipucadiz_admin": [
+        "E25"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal; coincide con la clave y los distractores no son defendibles.",
+      "texto_comprobado": "ley39-2015 art. 26.3 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "1f56f1286c9d046d"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E12-014",
+    "origen": "generada",
+    "enunciado": "Según el artículo 2 de la Ley 7/2011, de 3 de noviembre, de Documentos, Archivos y Patrimonio Documental de Andalucía, la unidad administrativa cuya función es la gestión documental aplicada a los documentos de los organismos a los que está adscrita, transferidos desde las unidades productoras o desde los archivos de oficina, hasta su transferencia al archivo intermedio, es el:",
+    "opciones": {
+      "a": "Archivo de oficina.",
+      "b": "Archivo histórico.",
+      "c": "Archivo público.",
+      "d": "Archivo central."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 2.h) de la Ley 7/2011 define el archivo central como la «unidad administrativa cuya función es la gestión documental aplicada a los documentos de los organismos a los que están adscritos, transferidos desde las unidades productoras o desde los archivos de oficina, hasta su transferencia al archivo intermedio».",
+    "explicacion_opciones": {
+      "a": "El archivo de oficina es el «conjunto orgánico de documentos producidos o recibidos [...] por una unidad administrativa» (art. 2.g); es el que transfiere al central.",
+      "b": "El archivo histórico custodia y conserva los documentos calificados de conservación permanente (art. 2.j).",
+      "c": "El archivo público es el que custodia y sirve los documentos generados por las entidades públicas y tiene a su cargo la gestión documental (art. 2.e); no se define por la transferencia al archivo intermedio."
+    },
+    "referencias": [
+      {
+        "norma": "ley7-2011-and",
+        "articulo": "2",
+        "apartado": "h",
+        "version_boe": "20111111"
+      }
+    ],
+    "dificultad": 2,
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E12"
+      ],
+      "dipucadiz_admin": [
+        "E25"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal; coincide con la clave y los distractores no son defendibles.",
+      "texto_comprobado": "ley7-2011-and art. 2.h (versión 20111111)",
+      "nivel": "normal",
+      "huella": "76ca512d628e11c6"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E12-015",
+    "origen": "generada",
+    "enunciado": "Conforme a la definición del artículo 2.a) de la Ley 7/2011, de Documentos, Archivos y Patrimonio Documental de Andalucía, quedan excluidos del concepto de documento:",
+    "opciones": {
+      "a": "Los documentos electrónicos que no se hayan impreso posteriormente en papel.",
+      "b": "Las publicaciones que no formen parte de un expediente administrativo.",
+      "c": "Las informaciones que se recojan en un soporte audiovisual.",
+      "d": "Los documentos producidos por personas jurídicas privadas."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 2.a) de la Ley 7/2011 (y su art. 8.2) dispone: «Se excluyen de este concepto las publicaciones que no formen parte de un expediente administrativo».",
+    "explicacion_opciones": {
+      "a": "El documento lo es «con independencia de la forma de expresión o contexto tecnológico en que se haya generado» (art. 2.a); no se excluyen los electrónicos.",
+      "c": "El soporte no es determinante: basta que la información esté «recogida en un soporte» (art. 2.a).",
+      "d": "El art. 2.a) incluye la información producida por las personas físicas o jurídicas «de cualquier naturaleza»."
+    },
+    "referencias": [
+      {
+        "norma": "ley7-2011-and",
+        "articulo": "2",
+        "apartado": "a",
+        "version_boe": "20111111"
+      },
+      {
+        "norma": "ley7-2011-and",
+        "articulo": "8",
+        "apartado": "2",
+        "version_boe": "20111111"
+      }
+    ],
+    "dificultad": 1,
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E12"
+      ],
+      "dipucadiz_admin": [
+        "E25"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal; coincide con la clave y los distractores no son defendibles.",
+      "texto_comprobado": "ley7-2011-and art. 2.a (versión 20111111)",
+      "nivel": "normal",
+      "huella": "65bbe789a6721c11"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E12-016",
+    "origen": "generada",
+    "enunciado": "Según el artículo 2.m) de la Ley 7/2011, de 3 de noviembre, la gestión documental tiene un carácter:",
+    "opciones": {
+      "a": "Transversal, ya que participan en la misma todas las personas responsables de la gestión administrativa.",
+      "b": "Exclusivo del personal técnico de archivos, que la aplica en las fases intermedia e histórica del documento.",
+      "c": "Voluntario para las entidades locales con población inferior a 15.000 habitantes, según su capacidad.",
+      "d": "Subsidiario, pues solo se aplica a los documentos que hayan sido calificados de conservación permanente."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 2.m) de la Ley 7/2011 señala que «la gestión documental tiene un carácter transversal, ya que participan en la misma todas las personas responsables de la gestión administrativa y se aplica a todos los ámbitos de actividad».",
+    "explicacion_opciones": {
+      "b": "No es exclusiva de los archiveros: participan todas las personas responsables de la gestión administrativa (art. 2.m).",
+      "c": "El art. 2.m) no la hace voluntaria para ningún municipio; los 15.000 habitantes son la cifra del art. 49.3 sobre personal cualificado.",
+      "d": "Se aplica «a lo largo del ciclo vital de los documentos» y «a todos los ámbitos de actividad» (art. 2.m), no solo a los de conservación permanente."
+    },
+    "referencias": [
+      {
+        "norma": "ley7-2011-and",
+        "articulo": "2",
+        "apartado": "m",
+        "version_boe": "20111111"
+      }
+    ],
+    "dificultad": 1,
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E12"
+      ],
+      "dipucadiz_admin": [
+        "E25"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal; coincide con la clave y los distractores no son defendibles.",
+      "texto_comprobado": "ley7-2011-and art. 2.m (versión 20111111)",
+      "nivel": "normal",
+      "huella": "4950bc66d7bd0ff0"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E12-017",
+    "origen": "generada",
+    "enunciado": "De acuerdo con el artículo 26.1 de la Ley 39/2015, de 1 de octubre, las Administraciones Públicas emitirán los documentos administrativos:",
+    "opciones": {
+      "a": "Por escrito, en soporte papel, salvo que el interesado haya optado por relacionarse con ellas a través de medios electrónicos.",
+      "b": "Por escrito, a través de medios electrónicos, a menos que su naturaleza exija otra forma más adecuada de expresión y constancia.",
+      "c": "Por escrito o de forma verbal, a elección del órgano que deba dictarlos, atendiendo a la naturaleza y circunstancias del asunto.",
+      "d": "Por escrito, a través de medios electrónicos, en todo caso y sin que quepa excepción alguna por razón de la naturaleza del documento."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 26.1 de la Ley 39/2015 dispone: «Las Administraciones Públicas emitirán los documentos administrativos por escrito, a través de medios electrónicos, a menos que su naturaleza exija otra forma más adecuada de expresión y constancia».",
+    "explicacion_opciones": {
+      "a": "La regla es el medio electrónico, no el papel (art. 26.1).",
+      "c": "El art. 26.1 exige la forma escrita; no deja la elección al órgano.",
+      "d": "El art. 26.1 admite excepción cuando la naturaleza del documento exija otra forma más adecuada."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "26",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "dificultad": 1,
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E12"
+      ],
+      "dipucadiz_admin": [
+        "E25"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal; coincide con la clave y los distractores no son defendibles.",
+      "texto_comprobado": "ley39-2015 art. 26.1 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "fb3ae9e8e38d6ac0"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E12-018",
+    "origen": "generada",
+    "enunciado": "Según el artículo 46.2 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, los documentos electrónicos que contengan actos administrativos que afecten a derechos o intereses de los particulares deberán conservarse en soportes electrónicos:",
+    "opciones": {
+      "a": "Exclusivamente en el mismo formato a partir del que se originó el documento, sin posibilidad de conversión a otro formato.",
+      "b": "En el formato que determine cada Administración, siempre que el documento haya sido impreso previamente en papel.",
+      "c": "En el mismo formato en que se originó o en otro cualquiera que asegure la identidad e integridad de la información.",
+      "d": "Durante un plazo máximo de cinco años desde su emisión, transcurrido el cual podrán ser eliminados de oficio."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 46.2 de la Ley 40/2015 dispone que esos documentos deberán conservarse en soportes de esta naturaleza, «ya sea en el mismo formato a partir del que se originó el documento o en otro cualquiera que asegure la identidad e integridad de la información necesaria para reproducirlo».",
+    "explicacion_opciones": {
+      "a": "El art. 46.2 admite también otro formato que asegure la identidad e integridad, y obliga a asegurar el traslado a otros formatos.",
+      "b": "El art. 46.2 no exige ninguna impresión previa en papel.",
+      "d": "El art. 46.2 no fija ningún plazo máximo de conservación ni autoriza la eliminación."
+    },
+    "referencias": [
+      {
+        "norma": "ley40-2015",
+        "articulo": "46",
+        "apartado": "2",
+        "version_boe": "20151002"
+      }
+    ],
+    "dificultad": 2,
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E12"
+      ],
+      "dipucadiz_admin": [
+        "E25"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal; coincide con la clave y los distractores no son defendibles.",
+      "texto_comprobado": "ley40-2015 art. 46.2 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "6c8564eebd6feefd"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E12-019",
+    "origen": "generada",
+    "enunciado": "¿Cuál de los siguientes figura entre los límites al derecho de acceso a la información pública enumerados en el artículo 14.1 de la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno?",
+    "opciones": {
+      "a": "La protección de la salud pública.",
+      "b": "La conservación del patrimonio histórico.",
+      "c": "La política económica y monetaria.",
+      "d": "El interés general de la Administración."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 14.1.i) de la Ley 19/2013 recoge como límite el perjuicio para «la política económica y monetaria».",
+    "explicacion_opciones": {
+      "a": "La salud pública no figura entre los límites del art. 14.1.",
+      "b": "El patrimonio histórico no figura entre los límites del art. 14.1.",
+      "d": "El art. 14.1 no recoge un límite genérico de «interés general de la Administración»."
+    },
+    "referencias": [
+      {
+        "norma": "ley19-2013",
+        "articulo": "14",
+        "apartado": "1",
+        "version_boe": "20131210"
+      }
+    ],
+    "dificultad": 1,
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E12"
+      ],
+      "dipucadiz_admin": [
+        "E28"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal; coincide con la clave y los distractores no son defendibles.",
+      "texto_comprobado": "ley19-2013 art. 14.1 (versión 20131210)",
+      "nivel": "normal",
+      "huella": "720de1950190a051"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E12-020",
+    "origen": "generada",
+    "enunciado": "Según el artículo 17.2 de la Ley 39/2015, de 1 de octubre, la eliminación de los documentos electrónicos:",
+    "opciones": {
+      "a": "Se producirá automáticamente al finalizar el procedimiento administrativo.",
+      "b": "Requerirá en todo caso el consentimiento expreso y por escrito de la persona interesada.",
+      "c": "Podrá acordarla libremente el órgano que tramitó el procedimiento.",
+      "d": "Deberá ser autorizada de acuerdo a lo dispuesto en la normativa aplicable."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 17.2 de la Ley 39/2015 dispone: «La eliminación de dichos documentos deberá ser autorizada de acuerdo a lo dispuesto en la normativa aplicable».",
+    "explicacion_opciones": {
+      "a": "No hay eliminación automática: debe autorizarse conforme a la normativa aplicable (art. 17.2); los documentos de procedimientos finalizados van al archivo electrónico único (art. 17.1).",
+      "b": "El art. 17.2 no exige el consentimiento del interesado, sino autorización conforme a la normativa aplicable.",
+      "c": "El art. 17.2 no deja la eliminación a la libre decisión del órgano tramitador."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "17",
+        "apartado": "2",
+        "version_boe": "20151002"
+      }
+    ],
+    "dificultad": 1,
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E12"
+      ],
+      "dipucadiz_admin": [
+        "E25"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal; coincide con la clave y los distractores no son defendibles.",
+      "texto_comprobado": "ley39-2015 art. 17.2 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "ee6ea32051de4855"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  }
+]

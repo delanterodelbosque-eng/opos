@@ -188,3 +188,11 @@ def test_supuesto_y_explicaciones(proy):
     p = proy.leer(ruta)[0]
     assert p["explicacion"] == "Art. 30.2" and p["explicacion_opciones"] == {"a": "Son hábiles"}
     assert proy.mod("validar_preguntas").validar_archivo(ruta, {})[0] == []
+
+
+def test_huecos_descarta_frases_sin_contexto(proy):
+    gh = proy.mod("generar_huecos")
+    assert not gh.frase_util("Del Vicepresidente o Vicepresidentes del Gobierno.")
+    assert not gh.frase_util("Corresponden al Pleno las siguientes atribuciones:")
+    assert not gh.frase_util("b) De 5.001 a 20.000 habitantes, el Pleno.")
+    assert gh.frase_util("Las Comisiones Informativas son órganos sin atribuciones resolutorias que estudian los asuntos.")

@@ -1,0 +1,1022 @@
+[
+  {
+    "id": "GEN-dipucadiz_aux_44-E10-001",
+    "origen": "generada",
+    "enunciado": "De acuerdo con el artículo 80 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, son inalienables, inembargables e imprescriptibles:",
+    "opciones": {
+      "a": "Únicamente los bienes destinados a un uso público.",
+      "b": "Los bienes comunales y demás bienes de dominio público.",
+      "c": "Todos los bienes de las entidades locales, incluidos los patrimoniales.",
+      "d": "Los bienes patrimoniales y los comunales."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 80.1 LBRL dispone que «los bienes comunales y demás bienes de dominio público son inalienables, inembargables e imprescriptibles y no están sujetos a tributo alguno».",
+    "explicacion_opciones": {
+      "a": "El art. 80.1 no se limita a los de uso público: alcanza a los comunales y a todos los de dominio público, también los de servicio público.",
+      "c": "Los patrimoniales quedan fuera: se rigen por su legislación específica y, en su defecto, por el Derecho privado (art. 80.2 LBRL).",
+      "d": "Los patrimoniales no gozan de ese régimen; el art. 80.1 habla de comunales y demás bienes de dominio público."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "80",
+        "apartado": "1",
+        "version_boe": "19850403"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E10"
+      ],
+      "dipucadiz_admin": [
+        "E15"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave resuelta de forma independiente con el texto vigente; coincide y los distractores contradicen el texto.",
+      "texto_comprobado": "lbrl art. 80.1 (versión 19850403)",
+      "nivel": "normal",
+      "huella": "0fe1c767697cf037"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E10-002",
+    "origen": "generada",
+    "enunciado": "Según el artículo 81.1 de la Ley 7/1985, de 2 de abril, la alteración de la calificación jurídica de los bienes de las entidades locales requiere expediente en el que se acrediten:",
+    "opciones": {
+      "a": "Su necesidad y urgencia.",
+      "b": "Su rentabilidad y eficiencia.",
+      "c": "Su oportunidad y legalidad.",
+      "d": "Su conveniencia y valoración pericial."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 81.1 LBRL exige «expediente en el que se acrediten su oportunidad y legalidad».",
+    "explicacion_opciones": {
+      "a": "El art. 81.1 LBRL pide acreditar oportunidad y legalidad, no necesidad y urgencia.",
+      "b": "La rentabilidad no es lo que exige el art. 81.1 LBRL: son la oportunidad y la legalidad.",
+      "d": "El art. 81.1 LBRL no menciona valoración pericial; exige oportunidad y legalidad."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "81",
+        "apartado": "1",
+        "version_boe": "19850403"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E10"
+      ],
+      "dipucadiz_admin": [
+        "E15"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave resuelta de forma independiente con el texto vigente; coincide y los distractores contradicen el texto.",
+      "texto_comprobado": "lbrl art. 81.1 (versión 19850403)",
+      "nivel": "normal",
+      "huella": "2c68625333e78601"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E10-003",
+    "origen": "generada",
+    "enunciado": "Conforme al artículo 82 de la Ley 7/1985, de 2 de abril, las entidades locales pueden recuperar por sí mismas la posesión de sus bienes patrimoniales:",
+    "opciones": {
+      "a": "En cualquier momento, igual que los de dominio público.",
+      "b": "En el plazo de seis meses.",
+      "c": "En el plazo de cuatro años.",
+      "d": "En el plazo de un año."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 82.a) LBRL reconoce la prerrogativa de recuperar por sí mismas la posesión «en cualquier momento cuando se trate de los de dominio público, y en el plazo de un año, los patrimoniales».",
+    "explicacion_opciones": {
+      "a": "«En cualquier momento» solo vale para los de dominio público; los patrimoniales, en el plazo de un año (art. 82.a).",
+      "b": "El plazo para los patrimoniales es de un año, no de seis meses (art. 82.a LBRL).",
+      "c": "El plazo es de un año, no de cuatro (art. 82.a LBRL)."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "82",
+        "apartado": "a",
+        "version_boe": "19850403"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E10"
+      ],
+      "dipucadiz_admin": [
+        "E15"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave resuelta de forma independiente con el texto vigente; coincide y los distractores contradicen el texto.",
+      "texto_comprobado": "lbrl art. 82.a (versión 19850403)",
+      "nivel": "normal",
+      "huella": "bb6da37bca2642d7"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E10-004",
+    "origen": "generada",
+    "enunciado": "Según la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, los montes vecinales en mano común se regulan:",
+    "opciones": {
+      "a": "Por su legislación específica.",
+      "b": "Por las normas sobre bienes comunales de la propia Ley.",
+      "c": "Por las Ordenanzas de cada municipio.",
+      "d": "Por las normas de Derecho privado."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 83 LBRL establece: «Los montes vecinales en mano común se regulan por su legislación específica».",
+    "explicacion_opciones": {
+      "b": "El art. 83 LBRL los remite a su legislación específica, no al régimen de los comunales.",
+      "c": "El art. 83 LBRL no los remite a las Ordenanzas municipales sino a su legislación específica.",
+      "d": "La remisión al Derecho privado es la del art. 80.2 para los bienes patrimoniales; los montes vecinales en mano común se rigen por su legislación específica (art. 83)."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "83",
+        "version_boe": "19850403"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E10"
+      ],
+      "dipucadiz_admin": [
+        "E15"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave resuelta de forma independiente con el texto vigente; coincide y los distractores contradicen el texto.",
+      "texto_comprobado": "lbrl art. 83 (versión 19850403)",
+      "nivel": "normal",
+      "huella": "8e8062ca53d74175"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E10-005",
+    "origen": "generada",
+    "enunciado": "Según el artículo 8 del Reglamento de Bienes de las Entidades Locales (Real Decreto 1372/1986), el expediente de alteración de la calificación jurídica de un bien se resolverá por la Corporación, previa información pública durante:",
+    "opciones": {
+      "a": "Veinte días, con el voto favorable de la mayoría simple.",
+      "b": "Un mes, con el voto favorable de la mayoría absoluta del número legal de miembros.",
+      "c": "Un mes, con el voto favorable de los dos tercios del número legal de miembros.",
+      "d": "Quince días, con el voto favorable de la mayoría absoluta del número legal de miembros."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 8.2 RBEL: el expediente se resuelve «previa información pública durante un mes» mediante acuerdo «con el voto favorable de la mayoría absoluta del número legal de miembros».",
+    "explicacion_opciones": {
+      "a": "La información pública es de un mes y la mayoría exigida es la absoluta del número legal, no la simple (art. 8.2 RBEL).",
+      "c": "El plazo es correcto, pero la mayoría es la absoluta del número legal, no dos tercios (art. 8.2 RBEL).",
+      "d": "La mayoría es correcta, pero la información pública dura un mes, no quince días (art. 8.2 RBEL)."
+    },
+    "referencias": [
+      {
+        "norma": "rbel",
+        "articulo": "8",
+        "apartado": "2",
+        "version_boe": "19860707"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E10"
+      ],
+      "dipucadiz_admin": [
+        "E15"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave resuelta de forma independiente con el texto vigente; coincide y los distractores contradicen el texto.",
+      "texto_comprobado": "rbel art. 8.2 (versión 19860707)",
+      "nivel": "normal",
+      "huella": "58bf6db4cbe955d7"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E10-006",
+    "origen": "generada",
+    "enunciado": "De acuerdo con el artículo 8.3 del Reglamento de Bienes de las Entidades Locales, mientras no tenga lugar la recepción formal por el órgano competente de los bienes desafectados, estos:",
+    "opciones": {
+      "a": "Se consideran patrimoniales desde el acuerdo de desafectación.",
+      "b": "Pasan a tener la consideración de bienes comunales.",
+      "c": "Seguirán teniendo el carácter de dominio público.",
+      "d": "Quedan sin calificación jurídica hasta su inscripción en el Inventario."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 8.3 RBEL dispone que la incorporación al patrimonio de los bienes desafectados no se entiende efectuada hasta su recepción formal, «y en tanto la misma no tenga lugar seguirán teniendo aquellos el carácter de dominio público».",
+    "explicacion_opciones": {
+      "a": "Hasta la recepción formal no se entiende efectuada su incorporación al patrimonio (art. 8.3 RBEL).",
+      "b": "El art. 8.3 RBEL dice que siguen siendo de dominio público, no que pasen a comunales.",
+      "d": "No quedan sin calificación: conservan el carácter de dominio público hasta la recepción formal (art. 8.3 RBEL)."
+    },
+    "referencias": [
+      {
+        "norma": "rbel",
+        "articulo": "8",
+        "apartado": "3",
+        "version_boe": "19860707"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E10"
+      ],
+      "dipucadiz_admin": [
+        "E15"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave resuelta de forma independiente con el texto vigente; coincide y los distractores contradicen el texto.",
+      "texto_comprobado": "rbel art. 8.3 (versión 19860707)",
+      "nivel": "normal",
+      "huella": "24e63636d6922f10"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E10-007",
+    "origen": "generada",
+    "enunciado": "Según el Reglamento de Bienes de las Entidades Locales, aprobado por Real Decreto 1372/1986, los bienes comunales solo podrán pertenecer a:",
+    "opciones": {
+      "a": "Los Municipios y las Provincias.",
+      "b": "Cualquier Entidad local, incluidas las Diputaciones Provinciales.",
+      "c": "Los Municipios exclusivamente.",
+      "d": "Los Municipios y las Entidades locales menores."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 2.4 RBEL: «Los bienes comunales solo podrán pertenecer a los Municipios y a las Entidades locales menores».",
+    "explicacion_opciones": {
+      "a": "Las Provincias no figuran: solo Municipios y Entidades locales menores (art. 2.4 RBEL).",
+      "b": "No cualquier Entidad local: solo Municipios y Entidades locales menores (art. 2.4 RBEL).",
+      "c": "El art. 2.4 RBEL incluye también a las Entidades locales menores."
+    },
+    "referencias": [
+      {
+        "norma": "rbel",
+        "articulo": "2",
+        "apartado": "4",
+        "version_boe": "19860707"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E10"
+      ],
+      "dipucadiz_admin": [
+        "E15"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave resuelta de forma independiente con el texto vigente; coincide y los distractores contradicen el texto.",
+      "texto_comprobado": "rbel art. 2.4 (versión 19860707)",
+      "nivel": "normal",
+      "huella": "7422957958d727cf"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E10-008",
+    "origen": "generada",
+    "enunciado": "Conforme al artículo 3 del Reglamento de Bienes de las Entidades Locales, ¿cuál de los siguientes es un bien de uso público local?",
+    "opciones": {
+      "a": "Un puente cuya conservación y policía sea competencia de la Entidad local.",
+      "b": "Un mercado municipal.",
+      "c": "Un cementerio municipal.",
+      "d": "Un campo de deporte municipal."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 3.1 RBEL incluye entre los bienes de uso público local los puentes y demás obras públicas de aprovechamiento o utilización generales cuya conservación y policía sean de la competencia de la Entidad local.",
+    "explicacion_opciones": {
+      "b": "Los mercados son bienes de servicio público según la enumeración del art. 4 RBEL.",
+      "c": "Los cementerios figuran en el art. 4 RBEL como bienes de servicio público.",
+      "d": "Los campos de deporte figuran en el art. 4 RBEL como bienes de servicio público."
+    },
+    "referencias": [
+      {
+        "norma": "rbel",
+        "articulo": "3",
+        "apartado": "1",
+        "version_boe": "19860707"
+      },
+      {
+        "norma": "rbel",
+        "articulo": "4",
+        "version_boe": "19860707"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E10"
+      ],
+      "dipucadiz_admin": [
+        "E15"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave resuelta de forma independiente con el texto vigente; coincide y los distractores contradicen el texto.",
+      "texto_comprobado": "rbel art. 3.1 y 4 (versión 19860707)",
+      "nivel": "normal",
+      "huella": "6d6bb2c2bb91ffb7"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E10-009",
+    "origen": "generada",
+    "enunciado": "Según el artículo 4 del Reglamento de Bienes de las Entidades Locales, son bienes de servicio público los destinados directamente:",
+    "opciones": {
+      "a": "Al aprovechamiento del común de los vecinos.",
+      "b": "Al aprovechamiento o utilización generales, cuya conservación y policía compete a la Entidad local.",
+      "c": "Al cumplimiento de fines públicos de responsabilidad de las Entidades locales.",
+      "d": "A constituir fuentes de ingresos para el erario de la Entidad."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 4 RBEL define los bienes de servicio público como «los destinados directamente al cumplimiento de fines públicos de responsabilidad de las Entidades locales».",
+    "explicacion_opciones": {
+      "a": "El aprovechamiento por el común de los vecinos define a los bienes comunales (art. 2.3 RBEL).",
+      "b": "Esa es la nota de los bienes de uso público (art. 3.1 RBEL).",
+      "d": "Constituir fuentes de ingresos caracteriza a los bienes patrimoniales (art. 6.1 RBEL)."
+    },
+    "referencias": [
+      {
+        "norma": "rbel",
+        "articulo": "4",
+        "version_boe": "19860707"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E10"
+      ],
+      "dipucadiz_admin": [
+        "E15"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave resuelta de forma independiente con el texto vigente; coincide y los distractores contradicen el texto.",
+      "texto_comprobado": "rbel art. 4 (versión 19860707)",
+      "nivel": "normal",
+      "huella": "7c8f0b3b5ff8e825"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E10-010",
+    "origen": "generada",
+    "enunciado": "Según el artículo 6 del Reglamento de Bienes de las Entidades Locales, los bienes patrimoniales reciben también la denominación de:",
+    "opciones": {
+      "a": "Bienes demaniales.",
+      "b": "Bienes de propios.",
+      "c": "Bienes comunales.",
+      "d": "Bienes de aprovechamiento vecinal."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 6.1 RBEL: «Son bienes patrimoniales o de propios los que siendo propiedad de la Entidad Local no estén destinados a uso público ni afectados a algún servicio público…».",
+    "explicacion_opciones": {
+      "a": "Demaniales son los de dominio público, la categoría opuesta a los patrimoniales (art. 2.1 RBEL).",
+      "c": "Los comunales son bienes de dominio público (art. 2.3 RBEL), no patrimoniales.",
+      "d": "El aprovechamiento por el común de los vecinos es propio de los comunales (art. 2.3 RBEL); el art. 6.1 los llama «de propios»."
+    },
+    "referencias": [
+      {
+        "norma": "rbel",
+        "articulo": "6",
+        "apartado": "1",
+        "version_boe": "19860707"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E10"
+      ],
+      "dipucadiz_admin": [
+        "E15"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave resuelta de forma independiente con el texto vigente; coincide y los distractores contradicen el texto.",
+      "texto_comprobado": "rbel art. 6.1 (versión 19860707)",
+      "nivel": "normal",
+      "huella": "4955d77dd409297d"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E10-011",
+    "origen": "generada",
+    "enunciado": "Según el artículo 7 del Reglamento de Bienes de las Entidades Locales, se conceptúan parcelas sobrantes las porciones de terreno propiedad de las Entidades locales que no fueren susceptibles de uso adecuado por:",
+    "opciones": {
+      "a": "Su deterioro, depreciación o deficiente estado de conservación.",
+      "b": "Haber sido adquiridas por usucapión con arreglo al Derecho civil.",
+      "c": "No figurar inscritas en el Inventario de bienes.",
+      "d": "Su reducida extensión, forma irregular o emplazamiento."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 7.2 RBEL: son parcelas sobrantes las porciones de terreno que «por su reducida extensión, forma irregular o emplazamiento, no fueren susceptibles de uso adecuado».",
+    "explicacion_opciones": {
+      "a": "Deterioro, depreciación o deficiente conservación definen los efectos no utilizables (art. 7.4 RBEL), no las parcelas sobrantes.",
+      "b": "La usucapión es un supuesto de alteración automática de la calificación (art. 8.4.c RBEL), no la causa de una parcela sobrante.",
+      "c": "El art. 7.2 RBEL no se refiere a la inscripción en el Inventario sino a la extensión, forma o emplazamiento."
+    },
+    "referencias": [
+      {
+        "norma": "rbel",
+        "articulo": "7",
+        "apartado": "2",
+        "version_boe": "19860707"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E10"
+      ],
+      "dipucadiz_admin": [
+        "E15"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave resuelta de forma independiente con el texto vigente; coincide y los distractores contradicen el texto.",
+      "texto_comprobado": "rbel art. 7.2 (versión 19860707)",
+      "nivel": "normal",
+      "huella": "30ff31deea9a544b"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E10-012",
+    "origen": "generada",
+    "enunciado": "Según el artículo 6 de la Ley 7/1999, de 29 de septiembre, de Bienes de las Entidades Locales de Andalucía, los bienes comunales solo podrán desafectarse cuando no hayan sido objeto de disfrute de esta índole por un tiempo superior a los últimos:",
+    "opciones": {
+      "a": "Diez años continuados.",
+      "b": "Cinco años continuados.",
+      "c": "Veinticinco años continuados.",
+      "d": "Quince años, aunque sean alternos."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 6 de la Ley 7/1999 exige que no hayan sido objeto de disfrute comunal «por un tiempo superior a los últimos diez años continuados», aunque haya habido actos aislados de aprovechamiento, con acuerdo por mayoría absoluta y previa información pública de un mes.",
+    "explicacion_opciones": {
+      "b": "El plazo es de diez años continuados, no de cinco (art. 6 Ley 7/1999).",
+      "c": "Veinticinco años es el plazo de adscripción que produce la alteración automática (art. 5.2.b); para desafectar comunales son diez años continuados.",
+      "d": "Son diez años y además continuados (art. 6 Ley 7/1999)."
+    },
+    "referencias": [
+      {
+        "norma": "ley7-1999-and",
+        "articulo": "6",
+        "version_boe": "20100623"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E10"
+      ],
+      "dipucadiz_admin": [
+        "E15"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave resuelta de forma independiente con el texto vigente; coincide y los distractores contradicen el texto.",
+      "texto_comprobado": "ley7-1999-and art. 6 (versión 20100623)",
+      "nivel": "normal",
+      "huella": "1cd13463a0eb7428"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E10-013",
+    "origen": "generada",
+    "enunciado": "Según el artículo 7 bis de la Ley 7/1999, de Bienes de las Entidades Locales de Andalucía, cuando una entidad local afecta bienes demaniales de su patrimonio a la Comunidad Autónoma para destinarlos a un uso o servicio público de su competencia:",
+    "opciones": {
+      "a": "Los bienes pasan a ser de titularidad autonómica.",
+      "b": "No se altera la titularidad de los bienes ni su carácter demanial.",
+      "c": "Los bienes se convierten en patrimoniales de la entidad local.",
+      "d": "Se requiere su previa desafectación por el Pleno."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 7 bis regula la mutación demanial externa y precisa que «no alterará la titularidad de los bienes ni su carácter demanial».",
+    "explicacion_opciones": {
+      "a": "La mutación demanial externa no cambia la titularidad (art. 7 bis); la transmisión de titularidad es la mutación subjetiva del art. 7 ter.",
+      "c": "Los bienes conservan su carácter demanial (art. 7 bis).",
+      "d": "El art. 7 bis no exige desafectación: los bienes siguen siendo demaniales."
+    },
+    "referencias": [
+      {
+        "norma": "ley7-1999-and",
+        "articulo": "7bis",
+        "version_boe": "20100623"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E10"
+      ],
+      "dipucadiz_admin": [
+        "E15"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave resuelta de forma independiente con el texto vigente; coincide y los distractores contradicen el texto.",
+      "texto_comprobado": "ley7-1999-and art. 7 bis (versión 20100623)",
+      "nivel": "normal",
+      "huella": "b43b9c18ecd3bc0b"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E10-014",
+    "origen": "generada",
+    "enunciado": "De acuerdo con el artículo 7 ter de la Ley 7/1999, de Bienes de las Entidades Locales de Andalucía, en la mutación demanial subjetiva los gastos y tributos que genere la operación serán por cuenta de:",
+    "opciones": {
+      "a": "La entidad local que transmite los bienes.",
+      "b": "Ambas Administraciones, por partes iguales.",
+      "c": "La entidad local, salvo pacto en contrario.",
+      "d": "La Administración beneficiaria, en todo caso."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 7 ter.2 dispone que los gastos y tributos que genere la operación y los derivados de la nueva titularidad «serán, en todo caso, por cuenta de la Administración beneficiaria».",
+    "explicacion_opciones": {
+      "a": "No los soporta la entidad local transmitente sino la Administración beneficiaria (art. 7 ter.2).",
+      "b": "No se reparten: corren en todo caso a cargo de la beneficiaria (art. 7 ter.2).",
+      "c": "No cabe pacto en contrario: son «en todo caso» por cuenta de la beneficiaria (art. 7 ter.2)."
+    },
+    "referencias": [
+      {
+        "norma": "ley7-1999-and",
+        "articulo": "7ter",
+        "apartado": "2",
+        "version_boe": "20251231"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E10"
+      ],
+      "dipucadiz_admin": [
+        "E15"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave resuelta de forma independiente con el texto vigente; coincide y los distractores contradicen el texto.",
+      "texto_comprobado": "ley7-1999-and art. 7 ter.2 (versión 20251231, en vigor a 01/12/2026; añadido por Ley 7/2025)",
+      "nivel": "normal",
+      "huella": "c7eb63f86aaf9aee"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E10-015",
+    "origen": "generada",
+    "enunciado": "Según el artículo 27 de la Ley 7/1999, de Bienes de las Entidades Locales de Andalucía, si en el acuerdo de cesión gratuita de un bien no se estipula otra cosa, los fines para los que se otorgó deberán cumplirse en el plazo máximo de:",
+    "opciones": {
+      "a": "Tres años, manteniéndose su destino durante los veinte siguientes.",
+      "b": "Cinco años, manteniéndose su destino durante los veinte siguientes.",
+      "c": "Cinco años, manteniéndose su destino durante los treinta siguientes.",
+      "d": "Diez años, manteniéndose su destino durante los treinta siguientes."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 27.2: si el acuerdo no estipula otra cosa, los fines «deberán cumplirse en el plazo máximo de cinco años, debiendo mantenerse su destino durante los treinta siguientes».",
+    "explicacion_opciones": {
+      "a": "Son cinco años para cumplir los fines y treinta de mantenimiento (art. 27.2).",
+      "b": "El plazo de cumplimiento es correcto, pero el destino debe mantenerse treinta años, no veinte (art. 27.2).",
+      "d": "El mantenimiento es correcto, pero el plazo para cumplir los fines es de cinco años, no diez (art. 27.2)."
+    },
+    "referencias": [
+      {
+        "norma": "ley7-1999-and",
+        "articulo": "27",
+        "apartado": "2",
+        "version_boe": "19991026"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E10"
+      ],
+      "dipucadiz_admin": [
+        "E15"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave resuelta de forma independiente con el texto vigente; coincide y los distractores contradicen el texto.",
+      "texto_comprobado": "ley7-1999-and art. 27.2 (versión 19991026)",
+      "nivel": "normal",
+      "huella": "f001dc805672ba6d"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E10-016",
+    "origen": "generada",
+    "enunciado": "Según el artículo 32 de la Ley 7/1999, de Bienes de las Entidades Locales de Andalucía, las concesiones sobre el dominio público no podrán exceder de:",
+    "opciones": {
+      "a": "Cincuenta años.",
+      "b": "Setenta y cinco años.",
+      "c": "Noventa y nueve años.",
+      "d": "Treinta años."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 32.1: «Las concesiones sobre el dominio público no podrán exceder de setenta y cinco años».",
+    "explicacion_opciones": {
+      "a": "El límite es de setenta y cinco años, no cincuenta (art. 32.1).",
+      "c": "El límite es de setenta y cinco años, no noventa y nueve (art. 32.1).",
+      "d": "Treinta años es el plazo de mantenimiento del destino en la cesión gratuita (art. 27.2); las concesiones pueden llegar a setenta y cinco (art. 32.1)."
+    },
+    "referencias": [
+      {
+        "norma": "ley7-1999-and",
+        "articulo": "32",
+        "apartado": "1",
+        "version_boe": "19991026"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E10"
+      ],
+      "dipucadiz_admin": [
+        "E15"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave resuelta de forma independiente con el texto vigente; coincide y los distractores contradicen el texto.",
+      "texto_comprobado": "ley7-1999-and art. 32.1 (versión 19991026)",
+      "nivel": "normal",
+      "huella": "6869ac5fdd9514a5"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E10-017",
+    "origen": "generada",
+    "enunciado": "Por razones de interés público, un Ayuntamiento de la provincia de Cádiz quiere ceder en precario, durante unos meses, un local de carácter patrimonial. Según el artículo 41 de la Ley 7/1999, de Bienes de las Entidades Locales de Andalucía, esta cesión:",
+    "opciones": {
+      "a": "Deberá hacerse por plazo inferior a un año y la acordará el presidente de la corporación.",
+      "b": "Podrá durar hasta cinco años y la acordará el Pleno.",
+      "c": "Deberá hacerse por plazo inferior a un año y la acordará el Pleno por mayoría absoluta.",
+      "d": "Exige otorgar concesión administrativa previa licitación."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 41.2 permite, excepcionalmente y por razones de interés público, cesiones en precario de bienes patrimoniales «por plazo inferior a un año»; «la cesión se acordará por el presidente de la corporación».",
+    "explicacion_opciones": {
+      "b": "El precario del art. 41.2 debe ser por plazo inferior a un año y lo acuerda el presidente, no el Pleno.",
+      "c": "El plazo es correcto, pero el órgano es el presidente de la corporación, no el Pleno (art. 41.2).",
+      "d": "La concesión es el título del uso privativo del dominio público (art. 30.3); aquí se trata de un bien patrimonial cedido en precario (art. 41.2)."
+    },
+    "referencias": [
+      {
+        "norma": "ley7-1999-and",
+        "articulo": "41",
+        "apartado": "2",
+        "version_boe": "19991026"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E10"
+      ],
+      "dipucadiz_admin": [
+        "E15"
+      ]
+    },
+    "dificultad": 3,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave resuelta de forma independiente con el texto vigente; coincide y los distractores contradicen el texto.",
+      "texto_comprobado": "ley7-1999-and art. 41.2 (versión 19991026)",
+      "nivel": "normal",
+      "huella": "7c833d6ca54949b2"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E10-018",
+    "origen": "generada",
+    "enunciado": "Según el artículo 37 de la Ley 7/1999, de Bienes de las Entidades Locales de Andalucía, si un concurso para arrendar un bien patrimonial no llega a adjudicarse por falta de licitadores, puede acudirse al procedimiento negociado sin publicidad siempre que no se modifiquen las condiciones originales, salvo el precio, que podrá disminuirse hasta:",
+    "opciones": {
+      "a": "Un cinco por ciento, y el procedimiento se culmine en seis meses.",
+      "b": "Un veinte por ciento, y el procedimiento se culmine en un año.",
+      "c": "Un diez por ciento, y el procedimiento se culmine en un año.",
+      "d": "Un diez por ciento, y el procedimiento se culmine en seis meses."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 37.3.b) admite el negociado sin publicidad cuando subastas o concursos no se adjudiquen por falta de licitadores, sin modificar las condiciones salvo el precio, «que podrá ser disminuido hasta un diez por ciento del de la licitación anterior», y siempre que el procedimiento se culmine «en el plazo de un año».",
+    "explicacion_opciones": {
+      "a": "La rebaja máxima es del diez por ciento y el plazo de un año (art. 37.3.b).",
+      "b": "El plazo es correcto, pero la rebaja máxima es del diez por ciento, no del veinte (art. 37.3.b).",
+      "d": "La rebaja es correcta, pero el procedimiento debe culminarse en un año, no en seis meses (art. 37.3.b)."
+    },
+    "referencias": [
+      {
+        "norma": "ley7-1999-and",
+        "articulo": "37",
+        "apartado": "3.b",
+        "version_boe": "19991026"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E10"
+      ],
+      "dipucadiz_admin": [
+        "E15"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave resuelta de forma independiente con el texto vigente; coincide y los distractores contradicen el texto.",
+      "texto_comprobado": "ley7-1999-and art. 37.3.b (versión 19991026)",
+      "nivel": "normal",
+      "huella": "2d8c23edf5636f19"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E10-019",
+    "origen": "generada",
+    "enunciado": "Según el artículo 28 de la Ley 7/1999, de Bienes de las Entidades Locales de Andalucía, los bienes de dominio público:",
+    "opciones": {
+      "a": "Tienen como destino propio su utilización para el uso general o para la prestación de servicios públicos.",
+      "b": "Pueden ser objeto de otros usos de interés general compatibles con su afectación principal.",
+      "c": "Solo pueden destinarse a su afectación principal, sin admitir ningún otro uso.",
+      "d": "Las respuestas a) y b) son correctas."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 28.1 fija como destino propio del dominio público el uso general o la prestación de servicios públicos, y el art. 28.2 añade que pueden ser objeto de otros usos de interés general compatibles con su afectación principal. Por tanto, a) y b) son correctas.",
+    "explicacion_opciones": {
+      "a": "Es correcta (art. 28.1), pero también lo es b) (art. 28.2), por lo que la respuesta completa es d).",
+      "b": "Es correcta (art. 28.2), pero también lo es a) (art. 28.1), por lo que la respuesta completa es d).",
+      "c": "El art. 28.2 sí admite otros usos de interés general compatibles con la afectación principal."
+    },
+    "referencias": [
+      {
+        "norma": "ley7-1999-and",
+        "articulo": "28",
+        "version_boe": "19991026"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E10"
+      ],
+      "dipucadiz_admin": [
+        "E15"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave resuelta de forma independiente con el texto vigente; coincide y los distractores contradicen el texto.",
+      "texto_comprobado": "ley7-1999-and art. 28 (versión 19991026)",
+      "nivel": "normal",
+      "huella": "3861517fdb13ccdf"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E10-020",
+    "origen": "generada",
+    "enunciado": "Según el Reglamento de Bienes de las Entidades Locales de Andalucía (Decreto 18/2006), si en un centro docente se dejan de impartir las enseñanzas y la Entidad Local solicita a la Administración educativa su desafectación del uso docente, esta se entenderá otorgada si no recae resolución expresa en el plazo de:",
+    "opciones": {
+      "a": "Un mes.",
+      "b": "Tres meses.",
+      "c": "Seis meses.",
+      "d": "Un año."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 8.2 del Decreto 18/2006: la Entidad Local puede solicitar la desafectación del uso docente y, «transcurridos tres meses sin que hubiese recaído resolución expresa, se entenderá otorgada la desafectación».",
+    "explicacion_opciones": {
+      "a": "El plazo es de tres meses, no de uno (art. 8.2 Decreto 18/2006).",
+      "c": "El plazo es de tres meses, no de seis (art. 8.2 Decreto 18/2006).",
+      "d": "El plazo es de tres meses, no de un año (art. 8.2 Decreto 18/2006)."
+    },
+    "referencias": [
+      {
+        "norma": "rbel-and",
+        "articulo": "8",
+        "apartado": "2",
+        "version_boe": "20060215"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E10"
+      ],
+      "dipucadiz_admin": [
+        "E15"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "notas": "[20261201] Cambio normativo en rbel-and art. 8: revisar. [2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Clave resuelta de forma independiente con el texto vigente; coincide y los distractores contradicen el texto.",
+      "texto_comprobado": "rbel-and art. 8.2 (versión 20060215, reimportado completo; el plazo de tres meses sigue igual)",
+      "nivel": "normal",
+      "huella": "988501efdf2fa3ff"
+    }
+  }
+]

@@ -1,0 +1,141 @@
+{
+  "generado": "2026-12-01T14:46:25",
+  "articulos": {
+    "informatica-basica:s160": {
+      "norma": "informatica-basica",
+      "norma_nombre": "Informática básica · documentación oficial (INCIBE / OSI)",
+      "titulo": "Apartado 160. 2.17.1 URL",
+      "texto": "Definición:\nLas siglas URL (Uniform Resource Locator) hacen referencia a la direc-\nción que identifica un contenido colgado en Internet.\nLas URL permiten tener acceso a los recursos colgados en una red\ngracias a la dirección única y al servicio de DNS que permite localizar\nla dirección IP del contenido al que se quiere acceder.\n3366 GGlloossaarriioo ddee ttéérrmmiinnooss ddee cciibbeerrsseegguurriiddaadd:: uunnaa gguuííaa ddee aapprrooxxiimmaacciióónn ppaarraa eell eemmpprreessaarriioo\n\n===== PÁGINA 37 =====\n2\nDefiniciones\n2.18. V",
+      "version": "20261201",
+      "url": null,
+      "examenes": 1,
+      "ultimo_examen": 2026
+    },
+    "informatica-basica:s138": {
+      "norma": "informatica-basica",
+      "norma_nombre": "Informática básica · documentación oficial (INCIBE / OSI)",
+      "titulo": "Apartado 138. 2.14.1 Ransomware",
+      "texto": "Definición:\nEl ciberdelincuente, toma control del equipo infectado y «secuestra» la información del\nusuario cifrándola, de tal forma que permanece ilegible si no se cuenta con la contraseña de\ndescifrado. De esta manera extorsiona al usuario pidiendo un rescate económico a cambio\nde esta contraseña para que, supuestamente, pueda recuperar sus datos.\nLa seguridad del sistema está basada en la dificultad de factorización de grandes números. Su\nfuncionamiento se basa en el envío de un mensaje cifrado mediante la clave pública del destina-\ntario, y una vez que el mensaje cifrado llega, éste se encarga de descifrarlo con su clave privada.",
+      "version": "20261201",
+      "url": null,
+      "examenes": 2,
+      "ultimo_examen": 2025
+    },
+    "informatica-basica:s065": {
+      "norma": "informatica-basica",
+      "norma_nombre": "Informática básica · documentación oficial (INCIBE / OSI)",
+      "titulo": "Apartado 65. 2.2.9 Botnet",
+      "texto": "Definición:\nUna botnet es un conjunto de ordenadores (denominados bots) controlados remotamente\npor un atacante que pueden ser utilizados en conjunto para realizar actividades maliciosas\ncomo envío de spam, ataques de DDoS, etc.\nLas botnets se caracterizan por tener un servidor central (C&C, de sus siglas en inglés Com-\nmand & Control) al que se conectan los bots para enviar información y recibir comandos.\nExisten también las llamadas botnets P2P que se caracterizan por carecer de un servidor C&C\núnico.",
+      "version": "20261201",
+      "url": null,
+      "examenes": 2,
+      "ultimo_examen": 2025
+    },
+    "informatica-basica:s137": {
+      "norma": "informatica-basica",
+      "norma_nombre": "Informática básica · documentación oficial (INCIBE / OSI)",
+      "titulo": "Apartado 137. 2.13.14 Puerta trasera",
+      "texto": "Definición:\nSe denomina backdoor o puerta trasera a cualquier punto débil de un programa o sistema\nmediante el cual una persona no autorizada puede acceder a un sistema.\nLas puertas traseras pueden ser errores o fallos, o pueden haber sido creadas a propósito, por\nlos propios autores pero al ser descubiertas por terceros, pueden ser utilizadas con fines ilícitos.\nPor otro lado, también se consideran puertas traseras a los programas que, una vez instalados\nen el ordenador de la víctima, dan el control de éste de forma remota al ordenador del atacante.\nPor lo tanto aunque no son específicamente virus, pueden llegar a ser un tipo de malware que\nfuncionan como herramientas de control remoto. Cuentan con una codificación propia y usan\ncualquier servicio de Internet: correo, mensajería instantánea, http, ftp, telnet o chat. Chat.\nSinónimo: Backdoor\n2.14. R",
+      "version": "20261201",
+      "url": null,
+      "examenes": 2,
+      "ultimo_examen": 2025
+    },
+    "informatica-basica:s155": {
+      "norma": "informatica-basica",
+      "norma_nombre": "Informática básica · documentación oficial (INCIBE / OSI)",
+      "titulo": "Apartado 155. 2.15.9 Spyware",
+      "texto": "Definición:\nEs un malware que recopila información de un ordenador y después la envía a una entidad\nremota sin el conocimiento o el consentimiento del propietario del ordenador.\nEl término spyware también se utiliza más ampliamente para referirse a otros productos\ncomo adware, falsos antivirus o troyanos.\nSinónimo: Programa espía",
+      "version": "20261201",
+      "url": null,
+      "examenes": 2,
+      "ultimo_examen": 2025
+    },
+    "informatica-basica:s083": {
+      "norma": "informatica-basica",
+      "norma_nombre": "Informática básica · documentación oficial (INCIBE / OSI)",
+      "titulo": "Apartado 83. 2.3.13 Cortafuegos",
+      "texto": "Definición:\nSistema de seguridad compuesto o bien de programas (software) o de dispositivos hardware\nsituados en los puntos limítrofes de una red que tienen el objetivo de permitir y limitar, el\nflujo de tráfico entre los diferentes ámbitos que protege sobre la base de un conjunto de\nnormas y otros criterios.\nLa funcionalidad básica de un cortafuego es asegurar que todas las comunicaciones en-\ntre la red e Internet se realicen conforme a las políticas de seguridad de la organización\no corporación.\nEstos sistemas suelen poseer características de privacidad y autentificación.\nSinónimo: Firewall",
+      "version": "20261201",
+      "url": null,
+      "examenes": 1,
+      "ultimo_examen": 2025
+    },
+    "informatica-basica:s093": {
+      "norma": "informatica-basica",
+      "norma_nombre": "Informática básica · documentación oficial (INCIBE / OSI)",
+      "titulo": "Apartado 93. 2.4.4 Dirección MAC",
+      "texto": "Definición:\nUna dirección MAC, también conocida como dirección física, es un valor de 48 bits único e\nirrepetible que identifica todo dispositivo conectado a una red. Cada dispositivo tiene su\npropia dirección MAC determinada que es única a nivel mundial ya que es escrita directa-\nmente, en forma binaria, en el hardware del interfaz de red en el momento de su fabricación.\nEl acrónimo MAC hace referencia a Media Access Control que traducido al español significa\nControl de Acceso al Medio.\nSinónimo: dirección física, dirección hardware",
+      "version": "20261201",
+      "url": null,
+      "examenes": 1,
+      "ultimo_examen": 2023
+    },
+    "informatica-basica:s092": {
+      "norma": "informatica-basica",
+      "norma_nombre": "Informática básica · documentación oficial (INCIBE / OSI)",
+      "titulo": "Apartado 92. 20 Glosario de términos de ciberseguridad: una guía de aproximación para el empresario",
+      "texto": "===== PÁGINA 21 =====\n2\nDefiniciones\nDefinición:\nLas direcciones IP (del acrónimo inglés IP para Internet Protocol) son un número único e\nirrepetible con el cual se identifica a todo sistema conectado a una red.\nPodríamos compararlo con una matrícula en un coche. Así, una dirección IP (o simplemente\nIP) en su versión v4 es un conjunto de cuatro números del 0 al 255 separados por puntos. Por\nejemplo: 192.168.121.40\nEn su versión v6, las direcciones IP son mucho más complejas, siendo hasta 4 veces más\nlargas, más seguras y permitiendo un gran número de sistemas conectados a Internet. Un\nejemplo es el siguiente: 2001:0db8:3c4d:0015:0000:0000:1a2f:1a2b\nLas direcciones IP pueden ser «públicas», si son accesibles directamente desde cualquier\nsistema conectado a Internet o «privadas», si son internas a una red LAN y solo accesibles\ndesde los equipos conectados a esa red privada.\nSinónimo: IP",
+      "version": "20261201",
+      "url": null,
+      "examenes": 1,
+      "ultimo_examen": 2023
+    },
+    "informatica-basica:s095": {
+      "norma": "informatica-basica",
+      "norma_nombre": "Informática básica · documentación oficial (INCIBE / OSI)",
+      "titulo": "Apartado 95. 2.4.6 DNS",
+      "texto": "Definición:\nEl término DNS, del inglés Domain Name Service, se refiere tanto al servicio de Nombres de Do-\nminio, como al servidor que ofrece dicho servicio.\nEl servicio DNS asocia un nombre de dominio con información variada relacionada con ese\ndominio. Su función más importante es traducir nombres inteligibles para las personas en\ndirecciones IP asociados con los sistemas conectados a la red con el propósito de poder lo-\ncalizar y direccionar estos sistemas de una forma mucho más simple.",
+      "version": "20261201",
+      "url": null
+    },
+    "informatica-basica:s151": {
+      "norma": "informatica-basica",
+      "norma_nombre": "Informática básica · documentación oficial (INCIBE / OSI)",
+      "titulo": "Apartado 151. 2.15.6 SMTP",
+      "texto": "Definición:\nEl Protocolo Simple de Transferencia de Correo (o Simple Mail Transfer Protocol del inglés) es\nun protocolo de red utilizado para el intercambio de mensajes de correo electrónico.\nEste protocolo, aunque es el más comúnmente utilizado, posee algunas limitaciones en\ncuanto a la recepción de mensajes en el servidor de destino (cola de mensajes recibidos).\nComo alternativa a esta limitación crearon los protocolos POP o IMAP, otorgando a SMTP la\ntarea específica de enviar correo, y recibirlos empleando los otros protocolos antes mencio-\nnados (POP O IMAP).",
+      "version": "20261201",
+      "url": null
+    },
+    "informatica-basica:s101": {
+      "norma": "informatica-basica",
+      "norma_nombre": "Informática básica · documentación oficial (INCIBE / OSI)",
+      "titulo": "Apartado 101. 2.6.3 FTP",
+      "texto": "Definición:\nPor FTP (del acrónimo inglés File Transfer Protocol) se hace referencia a un servicio de transferen-\ncia de ficheros a través de una red, así como a los servidores que permiten prestar este servicio.\nMediante este servicio, desde un equipo cliente se puede conectar a un servidor para descar-\ngar archivos desde él o para enviarle archivos, independientemente del sistema operativo\nutilizado en cada equipo.\n2.7. G",
+      "version": "20261201",
+      "url": null
+    },
+    "informatica-basica:s105": {
+      "norma": "informatica-basica",
+      "norma_nombre": "Informática básica · documentación oficial (INCIBE / OSI)",
+      "titulo": "Apartado 105. 23 Glosario de términos de ciberseguridad: una guía de aproximación para el empresario",
+      "texto": "===== PÁGINA 24 =====\n2\nDefiniciones\ndestinado a la transferencia segura de datos de hipertexto. Dicho en otras palabras, es la\nversión segura de HTTP.\nEn HTTPS el tráfico HTTP es cifrado mediante un algoritmo de cifrado simétrico cuya clave\nha sido previamente intercambiada entre el navegador y el servidor. Es utilizado por cual-\nquier tipo de servicio que requiera el envío de datos personales o contraseñas, entidades\nbancarias, tiendas en línea, pago seguro, etc.\n2.9. I",
+      "version": "20261201",
+      "url": null
+    },
+    "informatica-basica:s102": {
+      "norma": "informatica-basica",
+      "norma_nombre": "Informática básica · documentación oficial (INCIBE / OSI)",
+      "titulo": "Apartado 102. 2.7.1 Gusano",
+      "texto": "Definición:\nEs un programa malicioso (o malware) que tiene como característica principal su alto grado\nde «dispersabilidad», es decir, lo rápidamente que se propaga.\nMientras que los troyanos dependen de que un usuario acceda a una web maliciosa o ejecu-\nte un fichero infectado, los gusanos realizan copias de sí mismos, infectan a otros ordenado-\nres y se propagan automáticamente en una red independientemente de la acción humana.\nSu fin es replicarse a nuevos sistemas para infectarlos y seguir replicándose a otros equipos\ninformáticos, aprovechándose de todo tipo de medios como el correo electrónico, IRC, FTP,\ncorreo electrónico, P2P y otros protocolos específicos o ampliamente utilizados.\nSinónimo: Worm\n2.8. H",
+      "version": "20261201",
+      "url": null
+    },
+    "informatica-basica:s162": {
+      "norma": "informatica-basica",
+      "norma_nombre": "Informática básica · documentación oficial (INCIBE / OSI)",
+      "titulo": "Apartado 162. 2.18.2 Virus",
+      "texto": "Definición:\nPrograma diseñado para que al ejecutarse, se copie a sí mismo adjuntándose en aplicaciones\nexistentes en el equipo. De esta manera, cuando se ejecuta una aplicación infectada, puede\ninfectar otros archivos.\nA diferencia de otro tipo de malware, como los gusanos, se necesita acción humana para que\nun virus se propague entre máquinas y sistemas.\nLos efectos que pueden provocar varían dependiendo de cada tipo de virus: mostrar un men-\nsaje, sobrescribir archivos, borrar archivos, enviar información confidencial mediante correos\nelectrónicos a terceros, etc. Los más comunes son los que infectan a ficheros ejecutables.",
+      "version": "20261201",
+      "url": null
+    },
+    "informatica-basica:s159": {
+      "norma": "informatica-basica",
+      "norma_nombre": "Informática básica · documentación oficial (INCIBE / OSI)",
+      "titulo": "Apartado 159. 2.16.1 TCP/IP",
+      "texto": "Definición:\nPor TCP/IP se conoce a una familia de protocolos sobre los cuales fun-\nciona Internet, permitiendo la comunicación entre todos los servido-\nres conectados a dicha red.\nTCP/IP consta entre otros muchos, del protocolo IP (Internet Protocol),\nque se ocupa de transferir los paquetes de datos hasta su destino co-\nrrecto y el protocolo TCP (Transfer Control Protocol), que se ocupa de\ngarantizar que la transferencia se lleve a cabo de forma correcta y con-\nfiable.\n« Los virus pueden\nEntre otros muchos, esta familia consta de los protocolos ICMP, UDP,\ncopiarse a sí mismos\nDNS, HTTP y FTP.\nadjuntándose\nen aplicaciones 2.16.2. Troyano\nexistentes en el\nDefinición:\nequipo»\nSe trata de un tipo de malware o software malicioso que se caracteriza\npor carecer de capacidad de autoreplicación. Generalmente, este tipo\nde malware requiere del uso de la ingeniería social para su propaga-\nción.\nUna de las características de los troyanos es que al ejecutarse no se\nevidencian señales de un mal funcionamiento; sin embargo, mientras\nel usuario realiza tareas habituales en su ordenador, el programa pue-\nde abrir diversos canales de comunicación con un equipo malicioso\nremoto que permitirán al atacante controlar nuestro sistema de una\nforma absoluta.\n2.17. U",
+      "version": "20261201",
+      "url": null
+    }
+  }
+}

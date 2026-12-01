@@ -1,0 +1,1004 @@
+[
+  {
+    "id": "GEN-dipucadiz_admin-E15-001",
+    "origen": "generada",
+    "enunciado": "Según el artículo 51 de la Ley 5/2010, de 11 de junio, de Autonomía Local de Andalucía, los bienes y derechos de las entidades locales se entienden adquiridos con el carácter de:",
+    "opciones": {
+      "a": "Patrimoniales, sin perjuicio de su posterior afectación al uso o servicio de interés general.",
+      "b": "Demaniales, salvo que el acuerdo de adquisición disponga expresamente lo contrario y así conste en el Inventario.",
+      "c": "Comunales, cuando se adquieran para el aprovechamiento del común de los vecinos.",
+      "d": "El que se haga constar en el Inventario de Bienes en el momento de la adquisición."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 51 LAULA establece la presunción de patrimonialidad: los bienes y derechos «se entienden adquiridos con el carácter de patrimoniales, sin perjuicio de su posterior afectación al uso o servicio de interés general».",
+    "explicacion_opciones": {
+      "b": "La presunción es de patrimonialidad, no de demanialidad (art. 51 LAULA).",
+      "c": "El art. 51 LAULA no prevé adquisición directa como comunales: se entienden adquiridos como patrimoniales.",
+      "d": "El art. 51 LAULA fija la presunción por ley, sin remitir al Inventario."
+    },
+    "referencias": [
+      {
+        "norma": "laula",
+        "articulo": "51",
+        "version_boe": "20100623"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E15"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente; coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "laula art. 51 (versión 20100623)",
+      "nivel": "normal",
+      "huella": "1bd0511ed4b4f8e2"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E15-002",
+    "origen": "generada",
+    "enunciado": "De acuerdo con la Ley 5/2010, de Autonomía Local de Andalucía, las entidades locales andaluzas podrán disponer de sus bienes y derechos patrimoniales mediante subasta pública, concurso o adjudicación directa, previo cumplimiento de los requisitos legales:",
+    "opciones": {
+      "a": "Previa autorización de la Consejería competente cuando su valor exceda del 25 por 100 de los recursos ordinarios.",
+      "b": "Previa autorización de la Comunidad Autónoma de Andalucía en todo caso.",
+      "c": "Sin necesidad de autorización previa de la Comunidad Autónoma de Andalucía, cualquiera que sea su importe.",
+      "d": "Previa dación de cuenta a la Comunidad Autónoma, que podrá oponerse en el plazo de un mes."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 52.2 LAULA permite disponer de los bienes patrimoniales «sin necesidad de autorización previa de la Comunidad Autónoma de Andalucía, cualquiera que sea su importe».",
+    "explicacion_opciones": {
+      "a": "No se exige autorización autonómica por razón del importe (art. 52.2 LAULA).",
+      "b": "El art. 52.2 LAULA excluye expresamente la autorización previa de la Comunidad Autónoma.",
+      "d": "El art. 52.2 LAULA no prevé dación de cuenta ni oposición autonómica."
+    },
+    "referencias": [
+      {
+        "norma": "laula",
+        "articulo": "52",
+        "apartado": "2",
+        "version_boe": "20100623"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E15"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente; coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "laula art. 52.2 (versión 20100623)",
+      "nivel": "normal",
+      "huella": "7e8cc60fac6c9765"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E15-003",
+    "origen": "generada",
+    "enunciado": "Según el artículo 23.2 de la Ley 7/1999, de 29 de septiembre, de Bienes de las Entidades Locales de Andalucía, la adscripción de bienes afectos a un servicio público a entes públicos dependientes de la entidad local a los que se atribuya la prestación del servicio:",
+    "opciones": {
+      "a": "Comporta la transmisión de la titularidad demanial al ente público al que se adscriben.",
+      "b": "No comporta en ningún caso transmisión de la titularidad demanial, atribuyendo solo facultades de gestión y obligaciones de conservación y mantenimiento.",
+      "c": "Exige la previa desafectación del bien y su conversión en patrimonial.",
+      "d": "Requiere acuerdo plenario por mayoría absoluta y transmite la propiedad mientras dure la prestación del servicio."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 23.2 de la Ley 7/1999 establece que esta adscripción «no comportará en ningún caso transmisión de la titularidad demanial, atribuyéndoles sólo las necesarias facultades de gestión, y las correlativas obligaciones de conservación y mantenimiento».",
+    "explicacion_opciones": {
+      "a": "La adscripción no transmite la titularidad demanial (art. 23.2 Ley 7/1999).",
+      "c": "El art. 23.2 Ley 7/1999 se refiere a bienes afectos a un servicio público, sin exigir desafectación.",
+      "d": "No se transmite la propiedad en ningún caso (art. 23.2 Ley 7/1999)."
+    },
+    "referencias": [
+      {
+        "norma": "ley7-1999-and",
+        "articulo": "23",
+        "apartado": "2",
+        "version_boe": "19991026"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E15"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente; coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "ley7-1999-and art. 23.2 (versión 19991026)",
+      "nivel": "normal",
+      "huella": "a18cf1bec1e7de1a"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E15-004",
+    "origen": "generada",
+    "enunciado": "Según el artículo 40 de la Ley 7/1999, de 29 de septiembre, de Bienes de las Entidades Locales de Andalucía, cuando una entidad local tenga cedida una vivienda a uno de sus empleados por razón del servicio y se extinga la relación de empleo:",
+    "opciones": {
+      "a": "Deberá instar el desahucio ante la jurisdicción civil, al tratarse de un bien patrimonial.",
+      "b": "El ocupante podrá permanecer en la vivienda hasta que transcurra un año desde la extinción.",
+      "c": "La ocupación se transforma en un arrendamiento sujeto a la legislación de arrendamientos urbanos.",
+      "d": "Dará por terminada la ocupación, y corresponderá a la corporación acordar y ejecutar por sí misma el desahucio, previo expediente."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 40 de la Ley 7/1999 obliga a dar por terminada la ocupación por extinción de la relación de empleo o excedencia voluntaria (apartado 1.a) y atribuye a la corporación «acordar y ejecutar por sí misma el desahucio, previa instrucción del correspondiente expediente» (apartado 2).",
+    "explicacion_opciones": {
+      "a": "El desahucio lo acuerda y ejecuta la propia corporación, no la jurisdicción civil (art. 40.2 Ley 7/1999).",
+      "b": "La ley no concede ese plazo de permanencia: la ocupación se da por terminada (art. 40.1 Ley 7/1999).",
+      "c": "La ley ordena terminar la ocupación, no transformarla en arrendamiento (art. 40.1 Ley 7/1999)."
+    },
+    "referencias": [
+      {
+        "norma": "ley7-1999-and",
+        "articulo": "40",
+        "apartado": "1",
+        "version_boe": "19991026"
+      },
+      {
+        "norma": "ley7-1999-and",
+        "articulo": "40",
+        "apartado": "2",
+        "version_boe": "19991026"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E15"
+      ],
+      "dipucadiz_aux_44": [
+        "E10"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente; coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "ley7-1999-and art. 40.1 (versión 19991026); ley7-1999-and art. 40.2 (versión 19991026)",
+      "nivel": "normal",
+      "huella": "5c82e975b250f3d4"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E15-005",
+    "origen": "generada",
+    "enunciado": "Conforme al artículo 5.2 de la Ley 7/1999, de 29 de septiembre, de Bienes de las Entidades Locales de Andalucía, la aprobación definitiva de un proyecto de obras y servicios produce automáticamente la alteración de la calificación jurídica de los bienes afectados:",
+    "opciones": {
+      "a": "En todo caso, sin necesidad de pronunciamiento expreso alguno.",
+      "b": "Siempre que así se manifieste en el correspondiente acuerdo plenario.",
+      "c": "Solo si los bienes estaban adscritos a ese uso desde hace más de veinticinco años.",
+      "d": "Previa información pública por plazo de un mes y acuerdo por mayoría absoluta."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 5.2.a) de la Ley 7/1999 prevé la alteración automática por aprobación definitiva de planes de ordenación urbana y proyectos de obras y servicios, «siempre que en este segundo supuesto así se manifieste en el correspondiente acuerdo plenario».",
+    "explicacion_opciones": {
+      "a": "Para los proyectos de obras y servicios la ley exige que así se manifieste en el acuerdo plenario (art. 5.2.a) Ley 7/1999).",
+      "c": "Los veinticinco años se refieren a otro supuesto: la adscripción de bienes patrimoniales (art. 5.2.b) Ley 7/1999).",
+      "d": "La alteración automática no requiere información pública ni mayoría absoluta (art. 5.2 Ley 7/1999)."
+    },
+    "referencias": [
+      {
+        "norma": "ley7-1999-and",
+        "articulo": "5",
+        "apartado": "2.a",
+        "version_boe": "19991026"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E15"
+      ],
+      "dipucadiz_aux_44": [
+        "E10"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente; coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "ley7-1999-and art. 5.2.a (versión 19991026)",
+      "nivel": "normal",
+      "huella": "3911dae72c3d9956"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E15-006",
+    "origen": "generada",
+    "enunciado": "En la mutación demanial subjetiva regulada en el artículo 7 ter de la Ley 7/1999, de 29 de septiembre, de Bienes de las Entidades Locales de Andalucía, los gastos y tributos que genere la operación serán por cuenta de:",
+    "opciones": {
+      "a": "La entidad local que transmite la titularidad del bien.",
+      "b": "Ambas Administraciones, por partes iguales.",
+      "c": "La Administración beneficiaria, en todo caso.",
+      "d": "La entidad local, salvo pacto en contrario en el documento administrativo."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 7 ter.2 de la Ley 7/1999 dispone que los gastos y tributos de la operación y los derivados de la nueva titularidad «serán, en todo caso, por cuenta de la Administración beneficiaria».",
+    "explicacion_opciones": {
+      "a": "Los gastos corren a cargo de la Administración beneficiaria, no de la entidad local (art. 7 ter.2 Ley 7/1999).",
+      "b": "La ley no prevé reparto: son por cuenta de la beneficiaria (art. 7 ter.2 Ley 7/1999).",
+      "d": "La ley dice «en todo caso», sin admitir pacto en contrario (art. 7 ter.2 Ley 7/1999)."
+    },
+    "referencias": [
+      {
+        "norma": "ley7-1999-and",
+        "articulo": "7ter",
+        "apartado": "2",
+        "version_boe": "20251231"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E15"
+      ],
+      "dipucadiz_aux_44": [
+        "E10"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente; coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "ley7-1999-and art. 7ter.2 (versión 20251231)",
+      "nivel": "normal",
+      "huella": "c8179f3128b49450"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E15-007",
+    "origen": "generada",
+    "enunciado": "Según el artículo 16 de la Ley 7/1999, de 29 de septiembre, de Bienes de las Entidades Locales de Andalucía, el importe de la enajenación de bienes patrimoniales:",
+    "opciones": {
+      "a": "No podrá destinarse a gastos corrientes, salvo parcelas sobrantes de vías públicas no edificables o bienes no utilizables en servicios locales.",
+      "b": "Podrá destinarse libremente a gastos corrientes, siempre que lo acuerde el Pleno por mayoría absoluta del número legal de sus miembros y conste en el presupuesto.",
+      "c": "Solo podrá destinarse a gastos corrientes cuando el precio del bien enajenado sea inferior a 18.000 euros, previa valoración técnica.",
+      "d": "Deberá destinarse en todo caso a la adquisición de nuevos bienes que vayan a quedar afectados a un uso o servicio público."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 16.1.d) de la Ley 7/1999 prohíbe destinar el importe de la enajenación de bienes patrimoniales a financiar gastos corrientes, «con la excepción de que se trate de parcelas sobrantes de vías públicas no edificables o de bienes no utilizables en servicios locales».",
+    "explicacion_opciones": {
+      "b": "La regla es la prohibición, no la libre disposición con mayoría absoluta (art. 16.1.d) Ley 7/1999).",
+      "c": "Los 18.000 euros son un supuesto de adjudicación directa (art. 21.c), no una excepción al destino del importe.",
+      "d": "El art. 16.1.d) Ley 7/1999 solo prohíbe financiar gastos corrientes; no impone ese destino concreto."
+    },
+    "referencias": [
+      {
+        "norma": "ley7-1999-and",
+        "articulo": "16",
+        "apartado": "1.d",
+        "version_boe": "20100623"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E15"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente; coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "ley7-1999-and art. 16.1.d (versión 20100623)",
+      "nivel": "normal",
+      "huella": "21323c06c8466cf6"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E15-008",
+    "origen": "generada",
+    "enunciado": "¿En cuál de los siguientes supuestos NO prevé el artículo 21 de la Ley 7/1999, de 29 de septiembre, de Bienes de las Entidades Locales de Andalucía el procedimiento de adjudicación directa para la enajenación de bienes patrimoniales?",
+    "opciones": {
+      "a": "Cuando el precio del bien inmueble objeto de enajenación sea inferior a 18.000 euros.",
+      "b": "Cuando el adquirente sea una entidad sin ánimo de lucro declarada de utilidad pública.",
+      "c": "Cuando por razones excepcionales se considere conveniente la venta a favor del ocupante del inmueble.",
+      "d": "Cuando el adquirente sea una persona física empadronada en el municipio."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 21 de la Ley 7/1999 incluye, entre otros, el precio inferior a 18.000 euros (letra c), la entidad sin ánimo de lucro declarada de utilidad pública (letra h) y la venta al ocupante por razones excepcionales (letra k). La condición de vecino empadronado no figura.",
+    "explicacion_opciones": {
+      "a": "Figura en el art. 21.c) Ley 7/1999.",
+      "b": "Figura en el art. 21.h) Ley 7/1999.",
+      "c": "Figura en el art. 21.k) Ley 7/1999."
+    },
+    "referencias": [
+      {
+        "norma": "ley7-1999-and",
+        "articulo": "21",
+        "version_boe": "20100623"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E15"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente; coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "ley7-1999-and art. 21 (versión 20100623)",
+      "nivel": "normal",
+      "huella": "4eace57333f66957"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E15-009",
+    "origen": "generada",
+    "enunciado": "Según el artículo 24 de la Ley 7/1999, de 29 de septiembre, de Bienes de las Entidades Locales de Andalucía, las entidades locales podrán celebrar contratos de permuta de bienes inmuebles patrimoniales siempre que la diferencia de valor entre los bienes no sea superior al:",
+    "opciones": {
+      "a": "Veinticinco por ciento del que lo tenga menor.",
+      "b": "Cuarenta por ciento del que lo tenga mayor.",
+      "c": "Cincuenta por ciento del que lo tenga mayor.",
+      "d": "Diez por ciento del que lo tenga menor."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 24 de la Ley 7/1999 exige que la diferencia de valor «no sea superior al cuarenta por ciento del que lo tenga mayor», debiendo compensarse económicamente la diferencia.",
+    "explicacion_opciones": {
+      "a": "Es el cuarenta por ciento del bien de mayor valor (art. 24 Ley 7/1999).",
+      "c": "El límite es el cuarenta por ciento (art. 24 Ley 7/1999).",
+      "d": "Es el cuarenta por ciento del bien de mayor valor (art. 24 Ley 7/1999)."
+    },
+    "referencias": [
+      {
+        "norma": "ley7-1999-and",
+        "articulo": "24",
+        "version_boe": "20100623"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E15"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente; coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "ley7-1999-and art. 24 (versión 20100623)",
+      "nivel": "normal",
+      "huella": "3ce41414d953af54"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E15-010",
+    "origen": "generada",
+    "enunciado": "Por acuerdo plenario de 10 de marzo de 2025, un ayuntamiento andaluz cede gratuitamente un inmueble patrimonial a una entidad privada declarada de interés público para destinarlo a centro de día. El acuerdo no estipula nada sobre el plazo para cumplir esa finalidad. Según la Ley 7/1999, de Bienes de las Entidades Locales de Andalucía:",
+    "opciones": {
+      "a": "Los fines deberán cumplirse en el plazo máximo de un año, manteniéndose el destino durante los diez siguientes.",
+      "b": "Al no fijar plazo el acuerdo, la entidad cesionaria podrá destinar el inmueble a ese fin cuando lo estime oportuno.",
+      "c": "Los fines deberán cumplirse en el plazo máximo de cinco años, debiendo mantenerse el destino durante los treinta siguientes.",
+      "d": "Los fines deberán cumplirse en el plazo máximo de tres años, debiendo mantenerse el destino durante los veinte siguientes."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 27.2 de la Ley 7/1999 dispone que, si el acuerdo de cesión no estipula otra cosa, los fines deberán cumplirse en el plazo máximo de cinco años, manteniéndose el destino durante los treinta siguientes. Si no se cumplen, la cesión se considera resuelta y el bien revierte a la entidad local con sus mejoras (art. 27.1).",
+    "explicacion_opciones": {
+      "a": "El plazo supletorio es de cinco años y el destino se mantiene treinta (art. 27.2 Ley 7/1999).",
+      "b": "A falta de previsión en el acuerdo se aplican los plazos legales del art. 27.2 Ley 7/1999.",
+      "d": "Son cinco y treinta años, no tres y veinte (art. 27.2 Ley 7/1999)."
+    },
+    "referencias": [
+      {
+        "norma": "ley7-1999-and",
+        "articulo": "27",
+        "apartado": "2",
+        "version_boe": "19991026"
+      }
+    ],
+    "dificultad": 3,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E15"
+      ],
+      "dipucadiz_aux_44": [
+        "E10"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente; coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "ley7-1999-and art. 27.2 (versión 19991026)",
+      "nivel": "normal",
+      "huella": "a88034482fd7ed2a"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E15-011",
+    "origen": "generada",
+    "enunciado": "De acuerdo con el artículo 26 de la Ley 7/1999, de 29 de septiembre, de Bienes de las Entidades Locales de Andalucía, las entidades locales podrán ceder de forma total o parcialmente gratuita sus bienes patrimoniales:",
+    "opciones": {
+      "a": "A cualquier persona física o jurídica que lo solicite, previo acuerdo del Pleno.",
+      "b": "A sociedades mercantiles privadas, cuando se destinen a fomentar el empleo local.",
+      "c": "A entidades privadas sin ánimo de lucro, aunque no hayan sido declaradas de interés público.",
+      "d": "A otras Administraciones o entidades públicas, y a entidades privadas declaradas de interés público que los destinen a fines de utilidad pública o interés social."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 26 de la Ley 7/1999 permite la cesión gratuita a otras Administraciones o entidades públicas y a entidades privadas declaradas de interés público, siempre que los destinen a fines de utilidad pública o interés social que cumplan o contribuyan a los propios de la entidad local.",
+    "explicacion_opciones": {
+      "a": "La cesión gratuita no cabe a cualquier persona: el art. 26 Ley 7/1999 limita los cesionarios.",
+      "b": "El art. 26 Ley 7/1999 no incluye a las sociedades mercantiles privadas.",
+      "c": "Las entidades privadas deben estar declaradas de interés público (art. 26.b) Ley 7/1999)."
+    },
+    "referencias": [
+      {
+        "norma": "ley7-1999-and",
+        "articulo": "26",
+        "version_boe": "19991026"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E15"
+      ],
+      "dipucadiz_aux_44": [
+        "E10"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente; coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "ley7-1999-and art. 26 (versión 19991026)",
+      "nivel": "normal",
+      "huella": "978c739dbfd141d9"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E15-012",
+    "origen": "generada",
+    "enunciado": "Según el artículo 33 de la Ley 7/1999, de 29 de septiembre, de Bienes de las Entidades Locales de Andalucía, la revocación de una concesión sobre el dominio público fundada en la adopción por la entidad local de nuevos criterios de apreciación:",
+    "opciones": {
+      "a": "No genera derecho a indemnización alguna para el concesionario.",
+      "b": "Comportará la indemnización de los daños y perjuicios que se causen, determinados en expediente contradictorio.",
+      "c": "Solo procede si el concesionario ha incumplido sus obligaciones.",
+      "d": "Requiere la autorización previa de la Consejería competente en materia de régimen local."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 33.2 de la Ley 7/1999 dispone que la revocación fundada en nuevos criterios de apreciación «comportará la indemnización de los daños y perjuicios que se causen, que serán determinados en expediente contradictorio».",
+    "explicacion_opciones": {
+      "a": "La revocación por nuevos criterios sí se indemniza (art. 33.2 Ley 7/1999); la ausencia de indemnización se prevé para las ocupaciones en precario (art. 34).",
+      "c": "El incumplimiento es solo una de las causas de revocación; los nuevos criterios de apreciación son otra (art. 33.1 Ley 7/1999).",
+      "d": "El art. 33 Ley 7/1999 no exige autorización autonómica."
+    },
+    "referencias": [
+      {
+        "norma": "ley7-1999-and",
+        "articulo": "33",
+        "apartado": "2",
+        "version_boe": "19991026"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E15"
+      ],
+      "dipucadiz_aux_44": [
+        "E10"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente; coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "ley7-1999-and art. 33.2 (versión 19991026)",
+      "nivel": "normal",
+      "huella": "caade26d00cb68fc"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E15-013",
+    "origen": "generada",
+    "enunciado": "Según el artículo 32 de la Ley 7/1999, de 29 de septiembre, de Bienes de las Entidades Locales de Andalucía, la extinción de una concesión sobre el dominio público por alguna de las causas previstas en la ley:",
+    "opciones": {
+      "a": "Se produce de forma automática, sin necesidad de resolución alguna.",
+      "b": "Requiere en todo caso resolución judicial firme que la declare.",
+      "c": "Requiere resolución administrativa, previa la tramitación de expediente.",
+      "d": "Requiere acuerdo del Pleno adoptado por mayoría absoluta del número legal de miembros."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 32.2 de la Ley 7/1999 dispone que la extinción de la concesión en los supuestos del apartado anterior «requiere resolución administrativa, previa la tramitación de expediente».",
+    "explicacion_opciones": {
+      "a": "La extinción no es automática: exige resolución administrativa y expediente (art. 32.2 Ley 7/1999).",
+      "b": "Basta resolución administrativa; la resolución judicial es solo una de las causas de extinción (arts. 32.1.f) y 32.2 Ley 7/1999).",
+      "d": "El art. 32.2 Ley 7/1999 no exige acuerdo plenario por mayoría absoluta."
+    },
+    "referencias": [
+      {
+        "norma": "ley7-1999-and",
+        "articulo": "32",
+        "apartado": "2",
+        "version_boe": "19991026"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E15"
+      ],
+      "dipucadiz_aux_44": [
+        "E10"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente; coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "ley7-1999-and art. 32.2 (versión 19991026)",
+      "nivel": "normal",
+      "huella": "5a18562f3a76800a"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E15-014",
+    "origen": "generada",
+    "enunciado": "Conforme al artículo 41.2 de la Ley 7/1999, de 29 de septiembre, de Bienes de las Entidades Locales de Andalucía, excepcionalmente y por razones de interés público, podrán realizarse cesiones en precario de bienes patrimoniales:",
+    "opciones": {
+      "a": "Por plazo inferior a un año, acordadas por el presidente de la corporación.",
+      "b": "Por plazo inferior a cinco años, acordadas por el Pleno de la corporación por mayoría simple.",
+      "c": "Por plazo inferior a un año, acordadas por el Pleno por mayoría absoluta.",
+      "d": "Por tiempo indefinido, acordadas por el presidente de la corporación."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 41.2 de la Ley 7/1999 permite cesiones en precario «por plazo inferior a un año», acordadas «por el presidente de la corporación»; el transcurso del término es título suficiente para el desahucio administrativo.",
+    "explicacion_opciones": {
+      "b": "El plazo es inferior a un año y las acuerda el presidente (art. 41.2 Ley 7/1999).",
+      "c": "Las acuerda el presidente, no el Pleno (art. 41.2 Ley 7/1999).",
+      "d": "El plazo ha de ser inferior a un año (art. 41.2 Ley 7/1999)."
+    },
+    "referencias": [
+      {
+        "norma": "ley7-1999-and",
+        "articulo": "41",
+        "apartado": "2",
+        "version_boe": "19991026"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E15"
+      ],
+      "dipucadiz_aux_44": [
+        "E10"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente; coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "ley7-1999-and art. 41.2 (versión 19991026)",
+      "nivel": "normal",
+      "huella": "09b92553b5f1f35f"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E15-015",
+    "origen": "generada",
+    "enunciado": "Según el artículo 46 de la Ley 7/1999, de 29 de septiembre, de Bienes de las Entidades Locales de Andalucía, la cesión por cualquier título del aprovechamiento de bienes comunales deberá ser acordada por:",
+    "opciones": {
+      "a": "El Alcalde o Presidente de la corporación, mediante resolución de la que dará cuenta al Pleno en la primera sesión.",
+      "b": "El Pleno de la corporación, por mayoría simple.",
+      "c": "La Junta de Gobierno Local, previo informe de la Secretaría.",
+      "d": "El Pleno de la corporación, con el voto favorable de la mayoría absoluta del número legal de miembros."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 46 de la Ley 7/1999 exige que la cesión del aprovechamiento de bienes comunales sea acordada «por el pleno de la corporación, con el voto favorable de la mayoría absoluta del número legal de miembros».",
+    "explicacion_opciones": {
+      "a": "Es competencia del Pleno, no del Alcalde o Presidente (art. 46 Ley 7/1999).",
+      "b": "Se exige mayoría absoluta del número legal, no simple (art. 46 Ley 7/1999).",
+      "c": "Es competencia del Pleno, no de la Junta de Gobierno Local (art. 46 Ley 7/1999)."
+    },
+    "referencias": [
+      {
+        "norma": "ley7-1999-and",
+        "articulo": "46",
+        "version_boe": "19991026"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E15"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente; coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "ley7-1999-and art. 46 (versión 19991026)",
+      "nivel": "normal",
+      "huella": "bc6ccaff462614be"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E15-016",
+    "origen": "generada",
+    "enunciado": "Según el artículo 83.2 del Reglamento de Bienes de las Entidades Locales de Andalucía, aprobado por Decreto 18/2006, de 24 de enero, en la adjudicación mediante precio del aprovechamiento de bienes comunales, el importe se destinará a servicios propios de la Entidad Local, sin que esta pueda detraer para otros fines más del:",
+    "opciones": {
+      "a": "Cinco por ciento.",
+      "b": "Diez por ciento.",
+      "c": "Veinte por ciento.",
+      "d": "Veinticinco por ciento."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 83.2 del Reglamento de Bienes andaluz dispone que el importe «se destinará a servicios propios de la Entidad Local sin que la Entidad pueda detraer más de un diez por ciento del mismo para otros fines».",
+    "explicacion_opciones": {
+      "a": "El límite es el diez por ciento (art. 83.2 del Reglamento).",
+      "c": "El límite es el diez por ciento (art. 83.2 del Reglamento).",
+      "d": "El límite es el diez por ciento (art. 83.2 del Reglamento)."
+    },
+    "referencias": [
+      {
+        "norma": "rbel-and",
+        "articulo": "83",
+        "apartado": "2",
+        "version_boe": "20060215"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E15"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente (fuente local reimportada, texto actual); coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "rbel-and art. 83.2 (versión 20060215)",
+      "nivel": "normal",
+      "huella": "c6f6ee3e4b5ba710"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E15-017",
+    "origen": "generada",
+    "enunciado": "En relación con la utilización de los bienes de dominio público, el Reglamento de Bienes de las Entidades Locales de Andalucía, aprobado por Decreto 18/2006, de 24 de enero establece que:",
+    "opciones": {
+      "a": "Las solicitudes para la utilización de los bienes de dominio público local se entenderán desestimadas por silencio administrativo.",
+      "b": "Las peticiones de licencia que deban otorgarse directamente se resolverán en el plazo de un mes.",
+      "c": "Las respuestas a) y b) son correctas.",
+      "d": "Las licencias se otorgarán siempre por sorteo público entre los solicitantes que reúnan los requisitos."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 59.5 del Reglamento de Bienes andaluz dispone que las solicitudes para utilizar bienes de dominio público local se entenderán desestimadas por silencio, y el art. 57.2 que las peticiones de licencia de otorgamiento directo se resolverán en el plazo de un mes.",
+    "explicacion_opciones": {
+      "a": "Es correcta (art. 59.5), pero también lo es b) (art. 57.2).",
+      "b": "Es correcta (art. 57.2), pero también lo es a) (art. 59.5).",
+      "d": "El sorteo solo procede cuando los solicitantes reúnen idénticas condiciones sin criterio de adjudicación o para resolver empates (art. 57.5)."
+    },
+    "referencias": [
+      {
+        "norma": "rbel-and",
+        "articulo": "59",
+        "apartado": "5",
+        "version_boe": "20060215"
+      },
+      {
+        "norma": "rbel-and",
+        "articulo": "57",
+        "apartado": "2",
+        "version_boe": "20060215"
+      },
+      {
+        "norma": "rbel-and",
+        "articulo": "57",
+        "apartado": "5",
+        "version_boe": "20060215"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E15"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente (fuente local reimportada, texto actual); coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "rbel-and art. 59.5 (versión 20060215); rbel-and art. 57.2 (versión 20060215); rbel-and art. 57.5 (versión 20060215)",
+      "nivel": "normal",
+      "huella": "475e9765d935c15f"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E15-018",
+    "origen": "generada",
+    "enunciado": "Según el artículo 37.3 de la Ley 7/1999, de 29 de septiembre, de Bienes de las Entidades Locales de Andalucía, procede el procedimiento negociado sin publicidad para arrendar bienes patrimoniales cuando la subasta o el concurso no se hayan adjudicado por falta de licitadores, siempre que no se modifiquen las condiciones originales salvo el precio, que podrá disminuirse hasta:",
+    "opciones": {
+      "a": "Un cinco por ciento del de la licitación anterior.",
+      "b": "Un veinte por ciento del de la licitación anterior.",
+      "c": "Un quince por ciento del de la licitación anterior.",
+      "d": "Un diez por ciento del de la licitación anterior."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 37.3.b) de la Ley 7/1999 permite disminuir el precio «hasta un diez por ciento del de la licitación anterior», siempre que el procedimiento se culmine en el plazo de un año desde el acuerdo que declare esas circunstancias.",
+    "explicacion_opciones": {
+      "a": "La rebaja máxima es del diez por ciento (art. 37.3.b) Ley 7/1999).",
+      "b": "La rebaja máxima es del diez por ciento (art. 37.3.b) Ley 7/1999).",
+      "c": "La rebaja máxima es del diez por ciento (art. 37.3.b) Ley 7/1999)."
+    },
+    "referencias": [
+      {
+        "norma": "ley7-1999-and",
+        "articulo": "37",
+        "apartado": "3.b",
+        "version_boe": "19991026"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E15"
+      ],
+      "dipucadiz_aux_44": [
+        "E10"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente; coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "ley7-1999-and art. 37.3.b (versión 19991026)",
+      "nivel": "normal",
+      "huella": "a99b39ada7cd14a6"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E15-019",
+    "origen": "generada",
+    "enunciado": "De acuerdo con la Ley 7/1999, de 29 de septiembre, de Bienes de las Entidades Locales de Andalucía, el uso común especial de los bienes de dominio público:",
+    "opciones": {
+      "a": "Se ejercerá libremente y no puede dar lugar a la percepción de tasas.",
+      "b": "Se sujetará a licencia y puede dar lugar a la percepción de las tasas que legalmente correspondan.",
+      "c": "Requerirá el otorgamiento de concesión administrativa y devengará en todo caso un canon.",
+      "d": "Se sujetará a licencia y estará exento de cualquier tasa, por no excluir ni limitar la utilización por los demás."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 30.2 de la Ley 7/1999 sujeta el uso común especial a licencia, y el art. 35 dispone que los usos común especial y privativo «pueden dar lugar a la percepción de las tasas que legalmente correspondan».",
+    "explicacion_opciones": {
+      "a": "El uso libre es el común general; el especial se sujeta a licencia y puede generar tasas (arts. 30 y 35 Ley 7/1999).",
+      "c": "La concesión se exige para el uso privativo, no para el común especial (art. 30.3 Ley 7/1999).",
+      "d": "El uso común especial puede dar lugar a tasas (art. 35 Ley 7/1999)."
+    },
+    "referencias": [
+      {
+        "norma": "ley7-1999-and",
+        "articulo": "30",
+        "apartado": "2",
+        "version_boe": "19991026"
+      },
+      {
+        "norma": "ley7-1999-and",
+        "articulo": "35",
+        "version_boe": "19991026"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E15"
+      ],
+      "dipucadiz_aux_44": [
+        "E10"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente; coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "ley7-1999-and art. 30.2 (versión 19991026); ley7-1999-and art. 35 (versión 19991026)",
+      "nivel": "normal",
+      "huella": "0ffcfa1d7fd36eeb"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E15-020",
+    "origen": "generada",
+    "enunciado": "Según el artículo 28 de la Ley 7/1999, de 29 de septiembre, de Bienes de las Entidades Locales de Andalucía, además de su destino propio, los bienes de dominio público pueden ser objeto de:",
+    "opciones": {
+      "a": "Otros usos de interés general compatibles con su afectación principal.",
+      "b": "Cualquier uso privado, siempre que se obtenga la correspondiente licencia municipal.",
+      "c": "Arrendamiento conforme a las normas de Derecho privado, por plazo no superior a cinco años.",
+      "d": "Usos lucrativos de particulares, siempre que su duración sea inferior a un año."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 28.2 de la Ley 7/1999 dispone que los bienes de dominio público «pueden ser objeto, no obstante, de otros usos de interés general compatibles con su afectación principal».",
+    "explicacion_opciones": {
+      "b": "El art. 28.2 Ley 7/1999 solo admite otros usos de interés general compatibles con la afectación.",
+      "c": "El arrendamiento se refiere a bienes patrimoniales (art. 36 Ley 7/1999), no al destino del dominio público.",
+      "d": "El art. 28.2 Ley 7/1999 no prevé usos lucrativos por razón de su duración."
+    },
+    "referencias": [
+      {
+        "norma": "ley7-1999-and",
+        "articulo": "28",
+        "apartado": "2",
+        "version_boe": "19991026"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E15"
+      ],
+      "dipucadiz_aux_44": [
+        "E10"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente; coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "ley7-1999-and art. 28.2 (versión 19991026)",
+      "nivel": "normal",
+      "huella": "7c4d1164820a8428"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  }
+]

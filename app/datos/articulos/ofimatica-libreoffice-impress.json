@@ -1,0 +1,67 @@
+{
+  "generado": "2026-12-01T14:46:25",
+  "articulos": {
+    "ofimatica-libreoffice-impress:s001": {
+      "norma": "ofimatica-libreoffice-impress",
+      "norma_nombre": "LibreOffice Impress · ayuda oficial (español)",
+      "titulo": "Apartado 1. Utilizar los atajos de teclado de LibreOffice Impress",
+      "texto": "##\nUtilizar los atajos de teclado de LibreOffice Impress\nAlgunos de los atajos de teclado pueden estar asignados al sistema operativo del equipo. Estas combinaciones no estarán disponibles para LibreOffice. Intente asignar atajos diferentes bien para LibreOffice, en Herramientas ▸ Personalizar ▸ Teclado, o bien para el sistema del equipo.\nTanto para acceder a las órdenes de LibreOffice Impress como para desplazarse dentro del área de trabajo se puede utilizar el teclado. LibreOffice Impress utiliza las mismas combinaciones de teclas que LibreOffice Draw para crear objetos de dibujo.",
+      "version": "20261201",
+      "url": null,
+      "examenes": 1,
+      "ultimo_examen": 2025
+    },
+    "ofimatica-libreoffice-impress:s035": {
+      "norma": "ofimatica-libreoffice-impress",
+      "norma_nombre": "LibreOffice Impress · ayuda oficial (español)",
+      "titulo": "Apartado 35. Ejecutar un pase de diapositivas desde un archivo",
+      "texto": "Puede iniciar LibreOffice desde una consola de órdenes, añadiendo a la orden el parámetro -show y un nombre de archivo de Impress. Por ejemplo, para abrir un archivo resultados.odp desde la consola, escriba esta orden:\nsoffice -show filename.odp\nEsto asume que el programa soffice se encuentra en la ruta de programas de su sistema y que el documento resultados.odp se encuentra ubicado dentro del directorio actual.\nTemas relacionados\nCrear un pase de diapositivas personalizado\nCronometrar los cambios de diapositiva\nImprimir presentaciones\n\nFuente: https://help.libreoffice.org/latest/es/text/simpress/guide/show.html (consultada 01/12/2026; Ayuda de LibreOffice, es)",
+      "version": "20261201",
+      "url": null,
+      "examenes": 1,
+      "ultimo_examen": 2025
+    },
+    "ofimatica-libreoffice-impress:s041": {
+      "norma": "ofimatica-libreoffice-impress",
+      "norma_nombre": "LibreOffice Impress · ayuda oficial (español)",
+      "titulo": "Apartado 41. Insertar una tabla nativa",
+      "texto": "Volver a la diapositiva de Impress o la página de Draw donde desea insertar la tabla.\nVaya a Insertar ▸ Tabla o utilice el icono Tabla en la barra de herramientas Estándar para insertar una tabla.\nPulse dos veces en la tabla e introduzca o pegue los datos en las celdas.\nSeleccione el contenido de alguna celda y pulse con el botón secundario del ratón para abrir el menú contextual. Seleccione órdenes para modificar el contenido de la celda, p. ej., tamaño de letra e interlineado.\nPulse con el botón secundario del ratón en el borde de la tabla para abrir el menú contextual de la tabla. Use el menú para insertar un nombre y una descripción o para distribuir las filas y las columnas uniformemente, entre otras opciones disponibles.\nSeleccione algunas celdas y pulse con el botón secundario del ratón para abrir el menú contextual, desde donde puede añadir o eliminar filas y columnas, entre otras órdenes.\nPara seleccionar una área de celdas rectangular, mueva el cursor del ratón a una celda en alguna esquina del rectángulo, mantenga oprimido el botón del ratón y arrastre este hasta señalar a la esquina opuesta del rectángulo; luego, suelte el botón.\nPara seleccionar una celda, apunte a esa celda, mantenga precionado el botón del ratón y arrastre el ratón hacia la celda vecina y regrese al punto de origen de ésta acción, despues de esto suelte el botón del ratón.",
+      "version": "20261201",
+      "url": null,
+      "examenes": 1,
+      "ultimo_examen": 2025
+    },
+    "ofimatica-libreoffice-impress:s006": {
+      "norma": "ofimatica-libreoffice-impress",
+      "norma_nombre": "LibreOffice Impress · ayuda oficial (español)",
+      "titulo": "Apartado 6. Para iniciar un pase de diapositivas",
+      "texto": "Para iniciar un pase de diapositivas desde el principio, presione F5.\nPara iniciar un pase de diapositivas a partir de la diapositiva actual, presione Mayús + F5.",
+      "version": "20261201",
+      "url": null
+    },
+    "ofimatica-libreoffice-impress:s007": {
+      "norma": "ofimatica-libreoffice-impress",
+      "norma_nombre": "LibreOffice Impress · ayuda oficial (español)",
+      "titulo": "Apartado 7. Avanzar a la siguiente diapositiva o al siguiente efecto de animación",
+      "texto": "Barra espaciadora",
+      "version": "20261201",
+      "url": null
+    },
+    "ofimatica-libreoffice-impress:s011": {
+      "norma": "ofimatica-libreoffice-impress",
+      "norma_nombre": "LibreOffice Impress · ayuda oficial (español)",
+      "titulo": "Apartado 11. Detener la reproducción de la presentación",
+      "texto": "Esc o -.",
+      "version": "20261201",
+      "url": null
+    },
+    "ofimatica-libreoffice-impress:s030": {
+      "norma": "ofimatica-libreoffice-impress",
+      "norma_nombre": "LibreOffice Impress · ayuda oficial (español)",
+      "titulo": "Apartado 30. Añadir objetos predefinidos de cabecera o pie",
+      "texto": "Todos los tipos de patrón tienen algunas áreas predefinidas para contener la fecha, el pie y la numeración de las diapositivas.\nCuando active la vista de patrón, podrá desplazar las áreas a cualquier posición dentro del patrón. También es posible introducir texto adicional, redimensionar las áreas y seleccionar sus contenidos para aplicar formato. Por ejemplo, se puede cambiar el tamaño y el color del texto.\nExiste un área de cabecera predefinada para las notas y los folletos únicamente. Si quiere utilizar una cabecera en todas las diapositivas, puede desplazar el área de pie a la parte superior del patrón de diapositivas.\nLos objetos que inserte en un patrón de diapositivas serán visibles en todas las diapositivas que se basen en ese patrón.\nVaya a Insertar ▸ Cabecera y pie.\nVerá un diálogo con dos pestañas: Diapositiva y Notas y folletos, donde se puede añadir contenido a las áreas predefinidas.\nDe manera predeterminada, la casilla Fecha y hora está activada, pero el formato está definido como Fijo y el cuadro de entrada de texto está vacío, razones por las que en las diapositivas no figura la fecha y la hora.\nDe manera predeterminada, la casilla Pie estará activada, pero el cuadro de entrada de texto al lado está vacío, de tal forma que el pie no será visible en las diapositivas.\nDe manera predeterminada, la casilla Número de diapositiva está desactivada, de tal forma que los números de diapositiva no serán visibles.\nIntroduzca o seleccione el contenido que deberá ser visible en todas las diapositivas.\nPara cambiar la posición y el formato de los objetos del patrón, vaya a Ver ▸ Patrón.\nVerá el patrón de diapositivas con algunas áreas próximas al lado inferior. Puede desplazar estas áreas, seleccionar los campos y aplicarles formato. También es posible insertar texto aquí, el cual aparecerá junto a los campos.\nPulse en el área «Fecha» y mueva el campo «Fecha y hora». Seleccione el campo <fecha/hora> y aplique opciones de formato para cambiar su apariencia en todas las diapositivas. Haga lo mismo para las áreas «Pie de página» y «Número de diapositiva».\nNormalmente, los elementos predefinidos del patrón de diapositivas están definidos como visibles en la presentación. Puede controlar la visibilidad de los elementos predefinidos al seleccionar Diapositiva ▸ Elementos de patrón.",
+      "version": "20261201",
+      "url": null
+    }
+  }
+}

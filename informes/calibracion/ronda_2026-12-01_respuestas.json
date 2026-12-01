@@ -1,0 +1,362 @@
+[
+ {
+  "id": "C001",
+  "respuesta": "a",
+  "articulo": "RD 364/1995 art. 70 (no en fuentes)",
+  "seguridad": "baja"
+ },
+ {
+  "id": "C002",
+  "respuesta": "c",
+  "articulo": "fuentes/local ofimatica-excel",
+  "seguridad": "media"
+ },
+ {
+  "id": "C003",
+  "respuesta": "b",
+  "articulo": "trebep arts. 39-40; Estatutos UCA art. 40.2 (no en fuentes)",
+  "seguridad": "baja"
+ },
+ {
+  "id": "C004",
+  "respuesta": "d",
+  "articulo": "orden-eha3565-2008 capitulo 2, art. 23",
+  "seguridad": "media"
+ },
+ {
+  "id": "C005",
+  "respuesta": "d",
+  "articulo": "ley39-2015 art. 107.2",
+  "seguridad": "alta"
+ },
+ {
+  "id": "C006",
+  "respuesta": "a",
+  "articulo": "Ley 55/2003 art. 73 (no en fuentes)",
+  "seguridad": "baja"
+ },
+ {
+  "id": "C007",
+  "respuesta": "d",
+  "articulo": "ce art. 66.2",
+  "seguridad": "alta"
+ },
+ {
+  "id": "C008",
+  "respuesta": "c",
+  "articulo": "ley40-2015 art. 32.2",
+  "seguridad": "alta"
+ },
+ {
+  "id": "C009",
+  "respuesta": "a",
+  "articulo": "ce art. 25 / fuentes (articulo 25 localizado en texto de rbel/trrl)",
+  "seguridad": "media"
+ },
+ {
+  "id": "C010",
+  "respuesta": "a",
+  "articulo": "ISO 5127/1 (no en fuentes)",
+  "seguridad": "baja"
+ },
+ {
+  "id": "C011",
+  "respuesta": "b",
+  "articulo": "fuentes/local informatica-basica",
+  "seguridad": "alta"
+ },
+ {
+  "id": "C012",
+  "respuesta": "c",
+  "articulo": "ley39-2015 art. 106.1",
+  "seguridad": "alta"
+ },
+ {
+  "id": "C013",
+  "respuesta": "d",
+  "articulo": "trebep art. 89.1",
+  "seguridad": "alta"
+ },
+ {
+  "id": "C014",
+  "respuesta": "a",
+  "articulo": "SAS GIRO (no en fuentes)",
+  "seguridad": "baja"
+ },
+ {
+  "id": "C015",
+  "respuesta": "a",
+  "articulo": "trlrhl art. 184.1",
+  "seguridad": "alta"
+ },
+ {
+  "id": "C016",
+  "respuesta": "b",
+  "articulo": "trlrhl art. 184.1",
+  "seguridad": "media"
+ },
+ {
+  "id": "C017",
+  "respuesta": "d",
+  "articulo": "Tercer Plan Estrategico UCA (no en fuentes)",
+  "seguridad": "baja"
+ },
+ {
+  "id": "C018",
+  "respuesta": "b",
+  "articulo": "RIRPF art. 86.2 (no en fuentes)",
+  "seguridad": "media"
+ },
+ {
+  "id": "C019",
+  "respuesta": "b",
+  "articulo": "trlrhl art. 15.1",
+  "seguridad": "alta"
+ },
+ {
+  "id": "C020",
+  "respuesta": "d",
+  "articulo": "ley12-2007-and / Decreto 93/2005",
+  "seguridad": "media"
+ },
+ {
+  "id": "C021",
+  "respuesta": "b",
+  "articulo": "archivistica (no en fuentes)",
+  "seguridad": "baja"
+ },
+ {
+  "id": "C022",
+  "respuesta": "a",
+  "articulo": "lo3-2007 art. 6.2",
+  "seguridad": "alta"
+ },
+ {
+  "id": "C023",
+  "respuesta": "a",
+  "articulo": "Decreto 197/2007 (no en fuentes)",
+  "seguridad": "baja"
+ },
+ {
+  "id": "C024",
+  "respuesta": "c",
+  "articulo": "fuentes/local informatica-basica",
+  "seguridad": "alta"
+ },
+ {
+  "id": "C025",
+  "respuesta": "b",
+  "articulo": "lbrl art. 46.2.b",
+  "seguridad": "alta"
+ },
+ {
+  "id": "C026",
+  "respuesta": "a",
+  "articulo": "fuentes/local ofimatica-word",
+  "seguridad": "media"
+ },
+ {
+  "id": "C027",
+  "respuesta": "b",
+  "articulo": "trebep art. 87.1.d",
+  "seguridad": "alta"
+ },
+ {
+  "id": "C028",
+  "respuesta": "b",
+  "articulo": "trebep art. 97.1",
+  "seguridad": "alta"
+ },
+ {
+  "id": "C029",
+  "respuesta": "a",
+  "articulo": "ley39-2015 art. 52.1",
+  "seguridad": "alta"
+ },
+ {
+  "id": "C030",
+  "respuesta": "b",
+  "articulo": "trlrhl art. 59.1",
+  "seguridad": "alta"
+ },
+ {
+  "id": "C031",
+  "respuesta": "a",
+  "articulo": "LOSU art. 93.3 (no en fuentes)",
+  "seguridad": "baja"
+ },
+ {
+  "id": "C032",
+  "respuesta": "d",
+  "articulo": "ley39-2015 art. 24.1",
+  "seguridad": "alta"
+ },
+ {
+  "id": "C033",
+  "respuesta": "a",
+  "articulo": "ce art. 169",
+  "seguridad": "media"
+ },
+ {
+  "id": "C034",
+  "respuesta": "c",
+  "articulo": "ley39-2015 art. 109.1",
+  "seguridad": "alta"
+ },
+ {
+  "id": "C035",
+  "respuesta": "a",
+  "articulo": "ce art. 14",
+  "seguridad": "alta"
+ },
+ {
+  "id": "C036",
+  "respuesta": "c",
+  "articulo": "orden-eha3565-2008 capitulo 6",
+  "seguridad": "baja"
+ },
+ {
+  "id": "C037",
+  "respuesta": "a",
+  "articulo": "rof art. 82.1",
+  "seguridad": "media"
+ },
+ {
+  "id": "C038",
+  "respuesta": "d",
+  "articulo": "lbrl art. 79.3",
+  "seguridad": "alta"
+ },
+ {
+  "id": "C039",
+  "respuesta": "c",
+  "articulo": "ley39-2015 art. 80; LOU art. 83",
+  "seguridad": "media"
+ },
+ {
+  "id": "C040",
+  "respuesta": "d",
+  "articulo": "Decreto 156/2022 (no en fuentes)",
+  "seguridad": "baja"
+ },
+ {
+  "id": "C041",
+  "respuesta": "c",
+  "articulo": "trebep art. 90.2",
+  "seguridad": "alta"
+ },
+ {
+  "id": "C042",
+  "respuesta": "d",
+  "articulo": "Decreto 77/2008 (no en fuentes)",
+  "seguridad": "baja"
+ },
+ {
+  "id": "C043",
+  "respuesta": "b",
+  "articulo": "ce Titulo I Cap. II (art. 14)",
+  "seguridad": "media"
+ },
+ {
+  "id": "C044",
+  "respuesta": "c",
+  "articulo": "ce art. 147.3",
+  "seguridad": "alta"
+ },
+ {
+  "id": "C045",
+  "respuesta": "c",
+  "articulo": "normativa incompatibilidades SAS (no en fuentes)",
+  "seguridad": "baja"
+ },
+ {
+  "id": "C046",
+  "respuesta": "c",
+  "articulo": "eaa art. 43.1",
+  "seguridad": "alta"
+ },
+ {
+  "id": "C047",
+  "respuesta": "d",
+  "articulo": "CSV Junta de Andalucia (no en fuentes)",
+  "seguridad": "media"
+ },
+ {
+  "id": "C048",
+  "respuesta": "d",
+  "articulo": "lcsp art. 197",
+  "seguridad": "alta"
+ },
+ {
+  "id": "C049",
+  "respuesta": "a",
+  "articulo": "ley39-2015 art. 4",
+  "seguridad": "alta"
+ },
+ {
+  "id": "C050",
+  "respuesta": "d",
+  "articulo": "eaa art. 42.2 y 42.3",
+  "seguridad": "alta"
+ },
+ {
+  "id": "C051",
+  "respuesta": "a",
+  "articulo": "ley40-2015 art. 34.4",
+  "seguridad": "alta"
+ },
+ {
+  "id": "C052",
+  "respuesta": "a",
+  "articulo": "ley39-2015 art. 21.1",
+  "seguridad": "alta"
+ },
+ {
+  "id": "C053",
+  "respuesta": "c",
+  "articulo": "lcsp art. 145.1",
+  "seguridad": "alta"
+ },
+ {
+  "id": "C054",
+  "respuesta": "b",
+  "articulo": "Orden 5 abril 1990 (no en fuentes)",
+  "seguridad": "baja"
+ },
+ {
+  "id": "C055",
+  "respuesta": "c",
+  "articulo": "delegacion competencias SAS (no en fuentes)",
+  "seguridad": "baja"
+ },
+ {
+  "id": "C056",
+  "respuesta": "c",
+  "articulo": "ley39-2015 art. 112.2",
+  "seguridad": "alta"
+ },
+ {
+  "id": "C057",
+  "respuesta": "c",
+  "articulo": "trlrhl art. 191.1",
+  "seguridad": "alta"
+ },
+ {
+  "id": "C058",
+  "respuesta": "b",
+  "articulo": "trebep art. 78.1",
+  "seguridad": "alta"
+ },
+ {
+  "id": "C059",
+  "respuesta": "d",
+  "articulo": "COAN SAS (no en fuentes)",
+  "seguridad": "baja"
+ },
+ {
+  "id": "C060",
+  "respuesta": "c",
+  "articulo": "ley40-2015 art. 17.2",
+  "seguridad": "alta"
+ }
+]

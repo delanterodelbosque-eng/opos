@@ -20,27 +20,27 @@ plazas: ["Auxiliar Administrativ", "Administrativo", "Administrativa", "Auxiliar
 # Las url: null son TAREA del investigador-web (buscar la página oficial y comprobar que funciona con --probar).
 paginas:
   - nombre: Diputación de Cádiz · procesos selectivos en trámite
-    url: null   # página de Función Pública con «procesos en trámite» (los PDF cuelgan de .../ope/procesosentramite/)
+    url: https://www.dipucadiz.es/funcion_publica_y_recursos_humanos/oferta-empleo-publico/Procesos-selectivos-en-tramite-00001   # página de Función Pública con «procesos en trámite» (los PDF cuelgan de .../ope/procesosentramite/)
     tipo: enlaces
     prioridad: alta
     filtro: ["auxiliar", "administrativ", "aux_adm"]
   - nombre: BOP de Cádiz · sumario
-    url: null   # sumario diario del BOP (si tiene RSS, mejor tipo: rss)
+    url: https://www.bopcadiz.es/   # sumario diario del BOP (si tiene RSS, mejor tipo: rss)
     tipo: enlaces
     prioridad: alta
     filtro: ["Chiclana", "Diputación", "auxiliar administrativ", "administrativo"]
   - nombre: Ayuntamiento de Chiclana · convocatorias de personal funcionario (sede electrónica)
-    url: null
+    url: https://www.chiclana.es/areas-municipales/comercio-y-empleo/personal/convocatorias-funcionarios
     tipo: enlaces
     prioridad: alta
     filtro: ["auxiliar", "administrativ"]
   - nombre: Ayuntamiento de Chiclana · tablón de anuncios
-    url: null
+    url: https://www.chiclana.es/areas-municipales/comercio-y-empleo/personal/oferta-municipal-de-empleo-publico   # chiclana.es no tiene 'tablón' propio accesible (sede.chiclana.es no resuelve); se vigila la página de OEP municipal
     tipo: enlaces
     prioridad: media
     filtro: ["auxiliar", "administrativ", "oferta de empleo"]
   - nombre: BOJA · anuncios de administración local (extractos de bases)
-    url: null
+    url: https://www.juntadeandalucia.es/eboja.html   # responde 200 (256 enlaces) pero 0 relevantes: portada dinámica, sin sumario por organismo; revisar si aporta algo
     tipo: enlaces
     prioridad: media
     filtro: ["Chiclana", "Diputación Provincial de Cádiz"]

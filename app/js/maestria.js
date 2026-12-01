@@ -41,6 +41,18 @@ export function nivelDe(maestria, n) {
   return NIVELES.find((l) => maestria >= l.min);
 }
 
+// Mapa con niebla: cuánto del tema has visto. La niebla se despeja al ver sus preguntas.
+export const NIEBLA = [
+  { min: 0.8, clase: "despejado", nombre: "Despejado" },
+  { min: 0.4, clase: "bruma", nombre: "Bruma" },
+  { min: 0.0001, clase: "niebla", nombre: "Niebla" },
+  { min: 0, clase: "inexplorado", nombre: "Sin explorar" },
+];
+export function niebla(vistos, total) {
+  const f = total ? Math.min(1, vistos / total) : 0;
+  return { ...NIEBLA.find((n) => f >= n.min), fraccion: f };
+}
+
 // índice item → temas de la convocatoria (preguntas y tarjetas)
 export function indiceTemas(items, convId) {
   const m = new Map();

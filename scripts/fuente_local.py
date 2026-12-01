@@ -27,7 +27,7 @@ from pathlib import Path
 
 from comun import LOCAL_DIR, cargar_json, guardar_json, leyes_config, rel, sin_tildes
 
-RE_ARTICULO = re.compile(r"^\s*(?:Art[ií]culo|Art\.)\s+(\d+)\s*(bis|ter|quater)?\s*[\.\-–:º]?\s*(.*)$", re.I)
+RE_ARTICULO = re.compile(r"^\s*(?:Art[ií]culo\s+|Art\.\s*)(\d+)\s*(bis|ter|quater)?\s*[\.\-–:º]?\s*(.*)$", re.I)
 RE_DISPOSICION = re.compile(r"^\s*Disposici[oó]n\s+(adicional|transitoria|final|derogatoria)\s+(\w+)\s*[\.\-–:]?\s*(.*)$", re.I)
 RE_TITULO_MD = re.compile(r"^\s*#{1,4}\s+(.+)$")
 RE_NUMERADO = re.compile(r"^\s*(\d{1,2}(?:\.\d{1,2}){0,2})\.?\s+([A-ZÁÉÍÓÚÑ¿][^.]{2,90})$")
@@ -106,7 +106,14 @@ def trocear(texto: str) -> list[dict]:
             m, d = RE_ARTICULO.match(l), RE_DISPOSICION.match(l)
             if m:
                 num, suf, resto = m.group(1), (m.group(2) or "").lower(), m.group(3)
-                abrir(f"a{num}{suf}", f"Artículo {num}{(' ' + suf) if suf else ''}. {resto}".rstrip(". ") + ".")
+                # «Artículo 2. Título. Texto…» en una sola línea (BOJA) o «Artículo 1. Texto que sigue en la
+                # línea siguiente» (reglamentos sin epígrafes): el título es la primera frase y el texto no se pierde
+                tit, sep, cuerpo = resto.partition(". ")
+                abrir(f"a{num}{suf}", f"Artículo {num}{(' ' + suf) if suf else ''}. {tit}".rstrip(". ") + ".")
+                if sep and cuerpo.strip():
+                    actual["lineas"].append(cuerpo.strip())
+                elif not sep and resto.strip() and not resto.rstrip().endswith("."):
+                    actual["lineas"].append(resto.strip())
             elif d:
                 abrir(f"{CORTO[d.group(1).lower()]}{d.group(2).lower()[:6]}", l.strip())
             else:

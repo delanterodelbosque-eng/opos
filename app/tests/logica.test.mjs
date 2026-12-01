@@ -291,3 +291,22 @@ test("Mazmorra: tiempo sin cronómetro (tope por pregunta), registro de vueltas 
   assert.equal(reg.length, 2);
   assert.ok(reg[0].mejor && reg[0].vuelta === 2 && !reg[1].mejor);
 });
+
+test("Errores seguros: fallos sin «Dudo» en la última respuesta; mapa con niebla", () => {
+  const e = estadoInicial();
+  const it = (id, correcta = "a") => ({ id, correcta, opciones: { a: "1", b: "2", c: "3", d: "4" }, temas: { cv: ["T1"] }, tipo: "pregunta" });
+  const [p1, p2, p3, p4] = ["p1", "p2", "p3", "p4"].map((id) => it(id));
+  S.responder(e, p1, { letra: "b", dudo: false, convId: "cv", ahora: 1 });   // seguro y mal → entra
+  S.responder(e, p2, { letra: "b", dudo: true, convId: "cv", ahora: 2 });    // dudaba → no
+  S.responder(e, p3, { letra: "-", dudo: false, convId: "cv", ahora: 3 });   // «No lo sé» → no
+  S.responder(e, p4, { letra: "c", dudo: false, convId: "cv", ahora: 4 });
+  S.responder(e, p4, { letra: "a", dudo: false, convId: "cv", ahora: 5 });   // luego acertó → sale
+  assert.deepEqual([...S.erroresSeguros(e)], ["p1"]);
+  const datos = { preguntas: [p1, p2, p3, p4], cartas: [], todos: [p1, p2, p3, p4] };
+  assert.deepEqual(S.seleccionar("seguros", { datos, convId: "cv", estado: e, semilla: 1 }).map((x) => x.id), ["p1"]);
+  assert.equal(M.niebla(0, 10).clase, "inexplorado");
+  assert.equal(M.niebla(1, 10).clase, "niebla");
+  assert.equal(M.niebla(5, 10).clase, "bruma");
+  assert.equal(M.niebla(9, 10).clase, "despejado");
+  assert.equal(M.niebla(3, 0).clase, "inexplorado");
+});

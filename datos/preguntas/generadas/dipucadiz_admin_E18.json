@@ -1,0 +1,978 @@
+[
+  {
+    "id": "GEN-dipucadiz_admin-E18-001",
+    "origen": "generada",
+    "enunciado": "Según el artículo 89 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, el personal al servicio de las entidades locales estará integrado por:",
+    "opciones": {
+      "a": "Funcionarios de carrera, funcionarios interinos y personal eventual.",
+      "b": "Funcionarios de carrera y personal eventual, con exclusión del personal laboral.",
+      "c": "Funcionarios de carrera, contratados en régimen de derecho laboral y personal eventual.",
+      "d": "Funcionarios de carrera, personal laboral y personal directivo profesional."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 89 LBRL dispone que el personal al servicio de las entidades locales estará integrado por funcionarios de carrera, contratados en régimen de derecho laboral y personal eventual que desempeña puestos de confianza o asesoramiento especial.",
+    "explicacion_opciones": {
+      "a": "El art. 89 LBRL no menciona a los funcionarios interinos y omite al personal laboral, que sí forma parte de la enumeración.",
+      "b": "El art. 89 LBRL incluye expresamente a los «contratados en régimen de derecho laboral».",
+      "d": "El art. 89 LBRL no cita al personal directivo profesional; la tercera categoría es el personal eventual."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "89",
+        "version_boe": "19850403"
+      }
+    ],
+    "dificultad": 1,
+    "temas": {
+      "dipucadiz_admin": [
+        "E18"
+      ],
+      "dipucadiz_aux_44": [
+        "E01"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave c; los demás distractores contradicen el artículo; referencia correcta.",
+      "texto_comprobado": "lbrl art. 89",
+      "nivel": "normal",
+      "huella": "a69ae946a848ac7a"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E18-002",
+    "origen": "generada",
+    "enunciado": "De acuerdo con el artículo 90.1 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, la plantilla de cada Corporación local:",
+    "opciones": {
+      "a": "Se aprueba anualmente, a través del Presupuesto.",
+      "b": "Se aprueba por el Pleno al comienzo de cada mandato corporativo.",
+      "c": "Se aprueba cada dos años, junto con la relación de puestos de trabajo.",
+      "d": "Se aprueba anualmente por el Presidente, con independencia del Presupuesto."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 90.1 LBRL establece que corresponde a cada Corporación local aprobar anualmente, a través del Presupuesto, la plantilla. Lo reitera el art. 126.1 TRRL («con ocasión de la aprobación del Presupuesto»).",
+    "explicacion_opciones": {
+      "b": "La aprobación al comienzo del mandato es la del número y retribuciones del personal eventual (art. 104.1 LBRL), no la plantilla, que es anual (art. 90.1).",
+      "c": "La plantilla se aprueba anualmente, no cada dos años (art. 90.1 LBRL).",
+      "d": "La plantilla se aprueba a través del Presupuesto, no al margen de él (art. 90.1 LBRL)."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "90",
+        "apartado": "1",
+        "version_boe": "19850403"
+      },
+      {
+        "norma": "trrl",
+        "articulo": "126",
+        "apartado": "1",
+        "version_boe": "19860422"
+      }
+    ],
+    "dificultad": 1,
+    "temas": {
+      "dipucadiz_admin": [
+        "E18"
+      ],
+      "dipucadiz_aux_44": [
+        "E01"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave a; los demás distractores contradicen el artículo; referencia correcta.",
+      "texto_comprobado": "lbrl art. 90.1; trrl art. 126.1",
+      "nivel": "normal",
+      "huella": "f41846b4feea0cb7"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E18-003",
+    "origen": "generada",
+    "enunciado": "Según el artículo 101 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, en las convocatorias de provisión de puestos de trabajo de las entidades locales podrán participar funcionarios de cualquier Administración pública, quedando supeditada su participación a lo que establezcan:",
+    "opciones": {
+      "a": "Las bases aprobadas por el Pleno de la Corporación.",
+      "b": "Las relaciones de puestos de trabajo.",
+      "c": "Los convenios suscritos con la Comunidad Autónoma.",
+      "d": "La oferta de empleo público del ejercicio."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 101, párrafo segundo, LBRL supedita la participación de funcionarios de otras Administraciones «a lo que al respecto establezcan las relaciones de puestos de trabajo».",
+    "explicacion_opciones": {
+      "a": "El art. 101 LBRL remite a las relaciones de puestos de trabajo, no a bases del Pleno (además, las bases las aprueba el Presidente, art. 102.1).",
+      "c": "El art. 101 LBRL no menciona convenios con la Comunidad Autónoma.",
+      "d": "El art. 101 LBRL no remite a la oferta de empleo público, sino a las relaciones de puestos de trabajo."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "101",
+        "version_boe": "19991230"
+      }
+    ],
+    "dificultad": 2,
+    "temas": {
+      "dipucadiz_admin": [
+        "E18"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave b; los demás distractores contradicen el artículo; referencia correcta.",
+      "texto_comprobado": "lbrl art. 101",
+      "nivel": "normal",
+      "huella": "1ed1c749dcc9b208"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E18-004",
+    "origen": "generada",
+    "enunciado": "Conforme al artículo 91.2 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, la selección de todo el personal de las Corporaciones locales, sea funcionario o laboral, debe realizarse:",
+    "opciones": {
+      "a": "De acuerdo con la oferta de empleo público.",
+      "b": "Mediante convocatoria pública.",
+      "c": "A través del sistema de concurso, oposición o concurso-oposición libre.",
+      "d": "Todas las respuestas anteriores son correctas."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 91.2 LBRL exige que la selección se realice de acuerdo con la oferta de empleo público, mediante convocatoria pública y a través del sistema de concurso, oposición o concurso-oposición libre, garantizando igualdad, mérito, capacidad y publicidad.",
+    "explicacion_opciones": {
+      "a": "Es cierta, pero el art. 91.2 LBRL también exige convocatoria pública y concurso, oposición o concurso-oposición libre.",
+      "b": "Es cierta, pero el art. 91.2 LBRL también exige ajustarse a la oferta de empleo público y a los sistemas de concurso, oposición o concurso-oposición libre.",
+      "c": "Es cierta, pero el art. 91.2 LBRL también exige ajustarse a la oferta de empleo público y convocatoria pública."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "91",
+        "apartado": "2",
+        "version_boe": "19850403"
+      }
+    ],
+    "dificultad": 1,
+    "temas": {
+      "dipucadiz_admin": [
+        "E18"
+      ],
+      "dipucadiz_aux_44": [
+        "E01"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave d; los demás distractores contradicen el artículo; referencia correcta.",
+      "texto_comprobado": "lbrl art. 91.2",
+      "nivel": "normal",
+      "huella": "25635b9565ef15df"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E18-005",
+    "origen": "generada",
+    "enunciado": "Según el artículo 93.2 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, la cuantía global de las retribuciones complementarias de los funcionarios locales será fijada por:",
+    "opciones": {
+      "a": "El Pleno de la Corporación, dentro de los límites máximos y mínimos que se señalen por el Estado.",
+      "b": "El Presidente de la Corporación, dentro de los límites que fije la Comunidad Autónoma.",
+      "c": "La Junta de Gobierno, dentro de los límites que señale el Pleno de la Corporación.",
+      "d": "El Pleno de la Corporación, sin más límite que el crédito presupuestario disponible."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 93.2 LBRL dispone que la cuantía global de las retribuciones complementarias será fijada por el Pleno de la Corporación dentro de los límites máximos y mínimos que se señalen por el Estado.",
+    "explicacion_opciones": {
+      "b": "La competencia es del Pleno, no del Presidente, y los límites los señala el Estado, no la Comunidad Autónoma (art. 93.2 LBRL).",
+      "c": "La cuantía global la fija el Pleno, no la Junta de Gobierno (art. 93.2 LBRL).",
+      "d": "El Pleno está sujeto a los límites máximos y mínimos que señale el Estado (art. 93.2 LBRL)."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "93",
+        "apartado": "2",
+        "version_boe": "19850403"
+      }
+    ],
+    "dificultad": 2,
+    "temas": {
+      "dipucadiz_admin": [
+        "E18"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave a; los demás distractores contradicen el artículo; referencia correcta.",
+      "texto_comprobado": "lbrl art. 93.2",
+      "nivel": "normal",
+      "huella": "53012c86bc67967c"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E18-006",
+    "origen": "generada",
+    "enunciado": "Según el artículo 92.3 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, además de las que impliquen la participación directa o indirecta en el ejercicio de las potestades públicas o en la salvaguardia de los intereses generales, quedan reservadas a funcionarios de carrera las funciones que impliquen:",
+    "opciones": {
+      "a": "La atención directa a la ciudadanía.",
+      "b": "Ejercicio de autoridad.",
+      "c": "La gestión de los recursos humanos de la entidad.",
+      "d": "La dirección de servicios de carácter técnico."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 92.3 LBRL añade que «igualmente son funciones públicas, cuyo cumplimiento queda reservado a funcionarios de carrera, las que impliquen ejercicio de autoridad», y las que se reserven a funcionarios en desarrollo de la Ley.",
+    "explicacion_opciones": {
+      "a": "El art. 92.3 LBRL no menciona la atención a la ciudadanía; cita el ejercicio de autoridad.",
+      "c": "El art. 92.3 LBRL no reserva expresamente la gestión de recursos humanos; cita el ejercicio de autoridad.",
+      "d": "El art. 92.3 LBRL no menciona la dirección de servicios técnicos; cita el ejercicio de autoridad."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "92",
+        "apartado": "3",
+        "version_boe": "20131230"
+      }
+    ],
+    "dificultad": 2,
+    "temas": {
+      "dipucadiz_admin": [
+        "E18"
+      ],
+      "dipucadiz_aux_44": [
+        "E01"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave b; los demás distractores contradicen el artículo; referencia correcta.",
+      "texto_comprobado": "lbrl art. 92.3",
+      "nivel": "normal",
+      "huella": "045500c53d659d0e"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E18-007",
+    "origen": "generada",
+    "enunciado": "Según el artículo 97 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, los anuncios de las convocatorias de pruebas de acceso a la función pública local y las bases de dichas convocatorias (salvo las de habilitación de carácter nacional) se publicarán, respectivamente, en:",
+    "opciones": {
+      "a": "El «Boletín Oficial de la Provincia» y el «Boletín Oficial del Estado».",
+      "b": "El «Boletín Oficial de la Junta de Andalucía» y el «Boletín Oficial de la Provincia».",
+      "c": "El «Boletín Oficial del Estado» y el «Boletín Oficial de la Provincia».",
+      "d": "El «Boletín Oficial de la Provincia», en ambos casos."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 97 LBRL establece que los anuncios de convocatorias deberán publicarse en el «Boletín Oficial del Estado» y que las bases se publicarán en el «Boletín Oficial de la Provincia», salvo las de habilitación de carácter nacional, que van al BOE.",
+    "explicacion_opciones": {
+      "a": "Es al revés: los anuncios van al BOE y las bases al BOP (art. 97 LBRL).",
+      "b": "El art. 97 LBRL no menciona el boletín autonómico; los anuncios van al BOE.",
+      "d": "Los anuncios de las convocatorias deben publicarse en el BOE, no en el BOP (art. 97 LBRL)."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "97",
+        "version_boe": "19850403"
+      }
+    ],
+    "dificultad": 2,
+    "temas": {
+      "dipucadiz_admin": [
+        "E18"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave c; los demás distractores contradicen el artículo; referencia correcta.",
+      "texto_comprobado": "lbrl art. 97",
+      "nivel": "normal",
+      "huella": "8c88e7d6887cc9a1"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E18-008",
+    "origen": "generada",
+    "enunciado": "Conforme al artículo 102.1 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, las pruebas de selección y los concursos para la provisión de puestos de trabajo se regirán por las bases que apruebe:",
+    "opciones": {
+      "a": "El Pleno de la Corporación, a quien corresponderá también su convocatoria.",
+      "b": "El Presidente de la Corporación, a quien corresponderá su convocatoria.",
+      "c": "La Junta de Gobierno, a propuesta del Presidente de la Corporación.",
+      "d": "El tribunal u órgano de selección, una vez constituido."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 102.1 LBRL dispone que se regirán por las bases que apruebe el Presidente de la Corporación, a quien corresponderá su convocatoria.",
+    "explicacion_opciones": {
+      "a": "Las bases y la convocatoria corresponden al Presidente, no al Pleno (art. 102.1 LBRL).",
+      "c": "El art. 102.1 LBRL atribuye las bases al Presidente, no a la Junta de Gobierno.",
+      "d": "El tribunal no aprueba las bases; eleva la relación de aprobados al Presidente (art. 102.1 y 2 LBRL)."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "102",
+        "apartado": "1",
+        "version_boe": "20001230"
+      }
+    ],
+    "dificultad": 1,
+    "temas": {
+      "dipucadiz_admin": [
+        "E18"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave b; los demás distractores contradicen el artículo; referencia correcta.",
+      "texto_comprobado": "lbrl art. 102.1",
+      "nivel": "normal",
+      "huella": "a3e1b3de121a8619"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E18-009",
+    "origen": "generada",
+    "enunciado": "De acuerdo con el artículo 90.1 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, las plantillas deberán establecerse de acuerdo con la ordenación general de la economía, sin que los gastos de personal puedan rebasar:",
+    "opciones": {
+      "a": "El treinta por ciento de los ingresos corrientes de la Corporación.",
+      "b": "El importe del ejercicio anterior, actualizado conforme al índice de precios.",
+      "c": "Los límites que fije cada año el Pleno en las bases de ejecución del Presupuesto.",
+      "d": "Los límites que se fijen con carácter general."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 90.1, párrafo segundo, LBRL dispone que las plantillas se establecerán de acuerdo con la ordenación general de la economía, «sin que los gastos de personal puedan rebasar los límites que se fijen con carácter general».",
+    "explicacion_opciones": {
+      "a": "El art. 90.1 LBRL no fija ningún porcentaje sobre los ingresos corrientes.",
+      "b": "El art. 90.1 LBRL no toma como referencia el gasto del ejercicio anterior ni el índice de precios.",
+      "c": "Los límites no los fija el Pleno de cada entidad, sino que son los que se fijen con carácter general (art. 90.1 LBRL)."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "90",
+        "apartado": "1",
+        "version_boe": "19850403"
+      }
+    ],
+    "dificultad": 2,
+    "temas": {
+      "dipucadiz_admin": [
+        "E18"
+      ],
+      "dipucadiz_aux_44": [
+        "E01"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave d; los demás distractores contradicen el artículo; referencia correcta.",
+      "texto_comprobado": "lbrl art. 90.1",
+      "nivel": "normal",
+      "huella": "a8d7718733fda073"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E18-010",
+    "origen": "generada",
+    "enunciado": "Según el artículo 104.1 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, el número, características y retribuciones del personal eventual serán determinados:",
+    "opciones": {
+      "a": "Por el Pleno de cada Corporación, al comienzo de su mandato.",
+      "b": "Por el Alcalde o Presidente, al comienzo de su mandato.",
+      "c": "Por el Pleno de cada Corporación, en cualquier momento, por mayoría absoluta.",
+      "d": "Por la Junta de Gobierno Local, a propuesta del Alcalde o Presidente."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 104.1 LBRL atribuye esa determinación al Pleno de cada Corporación, al comienzo de su mandato; solo podrá modificarse con motivo de la aprobación de los presupuestos anuales.",
+    "explicacion_opciones": {
+      "b": "Al Alcalde o Presidente le corresponde el nombramiento y cese (art. 104.2), no fijar número y retribuciones, que es del Pleno (art. 104.1 LBRL).",
+      "c": "No puede hacerse en cualquier momento: se fija al comienzo del mandato y solo se modifica con la aprobación de los presupuestos anuales (art. 104.1 LBRL).",
+      "d": "La competencia es del Pleno, no de la Junta de Gobierno Local (art. 104.1 LBRL)."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "104",
+        "apartado": "1",
+        "version_boe": "19850403"
+      }
+    ],
+    "dificultad": 1,
+    "temas": {
+      "dipucadiz_admin": [
+        "E18"
+      ],
+      "dipucadiz_aux_44": [
+        "E01"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave a; los demás distractores contradicen el artículo; referencia correcta.",
+      "texto_comprobado": "lbrl art. 104.1",
+      "nivel": "normal",
+      "huella": "cfa8c11e9671e166"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E18-011",
+    "origen": "generada",
+    "enunciado": "Expira el mandato del Presidente de una Diputación que había nombrado a un asesor como personal eventual. Según el artículo 104.2 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, el asesor:",
+    "opciones": {
+      "a": "Continúa en su puesto hasta que el nuevo Presidente acuerde expresamente su cese.",
+      "b": "Continúa en su puesto hasta la aprobación del siguiente Presupuesto.",
+      "c": "Cesa automáticamente.",
+      "d": "Cesa solo si el Pleno lo acuerda por mayoría absoluta."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 104.2 LBRL dispone que el personal eventual cesa automáticamente en todo caso cuando se produzca el cese o expire el mandato de la autoridad a la que preste su función de confianza o asesoramiento.",
+    "explicacion_opciones": {
+      "a": "No hace falta un acuerdo expreso: el cese es automático al expirar el mandato (art. 104.2 LBRL).",
+      "b": "El art. 104.2 LBRL no vincula el cese al Presupuesto; es automático al expirar el mandato.",
+      "d": "El cese no depende del Pleno: es automático (art. 104.2 LBRL)."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "104",
+        "apartado": "2",
+        "version_boe": "19850403"
+      }
+    ],
+    "dificultad": 3,
+    "temas": {
+      "dipucadiz_admin": [
+        "E18"
+      ],
+      "dipucadiz_aux_44": [
+        "E01"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave c; los demás distractores contradicen el artículo; referencia correcta.",
+      "texto_comprobado": "lbrl art. 104.2",
+      "nivel": "normal",
+      "huella": "bded1570d3ddb079"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E18-012",
+    "origen": "generada",
+    "enunciado": "Conforme al artículo 104 bis.1 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, el Ayuntamiento de un municipio de 32.000 habitantes podrá incluir en su plantilla puestos de trabajo de personal eventual por un número que no podrá exceder de:",
+    "opciones": {
+      "a": "Dos.",
+      "b": "Cinco.",
+      "c": "Siete.",
+      "d": "La mitad de los concejales de la Corporación."
+    },
+    "correcta": "c",
+    "explicacion": "32.000 habitantes encaja en el tramo del art. 104 bis.1.d) LBRL (población superior a 20.000 y no superior a 50.000), cuyo máximo es de siete puestos de personal eventual.",
+    "explicacion_opciones": {
+      "a": "Dos es el máximo para municipios de más de 10.000 y no más de 20.000 habitantes (art. 104 bis.1.c).",
+      "b": "Ningún tramo del art. 104 bis.1 LBRL fija el límite en cinco.",
+      "d": "La mitad de los concejales es el límite para municipios de más de 50.000 y no más de 75.000 habitantes (art. 104 bis.1.e)."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "104bis",
+        "apartado": "1.d",
+        "version_boe": "20170615"
+      }
+    ],
+    "dificultad": 3,
+    "temas": {
+      "dipucadiz_admin": [
+        "E18"
+      ],
+      "dipucadiz_aux_44": [
+        "E01"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave c; los demás distractores contradicen el artículo; referencia correcta.",
+      "texto_comprobado": "lbrl art. 104bis.1.d",
+      "nivel": "normal",
+      "huella": "75bf97376b426c0f"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E18-013",
+    "origen": "generada",
+    "enunciado": "Según el artículo 100.1 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, es competencia de cada Corporación local la selección de los funcionarios, con la excepción de:",
+    "opciones": {
+      "a": "Los funcionarios interinos.",
+      "b": "Los funcionarios con habilitación de carácter nacional.",
+      "c": "Los funcionarios del Subgrupo A1.",
+      "d": "Los funcionarios de los Cuerpos de Policía Local."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 100.1 LBRL atribuye a cada Corporación local la selección de los funcionarios «con la excepción de los funcionarios con habilitación de carácter nacional».",
+    "explicacion_opciones": {
+      "a": "El art. 100.1 LBRL solo exceptúa a los habilitados nacionales, no a los interinos.",
+      "c": "El art. 100.1 LBRL no exceptúa por subgrupos; la única excepción son los habilitados nacionales.",
+      "d": "El art. 100.1 LBRL no exceptúa a la Policía Local; la única excepción son los habilitados nacionales."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "100",
+        "apartado": "1",
+        "version_boe": "20131230"
+      }
+    ],
+    "dificultad": 1,
+    "temas": {
+      "dipucadiz_admin": [
+        "E18"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave b; los demás distractores contradicen el artículo; referencia correcta.",
+      "texto_comprobado": "lbrl art. 100.1",
+      "nivel": "normal",
+      "huella": "bd900fe770406bbb"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E18-014",
+    "origen": "generada",
+    "enunciado": "Según el artículo 126.2 de el texto refundido de las disposiciones legales vigentes en materia de Régimen Local, aprobado por Real Decreto Legislativo 781/1986, las plantillas podrán ser ampliadas:",
+    "opciones": {
+      "a": "Cuando lo acuerde el Presidente de la Corporación por razones de urgencia.",
+      "b": "En ningún caso durante la vigencia del Presupuesto en que fueron aprobadas.",
+      "c": "Cuando el incremento del gasto se financie con cargo al remanente de tesorería.",
+      "d": "Cuando el incremento del gasto quede compensado mediante la reducción de otras unidades o capítulos de gastos corrientes no ampliables."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 126.2.a) TRRL permite ampliar las plantillas cuando el incremento del gasto quede compensado mediante la reducción de otras unidades o capítulos de gastos corrientes no ampliables; la letra b) añade el establecimiento o ampliación de servicios obligatorios impuestos por disposiciones legales.",
+    "explicacion_opciones": {
+      "a": "El art. 126.2 TRRL no prevé la ampliación por decisión del Presidente por urgencia.",
+      "b": "La plantilla sí puede modificarse durante la vigencia del Presupuesto, con los trámites de modificación de éste (art. 126.3 TRRL).",
+      "c": "El art. 126.2 TRRL no menciona el remanente de tesorería como causa de ampliación."
+    },
+    "referencias": [
+      {
+        "norma": "trrl",
+        "articulo": "126",
+        "apartado": "2",
+        "version_boe": "19860422"
+      }
+    ],
+    "dificultad": 2,
+    "temas": {
+      "dipucadiz_admin": [
+        "E18"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave d; los demás distractores contradicen el artículo; referencia correcta.",
+      "texto_comprobado": "trrl art. 126.2",
+      "nivel": "normal",
+      "huella": "f8e422e2b8776995"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E18-015",
+    "origen": "generada",
+    "enunciado": "Según el artículo 127 de el texto refundido de las disposiciones legales vigentes en materia de Régimen Local, aprobado por Real Decreto Legislativo 781/1986, una vez aprobada la plantilla y la relación de puestos de trabajo, se remitirá copia a la Administración del Estado y, en su caso, a la de la Comunidad Autónoma respectiva, dentro del plazo de:",
+    "opciones": {
+      "a": "Diez días.",
+      "b": "Quince días.",
+      "c": "Treinta días.",
+      "d": "Dos meses."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 127 TRRL fija el plazo de treinta días para remitir la copia, sin perjuicio de su publicación íntegra en el «Boletín Oficial de la Provincia» junto con el resumen del Presupuesto.",
+    "explicacion_opciones": {
+      "a": "El plazo del art. 127 TRRL es de treinta días, no de diez.",
+      "b": "El plazo del art. 127 TRRL es de treinta días, no de quince.",
+      "d": "El plazo del art. 127 TRRL es de treinta días, no de dos meses."
+    },
+    "referencias": [
+      {
+        "norma": "trrl",
+        "articulo": "127",
+        "version_boe": "19860422"
+      }
+    ],
+    "dificultad": 1,
+    "temas": {
+      "dipucadiz_admin": [
+        "E18"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave c; los demás distractores contradicen el artículo; referencia correcta.",
+      "texto_comprobado": "trrl art. 127",
+      "nivel": "normal",
+      "huella": "2f17d00d6c41aa4a"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E18-016",
+    "origen": "generada",
+    "enunciado": "Conforme al artículo 128.1 de el texto refundido de las disposiciones legales vigentes en materia de Régimen Local, aprobado por Real Decreto Legislativo 781/1986, las Corporaciones locales aprobarán y publicarán anualmente la oferta de empleo público dentro del plazo de:",
+    "opciones": {
+      "a": "Quince días desde la aprobación de su Presupuesto.",
+      "b": "Un mes desde la aprobación de su Presupuesto.",
+      "c": "Tres meses desde la aprobación de su Presupuesto.",
+      "d": "Un mes desde la aprobación de la plantilla, con independencia del Presupuesto."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 128.1 TRRL dispone que las Corporaciones locales aprobarán y publicarán anualmente, dentro del plazo de un mes desde la aprobación de su Presupuesto, la oferta de empleo público.",
+    "explicacion_opciones": {
+      "a": "El plazo es de un mes, no de quince días (art. 128.1 TRRL).",
+      "c": "El plazo es de un mes, no de tres meses (art. 128.1 TRRL).",
+      "d": "El plazo se cuenta desde la aprobación del Presupuesto, no de la plantilla (art. 128.1 TRRL)."
+    },
+    "referencias": [
+      {
+        "norma": "trrl",
+        "articulo": "128",
+        "apartado": "1",
+        "version_boe": "19860422"
+      }
+    ],
+    "dificultad": 2,
+    "temas": {
+      "dipucadiz_admin": [
+        "E18"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave b; los demás distractores contradicen el artículo; referencia correcta.",
+      "texto_comprobado": "trrl art. 128.1",
+      "nivel": "normal",
+      "huella": "a071274e06d22955"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E18-017",
+    "origen": "generada",
+    "enunciado": "Según el artículo 73.3 de el texto refundido de la Ley del Estatuto Básico del Empleado Público, aprobado por Real Decreto Legislativo 5/2015, de 30 de octubre, los puestos de trabajo podrán agruparse en función de sus características para ordenar:",
+    "opciones": {
+      "a": "La selección, la formación y la movilidad.",
+      "b": "Las retribuciones básicas y complementarias.",
+      "c": "La jornada, los permisos y las vacaciones.",
+      "d": "La negociación colectiva y la representación del personal."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 73.3 TREBEP dispone que los puestos de trabajo podrán agruparse en función de sus características para ordenar la selección, la formación y la movilidad.",
+    "explicacion_opciones": {
+      "b": "El art. 73.3 TREBEP no menciona las retribuciones como finalidad de la agrupación de puestos.",
+      "c": "El art. 73.3 TREBEP no menciona la jornada, los permisos ni las vacaciones.",
+      "d": "El art. 73.3 TREBEP no menciona la negociación colectiva ni la representación."
+    },
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "73",
+        "apartado": "3",
+        "version_boe": "20151031"
+      }
+    ],
+    "dificultad": 1,
+    "temas": {
+      "dipucadiz_admin": [
+        "E18"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave a; los demás distractores contradicen el artículo; referencia correcta.",
+      "texto_comprobado": "trebep art. 73.3 (versión 20151031)",
+      "nivel": "normal",
+      "huella": "4d9aec66cf35dd1d"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E18-018",
+    "origen": "generada",
+    "enunciado": "Según el artículo 70.1 de el texto refundido de la Ley del Estatuto Básico del Empleado Público, aprobado por Real Decreto Legislativo 5/2015, de 30 de octubre, la Oferta de empleo público comportará la obligación de convocar los correspondientes procesos selectivos para las plazas comprometidas y hasta:",
+    "opciones": {
+      "a": "Un cinco por cien adicional.",
+      "b": "Un diez por cien adicional.",
+      "c": "Un quince por cien adicional.",
+      "d": "Un veinte por cien adicional."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 70.1 TREBEP establece la obligación de convocar los procesos selectivos para las plazas comprometidas «y hasta un diez por cien adicional».",
+    "explicacion_opciones": {
+      "a": "El porcentaje adicional del art. 70.1 TREBEP es del diez por cien, no del cinco.",
+      "c": "El porcentaje adicional del art. 70.1 TREBEP es del diez por cien, no del quince.",
+      "d": "El porcentaje adicional del art. 70.1 TREBEP es del diez por cien, no del veinte."
+    },
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "70",
+        "apartado": "1",
+        "version_boe": "20151031"
+      }
+    ],
+    "dificultad": 1,
+    "temas": {
+      "dipucadiz_admin": [
+        "E18"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave b; los demás distractores contradicen el artículo; referencia correcta.",
+      "texto_comprobado": "trebep art. 70.1 (versión 20151031)",
+      "nivel": "normal",
+      "huella": "1eb6503fbf39e5cd"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E18-019",
+    "origen": "generada",
+    "enunciado": "¿Cuál de los siguientes contenidos NO figura entre los que, como mínimo, deben comprender las relaciones de puestos de trabajo según el artículo 74 de el texto refundido de la Ley del Estatuto Básico del Empleado Público, aprobado por Real Decreto Legislativo 5/2015, de 30 de octubre?",
+    "opciones": {
+      "a": "Los sistemas de provisión.",
+      "b": "Los grupos de clasificación profesional.",
+      "c": "Las retribuciones complementarias.",
+      "d": "Las retribuciones básicas."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 74 TREBEP exige que las relaciones de puestos de trabajo comprendan, al menos, la denominación de los puestos, los grupos de clasificación profesional, los cuerpos o escalas a que estén adscritos, los sistemas de provisión y las retribuciones complementarias. Las retribuciones básicas no se citan.",
+    "explicacion_opciones": {
+      "a": "Los sistemas de provisión sí figuran en el contenido mínimo del art. 74 TREBEP.",
+      "b": "Los grupos de clasificación profesional sí figuran en el contenido mínimo del art. 74 TREBEP.",
+      "c": "Las retribuciones complementarias sí figuran en el contenido mínimo del art. 74 TREBEP."
+    },
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "74",
+        "version_boe": "20151031"
+      }
+    ],
+    "dificultad": 2,
+    "temas": {
+      "dipucadiz_admin": [
+        "E18"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave d; los demás distractores contradicen el artículo; referencia correcta.",
+      "texto_comprobado": "trebep art. 74 (versión 20151031)",
+      "nivel": "normal",
+      "huella": "98fa325eae54415f"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E18-020",
+    "origen": "generada",
+    "enunciado": "Según el artículo 76 de el texto refundido de la Ley del Estatuto Básico del Empleado Público, aprobado por Real Decreto Legislativo 5/2015, de 30 de octubre, para el acceso a los cuerpos o escalas del Subgrupo C1 se exigirá estar en posesión del título de:",
+    "opciones": {
+      "a": "Técnico Superior.",
+      "b": "Graduado en Educación Secundaria Obligatoria.",
+      "c": "Grado universitario.",
+      "d": "Bachiller o Técnico."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 76 TREBEP establece para el Subgrupo C1 el «Título de Bachiller o Técnico».",
+    "explicacion_opciones": {
+      "a": "El título de Técnico Superior se exige para el Grupo B (art. 76 TREBEP).",
+      "b": "El Graduado en ESO es el título del Subgrupo C2 (art. 76 TREBEP).",
+      "c": "El título universitario de Grado se exige para el Grupo A (art. 76 TREBEP)."
+    },
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "76",
+        "version_boe": "20151031"
+      }
+    ],
+    "dificultad": 1,
+    "temas": {
+      "dipucadiz_admin": [
+        "E18"
+      ],
+      "dipucadiz_aux_44": [
+        "E01"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave d; los demás distractores contradicen el artículo; referencia correcta.",
+      "texto_comprobado": "trebep art. 76 (versión 20151031)",
+      "nivel": "normal",
+      "huella": "e2009cefbe5aac0e"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  }
+]

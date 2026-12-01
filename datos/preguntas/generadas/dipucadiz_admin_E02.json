@@ -1,0 +1,1028 @@
+[
+  {
+    "id": "GEN-dipucadiz_admin-E02-001",
+    "origen": "generada",
+    "enunciado": "De acuerdo con el artículo 34.2 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, el contenido de los actos administrativos:",
+    "opciones": {
+      "a": "Se ajustará a lo dispuesto por el ordenamiento jurídico y será proporcionado al interés general que persiga en cada caso.",
+      "b": "Se ajustará a lo dispuesto por el ordenamiento jurídico y será determinado y adecuado a los fines de aquéllos.",
+      "c": "Se ajustará a las instrucciones del órgano superior y será determinado y adecuado a lo solicitado.",
+      "d": "Se ajustará a la propuesta de resolución y será congruente con las peticiones del interesado."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 34.2 de la Ley 39/2015 dispone literalmente que el contenido de los actos se ajustará a lo dispuesto por el ordenamiento jurídico y será determinado y adecuado a los fines de aquéllos.",
+    "explicacion_opciones": {
+      "a": "El art. 34.2 no habla de proporcionalidad al interés general: exige que el contenido sea «determinado y adecuado a los fines» del acto.",
+      "c": "El contenido se ajusta al ordenamiento jurídico, no a instrucciones del órgano superior, y debe ser adecuado a los fines del acto, no a lo solicitado (art. 34.2).",
+      "d": "El art. 34.2 remite al ordenamiento jurídico, no a la propuesta de resolución, y no menciona la congruencia con las peticiones."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "34",
+        "apartado": "2",
+        "version_boe": "20151002"
+      }
+    ],
+    "dificultad": 1,
+    "temas": {
+      "dipucadiz_admin": [
+        "E02"
+      ],
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave b; los demás distractores contradicen el artículo; referencia correcta.",
+      "texto_comprobado": "ley39-2015 art. 34.2 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "ce4639e7413a2e87"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E02-002",
+    "origen": "generada",
+    "enunciado": "Según el artículo 34.1 de la Ley 39/2015, los actos administrativos que dicten las Administraciones Públicas, bien de oficio o a instancia del interesado, se producirán:",
+    "opciones": {
+      "a": "Por el órgano competente ajustándose a los requisitos y al procedimiento establecido.",
+      "b": "Por el órgano que haya instruido el procedimiento, ajustándose a la propuesta de resolución.",
+      "c": "Por el órgano competente, que podrá prescindir del procedimiento cuando el acto sea favorable.",
+      "d": "Por cualquier órgano de la Administración actuante, ajustándose a los requisitos establecidos."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 34.1 de la Ley 39/2015 establece que los actos se producirán por el órgano competente ajustándose a los requisitos y al procedimiento establecido.",
+    "explicacion_opciones": {
+      "b": "El acto lo produce el órgano competente, no el instructor, y debe ajustarse a los requisitos y al procedimiento establecido (art. 34.1).",
+      "c": "El art. 34.1 no permite prescindir del procedimiento: el acto se ajusta siempre «a los requisitos y al procedimiento establecido».",
+      "d": "No puede dictarlo cualquier órgano: el art. 34.1 exige que lo haga el órgano competente."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "34",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "dificultad": 1,
+    "temas": {
+      "dipucadiz_admin": [
+        "E02"
+      ],
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave a; los demás distractores contradicen el artículo; referencia correcta.",
+      "texto_comprobado": "ley39-2015 art. 34.1 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "8363bac7e122ac83"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E02-003",
+    "origen": "generada",
+    "enunciado": "Señale la respuesta incorrecta. Según el artículo 35.1 de la Ley 39/2015, serán motivados, con sucinta referencia de hechos y fundamentos de derecho:",
+    "opciones": {
+      "a": "Los actos que rechacen pruebas propuestas por los interesados.",
+      "b": "Los acuerdos de aplicación de la tramitación de urgencia.",
+      "c": "Los acuerdos de acumulación de procedimientos.",
+      "d": "Los actos que se separen del dictamen de órganos consultivos."
+    },
+    "correcta": "c",
+    "explicacion": "Los acuerdos de acumulación de procedimientos no figuran en la enumeración del art. 35.1 de la Ley 39/2015. Las demás opciones sí: letras f), e) y c) respectivamente.",
+    "explicacion_opciones": {
+      "a": "Sí deben motivarse: art. 35.1.f), «los actos que rechacen pruebas propuestas por los interesados».",
+      "b": "Sí deben motivarse: art. 35.1.e), «los acuerdos de aplicación de la tramitación de urgencia».",
+      "d": "Sí deben motivarse: art. 35.1.c), los actos que se separen «del dictamen de órganos consultivos»."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "35",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "dificultad": 2,
+    "temas": {
+      "dipucadiz_admin": [
+        "E02"
+      ],
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave c; los demás distractores contradicen el artículo; referencia correcta.",
+      "texto_comprobado": "ley39-2015 art. 35.1 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "9c0aa1455a7072ff"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E02-004",
+    "origen": "generada",
+    "enunciado": "Conforme al artículo 35.1.d) de la Ley 39/2015, deberán motivarse los acuerdos de suspensión de actos:",
+    "opciones": {
+      "a": "Únicamente cuando la suspensión se acuerde de oficio por la Administración.",
+      "b": "Únicamente cuando la suspensión se acuerde a solicitud del recurrente.",
+      "c": "Únicamente cuando la ejecución pudiera causar perjuicios de imposible o difícil reparación.",
+      "d": "Cualquiera que sea el motivo de ésta."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 35.1.d) de la Ley 39/2015 exige motivar los acuerdos de suspensión de actos «cualquiera que sea el motivo de ésta», así como la adopción de medidas provisionales del art. 56.",
+    "explicacion_opciones": {
+      "a": "La ley no distingue entre suspensión de oficio o a instancia de parte: se motiva cualquiera que sea su motivo (art. 35.1.d).",
+      "b": "La ley no limita la motivación a la suspensión pedida por el recurrente: se motiva cualquiera que sea su motivo (art. 35.1.d).",
+      "c": "El art. 35.1.d) no condiciona la motivación al tipo de perjuicio: se exige cualquiera que sea el motivo de la suspensión."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "35",
+        "apartado": "1.d",
+        "version_boe": "20151002"
+      }
+    ],
+    "dificultad": 1,
+    "temas": {
+      "dipucadiz_admin": [
+        "E02"
+      ],
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave d; los demás distractores contradicen el artículo; referencia correcta.",
+      "texto_comprobado": "ley39-2015 art. 35.1.d (versión 20151002)",
+      "nivel": "normal",
+      "huella": "fcf07ec784ff237f"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E02-005",
+    "origen": "generada",
+    "enunciado": "¿Cuál de los siguientes acuerdos debe motivarse por estar mencionado expresamente en el artículo 35.1.e) de la Ley 39/2015?",
+    "opciones": {
+      "a": "El acuerdo de apertura de un periodo de información pública.",
+      "b": "El acuerdo de realización de actuaciones complementarias.",
+      "c": "El acuerdo de remisión del expediente al órgano competente para resolver.",
+      "d": "El acuerdo por el que se designa al instructor del procedimiento."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 35.1.e) de la Ley 39/2015 menciona los acuerdos de aplicación de la tramitación de urgencia, de ampliación de plazos y de realización de actuaciones complementarias.",
+    "explicacion_opciones": {
+      "a": "La apertura de información pública no aparece en el art. 35.1.e), que solo cita urgencia, ampliación de plazos y actuaciones complementarias.",
+      "c": "La remisión del expediente no figura en el art. 35.1.e), que solo cita urgencia, ampliación de plazos y actuaciones complementarias.",
+      "d": "La designación del instructor no figura en el art. 35.1.e), que solo cita urgencia, ampliación de plazos y actuaciones complementarias."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "35",
+        "apartado": "1.e",
+        "version_boe": "20151002"
+      }
+    ],
+    "dificultad": 2,
+    "temas": {
+      "dipucadiz_admin": [
+        "E02"
+      ],
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave b; los demás distractores contradicen el artículo; referencia correcta.",
+      "texto_comprobado": "ley39-2015 art. 35.1.e (versión 20151002)",
+      "nivel": "normal",
+      "huella": "a525c57294308c85"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E02-006",
+    "origen": "generada",
+    "enunciado": "De acuerdo con el artículo 35.1.g) de la Ley 39/2015, deberán ser motivados los actos que acuerden el desistimiento por la Administración:",
+    "opciones": {
+      "a": "En procedimientos iniciados de oficio.",
+      "b": "En procedimientos iniciados a solicitud del interesado.",
+      "c": "Solo en procedimientos de carácter sancionador.",
+      "d": "Solo cuando existan terceros interesados que se opongan."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 35.1.g) de la Ley 39/2015 incluye «los que acuerden el desistimiento por la Administración en procedimientos iniciados de oficio».",
+    "explicacion_opciones": {
+      "b": "El precepto se refiere al desistimiento de la Administración en procedimientos iniciados de oficio, no a solicitud del interesado (art. 35.1.g).",
+      "c": "El art. 35.1.g) no limita la motivación a los procedimientos sancionadores: abarca cualquier procedimiento iniciado de oficio.",
+      "d": "El art. 35.1.g) no exige la oposición de terceros: basta con que la Administración desista en un procedimiento iniciado de oficio."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "35",
+        "apartado": "1.g",
+        "version_boe": "20151002"
+      }
+    ],
+    "dificultad": 1,
+    "temas": {
+      "dipucadiz_admin": [
+        "E02"
+      ],
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave a; los demás distractores contradicen el artículo; referencia correcta.",
+      "texto_comprobado": "ley39-2015 art. 35.1.g (versión 20151002)",
+      "nivel": "normal",
+      "huella": "a405032a6d65f0c1"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E02-007",
+    "origen": "generada",
+    "enunciado": "Según el artículo 35.1.h) de la Ley 39/2015, serán motivadas las propuestas de resolución en los procedimientos:",
+    "opciones": {
+      "a": "De responsabilidad patrimonial.",
+      "b": "De carácter sancionador.",
+      "c": "De concurrencia competitiva.",
+      "d": "De revisión de oficio."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 35.1.h) de la Ley 39/2015 exige motivar «las propuestas de resolución en los procedimientos de carácter sancionador», además de los actos que resuelvan procedimientos sancionadores o de responsabilidad patrimonial.",
+    "explicacion_opciones": {
+      "a": "En responsabilidad patrimonial el art. 35.1.h) exige motivar los actos que resuelven el procedimiento, no las propuestas de resolución.",
+      "c": "Para la concurrencia competitiva, el art. 35.2 se refiere a los actos que ponen fin al procedimiento, no a las propuestas de resolución.",
+      "d": "En la revisión de oficio se motivan los actos que la resuelven (art. 35.1.b), no las propuestas de resolución."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "35",
+        "apartado": "1.h",
+        "version_boe": "20151002"
+      }
+    ],
+    "dificultad": 2,
+    "temas": {
+      "dipucadiz_admin": [
+        "E02"
+      ],
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave b; los demás distractores contradicen el artículo; referencia correcta.",
+      "texto_comprobado": "ley39-2015 art. 35.1.h (versión 20151002)",
+      "nivel": "normal",
+      "huella": "103ebc6f8dccc31a"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E02-008",
+    "origen": "generada",
+    "enunciado": "Conforme al artículo 35.1.b) de la Ley 39/2015, serán motivados los actos que resuelvan:",
+    "opciones": {
+      "a": "Procedimientos de revisión de oficio de disposiciones o actos administrativos.",
+      "b": "Recursos administrativos.",
+      "c": "Procedimientos de arbitraje.",
+      "d": "Todas las respuestas anteriores son correctas."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 35.1.b) de la Ley 39/2015 incluye los actos que resuelvan procedimientos de revisión de oficio de disposiciones o actos administrativos, recursos administrativos y procedimientos de arbitraje, así como los que declaren su inadmisión.",
+    "explicacion_opciones": {
+      "a": "Es correcta, pero no es la única: el art. 35.1.b) también cita los recursos administrativos y el arbitraje.",
+      "b": "Es correcta, pero no es la única: el art. 35.1.b) también cita la revisión de oficio y el arbitraje.",
+      "c": "Es correcta, pero no es la única: el art. 35.1.b) también cita la revisión de oficio y los recursos administrativos."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "35",
+        "apartado": "1.b",
+        "version_boe": "20151002"
+      }
+    ],
+    "dificultad": 1,
+    "temas": {
+      "dipucadiz_admin": [
+        "E02"
+      ],
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave d; los demás distractores contradicen el artículo; referencia correcta.",
+      "texto_comprobado": "ley39-2015 art. 35.1.b (versión 20151002)",
+      "nivel": "normal",
+      "huella": "6e3b17cdc94dc4ee"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E02-009",
+    "origen": "generada",
+    "enunciado": "Un órgano de la Diputación dicta una resolución separándose del dictamen emitido por un órgano consultivo. De acuerdo con el artículo 35.1 de la Ley 39/2015, dicha resolución:",
+    "opciones": {
+      "a": "Solo debe motivarse si el dictamen tenía carácter vinculante.",
+      "b": "Debe motivarse únicamente si el interesado lo solicita por escrito en el trámite de audiencia.",
+      "c": "Debe motivarse, con sucinta referencia de hechos y fundamentos de derecho.",
+      "d": "No necesita motivación si su contenido es favorable al interesado."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 35.1.c) de la Ley 39/2015 obliga a motivar, con sucinta referencia de hechos y fundamentos de derecho, los actos que se separen del dictamen de órganos consultivos, sin distinguir el tipo de dictamen.",
+    "explicacion_opciones": {
+      "a": "El art. 35.1.c) no distingue entre dictámenes vinculantes o no: basta con que el acto se separe del dictamen.",
+      "b": "La motivación es obligatoria por ley (art. 35.1.c), no depende de que el interesado la pida.",
+      "d": "El art. 35.1.c) no exime de motivar los actos favorables: la obligación nace de separarse del dictamen."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "35",
+        "apartado": "1.c",
+        "version_boe": "20151002"
+      }
+    ],
+    "dificultad": 2,
+    "temas": {
+      "dipucadiz_admin": [
+        "E02"
+      ],
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave c; los demás distractores contradicen el artículo; referencia correcta.",
+      "texto_comprobado": "ley39-2015 art. 35.1.c (versión 20151002)",
+      "nivel": "normal",
+      "huella": "a83288ac99f7f602"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E02-010",
+    "origen": "generada",
+    "enunciado": "Según el artículo 35.1.i) de la Ley 39/2015, además de los dictados en el ejercicio de potestades discrecionales, serán motivados los actos que deban serlo en virtud de:",
+    "opciones": {
+      "a": "Disposición legal o reglamentaria expresa.",
+      "b": "Disposición legal expresa, excluidas las de rango reglamentario.",
+      "c": "Instrucción u orden de servicio del órgano jerárquicamente superior.",
+      "d": "Solicitud de cualquiera de los interesados en el procedimiento."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 35.1.i) de la Ley 39/2015 incluye los actos dictados en ejercicio de potestades discrecionales y «los que deban serlo en virtud de disposición legal o reglamentaria expresa».",
+    "explicacion_opciones": {
+      "b": "El art. 35.1.i) incluye expresamente también las disposiciones reglamentarias: «disposición legal o reglamentaria expresa».",
+      "c": "El art. 35.1.i) habla de disposición legal o reglamentaria, no de instrucciones u órdenes de servicio.",
+      "d": "La petición de un interesado no aparece en el art. 35.1.i), que remite a disposición legal o reglamentaria expresa."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "35",
+        "apartado": "1.i",
+        "version_boe": "20151002"
+      }
+    ],
+    "dificultad": 1,
+    "temas": {
+      "dipucadiz_admin": [
+        "E02"
+      ],
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave a; los demás distractores contradicen el artículo; referencia correcta.",
+      "texto_comprobado": "ley39-2015 art. 35.1.i (versión 20151002)",
+      "nivel": "normal",
+      "huella": "ef70032012cf2a4f"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E02-011",
+    "origen": "generada",
+    "enunciado": "De conformidad con el artículo 35.2 de la Ley 39/2015, la motivación de los actos que pongan fin a los procedimientos de concurrencia competitiva se realizará:",
+    "opciones": {
+      "a": "Siempre con sucinta referencia de hechos y fundamentos de derecho, con independencia de lo que digan sus convocatorias.",
+      "b": "Mediante informe del órgano colegiado de valoración, que deberá publicarse en el diario oficial correspondiente.",
+      "c": "De conformidad con lo que dispongan las normas que regulen sus convocatorias.",
+      "d": "Únicamente respecto de los solicitantes cuya petición sea desestimada."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 35.2 de la Ley 39/2015 dispone que la motivación de los actos que pongan fin a los procedimientos selectivos y de concurrencia competitiva se realizará de conformidad con lo que dispongan las normas que regulen sus convocatorias, quedando acreditados en todo caso los fundamentos de la resolución.",
+    "explicacion_opciones": {
+      "a": "El art. 35.2 remite precisamente a las normas que regulen las convocatorias, no prescinde de ellas.",
+      "b": "El art. 35.2 no exige un informe del órgano de valoración publicado en diario oficial; remite a las normas de la convocatoria.",
+      "d": "El art. 35.2 no limita la motivación a los desestimados; exige acreditar en todo caso los fundamentos de la resolución."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "35",
+        "apartado": "2",
+        "version_boe": "20151002"
+      }
+    ],
+    "dificultad": 2,
+    "temas": {
+      "dipucadiz_admin": [
+        "E02"
+      ],
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave c; los demás distractores contradicen el artículo; referencia correcta.",
+      "texto_comprobado": "ley39-2015 art. 35.2 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "42964ec8ca2edab0"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E02-012",
+    "origen": "generada",
+    "enunciado": "Según el artículo 35.1 de la Ley 39/2015, la motivación de los actos administrativos que la requieren se hará:",
+    "opciones": {
+      "a": "Con referencia detallada de hechos, fundamentos de derecho y pruebas practicadas.",
+      "b": "Con sucinta referencia de hechos y fundamentos de derecho.",
+      "c": "Con referencia exclusiva a los fundamentos de derecho aplicables.",
+      "d": "Con sucinta referencia a los informes que obren en el expediente."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 35.1 de la Ley 39/2015 exige que los actos enumerados se motiven «con sucinta referencia de hechos y fundamentos de derecho».",
+    "explicacion_opciones": {
+      "a": "La ley pide una referencia sucinta, no detallada, y no menciona las pruebas practicadas (art. 35.1).",
+      "c": "La motivación incluye también los hechos, no solo los fundamentos de derecho (art. 35.1).",
+      "d": "El art. 35.1 habla de hechos y fundamentos de derecho, no de referencia a informes del expediente."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "35",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "dificultad": 1,
+    "temas": {
+      "dipucadiz_admin": [
+        "E02"
+      ],
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave b; los demás distractores contradicen el artículo; referencia correcta.",
+      "texto_comprobado": "ley39-2015 art. 35.1 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "6ec263dea8af2aa5"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E02-013",
+    "origen": "generada",
+    "enunciado": "Durante la instrucción de un procedimiento tramitado por un ayuntamiento, el instructor acuerda no admitir una prueba testifical propuesta por el interesado. Según el artículo 35.1 de la Ley 39/2015, ese acto:",
+    "opciones": {
+      "a": "No requiere motivación, por tratarse de un acto de trámite.",
+      "b": "Solo requiere motivación si el procedimiento tiene carácter sancionador.",
+      "c": "Solo requiere motivación si la prueba se propuso en el escrito de iniciación.",
+      "d": "Debe motivarse, por ser un acto que rechaza pruebas propuestas por los interesados."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 35.1.f) de la Ley 39/2015 obliga a motivar «los actos que rechacen pruebas propuestas por los interesados», con independencia del tipo de procedimiento.",
+    "explicacion_opciones": {
+      "a": "El art. 35.1.f) exige motivar el rechazo de pruebas aunque se produzca durante la instrucción.",
+      "b": "El art. 35.1.f) no limita esta obligación a los procedimientos sancionadores.",
+      "c": "El art. 35.1.f) no distingue según el momento en que se propuso la prueba."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "35",
+        "apartado": "1.f",
+        "version_boe": "20151002"
+      }
+    ],
+    "dificultad": 3,
+    "temas": {
+      "dipucadiz_admin": [
+        "E02"
+      ],
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave d; los demás distractores contradicen el artículo; referencia correcta.",
+      "texto_comprobado": "ley39-2015 art. 35.1.f (versión 20151002)",
+      "nivel": "normal",
+      "huella": "7e1cc962d86e59c4"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E02-014",
+    "origen": "generada",
+    "enunciado": "Según el artículo 36.1 de la Ley 39/2015, los actos administrativos se producirán por escrito a través de medios electrónicos, a menos que:",
+    "opciones": {
+      "a": "El interesado no esté obligado a relacionarse electrónicamente con la Administración.",
+      "b": "Su naturaleza exija otra forma más adecuada de expresión y constancia.",
+      "c": "Se trate de actos de trámite que no pongan fin al procedimiento.",
+      "d": "El órgano que los dicte tenga carácter colegiado."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 36.1 de la Ley 39/2015 establece la forma escrita y electrónica «a menos que su naturaleza exija otra forma más adecuada de expresión y constancia».",
+    "explicacion_opciones": {
+      "a": "La única excepción del art. 36.1 es la naturaleza del acto; no depende de si el interesado está obligado a relacionarse electrónicamente.",
+      "c": "El art. 36.1 no excluye los actos de trámite; la excepción es que su naturaleza exija otra forma.",
+      "d": "El carácter colegiado del órgano no es una excepción prevista en el art. 36.1."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "36",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "dificultad": 1,
+    "temas": {
+      "dipucadiz_admin": [
+        "E02"
+      ],
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave b; los demás distractores contradicen el artículo; referencia correcta.",
+      "texto_comprobado": "ley39-2015 art. 36.1 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "17dd1708ed042d19"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E02-015",
+    "origen": "generada",
+    "enunciado": "Conforme al artículo 36.2 de la Ley 39/2015, cuando los órganos administrativos ejerzan su competencia de forma verbal, la constancia escrita del acto, cuando sea necesaria, se efectuará y firmará por:",
+    "opciones": {
+      "a": "El titular del órgano que ejerció verbalmente la competencia.",
+      "b": "El secretario del órgano, con el visto bueno de su titular.",
+      "c": "El titular del órgano inferior o funcionario que la reciba oralmente.",
+      "d": "El titular del órgano superior jerárquico de aquel que dictó verbalmente el acto."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 36.2 de la Ley 39/2015 atribuye la constancia escrita al «titular del órgano inferior o funcionario que la reciba oralmente», que expresará en la comunicación la autoridad de la que procede.",
+    "explicacion_opciones": {
+      "a": "No la firma quien ejerció la competencia, sino el órgano inferior o funcionario que la recibe oralmente (art. 36.2).",
+      "b": "El art. 36.2 no atribuye esta función al secretario ni exige visto bueno.",
+      "d": "El art. 36.2 se refiere al órgano inferior que recibe la orden, no al superior jerárquico."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "36",
+        "apartado": "2",
+        "version_boe": "20151002"
+      }
+    ],
+    "dificultad": 2,
+    "temas": {
+      "dipucadiz_admin": [
+        "E02"
+      ],
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave c; los demás distractores contradicen el artículo; referencia correcta.",
+      "texto_comprobado": "ley39-2015 art. 36.2 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "7a6de2602c7815a4"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E02-016",
+    "origen": "generada",
+    "enunciado": "Según el artículo 36.2 de la Ley 39/2015, si se tratara de resoluciones dictadas de forma verbal:",
+    "opciones": {
+      "a": "Deberán ser ratificadas por escrito por el órgano superior en el plazo de diez días.",
+      "b": "Carecerán de eficacia hasta que el Pleno de la Corporación tome conocimiento de ellas.",
+      "c": "El funcionario que las reciba deberá elevarlas al órgano superior para su revisión.",
+      "d": "El titular de la competencia deberá autorizar una relación de las que haya dictado de esa forma, con expresión de su contenido."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 36.2 de la Ley 39/2015 dispone que, si se tratara de resoluciones, el titular de la competencia deberá autorizar una relación de las que haya dictado de forma verbal, con expresión de su contenido.",
+    "explicacion_opciones": {
+      "a": "El art. 36.2 no exige ratificación por el órgano superior ni fija un plazo de diez días.",
+      "b": "El art. 36.2 no condiciona la eficacia a la toma de conocimiento del Pleno.",
+      "c": "El art. 36.2 no prevé la elevación para revisión; exige que el titular de la competencia autorice una relación de esas resoluciones."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "36",
+        "apartado": "2",
+        "version_boe": "20151002"
+      }
+    ],
+    "dificultad": 2,
+    "temas": {
+      "dipucadiz_admin": [
+        "E02"
+      ],
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave d; los demás distractores contradicen el artículo; referencia correcta.",
+      "texto_comprobado": "ley39-2015 art. 36.2 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "4d7c87423003bcc2"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E02-017",
+    "origen": "generada",
+    "enunciado": "De acuerdo con el artículo 36.3 de la Ley 39/2015, cuando deba dictarse una serie de actos administrativos de la misma naturaleza:",
+    "opciones": {
+      "a": "Podrán refundirse en un único acto, acordado por el órgano competente, que especificará las circunstancias que individualicen los efectos para cada interesado.",
+      "b": "Deberán refundirse obligatoriamente en un único acto, acordado por el órgano competente, en el que se identifique a cada uno de los interesados.",
+      "c": "Podrán refundirse en un único acto solo si todos los interesados prestan su conformidad.",
+      "d": "Podrán refundirse en un único acto, que no necesitará individualizar sus efectos para cada interesado."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 36.3 de la Ley 39/2015 permite («podrán») refundirlos en un único acto, acordado por el órgano competente, que especificará las personas u otras circunstancias que individualicen los efectos del acto para cada interesado.",
+    "explicacion_opciones": {
+      "b": "La refundición es potestativa («podrán refundirse»), no obligatoria (art. 36.3).",
+      "c": "El art. 36.3 no exige la conformidad de los interesados.",
+      "d": "El acto único debe especificar las personas u otras circunstancias que individualicen los efectos para cada interesado (art. 36.3)."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "36",
+        "apartado": "3",
+        "version_boe": "20151002"
+      }
+    ],
+    "dificultad": 2,
+    "temas": {
+      "dipucadiz_admin": [
+        "E02"
+      ],
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave a; los demás distractores contradicen el artículo; referencia correcta.",
+      "texto_comprobado": "ley39-2015 art. 36.3 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "3db653627ba15e1a"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E02-018",
+    "origen": "generada",
+    "enunciado": "El artículo 36.3 de la Ley 39/2015, al permitir refundir en un único acto una serie de actos administrativos de la misma naturaleza, menciona como ejemplos:",
+    "opciones": {
+      "a": "Sanciones, multas o requerimientos.",
+      "b": "Nombramientos, concesiones o licencias.",
+      "c": "Informes, dictámenes o propuestas.",
+      "d": "Ninguna de las anteriores, ya que el precepto no cita ejemplos."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 36.3 de la Ley 39/2015 cita literalmente «nombramientos, concesiones o licencias» como ejemplos de actos de la misma naturaleza que pueden refundirse.",
+    "explicacion_opciones": {
+      "a": "Los ejemplos del art. 36.3 son nombramientos, concesiones o licencias, no sanciones ni requerimientos.",
+      "c": "Los ejemplos del art. 36.3 son nombramientos, concesiones o licencias, no informes ni dictámenes.",
+      "d": "El art. 36.3 sí cita ejemplos: «tales como nombramientos, concesiones o licencias»."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "36",
+        "apartado": "3",
+        "version_boe": "20151002"
+      }
+    ],
+    "dificultad": 1,
+    "temas": {
+      "dipucadiz_admin": [
+        "E02"
+      ],
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave b; los demás distractores contradicen el artículo; referencia correcta.",
+      "texto_comprobado": "ley39-2015 art. 36.3 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "471e9754cb5d00c7"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E02-019",
+    "origen": "generada",
+    "enunciado": "Según el artículo 35.1 de la Ley 39/2015, deberán ser motivados:",
+    "opciones": {
+      "a": "Los actos que resuelvan procedimientos de responsabilidad patrimonial.",
+      "b": "Los actos que declaren la inadmisión de recursos administrativos.",
+      "c": "Las respuestas a) y b) son correctas.",
+      "d": "Solo los actos que resuelvan recursos administrativos, no los que los inadmitan."
+    },
+    "correcta": "c",
+    "explicacion": "Ambos supuestos figuran en el art. 35.1 de la Ley 39/2015: la letra h) incluye los actos que resuelvan procedimientos de responsabilidad patrimonial y la letra b) los que declaren la inadmisión de recursos administrativos.",
+    "explicacion_opciones": {
+      "a": "Es correcta, pero también lo es b): el art. 35.1.b) incluye los actos que declaren la inadmisión de recursos.",
+      "b": "Es correcta, pero también lo es a): el art. 35.1.h) incluye los actos que resuelvan procedimientos de responsabilidad patrimonial.",
+      "d": "El art. 35.1.b) incluye expresamente los actos que declaren la inadmisión de los recursos."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "35",
+        "apartado": "1.b",
+        "version_boe": "20151002"
+      },
+      {
+        "norma": "ley39-2015",
+        "articulo": "35",
+        "apartado": "1.h",
+        "version_boe": "20151002"
+      }
+    ],
+    "dificultad": 2,
+    "temas": {
+      "dipucadiz_admin": [
+        "E02"
+      ],
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave c; los demás distractores contradicen el artículo; referencia correcta.",
+      "texto_comprobado": "ley39-2015 art. 35.1.b (versión 20151002); ley39-2015 art. 35.1.h (versión 20151002)",
+      "nivel": "normal",
+      "huella": "52c5e52da8a2a84a"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E02-020",
+    "origen": "generada",
+    "enunciado": "Una Diputación resuelve una solicitud apartándose del criterio que había seguido en expedientes anteriores sustancialmente iguales. Según el artículo 35.1 de la Ley 39/2015:",
+    "opciones": {
+      "a": "Solo podrá hacerlo previa revisión de oficio de los actos dictados con el criterio anterior.",
+      "b": "No podrá separarse del criterio precedente en ningún caso.",
+      "c": "No necesita motivar el acto si se dicta en ejercicio de potestades regladas.",
+      "d": "El acto deberá motivarse con sucinta referencia de hechos y fundamentos de derecho."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 35.1.c) de la Ley 39/2015 obliga a motivar los actos que se separen del criterio seguido en actuaciones precedentes, lo que presupone que la Administración puede apartarse de él motivándolo.",
+    "explicacion_opciones": {
+      "a": "El art. 35.1.c) no exige revisar de oficio los actos anteriores; solo exige motivar el nuevo acto.",
+      "b": "La ley admite separarse del criterio precedente, siempre que se motive (art. 35.1.c).",
+      "c": "El art. 35.1.c) no distingue entre potestades regladas o discrecionales: separarse del criterio precedente obliga a motivar."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "35",
+        "apartado": "1.c",
+        "version_boe": "20151002"
+      }
+    ],
+    "dificultad": 3,
+    "temas": {
+      "dipucadiz_admin": [
+        "E02"
+      ],
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave d; los demás distractores contradicen el artículo; referencia correcta.",
+      "texto_comprobado": "ley39-2015 art. 35.1.c (versión 20151002)",
+      "nivel": "normal",
+      "huella": "5b422c49f7d10aa6"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  }
+]

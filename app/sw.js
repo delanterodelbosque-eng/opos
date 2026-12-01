@@ -1,5 +1,5 @@
 // Service worker: la app funciona sin conexión. Interfaz: caché primero; datos: red primero.
-const VERSION = "opos-v9";
+const VERSION = "opos-v10";
 const APP = ["./", "index.html", "css/app.css", "manifest.webmanifest", "icono.svg",
   ...["app", "ui", "util", "fsrs", "puntuacion", "maestria", "rpg", "misiones", "liga", "recordatorios", "estado", "sesion", "articulos", "vistas", "juego", "audio", "papel", "oposicion", "mazmorra"].map((m) => `js/${m}.js`)];
 

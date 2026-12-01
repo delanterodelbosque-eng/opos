@@ -1,0 +1,1043 @@
+[
+  {
+    "id": "GEN-dipucadiz_admin-E10-001",
+    "origen": "generada",
+    "enunciado": "Conforme al artículo 98.1 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, ¿cuál de las siguientes circunstancias impide que un acto administrativo sea inmediatamente ejecutivo?",
+    "opciones": {
+      "a": "Que el interesado haya formulado alegaciones durante el trámite de audiencia.",
+      "b": "Que el acto no haya sido publicado en el diario oficial correspondiente.",
+      "c": "Que el acto necesite aprobación o autorización superior.",
+      "d": "Que se trate de una resolución sancionadora contra la que solo quepa recurso contencioso-administrativo."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 98.1.d) de la Ley 39/2015 exceptúa de la ejecutividad inmediata los actos que necesiten aprobación o autorización superior.",
+    "explicacion_opciones": {
+      "a": "Formular alegaciones no figura entre las excepciones del art. 98.1 Ley 39/2015.",
+      "b": "La falta de publicación no aparece entre los supuestos del art. 98.1 Ley 39/2015.",
+      "d": "El art. 98.1.b) se refiere a resoluciones sancionadoras contra las que quepa algún recurso en vía administrativa, no solo el contencioso."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "98",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E10"
+      ],
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente; coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "ley39-2015 art. 98.1 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "8a8449b6b005a55c"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E10-002",
+    "origen": "generada",
+    "enunciado": "La Diputación dicta una resolución sancionadora que impone una multa a una empresa. La resolución no agota la vía administrativa y contra ella cabe recurso de alzada. De acuerdo con el artículo 98.1 de la Ley 39/2015, esa resolución:",
+    "opciones": {
+      "a": "No es inmediatamente ejecutiva mientras quepa contra ella ese recurso en vía administrativa.",
+      "b": "Es inmediatamente ejecutiva desde el día siguiente al de su notificación a la empresa sancionada.",
+      "c": "Es inmediatamente ejecutiva, salvo que la empresa solicite expresamente la suspensión.",
+      "d": "Solo podrá ejecutarse una vez obtenida la autorización judicial."
+    },
+    "correcta": "a",
+    "explicacion": "Según el art. 98.1.b) de la Ley 39/2015, no son inmediatamente ejecutivas las resoluciones de un procedimiento sancionador contra las que quepa algún recurso en vía administrativa, incluido el potestativo de reposición. Como cabe recurso de alzada, la sanción no es aún ejecutiva.",
+    "explicacion_opciones": {
+      "b": "El art. 98.1.b) Ley 39/2015 excluye la ejecutividad inmediata de las sanciones recurribles en vía administrativa.",
+      "c": "No depende de que se pida la suspensión: basta con que quepa recurso en vía administrativa (art. 98.1.b) Ley 39/2015).",
+      "d": "El art. 98.1 no exige autorización judicial; la ejecutividad decae porque cabe recurso administrativo."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "98",
+        "apartado": "1.b",
+        "version_boe": "20151002"
+      }
+    ],
+    "dificultad": 3,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E10"
+      ],
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente; coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "ley39-2015 art. 98.1.b (versión 20151002)",
+      "nivel": "normal",
+      "huella": "f84e8ad2bbe8659c"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E10-003",
+    "origen": "generada",
+    "enunciado": "Según el artículo 98.2 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, ¿cuál de los siguientes NO figura entre los medios electrónicos de pago previstos para abonar a la Hacienda pública una sanción pecuniaria?",
+    "opciones": {
+      "a": "Tarjeta de crédito y débito.",
+      "b": "Transferencia bancaria.",
+      "c": "Domiciliación bancaria.",
+      "d": "Giro postal."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 98.2 de la Ley 39/2015 enumera la tarjeta de crédito y débito, la transferencia bancaria, la domiciliación bancaria y cualesquiera otros que autorice el órgano competente en materia de Hacienda Pública. El giro postal no aparece.",
+    "explicacion_opciones": {
+      "a": "La tarjeta de crédito y débito figura en el art. 98.2.a) Ley 39/2015.",
+      "b": "La transferencia bancaria figura en el art. 98.2.b) Ley 39/2015.",
+      "c": "La domiciliación bancaria figura en el art. 98.2.c) Ley 39/2015."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "98",
+        "apartado": "2",
+        "version_boe": "20151002"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E10"
+      ],
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente; coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "ley39-2015 art. 98.2 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "b1f44de23fa13d77"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E10-004",
+    "origen": "generada",
+    "enunciado": "De acuerdo con la Ley 39/2015, cuando de una resolución administrativa nazca una obligación de pago derivada de una multa que haya de abonarse a la Hacienda pública, el pago se efectuará:",
+    "opciones": {
+      "a": "En metálico y en la caja del órgano que dictó la resolución.",
+      "b": "Preferentemente por medios electrónicos, salvo que se justifique la imposibilidad de hacerlo.",
+      "c": "Exclusivamente por medios electrónicos, sin excepción alguna.",
+      "d": "Por el medio que elija libremente el órgano instructor del procedimiento."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 98.2 de la Ley 39/2015 dispone que el pago «se efectuará preferentemente, salvo que se justifique la imposibilidad de hacerlo», por alguno de los medios electrónicos que enumera.",
+    "explicacion_opciones": {
+      "a": "La ley prioriza los medios electrónicos, no el pago en metálico (art. 98.2 Ley 39/2015).",
+      "c": "No es exclusivo: cabe otra forma si se justifica la imposibilidad (art. 98.2 Ley 39/2015).",
+      "d": "No lo elige el instructor; la ley fija la preferencia por medios electrónicos (art. 98.2 Ley 39/2015)."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "98",
+        "apartado": "2",
+        "version_boe": "20151002"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E10"
+      ],
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente; coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "ley39-2015 art. 98.2 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "d60c81d2a9ecbdf0"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E10-005",
+    "origen": "generada",
+    "enunciado": "Según el artículo 97.1 de la Ley 39/2015, las Administraciones Públicas no iniciarán ninguna actuación material de ejecución de resoluciones que limite derechos de los particulares sin que previamente:",
+    "opciones": {
+      "a": "Se haya notificado la resolución con diez días de antelación.",
+      "b": "La resolución haya adquirido firmeza en vía administrativa.",
+      "c": "Haya sido adoptada la resolución que le sirva de fundamento jurídico.",
+      "d": "Se haya obtenido la correspondiente autorización del órgano judicial competente."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 97.1 de la Ley 39/2015 exige que previamente haya sido adoptada la resolución que sirva de fundamento jurídico a la actuación material.",
+    "explicacion_opciones": {
+      "a": "El art. 97 no fija antelación alguna de diez días.",
+      "b": "El art. 97.1 no exige firmeza, sino la adopción previa de la resolución que sirva de fundamento.",
+      "d": "El art. 97.1 no exige autorización judicial; la judicial solo aparece para entrar en domicilio sin consentimiento (art. 100.3)."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "97",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E10"
+      ],
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente; coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "ley39-2015 art. 97.1 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "0c42e0a097a13c5c"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E10-006",
+    "origen": "generada",
+    "enunciado": "De acuerdo con el artículo 97.2 de la Ley 39/2015, ¿quién está obligado a notificar al particular interesado la resolución que autorice la actuación administrativa?",
+    "opciones": {
+      "a": "El órgano que ordene el acto de ejecución material de resoluciones.",
+      "b": "El superior jerárquico del órgano que dictó la resolución que se ejecuta.",
+      "c": "El Secretario de la entidad, como fedatario público.",
+      "d": "El agente o funcionario que practique materialmente la ejecución."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 97.2 de la Ley 39/2015 dispone que «el órgano que ordene un acto de ejecución material de resoluciones estará obligado a notificar al particular interesado la resolución que autorice la actuación administrativa».",
+    "explicacion_opciones": {
+      "b": "El art. 97.2 Ley 39/2015 atribuye la obligación al órgano que ordena la ejecución, no a su superior.",
+      "c": "El art. 97.2 Ley 39/2015 no menciona al Secretario.",
+      "d": "La obligación es del órgano que ordena la ejecución, no de quien la practica (art. 97.2 Ley 39/2015)."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "97",
+        "apartado": "2",
+        "version_boe": "20151002"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E10"
+      ],
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente; coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "ley39-2015 art. 97.2 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "d79af62daf25a3d4"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E10-007",
+    "origen": "generada",
+    "enunciado": "Conforme al artículo 99 de la Ley 39/2015, las Administraciones Públicas, a través de sus órganos competentes, podrán proceder a la ejecución forzosa de los actos administrativos:",
+    "opciones": {
+      "a": "Previa audiencia del interesado por un plazo de diez días.",
+      "b": "Previo apercibimiento, salvo que se suspenda la ejecución de acuerdo con la Ley o la Constitución o la Ley exijan la intervención de un órgano judicial.",
+      "c": "Sin apercibimiento previo, cuando el acto sea firme en vía administrativa.",
+      "d": "Ninguna de las anteriores es correcta."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 99 de la Ley 39/2015 permite la ejecución forzosa «previo apercibimiento», salvo cuando se suspenda la ejecución de acuerdo con la Ley o cuando la Constitución o la Ley exijan la intervención de un órgano judicial.",
+    "explicacion_opciones": {
+      "a": "El art. 99 Ley 39/2015 exige apercibimiento previo, no una audiencia de diez días.",
+      "c": "El apercibimiento previo es requisito del art. 99 Ley 39/2015 con independencia de la firmeza.",
+      "d": "La opción b) reproduce el art. 99 Ley 39/2015."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "99",
+        "version_boe": "20151002"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E10"
+      ],
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente; coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "ley39-2015 art. 99 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "a63a46d7869b4390"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E10-008",
+    "origen": "generada",
+    "enunciado": "Según el artículo 99 de la Ley 39/2015, queda excluida la ejecución forzosa de un acto administrativo por la propia Administración cuando:",
+    "opciones": {
+      "a": "El obligado manifieste por escrito su disconformidad con el acto.",
+      "b": "El acto haya sido dictado por un órgano colegiado.",
+      "c": "Haya transcurrido más de un mes desde la notificación del acto.",
+      "d": "Se haya suspendido la ejecución de acuerdo con la Ley."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 99 de la Ley 39/2015 exceptúa la ejecución forzosa «en los supuestos en que se suspenda la ejecución de acuerdo con la Ley» o cuando la Constitución o la Ley exijan la intervención de un órgano judicial.",
+    "explicacion_opciones": {
+      "a": "La disconformidad del obligado no figura entre las excepciones del art. 99 Ley 39/2015.",
+      "b": "La naturaleza colegiada del órgano no impide la ejecución forzosa (art. 99 Ley 39/2015).",
+      "c": "El art. 99 Ley 39/2015 no establece ningún plazo de un mes que impida la ejecución."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "99",
+        "version_boe": "20151002"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E10"
+      ],
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente; coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "ley39-2015 art. 99 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "6825eea247f1363b"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E10-009",
+    "origen": "generada",
+    "enunciado": "¿Cuál de los siguientes figura entre los medios de ejecución forzosa enumerados en el artículo 100.1 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas?",
+    "opciones": {
+      "a": "El embargo preventivo de cuentas.",
+      "b": "La compulsión sobre los bienes.",
+      "c": "La multa coercitiva.",
+      "d": "La sanción accesoria de inhabilitación."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 100.1 de la Ley 39/2015 enumera como medios de ejecución forzosa el apremio sobre el patrimonio, la ejecución subsidiaria, la multa coercitiva y la compulsión sobre las personas.",
+    "explicacion_opciones": {
+      "a": "El embargo preventivo no es uno de los cuatro medios del art. 100.1 Ley 39/2015.",
+      "b": "La ley habla de compulsión sobre las personas, no sobre los bienes (art. 100.1.d) Ley 39/2015).",
+      "d": "Las sanciones no son medios de ejecución forzosa (art. 100.1 Ley 39/2015)."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "100",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E10"
+      ],
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente; coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "ley39-2015 art. 100.1 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "c4cdf7119a709c2c"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E10-010",
+    "origen": "generada",
+    "enunciado": "Si para la ejecución forzosa de un acto fuese necesario entrar en el domicilio del afectado, el artículo 100.3 de la Ley 39/2015 exige que las Administraciones Públicas:",
+    "opciones": {
+      "a": "Obtengan en todo caso autorización judicial, aunque el afectado haya consentido expresamente la entrada.",
+      "b": "Obtengan la autorización del órgano superior jerárquico del que ordenó la ejecución.",
+      "c": "Aperciban al afectado con al menos cuarenta y ocho horas de antelación.",
+      "d": "Obtengan el consentimiento del afectado o, en su defecto, la oportuna autorización judicial."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 100.3 de la Ley 39/2015 exige obtener «el consentimiento del mismo o, en su defecto, la oportuna autorización judicial».",
+    "explicacion_opciones": {
+      "a": "La autorización judicial solo es necesaria en defecto de consentimiento (art. 100.3 Ley 39/2015).",
+      "b": "El art. 100.3 Ley 39/2015 no prevé autorización del superior jerárquico.",
+      "c": "El art. 100.3 Ley 39/2015 no fija un plazo de 48 horas, sino consentimiento o autorización judicial."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "100",
+        "apartado": "3",
+        "version_boe": "20151002"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E10"
+      ],
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente; coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "ley39-2015 art. 100.3 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "84a8e7093784a760"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E10-011",
+    "origen": "generada",
+    "enunciado": "Según el artículo 101 de la Ley 39/2015, si en virtud de acto administrativo hubiera de satisfacerse cantidad líquida, se seguirá:",
+    "opciones": {
+      "a": "El procedimiento de ejecución subsidiaria, a costa del obligado.",
+      "b": "El procedimiento previsto en las normas reguladoras del procedimiento de apremio.",
+      "c": "La imposición de multas coercitivas reiteradas hasta el pago.",
+      "d": "El procedimiento monitorio ante la jurisdicción civil competente para el cobro de la deuda."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 101.1 de la Ley 39/2015 dispone que, si hubiera de satisfacerse cantidad líquida, «se seguirá el procedimiento previsto en las normas reguladoras del procedimiento de apremio».",
+    "explicacion_opciones": {
+      "a": "La ejecución subsidiaria se aplica a actos no personalísimos realizables por un tercero (art. 102), no al cobro de cantidades.",
+      "c": "Para cantidades líquidas el art. 101.1 Ley 39/2015 remite al apremio, no a las multas coercitivas.",
+      "d": "La Administración no acude a la vía civil: sigue el procedimiento de apremio (art. 101.1 Ley 39/2015)."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "101",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E10"
+      ],
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente; coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "ley39-2015 art. 101.1 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "573ce15d57a6365a"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E10-012",
+    "origen": "generada",
+    "enunciado": "De acuerdo con el artículo 101.2 de la Ley 39/2015, en el apremio sobre el patrimonio no podrá imponerse a los administrados una obligación pecuniaria que no estuviese establecida con arreglo a:",
+    "opciones": {
+      "a": "Una norma de rango legal.",
+      "b": "Una ordenanza fiscal.",
+      "c": "Una disposición reglamentaria.",
+      "d": "Un acuerdo del Pleno de la corporación."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 101.2 de la Ley 39/2015 establece que no podrá imponerse una obligación pecuniaria «que no estuviese establecida con arreglo a una norma de rango legal».",
+    "explicacion_opciones": {
+      "b": "Una ordenanza no es norma de rango legal, que es lo que exige el art. 101.2 Ley 39/2015.",
+      "c": "El art. 101.2 Ley 39/2015 exige rango legal, no basta un reglamento.",
+      "d": "Un acuerdo plenario no es norma de rango legal (art. 101.2 Ley 39/2015)."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "101",
+        "apartado": "2",
+        "version_boe": "20151002"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E10"
+      ],
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente; coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "ley39-2015 art. 101.2 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "2d1fd4c5ad82f358"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E10-013",
+    "origen": "generada",
+    "enunciado": "En la ejecución subsidiaria, según el artículo 102 de la Ley 39/2015, el importe de los gastos, daños y perjuicios:",
+    "opciones": {
+      "a": "Solo podrá exigirse una vez concluida la ejecución y liquidada definitivamente.",
+      "b": "Será asumido por la Administración, sin repercusión al obligado.",
+      "c": "Podrá liquidarse de forma provisional y realizarse antes de la ejecución, a reserva de la liquidación definitiva.",
+      "d": "Deberá reclamarse ante la jurisdicción civil mediante el oportuno juicio declarativo."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 102.4 de la Ley 39/2015 permite que el importe se liquide de forma provisional y se realice antes de la ejecución, a reserva de la liquidación definitiva; y el art. 102.3 remite para su exigencia al procedimiento de apremio del art. 101.",
+    "explicacion_opciones": {
+      "a": "El art. 102.4 Ley 39/2015 permite liquidarlo provisionalmente y cobrarlo antes de ejecutar.",
+      "b": "La ejecución subsidiaria se realiza a costa del obligado (art. 102.2 Ley 39/2015).",
+      "d": "El importe se exige conforme al art. 101 (apremio), no por vía civil (art. 102.3 Ley 39/2015)."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "102",
+        "apartado": "4",
+        "version_boe": "20151002"
+      },
+      {
+        "norma": "ley39-2015",
+        "articulo": "102",
+        "apartado": "3",
+        "version_boe": "20151002"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E10"
+      ],
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente; coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "ley39-2015 art. 102.4 (versión 20151002); ley39-2015 art. 102.3 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "6d24001512cce816"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E10-014",
+    "origen": "generada",
+    "enunciado": "Un ayuntamiento ordena al propietario de un solar su limpieza en un plazo determinado. Vencido el plazo sin que lo haga, y previo apercibimiento, el ayuntamiento encarga los trabajos a una empresa y repercute el coste al propietario. ¿Qué medio de ejecución forzosa está utilizando?",
+    "opciones": {
+      "a": "El apremio sobre el patrimonio.",
+      "b": "La ejecución subsidiaria.",
+      "c": "La multa coercitiva.",
+      "d": "La compulsión sobre las personas."
+    },
+    "correcta": "b",
+    "explicacion": "La limpieza del solar no es un acto personalísimo y puede realizarla un sujeto distinto del obligado, por lo que procede la ejecución subsidiaria (art. 102.1 de la Ley 39/2015). La Administración la realiza por sí o a través de las personas que determine, a costa del obligado (art. 102.2).",
+    "explicacion_opciones": {
+      "a": "El apremio procede cuando ha de satisfacerse cantidad líquida (art. 101.1), no para realizar los trabajos ordenados.",
+      "c": "La multa coercitiva presiona al obligado para que cumpla; aquí la Administración realiza ella misma el acto a su costa (art. 102.2).",
+      "d": "La compulsión se dirige a obligaciones personalísimas de no hacer o soportar (art. 104.1 Ley 39/2015)."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "102",
+        "apartado": "1",
+        "version_boe": "20151002"
+      },
+      {
+        "norma": "ley39-2015",
+        "articulo": "102",
+        "apartado": "2",
+        "version_boe": "20151002"
+      }
+    ],
+    "dificultad": 3,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E10"
+      ],
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente; coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "ley39-2015 art. 102.1 (versión 20151002); ley39-2015 art. 102.2 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "ee86cec4c7b60598"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E10-015",
+    "origen": "generada",
+    "enunciado": "Según el artículo 103.1 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, las Administraciones Públicas pueden imponer multas coercitivas para la ejecución de:",
+    "opciones": {
+      "a": "Actos personalísimos en que proceda la compulsión directa sobre la persona del obligado.",
+      "b": "Actos cuyo contenido sea exclusivamente el pago de una cantidad líquida.",
+      "c": "Resoluciones sancionadoras contra las que quepa recurso en vía administrativa.",
+      "d": "Actos cuya ejecución pueda el obligado encargar a otra persona."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 103.1.c) de la Ley 39/2015 incluye los «actos cuya ejecución pueda el obligado encargar a otra persona». También los actos personalísimos en que no proceda la compulsión directa y aquellos en que, procediendo, la Administración no la estime conveniente.",
+    "explicacion_opciones": {
+      "a": "El art. 103.1.a) se refiere a actos personalísimos en que NO proceda la compulsión directa.",
+      "b": "Para cantidades líquidas el art. 101.1 Ley 39/2015 prevé el apremio sobre el patrimonio.",
+      "c": "Esas resoluciones ni siquiera son inmediatamente ejecutivas (art. 98.1.b) Ley 39/2015)."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "103",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E10"
+      ],
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente; coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "ley39-2015 art. 103.1 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "2c1538da49083a1b"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E10-016",
+    "origen": "generada",
+    "enunciado": "De acuerdo con el artículo 103.1 de la Ley 39/2015, las multas coercitivas podrán imponerse:",
+    "opciones": {
+      "a": "Cuando lo acuerde el órgano competente, aunque ninguna ley lo prevea expresamente.",
+      "b": "Cuando así lo autoricen las Leyes, y en la forma y cuantía que éstas determinen.",
+      "c": "Cuando lo prevea una ordenanza, que fijará su cuantía máxima.",
+      "d": "Una sola vez por cada acto cuya ejecución se pretenda."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 103.1 de la Ley 39/2015 permite imponer multas coercitivas «cuando así lo autoricen las Leyes, y en la forma y cuantía que éstas determinen», reiteradas por lapsos de tiempo suficientes para cumplir lo ordenado.",
+    "explicacion_opciones": {
+      "a": "Es imprescindible la autorización legal (art. 103.1 Ley 39/2015).",
+      "c": "El art. 103.1 Ley 39/2015 exige que lo autoricen las Leyes, no una ordenanza.",
+      "d": "Pueden reiterarse por lapsos de tiempo suficientes para cumplir lo ordenado (art. 103.1 Ley 39/2015)."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "103",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E10"
+      ],
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente; coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "ley39-2015 art. 103.1 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "6b88b66d7705d406"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E10-017",
+    "origen": "generada",
+    "enunciado": "Según el artículo 104.2 de la Ley 39/2015, si tratándose de obligaciones personalísimas de hacer no se realizase la prestación:",
+    "opciones": {
+      "a": "La Administración realizará la prestación a costa del obligado mediante ejecución subsidiaria.",
+      "b": "Se procederá a la compulsión directa sobre la persona del obligado.",
+      "c": "El obligado deberá resarcir los daños y perjuicios, cuya liquidación y cobro se hará en vía administrativa.",
+      "d": "El obligado deberá resarcir los daños y perjuicios, que se reclamarán ante la jurisdicción civil."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 104.2 de la Ley 39/2015 dispone que el obligado deberá resarcir los daños y perjuicios, «a cuya liquidación y cobro se procederá en vía administrativa».",
+    "explicacion_opciones": {
+      "a": "La ejecución subsidiaria exige actos no personalísimos (art. 102.1 Ley 39/2015).",
+      "b": "La compulsión del art. 104.1 se refiere a obligaciones personalísimas de no hacer o soportar, no de hacer.",
+      "d": "La liquidación y el cobro se hacen en vía administrativa, no civil (art. 104.2 Ley 39/2015)."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "104",
+        "apartado": "2",
+        "version_boe": "20151002"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E10"
+      ],
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente; coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "ley39-2015 art. 104.2 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "c1e929675d3cb9c9"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E10-018",
+    "origen": "generada",
+    "enunciado": "Conforme al artículo 104.1 de la Ley 39/2015, la compulsión directa sobre las personas puede emplearse para ejecutar actos que impongan una obligación personalísima:",
+    "opciones": {
+      "a": "De hacer, en todo caso.",
+      "b": "De no hacer o soportar, en los casos en que la ley expresamente lo autorice.",
+      "c": "De no hacer o soportar, siempre que lo acuerde el órgano que dictó el acto.",
+      "d": "De dar, cuando la cantidad no sea líquida."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 104.1 de la Ley 39/2015 permite la compulsión directa en los actos que impongan una obligación personalísima de no hacer o soportar, «en los casos en que la ley expresamente lo autorice», y siempre con respeto a la dignidad y a los derechos constitucionales.",
+    "explicacion_opciones": {
+      "a": "Para las obligaciones personalísimas de hacer el art. 104.2 prevé el resarcimiento de daños, no la compulsión.",
+      "c": "No basta la decisión del órgano: hace falta autorización legal expresa (art. 104.1 Ley 39/2015).",
+      "d": "El art. 104.1 Ley 39/2015 no se refiere a obligaciones de dar."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "104",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E10"
+      ],
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente; coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "ley39-2015 art. 104.1 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "dc97b38f245fc585"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E10-019",
+    "origen": "generada",
+    "enunciado": "Según el artículo 105 de la Ley 39/2015, no se admitirán a trámite acciones posesorias contra las actuaciones de los órganos administrativos realizadas:",
+    "opciones": {
+      "a": "En materia de su competencia y de acuerdo con el procedimiento legalmente establecido.",
+      "b": "En cualquier caso, aunque el órgano actuante fuera manifiestamente incompetente por razón de la materia.",
+      "c": "Exclusivamente en el curso de una ejecución subsidiaria.",
+      "d": "Solo cuando el acto que ejecuten haya adquirido firmeza."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 105 de la Ley 39/2015 prohíbe las acciones posesorias contra actuaciones de los órganos administrativos «realizadas en materia de su competencia y de acuerdo con el procedimiento legalmente establecido».",
+    "explicacion_opciones": {
+      "b": "La prohibición exige que el órgano actúe en materia de su competencia (art. 105 Ley 39/2015).",
+      "c": "El art. 105 Ley 39/2015 no se limita a la ejecución subsidiaria.",
+      "d": "El art. 105 Ley 39/2015 no exige la firmeza del acto, sino competencia y procedimiento legal."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "105",
+        "version_boe": "20151002"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E10"
+      ],
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente; coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "ley39-2015 art. 105 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "b3b2f80dd9e02101"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E10-020",
+    "origen": "generada",
+    "enunciado": "En relación con los medios de ejecución forzosa regulados en la Ley 39/2015, señale la respuesta correcta:",
+    "opciones": {
+      "a": "Si hubiera de satisfacerse cantidad líquida, se seguirá el procedimiento de apremio.",
+      "b": "La ejecución subsidiaria procede respecto de actos que, por no ser personalísimos, pueden ser realizados por sujeto distinto del obligado.",
+      "c": "La compulsión directa sobre las personas solo cabe en los casos en que la ley expresamente lo autorice.",
+      "d": "Todas las anteriores son correctas."
+    },
+    "correcta": "d",
+    "explicacion": "Las tres afirmaciones son literales: apremio para cantidades líquidas (art. 101.1), ejecución subsidiaria para actos no personalísimos (art. 102.1) y compulsión sobre las personas solo cuando la ley lo autorice expresamente (art. 104.1 de la Ley 39/2015).",
+    "explicacion_opciones": {
+      "a": "Es correcta (art. 101.1), pero también lo son b) y c).",
+      "b": "Es correcta (art. 102.1), pero también lo son a) y c).",
+      "c": "Es correcta (art. 104.1), pero también lo son a) y b)."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "101",
+        "apartado": "1",
+        "version_boe": "20151002"
+      },
+      {
+        "norma": "ley39-2015",
+        "articulo": "102",
+        "apartado": "1",
+        "version_boe": "20151002"
+      },
+      {
+        "norma": "ley39-2015",
+        "articulo": "104",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "E10"
+      ],
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente; coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "ley39-2015 art. 101.1 (versión 20151002); ley39-2015 art. 102.1 (versión 20151002); ley39-2015 art. 104.1 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "b4ae02baf3e2490d"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  }
+]

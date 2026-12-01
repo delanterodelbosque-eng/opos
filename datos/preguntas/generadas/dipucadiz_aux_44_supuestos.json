@@ -1,0 +1,1609 @@
+[
+  {
+    "id": "GEN-dipucadiz_aux_44-E03-001",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_aux_44-001",
+      "texto": "El lunes 4 de octubre de 2027, doña Carmen Ruiz Ortega, vecina de Arcos de la Frontera, acude a la oficina de asistencia en materia de registros de la Diputación Provincial de Cádiz y presenta en papel una solicitud, dirigida al Área de Cultura, para que se le autorice el uso del salón de actos del Palacio Provincial en una jornada sobre patrimonio. Doña Carmen no está obligada a relacionarse electrónicamente con la Administración. Aporta el original del programa de la jornada, pero desconoce a qué unidad concreta debe dirigir su escrito. Usted, auxiliar administrativo destinado en la oficina, practica el asiento de entrada. Al estudiar la solicitud, el Área de Cultura comprueba que carece de la firma de la interesada y del certificado del seguro de responsabilidad civil que exigen las normas de uso del salón, y le dirige un requerimiento de subsanación que doña Carmen recibe en su domicilio el lunes 18 de octubre de 2027. La normativa aplicable al procedimiento no fija plazo máximo para resolver. A efectos de cómputo, el lunes 1 de noviembre de 2027 es festivo nacional y entre el 18 de octubre y el 5 de noviembre de 2027 no hay ningún otro día festivo."
+    },
+    "enunciado": "Al practicar el asiento de entrada de la solicitud de doña Carmen, ¿cuál de los siguientes datos NO se encuentra entre los que el registro debe hacer constar en cada asiento según el artículo 16.3 de la Ley 39/2015?",
+    "opciones": {
+      "a": "El epígrafe expresivo de su naturaleza.",
+      "b": "La identificación del interesado.",
+      "c": "La persona u órgano administrativo al que se envía.",
+      "d": "El nombre del empleado que practica el asiento."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 16.3 de la Ley 39/2015 enumera lo que debe constar en cada asiento: número, epígrafe expresivo de su naturaleza, fecha y hora de presentación, identificación del interesado, órgano remitente si procede, persona u órgano al que se envía y, en su caso, referencia al contenido. El nombre del empleado que practica el asiento no figura en esa relación.",
+    "explicacion_opciones": {
+      "a": "El epígrafe expresivo de la naturaleza del documento sí figura en la lista del art. 16.3.",
+      "b": "La identificación del interesado sí debe constar en cada asiento (art. 16.3).",
+      "c": "La persona u órgano administrativo al que se envía sí es un dato obligatorio del asiento (art. 16.3)."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "16",
+        "apartado": "3",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E03"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave; única opción defendible. Sin version_futura_vigencia.",
+      "texto_comprobado": "ley39-2015 art. 16.3 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "8f59609e50ff45d6"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E03-002",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_aux_44-001",
+      "texto": "El lunes 4 de octubre de 2027, doña Carmen Ruiz Ortega, vecina de Arcos de la Frontera, acude a la oficina de asistencia en materia de registros de la Diputación Provincial de Cádiz y presenta en papel una solicitud, dirigida al Área de Cultura, para que se le autorice el uso del salón de actos del Palacio Provincial en una jornada sobre patrimonio. Doña Carmen no está obligada a relacionarse electrónicamente con la Administración. Aporta el original del programa de la jornada, pero desconoce a qué unidad concreta debe dirigir su escrito. Usted, auxiliar administrativo destinado en la oficina, practica el asiento de entrada. Al estudiar la solicitud, el Área de Cultura comprueba que carece de la firma de la interesada y del certificado del seguro de responsabilidad civil que exigen las normas de uso del salón, y le dirige un requerimiento de subsanación que doña Carmen recibe en su domicilio el lunes 18 de octubre de 2027. La normativa aplicable al procedimiento no fija plazo máximo para resolver. A efectos de cómputo, el lunes 1 de noviembre de 2027 es festivo nacional y entre el 18 de octubre y el 5 de noviembre de 2027 no hay ningún otro día festivo."
+    },
+    "enunciado": "¿Qué debe hacerse con el original del programa de la jornada que doña Carmen aporta junto con su solicitud?",
+    "opciones": {
+      "a": "Digitalizarlo en la oficina, incorporarlo al expediente electrónico y devolver el original.",
+      "b": "Remitir el original en papel al Área de Cultura, que lo digitalizará al recibir el expediente.",
+      "c": "Digitalizarlo en la oficina y conservar el original en ella hasta que se resuelva la solicitud.",
+      "d": "Devolvérselo e indicarle que debe presentarlo por el registro electrónico de la Diputación."
+    },
+    "correcta": "a",
+    "explicacion": "Según el art. 16.5 de la Ley 39/2015, los documentos presentados de manera presencial deben ser digitalizados por la oficina de asistencia en materia de registros en la que se presenten, para su incorporación al expediente administrativo electrónico, devolviéndose los originales al interesado (salvo que una norma determine su custodia, lo que aquí no ocurre).",
+    "explicacion_opciones": {
+      "b": "La digitalización corresponde a la oficina de registro en la que se presenta el documento, no a la unidad destinataria (art. 16.5).",
+      "c": "Los originales se devuelven al interesado; solo se custodian cuando una norma lo determine (art. 16.5).",
+      "d": "Doña Carmen no está obligada a relacionarse electrónicamente y puede presentar documentos en la oficina, que debe digitalizarlos (arts. 14.1 y 16.5)."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "16",
+        "apartado": "5",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E03"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave; única opción defendible. Sin version_futura_vigencia.",
+      "texto_comprobado": "ley39-2015 art. 16.5 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "86b572feb507c92b"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E04-001",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_aux_44-001",
+      "texto": "El lunes 4 de octubre de 2027, doña Carmen Ruiz Ortega, vecina de Arcos de la Frontera, acude a la oficina de asistencia en materia de registros de la Diputación Provincial de Cádiz y presenta en papel una solicitud, dirigida al Área de Cultura, para que se le autorice el uso del salón de actos del Palacio Provincial en una jornada sobre patrimonio. Doña Carmen no está obligada a relacionarse electrónicamente con la Administración. Aporta el original del programa de la jornada, pero desconoce a qué unidad concreta debe dirigir su escrito. Usted, auxiliar administrativo destinado en la oficina, practica el asiento de entrada. Al estudiar la solicitud, el Área de Cultura comprueba que carece de la firma de la interesada y del certificado del seguro de responsabilidad civil que exigen las normas de uso del salón, y le dirige un requerimiento de subsanación que doña Carmen recibe en su domicilio el lunes 18 de octubre de 2027. La normativa aplicable al procedimiento no fija plazo máximo para resolver. A efectos de cómputo, el lunes 1 de noviembre de 2027 es festivo nacional y entre el 18 de octubre y el 5 de noviembre de 2027 no hay ningún otro día festivo."
+    },
+    "enunciado": "Doña Carmen no conoce el órgano o unidad concreta a la que debe dirigir su solicitud ni su código de identificación. ¿Cómo debe actuar la oficina de asistencia en materia de registros?",
+    "opciones": {
+      "a": "Requerirle para que en diez días indique el código, con advertencia de que se le tendrá por desistida.",
+      "b": "Facilitarle el código, ya que la oficina está obligada a hacerlo si el interesado lo desconoce.",
+      "c": "Registrar la solicitud sin destinatario y archivarla hasta que la interesada aporte el código.",
+      "d": "Indicarle que consulte el listado de códigos en la sede electrónica, ya que la oficina no puede facilitarlo."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 66.1.f) de la Ley 39/2015 exige que la solicitud indique el órgano, centro o unidad al que se dirige y su código de identificación, y añade que las oficinas de asistencia en materia de registros estarán obligadas a facilitar a los interesados el código de identificación si el interesado lo desconoce.",
+    "explicacion_opciones": {
+      "a": "No procede requerimiento de subsanación: la propia oficina está obligada a facilitar el código (art. 66.1.f).",
+      "c": "La ley no prevé archivar la solicitud por este motivo; la oficina debe facilitar el código (art. 66.1.f).",
+      "d": "El listado en la sede electrónica existe, pero no exime a la oficina de su obligación de facilitar el código (art. 66.1.f, párrafo segundo)."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "66",
+        "apartado": "1.f",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave; única opción defendible. Sin version_futura_vigencia.",
+      "texto_comprobado": "ley39-2015 art. 66.1.f (versión 20151002)",
+      "nivel": "normal",
+      "huella": "e66ad0e196d852c6"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E03-003",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_aux_44-001",
+      "texto": "El lunes 4 de octubre de 2027, doña Carmen Ruiz Ortega, vecina de Arcos de la Frontera, acude a la oficina de asistencia en materia de registros de la Diputación Provincial de Cádiz y presenta en papel una solicitud, dirigida al Área de Cultura, para que se le autorice el uso del salón de actos del Palacio Provincial en una jornada sobre patrimonio. Doña Carmen no está obligada a relacionarse electrónicamente con la Administración. Aporta el original del programa de la jornada, pero desconoce a qué unidad concreta debe dirigir su escrito. Usted, auxiliar administrativo destinado en la oficina, practica el asiento de entrada. Al estudiar la solicitud, el Área de Cultura comprueba que carece de la firma de la interesada y del certificado del seguro de responsabilidad civil que exigen las normas de uso del salón, y le dirige un requerimiento de subsanación que doña Carmen recibe en su domicilio el lunes 18 de octubre de 2027. La normativa aplicable al procedimiento no fija plazo máximo para resolver. A efectos de cómputo, el lunes 1 de noviembre de 2027 es festivo nacional y entre el 18 de octubre y el 5 de noviembre de 2027 no hay ningún otro día festivo."
+    },
+    "enunciado": "El requerimiento concede a doña Carmen el plazo general de subsanación previsto en el artículo 68.1 de la Ley 39/2015. ¿Cuál es el último día de ese plazo?",
+    "opciones": {
+      "a": "El jueves 28 de octubre de 2027.",
+      "b": "El viernes 29 de octubre de 2027.",
+      "c": "El lunes 1 de noviembre de 2027.",
+      "d": "El martes 2 de noviembre de 2027."
+    },
+    "correcta": "d",
+    "explicacion": "El plazo es de diez días (art. 68.1), que son hábiles al no indicarse otra cosa, excluidos sábados, domingos y festivos (art. 30.2), y se cuentan desde el día siguiente a la notificación (art. 30.3). Notificado el lunes 18 de octubre, se cuentan: 19, 20, 21, 22 (4), 25, 26, 27, 28, 29 (9); el lunes 1 de noviembre es festivo y no computa, por lo que el décimo día hábil es el martes 2 de noviembre de 2027.",
+    "explicacion_opciones": {
+      "a": "Resulta de contar diez días naturales desde el 19 de octubre, pero el plazo es de días hábiles (art. 30.2).",
+      "b": "Resulta de incluir en el cómputo el propio día de la notificación; el plazo empieza el día siguiente (art. 30.3).",
+      "c": "El 1 de noviembre es festivo y, por tanto, inhábil: no puede ser el último día del plazo (art. 30.2 y 30.5)."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "68",
+        "apartado": "1",
+        "version_boe": "20151002"
+      },
+      {
+        "norma": "ley39-2015",
+        "articulo": "30",
+        "apartado": "2",
+        "version_boe": "20151002"
+      },
+      {
+        "norma": "ley39-2015",
+        "articulo": "30",
+        "apartado": "3",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E03"
+      ]
+    },
+    "dificultad": 3,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Cómputo comprobado: 10 días hábiles (art. 68.1, 30.2) desde el día siguiente a la notificación del lun 18/10/2027: 19-22 (4), 25-29 (9), lun 1/11 festivo, décimo día mar 2/11/2027. Opción d correcta; las demás son únicas erróneas.",
+      "texto_comprobado": "ley39-2015 art. 68.1 (versión 20151002); ley39-2015 art. 30.2 (versión 20151002); ley39-2015 art. 30.3 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "31bd5dbcdd416516"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E03-004",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_aux_44-001",
+      "texto": "El lunes 4 de octubre de 2027, doña Carmen Ruiz Ortega, vecina de Arcos de la Frontera, acude a la oficina de asistencia en materia de registros de la Diputación Provincial de Cádiz y presenta en papel una solicitud, dirigida al Área de Cultura, para que se le autorice el uso del salón de actos del Palacio Provincial en una jornada sobre patrimonio. Doña Carmen no está obligada a relacionarse electrónicamente con la Administración. Aporta el original del programa de la jornada, pero desconoce a qué unidad concreta debe dirigir su escrito. Usted, auxiliar administrativo destinado en la oficina, practica el asiento de entrada. Al estudiar la solicitud, el Área de Cultura comprueba que carece de la firma de la interesada y del certificado del seguro de responsabilidad civil que exigen las normas de uso del salón, y le dirige un requerimiento de subsanación que doña Carmen recibe en su domicilio el lunes 18 de octubre de 2027. La normativa aplicable al procedimiento no fija plazo máximo para resolver. A efectos de cómputo, el lunes 1 de noviembre de 2027 es festivo nacional y entre el 18 de octubre y el 5 de noviembre de 2027 no hay ningún otro día festivo."
+    },
+    "enunciado": "Doña Carmen presenta la subsanación a través del registro electrónico de la Diputación el sábado 23 de octubre de 2027 a las 22:15 horas. A efectos del cumplimiento del plazo, ¿cuándo se entiende realizada la presentación?",
+    "opciones": {
+      "a": "El sábado 23 de octubre a las 22:15 horas, que es la hora oficial de la sede.",
+      "b": "En la primera hora del lunes 25 de octubre, primer día hábil siguiente.",
+      "c": "A las 0:00 horas del domingo 24 de octubre, día siguiente al de la presentación.",
+      "d": "En el momento en que el Área de Cultura tenga acceso efectivo al documento."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 31.2.b) de la Ley 39/2015 establece que, a efectos del cómputo de plazos fijados en días hábiles y del cumplimiento de plazos por los interesados, la presentación en un día inhábil se entiende realizada en la primera hora del primer día hábil siguiente, salvo que una norma permita expresamente la recepción en día inhábil. El sábado es inhábil y el primer día hábil siguiente es el lunes 25 de octubre.",
+    "explicacion_opciones": {
+      "a": "La hora de la sede rige el registro, pero la presentación en día inhábil se traslada al primer día hábil siguiente (art. 31.2.b).",
+      "c": "El domingo también es inhábil; la presentación se entiende hecha el primer día hábil siguiente (art. 31.2.b).",
+      "d": "Lo que cuenta es la presentación en el registro, no el acceso de la unidad tramitadora (arts. 16.2 y 31.2)."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "31",
+        "apartado": "2.b",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E03"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Sábado 23/10/2027 inhábil: art. 31.2.b entiende presentado en la primera hora del lunes 25/10. Única defendible.",
+      "texto_comprobado": "ley39-2015 art. 31.2.b (versión 20151002)",
+      "nivel": "normal",
+      "huella": "9140c6083ce0368a"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E04-002",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_aux_44-001",
+      "texto": "El lunes 4 de octubre de 2027, doña Carmen Ruiz Ortega, vecina de Arcos de la Frontera, acude a la oficina de asistencia en materia de registros de la Diputación Provincial de Cádiz y presenta en papel una solicitud, dirigida al Área de Cultura, para que se le autorice el uso del salón de actos del Palacio Provincial en una jornada sobre patrimonio. Doña Carmen no está obligada a relacionarse electrónicamente con la Administración. Aporta el original del programa de la jornada, pero desconoce a qué unidad concreta debe dirigir su escrito. Usted, auxiliar administrativo destinado en la oficina, practica el asiento de entrada. Al estudiar la solicitud, el Área de Cultura comprueba que carece de la firma de la interesada y del certificado del seguro de responsabilidad civil que exigen las normas de uso del salón, y le dirige un requerimiento de subsanación que doña Carmen recibe en su domicilio el lunes 18 de octubre de 2027. La normativa aplicable al procedimiento no fija plazo máximo para resolver. A efectos de cómputo, el lunes 1 de noviembre de 2027 es festivo nacional y entre el 18 de octubre y el 5 de noviembre de 2027 no hay ningún otro día festivo."
+    },
+    "enunciado": "El miércoles 27 de octubre de 2027 doña Carmen pide que se le amplíe el plazo porque la aseguradora aún no le ha expedido el certificado. Según el artículo 68 de la Ley 39/2015, ¿puede ampliarse el plazo de subsanación?",
+    "opciones": {
+      "a": "No, porque el plazo de subsanación no admite ampliación en ningún caso, ni a petición ni de oficio.",
+      "b": "Sí, hasta diez días más, a petición de la interesada y siempre que no se perjudiquen derechos de tercero.",
+      "c": "Sí, prudencialmente y hasta cinco días, por las dificultades especiales para aportar el documento.",
+      "d": "Ninguna de las anteriores es correcta."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 68.2 de la Ley 39/2015 permite ampliar prudencialmente el plazo de subsanación hasta cinco días, a petición del interesado o a iniciativa del órgano, cuando la aportación de los documentos requeridos presente dificultades especiales, siempre que no se trate de procedimientos selectivos o de concurrencia competitiva. La autorización del uso del salón no es ninguno de ellos y la petición se formula antes del vencimiento.",
+    "explicacion_opciones": {
+      "a": "La ley sí admite la ampliación, salvo en procedimientos selectivos o de concurrencia competitiva (art. 68.2).",
+      "b": "La ampliación es de hasta cinco días, no de diez (art. 68.2).",
+      "d": "La opción c) recoge exactamente lo previsto en el art. 68.2."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "68",
+        "apartado": "2",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave; única opción defendible. Sin version_futura_vigencia.",
+      "texto_comprobado": "ley39-2015 art. 68.2 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "26823a76b0fdce6d"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E04-003",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_aux_44-001",
+      "texto": "El lunes 4 de octubre de 2027, doña Carmen Ruiz Ortega, vecina de Arcos de la Frontera, acude a la oficina de asistencia en materia de registros de la Diputación Provincial de Cádiz y presenta en papel una solicitud, dirigida al Área de Cultura, para que se le autorice el uso del salón de actos del Palacio Provincial en una jornada sobre patrimonio. Doña Carmen no está obligada a relacionarse electrónicamente con la Administración. Aporta el original del programa de la jornada, pero desconoce a qué unidad concreta debe dirigir su escrito. Usted, auxiliar administrativo destinado en la oficina, practica el asiento de entrada. Al estudiar la solicitud, el Área de Cultura comprueba que carece de la firma de la interesada y del certificado del seguro de responsabilidad civil que exigen las normas de uso del salón, y le dirige un requerimiento de subsanación que doña Carmen recibe en su domicilio el lunes 18 de octubre de 2027. La normativa aplicable al procedimiento no fija plazo máximo para resolver. A efectos de cómputo, el lunes 1 de noviembre de 2027 es festivo nacional y entre el 18 de octubre y el 5 de noviembre de 2027 no hay ningún otro día festivo."
+    },
+    "enunciado": "Teniendo en cuenta que la normativa aplicable no fija plazo máximo para resolver, ¿cuál es ese plazo y desde cuándo se computa?",
+    "opciones": {
+      "a": "Seis meses, desde la fecha en que la solicitud tuvo entrada en el registro electrónico de la Diputación.",
+      "b": "Tres meses, desde la fecha en que el expediente se recibe en el Área de Cultura.",
+      "c": "Tres meses, desde la fecha en que la solicitud tuvo entrada en el registro electrónico de la Diputación.",
+      "d": "Tres meses, desde el día siguiente a la notificación del requerimiento de subsanación."
+    },
+    "correcta": "c",
+    "explicacion": "Según el art. 21.3 de la Ley 39/2015, cuando las normas reguladoras no fijen el plazo máximo, este será de tres meses, y en los procedimientos iniciados a solicitud del interesado se cuenta desde la fecha en que la solicitud haya tenido entrada en el registro electrónico de la Administración u Organismo competente para su tramitación (letra b).",
+    "explicacion_opciones": {
+      "a": "Seis meses es el límite que no puede superar el plazo que fije la norma reguladora (art. 21.2); a falta de plazo, son tres meses (art. 21.3).",
+      "b": "El plazo se cuenta desde la entrada en el registro, no desde la recepción por la unidad tramitadora (art. 21.3.b).",
+      "d": "El cómputo no arranca del requerimiento de subsanación, sino de la entrada de la solicitud en el registro (art. 21.3.b)."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "21",
+        "apartado": "3",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave; única opción defendible. Sin version_futura_vigencia.",
+      "texto_comprobado": "ley39-2015 art. 21.3 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "e2d01f6f8cbed443"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E05-001",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_aux_44-002",
+      "texto": "Mediante resolución de la Presidencia de la Diputación Provincial de Cádiz dictada el lunes 7 de junio de 2027 se desestima la solicitud presentada por la sociedad Hostelería del Estrecho, S.L. en un procedimiento iniciado a su instancia, en el que también es interesado don Antonio Pérez Galán, persona física no obligada a relacionarse electrónicamente, que señaló su domicilio de Conil de la Frontera como lugar de notificación. Antes de redactar la propuesta de resolución se había dado trámite de audiencia a ambos interesados. El martes 8 de junio la notificación se pone a disposición de la sociedad en la sede electrónica de la Diputación, pero, por un fallo informático, no llega a enviarse el aviso a la dirección de correo electrónico que la sociedad había comunicado. En cuanto a don Antonio, el lunes 14 de junio a las 10:30 horas el empleado notificador acude a su domicilio y no encuentra a nadie. Al revisar el expediente, usted advierte que en el texto de la notificación, que contiene el texto íntegro de la resolución, se ha omitido el plazo para interponer recurso. En junio de 2027 no hay ningún día festivo nacional."
+    },
+    "enunciado": "Según el artículo 40 de la Ley 39/2015, ¿dentro de qué plazo debe cursarse la notificación de la resolución dictada el 7 de junio de 2027?",
+    "opciones": {
+      "a": "Dentro de los quince días siguientes a la fecha en que se dictó el acto.",
+      "b": "Dentro de los diez días siguientes a la firma del oficio de remisión.",
+      "c": "Dentro del plazo de diez días a partir de la fecha en que el acto haya sido dictado.",
+      "d": "Dentro del plazo de un mes a partir de la fecha en que el acto haya sido dictado."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 40.2 de la Ley 39/2015 dispone que toda notificación deberá ser cursada dentro del plazo de diez días a partir de la fecha en que el acto haya sido dictado.",
+    "explicacion_opciones": {
+      "a": "El plazo es de diez días, no de quince (art. 40.2).",
+      "b": "El plazo se cuenta desde que se dicta el acto, no desde la firma de ningún oficio de remisión (art. 40.2).",
+      "d": "El plazo para cursar la notificación es de diez días, no de un mes (art. 40.2)."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "40",
+        "apartado": "2",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave; única opción defendible. Sin version_futura_vigencia.",
+      "texto_comprobado": "ley39-2015 art. 40.2 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "762e9657ba8490fc"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E05-002",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_aux_44-002",
+      "texto": "Mediante resolución de la Presidencia de la Diputación Provincial de Cádiz dictada el lunes 7 de junio de 2027 se desestima la solicitud presentada por la sociedad Hostelería del Estrecho, S.L. en un procedimiento iniciado a su instancia, en el que también es interesado don Antonio Pérez Galán, persona física no obligada a relacionarse electrónicamente, que señaló su domicilio de Conil de la Frontera como lugar de notificación. Antes de redactar la propuesta de resolución se había dado trámite de audiencia a ambos interesados. El martes 8 de junio la notificación se pone a disposición de la sociedad en la sede electrónica de la Diputación, pero, por un fallo informático, no llega a enviarse el aviso a la dirección de correo electrónico que la sociedad había comunicado. En cuanto a don Antonio, el lunes 14 de junio a las 10:30 horas el empleado notificador acude a su domicilio y no encuentra a nadie. Al revisar el expediente, usted advierte que en el texto de la notificación, que contiene el texto íntegro de la resolución, se ha omitido el plazo para interponer recurso. En junio de 2027 no hay ningún día festivo nacional."
+    },
+    "enunciado": "La sociedad Hostelería del Estrecho, S.L. está obligada a recibir las notificaciones por medios electrónicos. Si no accede a la notificación puesta a disposición el 8 de junio, ¿cuándo se entenderá rechazada?",
+    "opciones": {
+      "a": "Cuando transcurran diez días hábiles desde la puesta a disposición sin que se acceda a su contenido.",
+      "b": "Cuando transcurran diez días naturales desde el envío del aviso al correo electrónico.",
+      "c": "Cuando transcurran quince días naturales desde la puesta a disposición sin que se acceda a su contenido.",
+      "d": "Cuando transcurran diez días naturales desde la puesta a disposición sin que se acceda a su contenido."
+    },
+    "correcta": "d",
+    "explicacion": "Las personas jurídicas están obligadas a relacionarse electrónicamente (art. 14.2.a) y las notificaciones se les practican por esta vía (art. 41.1). Conforme al art. 43.2 de la Ley 39/2015, cuando la notificación electrónica sea obligatoria se entenderá rechazada cuando hayan transcurrido diez días naturales desde la puesta a disposición sin que se acceda a su contenido.",
+    "explicacion_opciones": {
+      "a": "Los diez días son naturales, no hábiles (art. 43.2).",
+      "b": "El plazo se cuenta desde la puesta a disposición, no desde el aviso, que además en este caso no se envió (arts. 43.2 y 41.6).",
+      "c": "El plazo es de diez días naturales, no de quince (art. 43.2)."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "43",
+        "apartado": "2",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave; única opción defendible. Sin version_futura_vigencia.",
+      "texto_comprobado": "ley39-2015 art. 43.2 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "5342d5f525974b71"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E05-003",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_aux_44-002",
+      "texto": "Mediante resolución de la Presidencia de la Diputación Provincial de Cádiz dictada el lunes 7 de junio de 2027 se desestima la solicitud presentada por la sociedad Hostelería del Estrecho, S.L. en un procedimiento iniciado a su instancia, en el que también es interesado don Antonio Pérez Galán, persona física no obligada a relacionarse electrónicamente, que señaló su domicilio de Conil de la Frontera como lugar de notificación. Antes de redactar la propuesta de resolución se había dado trámite de audiencia a ambos interesados. El martes 8 de junio la notificación se pone a disposición de la sociedad en la sede electrónica de la Diputación, pero, por un fallo informático, no llega a enviarse el aviso a la dirección de correo electrónico que la sociedad había comunicado. En cuanto a don Antonio, el lunes 14 de junio a las 10:30 horas el empleado notificador acude a su domicilio y no encuentra a nadie. Al revisar el expediente, usted advierte que en el texto de la notificación, que contiene el texto íntegro de la resolución, se ha omitido el plazo para interponer recurso. En junio de 2027 no hay ningún día festivo nacional."
+    },
+    "enunciado": "¿Qué consecuencia tiene que no llegara a enviarse el aviso a la dirección de correo electrónico comunicada por la sociedad?",
+    "opciones": {
+      "a": "La notificación es nula y debe practicarse de nuevo con el correspondiente aviso.",
+      "b": "Ninguna: la falta de práctica del aviso no impide que la notificación sea plenamente válida.",
+      "c": "La notificación solo surte efecto desde que la sociedad acceda a su contenido, sin que pueda entenderse rechazada.",
+      "d": "Debe practicarse la notificación en papel en el domicilio social de la empresa."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 41.6 de la Ley 39/2015 obliga a enviar un aviso al dispositivo o dirección de correo electrónico comunicados por el interesado, pero establece expresamente que la falta de práctica de este aviso no impedirá que la notificación sea considerada plenamente válida.",
+    "explicacion_opciones": {
+      "a": "La ley declara válida la notificación aunque no se practique el aviso (art. 41.6).",
+      "c": "La falta de aviso no altera el régimen del art. 43.2: la notificación obligatoria puede entenderse rechazada a los diez días naturales.",
+      "d": "La sociedad está obligada a recibir notificaciones electrónicas (arts. 14.2.a y 41.1); la falta de aviso no obliga a notificar en papel (art. 41.6)."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "41",
+        "apartado": "6",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave; única opción defendible. Sin version_futura_vigencia.",
+      "texto_comprobado": "ley39-2015 art. 41.6 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "d602cef381bcbc6c"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E05-004",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_aux_44-002",
+      "texto": "Mediante resolución de la Presidencia de la Diputación Provincial de Cádiz dictada el lunes 7 de junio de 2027 se desestima la solicitud presentada por la sociedad Hostelería del Estrecho, S.L. en un procedimiento iniciado a su instancia, en el que también es interesado don Antonio Pérez Galán, persona física no obligada a relacionarse electrónicamente, que señaló su domicilio de Conil de la Frontera como lugar de notificación. Antes de redactar la propuesta de resolución se había dado trámite de audiencia a ambos interesados. El martes 8 de junio la notificación se pone a disposición de la sociedad en la sede electrónica de la Diputación, pero, por un fallo informático, no llega a enviarse el aviso a la dirección de correo electrónico que la sociedad había comunicado. En cuanto a don Antonio, el lunes 14 de junio a las 10:30 horas el empleado notificador acude a su domicilio y no encuentra a nadie. Al revisar el expediente, usted advierte que en el texto de la notificación, que contiene el texto íntegro de la resolución, se ha omitido el plazo para interponer recurso. En junio de 2027 no hay ningún día festivo nacional."
+    },
+    "enunciado": "Fallido el primer intento de notificación en el domicilio de don Antonio, ¿cuál de los siguientes segundos intentos se ajustaría a lo previsto en el artículo 42.2 de la Ley 39/2015?",
+    "opciones": {
+      "a": "El lunes 14 de junio a las 13:45 horas.",
+      "b": "El viernes 18 de junio a las 17:00 horas.",
+      "c": "El miércoles 16 de junio a las 17:00 horas.",
+      "d": "Ninguna de las anteriores es correcta."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 42.2 exige repetir el intento por una sola vez, en una hora distinta y dentro de los tres días siguientes; si el primero se hizo antes de las quince horas, el segundo debe hacerse después de las quince horas, con al menos tres horas de diferencia. El primer intento fue el lunes 14 a las 10:30; el miércoles 16 está dentro de los tres días siguientes (15, 16 y 17) y las 17:00 cumple ambas exigencias horarias.",
+    "explicacion_opciones": {
+      "a": "Se hace antes de las quince horas, cuando el primero también lo fue, y con menos de tres horas de diferencia (art. 42.2).",
+      "b": "El viernes 18 ya no está dentro de los tres días siguientes al primer intento (art. 42.2).",
+      "d": "La opción c) cumple todos los requisitos del art. 42.2."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "42",
+        "apartado": "2",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
+    },
+    "dificultad": 3,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Primer intento lun 14 a las 10:30 (antes de 15 h): el segundo debe ser después de 15 h y dentro de los tres días siguientes (mar 15, mié 16, jue 17). Mié 16 a las 17:00 cumple; el lun 14 a las 13:45 es el mismo día y antes de 15 h; vie 18 queda fuera. Correcta c.",
+      "texto_comprobado": "ley39-2015 art. 42.2 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "6dfc0ab7c1ca81ca"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E05-005",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_aux_44-002",
+      "texto": "Mediante resolución de la Presidencia de la Diputación Provincial de Cádiz dictada el lunes 7 de junio de 2027 se desestima la solicitud presentada por la sociedad Hostelería del Estrecho, S.L. en un procedimiento iniciado a su instancia, en el que también es interesado don Antonio Pérez Galán, persona física no obligada a relacionarse electrónicamente, que señaló su domicilio de Conil de la Frontera como lugar de notificación. Antes de redactar la propuesta de resolución se había dado trámite de audiencia a ambos interesados. El martes 8 de junio la notificación se pone a disposición de la sociedad en la sede electrónica de la Diputación, pero, por un fallo informático, no llega a enviarse el aviso a la dirección de correo electrónico que la sociedad había comunicado. En cuanto a don Antonio, el lunes 14 de junio a las 10:30 horas el empleado notificador acude a su domicilio y no encuentra a nadie. Al revisar el expediente, usted advierte que en el texto de la notificación, que contiene el texto íntegro de la resolución, se ha omitido el plazo para interponer recurso. En junio de 2027 no hay ningún día festivo nacional."
+    },
+    "enunciado": "Si en el segundo intento se encontrara en el domicilio un hermano de don Antonio, de quince años de edad, ¿podría hacerse cargo de la notificación?",
+    "opciones": {
+      "a": "Sí, por ser mayor de catorce años, si está en el domicilio y hace constar su identidad.",
+      "b": "No, porque solo puede hacerse cargo de la notificación una persona que sea mayor de edad.",
+      "c": "No, porque solo pueden recibirla el propio interesado o su representante acreditado.",
+      "d": "Sí, siempre que acredite documentalmente su parentesco con el interesado."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 42.2 de la Ley 39/2015 prevé que, si el interesado no se halla presente, podrá hacerse cargo de la notificación cualquier persona mayor de catorce años que se encuentre en el domicilio y haga constar su identidad.",
+    "explicacion_opciones": {
+      "b": "La ley exige ser mayor de catorce años, no mayor de edad (art. 42.2).",
+      "c": "Puede recibirla cualquier persona mayor de catorce años que esté en el domicilio y se identifique (art. 42.2).",
+      "d": "La ley no exige parentesco, sino ser mayor de catorce años y hacer constar la identidad (art. 42.2)."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "42",
+        "apartado": "2",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave; única opción defendible. Sin version_futura_vigencia.",
+      "texto_comprobado": "ley39-2015 art. 42.2 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "1c8a8d4d104cefbd"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E05-006",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_aux_44-002",
+      "texto": "Mediante resolución de la Presidencia de la Diputación Provincial de Cádiz dictada el lunes 7 de junio de 2027 se desestima la solicitud presentada por la sociedad Hostelería del Estrecho, S.L. en un procedimiento iniciado a su instancia, en el que también es interesado don Antonio Pérez Galán, persona física no obligada a relacionarse electrónicamente, que señaló su domicilio de Conil de la Frontera como lugar de notificación. Antes de redactar la propuesta de resolución se había dado trámite de audiencia a ambos interesados. El martes 8 de junio la notificación se pone a disposición de la sociedad en la sede electrónica de la Diputación, pero, por un fallo informático, no llega a enviarse el aviso a la dirección de correo electrónico que la sociedad había comunicado. En cuanto a don Antonio, el lunes 14 de junio a las 10:30 horas el empleado notificador acude a su domicilio y no encuentra a nadie. Al revisar el expediente, usted advierte que en el texto de la notificación, que contiene el texto íntegro de la resolución, se ha omitido el plazo para interponer recurso. En junio de 2027 no hay ningún día festivo nacional."
+    },
+    "enunciado": "Si el segundo intento de notificación a don Antonio también resultara infructuoso, ¿dónde debe publicarse necesariamente el anuncio de notificación?",
+    "opciones": {
+      "a": "En el «Boletín Oficial» de la Provincia de Cádiz.",
+      "b": "En el «Boletín Oficial del Estado».",
+      "c": "En el tablón de edictos del Ayuntamiento de Conil de la Frontera.",
+      "d": "En el «Boletín Oficial de la Junta de Andalucía»."
+    },
+    "correcta": "b",
+    "explicacion": "Según el art. 44 de la Ley 39/2015, cuando intentada la notificación no se hubiese podido practicar, la notificación se hará por medio de un anuncio publicado en el «Boletín Oficial del Estado». La publicación en el boletín de la Comunidad Autónoma o de la Provincia o en el tablón del Ayuntamiento del último domicilio es previa y facultativa.",
+    "explicacion_opciones": {
+      "a": "La publicación en el boletín de la Provincia es facultativa y previa; la obligatoria es en el BOE (art. 44).",
+      "c": "El tablón de edictos del Ayuntamiento es una publicación facultativa, que no sustituye al anuncio en el BOE (art. 44).",
+      "d": "El boletín de la Comunidad Autónoma es una opción facultativa; el anuncio obligatorio se publica en el BOE (art. 44)."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "44",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave; única opción defendible. Sin version_futura_vigencia.",
+      "texto_comprobado": "ley39-2015 art. 44 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "a3f26270b22438d6"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E05-007",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_aux_44-002",
+      "texto": "Mediante resolución de la Presidencia de la Diputación Provincial de Cádiz dictada el lunes 7 de junio de 2027 se desestima la solicitud presentada por la sociedad Hostelería del Estrecho, S.L. en un procedimiento iniciado a su instancia, en el que también es interesado don Antonio Pérez Galán, persona física no obligada a relacionarse electrónicamente, que señaló su domicilio de Conil de la Frontera como lugar de notificación. Antes de redactar la propuesta de resolución se había dado trámite de audiencia a ambos interesados. El martes 8 de junio la notificación se pone a disposición de la sociedad en la sede electrónica de la Diputación, pero, por un fallo informático, no llega a enviarse el aviso a la dirección de correo electrónico que la sociedad había comunicado. En cuanto a don Antonio, el lunes 14 de junio a las 10:30 horas el empleado notificador acude a su domicilio y no encuentra a nadie. Al revisar el expediente, usted advierte que en el texto de la notificación, que contiene el texto íntegro de la resolución, se ha omitido el plazo para interponer recurso. En junio de 2027 no hay ningún día festivo nacional."
+    },
+    "enunciado": "La notificación contiene el texto íntegro de la resolución, pero omite el plazo para interponer recurso. Según el artículo 40.3 de la Ley 39/2015, ¿qué efectos produce?",
+    "opciones": {
+      "a": "Ninguno: es nula de pleno derecho y debe practicarse una nueva notificación con todos los requisitos.",
+      "b": "Surte efectos desde la fecha en que se dictó la resolución, al contener su texto íntegro.",
+      "c": "Surte efectos transcurridos seis meses desde su práctica si el interesado no ha recurrido.",
+      "d": "Surte efectos desde que el interesado demuestre conocer su contenido y alcance o interponga recurso."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 40.3 de la Ley 39/2015 dispone que las notificaciones que, conteniendo el texto íntegro del acto, omitiesen alguno de los demás requisitos del apartado 2 (entre ellos, el plazo para recurrir) surtirán efecto a partir de la fecha en que el interesado realice actuaciones que supongan el conocimiento del contenido y alcance de la resolución, o interponga cualquier recurso que proceda.",
+    "explicacion_opciones": {
+      "a": "La ley no la declara nula: le reconoce efectos desde que el interesado demuestre conocerla o recurra (art. 40.3).",
+      "b": "No surte efectos desde que se dictó el acto, sino desde las actuaciones del interesado previstas en el art. 40.3.",
+      "c": "La Ley 39/2015 no prevé ningún plazo de seis meses para que estas notificaciones surtan efecto (art. 40.3)."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "40",
+        "apartado": "3",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E05"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave; única opción defendible. Sin version_futura_vigencia.",
+      "texto_comprobado": "ley39-2015 art. 40.3 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "da0f34ebbd0371fc"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E04-004",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_aux_44-002",
+      "texto": "Mediante resolución de la Presidencia de la Diputación Provincial de Cádiz dictada el lunes 7 de junio de 2027 se desestima la solicitud presentada por la sociedad Hostelería del Estrecho, S.L. en un procedimiento iniciado a su instancia, en el que también es interesado don Antonio Pérez Galán, persona física no obligada a relacionarse electrónicamente, que señaló su domicilio de Conil de la Frontera como lugar de notificación. Antes de redactar la propuesta de resolución se había dado trámite de audiencia a ambos interesados. El martes 8 de junio la notificación se pone a disposición de la sociedad en la sede electrónica de la Diputación, pero, por un fallo informático, no llega a enviarse el aviso a la dirección de correo electrónico que la sociedad había comunicado. En cuanto a don Antonio, el lunes 14 de junio a las 10:30 horas el empleado notificador acude a su domicilio y no encuentra a nadie. Al revisar el expediente, usted advierte que en el texto de la notificación, que contiene el texto íntegro de la resolución, se ha omitido el plazo para interponer recurso. En junio de 2027 no hay ningún día festivo nacional."
+    },
+    "enunciado": "En el trámite de audiencia previo a la propuesta de resolución, ¿cuál de los siguientes plazos podría haberse concedido válidamente a los interesados para alegar y presentar documentos?",
+    "opciones": {
+      "a": "Siete días.",
+      "b": "Doce días.",
+      "c": "Veinte días.",
+      "d": "Un mes."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 82.2 de la Ley 39/2015 establece que los interesados, en un plazo no inferior a diez días ni superior a quince, podrán alegar y presentar los documentos y justificaciones que estimen pertinentes. Solo doce días está dentro de ese margen.",
+    "explicacion_opciones": {
+      "a": "Siete días es inferior al mínimo de diez días (art. 82.2).",
+      "c": "Veinte días supera el máximo de quince días (art. 82.2).",
+      "d": "Un mes supera el máximo de quince días (art. 82.2)."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "82",
+        "apartado": "2",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave; única opción defendible. Sin version_futura_vigencia.",
+      "texto_comprobado": "ley39-2015 art. 82.2 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "f993237818b53e8c"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E07-001",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_aux_44-003",
+      "texto": "La Diputación Provincial de Cádiz tiene un número legal de 31 diputados. El martes 5 de octubre de 2027 varios diputados presentan un escrito, firmado personalmente por todos ellos, en el que razonan y solicitan la celebración de una sesión extraordinaria del Pleno para debatir el estado de la red provincial de carreteras. La Presidencia convoca la sesión para el martes 19 de octubre de 2027 a las 11:00 horas en el Palacio Provincial. A esa hora se encuentran en el Salón de Sesiones el Presidente, el Secretario General y nueve diputados más. Ese mismo martes, a las 9:00 horas, estaba convocada sesión ordinaria de la Junta de Gobierno (denominada Comisión de Gobierno en el Reglamento Orgánico de la Diputación), integrada por diez miembros, y solo comparecieron cuatro de ellos, entre ellos el Presidente. Días después, una vecina de Chiclana de la Frontera solicita por el Registro General una certificación de un acuerdo adoptado por la Junta de Gobierno en una sesión cuya acta todavía no ha sido aprobada. Usted presta servicio como auxiliar administrativo en la Secretaría General y colabora en la preparación de convocatorias, órdenes del día, actas y certificaciones."
+    },
+    "enunciado": "Según el Reglamento Orgánico de la Diputación, ¿cuántos diputados, como mínimo, deben suscribir el escrito para que la Presidencia deba convocar la sesión extraordinaria solicitada?",
+    "opciones": {
+      "a": "Ocho.",
+      "b": "Once.",
+      "c": "Dieciséis.",
+      "d": "Seis."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 74 del Reglamento Orgánico de la Diputación permite convocar sesiones extraordinarias a solicitud de la cuarta parte, al menos, del número legal de miembros de la Corporación. Con 31 diputados, la cuarta parte es 7,75, por lo que se necesitan como mínimo ocho firmantes.",
+    "explicacion_opciones": {
+      "b": "Once es el mínimo para alcanzar un tercio del número legal, que es el quórum de constitución del Pleno (art. 67), no el de solicitud (art. 74).",
+      "c": "Dieciséis es la mayoría absoluta del número legal; el art. 74 exige solo la cuarta parte.",
+      "d": "Seis no alcanza la cuarta parte de 31 (7,75) exigida por el art. 74."
+    },
+    "referencias": [
+      {
+        "norma": "rom-dipucadiz",
+        "articulo": "74",
+        "version_boe": "20230411"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E07"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "ROM Diputación art. 67/74 (versión 20230411): con 31 miembros, 1/4 = 7,75 (8) y 1/3 = 10,33 (11); redondeo al alza único defendible (10 sería inferior a un tercio).",
+      "texto_comprobado": "rom-dipucadiz art. 74 (versión 20230411)",
+      "nivel": "normal",
+      "huella": "5bb18d61e3f1b22c"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E07-002",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_aux_44-003",
+      "texto": "La Diputación Provincial de Cádiz tiene un número legal de 31 diputados. El martes 5 de octubre de 2027 varios diputados presentan un escrito, firmado personalmente por todos ellos, en el que razonan y solicitan la celebración de una sesión extraordinaria del Pleno para debatir el estado de la red provincial de carreteras. La Presidencia convoca la sesión para el martes 19 de octubre de 2027 a las 11:00 horas en el Palacio Provincial. A esa hora se encuentran en el Salón de Sesiones el Presidente, el Secretario General y nueve diputados más. Ese mismo martes, a las 9:00 horas, estaba convocada sesión ordinaria de la Junta de Gobierno (denominada Comisión de Gobierno en el Reglamento Orgánico de la Diputación), integrada por diez miembros, y solo comparecieron cuatro de ellos, entre ellos el Presidente. Días después, una vecina de Chiclana de la Frontera solicita por el Registro General una certificación de un acuerdo adoptado por la Junta de Gobierno en una sesión cuya acta todavía no ha sido aprobada. Usted presta servicio como auxiliar administrativo en la Secretaría General y colabora en la preparación de convocatorias, órdenes del día, actas y certificaciones."
+    },
+    "enunciado": "Según el Reglamento Orgánico de la Diputación, ¿cuál es el plazo máximo en que debe celebrarse la sesión extraordinaria solicitada por los diputados?",
+    "opciones": {
+      "a": "No podrá demorarse por más de diez días hábiles desde que fuera solicitada.",
+      "b": "No podrá demorarse por más de un mes desde que fuera solicitada.",
+      "c": "No podrá demorarse por más de quince días hábiles desde que fuera solicitada.",
+      "d": "No podrá demorarse por más de quince días naturales desde que fuera solicitada."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 82 del Reglamento Orgánico dispone que, si la sesión extraordinaria hubiese sido solicitada por el número de diputados del art. 74, su celebración no podrá demorarse por más de quince días hábiles desde que fuera solicitada.",
+    "explicacion_opciones": {
+      "a": "El plazo es de quince días hábiles, no de diez (ROM, art. 82). El décimo día hábil aparece en el mismo artículo, pero referido a la convocatoria automática si el Presidente no convoca.",
+      "b": "El ROM no fija un mes, sino quince días hábiles (art. 82).",
+      "d": "Los quince días son hábiles, no naturales (ROM, art. 82)."
+    },
+    "referencias": [
+      {
+        "norma": "rom-dipucadiz",
+        "articulo": "82",
+        "version_boe": "20230411"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E07"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave; única opción defendible. Sin version_futura_vigencia.",
+      "texto_comprobado": "rom-dipucadiz art. 82 (versión 20230411)",
+      "nivel": "normal",
+      "huella": "ca59ab058ec14c56"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E07-003",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_aux_44-003",
+      "texto": "La Diputación Provincial de Cádiz tiene un número legal de 31 diputados. El martes 5 de octubre de 2027 varios diputados presentan un escrito, firmado personalmente por todos ellos, en el que razonan y solicitan la celebración de una sesión extraordinaria del Pleno para debatir el estado de la red provincial de carreteras. La Presidencia convoca la sesión para el martes 19 de octubre de 2027 a las 11:00 horas en el Palacio Provincial. A esa hora se encuentran en el Salón de Sesiones el Presidente, el Secretario General y nueve diputados más. Ese mismo martes, a las 9:00 horas, estaba convocada sesión ordinaria de la Junta de Gobierno (denominada Comisión de Gobierno en el Reglamento Orgánico de la Diputación), integrada por diez miembros, y solo comparecieron cuatro de ellos, entre ellos el Presidente. Días después, una vecina de Chiclana de la Frontera solicita por el Registro General una certificación de un acuerdo adoptado por la Junta de Gobierno en una sesión cuya acta todavía no ha sido aprobada. Usted presta servicio como auxiliar administrativo en la Secretaría General y colabora en la preparación de convocatorias, órdenes del día, actas y certificaciones."
+    },
+    "enunciado": "¿Con qué antelación mínima debe realizarse, con carácter general, la convocatoria de esta sesión extraordinaria?",
+    "opciones": {
+      "a": "Doce horas.",
+      "b": "Dos días hábiles.",
+      "c": "Veinticuatro horas.",
+      "d": "Cinco días hábiles."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 82 del Reglamento Orgánico establece que la convocatoria de las sesiones extraordinarias se realizará, con carácter general, al menos con dos días hábiles de antelación al de la fecha de su celebración.",
+    "explicacion_opciones": {
+      "a": "Doce horas es la antelación mínima de las sesiones extraordinarias urgentes (ROM, art. 83).",
+      "c": "Veinticuatro horas es la antelación prevista para las sesiones de la Comisión (Junta) de Gobierno (ROM, art. 123.2).",
+      "d": "Cinco días hábiles es la antelación con que deben celebrarse las Comisiones Informativas respecto del Pleno (ROM, art. 125.1)."
+    },
+    "referencias": [
+      {
+        "norma": "rom-dipucadiz",
+        "articulo": "82",
+        "version_boe": "20230411"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E07"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave; única opción defendible. Sin version_futura_vigencia.",
+      "texto_comprobado": "rom-dipucadiz art. 82 (versión 20230411)",
+      "nivel": "normal",
+      "huella": "dbbef4310547209d"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E07-004",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_aux_44-003",
+      "texto": "La Diputación Provincial de Cádiz tiene un número legal de 31 diputados. El martes 5 de octubre de 2027 varios diputados presentan un escrito, firmado personalmente por todos ellos, en el que razonan y solicitan la celebración de una sesión extraordinaria del Pleno para debatir el estado de la red provincial de carreteras. La Presidencia convoca la sesión para el martes 19 de octubre de 2027 a las 11:00 horas en el Palacio Provincial. A esa hora se encuentran en el Salón de Sesiones el Presidente, el Secretario General y nueve diputados más. Ese mismo martes, a las 9:00 horas, estaba convocada sesión ordinaria de la Junta de Gobierno (denominada Comisión de Gobierno en el Reglamento Orgánico de la Diputación), integrada por diez miembros, y solo comparecieron cuatro de ellos, entre ellos el Presidente. Días después, una vecina de Chiclana de la Frontera solicita por el Registro General una certificación de un acuerdo adoptado por la Junta de Gobierno en una sesión cuya acta todavía no ha sido aprobada. Usted presta servicio como auxiliar administrativo en la Secretaría General y colabora en la preparación de convocatorias, órdenes del día, actas y certificaciones."
+    },
+    "enunciado": "Según el Reglamento Orgánico, ¿cuál es el número mínimo de miembros de la Corporación que deben asistir para que el Pleno quede válidamente constituido, siendo necesaria además la asistencia del Presidente y del Secretario o de quienes legalmente les sustituyan?",
+    "opciones": {
+      "a": "Ocho.",
+      "b": "Diez.",
+      "c": "Dieciséis.",
+      "d": "Once."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 67.1 del Reglamento Orgánico exige para la válida constitución del Pleno la asistencia de un tercio del número legal de miembros, quórum que debe mantenerse durante toda la sesión, y en todo caso la del Presidente y el Secretario. Un tercio de 31 es 10,33, de modo que se necesitan al menos once miembros. En el caso, con el Presidente y nueve diputados hay diez, por lo que no hay quórum.",
+    "explicacion_opciones": {
+      "a": "Ocho es la cuarta parte del número legal, exigida para solicitar sesión extraordinaria (art. 74), no para constituir el Pleno (art. 67.1).",
+      "b": "Diez no alcanza un tercio de 31 (10,33), que es el quórum del art. 67.1.",
+      "c": "Dieciséis es la mayoría absoluta del número legal; el art. 67.1 exige solo un tercio."
+    },
+    "referencias": [
+      {
+        "norma": "rom-dipucadiz",
+        "articulo": "67",
+        "apartado": "1",
+        "version_boe": "20230411"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E07"
+      ]
+    },
+    "dificultad": 3,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "ROM Diputación art. 67/74 (versión 20230411): con 31 miembros, 1/4 = 7,75 (8) y 1/3 = 10,33 (11); redondeo al alza único defendible (10 sería inferior a un tercio).",
+      "texto_comprobado": "rom-dipucadiz art. 67.1 (versión 20230411)",
+      "nivel": "normal",
+      "huella": "1a8d62c71949b41b"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E07-005",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_aux_44-003",
+      "texto": "La Diputación Provincial de Cádiz tiene un número legal de 31 diputados. El martes 5 de octubre de 2027 varios diputados presentan un escrito, firmado personalmente por todos ellos, en el que razonan y solicitan la celebración de una sesión extraordinaria del Pleno para debatir el estado de la red provincial de carreteras. La Presidencia convoca la sesión para el martes 19 de octubre de 2027 a las 11:00 horas en el Palacio Provincial. A esa hora se encuentran en el Salón de Sesiones el Presidente, el Secretario General y nueve diputados más. Ese mismo martes, a las 9:00 horas, estaba convocada sesión ordinaria de la Junta de Gobierno (denominada Comisión de Gobierno en el Reglamento Orgánico de la Diputación), integrada por diez miembros, y solo comparecieron cuatro de ellos, entre ellos el Presidente. Días después, una vecina de Chiclana de la Frontera solicita por el Registro General una certificación de un acuerdo adoptado por la Junta de Gobierno en una sesión cuya acta todavía no ha sido aprobada. Usted presta servicio como auxiliar administrativo en la Secretaría General y colabora en la preparación de convocatorias, órdenes del día, actas y certificaciones."
+    },
+    "enunciado": "Al no alcanzarse el quórum necesario en primera convocatoria, ¿qué prevé el Reglamento Orgánico de la Diputación?",
+    "opciones": {
+      "a": "Que la sesión se celebre en segunda convocatoria una hora después, el mismo martes 19 de octubre.",
+      "b": "Que la Presidencia deje sin efecto la convocatoria y aplace los asuntos a la próxima sesión ordinaria.",
+      "c": "Que la sesión quede convocada automáticamente para el jueves 21 de octubre a las 11:00 horas.",
+      "d": "Que la sesión quede convocada automáticamente para el miércoles 20 de octubre a las 11:00 horas."
+    },
+    "correcta": "c",
+    "explicacion": "Según el art. 68 del Reglamento Orgánico, si en primera convocatoria no se alcanza el quórum, se entenderá convocada la sesión automáticamente a la misma hora, dos días después: el jueves 21 de octubre de 2027 a las 11:00 horas. Solo si transcurridos sesenta minutos desde la hora de la segunda convocatoria tampoco hay quórum, la Presidencia dejará sin efecto la convocatoria.",
+    "explicacion_opciones": {
+      "a": "La segunda convocatoria una hora después es la regla de la Comisión (Junta) de Gobierno (art. 124.1), no la del Pleno (art. 68).",
+      "b": "Dejar sin efecto la convocatoria solo procede si tampoco hay quórum en la segunda convocatoria (art. 68).",
+      "d": "La segunda convocatoria es dos días después, no al día siguiente (art. 68)."
+    },
+    "referencias": [
+      {
+        "norma": "rom-dipucadiz",
+        "articulo": "68",
+        "version_boe": "20230411"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E07"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "ROM art. 68: segunda convocatoria a la misma hora dos días después; 19/10/2027 martes, jueves 21/10 con días naturales o hábiles. Única defendible (la segunda convocatoria una hora después es la regla de la Comisión de Gobierno, art. 124).",
+      "texto_comprobado": "rom-dipucadiz art. 68 (versión 20230411)",
+      "nivel": "normal",
+      "huella": "cb7baf592ea0d2c8"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E07-006",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_aux_44-003",
+      "texto": "La Diputación Provincial de Cádiz tiene un número legal de 31 diputados. El martes 5 de octubre de 2027 varios diputados presentan un escrito, firmado personalmente por todos ellos, en el que razonan y solicitan la celebración de una sesión extraordinaria del Pleno para debatir el estado de la red provincial de carreteras. La Presidencia convoca la sesión para el martes 19 de octubre de 2027 a las 11:00 horas en el Palacio Provincial. A esa hora se encuentran en el Salón de Sesiones el Presidente, el Secretario General y nueve diputados más. Ese mismo martes, a las 9:00 horas, estaba convocada sesión ordinaria de la Junta de Gobierno (denominada Comisión de Gobierno en el Reglamento Orgánico de la Diputación), integrada por diez miembros, y solo comparecieron cuatro de ellos, entre ellos el Presidente. Días después, una vecina de Chiclana de la Frontera solicita por el Registro General una certificación de un acuerdo adoptado por la Junta de Gobierno en una sesión cuya acta todavía no ha sido aprobada. Usted presta servicio como auxiliar administrativo en la Secretaría General y colabora en la preparación de convocatorias, órdenes del día, actas y certificaciones."
+    },
+    "enunciado": "Una vez constituido el Pleno extraordinario, el portavoz de un grupo anuncia que quiere presentar una moción urgente sobre otra materia y formular varios ruegos. Según el Reglamento Orgánico, ¿es posible?",
+    "opciones": {
+      "a": "Sí, si el Pleno aprecia la urgencia de la moción por mayoría absoluta, y los ruegos se formularán al final.",
+      "b": "No; en las sesiones extraordinarias solo se tratan los asuntos del orden del día y no caben mociones, ruegos ni preguntas.",
+      "c": "Solo los ruegos, que no se votan; la moción no puede presentarse en una sesión extraordinaria.",
+      "d": "Sí, siempre que la Presidencia autorice su inclusión antes de abrir la sesión."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 92.1 del Reglamento Orgánico dispone que en las sesiones extraordinarias no cabe tratar otros asuntos que los incluidos en el orden del día, en forma de dictámenes o proposiciones, por lo que no se pueden tratar mociones, ruegos ni preguntas.",
+    "explicacion_opciones": {
+      "a": "La votación de urgencia por mayoría absoluta es el régimen de las mociones en sesiones ordinarias (art. 89); en las extraordinarias no caben (art. 92.1).",
+      "c": "En las sesiones extraordinarias tampoco caben ruegos (art. 92.1).",
+      "d": "La Presidencia no puede habilitar mociones ni ruegos en sesión extraordinaria (art. 92.1)."
+    },
+    "referencias": [
+      {
+        "norma": "rom-dipucadiz",
+        "articulo": "92",
+        "apartado": "1",
+        "version_boe": "20230411"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E07"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave; única opción defendible. Sin version_futura_vigencia.",
+      "texto_comprobado": "rom-dipucadiz art. 92.1 (versión 20230411)",
+      "nivel": "normal",
+      "huella": "cbfe7008741e25e7"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E07-007",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_aux_44-003",
+      "texto": "La Diputación Provincial de Cádiz tiene un número legal de 31 diputados. El martes 5 de octubre de 2027 varios diputados presentan un escrito, firmado personalmente por todos ellos, en el que razonan y solicitan la celebración de una sesión extraordinaria del Pleno para debatir el estado de la red provincial de carreteras. La Presidencia convoca la sesión para el martes 19 de octubre de 2027 a las 11:00 horas en el Palacio Provincial. A esa hora se encuentran en el Salón de Sesiones el Presidente, el Secretario General y nueve diputados más. Ese mismo martes, a las 9:00 horas, estaba convocada sesión ordinaria de la Junta de Gobierno (denominada Comisión de Gobierno en el Reglamento Orgánico de la Diputación), integrada por diez miembros, y solo comparecieron cuatro de ellos, entre ellos el Presidente. Días después, una vecina de Chiclana de la Frontera solicita por el Registro General una certificación de un acuerdo adoptado por la Junta de Gobierno en una sesión cuya acta todavía no ha sido aprobada. Usted presta servicio como auxiliar administrativo en la Secretaría General y colabora en la preparación de convocatorias, órdenes del día, actas y certificaciones."
+    },
+    "enunciado": "En relación con la sesión ordinaria de la Junta de Gobierno convocada a las 9:00 horas, a la que solo asistieron cuatro de sus diez miembros, ¿qué establece el Reglamento Orgánico?",
+    "opciones": {
+      "a": "Que la sesión queda convocada automáticamente a la misma hora dos días después.",
+      "b": "Que no puede celebrarse en ninguna convocatoria sin la mayoría absoluta de sus componentes.",
+      "c": "Que puede constituirse en segunda convocatoria una hora después, pero solo con un mínimo de cinco miembros.",
+      "d": "Que puede constituirse una hora después con un tercio de sus miembros, y nunca menos de tres."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 124.1 del Reglamento Orgánico exige para la constitución de la Comisión (Junta) de Gobierno la mayoría absoluta de sus componentes (seis de diez); si no hay quórum, se constituye en segunda convocatoria una hora después, siendo suficiente la asistencia de la tercera parte de sus miembros y, en todo caso, un número no inferior a tres. Cuatro miembros superan la tercera parte de diez (3,33), por lo que la sesión puede celebrarse a las 10:00 horas.",
+    "explicacion_opciones": {
+      "a": "La segunda convocatoria dos días después es la regla del Pleno (art. 68), no la de la Junta de Gobierno (art. 124.1).",
+      "b": "La mayoría absoluta se exige solo en primera convocatoria; en segunda basta un tercio y no menos de tres (art. 124.1).",
+      "c": "En segunda convocatoria basta un tercio de los miembros y no menos de tres, no cinco (art. 124.1)."
+    },
+    "referencias": [
+      {
+        "norma": "rom-dipucadiz",
+        "articulo": "124",
+        "apartado": "1",
+        "version_boe": "20230411"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E07"
+      ]
+    },
+    "dificultad": 3,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el bloque propio a124: art. 124.1 exige mayoria absoluta en primera convocatoria y, sin quorum, segunda convocatoria una hora despues con un tercio de los miembros y nunca menos de tres. Con 10 miembros, 4 asistentes (>3,33) bastan: clave d correcta. a) es la regla del Pleno (art. 68, dos dias despues), b) falso, c) falso (no cinco). Explicaciones coinciden con a68 y a124. Misma version 20230411 que antes de la reimportacion; sin version_futura_vigencia.",
+      "texto_comprobado": "rom-dipucadiz art. 124.1 (version 20230411); rom-dipucadiz art. 68 (version 20230411)",
+      "nivel": "normal",
+      "huella": "d8bc2356c5db09cb"
+    },
+    "notas": "[2026-12-01] ROM reimportado: el artículo citado tiene ahora bloque propio; revisar contra el texto"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E07-008",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_aux_44-003",
+      "texto": "La Diputación Provincial de Cádiz tiene un número legal de 31 diputados. El martes 5 de octubre de 2027 varios diputados presentan un escrito, firmado personalmente por todos ellos, en el que razonan y solicitan la celebración de una sesión extraordinaria del Pleno para debatir el estado de la red provincial de carreteras. La Presidencia convoca la sesión para el martes 19 de octubre de 2027 a las 11:00 horas en el Palacio Provincial. A esa hora se encuentran en el Salón de Sesiones el Presidente, el Secretario General y nueve diputados más. Ese mismo martes, a las 9:00 horas, estaba convocada sesión ordinaria de la Junta de Gobierno (denominada Comisión de Gobierno en el Reglamento Orgánico de la Diputación), integrada por diez miembros, y solo comparecieron cuatro de ellos, entre ellos el Presidente. Días después, una vecina de Chiclana de la Frontera solicita por el Registro General una certificación de un acuerdo adoptado por la Junta de Gobierno en una sesión cuya acta todavía no ha sido aprobada. Usted presta servicio como auxiliar administrativo en la Secretaría General y colabora en la preparación de convocatorias, órdenes del día, actas y certificaciones."
+    },
+    "enunciado": "Respecto de la certificación solicitada por la vecina de Chiclana de la Frontera, ¿cuál de las siguientes afirmaciones es correcta según el Reglamento Orgánico?",
+    "opciones": {
+      "a": "La decreta el Presidente y, al no estar aprobada el acta, se hace constar esa salvedad.",
+      "b": "No puede expedirse hasta que el acta de la sesión haya sido aprobada por la Junta de Gobierno.",
+      "c": "El Secretario la expide de oficio, sin necesidad de decreto, y sin hacer ninguna salvedad sobre el acta.",
+      "d": "Su expedición debe ser acordada por la Junta de Gobierno en la sesión siguiente a la solicitud."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 134.1 del Reglamento Orgánico dispone que la expedición de certificaciones a solicitud de particulares deberá ser decretada por el Presidente de la Diputación, y el art. 136.2 establece que en las certificaciones que se expidan sin estar el acta aprobada se hará la salvedad en este sentido y a reserva de los términos que resulten de la aprobación del acta.",
+    "explicacion_opciones": {
+      "b": "El ROM permite expedir certificaciones antes de la aprobación del acta, con la oportuna salvedad (art. 136.2).",
+      "c": "A solicitud de particulares, la expedición debe decretarla el Presidente (art. 134.1) y hay que hacer la salvedad (art. 136.2).",
+      "d": "La expedición la decreta el Presidente, no la Junta de Gobierno (art. 134.1)."
+    },
+    "referencias": [
+      {
+        "norma": "rom-dipucadiz",
+        "articulo": "134",
+        "apartado": "1",
+        "version_boe": "20230411"
+      },
+      {
+        "norma": "rom-dipucadiz",
+        "articulo": "136",
+        "apartado": "2",
+        "version_boe": "20230411"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E07"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde los bloques propios a134 y a136 reimportados: el art. 134.1 dice que la expedicion de certificaciones a solicitud de particulares debera ser decretada por el Presidente, y el art. 136.2 que las certificaciones expedidas sin acta aprobada llevan la salvedad correspondiente. Coincide con la clave a. b) falso (136.2 permite expedirla), c) falso (exige decreto y salvedad), d) falso (decreta el Presidente, no la Junta). El caso es coherente (Comision de Gobierno = Junta de Gobierno aclarado) y la pregunta no depende de las fechas ni de los quorums. Mismas referencias y misma version (20230411) que antes de la reimportacion; sin version_futura_vigencia. Explicaciones presentes y correctas.",
+      "texto_comprobado": "rom-dipucadiz art. 134.1 (version 20230411); rom-dipucadiz art. 136.2 (version 20230411)",
+      "nivel": "normal",
+      "huella": "6ade077f645a0165"
+    },
+    "notas": "[20261201] Cambio normativo en rom-dipucadiz art. 136: revisar."
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E11-001",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_aux_44-004",
+      "texto": "Los hermanos Elena y Javier Domínguez Sáez, copropietarios de una finca colindante con una carretera de titularidad provincial en el término municipal de Vejer de la Frontera, quieren solicitar a la Diputación Provincial de Cádiz autorización para construir un cerramiento. Otorgan su representación a don Luis Moreno Lara, arquitecto con colegiación obligatoria, que actúa en el ejercicio de su profesión. El lunes 10 de mayo de 2027 don Luis presenta la solicitud en papel en la oficina de asistencia en materia de registros de la Diputación, junto con un documento privado firmado por ambos hermanos en el que consta la representación. En la solicitud figura Elena en primer lugar y Javier en segundo, sin que se señale a ninguno como destinatario de las actuaciones. El procedimiento no ha tenido publicidad. Durante la instrucción, el servicio de carreteras advierte, a la vista del expediente, que el cerramiento puede afectar al acceso de doña Rosario Gil Vela, propietaria de la finca vecina, que no conoce la tramitación. Por otra parte, Elena, que no dispone de certificado electrónico ni de otro medio de firma electrónica, acude a la oficina para presentar electrónicamente un escrito con ayuda del personal."
+    },
+    "enunciado": "¿Por qué está obligado don Luis Moreno a relacionarse electrónicamente con la Diputación en este procedimiento?",
+    "opciones": {
+      "a": "Porque representa a interesados, y todo representante está obligado a relacionarse por medios electrónicos.",
+      "b": "Porque ejerce una actividad profesional que requiere colegiación obligatoria y actúa en ejercicio de dicha actividad.",
+      "c": "Porque todas las solicitudes de autorización dirigidas a una Diputación deben presentarse electrónicamente.",
+      "d": "No está obligado: al representar a personas físicas no obligadas, puede elegir el medio de comunicación."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 14.2.c) de la Ley 39/2015 obliga a relacionarse electrónicamente a quienes ejerzan una actividad profesional para la que se requiera colegiación obligatoria, para los trámites y actuaciones que realicen con las Administraciones en ejercicio de dicha actividad profesional. Don Luis es arquitecto colegiado y actúa en el ejercicio de su profesión.",
+    "explicacion_opciones": {
+      "a": "El art. 14.2.d) solo obliga a quien represente a un interesado que esté obligado; los hermanos, personas físicas, no lo están.",
+      "c": "La Ley 39/2015 no impone esa obligación general; las personas físicas pueden elegir el medio (art. 14.1).",
+      "d": "Aunque los hermanos puedan elegir, don Luis está obligado por su condición de profesional colegiado (art. 14.2.c)."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "14",
+        "apartado": "2.c",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E11"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave; única opción defendible. Sin version_futura_vigencia.",
+      "texto_comprobado": "ley39-2015 art. 14.2.c (versión 20151002)",
+      "nivel": "normal",
+      "huella": "295dc7c09dc1c385"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E04-005",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_aux_44-004",
+      "texto": "Los hermanos Elena y Javier Domínguez Sáez, copropietarios de una finca colindante con una carretera de titularidad provincial en el término municipal de Vejer de la Frontera, quieren solicitar a la Diputación Provincial de Cádiz autorización para construir un cerramiento. Otorgan su representación a don Luis Moreno Lara, arquitecto con colegiación obligatoria, que actúa en el ejercicio de su profesión. El lunes 10 de mayo de 2027 don Luis presenta la solicitud en papel en la oficina de asistencia en materia de registros de la Diputación, junto con un documento privado firmado por ambos hermanos en el que consta la representación. En la solicitud figura Elena en primer lugar y Javier en segundo, sin que se señale a ninguno como destinatario de las actuaciones. El procedimiento no ha tenido publicidad. Durante la instrucción, el servicio de carreteras advierte, a la vista del expediente, que el cerramiento puede afectar al acceso de doña Rosario Gil Vela, propietaria de la finca vecina, que no conoce la tramitación. Por otra parte, Elena, que no dispone de certificado electrónico ni de otro medio de firma electrónica, acude a la oficina para presentar electrónicamente un escrito con ayuda del personal."
+    },
+    "enunciado": "Requerido para ello, don Luis presenta la solicitud a través del registro electrónico de la Diputación el jueves 13 de mayo de 2027. ¿Qué fecha se considerará como fecha de presentación de la solicitud?",
+    "opciones": {
+      "a": "El lunes 10 de mayo de 2027, día de la presentación en papel.",
+      "b": "El martes 11 de mayo de 2027, día siguiente a la presentación en papel.",
+      "c": "El jueves 13 de mayo de 2027, día en que se realiza la subsanación.",
+      "d": "Ninguna de las anteriores es correcta."
+    },
+    "correcta": "c",
+    "explicacion": "Según el art. 68.4 de la Ley 39/2015, si alguno de los sujetos obligados del art. 14.2 o 14.3 presenta su solicitud presencialmente, la Administración le requerirá para que la subsane mediante su presentación electrónica, y se considerará como fecha de presentación aquella en que se haya realizado la subsanación: el 13 de mayo de 2027.",
+    "explicacion_opciones": {
+      "a": "La presentación en papel de un sujeto obligado no fija la fecha; vale la de la subsanación (art. 68.4).",
+      "b": "La ley no toma como referencia el día siguiente a la presentación presencial, sino la fecha de subsanación (art. 68.4).",
+      "d": "La opción c) recoge exactamente la regla del art. 68.4."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "68",
+        "apartado": "4",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E04"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave; única opción defendible. Sin version_futura_vigencia.",
+      "texto_comprobado": "ley39-2015 art. 68.4 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "2de6c1c4214e7fb9"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E11-002",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_aux_44-004",
+      "texto": "Los hermanos Elena y Javier Domínguez Sáez, copropietarios de una finca colindante con una carretera de titularidad provincial en el término municipal de Vejer de la Frontera, quieren solicitar a la Diputación Provincial de Cádiz autorización para construir un cerramiento. Otorgan su representación a don Luis Moreno Lara, arquitecto con colegiación obligatoria, que actúa en el ejercicio de su profesión. El lunes 10 de mayo de 2027 don Luis presenta la solicitud en papel en la oficina de asistencia en materia de registros de la Diputación, junto con un documento privado firmado por ambos hermanos en el que consta la representación. En la solicitud figura Elena en primer lugar y Javier en segundo, sin que se señale a ninguno como destinatario de las actuaciones. El procedimiento no ha tenido publicidad. Durante la instrucción, el servicio de carreteras advierte, a la vista del expediente, que el cerramiento puede afectar al acceso de doña Rosario Gil Vela, propietaria de la finca vecina, que no conoce la tramitación. Por otra parte, Elena, que no dispone de certificado electrónico ni de otro medio de firma electrónica, acude a la oficina para presentar electrónicamente un escrito con ayuda del personal."
+    },
+    "enunciado": "En relación con la representación que ostenta don Luis, ¿cuál de las siguientes afirmaciones es correcta?",
+    "opciones": {
+      "a": "Al tratarse de una solicitud, la representación se presume y no es necesario acreditarla.",
+      "b": "Solo puede acreditarse mediante apoderamiento apud acta o inscripción en el registro de apoderamientos.",
+      "c": "Solo puede acreditarse mediante escritura pública otorgada ante notario por ambos hermanos.",
+      "d": "Debe acreditarse, y vale cualquier medio válido en Derecho que deje constancia fidedigna de ella."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 5.3 de la Ley 39/2015 exige acreditar la representación para formular solicitudes en nombre de otra persona (la presunción se limita a los actos de mero trámite), y el art. 5.4 permite acreditarla mediante cualquier medio válido en Derecho que deje constancia fidedigna de su existencia; el apoderamiento apud acta y la inscripción en el registro de apoderamientos se tienen por acreditación, pero no son los únicos medios.",
+    "explicacion_opciones": {
+      "a": "La representación solo se presume para actos y gestiones de mero trámite; para formular solicitudes debe acreditarse (art. 5.3).",
+      "b": "El apud acta y el registro de apoderamientos son medios admitidos, pero no exclusivos (art. 5.4).",
+      "c": "La ley no exige escritura notarial: basta cualquier medio válido en Derecho que deje constancia fidedigna (art. 5.4)."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "5",
+        "apartado": "3",
+        "version_boe": "20151002"
+      },
+      {
+        "norma": "ley39-2015",
+        "articulo": "5",
+        "apartado": "4",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E11"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave; única opción defendible. Sin version_futura_vigencia.",
+      "texto_comprobado": "ley39-2015 art. 5.3 (versión 20151002); ley39-2015 art. 5.4 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "5b8099efd0aa247f"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E11-003",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_aux_44-004",
+      "texto": "Los hermanos Elena y Javier Domínguez Sáez, copropietarios de una finca colindante con una carretera de titularidad provincial en el término municipal de Vejer de la Frontera, quieren solicitar a la Diputación Provincial de Cádiz autorización para construir un cerramiento. Otorgan su representación a don Luis Moreno Lara, arquitecto con colegiación obligatoria, que actúa en el ejercicio de su profesión. El lunes 10 de mayo de 2027 don Luis presenta la solicitud en papel en la oficina de asistencia en materia de registros de la Diputación, junto con un documento privado firmado por ambos hermanos en el que consta la representación. En la solicitud figura Elena en primer lugar y Javier en segundo, sin que se señale a ninguno como destinatario de las actuaciones. El procedimiento no ha tenido publicidad. Durante la instrucción, el servicio de carreteras advierte, a la vista del expediente, que el cerramiento puede afectar al acceso de doña Rosario Gil Vela, propietaria de la finca vecina, que no conoce la tramitación. Por otra parte, Elena, que no dispone de certificado electrónico ni de otro medio de firma electrónica, acude a la oficina para presentar electrónicamente un escrito con ayuda del personal."
+    },
+    "enunciado": "Si la Diputación considerara insuficiente el documento privado aportado para acreditar la representación, ¿qué consecuencia tendría?",
+    "opciones": {
+      "a": "No impediría tener por realizado el acto si se subsana en el plazo de diez días que debe conceder el órgano.",
+      "b": "No impediría tener por realizado el acto, siempre que se subsane el defecto en un plazo máximo de quince días.",
+      "c": "Se tendría por no presentada la solicitud, debiendo los hermanos presentarla de nuevo personalmente.",
+      "d": "Se requeriría a los hermanos para que comparecieran personalmente en el plazo de cinco días."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 5.6 de la Ley 39/2015 dispone que la falta o insuficiente acreditación de la representación no impedirá que se tenga por realizado el acto, siempre que se aporte aquella o se subsane el defecto dentro del plazo de diez días que deberá conceder al efecto el órgano administrativo, o de un plazo superior cuando las circunstancias del caso así lo requieran.",
+    "explicacion_opciones": {
+      "b": "El plazo que debe conceder el órgano es de diez días, no de quince (art. 5.6).",
+      "c": "La insuficiente acreditación no impide tener por realizado el acto si se subsana (art. 5.6).",
+      "d": "La ley no exige comparecencia personal, sino aportar la acreditación o subsanar el defecto en diez días (art. 5.6)."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "5",
+        "apartado": "6",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E11"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave; única opción defendible. Sin version_futura_vigencia.",
+      "texto_comprobado": "ley39-2015 art. 5.6 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "58d2ff625b077409"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E11-004",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_aux_44-004",
+      "texto": "Los hermanos Elena y Javier Domínguez Sáez, copropietarios de una finca colindante con una carretera de titularidad provincial en el término municipal de Vejer de la Frontera, quieren solicitar a la Diputación Provincial de Cádiz autorización para construir un cerramiento. Otorgan su representación a don Luis Moreno Lara, arquitecto con colegiación obligatoria, que actúa en el ejercicio de su profesión. El lunes 10 de mayo de 2027 don Luis presenta la solicitud en papel en la oficina de asistencia en materia de registros de la Diputación, junto con un documento privado firmado por ambos hermanos en el que consta la representación. En la solicitud figura Elena en primer lugar y Javier en segundo, sin que se señale a ninguno como destinatario de las actuaciones. El procedimiento no ha tenido publicidad. Durante la instrucción, el servicio de carreteras advierte, a la vista del expediente, que el cerramiento puede afectar al acceso de doña Rosario Gil Vela, propietaria de la finca vecina, que no conoce la tramitación. Por otra parte, Elena, que no dispone de certificado electrónico ni de otro medio de firma electrónica, acude a la oficina para presentar electrónicamente un escrito con ayuda del personal."
+    },
+    "enunciado": "Supongamos que, más adelante, los hermanos revocan la representación de don Luis y presentan conjuntamente un escrito, en el que Elena figura en primer término y Javier en segundo, sin designar representante ni señalar a ninguno de ellos como destinatario de las actuaciones. ¿Con quién se efectuarán las actuaciones a que dé lugar?",
+    "opciones": {
+      "a": "Con ambos hermanos conjuntamente, notificando a cada uno por separado.",
+      "b": "Con Elena, por ser la interesada que figura en primer término.",
+      "c": "Con el hermano que elija el órgano que tramita el procedimiento.",
+      "d": "Con Javier, por ser el último que firma el escrito."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 7 de la Ley 39/2015 establece que, cuando en una solicitud, escrito o comunicación figuren varios interesados, las actuaciones se efectuarán con el representante o el interesado que expresamente hayan señalado y, en su defecto, con el que figure en primer término, que es Elena.",
+    "explicacion_opciones": {
+      "a": "La ley no prevé actuar con todos los interesados, sino con el señalado o, en su defecto, con el que figure en primer término (art. 7).",
+      "c": "La elección no corresponde al órgano: a falta de designación, se actúa con el que figure en primer término (art. 7).",
+      "d": "El criterio legal es figurar en primer término, no el orden de las firmas (art. 7)."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "7",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E11"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente con el art. 7 Ley 39/2015: sin designación expresa, las actuaciones se efectúan con el interesado que figure en primer término. El enunciado corregido ya fija que en el escrito conjunto Elena figura en primer término y que no se designa representante ni destinatario, así que la alegación queda resuelta y solo b) es defendible. a) (actuar con todos), c) (elección del órgano) y d) (último firmante) no tienen apoyo en el texto legal. Sin version_futura_vigencia.",
+      "texto_comprobado": "ley39-2015 art. 7 (versión 20151002)",
+      "nivel": "experto",
+      "huella": "013d208a6d0479b8"
+    },
+    "notas": "[2026-12-01] Alegación aceptada: el enunciado no decía quién figura primero en el escrito conjunto (art. 7 Ley 39/2015); se añade el dato, la clave no cambia"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E11-005",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_aux_44-004",
+      "texto": "Los hermanos Elena y Javier Domínguez Sáez, copropietarios de una finca colindante con una carretera de titularidad provincial en el término municipal de Vejer de la Frontera, quieren solicitar a la Diputación Provincial de Cádiz autorización para construir un cerramiento. Otorgan su representación a don Luis Moreno Lara, arquitecto con colegiación obligatoria, que actúa en el ejercicio de su profesión. El lunes 10 de mayo de 2027 don Luis presenta la solicitud en papel en la oficina de asistencia en materia de registros de la Diputación, junto con un documento privado firmado por ambos hermanos en el que consta la representación. En la solicitud figura Elena en primer lugar y Javier en segundo, sin que se señale a ninguno como destinatario de las actuaciones. El procedimiento no ha tenido publicidad. Durante la instrucción, el servicio de carreteras advierte, a la vista del expediente, que el cerramiento puede afectar al acceso de doña Rosario Gil Vela, propietaria de la finca vecina, que no conoce la tramitación. Por otra parte, Elena, que no dispone de certificado electrónico ni de otro medio de firma electrónica, acude a la oficina para presentar electrónicamente un escrito con ayuda del personal."
+    },
+    "enunciado": "A la vista de la posible afectación del acceso a la finca de doña Rosario Gil, ¿qué debe hacer la Diputación?",
+    "opciones": {
+      "a": "Comunicar a doña Rosario la tramitación del procedimiento, al resultar del expediente su identificación y poder verse afectada por la resolución.",
+      "b": "Nada, porque solo tienen la condición de interesados quienes promueven el procedimiento.",
+      "c": "Publicar un anuncio en el «Boletín Oficial» de la Provincia para que cualquier afectado pueda personarse.",
+      "d": "Esperar a que doña Rosario se persone, ya que la Administración no puede dirigirse a quien no es parte."
+    },
+    "correcta": "a",
+    "explicacion": "Según el art. 8 de la Ley 39/2015, si durante la instrucción de un procedimiento que no haya tenido publicidad se advierte la existencia de personas titulares de derechos o intereses legítimos y directos cuya identificación resulte del expediente y que puedan resultar afectados por la resolución, se comunicará a dichas personas la tramitación del procedimiento. Además, el art. 4.1.b) considera interesados a quienes, sin haber iniciado el procedimiento, tengan derechos que puedan resultar afectados.",
+    "explicacion_opciones": {
+      "b": "También son interesados quienes, sin haber iniciado el procedimiento, tengan derechos que puedan resultar afectados (art. 4.1.b).",
+      "c": "La ley prevé la comunicación a la persona identificada en el expediente, no un anuncio en el boletín (art. 8).",
+      "d": "La Administración debe comunicarle la tramitación de oficio (art. 8)."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "8",
+        "version_boe": "20151002"
+      },
+      {
+        "norma": "ley39-2015",
+        "articulo": "4",
+        "apartado": "1.b",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E11"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave; única opción defendible. Sin version_futura_vigencia.",
+      "texto_comprobado": "ley39-2015 art. 8 (versión 20151002); ley39-2015 art. 4.1.b (versión 20151002)",
+      "nivel": "normal",
+      "huella": "f63f3fc385922014"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E11-006",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_aux_44-004",
+      "texto": "Los hermanos Elena y Javier Domínguez Sáez, copropietarios de una finca colindante con una carretera de titularidad provincial en el término municipal de Vejer de la Frontera, quieren solicitar a la Diputación Provincial de Cádiz autorización para construir un cerramiento. Otorgan su representación a don Luis Moreno Lara, arquitecto con colegiación obligatoria, que actúa en el ejercicio de su profesión. El lunes 10 de mayo de 2027 don Luis presenta la solicitud en papel en la oficina de asistencia en materia de registros de la Diputación, junto con un documento privado firmado por ambos hermanos en el que consta la representación. En la solicitud figura Elena en primer lugar y Javier en segundo, sin que se señale a ninguno como destinatario de las actuaciones. El procedimiento no ha tenido publicidad. Durante la instrucción, el servicio de carreteras advierte, a la vista del expediente, que el cerramiento puede afectar al acceso de doña Rosario Gil Vela, propietaria de la finca vecina, que no conoce la tramitación. Por otra parte, Elena, que no dispone de certificado electrónico ni de otro medio de firma electrónica, acude a la oficina para presentar electrónicamente un escrito con ayuda del personal."
+    },
+    "enunciado": "Elena no dispone de medios de identificación ni de firma electrónica. Según el artículo 12 de la Ley 39/2015, ¿cómo puede presentar electrónicamente su escrito en la oficina?",
+    "opciones": {
+      "a": "Otorgando un apoderamiento apud acta a favor del funcionario de la oficina para que actúe en su nombre.",
+      "b": "No puede: la firma electrónica es personal y solo la puede realizar el propio interesado.",
+      "c": "Puede firmar por ella un funcionario habilitado, si Elena se identifica y presta consentimiento expreso.",
+      "d": "Un funcionario habilitado puede firmar por ella, pero solo si Elena estuviera obligada a relacionarse electrónicamente."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 12.2 de la Ley 39/2015 permite que, si un interesado no incluido en los apartados 2 y 3 del art. 14 carece de los medios electrónicos necesarios, su identificación o firma electrónica sea realizada válidamente por un funcionario público mediante su sistema de firma, siendo necesario que el interesado se identifique ante el funcionario y preste su consentimiento expreso, del que deberá quedar constancia para los casos de discrepancia o litigio.",
+    "explicacion_opciones": {
+      "a": "La ley no exige apoderar al funcionario; basta que Elena se identifique y preste su consentimiento expreso (art. 12.2).",
+      "b": "La ley sí permite que un funcionario realice la identificación o firma del interesado que carezca de medios (art. 12.2).",
+      "d": "Esta asistencia está prevista precisamente para interesados no obligados, es decir, no incluidos en el art. 14.2 y 14.3 (art. 12.2)."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "12",
+        "apartado": "2",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E11"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente: coincide con la clave; única opción defendible. Sin version_futura_vigencia.",
+      "texto_comprobado": "ley39-2015 art. 12.2 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "8df5fb05f944a907"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-E11-007",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_aux_44-004",
+      "texto": "Los hermanos Elena y Javier Domínguez Sáez, copropietarios de una finca colindante con una carretera de titularidad provincial en el término municipal de Vejer de la Frontera, quieren solicitar a la Diputación Provincial de Cádiz autorización para construir un cerramiento. Otorgan su representación a don Luis Moreno Lara, arquitecto con colegiación obligatoria, que actúa en el ejercicio de su profesión. El lunes 10 de mayo de 2027 don Luis presenta la solicitud en papel en la oficina de asistencia en materia de registros de la Diputación, junto con un documento privado firmado por ambos hermanos en el que consta la representación. En la solicitud figura Elena en primer lugar y Javier en segundo, sin que se señale a ninguno como destinatario de las actuaciones. El procedimiento no ha tenido publicidad. Durante la instrucción, el servicio de carreteras advierte, a la vista del expediente, que el cerramiento puede afectar al acceso de doña Rosario Gil Vela, propietaria de la finca vecina, que no conoce la tramitación. Por otra parte, Elena, que no dispone de certificado electrónico ni de otro medio de firma electrónica, acude a la oficina para presentar electrónicamente un escrito con ayuda del personal."
+    },
+    "enunciado": "Según el artículo 11 de la Ley 39/2015, ¿para cuál de las siguientes actuaciones de los hermanos NO puede la Diputación exigirles el uso obligatorio de firma, bastando con que acrediten su identidad?",
+    "opciones": {
+      "a": "Para desistir de la solicitud de autorización.",
+      "b": "Para interponer recurso contra la resolución.",
+      "c": "Para renunciar a los derechos derivados de la autorización.",
+      "d": "Para consultar el estado de tramitación del expediente."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 11.2 de la Ley 39/2015 limita la exigencia de firma a formular solicitudes, presentar declaraciones responsables o comunicaciones, interponer recursos, desistir de acciones y renunciar a derechos. Para las demás actuaciones basta con acreditar previamente la identidad (art. 11.1), como ocurre con la consulta del estado de tramitación.",
+    "explicacion_opciones": {
+      "a": "Desistir de acciones es uno de los supuestos en que se exige firma (art. 11.2.d).",
+      "b": "Interponer recursos exige firma (art. 11.2.c).",
+      "c": "Renunciar a derechos exige firma (art. 11.2.e)."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "11",
+        "apartado": "2",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_aux_44": [
+        "E11"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Art. 11.2 enumera solicitudes, declaraciones responsables/comunicaciones, recursos, desistir de acciones y renunciar a derechos; consultar el estado del expediente queda fuera. Única opción ajena a la lista.",
+      "texto_comprobado": "ley39-2015 art. 11.2 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "d73646d7da298273"
+    }
+  }
+]

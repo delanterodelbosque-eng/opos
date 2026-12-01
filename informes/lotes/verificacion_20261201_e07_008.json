@@ -1,0 +1,18 @@
+[
+ {
+  "id": "GEN-dipucadiz_aux_44-E07-008",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Resuelta de forma independiente desde los bloques propios a134 y a136 reimportados: el art. 134.1 dice que la expedicion de certificaciones a solicitud de particulares debera ser decretada por el Presidente, y el art. 136.2 que las certificaciones expedidas sin acta aprobada llevan la salvedad correspondiente. Coincide con la clave a. b) falso (136.2 permite expedirla), c) falso (exige decreto y salvedad), d) falso (decreta el Presidente, no la Junta). El caso es coherente (Comision de Gobierno = Junta de Gobierno aclarado) y la pregunta no depende de las fechas ni de los quorums. Mismas referencias y misma version (20230411) que antes de la reimportacion; sin version_futura_vigencia. Explicaciones presentes y correctas.",
+   "texto_comprobado": "rom-dipucadiz art. 134.1 (version 20230411); rom-dipucadiz art. 136.2 (version 20230411)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_aux_44-E07-007",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Resuelta de forma independiente desde el bloque propio a124: art. 124.1 exige mayoria absoluta en primera convocatoria y, sin quorum, segunda convocatoria una hora despues con un tercio de los miembros y nunca menos de tres. Con 10 miembros, 4 asistentes (>3,33) bastan: clave d correcta. a) es la regla del Pleno (art. 68, dos dias despues), b) falso, c) falso (no cinco). Explicaciones coinciden con a68 y a124. Misma version 20230411 que antes de la reimportacion; sin version_futura_vigencia.",
+   "texto_comprobado": "rom-dipucadiz art. 124.1 (version 20230411); rom-dipucadiz art. 68 (version 20230411)"
+  }
+ }
+]

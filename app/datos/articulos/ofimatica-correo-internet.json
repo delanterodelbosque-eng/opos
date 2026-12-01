@@ -1,0 +1,21 @@
+{
+  "generado": "2026-12-01T14:46:25",
+  "articulos": {
+    "ofimatica-correo-internet:s001": {
+      "norma": "ofimatica-correo-internet",
+      "norma_nombre": "Correo electrónico, Internet y redes · documentación oficial (Outlook / navegador)",
+      "titulo": "Apartado 1. Mostrar, ocultar y ver el campo CCO (copia carbón oculta) en Outlook para Windows",
+      "texto": "Se aplica a\nOutlook para Microsoft 365 Outlook 2024 Outlook 2021 Outlook 2019 Outlook 2016 Microsoft Office Mi Office para iPhone Nuevo Outlook para Windows \n\nCuando escribe el nombre de un destinatario en el campo CCO (copia carbón oculta) de un correo electrónico, ese destinatario recibe una copia del correo electrónico sin que el nombre sea visible para los demás destinatarios.\n\nSeleccione una de las siguientes opciones de pestaña para la versión de Outlook que está usando.\n¿Qué versión de Outlook tengo?\n\n-\n\nNuevo Outlook\n\n-\n\nOutlook clásico\n\nNota\n\nSi los pasos descritos en esta pestaña Nuevo Outlook no funcionan, es posible que todavía no esté usando el nuevo Outlook para Windows. Seleccione Outlook clásico y siga esos pasos en su lugar.\n\n-\nEn el nuevo Outlook, abra un nuevo mensaje o responda a un mensaje.\n\n-\nEn Opciones>Mostrar campos, seleccione Mostrar CCO.\n\n-\nAgregue los nombres de las personas que desee en la línea CCO.\n\nNota\n\nAl agregar la dirección de correo electrónico de alguien al cuadro CCO (copia carbón oculta), se envía una copia del mensaje a esa persona. Otras personas que reciben el mensaje no ven la dirección en la línea CCO.\n\nDespués de activar el cuadro CCO , aparecerá cada vez que cree un mensaje hasta que se desactive. La opción para activar el campo CCO puede encontrarse en dos ubicaciones, en función de si está redactando un mensaje nuevo o respondiendo o reenviando un mensaje.\n\n- En la versión clásica de Outlook, cree un nuevo mensaje de correo electrónico o responda o reenvíe un mensaje existente.\n\n- Si el mensaje que está redactando se abre en una ventana nueva, seleccione Opciones>CCO.\n\nSi el mensaje que está redactando se abre en el panel de lectura, seleccione CCO en la cinta.\n\n- En el cuadro CCO , agregue destinatarios, redacte el mensaje y elija Enviar cuando haya terminado.",
+      "version": "20261130",
+      "url": null
+    },
+    "ofimatica-correo-internet:s003": {
+      "norma": "ofimatica-correo-internet",
+      "norma_nombre": "Correo electrónico, Internet y redes · documentación oficial (Outlook / navegador)",
+      "titulo": "Apartado 3. Ver destinatarios del cuadro CCO",
+      "texto": "Si es el destinatario de un mensaje, no podrá ver si el remitente agregó destinatarios CCO. Solo el remitente de un mensaje puede ver los nombres de los destinatarios CCO abriendo un mensaje en la carpeta Elementos enviados , donde todos los mensajes enviados se almacenan de forma predeterminada en la versión clásica de Outlook para Windows.\n\n-\nEn la carpeta Elementos enviados de la versión clásica de Outlook, abra el mensaje que envió.\n\n-\nEn el panel de lectura, consulte la sección de encabezado del mensaje.\n\nRecomendación\n\n- Un símbolo + indica que hay más destinatarios. En la captura de pantalla, por ejemplo, +11 indica que hay 11 destinatarios más en el cuadro CCO .\n\n- Elija Para expandir (abrir) la sección de encabezado del mensaje. Y elija Para contraer (cerrar) la sección de encabezado.",
+      "version": "20261130",
+      "url": null
+    }
+  }
+}

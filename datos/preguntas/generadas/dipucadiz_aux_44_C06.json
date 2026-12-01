@@ -1,0 +1,1027 @@
+[
+  {
+    "id": "GEN-dipucadiz_aux_44-C06-001",
+    "origen": "generada",
+    "enunciado": "Según el artículo 1 del Reglamento Orgánico de la Diputación Provincial de Cádiz, sus disposiciones, que regulan el régimen organizativo y el funcionamiento de los órganos necesarios y complementarios, serán de aplicación preferente a:",
+    "opciones": {
+      "a": "Toda norma que no tenga carácter básico.",
+      "b": "Toda norma estatal o autonómica, incluida la básica.",
+      "c": "Las normas autonómicas, pero no a las estatales.",
+      "d": "Únicamente a las bases de ejecución del Presupuesto."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 1 del ROM dispone que los órganos necesarios y complementarios de la Diputación «se regirán por las disposiciones de este Reglamento, que serán de aplicación preferente a toda norma que no tenga carácter básico».",
+    "explicacion_opciones": {
+      "b": "El ROM no prevalece sobre la legislación básica: solo sobre las normas sin carácter básico (art. 1); la básica estatal y autonómica le preceden (art. 2).",
+      "c": "El art. 1 no distingue entre estatales y autonómicas: prevalece sobre toda norma no básica.",
+      "d": "El art. 1 no limita su preferencia a las bases de ejecución: se aplica con preferencia a toda norma no básica."
+    },
+    "referencias": [
+      {
+        "norma": "rom-dipucadiz",
+        "articulo": "1",
+        "version_boe": "20230411"
+      }
+    ],
+    "dificultad": 1,
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C06"
+      ],
+      "dipucadiz_admin": [
+        "C07",
+        "E20"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "notas": "[20261201] Cambio normativo en rom-dipucadiz art. 1: revisar. [2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal; coincide con la clave y los distractores no son defendibles.",
+      "texto_comprobado": "rom-dipucadiz art. 1 (versión 20230411, texto reimportado con primera línea)",
+      "nivel": "normal",
+      "huella": "0d0effb2e45a42a6"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-C06-002",
+    "origen": "generada",
+    "enunciado": "En la prelación de fuentes que establece el artículo 2 del Reglamento Orgánico de la Diputación Provincial de Cádiz para las materias que regula, el propio Reglamento Orgánico ocupa:",
+    "opciones": {
+      "a": "El primer lugar, por delante incluso de la legislación básica del Estado y de la Comunidad Autónoma.",
+      "b": "El segundo lugar, inmediatamente después de la legislación básica del Estado.",
+      "c": "El tercer lugar, tras la legislación básica del Estado y la de la Comunidad Autónoma Andaluza.",
+      "d": "El último lugar, después de la legislación general del Estado."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 2 del ROM fija esta prelación: legislación básica del Estado; legislación básica de la Comunidad Autónoma Andaluza; Reglamento Orgánico; legislación general del Estado. El ROM ocupa, por tanto, el tercer lugar.",
+    "explicacion_opciones": {
+      "a": "La legislación básica del Estado ocupa el primer lugar (art. 2).",
+      "b": "Entre la legislación básica del Estado y el ROM se sitúa la legislación básica de la Comunidad Autónoma Andaluza (art. 2).",
+      "d": "La legislación general del Estado va después del ROM, no antes (art. 2)."
+    },
+    "referencias": [
+      {
+        "norma": "rom-dipucadiz",
+        "articulo": "2",
+        "version_boe": "20230411"
+      }
+    ],
+    "dificultad": 2,
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C06"
+      ],
+      "dipucadiz_admin": [
+        "C07",
+        "E20"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "notas": "[20261201] Cambio normativo en rom-dipucadiz art. 2: revisar. [2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal; coincide con la clave y los distractores no son defendibles.",
+      "texto_comprobado": "rom-dipucadiz art. 2 (versión 20230411, texto reimportado con primera línea)",
+      "nivel": "normal",
+      "huella": "3302241ec610fd49"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-C06-003",
+    "origen": "generada",
+    "enunciado": "Según el artículo 3 del Reglamento Orgánico de la Diputación Provincial de Cádiz, no es un órgano necesario de la Diputación:",
+    "opciones": {
+      "a": "La Comisión Especial de Cuentas.",
+      "b": "Las Comisiones Informativas.",
+      "c": "Los Vicepresidentes.",
+      "d": "Los Diputados Delegados."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 3 del ROM considera órganos necesarios al Presidente, los Vicepresidentes, la Comisión de Gobierno, el Pleno, las Comisiones Informativas y la Comisión Especial de Cuentas, y órganos complementarios a «los Diputados Delegados».",
+    "explicacion_opciones": {
+      "a": "La Comisión Especial de Cuentas es órgano necesario según el art. 3 del ROM.",
+      "b": "Las Comisiones Informativas son órgano necesario según el art. 3 del ROM.",
+      "c": "Los Vicepresidentes son órgano necesario según el art. 3 del ROM."
+    },
+    "referencias": [
+      {
+        "norma": "rom-dipucadiz",
+        "articulo": "3",
+        "version_boe": "20230411"
+      }
+    ],
+    "dificultad": 2,
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C06"
+      ],
+      "dipucadiz_admin": [
+        "C07"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "notas": "[20261201] Cambio normativo en rom-dipucadiz art. 3: revisar. [2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal; coincide con la clave y los distractores no son defendibles.",
+      "texto_comprobado": "rom-dipucadiz art. 3 (versión 20230411, texto reimportado con primera línea)",
+      "nivel": "normal",
+      "huella": "75a5eb830e977284"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-C06-004",
+    "origen": "generada",
+    "enunciado": "De acuerdo con el artículo 37.4 del Reglamento Orgánico de la Diputación Provincial de Cádiz, la renuncia del Presidente a su cargo:",
+    "opciones": {
+      "a": "Conlleva la pérdida de su condición de Diputado y debe presentarse ante la Junta Electoral de Zona.",
+      "b": "Debe hacerse efectiva por escrito ante el Pleno, que deberá adoptar acuerdo de conocimiento dentro de los diez días siguientes.",
+      "c": "Debe hacerse efectiva por escrito ante el Pleno, que deberá adoptar acuerdo de conocimiento dentro del mes siguiente.",
+      "d": "Debe hacerse efectiva por escrito ante la Comisión de Gobierno, que dará cuenta de ella al Pleno en la siguiente sesión ordinaria que se celebre."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 37.4 del ROM establece que el Presidente puede renunciar sin perder su condición de Diputado y que «la renuncia deberá hacerse efectiva por escrito ante el Pleno, que deberá adoptar acuerdo de conocimiento dentro de los diez días siguientes».",
+    "explicacion_opciones": {
+      "a": "El Presidente puede renunciar «sin perder por ello su condición de Diputado» y la renuncia se hace ante el Pleno (art. 37.4).",
+      "c": "El plazo para el acuerdo de conocimiento es de diez días, no de un mes (art. 37.4).",
+      "d": "La renuncia se hace efectiva ante el Pleno, no ante la Comisión de Gobierno (art. 37.4)."
+    },
+    "referencias": [
+      {
+        "norma": "rom-dipucadiz",
+        "articulo": "37",
+        "apartado": "4",
+        "version_boe": "20230411"
+      }
+    ],
+    "dificultad": 2,
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C06"
+      ],
+      "dipucadiz_admin": [
+        "C07"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal; coincide con la clave y los distractores no son defendibles.",
+      "texto_comprobado": "rom-dipucadiz art. 37.4 (versión 20230411, texto reimportado con primera línea)",
+      "nivel": "normal",
+      "huella": "7cbf8376fb542dc8"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-C06-005",
+    "origen": "generada",
+    "enunciado": "El número legal de miembros de una Diputación Provincial es de 31 Diputados. Conforme al artículo 43.2 del Reglamento Orgánico de la Diputación Provincial de Cádiz, ¿cuántos Diputados, como máximo, puede nombrar el Presidente miembros de la Comisión de Gobierno?",
+    "opciones": {
+      "a": "15.",
+      "b": "11.",
+      "c": "10.",
+      "d": "16."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 43.2 del ROM limita el número de Diputados miembros de la Comisión de Gobierno al tercio del número legal de miembros de la Corporación, y precisa que «no se tendrán en cuenta los decimales que resulten de dividir por tres el número total de diputados». 31 / 3 = 10,33; sin decimales, el máximo es 10.",
+    "explicacion_opciones": {
+      "a": "15 sería aproximadamente la mitad; el límite es el tercio del número legal (art. 43.2).",
+      "b": "Redondea al alza; el art. 43.2 ordena no tener en cuenta los decimales (31 / 3 = 10,33 → 10).",
+      "d": "16 sería la mayoría absoluta de 31; el límite es el tercio, sin decimales (art. 43.2)."
+    },
+    "referencias": [
+      {
+        "norma": "rom-dipucadiz",
+        "articulo": "43",
+        "apartado": "2",
+        "version_boe": "20230411"
+      }
+    ],
+    "dificultad": 3,
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C06"
+      ]
+    },
+    "estado": "rechazada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "rechazada",
+      "motivo": "La respuesta c (10) es correcta aritmeticamente (31/3=10,33, art. 43.2 ROM), pero el enunciado afirma como dato general que 'El numero legal de miembros de una Diputacion Provincial es de 31 Diputados'. Es falso con caracter general: el art. 204 LOREG fija 25, 27, 31 o 51 segun residentes. 31 corresponde a la horquilla 1.000.001-3.500.000 (donde encaja Cadiz), pero el enunciado no lo dice y es un dato ajeno al ROM que el opositor podria discutir. Induce a error; reformular citando art. 204 LOREG o indicando 'en una Diputacion de 31 Diputados'.",
+      "texto_comprobado": "rom-dipucadiz art. 43.2 (20230411); loreg art. 204.1",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-C06-006",
+    "origen": "generada",
+    "enunciado": "Según el artículo 44.1 del Reglamento Orgánico de la Diputación Provincial de Cádiz, la Comisión de Gobierno será informada de todas las decisiones del Presidente, y esta información tendrá carácter previo a la adopción de la decisión:",
+    "opciones": {
+      "a": "En todo caso, sin excepción alguna.",
+      "b": "Siempre que la importancia así lo requiera.",
+      "c": "Solo cuando se trate de materias delegadas por el Pleno.",
+      "d": "Únicamente cuando lo solicite un tercio de sus miembros."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 44.1 del ROM dispone que la Comisión de Gobierno «será informada de todas las decisiones del Presidente. Esta información tendrá carácter previo a la adopción de la decisión, siempre que la importancia así lo requiera».",
+    "explicacion_opciones": {
+      "a": "El carácter previo no es incondicionado: solo cuando la importancia lo requiera (art. 44.1).",
+      "c": "El art. 44.1 no lo vincula a las materias delegadas por el Pleno, sino a la importancia de la decisión.",
+      "d": "El art. 44.1 no exige ninguna solicitud de sus miembros."
+    },
+    "referencias": [
+      {
+        "norma": "rom-dipucadiz",
+        "articulo": "44",
+        "apartado": "1",
+        "version_boe": "20230411"
+      }
+    ],
+    "dificultad": 2,
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C06"
+      ],
+      "dipucadiz_admin": [
+        "C07"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal; coincide con la clave y los distractores no son defendibles.",
+      "texto_comprobado": "rom-dipucadiz art. 44.1 (versión 20230411, texto reimportado con primera línea)",
+      "nivel": "normal",
+      "huella": "cd162b41ca8fc063"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-C06-007",
+    "origen": "generada",
+    "enunciado": "De acuerdo con el artículo 49.1 del Reglamento Orgánico de la Diputación Provincial de Cádiz, el acuerdo plenario por el que se produzca la delegación de atribuciones del Pleno se adoptará por:",
+    "opciones": {
+      "a": "Mayoría absoluta.",
+      "b": "Mayoría de dos tercios.",
+      "c": "Mayoría de tres quintos.",
+      "d": "Mayoría simple."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 49.1 del ROM establece que el acuerdo plenario de delegación «se adoptará por mayoría simple» y surtirá efectos desde el día siguiente al de su adopción.",
+    "explicacion_opciones": {
+      "a": "El art. 49.1 exige mayoría simple, no absoluta.",
+      "b": "El art. 49.1 exige mayoría simple, no de dos tercios.",
+      "c": "El art. 49.1 exige mayoría simple, no de tres quintos."
+    },
+    "referencias": [
+      {
+        "norma": "rom-dipucadiz",
+        "articulo": "49",
+        "apartado": "1",
+        "version_boe": "20230411"
+      }
+    ],
+    "dificultad": 1,
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C06"
+      ],
+      "dipucadiz_admin": [
+        "C07"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal; coincide con la clave y los distractores no son defendibles.",
+      "texto_comprobado": "rom-dipucadiz art. 49.1 (versión 20230411, texto reimportado con primera línea)",
+      "nivel": "normal",
+      "huella": "f71820782134cb20"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-C06-008",
+    "origen": "generada",
+    "enunciado": "Según el artículo 52.c) del Reglamento Orgánico de la Diputación Provincial de Cádiz, la adscripción concreta a cada Comisión Informativa de los miembros que representan a cada grupo político se realizará mediante escrito del Portavoz dirigido al Presidente en el plazo de:",
+    "opciones": {
+      "a": "Tres días hábiles siguientes a la sesión del Pleno en que se establezca su creación.",
+      "b": "Cinco días hábiles siguientes a la sesión del Pleno en que se establezca su creación.",
+      "c": "Diez días hábiles siguientes a la sesión del Pleno en que se establezca su creación.",
+      "d": "Quince días naturales siguientes a la sesión del Pleno en que se establezca su creación."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 52.c) del ROM dispone que la adscripción se realizará «mediante escrito del Portavoz del mismo dirigido al Presidente, en el plazo de cinco días hábiles siguientes a la Sesión del Pleno en la que se establezca su creación».",
+    "explicacion_opciones": {
+      "a": "Tres días hábiles es el plazo de aceptación tácita de las delegaciones (art. 55.1); para la adscripción son cinco (art. 52.c).",
+      "c": "Son cinco días hábiles, no diez (art. 52.c).",
+      "d": "Son cinco días hábiles, no quince naturales (art. 52.c)."
+    },
+    "referencias": [
+      {
+        "norma": "rom-dipucadiz",
+        "articulo": "52",
+        "apartado": "c",
+        "version_boe": "20230411"
+      }
+    ],
+    "dificultad": 2,
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C06"
+      ],
+      "dipucadiz_admin": [
+        "C07"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal; coincide con la clave y los distractores no son defendibles.",
+      "texto_comprobado": "rom-dipucadiz art. 52.c (versión 20230411, texto reimportado con primera línea)",
+      "nivel": "normal",
+      "huella": "492bcdb5be2ea0e0"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-C06-009",
+    "origen": "generada",
+    "enunciado": "Conforme al artículo 55.1 del Reglamento Orgánico de la Diputación Provincial de Cádiz, la delegación de atribuciones se entenderá aceptada tácitamente si el destinatario no manifiesta expresamente ante el órgano delegante que no la acepta en el término de:",
+    "opciones": {
+      "a": "Tres días hábiles contados desde la notificación del acuerdo.",
+      "b": "Cinco días hábiles contados desde la notificación del acuerdo.",
+      "c": "Diez días naturales contados desde la firma del decreto.",
+      "d": "Un mes contado desde su publicación en el Boletín Oficial de la Provincia."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 55.1 del ROM dispone que la delegación «se entenderá aceptada tácitamente si en el término de tres días hábiles contados desde la notificación del acuerdo el miembro u órgano destinatario de la delegación no hace manifestación expresa ante el órgano delegante de que no acepta la delegación».",
+    "explicacion_opciones": {
+      "b": "Cinco días hábiles es el plazo de adscripción a las Comisiones Informativas (art. 52.c); para la aceptación tácita son tres (art. 55.1).",
+      "c": "Son tres días hábiles desde la notificación, no diez naturales desde la firma (art. 55.1).",
+      "d": "Son tres días hábiles desde la notificación, no un mes desde la publicación (art. 55.1)."
+    },
+    "referencias": [
+      {
+        "norma": "rom-dipucadiz",
+        "articulo": "55",
+        "apartado": "1",
+        "version_boe": "20230411"
+      }
+    ],
+    "dificultad": 2,
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C06"
+      ],
+      "dipucadiz_admin": [
+        "C07"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal; coincide con la clave y los distractores no son defendibles.",
+      "texto_comprobado": "rom-dipucadiz art. 55.1 (versión 20230411, texto reimportado con primera línea)",
+      "nivel": "normal",
+      "huella": "1b677de843164542"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-C06-010",
+    "origen": "generada",
+    "enunciado": "Según el artículo 60.4 del Reglamento Orgánico de la Diputación Provincial de Cádiz, la delegación especial relativa a un determinado servicio:",
+    "opciones": {
+      "a": "Puede contener todas las facultades delegables del Presidente, incluida la de emitir actos que afecten a terceros.",
+      "b": "Limita su eficacia al tiempo de gestión o ejecución del proyecto o asunto para el que se otorga, con todas las facultades delegables.",
+      "c": "Comprende la dirección interna y la gestión de los servicios, pero no la facultad de resolver mediante actos que afecten a terceros.",
+      "d": "Solo puede otorgarse a favor de Diputados que sean miembros de la Comisión de Gobierno."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 60.4.b) del ROM dispone que la delegación especial relativa a un determinado servicio «comprenderá la dirección interna y la gestión de los servicios correspondientes pero no podrá incluir la facultad de resolver mediante actos administrativos que afecten a terceros».",
+    "explicacion_opciones": {
+      "a": "Eso se predica de la delegación especial relativa a un proyecto o asunto determinado (art. 60.4.a), no de la relativa a un servicio.",
+      "b": "La limitación temporal al tiempo del proyecto corresponde a la delegación relativa a un proyecto o asunto (art. 60.4.a).",
+      "d": "Las delegaciones especiales pueden hacerse en «cualquier Diputado» (art. 60.3), aunque no pertenezca a la Comisión de Gobierno (art. 60.2)."
+    },
+    "referencias": [
+      {
+        "norma": "rom-dipucadiz",
+        "articulo": "60",
+        "apartado": "4",
+        "version_boe": "20230411"
+      }
+    ],
+    "dificultad": 2,
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C06"
+      ],
+      "dipucadiz_admin": [
+        "C07"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal; coincide con la clave y los distractores no son defendibles.",
+      "texto_comprobado": "rom-dipucadiz art. 60.4 (versión 20230411, texto reimportado con primera línea)",
+      "nivel": "normal",
+      "huella": "a0fb4ec019cd0887"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-C06-011",
+    "origen": "generada",
+    "enunciado": "Según el artículo 32 bis de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, el nombramiento del personal directivo de las Diputaciones deberá efectuarse, con carácter general, entre funcionarios de carrera que pertenezcan a cuerpos o escalas clasificados en el subgrupo:",
+    "opciones": {
+      "a": "A2.",
+      "b": "C1.",
+      "c": "A1 o A2.",
+      "d": "A1."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 32 bis LBRL exige que el nombramiento se efectúe «entre funcionarios de carrera del Estado, de las Comunidades Autónomas, de las Entidades Locales o con habilitación de carácter nacional que pertenezcan a cuerpos o escalas clasificados en el subgrupo A1», salvo que el Reglamento Orgánico permita otra cosa en atención a las características de las funciones.",
+    "explicacion_opciones": {
+      "a": "El art. 32 bis exige el subgrupo A1, no el A2.",
+      "b": "El art. 32 bis exige el subgrupo A1, no el C1.",
+      "c": "El art. 32 bis solo menciona el subgrupo A1; el A2 no está incluido."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "32bis",
+        "version_boe": "20131230"
+      }
+    ],
+    "dificultad": 2,
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C06"
+      ],
+      "dipucadiz_admin": [
+        "C07"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal; coincide con la clave y los distractores no son defendibles.",
+      "texto_comprobado": "lbrl art. 32 bis (versión 20131230)",
+      "nivel": "normal",
+      "huella": "29342899e9a7ba5d"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-C06-012",
+    "origen": "generada",
+    "enunciado": "De acuerdo con el artículo 37.2 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, el Estado podrá delegar en las Diputaciones:",
+    "opciones": {
+      "a": "Competencias de mera ejecución, previa autorización de las Cortes Generales, cuando así lo solicite la propia Diputación.",
+      "b": "Competencias de planificación, sin necesidad de consulta a la Comunidad Autónoma, cuando el ámbito provincial sea el más idóneo.",
+      "c": "Competencias de mera ejecución, previa consulta e informe de la Comunidad Autónoma interesada, cuando el ámbito provincial sea el más idóneo.",
+      "d": "Competencias de carácter normativo en materia de régimen local, previo informe favorable de la Federación Española de Municipios y Provincias."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 37.2 LBRL dispone que «el Estado podrá, asimismo, previa consulta e informe de la Comunidad Autónoma interesada, delegar en las Diputaciones competencias de mera ejecución cuando el ámbito provincial sea el más idóneo para la prestación de los correspondientes servicios».",
+    "explicacion_opciones": {
+      "a": "El art. 37.2 exige consulta e informe de la Comunidad Autónoma, no autorización de las Cortes Generales.",
+      "b": "Son competencias de mera ejecución y requieren consulta e informe de la Comunidad Autónoma (art. 37.2).",
+      "d": "El art. 37.2 solo permite delegar competencias de mera ejecución, no normativas."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "37",
+        "apartado": "2",
+        "version_boe": "19850403"
+      }
+    ],
+    "dificultad": 2,
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C06"
+      ],
+      "dipucadiz_admin": [
+        "C07"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal; coincide con la clave y los distractores no son defendibles.",
+      "texto_comprobado": "lbrl art. 37.2 (versión 19850403)",
+      "nivel": "normal",
+      "huella": "93ed5d9444418b7d"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-C06-013",
+    "origen": "generada",
+    "enunciado": "Según el artículo 207.4 de la Ley Orgánica 5/1985, de 19 de junio, del Régimen Electoral General, la cuestión de confianza que el Presidente de la Diputación puede plantear ante el Pleno se vinculará a la aprobación o modificación de:",
+    "opciones": {
+      "a": "Los presupuestos anuales.",
+      "b": "El reglamento orgánico.",
+      "c": "El plan provincial de cooperación a las obras y servicios de competencia municipal.",
+      "d": "Todas las respuestas anteriores son correctas."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 207.4 LOREG vincula la cuestión de confianza del Presidente de la Diputación a la aprobación o modificación de cualquiera de estos asuntos: a) los presupuestos anuales; b) el reglamento orgánico; c) el plan provincial de cooperación a las obras y servicios de competencia municipal.",
+    "explicacion_opciones": {
+      "a": "Es correcta, pero no la única: el art. 207.4 también incluye el reglamento orgánico y el plan provincial de cooperación.",
+      "b": "Es correcta, pero no la única: el art. 207.4 también incluye los presupuestos anuales y el plan provincial de cooperación.",
+      "c": "Es correcta, pero no la única: el art. 207.4 también incluye los presupuestos anuales y el reglamento orgánico."
+    },
+    "referencias": [
+      {
+        "norma": "loreg",
+        "articulo": "207",
+        "apartado": "4",
+        "version_boe": "19990422"
+      }
+    ],
+    "dificultad": 2,
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C06"
+      ],
+      "dipucadiz_admin": [
+        "C07"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal; coincide con la clave y los distractores no son defendibles.",
+      "texto_comprobado": "loreg art. 207.4 (versión 19990422)",
+      "nivel": "normal",
+      "huella": "19d8551f38f08443"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-C06-014",
+    "origen": "generada",
+    "enunciado": "Conforme al artículo 33.3 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, las votaciones del Pleno de la Diputación sobre la moción de censura al Presidente y sobre la cuestión de confianza planteada por este:",
+    "opciones": {
+      "a": "Serán secretas y se realizarán por papeleta depositada en urna.",
+      "b": "Serán públicas y se realizarán mediante llamamiento nominal en todo caso.",
+      "c": "Serán públicas y se realizarán a mano alzada, salvo que el Pleno acuerde otra cosa.",
+      "d": "Serán secretas, salvo que la mayoría absoluta de Diputados acuerde que sean públicas."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 33.3 LBRL dispone que estas votaciones «serán públicas y se realizarán mediante llamamiento nominal en todo caso, y se rigen por lo dispuesto en la legislación electoral general».",
+    "explicacion_opciones": {
+      "a": "No son secretas: son públicas y por llamamiento nominal (art. 33.3).",
+      "c": "Son públicas, pero mediante llamamiento nominal «en todo caso», no a mano alzada (art. 33.3).",
+      "d": "No son secretas ni el Pleno puede decidirlo: son públicas por llamamiento nominal en todo caso (art. 33.3)."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "33",
+        "apartado": "3",
+        "version_boe": "20071031"
+      }
+    ],
+    "dificultad": 1,
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C06"
+      ],
+      "dipucadiz_admin": [
+        "C07"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal; coincide con la clave y los distractores no son defendibles.",
+      "texto_comprobado": "lbrl art. 33.3 (versión 20071031)",
+      "nivel": "normal",
+      "huella": "365bc4e17cd91174"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-C06-015",
+    "origen": "generada",
+    "enunciado": "Según el artículo 34.1 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, corresponde en todo caso al Presidente de la Diputación:",
+    "opciones": {
+      "a": "Aprobar la oferta de empleo público de acuerdo con el Presupuesto y la plantilla aprobados por el Pleno.",
+      "b": "La aprobación de la plantilla de personal, la relación de puestos de trabajo y el número y régimen del personal eventual.",
+      "c": "La alteración de la calificación jurídica de los bienes de dominio público.",
+      "d": "Todas las respuestas anteriores son correctas."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 34.1.g) LBRL atribuye al Presidente «aprobar la oferta de empleo público de acuerdo con el Presupuesto y la plantilla aprobados por el Pleno».",
+    "explicacion_opciones": {
+      "b": "La aprobación de la plantilla y de la relación de puestos de trabajo corresponde al Pleno (art. 33.2.f).",
+      "c": "La alteración de la calificación jurídica de los bienes de dominio público corresponde al Pleno (art. 33.2.g).",
+      "d": "Solo la a) es atribución del Presidente; b) y c) son del Pleno (art. 33.2.f y g)."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "34",
+        "apartado": "1",
+        "version_boe": "20071031"
+      },
+      {
+        "norma": "lbrl",
+        "articulo": "33",
+        "apartado": "2",
+        "version_boe": "20071031"
+      }
+    ],
+    "dificultad": 2,
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C06"
+      ],
+      "dipucadiz_admin": [
+        "C07"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal; coincide con la clave y los distractores no son defendibles.",
+      "texto_comprobado": "lbrl art. 34.1.g (versión 20071031)",
+      "nivel": "normal",
+      "huella": "a616c9740c0124e5"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-C06-016",
+    "origen": "generada",
+    "enunciado": "De acuerdo con el artículo 33 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, ¿cuál de las siguientes atribuciones del Pleno de la Diputación puede delegarse en el Presidente o en la Junta (Comisión) de Gobierno?",
+    "opciones": {
+      "a": "La aprobación de las ordenanzas provinciales.",
+      "b": "La declaración de lesividad de los actos de la Diputación.",
+      "c": "La aprobación de los planes de carácter provincial.",
+      "d": "La votación sobre la moción de censura al Presidente de la Diputación."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 33.4 LBRL permite al Pleno delegar sus atribuciones salvo las del número 2, letras a), b), c), d), e), f), h) y ñ), y las del número 3. La declaración de lesividad es la letra j) del art. 33.2, que no figura entre las excepciones, por lo que es delegable.",
+    "explicacion_opciones": {
+      "a": "La aprobación de ordenanzas es la letra b) del art. 33.2, indelegable según el art. 33.4.",
+      "c": "La aprobación de los planes provinciales es la letra d) del art. 33.2, indelegable según el art. 33.4.",
+      "d": "La moción de censura es el número 3 del art. 33, que el art. 33.4 excluye de la delegación."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "33",
+        "apartado": "4",
+        "version_boe": "20071031"
+      },
+      {
+        "norma": "lbrl",
+        "articulo": "33",
+        "apartado": "2",
+        "version_boe": "20071031"
+      }
+    ],
+    "dificultad": 2,
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C06"
+      ],
+      "dipucadiz_admin": [
+        "C07"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal; coincide con la clave y los distractores no son defendibles.",
+      "texto_comprobado": "lbrl art. 33.2 y 33.4 (versión 20071031): solo la lesividad (2.j) es delegable",
+      "nivel": "normal",
+      "huella": "299cd12bccb6c10c"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-C06-017",
+    "origen": "generada",
+    "enunciado": "Según el artículo 35.2 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, corresponde a la Junta de Gobierno de la Diputación, además de la asistencia al Presidente en el ejercicio de sus atribuciones:",
+    "opciones": {
+      "a": "Las atribuciones que el Presidente le delegue o le atribuyan las leyes.",
+      "b": "El control y la fiscalización de los órganos de gobierno.",
+      "c": "La aprobación de los planes de carácter provincial.",
+      "d": "El nombramiento y cese de los Vicepresidentes, de entre los miembros de la propia Junta de Gobierno."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 35.2 LBRL atribuye a la Junta de Gobierno: «a) La asistencia al Presidente en el ejercicio de sus atribuciones. b) Las atribuciones que el Presidente le delegue o le atribuyan las leyes».",
+    "explicacion_opciones": {
+      "b": "El control y la fiscalización de los órganos de gobierno corresponde al Pleno (art. 33.2.e).",
+      "c": "La aprobación de los planes de carácter provincial corresponde al Pleno (art. 33.2.d).",
+      "d": "El nombramiento de los Vicepresidentes corresponde al Presidente (arts. 34.3 y 35.4)."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "35",
+        "apartado": "2",
+        "version_boe": "20031217"
+      }
+    ],
+    "dificultad": 1,
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C06"
+      ],
+      "dipucadiz_admin": [
+        "C07"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal; coincide con la clave y los distractores no son defendibles.",
+      "texto_comprobado": "lbrl art. 35.2 (versión 20031217)",
+      "nivel": "normal",
+      "huella": "e0b6d7e21cf48c51"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-C06-018",
+    "origen": "generada",
+    "enunciado": "De conformidad con el artículo 36.1.b) de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, la Diputación garantizará en todo caso la prestación de los servicios de secretaría e intervención en los municipios de menos de:",
+    "opciones": {
+      "a": "5.000 habitantes.",
+      "b": "20.000 habitantes.",
+      "c": "2.000 habitantes.",
+      "d": "1.000 habitantes."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 36.1.b) LBRL dispone que la Diputación «en todo caso garantizará en los municipios de menos de 1.000 habitantes la prestación de los servicios de secretaría e intervención».",
+    "explicacion_opciones": {
+      "a": "5.000 habitantes es el umbral del tratamiento de residuos (art. 36.1.c); para secretaría e intervención son 1.000.",
+      "b": "20.000 habitantes es el umbral de incendios, recaudación o administración electrónica (art. 36.1.c, f y g); aquí son 1.000.",
+      "c": "El art. 36.1.b) fija 1.000 habitantes, no 2.000."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "36",
+        "apartado": "1",
+        "version_boe": "20160715"
+      }
+    ],
+    "dificultad": 1,
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C06"
+      ],
+      "dipucadiz_admin": [
+        "C07"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal; coincide con la clave y los distractores no son defendibles.",
+      "texto_comprobado": "lbrl art. 36.1.b (versión 20160715)",
+      "nivel": "normal",
+      "huella": "6f5305fd15bfccc4"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-C06-019",
+    "origen": "generada",
+    "enunciado": "Según el artículo 57.1 del Reglamento de Organización, Funcionamiento y Régimen Jurídico de las Entidades Locales, la sesión constitutiva de las Diputaciones Provinciales se celebrará previa entrega de las credenciales respectivas:",
+    "opciones": {
+      "a": "Al Presidente saliente de la Diputación.",
+      "b": "Al Secretario de la Corporación.",
+      "c": "A la Junta Electoral Provincial.",
+      "d": "Al Diputado electo de mayor edad."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 57.1 ROF dispone que la sesión constitutiva se celebrará «en el quinto día posterior a la proclamación de los Diputados electos, a las doce horas, en la sede de dichas Corporaciones, previa entrega de las credenciales respectivas al Secretario de la Corporación».",
+    "explicacion_opciones": {
+      "a": "Las credenciales se entregan al Secretario de la Corporación, no al Presidente saliente (art. 57.1).",
+      "c": "La Junta Electoral remite certificaciones, pero las credenciales se entregan al Secretario de la Corporación (art. 57.1 y 57.3).",
+      "d": "El Diputado de mayor edad integra la Mesa de Edad (art. 57.3); las credenciales se entregan al Secretario (art. 57.1)."
+    },
+    "referencias": [
+      {
+        "norma": "rof",
+        "articulo": "57",
+        "apartado": "1",
+        "version_boe": "19861222"
+      }
+    ],
+    "dificultad": 2,
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C06"
+      ],
+      "dipucadiz_admin": [
+        "C07"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal; coincide con la clave y los distractores no son defendibles.",
+      "texto_comprobado": "rof art. 57.1 (versión 19861222)",
+      "nivel": "normal",
+      "huella": "0224b2e13f5ee168"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_aux_44-C06-020",
+    "origen": "generada",
+    "enunciado": "Según el artículo 31.2 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, es en particular un fin propio y específico de la Provincia:",
+    "opciones": {
+      "a": "Aprobar definitivamente los planes generales de ordenación urbana de todos los municipios de la provincia.",
+      "b": "Fijar los tipos de gravamen de los tributos de los municipios de su territorio.",
+      "c": "Participar en la coordinación de la Administración local con la de la Comunidad Autónoma y la del Estado.",
+      "d": "Ejercer la tutela financiera sobre los municipios de la provincia."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 31.2 LBRL señala como fines propios y específicos de la Provincia, en particular: «a) Asegurar la prestación integral y adecuada en la totalidad del territorio provincial de los servicios de competencia municipal. b) Participar en la coordinación de la Administración local con la de la Comunidad Autónoma y la del Estado».",
+    "explicacion_opciones": {
+      "a": "La aprobación de planes urbanísticos municipales no figura entre los fines del art. 31.2.",
+      "b": "Fijar los tipos de los tributos municipales no es un fin de la Provincia según el art. 31.2.",
+      "d": "La tutela financiera sobre los municipios no figura entre los fines del art. 31.2."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "31",
+        "apartado": "2",
+        "version_boe": "19850403"
+      }
+    ],
+    "dificultad": 1,
+    "temas": {
+      "dipucadiz_aux_44": [
+        "C06"
+      ],
+      "dipucadiz_admin": [
+        "C07"
+      ]
+    },
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal; coincide con la clave y los distractores no son defendibles.",
+      "texto_comprobado": "lbrl art. 31.2.b (versión 19850403)",
+      "nivel": "normal",
+      "huella": "3ca30cede0249fe3"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  }
+]

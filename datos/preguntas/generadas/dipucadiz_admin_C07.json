@@ -1,0 +1,1061 @@
+[
+  {
+    "id": "GEN-dipucadiz_admin-C07-001",
+    "origen": "generada",
+    "enunciado": "Según el artículo 3 del Reglamento Orgánico de la Diputación Provincial de Cádiz, tienen la consideración de órganos complementarios de la Diputación:",
+    "opciones": {
+      "a": "Las Comisiones Informativas.",
+      "b": "La Comisión Especial de Cuentas.",
+      "c": "Los Diputados Delegados.",
+      "d": "Los Vicepresidentes."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 3 del Reglamento Orgánico de la Diputación de Cádiz dispone que «son órganos complementarios, los Diputados Delegados». Son necesarios el Presidente, los Vicepresidentes, la Comisión de Gobierno, el Pleno, las Comisiones Informativas y la Comisión Especial de Cuentas.",
+    "explicacion_opciones": {
+      "a": "Las Comisiones Informativas son órganos necesarios según el art. 3 del Reglamento Orgánico.",
+      "b": "La Comisión Especial de Cuentas es órgano necesario según el art. 3 del Reglamento Orgánico.",
+      "d": "Los Vicepresidentes son órganos necesarios según el art. 3 del Reglamento Orgánico."
+    },
+    "referencias": [
+      {
+        "norma": "rom-dipucadiz",
+        "articulo": "3",
+        "version_boe": "20230411"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C07"
+      ],
+      "dipucadiz_aux_44": [
+        "C06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente (fuente local reimportada, texto actual); coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "rom-dipucadiz art. 3 (versión 20230411)",
+      "nivel": "normal",
+      "huella": "a1bb81426032c689"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C07-002",
+    "origen": "generada",
+    "enunciado": "Según el Reglamento Orgánico de la Diputación Provincial de Cádiz, las delegaciones del Pleno en el Presidente o en la Comisión de Gobierno, y las del Presidente en esta última como órgano colegiado:",
+    "opciones": {
+      "a": "No quedarán revocadas por el mero cambio en la titularidad de la Presidencia o en la composición de la Comisión de Gobierno.",
+      "b": "Quedarán revocadas automáticamente cuando cambie la titularidad de la Presidencia, debiendo otorgarse de nuevo por el órgano delegante.",
+      "c": "Quedarán revocadas cuando cambie la composición de la Comisión de Gobierno, salvo ratificación expresa del Pleno.",
+      "d": "Se extinguirán al finalizar cada año natural, salvo que el acuerdo de delegación disponga su prórroga."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 55.2 del Reglamento Orgánico dispone que estas delegaciones «no quedarán revocadas por el mero hecho de producirse un cambio en la titularidad de la Presidencia o en la composición concreta de la Comisión de Gobierno».",
+    "explicacion_opciones": {
+      "b": "El cambio de titular de la Presidencia no revoca por sí solo estas delegaciones (art. 55.2 del Reglamento Orgánico).",
+      "c": "El cambio en la composición de la Comisión de Gobierno tampoco las revoca (art. 55.2 del Reglamento Orgánico).",
+      "d": "La delegación se entiende por término indefinido salvo que se disponga otra cosa (art. 59 del Reglamento Orgánico)."
+    },
+    "referencias": [
+      {
+        "norma": "rom-dipucadiz",
+        "articulo": "55",
+        "apartado": "2",
+        "version_boe": "20230411"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C07"
+      ],
+      "dipucadiz_aux_44": [
+        "C06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente (fuente local reimportada, texto actual); coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "rom-dipucadiz art. 55.2 (versión 20230411)",
+      "nivel": "normal",
+      "huella": "f7ab088e9559c37e"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C07-003",
+    "origen": "generada",
+    "enunciado": "Según el Reglamento Orgánico de la Diputación Provincial de Cádiz, los dictámenes de las Comisiones Informativas tienen carácter:",
+    "opciones": {
+      "a": "Preceptivo y vinculante.",
+      "b": "Preceptivo y no vinculante.",
+      "c": "Facultativo y no vinculante.",
+      "d": "Facultativo, salvo en materia presupuestaria."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 53.1 del Reglamento Orgánico dispone que «los dictámenes de las Comisiones Informativas tienen carácter preceptivo y no vinculante».",
+    "explicacion_opciones": {
+      "a": "No son vinculantes (art. 53.1 del Reglamento Orgánico).",
+      "c": "Son preceptivos, no facultativos (art. 53.1 del Reglamento Orgánico).",
+      "d": "El art. 53.1 del Reglamento Orgánico los declara preceptivos con carácter general, sin esa salvedad."
+    },
+    "referencias": [
+      {
+        "norma": "rom-dipucadiz",
+        "articulo": "53",
+        "apartado": "1",
+        "version_boe": "20230411"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C07"
+      ],
+      "dipucadiz_aux_44": [
+        "C06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente (fuente local reimportada, texto actual); coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "rom-dipucadiz art. 53.1 (versión 20230411)",
+      "nivel": "normal",
+      "huella": "8b6da071f4d2752f"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C07-004",
+    "origen": "generada",
+    "enunciado": "Conforme al artículo 49 del Reglamento Orgánico de la Diputación Provincial de Cádiz, el acuerdo plenario por el que el Pleno delega atribuciones:",
+    "opciones": {
+      "a": "Se adoptará por mayoría absoluta y surtirá efectos desde su publicación en el Boletín Oficial de la Provincia.",
+      "b": "Se adoptará por mayoría simple y surtirá efectos desde su publicación en el Boletín Oficial de la Provincia.",
+      "c": "Se adoptará por mayoría absoluta y surtirá efectos desde el día siguiente al de su adopción.",
+      "d": "Se adoptará por mayoría simple y surtirá efectos desde el día siguiente al de su adopción."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 49.1 del Reglamento Orgánico establece que el acuerdo de delegación «se adoptará por mayoría simple, surtirá efectos desde el día siguiente al de su adopción, sin perjuicio de su publicación en el Boletín Oficial de la provincia».",
+    "explicacion_opciones": {
+      "a": "Basta mayoría simple y los efectos se producen desde el día siguiente a la adopción (art. 49.1 del Reglamento Orgánico).",
+      "b": "La publicación no determina la eficacia: surte efectos desde el día siguiente a su adopción (art. 49.1).",
+      "c": "Se exige mayoría simple, no absoluta (art. 49.1 del Reglamento Orgánico)."
+    },
+    "referencias": [
+      {
+        "norma": "rom-dipucadiz",
+        "articulo": "49",
+        "apartado": "1",
+        "version_boe": "20230411"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C07"
+      ],
+      "dipucadiz_aux_44": [
+        "C06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente (fuente local reimportada, texto actual); coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "rom-dipucadiz art. 49.1 (versión 20230411)",
+      "nivel": "normal",
+      "huella": "7b5c537a9d4497dc"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C07-005",
+    "origen": "generada",
+    "enunciado": "En relación con las reglas comunes para las delegaciones entre órganos necesarios del Reglamento Orgánico de la Diputación Provincial de Cádiz, señale la respuesta correcta:",
+    "opciones": {
+      "a": "Ningún órgano podrá delegar en un tercero las atribuciones o potestades recibidas por delegación de otro órgano.",
+      "b": "La delegación se entiende por término indefinido, salvo que se disponga otra cosa o su temporalidad se derive de su naturaleza.",
+      "c": "La revocación o modificación de las delegaciones habrá de adoptarse con las mismas formalidades exigidas para su otorgamiento.",
+      "d": "Todas las anteriores son correctas."
+    },
+    "correcta": "d",
+    "explicacion": "Las tres afirmaciones recogen el Reglamento Orgánico: prohibición de subdelegar (art. 58), término indefinido de la delegación salvo disposición en contrario o naturaleza temporal (art. 59) y revocación o modificación con las mismas formalidades que el otorgamiento (art. 55.3).",
+    "explicacion_opciones": {
+      "a": "Es correcta (art. 58), pero también lo son b) y c).",
+      "b": "Es correcta (art. 59), pero también lo son a) y c).",
+      "c": "Es correcta (art. 55.3), pero también lo son a) y b)."
+    },
+    "referencias": [
+      {
+        "norma": "rom-dipucadiz",
+        "articulo": "58",
+        "version_boe": "20230411"
+      },
+      {
+        "norma": "rom-dipucadiz",
+        "articulo": "59",
+        "version_boe": "20230411"
+      },
+      {
+        "norma": "rom-dipucadiz",
+        "articulo": "55",
+        "apartado": "3",
+        "version_boe": "20230411"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C07"
+      ],
+      "dipucadiz_aux_44": [
+        "C06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente (fuente local reimportada, texto actual); coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "rom-dipucadiz art. 58 (versión 20230411); rom-dipucadiz art. 59 (versión 20230411); rom-dipucadiz art. 55.3 (versión 20230411)",
+      "nivel": "normal",
+      "huella": "c8cececb66fb102a"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C07-006",
+    "origen": "generada",
+    "enunciado": "Según el Reglamento Orgánico de la Diputación Provincial de Cádiz, la renuncia expresa a la condición de Diputado-Delegado:",
+    "opciones": {
+      "a": "Habrá de formalizarse por escrito ante la Presidencia.",
+      "b": "Habrá de presentarse ante el Pleno, que adoptará acuerdo de conocimiento.",
+      "c": "Se formalizará mediante comparecencia ante el Secretario General de la Corporación.",
+      "d": "Requiere la aceptación de la Comisión de Gobierno para ser eficaz."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 61.a) del Reglamento Orgánico dispone que se pierde la condición de Diputado-Delegado «por renuncia expresa, que habrá de ser formalizada por escrito ante la Presidencia».",
+    "explicacion_opciones": {
+      "b": "La renuncia se formaliza ante la Presidencia, no ante el Pleno (art. 61.a) del Reglamento Orgánico).",
+      "c": "El art. 61.a) exige escrito ante la Presidencia, no comparecencia ante el Secretario.",
+      "d": "El art. 61.a) no exige aceptación de la Comisión de Gobierno."
+    },
+    "referencias": [
+      {
+        "norma": "rom-dipucadiz",
+        "articulo": "61",
+        "version_boe": "20230411"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C07"
+      ],
+      "dipucadiz_aux_44": [
+        "C06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente (fuente local reimportada, texto actual); coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "rom-dipucadiz art. 61 (versión 20230411)",
+      "nivel": "normal",
+      "huella": "9be0507475785675"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C07-007",
+    "origen": "generada",
+    "enunciado": "Según el artículo 208 de la Ley Orgánica del Régimen Electoral General, si no fuera posible cubrir una vacante de Diputado Provincial por haber pasado ya a ocupar vacantes anteriores los tres suplentes elegidos en el partido judicial:",
+    "opciones": {
+      "a": "La vacante quedará sin cubrir hasta la finalización del mandato corporativo.",
+      "b": "Se procederá a una nueva elección de Diputados correspondientes al partido judicial, conforme al artículo 206.",
+      "c": "La cubrirá el concejal más votado de la misma candidatura en el partido judicial.",
+      "d": "La Junta Electoral Provincial designará al sustituto entre los concejales del partido judicial."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 208.2 LOREG dispone que, agotados los tres suplentes del partido judicial, «se procederá a una nueva elección de Diputados correspondientes al partido judicial, de acuerdo con el procedimiento establecido en el artículo 206».",
+    "explicacion_opciones": {
+      "a": "La ley no deja la vacante sin cubrir: ordena una nueva elección (art. 208.2 LOREG).",
+      "c": "No hay sustitución automática por el concejal más votado; se celebra nueva elección (art. 208.2 LOREG).",
+      "d": "La Junta Electoral Provincial no designa al sustituto; se repite la elección conforme al art. 206 (art. 208.2 LOREG)."
+    },
+    "referencias": [
+      {
+        "norma": "loreg",
+        "articulo": "208",
+        "apartado": "2",
+        "version_boe": "19850620"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C07"
+      ],
+      "dipucadiz_aux_44": [
+        "C06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente; coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "loreg art. 208.2 (versión 19850620)",
+      "nivel": "normal",
+      "huella": "9a23827f5c9f13ef"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C07-008",
+    "origen": "generada",
+    "enunciado": "De acuerdo con el artículo 33 de la Ley 7/1985, ¿cuál de las siguientes atribuciones del Pleno de la Diputación puede delegarse en el Presidente?",
+    "opciones": {
+      "a": "La aprobación de las ordenanzas.",
+      "b": "El control y la fiscalización de los órganos de gobierno.",
+      "c": "La declaración de lesividad de los actos de la Diputación.",
+      "d": "La aprobación de los planes de carácter provincial."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 33.4 LBRL permite al Pleno delegar sus atribuciones en el Presidente y en la Junta (Comisión) de Gobierno, salvo las de las letras a), b), c), d), e), f), h) y ñ) del apartado 2 y las del apartado 3. La declaración de lesividad es la letra j), que no está exceptuada.",
+    "explicacion_opciones": {
+      "a": "La aprobación de las ordenanzas (art. 33.2.b) es indelegable según el art. 33.4 LBRL.",
+      "b": "El control y la fiscalización (art. 33.2.e) es indelegable según el art. 33.4 LBRL.",
+      "d": "La aprobación de los planes provinciales (art. 33.2.d) es indelegable según el art. 33.4 LBRL."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "33",
+        "apartado": "4",
+        "version_boe": "20071031"
+      },
+      {
+        "norma": "lbrl",
+        "articulo": "33",
+        "apartado": "2",
+        "version_boe": "20071031"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C07"
+      ],
+      "dipucadiz_aux_44": [
+        "C06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente; coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "lbrl art. 33.4 (versión 20071031); lbrl art. 33.2 (versión 20071031)",
+      "nivel": "normal",
+      "huella": "82d61f3a1f945460"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C07-009",
+    "origen": "generada",
+    "enunciado": "Según el artículo 34 de la Ley 7/1985, ¿cuál de las siguientes atribuciones puede delegar el Presidente de la Diputación?",
+    "opciones": {
+      "a": "Convocar y presidir las sesiones de la Junta de Gobierno.",
+      "b": "Dirigir el gobierno y la administración de la provincia.",
+      "c": "Dirigir, inspeccionar e impulsar los servicios y obras de titularidad provincial.",
+      "d": "Desempeñar la jefatura superior de todo el personal."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 34.2 LBRL excluye de la delegación convocar y presidir el Pleno y la Junta de Gobierno, decidir empates, concertar operaciones de crédito, la jefatura superior del personal, la separación de funcionarios y el despido del personal laboral, y las letras a), i) y j) del apartado 1. La letra d) (dirigir, inspeccionar e impulsar servicios y obras) no está exceptuada.",
+    "explicacion_opciones": {
+      "a": "Convocar y presidir la Junta de Gobierno es indelegable (art. 34.2 LBRL).",
+      "b": "Es la letra a) del art. 34.1, indelegable según el art. 34.2 LBRL.",
+      "d": "La jefatura superior de todo el personal es indelegable (art. 34.2 LBRL)."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "34",
+        "apartado": "2",
+        "version_boe": "20071031"
+      },
+      {
+        "norma": "lbrl",
+        "articulo": "34",
+        "apartado": "1",
+        "version_boe": "20071031"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C07"
+      ],
+      "dipucadiz_aux_44": [
+        "C06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente; coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "lbrl art. 34.2 (versión 20071031); lbrl art. 34.1 (versión 20071031)",
+      "nivel": "normal",
+      "huella": "db2abe937c38bda4"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C07-010",
+    "origen": "generada",
+    "enunciado": "Una Diputación Provincial tiene un número legal de 31 Diputados. ¿Cuántos Diputados, como máximo, puede nombrar el Presidente miembros de la Junta de Gobierno?",
+    "opciones": {
+      "a": "11 Diputados, redondeando al alza el tercio del número legal.",
+      "b": "10 Diputados.",
+      "c": "15 Diputados.",
+      "d": "16 Diputados, la mayoría absoluta del número legal."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 35.1 LBRL limita los Diputados de la Junta de Gobierno a un número «no superior al tercio del número legal». El art. 72.2 ROF añade que no se tienen en cuenta los decimales que resulten de dividir por tres: 31 / 3 = 10,33, luego un máximo de 10 Diputados (además del Presidente, que la preside).",
+    "explicacion_opciones": {
+      "a": "Los decimales no se tienen en cuenta, no se redondea al alza (art. 72.2 ROF): 31 / 3 = 10,33 → 10.",
+      "c": "Superaría el tercio del número legal (art. 35.1 LBRL).",
+      "d": "La ley fija el límite en el tercio del número legal, no en la mayoría absoluta (art. 35.1 LBRL)."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "35",
+        "apartado": "1",
+        "version_boe": "20031217"
+      },
+      {
+        "norma": "rof",
+        "articulo": "72",
+        "apartado": "2",
+        "version_boe": "19861222"
+      }
+    ],
+    "dificultad": 3,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C07"
+      ],
+      "dipucadiz_aux_44": [
+        "C06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente; coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "lbrl art. 35.1 (versión 20031217); rof art. 72.2 (versión 19861222)",
+      "nivel": "normal",
+      "huella": "87396ae0ee66fd32"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C07-011",
+    "origen": "generada",
+    "enunciado": "Según la Ley 7/1985, los Vicepresidentes de la Diputación, que sustituyen al Presidente por el orden de su nombramiento, son libremente designados por éste entre:",
+    "opciones": {
+      "a": "Los Diputados del grupo político con mayor número de miembros.",
+      "b": "Los Diputados, previa ratificación por el Pleno.",
+      "c": "Los Portavoces de los grupos políticos de la Corporación.",
+      "d": "Los miembros de la Junta de Gobierno."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 35.4 LBRL dispone que los Vicepresidentes sustituyen al Presidente por el orden de su nombramiento y son «libremente designados por éste entre los miembros de la Junta de Gobierno».",
+    "explicacion_opciones": {
+      "a": "La ley no vincula la designación al grupo mayoritario (art. 35.4 LBRL).",
+      "b": "Son de libre designación del Presidente entre los miembros de la Junta de Gobierno, sin ratificación plenaria (art. 35.4 LBRL).",
+      "c": "Se designan entre los miembros de la Junta de Gobierno, no entre los Portavoces (art. 35.4 LBRL)."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "35",
+        "apartado": "4",
+        "version_boe": "20031217"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C07"
+      ],
+      "dipucadiz_aux_44": [
+        "C06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente; coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "lbrl art. 35.4 (versión 20031217)",
+      "nivel": "normal",
+      "huella": "5a029cdde8a8a2eb"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C07-012",
+    "origen": "generada",
+    "enunciado": "De acuerdo con el artículo 36.2.a) de la Ley 7/1985, Reguladora de las Bases del Régimen Local, el plan provincial de cooperación a las obras y servicios de competencia municipal:",
+    "opciones": {
+      "a": "Se aprueba anualmente por la Diputación y en su elaboración deben participar los Municipios de la Provincia.",
+      "b": "Se aprueba cada cuatro años por la Diputación, coincidiendo con el mandato corporativo, previa audiencia de los Municipios.",
+      "c": "Se aprueba anualmente por la Comunidad Autónoma, a propuesta de la Diputación y oídos los Municipios afectados.",
+      "d": "Se aprueba cada dos años por la Diputación y solo puede financiarse con los medios propios de esta, sin aportaciones de otras Administraciones."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 36.2.a) LBRL dispone que la Diputación «aprueba anualmente un plan provincial de cooperación a las obras y servicios de competencia municipal, en cuya elaboración deben participar los Municipios de la Provincia». Puede financiarse con medios propios, aportaciones municipales y subvenciones autonómicas y estatales.",
+    "explicacion_opciones": {
+      "b": "El plan se aprueba anualmente, no cada cuatro años (art. 36.2.a) LBRL).",
+      "c": "Lo aprueba la Diputación; a la Comunidad Autónoma le corresponde coordinar los planes provinciales (art. 36.2.a) LBRL).",
+      "d": "Es anual y puede financiarse también con aportaciones municipales y subvenciones de la Comunidad Autónoma y del Estado (art. 36.2.a) LBRL)."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "36",
+        "apartado": "2.a",
+        "version_boe": "20160715"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C07"
+      ],
+      "dipucadiz_aux_44": [
+        "C06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente; coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "lbrl art. 36.2.a (versión 20160715)",
+      "nivel": "normal",
+      "huella": "dfcd5581c4a1b494"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C07-013",
+    "origen": "generada",
+    "enunciado": "De acuerdo con el artículo 36.1.c) de la Ley 7/1985, la Diputación asumirá, cuando los municipios no procedan a su prestación, los servicios de:",
+    "opciones": {
+      "a": "Tratamiento de residuos en los municipios de menos de 20.000 habitantes y de prevención y extinción de incendios en los de menos de 5.000.",
+      "b": "Tratamiento de residuos y de prevención y extinción de incendios en los municipios de menos de 20.000 habitantes.",
+      "c": "Tratamiento de residuos en los municipios de menos de 5.000 habitantes y de prevención y extinción de incendios en los de menos de 20.000.",
+      "d": "Tratamiento de residuos y de prevención y extinción de incendios en los municipios de menos de 5.000 habitantes."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 36.1.c) LBRL establece que la Diputación asumirá «la prestación de los servicios de tratamiento de residuos en los municipios de menos de 5.000 habitantes, y de prevención y extinción de incendios en los de menos de 20.000 habitantes, cuando éstos no procedan a su prestación».",
+    "explicacion_opciones": {
+      "a": "Invierte los umbrales: residuos, menos de 5.000; incendios, menos de 20.000 (art. 36.1.c) LBRL).",
+      "b": "Para residuos el umbral es de 5.000 habitantes (art. 36.1.c) LBRL).",
+      "d": "Para incendios el umbral es de 20.000 habitantes (art. 36.1.c) LBRL)."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "36",
+        "apartado": "1.c",
+        "version_boe": "20160715"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C07"
+      ],
+      "dipucadiz_aux_44": [
+        "C06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente; coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "lbrl art. 36.1.c (versión 20160715)",
+      "nivel": "normal",
+      "huella": "e11bb246504a7328"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C07-014",
+    "origen": "generada",
+    "enunciado": "Según el Reglamento de Organización, Funcionamiento y Régimen Jurídico de las Entidades Locales, si a la hora y fecha señaladas para la sesión constitutiva de la Diputación concurre un número de Diputados electos inferior a la mayoría absoluta:",
+    "opciones": {
+      "a": "La Junta Electoral de Zona convocará una nueva sesión dentro de los diez días siguientes.",
+      "b": "Se entenderán convocados automáticamente dos días después, en el mismo local y hora, y la Corporación se constituirá cualquiera que fuere el número de asistentes.",
+      "c": "Se entenderán convocados automáticamente dos días después, y la Corporación se constituirá si asiste al menos un tercio de los electos.",
+      "d": "La Mesa de Edad aplazará la sesión al quinto día posterior, con el mismo quórum."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 57.2 ROF dispone que, si concurre un número inferior a la mayoría absoluta de Diputados electos, estos se entienden convocados automáticamente dos días después, en el mismo local y a la misma hora, y «la Corporación se constituirá, cualquiera que fuere el número de Diputados que concurrieren».",
+    "explicacion_opciones": {
+      "a": "No convoca la Junta Electoral: la convocatoria es automática para dos días después (art. 57.2 ROF).",
+      "c": "En la segunda convocatoria no se exige quórum de un tercio (art. 57.2 ROF).",
+      "d": "La nueva sesión es dos días después y sin exigencia de quórum (art. 57.2 ROF)."
+    },
+    "referencias": [
+      {
+        "norma": "rof",
+        "articulo": "57",
+        "apartado": "2",
+        "version_boe": "19861222"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C07"
+      ],
+      "dipucadiz_aux_44": [
+        "C06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente; coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "rof art. 57.2 (versión 19861222)",
+      "nivel": "normal",
+      "huella": "6fe744069fa8ea40"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C07-015",
+    "origen": "generada",
+    "enunciado": "Según el ROF, si quien resulte proclamado Presidente de la Diputación no se hallare presente en la sesión de constitución, será requerido para tomar posesión ante el Pleno en el plazo de:",
+    "opciones": {
+      "a": "Veinticuatro horas.",
+      "b": "Cinco días hábiles.",
+      "c": "Diez días.",
+      "d": "Cuarenta y ocho horas."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 60.3 ROF (y el art. 37.3 del Reglamento Orgánico de la Diputación de Cádiz) establece que será requerido para tomar posesión «en el plazo de cuarenta y ocho horas», con la advertencia de aplicar la legislación electoral para la vacante si no lo hace sin causa justificada.",
+    "explicacion_opciones": {
+      "a": "El plazo es de cuarenta y ocho horas (art. 60.3 ROF).",
+      "b": "El plazo es de cuarenta y ocho horas, no de cinco días (art. 60.3 ROF).",
+      "c": "Diez días es el plazo para el acuerdo de conocimiento de la renuncia del Presidente (art. 60.4 ROF), no para tomar posesión."
+    },
+    "referencias": [
+      {
+        "norma": "rof",
+        "articulo": "60",
+        "apartado": "3",
+        "version_boe": "19861222"
+      },
+      {
+        "norma": "rom-dipucadiz",
+        "articulo": "37",
+        "apartado": "3",
+        "version_boe": "20230411"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C07"
+      ],
+      "dipucadiz_aux_44": [
+        "C06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente (fuente local reimportada, texto actual); coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "rof art. 60.3 (versión 19861222); rom-dipucadiz art. 37.3 (versión 20230411)",
+      "nivel": "normal",
+      "huella": "8d91cf64b621f781"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C07-016",
+    "origen": "generada",
+    "enunciado": "Conforme a la Ley Orgánica 5/1985, de 19 de junio, del Régimen Electoral General, la sesión constitutiva de la Diputación Provincial está presidida por una Mesa de Edad integrada por:",
+    "opciones": {
+      "a": "El Diputado de mayor edad, actuando como Secretario el de menor edad.",
+      "b": "Los Diputados de mayor y menor edad presentes en el acto, actuando como Secretario el que lo sea de la Corporación.",
+      "c": "Los Diputados de mayor y menor edad electos en el partido judicial de la capital.",
+      "d": "El Presidente saliente y los Diputados de mayor y menor edad presentes en el acto."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 207.1 LOREG (y el art. 57.3 ROF) dispone que la Mesa de Edad está «integrada por los Diputados de mayor y menor edad presentes en el acto», actuando como Secretario el que lo sea de la Corporación.",
+    "explicacion_opciones": {
+      "a": "La Mesa la forman los de mayor y menor edad, y el Secretario es el de la Corporación (art. 207.1 LOREG).",
+      "c": "La ley no limita la Mesa a los electos de un partido judicial (art. 207.1 LOREG).",
+      "d": "El Presidente saliente no forma parte de la Mesa de Edad (art. 207.1 LOREG)."
+    },
+    "referencias": [
+      {
+        "norma": "loreg",
+        "articulo": "207",
+        "apartado": "1",
+        "version_boe": "19990422"
+      },
+      {
+        "norma": "rof",
+        "articulo": "57",
+        "apartado": "3",
+        "version_boe": "19861222"
+      }
+    ],
+    "dificultad": 1,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C07"
+      ],
+      "dipucadiz_aux_44": [
+        "C06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente; coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "loreg art. 207.1 (versión 19990422); rof art. 57.3 (versión 19861222)",
+      "nivel": "normal",
+      "huella": "4b0e9074f61b2c21"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C07-017",
+    "origen": "generada",
+    "enunciado": "Según el artículo 207.4 de la Ley Orgánica del Régimen Electoral General, ¿con cuál de los siguientes asuntos NO puede vincular el Presidente de la Diputación una cuestión de confianza?",
+    "opciones": {
+      "a": "Los presupuestos anuales.",
+      "b": "El reglamento orgánico.",
+      "c": "Las ordenanzas fiscales.",
+      "d": "El plan provincial de cooperación a las obras y servicios de competencia municipal."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 207.4 LOREG solo permite vincular la cuestión de confianza a la aprobación o modificación de los presupuestos anuales, el reglamento orgánico y el plan provincial de cooperación a las obras y servicios de competencia municipal. Las ordenanzas fiscales no figuran.",
+    "explicacion_opciones": {
+      "a": "Los presupuestos anuales figuran en el art. 207.4.a) LOREG.",
+      "b": "El reglamento orgánico figura en el art. 207.4.b) LOREG.",
+      "d": "El plan provincial de cooperación figura en el art. 207.4.c) LOREG."
+    },
+    "referencias": [
+      {
+        "norma": "loreg",
+        "articulo": "207",
+        "apartado": "4",
+        "version_boe": "19990422"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "espejo"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C07"
+      ],
+      "dipucadiz_aux_44": [
+        "C06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente; coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "loreg art. 207.4 (versión 19990422)",
+      "nivel": "normal",
+      "huella": "67bb13c81f860a04"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C07-018",
+    "origen": "generada",
+    "enunciado": "De acuerdo con el artículo 206 de la LOREG, los concejales que hayan obtenido puestos de diputados eligen a quienes hayan de ser proclamados diputados de entre listas de candidatos avaladas, al menos, por:",
+    "opciones": {
+      "a": "Un tercio de dichos concejales, eligiendo además tres suplentes.",
+      "b": "La mayoría absoluta de dichos concejales, eligiendo además tres suplentes.",
+      "c": "Un tercio de dichos concejales, eligiendo además dos suplentes.",
+      "d": "Un quinto de dichos concejales, eligiendo además un suplente por cada diputado."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 206.1 LOREG exige listas «avaladas, al menos, por un tercio de dichos concejales» y la elección, además, de «tres suplentes, para cubrir por su orden las eventuales vacantes».",
+    "explicacion_opciones": {
+      "b": "El aval exigido es de un tercio, no de la mayoría absoluta (art. 206.1 LOREG).",
+      "c": "Se eligen tres suplentes, no dos (art. 206.1 LOREG).",
+      "d": "El aval es de un tercio y se eligen tres suplentes (art. 206.1 LOREG)."
+    },
+    "referencias": [
+      {
+        "norma": "loreg",
+        "articulo": "206",
+        "apartado": "1",
+        "version_boe": "20240802"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C07"
+      ],
+      "dipucadiz_aux_44": [
+        "C06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente; coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "loreg art. 206.1 (versión 20240802)",
+      "nivel": "normal",
+      "huella": "abcd94d234937b11"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C07-019",
+    "origen": "generada",
+    "enunciado": "Según el artículo 14 de la Ley 5/2010, de 11 de junio, de Autonomía Local de Andalucía, la provincia prestará obligatoriamente, a petición del municipio y en la forma que determine una norma provincial, las suplencias en el ejercicio de las funciones públicas necesarias de secretaría, intervención y tesorería en los municipios menores de:",
+    "opciones": {
+      "a": "Mil habitantes.",
+      "b": "Veinte mil habitantes.",
+      "c": "Diez mil habitantes.",
+      "d": "Cinco mil habitantes."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 14.2.e) LAULA incluye entre los servicios de asistencia material obligatoria las «suplencias en el ejercicio de funciones públicas necesarias de secretaría, intervención y tesorería en municipios menores de cinco mil habitantes».",
+    "explicacion_opciones": {
+      "a": "Mil habitantes es el umbral del art. 36.1.b) LBRL, no el del art. 14.2.e) LAULA.",
+      "b": "El art. 14.2.e) LAULA fija cinco mil habitantes.",
+      "c": "El art. 14.2.e) LAULA fija cinco mil habitantes."
+    },
+    "referencias": [
+      {
+        "norma": "laula",
+        "articulo": "14",
+        "apartado": "2.e",
+        "version_boe": "20100623"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C07"
+      ],
+      "dipucadiz_aux_44": [
+        "C06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente; coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "laula art. 14.2.e (versión 20100623)",
+      "nivel": "normal",
+      "huella": "a9387da0ad76fc49"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  },
+  {
+    "id": "GEN-dipucadiz_admin-C07-020",
+    "origen": "generada",
+    "enunciado": "Conforme al artículo 96.4 del Estatuto de Autonomía para Andalucía, la apreciación del interés general y las fórmulas de coordinación de la actuación de las Diputaciones se establecerán por una ley aprobada por:",
+    "opciones": {
+      "a": "Mayoría simple del Parlamento de Andalucía.",
+      "b": "Mayoría absoluta del Parlamento de Andalucía.",
+      "c": "Mayoría de tres quintos del Parlamento de Andalucía.",
+      "d": "Mayoría de dos tercios del Parlamento de Andalucía."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 96.4 del Estatuto dispone que la apreciación del interés general y las fórmulas de coordinación «se establecerán por una ley aprobada por mayoría absoluta del Parlamento de Andalucía».",
+    "explicacion_opciones": {
+      "a": "Se exige mayoría absoluta, no simple (art. 96.4 EAA).",
+      "c": "El art. 96.4 EAA exige mayoría absoluta.",
+      "d": "El art. 96.4 EAA exige mayoría absoluta."
+    },
+    "referencias": [
+      {
+        "norma": "eaa",
+        "articulo": "96",
+        "apartado": "4",
+        "version_boe": "20070320"
+      }
+    ],
+    "dificultad": 2,
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-01",
+      "modo": "normal"
+    },
+    "temas": {
+      "dipucadiz_admin": [
+        "C07"
+      ],
+      "dipucadiz_aux_44": [
+        "C05",
+        "C06"
+      ]
+    },
+    "estado": "verificada",
+    "verificacion": {
+      "fecha": "2026-12-01",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto vigente; coincide con la clave y los distractores contradicen el texto; referencia correcta.",
+      "texto_comprobado": "eaa art. 96.4 (versión 20070320)",
+      "nivel": "normal",
+      "huella": "8a56ae3605455009"
+    },
+    "notas": "[2026-12-01] Tema asignado por el mapa propuesto (dic. 2026)"
+  }
+]

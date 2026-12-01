@@ -1,7 +1,7 @@
 // Vistas: inicio, estudiar, ramas (RPG), misiones, liga, estadísticas y ajustes.
 import { h, montar, barra, toast, copiar, descargar, num, pct, confirmar, duracion } from "./ui.js";
 import { iniciarSesion, idsMazmorra } from "./juego.js";
-import { prioridades, fuertesYDebiles, notaEstimada, temasDeConvocatoria } from "./maestria.js";
+import { prioridades, fuertesYDebiles, notaEstimada, temasDeConvocatoria, niebla } from "./maestria.js";
 import { ramas, personaje, rachaDias, bloquesDe, LOGROS, xpHoy } from "./rpg.js";
 import { campana, diarias, semanales, reclamar } from "./misiones.js";
 import { avisosHoy, pildoraDelDia, generarICS, TIPOS } from "./recordatorios.js";
@@ -9,7 +9,7 @@ import { vencidos } from "./fsrs.js";
 import { sumarXP, exportar, importar, estadoInicial, validarPrivado } from "./estado.js";
 import * as Liga from "./liga.js";
 import { DIA, inicioDia, hoyClave } from "./util.js";
-import { MODOS, TODAS } from "./sesion.js";
+import { MODOS, TODAS, erroresSeguros } from "./sesion.js";
 import { GRUPOS, resumenGrupos, convocatoriasDeGrupo } from "./oposicion.js";
 import { progresoMazmorra, estadoJefe, registroMazmorras, PREGUNTAS_JEFE } from "./mazmorra.js";
 
@@ -155,6 +155,8 @@ export function estudiar(ctx) {
       h("div.lista-modos",
         modo("🧠", "Repaso espaciado", `${vencidos(ctx.estado.fsrs).length} pendientes hoy (FSRS)`, () => iniciarSesion(ctx, "repaso")),
         modo("🔁", "Repaso de falladas", "Lo último que fallaste", () => iniciarSesion(ctx, "falladas")),
+        modo("🎯", "Errores seguros", `${erroresSeguros(ctx.estado).size} fallos que diste por buenos (sin marcar «Dudo»): los que más restan`, () => iniciarSesion(ctx, "seguros")),
+        modo("🌫️", "Mapa con niebla", "Qué temas aún no has pisado", () => ctx.ir("#mapa")),
         modo("🧩", "Tarjetas de huecos", "Plazos, órganos y mayorías del texto literal", () => iniciarSesion(ctx, "tarjetas")),
         modo("⚡", "Relámpago", "60 segundos, todo vale", () => iniciarSesion(ctx, "relampago")),
         ...ejercicios.map((e) => modo("📝", `Simulacro · ejercicio ${e.id}`, `${e.preguntas} preguntas · ${e.minutos} min · +${e.puntuacion?.acierto ?? "?"}/${e.puntuacion?.error ?? "?"}`,
@@ -181,6 +183,38 @@ export function estudiar(ctx) {
             botonMazmorra(ctx, t));
         }))),
       h("p.nota", "🏰 Mazmorra: recorre TODAS las preguntas del tema en salas de 10, sin repetir, y retómala cuando quieras. 👹 Jefe: examen del bloque con la puntuación real; derrótalo aprobando.")));
+}
+
+// ---------- Mapa con niebla: cada tema es una casilla; la niebla se despeja al ver sus preguntas
+export function mapaVista(ctx) {
+  const stats = ctx.stats();
+  const bloques = bloquesDe(ctx.conv);
+  const todos = Object.values(stats).filter((s) => s.total);
+  const vistos = todos.reduce((x, s) => x + Math.min(s.vistos, s.total), 0);
+  const total = todos.reduce((x, s) => x + s.total, 0);
+  const sinPisar = todos.filter((s) => !s.vistos);
+  return h("div",
+    h("h2", "🌫️ Mapa con niebla"),
+    h("div.tarjeta",
+      h("p", `Has visto ${vistos} de ${total} preguntas (${pct(total ? vistos / total : 0)}). Cada casilla es un tema: la niebla se despeja a medida que ves sus preguntas.`),
+      barra(total ? vistos / total : 0),
+      h("p.nota.leyenda", ["inexplorado", "niebla", "bruma", "despejado"].map((c) => h("span.casilla-leyenda", { class: c }, { inexplorado: "Sin explorar", niebla: "Niebla (<40 %)", bruma: "Bruma (40-80 %)", despejado: "Despejado (≥80 %)" }[c])))),
+    sinPisar.length > 0 && h("div.tarjeta",
+      h("h3", `🧭 Sin pisar (${sinPisar.length})`),
+      h("p.nota", "Empieza por aquí: cualquier pregunta de estos temas te da más que repetir lo que ya sabes."),
+      h("div.fila", sinPisar.slice(0, 6).map((s) => h("button.mini", { onclick: () => iniciarSesion(ctx, "tema", { temas: [s.codigo], titulo: `${s.codigo} · ${s.titulo}` }) }, `${s.codigo} →`)))),
+    bloques.map((b) => h("div.tarjeta",
+      h("h3", `${b.icono} ${b.nombre}`),
+      h("div.mapa-niebla", b.temas.map((t) => {
+        const s = stats[t];
+        if (!s) return null;
+        const nb = niebla(s.vistos, s.total);
+        return h("button.casilla", {
+          class: nb.clase, disabled: !s.total, title: `${t} · ${s.titulo}`,
+          "aria-label": `${t}: ${nb.nombre}, ${s.vistos} de ${s.total} preguntas vistas`,
+          onclick: () => iniciarSesion(ctx, "tema", { temas: [t], titulo: `${t} · ${s.titulo}` }),
+        }, h("strong", t), h("small", s.total ? `${Math.min(s.vistos, s.total)}/${s.total}` : "—"));
+      })))));
 }
 
 // ---------- Mazmorras y jefes (test de tema completo con toque MMORPG)

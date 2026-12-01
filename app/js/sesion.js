@@ -9,7 +9,7 @@ import { sumarXP } from "./estado.js";
 export const TODAS = 9999;
 
 export const MODOS = {
-  tema: "Test por tema", bloque: "Test por bloque", mazmorra: "Mazmorra", jefe: "Jefe de bloque", repaso: "Repaso espaciado", falladas: "Repaso de falladas",
+  tema: "Test por tema", bloque: "Test por bloque", mazmorra: "Mazmorra", jefe: "Jefe de bloque", repaso: "Repaso espaciado", falladas: "Repaso de falladas", seguros: "Errores seguros",
   tarjetas: "Tarjetas de huecos", relampago: "Relámpago (60 s)", simulacro: "Simulacro oficial", practico: "Supuesto práctico", reto: "Reto",
 };
 
@@ -27,6 +27,14 @@ function ultimoResultado(estado) {
   const m = {};
   for (const i of estado.intentos) if (i.ok !== null) m[i.id] = i.ok;
   return m;
+}
+
+// «Errores seguros»: lo que fallaste la última vez marcando una opción sin señalar «Dudo».
+// Son los más peligrosos en el examen: restan y no los dejarías en blanco.
+export function erroresSeguros(estado) {
+  const ult = {};
+  for (const i of estado.intentos) if (i.ok !== null) ult[i.id] = i;
+  return new Set(Object.values(ult).filter((i) => i.ok === false && !i.dudo && i.resp && i.resp !== "-").map((i) => i.id));
 }
 
 // Muestreo ponderado: lo no visto, lo vencido, lo fallado y lo que se está olvidando sale antes
@@ -72,6 +80,10 @@ export function seleccionar(modo, { datos, conv, convId, estado, ahora = Date.no
     case "falladas": {
       const ult = ultimoResultado(estado);
       return barajar(todos.filter((it) => ult[it.id] === false && enConv(it)), aleatorio).slice(0, n || 20);
+    }
+    case "seguros": {
+      const ids = erroresSeguros(estado);
+      return barajar(todos.filter((it) => ids.has(it.id) && enConv(it)), aleatorio).slice(0, n || 20);
     }
     case "tarjetas":
       return ponderar(cartas.filter((c) => enConv(c) && (!temas.length || deTemas(c))), estado, ahora, aleatorio).slice(0, n || 15);

@@ -280,3 +280,15 @@ body.eligiendo nav, body.eligiendo #chip-nivel, body.eligiendo .barra-superior .
 table.registro { width: 100%; border-collapse: collapse; font-size: .92rem; }
 table.registro th, table.registro td { text-align: left; padding: .35rem .3rem; border-bottom: 1px solid var(--borde, #334); }
 table.registro tr.mejor td { font-weight: 600; }
+
+/* Mapa con niebla */
+.mapa-niebla { display: grid; grid-template-columns: repeat(auto-fill, minmax(4.6rem, 1fr)); gap: .4rem; }
+.casilla { display: flex; flex-direction: column; align-items: center; gap: .1rem; padding: .55rem .2rem; border-radius: 10px; border: 1px solid var(--borde, #ccc); cursor: pointer; font: inherit; color: inherit; }
+.casilla small { font-size: .72rem; opacity: .85; }
+.casilla:disabled { cursor: default; opacity: .5; }
+.casilla.inexplorado, .casilla-leyenda.inexplorado { background: repeating-linear-gradient(45deg, #8a8f98, #8a8f98 6px, #9aa0a8 6px, #9aa0a8 12px); color: #fff; }
+.casilla.niebla, .casilla-leyenda.niebla { background: #b8c0cc; color: #1d232b; }
+.casilla.bruma, .casilla-leyenda.bruma { background: #dfe8d2; color: #1d232b; }
+.casilla.despejado, .casilla-leyenda.despejado { background: #3f9d5a; color: #fff; }
+.leyenda { display: flex; flex-wrap: wrap; gap: .4rem; }
+.casilla-leyenda { padding: .1rem .5rem; border-radius: 99px; font-size: .75rem; }
