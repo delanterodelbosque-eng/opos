@@ -749,6 +749,7 @@ test("Tutorial: pasos con texto, adaptados al modo, y solo la primera vez", () =
   assert.equal(av.length, li.length);
   assert.ok(av.length >= 6 && av.length <= 9, "breve");
   assert.ok(av.every((p) => p.titulo && p.texto && p.icono));
+  assert.ok(av.some((p) => /clase/.test(p.texto)), "el tutorial presenta la clase de personaje");
   assert.ok(/en obras/.test(av.find((p) => /ciudad/.test(p.titulo)).texto) && !/en obras/.test(li.find((p) => /ciudad/.test(p.titulo)).texto));
   assert.equal(debeMostrarse({ grupo: "C2", modoElegido: true }), true);
   assert.equal(debeMostrarse({ grupo: "C2", modoElegido: false }), false, "primero se elige el modo de partida");

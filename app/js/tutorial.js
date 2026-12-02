@@ -15,7 +15,7 @@ export function pasos(modoPartida = "libre") {
     { icono: "🏙️", titulo: "Gádir, la ciudad de los modos", texto: aventura
       ? "Allí están los simulacros, el grimorio, el duelo… En modo Aventura se abren a medida que sabes más: los verás «en obras» con lo que falta (y una llave para abrirlos ya)."
       : "Allí están todos los modos: simulacros, grimorio, duelo de gemelos, inspector, Scriptorium…", sel: porTexto("button.lugar", "Gádir") },
-    { icono: "🌳", titulo: "Tu árbol del saber", texto: "En el Atlas ves cuánto acertarías hoy de cada tema. Baja con los días si no repasas y sube al repasar: es la foto honesta de cómo llegas al examen.", sel: (d) => d.querySelector('nav a[href="#ramas"]') },
+    { icono: "🌳", titulo: "Tu árbol y tu clase", texto: "En el Atlas ves cuánto acertarías hoy de cada tema: baja con los días si no repasas y sube al repasar. Y tu clase de personaje según cómo estudias (¿Berserker que contesta a todo? ¿Centinela que duda de más?), con un consejo para el examen.", sel: (d) => d.querySelector('nav a[href="#ramas"]') },
     { icono: "💾", titulo: "Guarda la partida", texto: "El cofre de arriba guarda tu progreso en un archivo. Su punto te avisa: verde al día, ámbar pronto, rojo urgente. Así nunca lo pierdes.", sel: (d) => d.querySelector("#boton-guardar") },
     { icono: "⚔️", titulo: "¡A por la plaza!", texto: "Eso es todo. Puedes volver a ver este tutorial en Ajustes. Empieza por Continuar o por cualquier tema del mapa.", sel: null },
   ];
