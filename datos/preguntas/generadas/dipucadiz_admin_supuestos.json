@@ -1,0 +1,1362 @@
+[
+  {
+    "id": "GEN-dipucadiz_admin-E06-001",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_admin-001",
+      "texto": "El miércoles 3 de marzo de 2027, don Manuel Gómez Sánchez, titular de un bar en Chiclana de la Frontera, presenta en el registro electrónico del Ayuntamiento una solicitud de autorización para ocupar con seis mesas y sus sillas un tramo de acera de la calle La Vega, bien de dominio público municipal, durante la temporada de verano. La ordenanza municipal aplicable no fija plazo máximo para resolver. El servicio de Vía Pública comprueba que no se acompaña el plano de situación que exige la ordenanza y requiere al interesado para que lo aporte; el requerimiento se le notifica el jueves 11 de marzo de 2027. Don Manuel aporta el plano el lunes 22 de marzo de 2027. Después el expediente queda paralizado por acumulación de trabajo y, sin que se haya notificado antes resolución alguna, el lunes 20 de septiembre de 2027 se notifica a don Manuel la resolución expresa del Alcalde, dictada sin delegación, que le deniega la autorización. A efectos de cómputo, el jueves 25 y el viernes 26 de marzo de 2027 son festivos; entre el 11 de marzo y el 10 de abril de 2027 no hay ningún otro día inhábil aparte de sábados y domingos, y el miércoles 20 de octubre de 2027 es día hábil."
+    },
+    "enunciado": "¿De qué plazo dispone don Manuel para atender el requerimiento de subsanación, cuál es el último día y qué consecuencia tiene no atenderlo?",
+    "opciones": {
+      "a": "Diez días hábiles, que vencen el miércoles 24 de marzo de 2027; si no aporta el plano, se le tendrá por desistido de su petición previa resolución.",
+      "b": "Quince días hábiles, que vencen el lunes 5 de abril de 2027; si no aporta el plano, se declarará la caducidad del procedimiento.",
+      "c": "Diez días hábiles, que vencen el lunes 29 de marzo de 2027; si no aporta el plano, se le tendrá por desistido de su petición previa resolución.",
+      "d": "Diez días naturales, que vencen el domingo 21 de marzo y se prorrogan al lunes 22 de marzo de 2027; si no aporta el plano, se le tendrá por desistido."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 68.1 de la Ley 39/2015 fija un plazo de diez días para subsanar, con la indicación de que, si no se hace, se tendrá al interesado por desistido de su petición previa resolución dictada en los términos del art. 21. Los días son hábiles, excluidos sábados, domingos y festivos (art. 30.2), y se cuentan desde el día siguiente a la notificación (art. 30.3). Notificado el jueves 11 de marzo: 12 (1), 15 (2), 16 (3), 17 (4), 18 (5), 19 (6), 22 (7), 23 (8), 24 (9); el 25 y el 26 son festivos y el 27 y 28 sábado y domingo, así que el décimo día hábil es el lunes 29 de marzo de 2027.",
+    "explicacion_opciones": {
+      "a": "Para llegar al 24 de marzo hay que contar el propio día de la notificación; el cómputo empieza el día siguiente (art. 30.3), por lo que el plazo acaba el 29 de marzo.",
+      "b": "El plazo de subsanación es de diez días, no de quince, y su consecuencia es tenerle por desistido, no la caducidad (art. 68.1).",
+      "d": "Los plazos señalados por días son hábiles salvo que una ley disponga otra cosa (art. 30.2), y el art. 68.1 no los declara naturales."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "68",
+        "apartado": "1",
+        "version_boe": "20151002"
+      },
+      {
+        "norma": "ley39-2015",
+        "articulo": "30",
+        "apartado": "2",
+        "version_boe": "20151002"
+      },
+      {
+        "norma": "ley39-2015",
+        "articulo": "30",
+        "apartado": "3",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E06"
+      ]
+    },
+    "dificultad": 3,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-02",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-02",
+      "resultado": "verificada",
+      "motivo": "Cómputo recalculado: notificación jue 11/3; días hábiles 12,15,16,17,18,19,22,23,24 (9); 25-26 festivos; décimo día lun 29/3. Art. 68.1: diez días y desistimiento previa resolución. Única correcta (c).",
+      "texto_comprobado": "ley39-2015 art. 68.1 y 30.2-3 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "53f644a903bfcd79"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E08-001",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_admin-001",
+      "texto": "El miércoles 3 de marzo de 2027, don Manuel Gómez Sánchez, titular de un bar en Chiclana de la Frontera, presenta en el registro electrónico del Ayuntamiento una solicitud de autorización para ocupar con seis mesas y sus sillas un tramo de acera de la calle La Vega, bien de dominio público municipal, durante la temporada de verano. La ordenanza municipal aplicable no fija plazo máximo para resolver. El servicio de Vía Pública comprueba que no se acompaña el plano de situación que exige la ordenanza y requiere al interesado para que lo aporte; el requerimiento se le notifica el jueves 11 de marzo de 2027. Don Manuel aporta el plano el lunes 22 de marzo de 2027. Después el expediente queda paralizado por acumulación de trabajo y, sin que se haya notificado antes resolución alguna, el lunes 20 de septiembre de 2027 se notifica a don Manuel la resolución expresa del Alcalde, dictada sin delegación, que le deniega la autorización. A efectos de cómputo, el jueves 25 y el viernes 26 de marzo de 2027 son festivos; entre el 11 de marzo y el 10 de abril de 2027 no hay ningún otro día inhábil aparte de sábados y domingos, y el miércoles 20 de octubre de 2027 es día hábil."
+    },
+    "enunciado": "¿Qué incidencia puede tener el requerimiento de subsanación en el plazo máximo para resolver y notificar la resolución?",
+    "opciones": {
+      "a": "Puede suspenderse el plazo por el tiempo que medie entre la notificación del requerimiento, el 11 de marzo, y su efectivo cumplimiento, el 22 de marzo de 2027.",
+      "b": "Se interrumpe el plazo, que vuelve a contarse íntegramente y desde el principio a partir de que el interesado aporta el plano, el 22 de marzo de 2027.",
+      "c": "Puede suspenderse el plazo por todo el tiempo concedido para subsanar, diez días hábiles, aunque el interesado lo haya atendido antes.",
+      "d": "Ninguna, porque el plazo para resolver corre desde la entrada de la solicitud sin que la subsanación permita suspenderlo."
+    },
+    "correcta": "a",
+    "explicacion": "Según el art. 22.1.a) de la Ley 39/2015, el transcurso del plazo máximo para resolver y notificar se podrá suspender cuando deba requerirse a un interesado para la subsanación de deficiencias o la aportación de documentos, por el tiempo que medie entre la notificación del requerimiento y su efectivo cumplimiento por el destinatario, o, en su defecto, por el del plazo concedido. Como don Manuel cumplió el 22 de marzo, la suspensión abarca del 11 al 22 de marzo de 2027.",
+    "explicacion_opciones": {
+      "b": "La ley prevé una suspensión por un tiempo determinado, no que el plazo completo vuelva a empezar desde la subsanación (art. 22.1.a).",
+      "c": "El plazo concedido solo sirve de medida «en su defecto», es decir, si no hay cumplimiento; aquí lo hubo el 22 de marzo (art. 22.1.a).",
+      "d": "El art. 22.1.a) prevé expresamente la posible suspensión del plazo para resolver cuando se requiere la subsanación."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "22",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E08"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-02",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-02",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal: coincide con la clave; distractores descartables; datos del caso coherentes.",
+      "texto_comprobado": "ley39-2015 art. 22.1.a (versión 20151002)",
+      "nivel": "normal",
+      "huella": "e5d747789e9af187"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E08-002",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_admin-001",
+      "texto": "El miércoles 3 de marzo de 2027, don Manuel Gómez Sánchez, titular de un bar en Chiclana de la Frontera, presenta en el registro electrónico del Ayuntamiento una solicitud de autorización para ocupar con seis mesas y sus sillas un tramo de acera de la calle La Vega, bien de dominio público municipal, durante la temporada de verano. La ordenanza municipal aplicable no fija plazo máximo para resolver. El servicio de Vía Pública comprueba que no se acompaña el plano de situación que exige la ordenanza y requiere al interesado para que lo aporte; el requerimiento se le notifica el jueves 11 de marzo de 2027. Don Manuel aporta el plano el lunes 22 de marzo de 2027. Después el expediente queda paralizado por acumulación de trabajo y, sin que se haya notificado antes resolución alguna, el lunes 20 de septiembre de 2027 se notifica a don Manuel la resolución expresa del Alcalde, dictada sin delegación, que le deniega la autorización. A efectos de cómputo, el jueves 25 y el viernes 26 de marzo de 2027 son festivos; entre el 11 de marzo y el 10 de abril de 2027 no hay ningún otro día inhábil aparte de sábados y domingos, y el miércoles 20 de octubre de 2027 es día hábil."
+    },
+    "enunciado": "Sin tener en cuenta la posible suspensión, ¿cuál es el plazo máximo para resolver y notificar en este procedimiento, desde cuándo se computa y qué efecto produce su vencimiento sin resolución notificada?",
+    "opciones": {
+      "a": "Tres meses desde el 3 de marzo de 2027, fecha de entrada en el registro electrónico; su vencimiento permite entender estimada la solicitud por silencio, porque la ordenanza municipal no establece lo contrario.",
+      "b": "Seis meses desde el 3 de marzo de 2027; su vencimiento permite entender desestimada la solicitud por silencio, al afectar al dominio público.",
+      "c": "Tres meses desde el 22 de marzo de 2027, fecha de la subsanación; su vencimiento permite entender desestimada la solicitud por silencio.",
+      "d": "Tres meses desde el 3 de marzo de 2027, fecha de entrada en el registro electrónico; su vencimiento permite entender desestimada la solicitud, porque estimarla transferiría facultades relativas al dominio público."
+    },
+    "correcta": "d",
+    "explicacion": "Si la norma reguladora no fija plazo, este es de tres meses (art. 21.3 de la Ley 39/2015) y, en los procedimientos iniciados a solicitud del interesado, se cuenta desde la fecha en que la solicitud tuvo entrada en el registro electrónico de la Administración competente (art. 21.3.b), aquí el 3 de marzo de 2027. Aunque la regla general es el silencio estimatorio, el art. 24.1, párrafo segundo, le da efecto desestimatorio en los procedimientos cuya estimación tuviera como consecuencia que se transfirieran al solicitante facultades relativas al dominio público, como la ocupación de la acera municipal con mesas y sillas.",
+    "explicacion_opciones": {
+      "a": "El art. 24.1, párrafo segundo, hace desestimatorio el silencio cuando la estimación transfiere al solicitante facultades relativas al dominio público.",
+      "b": "A falta de plazo en la norma reguladora, el plazo es de tres meses (art. 21.3); seis meses es el máximo que puede fijar esa norma sin rango de ley (art. 21.2).",
+      "c": "El plazo se cuenta desde la entrada de la solicitud en el registro electrónico (art. 21.3.b), no desde la subsanación; el requerimiento solo permite suspenderlo (art. 22.1.a)."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "21",
+        "apartado": "3",
+        "version_boe": "20151002"
+      },
+      {
+        "norma": "ley39-2015",
+        "articulo": "24",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E08"
+      ]
+    },
+    "dificultad": 3,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-02",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-02",
+      "resultado": "verificada",
+      "motivo": "Plazo supletorio 3 meses desde entrada en registro electrónico (21.3.b); silencio desestimatorio por transferir facultades sobre dominio público (24.1 pár. 2). Única correcta (d).",
+      "texto_comprobado": "ley39-2015 art. 21.3.b y 24.1 pár. 2 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "e8ed6f6b2ed683a2"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E08-003",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_admin-001",
+      "texto": "El miércoles 3 de marzo de 2027, don Manuel Gómez Sánchez, titular de un bar en Chiclana de la Frontera, presenta en el registro electrónico del Ayuntamiento una solicitud de autorización para ocupar con seis mesas y sus sillas un tramo de acera de la calle La Vega, bien de dominio público municipal, durante la temporada de verano. La ordenanza municipal aplicable no fija plazo máximo para resolver. El servicio de Vía Pública comprueba que no se acompaña el plano de situación que exige la ordenanza y requiere al interesado para que lo aporte; el requerimiento se le notifica el jueves 11 de marzo de 2027. Don Manuel aporta el plano el lunes 22 de marzo de 2027. Después el expediente queda paralizado por acumulación de trabajo y, sin que se haya notificado antes resolución alguna, el lunes 20 de septiembre de 2027 se notifica a don Manuel la resolución expresa del Alcalde, dictada sin delegación, que le deniega la autorización. A efectos de cómputo, el jueves 25 y el viernes 26 de marzo de 2027 son festivos; entre el 11 de marzo y el 10 de abril de 2027 no hay ningún otro día inhábil aparte de sábados y domingos, y el miércoles 20 de octubre de 2027 es día hábil."
+    },
+    "enunciado": "Cuando el 20 de septiembre de 2027 se notifica la resolución del Alcalde, el plazo para resolver ya ha vencido. ¿Estaba obligado el Alcalde a resolver en el mismo sentido que el silencio producido?",
+    "opciones": {
+      "a": "Sí, porque la resolución expresa posterior al vencimiento del plazo solo puede dictarse si es confirmatoria del silencio producido.",
+      "b": "No; en los casos de desestimación por silencio, la resolución expresa posterior al vencimiento del plazo se adopta sin vinculación alguna al sentido del silencio.",
+      "c": "No, porque una vez vencido el plazo máximo el Ayuntamiento pierde la competencia para dictar resolución expresa y la denegación notificada carece de validez.",
+      "d": "Sí, porque la desestimación por silencio tiene a todos los efectos la consideración de acto administrativo finalizador del procedimiento."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 24.3.b) de la Ley 39/2015 dispone que, en los casos de desestimación por silencio administrativo, la resolución expresa posterior al vencimiento del plazo se adoptará por la Administración sin vinculación alguna al sentido del silencio. En este procedimiento el silencio era desestimatorio (art. 24.1), así que el Alcalde podía resolver en cualquier sentido; la obligación de dictar resolución expresa subsiste (arts. 21.1 y 24.3).",
+    "explicacion_opciones": {
+      "a": "La resolución solo confirmatoria se exige en la estimación por silencio (art. 24.3.a), no en la desestimación.",
+      "c": "La obligación de resolver subsiste tras el vencimiento del plazo; el art. 24.3 regula precisamente la resolución expresa posterior.",
+      "d": "Es la estimación por silencio la que tiene la consideración de acto finalizador; la desestimación solo permite interponer el recurso procedente (art. 24.2)."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "24",
+        "apartado": "3",
+        "version_boe": "20151002"
+      },
+      {
+        "norma": "ley39-2015",
+        "articulo": "24",
+        "apartado": "2",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E08"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-02",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-02",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal: coincide con la clave; distractores descartables; datos del caso coherentes.",
+      "texto_comprobado": "ley39-2015 art. 24.3.b (versión 20151002)",
+      "nivel": "normal",
+      "huella": "b99893c44507cb0e"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E21-001",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_admin-001",
+      "texto": "El miércoles 3 de marzo de 2027, don Manuel Gómez Sánchez, titular de un bar en Chiclana de la Frontera, presenta en el registro electrónico del Ayuntamiento una solicitud de autorización para ocupar con seis mesas y sus sillas un tramo de acera de la calle La Vega, bien de dominio público municipal, durante la temporada de verano. La ordenanza municipal aplicable no fija plazo máximo para resolver. El servicio de Vía Pública comprueba que no se acompaña el plano de situación que exige la ordenanza y requiere al interesado para que lo aporte; el requerimiento se le notifica el jueves 11 de marzo de 2027. Don Manuel aporta el plano el lunes 22 de marzo de 2027. Después el expediente queda paralizado por acumulación de trabajo y, sin que se haya notificado antes resolución alguna, el lunes 20 de septiembre de 2027 se notifica a don Manuel la resolución expresa del Alcalde, dictada sin delegación, que le deniega la autorización. A efectos de cómputo, el jueves 25 y el viernes 26 de marzo de 2027 son festivos; entre el 11 de marzo y el 10 de abril de 2027 no hay ningún otro día inhábil aparte de sábados y domingos, y el miércoles 20 de octubre de 2027 es día hábil."
+    },
+    "enunciado": "¿Qué recurso administrativo puede interponer don Manuel contra la resolución del Alcalde, ante qué órgano y cuál es el último día para hacerlo?",
+    "opciones": {
+      "a": "Recurso potestativo de reposición ante el propio Alcalde, hasta el miércoles 20 de octubre de 2027, porque su resolución pone fin a la vía administrativa.",
+      "b": "Recurso de alzada ante el Pleno del Ayuntamiento, hasta el miércoles 20 de octubre de 2027, porque la resolución del Alcalde no agota la vía administrativa.",
+      "c": "Recurso potestativo de reposición ante el propio Alcalde, hasta el jueves 21 de octubre de 2027, porque su resolución pone fin a la vía administrativa.",
+      "d": "Recurso potestativo de reposición ante el Pleno del Ayuntamiento, hasta el miércoles 20 de octubre de 2027, porque es el órgano superior al Alcalde."
+    },
+    "correcta": "a",
+    "explicacion": "Las resoluciones de los Alcaldes ponen fin a la vía administrativa (art. 52.2.a LBRL) y contra ellas cabe, con carácter previo y potestativo, recurso de reposición (art. 52.1 LBRL) ante el mismo órgano que las dictó (art. 123.1 de la Ley 39/2015). El plazo es de un mes si el acto es expreso (art. 124.1); los plazos en meses se cuentan desde el día siguiente a la notificación y concluyen el mismo día de la notificación en el mes de vencimiento (art. 30.4): notificada el 20 de septiembre, el plazo termina el miércoles 20 de octubre de 2027, día hábil.",
+    "explicacion_opciones": {
+      "b": "Las resoluciones del Alcalde ponen fin a la vía administrativa (art. 52.2.a LBRL), por lo que no cabe alzada sino reposición potestativa.",
+      "c": "El plazo por meses concluye el mismo día de la notificación en el mes de vencimiento (art. 30.4): el 20, no el 21 de octubre.",
+      "d": "El recurso de reposición se interpone ante el mismo órgano que dictó el acto (art. 123.1), es decir, ante el Alcalde."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "52",
+        "apartado": "2",
+        "version_boe": "20031217"
+      },
+      {
+        "norma": "ley39-2015",
+        "articulo": "123",
+        "apartado": "1",
+        "version_boe": "20151002"
+      },
+      {
+        "norma": "ley39-2015",
+        "articulo": "124",
+        "apartado": "1",
+        "version_boe": "20151002"
+      },
+      {
+        "norma": "ley39-2015",
+        "articulo": "30",
+        "apartado": "4",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E21",
+        "E09"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-02",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-02",
+      "resultado": "verificada",
+      "motivo": "Resolución del Alcalde pone fin a la vía administrativa (52.2.a LBRL); reposición potestativa ante el mismo órgano (123.1); un mes si expreso (124.1); notificada 20/9, vence 20/10/2027 (miércoles hábil, 30.4). Única correcta (a).",
+      "texto_comprobado": "lbrl art. 52 (20031217); ley39-2015 art. 123.1, 124.1, 30.4 (20151002)",
+      "nivel": "normal",
+      "huella": "09cd3f55c4757118"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E09-001",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_admin-001",
+      "texto": "El miércoles 3 de marzo de 2027, don Manuel Gómez Sánchez, titular de un bar en Chiclana de la Frontera, presenta en el registro electrónico del Ayuntamiento una solicitud de autorización para ocupar con seis mesas y sus sillas un tramo de acera de la calle La Vega, bien de dominio público municipal, durante la temporada de verano. La ordenanza municipal aplicable no fija plazo máximo para resolver. El servicio de Vía Pública comprueba que no se acompaña el plano de situación que exige la ordenanza y requiere al interesado para que lo aporte; el requerimiento se le notifica el jueves 11 de marzo de 2027. Don Manuel aporta el plano el lunes 22 de marzo de 2027. Después el expediente queda paralizado por acumulación de trabajo y, sin que se haya notificado antes resolución alguna, el lunes 20 de septiembre de 2027 se notifica a don Manuel la resolución expresa del Alcalde, dictada sin delegación, que le deniega la autorización. A efectos de cómputo, el jueves 25 y el viernes 26 de marzo de 2027 son festivos; entre el 11 de marzo y el 10 de abril de 2027 no hay ningún otro día inhábil aparte de sábados y domingos, y el miércoles 20 de octubre de 2027 es día hábil."
+    },
+    "enunciado": "Si don Manuel interpone recurso de reposición y no se le notifica resolución, ¿cuál es el plazo máximo para resolverlo y qué podrá hacer cuando venza?",
+    "opciones": {
+      "a": "Tres meses; vencido sin resolución notificada, podrá entender desestimado el recurso e interponer recurso contencioso-administrativo.",
+      "b": "Un mes; vencido sin resolución notificada, deberá interponer recurso de alzada ante el Pleno antes de acudir a la vía contencioso-administrativa.",
+      "c": "Un mes; vencido sin resolución notificada, podrá entender desestimado el recurso por silencio e interponer recurso contencioso-administrativo.",
+      "d": "Un mes; vencido sin resolución notificada, el recurso se entenderá estimado por silencio y obtendrá la autorización solicitada."
+    },
+    "correcta": "c",
+    "explicacion": "El plazo máximo para dictar y notificar la resolución del recurso de reposición es de un mes (art. 124.2 de la Ley 39/2015). En los procedimientos de impugnación de actos el silencio es desestimatorio (art. 24.1, párrafo tercero), y el art. 123.2 permite interponer recurso contencioso-administrativo una vez resuelto expresamente o producida la desestimación presunta del recurso de reposición.",
+    "explicacion_opciones": {
+      "a": "Tres meses es el plazo para resolver el recurso de alzada (art. 122.2); el de reposición es de un mes (art. 124.2).",
+      "b": "Producida la desestimación presunta de la reposición, procede el recurso contencioso-administrativo (art. 123.2); no cabe alzada contra actos que ponen fin a la vía administrativa.",
+      "d": "En los procedimientos de impugnación de actos el silencio tiene sentido desestimatorio (art. 24.1, párrafo tercero)."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "124",
+        "apartado": "2",
+        "version_boe": "20151002"
+      },
+      {
+        "norma": "ley39-2015",
+        "articulo": "123",
+        "apartado": "2",
+        "version_boe": "20151002"
+      },
+      {
+        "norma": "ley39-2015",
+        "articulo": "24",
+        "apartado": "1",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E09"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-02",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-02",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal: coincide con la clave; distractores descartables; datos del caso coherentes.",
+      "texto_comprobado": "ley39-2015 art. 124.2, 123.2, 24.1 pár. 3 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "f0e6d175df177916"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E13-021",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_admin-002",
+      "texto": "Un Ayuntamiento de la provincia de Cádiz, de un municipio de 24.500 habitantes que no está sujeto al régimen de los municipios de gran población, tiene un número legal de 21 concejales. El Alcalde convoca la sesión ordinaria del Pleno del mes de octubre de 2027. Uno de los puntos del orden del día es la solicitud presentada por la sociedad Arenas del Sur, S.L., cuya administradora única es doña Rocío Benítez Lara, esposa del concejal don Javier Morales Cano. Según el informe de Secretaría, el acuerdo requiere mayoría simple. A la sesión asisten el Alcalde, otros 19 concejales y el Secretario. Durante el debate de ese punto el concejal Sr. Morales permanece en su escaño e interviene; antes de la votación abandona el salón. Votan los 19 miembros presentes, con el resultado de 9 votos a favor, 9 en contra y 1 abstención. Finalmente, el Pleno desestima la solicitud. Al día siguiente de la sesión, la sociedad pide un certificado del acuerdo para presentarlo ante una entidad bancaria, cuando el acta todavía no ha sido aprobada. El acuerdo se notifica a la sociedad el lunes 18 de octubre de 2027."
+    },
+    "enunciado": "¿Con qué periodicidad mínima debe celebrar el Pleno de este Ayuntamiento sesión ordinaria?",
+    "opciones": {
+      "a": "Como mínimo cada dos meses, por tratarse de un municipio de menos de 50.000 habitantes.",
+      "b": "Como mínimo cada mes, por tratarse de un municipio de más de 20.000 habitantes.",
+      "c": "Como mínimo cada tres meses, por no tratarse de un municipio de gran población.",
+      "d": "Con la periodicidad que fije el Alcalde en cada convocatoria, sin mínimo legal."
+    },
+    "correcta": "b",
+    "explicacion": "Según el art. 46.2.a) LBRL, el Pleno celebra sesión ordinaria como mínimo cada mes en los Ayuntamientos de municipios de más de 20.000 habitantes y en las Diputaciones Provinciales; cada dos meses en los municipios de 5.001 a 20.000 habitantes, y cada tres en los de hasta 5.000. El municipio tiene 24.500 habitantes.",
+    "explicacion_opciones": {
+      "a": "La periodicidad bimestral corresponde a los municipios de entre 5.001 y 20.000 habitantes (art. 46.2.a LBRL).",
+      "c": "La periodicidad trimestral es la de los municipios de hasta 5.000 habitantes (art. 46.2.a LBRL).",
+      "d": "Las sesiones ordinarias tienen periodicidad preestablecida y la ley fija un mínimo según la población (art. 46.1 y 46.2.a LBRL)."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "46",
+        "apartado": "2",
+        "version_boe": "20200401"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E13"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-02",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-02",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal: coincide con la clave; distractores descartables; datos del caso coherentes.",
+      "texto_comprobado": "lbrl art. 46.2.a (versión 20200401)",
+      "nivel": "normal",
+      "huella": "2fc6b5a91dff86de"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E13-022",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_admin-002",
+      "texto": "Un Ayuntamiento de la provincia de Cádiz, de un municipio de 24.500 habitantes que no está sujeto al régimen de los municipios de gran población, tiene un número legal de 21 concejales. El Alcalde convoca la sesión ordinaria del Pleno del mes de octubre de 2027. Uno de los puntos del orden del día es la solicitud presentada por la sociedad Arenas del Sur, S.L., cuya administradora única es doña Rocío Benítez Lara, esposa del concejal don Javier Morales Cano. Según el informe de Secretaría, el acuerdo requiere mayoría simple. A la sesión asisten el Alcalde, otros 19 concejales y el Secretario. Durante el debate de ese punto el concejal Sr. Morales permanece en su escaño e interviene; antes de la votación abandona el salón. Votan los 19 miembros presentes, con el resultado de 9 votos a favor, 9 en contra y 1 abstención. Finalmente, el Pleno desestima la solicitud. Al día siguiente de la sesión, la sociedad pide un certificado del acuerdo para presentarlo ante una entidad bancaria, cuando el acta todavía no ha sido aprobada. El acuerdo se notifica a la sociedad el lunes 18 de octubre de 2027."
+    },
+    "enunciado": "¿Qué asistencia se requiere para que el Pleno de este Ayuntamiento se constituya válidamente?",
+    "opciones": {
+      "a": "La de la mayoría absoluta del número legal, once miembros, y en todo caso la del Alcalde y la del Secretario o de quienes legalmente les sustituyan.",
+      "b": "La de un tercio del número legal, siete miembros, exigible solo al inicio, y en todo caso la del Alcalde y la del Secretario o de quienes les sustituyan.",
+      "c": "La de un tercio del número legal, siete miembros, durante toda la sesión, siendo suficiente la del Alcalde aunque no asista el Secretario.",
+      "d": "La de un tercio del número legal, siete miembros, durante toda la sesión, y en todo caso la del Alcalde y la del Secretario o de quienes les sustituyan."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 46.2.c) LBRL exige la asistencia de un tercio del mínimo legal de miembros (el art. 90.1 ROF habla de «número legal»), que nunca podrá ser inferior a tres, quórum que debe mantenerse durante toda la sesión; además, en todo caso se requiere la asistencia del Presidente y del Secretario o de quienes legalmente les sustituyan. Un tercio de 21 son 7 miembros.",
+    "explicacion_opciones": {
+      "a": "El quórum de constitución es un tercio del número legal, no la mayoría absoluta (art. 46.2.c LBRL).",
+      "b": "El quórum debe mantenerse durante toda la sesión, no solo al inicio (art. 46.2.c LBRL).",
+      "c": "La asistencia del Secretario o de quien legalmente le sustituya se requiere en todo caso (art. 46.2.c LBRL)."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "46",
+        "apartado": "2",
+        "version_boe": "20200401"
+      },
+      {
+        "norma": "rof",
+        "articulo": "90",
+        "apartado": "1",
+        "version_boe": "19861222"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E13"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-02",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-02",
+      "resultado": "verificada",
+      "motivo": "Un tercio de 21 = 7; quórum durante toda la sesión; Presidente y Secretario siempre. Observación menor: el LBRL vigente dice «mínimo legal» y el ROF 90.1 «número legal»; con 21 concejales coinciden y el resultado es el mismo. La explicación atribuye «número legal» al LBRL (impreciso, no afecta a la clave).",
+      "texto_comprobado": "lbrl art. 46.2.c (20200401); rof art. 90.1 (19861222)",
+      "nivel": "normal",
+      "huella": "452bafd20fb21f8e"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E21-002",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_admin-002",
+      "texto": "Un Ayuntamiento de la provincia de Cádiz, de un municipio de 24.500 habitantes que no está sujeto al régimen de los municipios de gran población, tiene un número legal de 21 concejales. El Alcalde convoca la sesión ordinaria del Pleno del mes de octubre de 2027. Uno de los puntos del orden del día es la solicitud presentada por la sociedad Arenas del Sur, S.L., cuya administradora única es doña Rocío Benítez Lara, esposa del concejal don Javier Morales Cano. Según el informe de Secretaría, el acuerdo requiere mayoría simple. A la sesión asisten el Alcalde, otros 19 concejales y el Secretario. Durante el debate de ese punto el concejal Sr. Morales permanece en su escaño e interviene; antes de la votación abandona el salón. Votan los 19 miembros presentes, con el resultado de 9 votos a favor, 9 en contra y 1 abstención. Finalmente, el Pleno desestima la solicitud. Al día siguiente de la sesión, la sociedad pide un certificado del acuerdo para presentarlo ante una entidad bancaria, cuando el acta todavía no ha sido aprobada. El acuerdo se notifica a la sociedad el lunes 18 de octubre de 2027."
+    },
+    "enunciado": "¿Cómo debió actuar el concejal Sr. Morales en el punto relativo a la solicitud de la sociedad administrada por su esposa?",
+    "opciones": {
+      "a": "Debió abstenerse de participar en la deliberación y votación y abandonar el salón mientras se discutía y votaba el asunto.",
+      "b": "Podía permanecer en el salón e intervenir en el debate, pero debía abstenerse en el momento de la votación.",
+      "c": "Podía debatir y votar, porque los motivos de abstención afectan al personal que tramita el expediente y no a los concejales.",
+      "d": "Debió comunicar la causa al Alcalde para que decidiera si se abstenía, pudiendo permanecer en el salón durante la votación."
+    },
+    "correcta": "a",
+    "explicacion": "El vínculo matrimonial con los administradores de una sociedad interesada es motivo de abstención (art. 23.2.b de la Ley 40/2015). El art. 76 LBRL obliga a los miembros de las Corporaciones locales a abstenerse de participar en la deliberación, votación, decisión y ejecución de todo asunto en que concurra alguna de esas causas, y el art. 96 ROF añade que deberán abandonar el Salón mientras se discuta y vote el asunto, salvo cuando se debata su actuación como corporativo.",
+    "explicacion_opciones": {
+      "b": "La abstención alcanza también a la deliberación, y debe abandonar el salón mientras se discuta y vote el asunto (art. 76 LBRL y 96 ROF).",
+      "c": "El art. 76 LBRL extiende expresamente el deber de abstención a los miembros de las Corporaciones locales.",
+      "d": "El deber de abstención del concejal nace directamente del art. 76 LBRL y obliga a abandonar el salón también durante la votación (art. 96 ROF)."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "76",
+        "version_boe": "19850403"
+      },
+      {
+        "norma": "rof",
+        "articulo": "96",
+        "version_boe": "19861222"
+      },
+      {
+        "norma": "ley40-2015",
+        "articulo": "23",
+        "apartado": "2",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E21",
+        "E13"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-02",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-02",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal: coincide con la clave; distractores descartables; datos del caso coherentes.",
+      "texto_comprobado": "lbrl art. 76 (19850403); rof art. 96 (19861222); ley40-2015 art. 23.2.b (20151002)",
+      "nivel": "normal",
+      "huella": "e7303c572ffae98e"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E13-023",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_admin-002",
+      "texto": "Un Ayuntamiento de la provincia de Cádiz, de un municipio de 24.500 habitantes que no está sujeto al régimen de los municipios de gran población, tiene un número legal de 21 concejales. El Alcalde convoca la sesión ordinaria del Pleno del mes de octubre de 2027. Uno de los puntos del orden del día es la solicitud presentada por la sociedad Arenas del Sur, S.L., cuya administradora única es doña Rocío Benítez Lara, esposa del concejal don Javier Morales Cano. Según el informe de Secretaría, el acuerdo requiere mayoría simple. A la sesión asisten el Alcalde, otros 19 concejales y el Secretario. Durante el debate de ese punto el concejal Sr. Morales permanece en su escaño e interviene; antes de la votación abandona el salón. Votan los 19 miembros presentes, con el resultado de 9 votos a favor, 9 en contra y 1 abstención. Finalmente, el Pleno desestima la solicitud. Al día siguiente de la sesión, la sociedad pide un certificado del acuerdo para presentarlo ante una entidad bancaria, cuando el acta todavía no ha sido aprobada. El acuerdo se notifica a la sociedad el lunes 18 de octubre de 2027."
+    },
+    "enunciado": "Ante el resultado de la votación (9 votos a favor, 9 en contra y 1 abstención), ¿qué debe hacerse para decidir el asunto?",
+    "opciones": {
+      "a": "Considerar rechazada la propuesta sin más trámite, porque los votos afirmativos no superan a los negativos.",
+      "b": "Dejar el asunto sobre la mesa y aplazar su votación a la siguiente sesión del Pleno.",
+      "c": "Efectuar una nueva votación y, si persiste el empate, decidirá el voto de calidad del Alcalde.",
+      "d": "Resolver directamente el empate con el voto de calidad del Alcalde, sin repetir la votación."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 46.2.d) LBRL dispone que, en el caso de votaciones con resultado de empate, se efectuará una nueva votación y, si persistiera el empate, decidirá el voto de calidad del Presidente, que en el Ayuntamiento es el Alcalde.",
+    "explicacion_opciones": {
+      "a": "Ante un empate la ley no da por rechazada la propuesta: ordena repetir la votación (art. 46.2.d LBRL).",
+      "b": "Dejar un asunto sobre la mesa exige la petición de un concejal, votada antes de la votación de fondo (art. 92.1 ROF); el empate se resuelve según el art. 46.2.d LBRL.",
+      "d": "El voto de calidad solo decide si persiste el empate tras una nueva votación (art. 46.2.d LBRL)."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "46",
+        "apartado": "2",
+        "version_boe": "20200401"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E13"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-02",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-02",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal: coincide con la clave; distractores descartables; datos del caso coherentes.",
+      "texto_comprobado": "lbrl art. 46.2.d (versión 20200401)",
+      "nivel": "normal",
+      "huella": "122dfc5a79acf9a9"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E13-024",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_admin-002",
+      "texto": "Un Ayuntamiento de la provincia de Cádiz, de un municipio de 24.500 habitantes que no está sujeto al régimen de los municipios de gran población, tiene un número legal de 21 concejales. El Alcalde convoca la sesión ordinaria del Pleno del mes de octubre de 2027. Uno de los puntos del orden del día es la solicitud presentada por la sociedad Arenas del Sur, S.L., cuya administradora única es doña Rocío Benítez Lara, esposa del concejal don Javier Morales Cano. Según el informe de Secretaría, el acuerdo requiere mayoría simple. A la sesión asisten el Alcalde, otros 19 concejales y el Secretario. Durante el debate de ese punto el concejal Sr. Morales permanece en su escaño e interviene; antes de la votación abandona el salón. Votan los 19 miembros presentes, con el resultado de 9 votos a favor, 9 en contra y 1 abstención. Finalmente, el Pleno desestima la solicitud. Al día siguiente de la sesión, la sociedad pide un certificado del acuerdo para presentarlo ante una entidad bancaria, cuando el acta todavía no ha sido aprobada. El acuerdo se notifica a la sociedad el lunes 18 de octubre de 2027."
+    },
+    "enunciado": "¿Puede expedirse a la sociedad el certificado del acuerdo antes de que se apruebe el acta de la sesión?",
+    "opciones": {
+      "a": "No; las certificaciones de acuerdos solo pueden expedirse una vez aprobada el acta y transcrita en el Libro de Actas.",
+      "b": "Sí, haciendo constar la advertencia o salvedad de que se expide a reserva de los términos que resulten de la aprobación del acta.",
+      "c": "Sí, sin necesidad de advertencia ni salvedad alguna, porque el acuerdo del Pleno produce efectos desde el mismo momento en que se adopta.",
+      "d": "Solo si el Pleno lo autoriza expresamente en la sesión siguiente por mayoría absoluta."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 206 ROF permite expedir certificaciones de las resoluciones y acuerdos de los órganos de gobierno y administración de las entidades locales antes de ser aprobadas las actas que los contengan, siempre que se haga la advertencia o salvedad en este sentido y a reserva de los términos que resulten de la aprobación del acta correspondiente.",
+    "explicacion_opciones": {
+      "a": "El art. 206 ROF admite expresamente la certificación antes de aprobarse el acta.",
+      "c": "El art. 206 ROF exige hacer la advertencia o salvedad de que el acta no está aprobada.",
+      "d": "El art. 206 ROF no exige autorización del Pleno; basta la advertencia o salvedad."
+    },
+    "referencias": [
+      {
+        "norma": "rof",
+        "articulo": "206",
+        "version_boe": "19861222"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E13"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-02",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-02",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal: coincide con la clave; distractores descartables; datos del caso coherentes.",
+      "texto_comprobado": "rof art. 206 (versión 19861222)",
+      "nivel": "normal",
+      "huella": "3be18f886f5eb35a"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E21-003",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_admin-002",
+      "texto": "Un Ayuntamiento de la provincia de Cádiz, de un municipio de 24.500 habitantes que no está sujeto al régimen de los municipios de gran población, tiene un número legal de 21 concejales. El Alcalde convoca la sesión ordinaria del Pleno del mes de octubre de 2027. Uno de los puntos del orden del día es la solicitud presentada por la sociedad Arenas del Sur, S.L., cuya administradora única es doña Rocío Benítez Lara, esposa del concejal don Javier Morales Cano. Según el informe de Secretaría, el acuerdo requiere mayoría simple. A la sesión asisten el Alcalde, otros 19 concejales y el Secretario. Durante el debate de ese punto el concejal Sr. Morales permanece en su escaño e interviene; antes de la votación abandona el salón. Votan los 19 miembros presentes, con el resultado de 9 votos a favor, 9 en contra y 1 abstención. Finalmente, el Pleno desestima la solicitud. Al día siguiente de la sesión, la sociedad pide un certificado del acuerdo para presentarlo ante una entidad bancaria, cuando el acta todavía no ha sido aprobada. El acuerdo se notifica a la sociedad el lunes 18 de octubre de 2027."
+    },
+    "enunciado": "Si la sociedad Arenas del Sur no quiere interponer recurso administrativo, ¿puede impugnar directamente en vía judicial el acuerdo notificado el 18 de octubre de 2027 y en qué plazo?",
+    "opciones": {
+      "a": "No; antes debe interponer recurso de reposición ante el Pleno, que es preceptivo frente a los acuerdos plenarios.",
+      "b": "Sí, mediante recurso contencioso-administrativo en el plazo de seis meses desde el día siguiente al de la notificación.",
+      "c": "No; antes debe interponer recurso de alzada ante el Alcalde, porque los acuerdos del Pleno no agotan la vía administrativa.",
+      "d": "Sí, mediante recurso contencioso-administrativo en el plazo de dos meses desde el día siguiente al de la notificación, porque el acuerdo del Pleno pone fin a la vía administrativa."
+    },
+    "correcta": "d",
+    "explicacion": "Las resoluciones del Pleno ponen fin a la vía administrativa (art. 52.2.a LBRL). Contra ellas los interesados pueden ejercer directamente las acciones ante la jurisdicción competente, ya que la reposición previa es potestativa (art. 52.1 LBRL y art. 123.1 de la Ley 39/2015). El plazo del recurso contencioso-administrativo contra un acto expreso es de dos meses contados desde el día siguiente al de su notificación (art. 46.1 LJCA).",
+    "explicacion_opciones": {
+      "a": "La reposición es potestativa: el interesado puede acudir directamente al contencioso (art. 52.1 LBRL y 123.1 Ley 39/2015).",
+      "b": "Seis meses es el plazo cuando el acto no es expreso; contra un acto expreso notificado son dos meses (art. 46.1 LJCA).",
+      "c": "Los acuerdos del Pleno ponen fin a la vía administrativa (art. 52.2.a LBRL), por lo que no cabe alzada."
+    },
+    "referencias": [
+      {
+        "norma": "lbrl",
+        "articulo": "52",
+        "apartado": "1",
+        "version_boe": "20031217"
+      },
+      {
+        "norma": "lbrl",
+        "articulo": "52",
+        "apartado": "2",
+        "version_boe": "20031217"
+      },
+      {
+        "norma": "ley39-2015",
+        "articulo": "123",
+        "apartado": "1",
+        "version_boe": "20151002"
+      },
+      {
+        "norma": "ljca",
+        "articulo": "46",
+        "apartado": "1",
+        "version_boe": "19980714"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E21"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-02",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-02",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal: coincide con la clave; distractores descartables; datos del caso coherentes.",
+      "texto_comprobado": "lbrl art. 52.1-2 (20031217); ley39-2015 art. 123.1 (20151002); ljca art. 46.1 (19980714)",
+      "nivel": "normal",
+      "huella": "2f7d1ee1216f4549"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E14-001",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_admin-003",
+      "texto": "En febrero de 2027 el Área de Servicios Generales de la Diputación Provincial de Cádiz inicia el expediente para contratar la limpieza de los edificios provinciales de la capital. El objeto es una actividad que la empresa prestará de forma sucesiva, sin ejecutar obras ni entregar bienes; la Diputación le abonará un precio mensual y la empresa no asume la explotación de ningún servicio ni riesgo operacional. El valor estimado es de 1.800.000 euros; la duración inicial, de dos años, con posibilidad de dos prórrogas de un año cada una. Los recursos ordinarios del presupuesto provincial de 2027 ascienden a 250 millones de euros y no existe delegación de competencias en materia de contratación. El Presidente propone incluir en la Mesa de contratación, como vocal, a un asesor suyo nombrado como personal eventual. Durante la licitación, la empresa Limpiezas Atlántico, S.A. presenta por escrito la recusación del jefe de servicio que debe informar las ofertas, porque hasta hace un año prestó servicios profesionales a otra de las empresas licitadoras. El contrato se formaliza y su ejecución comienza el 1 de junio de 2027, por lo que el plazo inicial termina el 31 de mayo de 2029. El 15 de marzo de 2029 la Diputación, que está al corriente en el pago del precio, notifica a la adjudicataria el acuerdo de la primera prórroga; el pliego no exige un preaviso mayor que el legal. La empresa contesta que no desea continuar."
+    },
+    "enunciado": "¿Cómo debe calificarse el contrato de limpieza que pretende celebrar la Diputación?",
+    "opciones": {
+      "a": "Como contrato de servicios, porque su objeto son prestaciones de hacer consistentes en el desarrollo de una actividad distinta de una obra o un suministro.",
+      "b": "Como contrato de suministro, porque el empresario se obliga a realizar prestaciones de forma sucesiva y por precio unitario.",
+      "c": "Como contrato de concesión de servicios, porque la Diputación encomienda a la empresa la gestión de una actividad de su competencia que se presta de forma sucesiva.",
+      "d": "Como contrato de obras, porque los trabajos de limpieza recaen sobre bienes inmuebles de titularidad provincial."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 17 LCSP define los contratos de servicios como aquellos cuyo objeto son prestaciones de hacer consistentes en el desarrollo de una actividad o dirigidas a la obtención de un resultado distinto de una obra o suministro, incluidos aquellos en que el adjudicatario se obligue a ejecutar el servicio de forma sucesiva y por precio unitario. La limpieza descrita no conlleva entrega de bienes ni ejecución de obras, y la empresa cobra un precio sin explotar ningún servicio.",
+    "explicacion_opciones": {
+      "b": "El suministro tiene por objeto la adquisición o el arrendamiento de productos o bienes muebles (art. 16.1 LCSP); aquí no se entregan bienes.",
+      "c": "En la concesión de servicios la contrapartida es el derecho a explotar el servicio, con transferencia del riesgo operacional (art. 15 LCSP); aquí la Diputación paga un precio y no hay explotación ni riesgo.",
+      "d": "La obra es el resultado de trabajos de construcción o de ingeniería civil sobre un inmueble (art. 13.2 LCSP); limpiar edificios no lo es."
+    },
+    "referencias": [
+      {
+        "norma": "lcsp",
+        "articulo": "17",
+        "version_boe": "20171109"
+      },
+      {
+        "norma": "lcsp",
+        "articulo": "16",
+        "apartado": "1",
+        "version_boe": "20171109"
+      },
+      {
+        "norma": "lcsp",
+        "articulo": "15",
+        "apartado": "1",
+        "version_boe": "20171109"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E14"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-02",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-02",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal: coincide con la clave; distractores descartables; datos del caso coherentes.",
+      "texto_comprobado": "lcsp art. 17, 16, 15 (versión 20171109)",
+      "nivel": "normal",
+      "huella": "60b6c020ede36395"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E14-002",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_admin-003",
+      "texto": "En febrero de 2027 el Área de Servicios Generales de la Diputación Provincial de Cádiz inicia el expediente para contratar la limpieza de los edificios provinciales de la capital. El objeto es una actividad que la empresa prestará de forma sucesiva, sin ejecutar obras ni entregar bienes; la Diputación le abonará un precio mensual y la empresa no asume la explotación de ningún servicio ni riesgo operacional. El valor estimado es de 1.800.000 euros; la duración inicial, de dos años, con posibilidad de dos prórrogas de un año cada una. Los recursos ordinarios del presupuesto provincial de 2027 ascienden a 250 millones de euros y no existe delegación de competencias en materia de contratación. El Presidente propone incluir en la Mesa de contratación, como vocal, a un asesor suyo nombrado como personal eventual. Durante la licitación, la empresa Limpiezas Atlántico, S.A. presenta por escrito la recusación del jefe de servicio que debe informar las ofertas, porque hasta hace un año prestó servicios profesionales a otra de las empresas licitadoras. El contrato se formaliza y su ejecución comienza el 1 de junio de 2027, por lo que el plazo inicial termina el 31 de mayo de 2029. El 15 de marzo de 2029 la Diputación, que está al corriente en el pago del precio, notifica a la adjudicataria el acuerdo de la primera prórroga; el pliego no exige un preaviso mayor que el legal. La empresa contesta que no desea continuar."
+    },
+    "enunciado": "Según la disposición adicional segunda de la LCSP, ¿qué órgano de la Diputación es el órgano de contratación de este contrato?",
+    "opciones": {
+      "a": "El Pleno, porque el contrato es plurianual y su duración, con las prórrogas, alcanza cuatro años.",
+      "b": "La Junta de Gobierno, que actúa como órgano de contratación en las Diputaciones cualquiera que sea el importe del contrato.",
+      "c": "El Presidente, porque el valor estimado no supera el 10 % de los recursos ordinarios ni seis millones de euros y la duración, con prórrogas, no excede de cuatro años.",
+      "d": "El Pleno, porque el valor estimado del contrato supera el millón de euros."
+    },
+    "correcta": "c",
+    "explicacion": "La disposición adicional 2.ª.1 LCSP atribuye a los Presidentes de las Entidades Locales la competencia como órgano de contratación en los contratos de servicios cuyo valor estimado no supere el 10 % de los recursos ordinarios del presupuesto ni, en cualquier caso, seis millones de euros, incluidos los plurianuales de duración no superior a cuatro años, prórrogas incluidas. Aquí: 1.800.000 euros es inferior a 25 millones (10 % de 250 millones) y a 6 millones, y la duración máxima es de 2 + 1 + 1 = 4 años.",
+    "explicacion_opciones": {
+      "a": "Los contratos plurianuales siguen correspondiendo al Presidente si su duración, prórrogas incluidas, no supera cuatro años (DA 2.ª.1 LCSP); aquí son exactamente cuatro.",
+      "b": "La competencia de la Junta de Gobierno Local cualquiera que sea el importe se prevé para los municipios de gran población (DA 2.ª.4 LCSP), no para las Diputaciones.",
+      "d": "El límite para el Presidente es el 10 % de los recursos ordinarios y seis millones de euros, no un millón (DA 2.ª.1 LCSP)."
+    },
+    "referencias": [
+      {
+        "norma": "lcsp",
+        "articulo": "da2",
+        "apartado": "1",
+        "version_boe": "20171109"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E14"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-02",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-02",
+      "resultado": "verificada",
+      "motivo": "1,8 M€ < 10% de 250 M€ y < 6 M€; duración 2+1+1 = 4 años, no superior a cuatro: Presidente. Única correcta (c).",
+      "texto_comprobado": "lcsp DA 2.ª.1 (versión 20171109)",
+      "nivel": "normal",
+      "huella": "b328c805c3ae53b4"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E14-003",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_admin-003",
+      "texto": "En febrero de 2027 el Área de Servicios Generales de la Diputación Provincial de Cádiz inicia el expediente para contratar la limpieza de los edificios provinciales de la capital. El objeto es una actividad que la empresa prestará de forma sucesiva, sin ejecutar obras ni entregar bienes; la Diputación le abonará un precio mensual y la empresa no asume la explotación de ningún servicio ni riesgo operacional. El valor estimado es de 1.800.000 euros; la duración inicial, de dos años, con posibilidad de dos prórrogas de un año cada una. Los recursos ordinarios del presupuesto provincial de 2027 ascienden a 250 millones de euros y no existe delegación de competencias en materia de contratación. El Presidente propone incluir en la Mesa de contratación, como vocal, a un asesor suyo nombrado como personal eventual. Durante la licitación, la empresa Limpiezas Atlántico, S.A. presenta por escrito la recusación del jefe de servicio que debe informar las ofertas, porque hasta hace un año prestó servicios profesionales a otra de las empresas licitadoras. El contrato se formaliza y su ejecución comienza el 1 de junio de 2027, por lo que el plazo inicial termina el 31 de mayo de 2029. El 15 de marzo de 2029 la Diputación, que está al corriente en el pago del precio, notifica a la adjudicataria el acuerdo de la primera prórroga; el pliego no exige un preaviso mayor que el legal. La empresa contesta que no desea continuar."
+    },
+    "enunciado": "¿Puede la empresa adjudicataria negarse a la prórroga notificada el 15 de marzo de 2029?",
+    "opciones": {
+      "a": "Sí, porque la prórroga de los contratos requiere siempre el consentimiento expreso de ambas partes.",
+      "b": "Sí, porque el preaviso debía producirse con al menos tres meses de antelación a la finalización del contrato.",
+      "c": "No, porque aunque la Diputación no hubiera dicho nada el contrato se habría prorrogado igualmente de forma tácita.",
+      "d": "No; la prórroga la acuerda el órgano de contratación y es obligatoria para el empresario, al haberse preavisado con al menos dos meses de antelación."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 29.2 LCSP dispone que la prórroga se acordará por el órgano de contratación y será obligatoria para el empresario siempre que su preaviso se produzca al menos con dos meses de antelación a la finalización del plazo de duración del contrato, salvo que el pliego establezca uno mayor. Del 15 de marzo al 31 de mayo de 2029 median más de dos meses, el pliego no exige más y la Diputación está al corriente en el pago, por lo que no concurre la excepción de demora en el abono del precio superior a seis meses.",
+    "explicacion_opciones": {
+      "a": "La prórroga la acuerda el órgano de contratación y es obligatoria para el empresario si se respeta el preaviso (art. 29.2 LCSP).",
+      "b": "El preaviso legal es de dos meses, salvo que el pliego fije uno mayor, y aquí no lo fija (art. 29.2 LCSP).",
+      "c": "En ningún caso puede producirse la prórroga por el consentimiento tácito de las partes (art. 29.2 LCSP)."
+    },
+    "referencias": [
+      {
+        "norma": "lcsp",
+        "articulo": "29",
+        "apartado": "2",
+        "version_boe": "20221224"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E14"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-02",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-02",
+      "resultado": "verificada",
+      "motivo": "Preaviso 15/3/2029 vs fin 31/5/2029 > 2 meses; Administración al corriente (sin excepción del art. 198.6).",
+      "texto_comprobado": "lcsp art. 29.2 (versión 20221224)",
+      "nivel": "normal",
+      "huella": "697ea3704cd890a9"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E14-004",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_admin-003",
+      "texto": "En febrero de 2027 el Área de Servicios Generales de la Diputación Provincial de Cádiz inicia el expediente para contratar la limpieza de los edificios provinciales de la capital. El objeto es una actividad que la empresa prestará de forma sucesiva, sin ejecutar obras ni entregar bienes; la Diputación le abonará un precio mensual y la empresa no asume la explotación de ningún servicio ni riesgo operacional. El valor estimado es de 1.800.000 euros; la duración inicial, de dos años, con posibilidad de dos prórrogas de un año cada una. Los recursos ordinarios del presupuesto provincial de 2027 ascienden a 250 millones de euros y no existe delegación de competencias en materia de contratación. El Presidente propone incluir en la Mesa de contratación, como vocal, a un asesor suyo nombrado como personal eventual. Durante la licitación, la empresa Limpiezas Atlántico, S.A. presenta por escrito la recusación del jefe de servicio que debe informar las ofertas, porque hasta hace un año prestó servicios profesionales a otra de las empresas licitadoras. El contrato se formaliza y su ejecución comienza el 1 de junio de 2027, por lo que el plazo inicial termina el 31 de mayo de 2029. El 15 de marzo de 2029 la Diputación, que está al corriente en el pago del precio, notifica a la adjudicataria el acuerdo de la primera prórroga; el pliego no exige un preaviso mayor que el legal. La empresa contesta que no desea continuar."
+    },
+    "enunciado": "Con carácter general, ¿cuál es la duración máxima que puede alcanzar este contrato?",
+    "opciones": {
+      "a": "Cuatro años, incluidas las posibles prórrogas, por tratarse de un contrato plurianual de una entidad local.",
+      "b": "Cinco años, incluidas las posibles prórrogas, por ser un contrato de servicios de prestación sucesiva.",
+      "c": "Cinco años, sin contar las posibles prórrogas que acuerde el órgano de contratación.",
+      "d": "Diez años, incluidas las posibles prórrogas, por ser un contrato de servicios de prestación sucesiva."
+    },
+    "correcta": "b",
+    "explicacion": "El art. 29.4 LCSP establece que los contratos de suministros y de servicios de prestación sucesiva tendrán un plazo máximo de duración de cinco años, incluyendo las posibles prórrogas que acuerde el órgano de contratación, salvo las excepciones que el mismo apartado prevé (recuperación de inversiones, mantenimiento por exclusividad, servicios a las personas), que no concurren en el caso.",
+    "explicacion_opciones": {
+      "a": "Cuatro años es la duración que determina la competencia del Presidente (DA 2.ª.1), no el límite de duración del contrato (art. 29.4 LCSP).",
+      "c": "El límite de cinco años incluye las posibles prórrogas (art. 29.4 LCSP).",
+      "d": "El límite general de los servicios de prestación sucesiva es de cinco años (art. 29.4 LCSP)."
+    },
+    "referencias": [
+      {
+        "norma": "lcsp",
+        "articulo": "29",
+        "apartado": "4",
+        "version_boe": "20221224"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E14"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "rechazada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-02",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-02",
+      "resultado": "rechazada",
+      "motivo": "Ambigua. El art. 29.4 LCSP fija 5 años como límite general, pero el caso configura el contrato con 2 años + 2 prórrogas de 1 año (máximo 4 años). Ante «¿cuál es la duración máxima que puede alcanzar ESTE contrato?» la opción a (cuatro años) es defendible con los hechos, aunque su motivación sea errónea, y la clave b (cinco) contradice el caso. Reformular preguntando por el límite legal general de los contratos de servicios de prestación sucesiva, o variar el caso (prórrogas hasta 5 años).",
+      "texto_comprobado": "lcsp art. 29.4 (versión 20221224)",
+      "nivel": "normal"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E14-005",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_admin-003",
+      "texto": "En febrero de 2027 el Área de Servicios Generales de la Diputación Provincial de Cádiz inicia el expediente para contratar la limpieza de los edificios provinciales de la capital. El objeto es una actividad que la empresa prestará de forma sucesiva, sin ejecutar obras ni entregar bienes; la Diputación le abonará un precio mensual y la empresa no asume la explotación de ningún servicio ni riesgo operacional. El valor estimado es de 1.800.000 euros; la duración inicial, de dos años, con posibilidad de dos prórrogas de un año cada una. Los recursos ordinarios del presupuesto provincial de 2027 ascienden a 250 millones de euros y no existe delegación de competencias en materia de contratación. El Presidente propone incluir en la Mesa de contratación, como vocal, a un asesor suyo nombrado como personal eventual. Durante la licitación, la empresa Limpiezas Atlántico, S.A. presenta por escrito la recusación del jefe de servicio que debe informar las ofertas, porque hasta hace un año prestó servicios profesionales a otra de las empresas licitadoras. El contrato se formaliza y su ejecución comienza el 1 de junio de 2027, por lo que el plazo inicial termina el 31 de mayo de 2029. El 15 de marzo de 2029 la Diputación, que está al corriente en el pago del precio, notifica a la adjudicataria el acuerdo de la primera prórroga; el pliego no exige un preaviso mayor que el legal. La empresa contesta que no desea continuar."
+    },
+    "enunciado": "¿Puede formar parte de la Mesa de contratación, como vocal, el asesor del Presidente nombrado como personal eventual?",
+    "opciones": {
+      "a": "No; el personal eventual no puede en ningún caso formar parte de las Mesas de contratación ni emitir informes de valoración de las ofertas.",
+      "b": "Sí, pero solo cuando no existan funcionarios de carrera suficientemente cualificados y así se acredite en el expediente.",
+      "c": "Sí, porque el órgano de contratación designa libremente a los vocales de la Mesa entre cualquier personal al servicio de la Corporación, incluido el eventual.",
+      "d": "Sí, aunque únicamente con voz y sin voto, al no ser funcionario de carrera ni personal laboral."
+    },
+    "correcta": "a",
+    "explicacion": "La disposición adicional 2.ª.7 LCSP establece que en ningún caso podrá formar parte de las Mesas de contratación ni emitir informes de valoración de las ofertas el personal eventual. Los vocales que designa el órgano de contratación han de ser personal funcionario de carrera, personal laboral o miembros electos.",
+    "explicacion_opciones": {
+      "b": "Esa excepción (falta de funcionarios de carrera cualificados) se refiere al personal funcionario interino, no al eventual (DA 2.ª.7 LCSP).",
+      "c": "La designación se limita a funcionarios de carrera, personal laboral o miembros electos, y el personal eventual queda excluido en todo caso (DA 2.ª.7 LCSP).",
+      "d": "La DA 2.ª.7 LCSP excluye al personal eventual de la Mesa sin prever que participe con voz y sin voto."
+    },
+    "referencias": [
+      {
+        "norma": "lcsp",
+        "articulo": "da2",
+        "apartado": "7",
+        "version_boe": "20171109"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E14"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-02",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-02",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal: coincide con la clave; distractores descartables; datos del caso coherentes.",
+      "texto_comprobado": "lcsp DA 2.ª.7 (versión 20171109)",
+      "nivel": "normal",
+      "huella": "1454e091b8c902c7"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E21-004",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_admin-003",
+      "texto": "En febrero de 2027 el Área de Servicios Generales de la Diputación Provincial de Cádiz inicia el expediente para contratar la limpieza de los edificios provinciales de la capital. El objeto es una actividad que la empresa prestará de forma sucesiva, sin ejecutar obras ni entregar bienes; la Diputación le abonará un precio mensual y la empresa no asume la explotación de ningún servicio ni riesgo operacional. El valor estimado es de 1.800.000 euros; la duración inicial, de dos años, con posibilidad de dos prórrogas de un año cada una. Los recursos ordinarios del presupuesto provincial de 2027 ascienden a 250 millones de euros y no existe delegación de competencias en materia de contratación. El Presidente propone incluir en la Mesa de contratación, como vocal, a un asesor suyo nombrado como personal eventual. Durante la licitación, la empresa Limpiezas Atlántico, S.A. presenta por escrito la recusación del jefe de servicio que debe informar las ofertas, porque hasta hace un año prestó servicios profesionales a otra de las empresas licitadoras. El contrato se formaliza y su ejecución comienza el 1 de junio de 2027, por lo que el plazo inicial termina el 31 de mayo de 2029. El 15 de marzo de 2029 la Diputación, que está al corriente en el pago del precio, notifica a la adjudicataria el acuerdo de la primera prórroga; el pliego no exige un preaviso mayor que el legal. La empresa contesta que no desea continuar."
+    },
+    "enunciado": "¿Cómo debe tramitarse la recusación planteada por Limpiezas Atlántico, S.A.?",
+    "opciones": {
+      "a": "El jefe de servicio debe manifestar en tres días al Presidente si concurre la causa; si la niega, resuelve el Pleno en un mes, y su resolución es recurrible en reposición.",
+      "b": "No debe tramitarse, porque los servicios profesionales se prestaron a una licitadora distinta de la empresa que plantea la recusación.",
+      "c": "El jefe de servicio debe manifestar al día siguiente a su superior inmediato si se da la causa; si la niega, el superior resuelve en tres días, y contra esa resolución no cabe recurso.",
+      "d": "El jefe de servicio debe manifestar al día siguiente a su superior inmediato si se da la causa; si la niega, el superior resuelve en diez días, y su resolución es recurrible en alzada."
+    },
+    "correcta": "c",
+    "explicacion": "Haber prestado en los dos últimos años servicios profesionales a una persona jurídica interesada directamente en el asunto es motivo de abstención (art. 23.2.e de la Ley 40/2015), y los interesados pueden promover la recusación en cualquier momento de la tramitación (art. 24.1). En el día siguiente el recusado manifiesta a su inmediato superior si se da o no la causa; si la niega, el superior resuelve en tres días (art. 24.3 y 24.4), y contra lo resuelto no cabe recurso, sin perjuicio de alegar la recusación al recurrir el acto que ponga fin al procedimiento (art. 24.5).",
+    "explicacion_opciones": {
+      "a": "El recusado se pronuncia en el día siguiente ante su inmediato superior, que resuelve en tres días sin que quepa recurso (art. 24.3 a 24.5 de la Ley 40/2015).",
+      "b": "El art. 23.2.e) se refiere a cualquier persona interesada directamente en el asunto, y la recusación puede promoverla cualquier interesado (art. 24.1).",
+      "d": "El superior resuelve en tres días, no en diez, y contra su resolución no cabe recurso (art. 24.4 y 24.5 de la Ley 40/2015)."
+    },
+    "referencias": [
+      {
+        "norma": "ley40-2015",
+        "articulo": "24",
+        "apartado": "3",
+        "version_boe": "20151002"
+      },
+      {
+        "norma": "ley40-2015",
+        "articulo": "24",
+        "apartado": "4",
+        "version_boe": "20151002"
+      },
+      {
+        "norma": "ley40-2015",
+        "articulo": "24",
+        "apartado": "5",
+        "version_boe": "20151002"
+      },
+      {
+        "norma": "ley40-2015",
+        "articulo": "23",
+        "apartado": "2",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E21",
+        "E14"
+      ]
+    },
+    "dificultad": 3,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-02",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-02",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal: coincide con la clave; distractores descartables; datos del caso coherentes.",
+      "texto_comprobado": "ley40-2015 art. 23.2.e y 24.1-5 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "ba6463df08b17480"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E16-001",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_admin-004",
+      "texto": "Por Decreto de la Alcaldía de 1 de febrero de 2027, el Ayuntamiento de Barbate nombra a doña Lucía Herrera Pazos funcionaria interina, por razones expresamente justificadas de necesidad y urgencia, para atender una acumulación de tareas en el Departamento de Rentas. Ese mismo año el Ayuntamiento convoca, por promoción interna, dos plazas de Administrativo (subgrupo C1). Quiere presentarse don Pedro Sánchez Ruiz, funcionario de carrera de la escala de Auxiliar Administrativo (subgrupo C2), que lleva cuatro años en servicio activo. Por su parte, don Alberto Ríos Vela, que trabaja desde 2023 como asesor del Alcalde, nombrado como personal eventual, pide que ese tiempo se le valore como mérito en los procesos selectivos del Ayuntamiento. Las bases adscriben el tribunal calificador a la Alcaldía. El viernes 14 de mayo de 2027 se notifica a don Pedro el acuerdo del tribunal que lo excluye del proceso selectivo por no acreditar la titulación exigida, y don Pedro quiere impugnarlo. El lunes 14 de junio de 2027 es día hábil."
+    },
+    "enunciado": "¿Durante cuánto tiempo como máximo puede mantenerse el nombramiento interino de doña Lucía?",
+    "opciones": {
+      "a": "Un máximo de tres años, transcurridos los cuales se produce el fin de la relación de interinidad.",
+      "b": "Un máximo de seis meses dentro de un periodo de doce meses.",
+      "c": "Un máximo de tres años, ampliable hasta doce meses más por las leyes de función pública.",
+      "d": "Un máximo de nueve meses dentro de un periodo de dieciocho meses."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 10.1.d) TREBEP permite nombrar funcionarios interinos por exceso o acumulación de tareas por un plazo máximo de nueve meses, dentro de un periodo de dieciocho meses.",
+    "explicacion_opciones": {
+      "a": "El límite de tres años corresponde a las plazas vacantes (art. 10.1.a y 10.4 TREBEP).",
+      "b": "Para la acumulación de tareas el TREBEP vigente fija nueve meses dentro de un periodo de dieciocho (art. 10.1.d).",
+      "c": "Tres años ampliables hasta doce meses es el límite de los programas de carácter temporal (art. 10.1.c TREBEP)."
+    },
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "10",
+        "apartado": "1",
+        "version_boe": "20211229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E16"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-02",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-02",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal: coincide con la clave; distractores descartables; datos del caso coherentes.",
+      "texto_comprobado": "trebep art. 10.1.d (versión 20211229)",
+      "nivel": "normal",
+      "huella": "87eafe909f947c67"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E16-002",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_admin-004",
+      "texto": "Por Decreto de la Alcaldía de 1 de febrero de 2027, el Ayuntamiento de Barbate nombra a doña Lucía Herrera Pazos funcionaria interina, por razones expresamente justificadas de necesidad y urgencia, para atender una acumulación de tareas en el Departamento de Rentas. Ese mismo año el Ayuntamiento convoca, por promoción interna, dos plazas de Administrativo (subgrupo C1). Quiere presentarse don Pedro Sánchez Ruiz, funcionario de carrera de la escala de Auxiliar Administrativo (subgrupo C2), que lleva cuatro años en servicio activo. Por su parte, don Alberto Ríos Vela, que trabaja desde 2023 como asesor del Alcalde, nombrado como personal eventual, pide que ese tiempo se le valore como mérito en los procesos selectivos del Ayuntamiento. Las bases adscriben el tribunal calificador a la Alcaldía. El viernes 14 de mayo de 2027 se notifica a don Pedro el acuerdo del tribunal que lo excluye del proceso selectivo por no acreditar la titulación exigida, y don Pedro quiere impugnarlo. El lunes 14 de junio de 2027 es día hábil."
+    },
+    "enunciado": "Si la acumulación de tareas desaparece antes de agotar el plazo máximo, ¿qué sucede con el nombramiento de doña Lucía?",
+    "opciones": {
+      "a": "Continúa hasta agotar el plazo máximo de nueve meses, porque la interinidad solo finaliza por la cobertura reglada del puesto por personal funcionario de carrera.",
+      "b": "La Administración formaliza de oficio el fin de la interinidad por finalización de la causa que dio lugar al nombramiento, sin derecho a compensación alguna.",
+      "c": "La Administración formaliza de oficio el fin de la interinidad, con derecho a una compensación económica por el tiempo trabajado.",
+      "d": "Adquiere la condición de funcionaria de carrera si ha superado el procedimiento selectivo en que fue nombrada."
+    },
+    "correcta": "b",
+    "explicacion": "Según el art. 10.3.d) TREBEP, la Administración formalizará de oficio la finalización de la relación de interinidad, sin derecho a compensación alguna, por la finalización de la causa que dio lugar a su nombramiento.",
+    "explicacion_opciones": {
+      "a": "La finalización de la causa que motivó el nombramiento es, por sí sola, causa de cese (art. 10.3.d TREBEP).",
+      "c": "El cese por estas causas se produce sin derecho a compensación alguna (art. 10.3 TREBEP).",
+      "d": "El nombramiento interino en ningún caso da lugar al reconocimiento de la condición de funcionario de carrera (art. 10.2 TREBEP)."
+    },
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "10",
+        "apartado": "3",
+        "version_boe": "20211229"
+      },
+      {
+        "norma": "trebep",
+        "articulo": "10",
+        "apartado": "2",
+        "version_boe": "20211229"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E16"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-02",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-02",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal: coincide con la clave; distractores descartables; datos del caso coherentes.",
+      "texto_comprobado": "trebep art. 10.3.d y 10.2 (versión 20211229)",
+      "nivel": "normal",
+      "huella": "bc3de0f12ff6c92c"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E16-003",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_admin-004",
+      "texto": "Por Decreto de la Alcaldía de 1 de febrero de 2027, el Ayuntamiento de Barbate nombra a doña Lucía Herrera Pazos funcionaria interina, por razones expresamente justificadas de necesidad y urgencia, para atender una acumulación de tareas en el Departamento de Rentas. Ese mismo año el Ayuntamiento convoca, por promoción interna, dos plazas de Administrativo (subgrupo C1). Quiere presentarse don Pedro Sánchez Ruiz, funcionario de carrera de la escala de Auxiliar Administrativo (subgrupo C2), que lleva cuatro años en servicio activo. Por su parte, don Alberto Ríos Vela, que trabaja desde 2023 como asesor del Alcalde, nombrado como personal eventual, pide que ese tiempo se le valore como mérito en los procesos selectivos del Ayuntamiento. Las bases adscriben el tribunal calificador a la Alcaldía. El viernes 14 de mayo de 2027 se notifica a don Pedro el acuerdo del tribunal que lo excluye del proceso selectivo por no acreditar la titulación exigida, y don Pedro quiere impugnarlo. El lunes 14 de junio de 2027 es día hábil."
+    },
+    "enunciado": "¿Qué modalidad de carrera profesional supondría para don Pedro acceder a una plaza de Administrativo del subgrupo C1?",
+    "opciones": {
+      "a": "Promoción interna horizontal, por acceder a otra escala de la misma Administración.",
+      "b": "Carrera vertical, por ascender en la estructura de puestos de trabajo mediante los procedimientos de provisión.",
+      "c": "Promoción interna vertical, por ascender desde una escala de un subgrupo a otra de un subgrupo superior.",
+      "d": "Carrera horizontal, por progresar de grado o categoría sin necesidad de cambiar de puesto de trabajo."
+    },
+    "correcta": "c",
+    "explicacion": "El art. 16.3.c) TREBEP define la promoción interna vertical como el ascenso desde un cuerpo o escala de un subgrupo a otro superior, de acuerdo con el art. 18. Pasar de la escala de Auxiliar Administrativo (C2) a una plaza de Administrativo (C1) es ese supuesto.",
+    "explicacion_opciones": {
+      "a": "La promoción interna horizontal es el acceso a cuerpos o escalas del mismo subgrupo (art. 16.3.d TREBEP), y C1 es superior a C2.",
+      "b": "La carrera vertical es el ascenso en la estructura de puestos por los procedimientos de provisión (art. 16.3.b TREBEP), no el cambio de subgrupo.",
+      "d": "La carrera horizontal consiste en progresar sin cambiar de puesto (art. 16.3.a TREBEP) y no supone acceder a otro subgrupo."
+    },
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "16",
+        "apartado": "3",
+        "version_boe": "20151031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E16"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-02",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-02",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal: coincide con la clave; distractores descartables; datos del caso coherentes.",
+      "texto_comprobado": "trebep art. 16.3 (versión 20151031)",
+      "nivel": "normal",
+      "huella": "c180a89fbeeb8dfe"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E16-004",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_admin-004",
+      "texto": "Por Decreto de la Alcaldía de 1 de febrero de 2027, el Ayuntamiento de Barbate nombra a doña Lucía Herrera Pazos funcionaria interina, por razones expresamente justificadas de necesidad y urgencia, para atender una acumulación de tareas en el Departamento de Rentas. Ese mismo año el Ayuntamiento convoca, por promoción interna, dos plazas de Administrativo (subgrupo C1). Quiere presentarse don Pedro Sánchez Ruiz, funcionario de carrera de la escala de Auxiliar Administrativo (subgrupo C2), que lleva cuatro años en servicio activo. Por su parte, don Alberto Ríos Vela, que trabaja desde 2023 como asesor del Alcalde, nombrado como personal eventual, pide que ese tiempo se le valore como mérito en los procesos selectivos del Ayuntamiento. Las bases adscriben el tribunal calificador a la Alcaldía. El viernes 14 de mayo de 2027 se notifica a don Pedro el acuerdo del tribunal que lo excluye del proceso selectivo por no acreditar la titulación exigida, y don Pedro quiere impugnarlo. El lunes 14 de junio de 2027 es día hábil."
+    },
+    "enunciado": "¿Qué requisitos debe reunir don Pedro para participar en la promoción interna?",
+    "opciones": {
+      "a": "Poseer los requisitos exigidos para el ingreso, tener una antigüedad de al menos dos años de servicio activo en el subgrupo inferior y superar las pruebas selectivas.",
+      "b": "Poseer los requisitos exigidos para el ingreso, tener una antigüedad de al menos tres años de servicio activo en el subgrupo inferior y superar las pruebas selectivas.",
+      "c": "Tener una antigüedad de al menos dos años de servicio activo en el subgrupo inferior y superar las pruebas, quedando exento de los requisitos de ingreso.",
+      "d": "Poseer los requisitos exigidos para el ingreso y una antigüedad de cinco años, sin necesidad de superar pruebas selectivas."
+    },
+    "correcta": "a",
+    "explicacion": "El art. 18.2 TREBEP exige a los funcionarios que participen en la promoción interna poseer los requisitos exigidos para el ingreso, tener una antigüedad de, al menos, dos años de servicio activo en el inferior subgrupo y superar las correspondientes pruebas selectivas. Don Pedro lleva cuatro años en servicio activo en el subgrupo C2.",
+    "explicacion_opciones": {
+      "b": "La antigüedad mínima es de dos años, no de tres (art. 18.2 TREBEP).",
+      "c": "Deben poseerse en todo caso los requisitos exigidos para el ingreso (art. 18.2 TREBEP).",
+      "d": "La antigüedad exigida es de dos años y hay que superar las pruebas selectivas (art. 18.1 y 18.2 TREBEP)."
+    },
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "18",
+        "apartado": "2",
+        "version_boe": "20151031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E16"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-02",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-02",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal: coincide con la clave; distractores descartables; datos del caso coherentes.",
+      "texto_comprobado": "trebep art. 18.2 (versión 20151031)",
+      "nivel": "normal",
+      "huella": "3d1505b716f07d49"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E16-005",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_admin-004",
+      "texto": "Por Decreto de la Alcaldía de 1 de febrero de 2027, el Ayuntamiento de Barbate nombra a doña Lucía Herrera Pazos funcionaria interina, por razones expresamente justificadas de necesidad y urgencia, para atender una acumulación de tareas en el Departamento de Rentas. Ese mismo año el Ayuntamiento convoca, por promoción interna, dos plazas de Administrativo (subgrupo C1). Quiere presentarse don Pedro Sánchez Ruiz, funcionario de carrera de la escala de Auxiliar Administrativo (subgrupo C2), que lleva cuatro años en servicio activo. Por su parte, don Alberto Ríos Vela, que trabaja desde 2023 como asesor del Alcalde, nombrado como personal eventual, pide que ese tiempo se le valore como mérito en los procesos selectivos del Ayuntamiento. Las bases adscriben el tribunal calificador a la Alcaldía. El viernes 14 de mayo de 2027 se notifica a don Pedro el acuerdo del tribunal que lo excluye del proceso selectivo por no acreditar la titulación exigida, y don Pedro quiere impugnarlo. El lunes 14 de junio de 2027 es día hábil."
+    },
+    "enunciado": "¿Puede valorarse a don Alberto como mérito el tiempo trabajado como asesor del Alcalde?",
+    "opciones": {
+      "a": "Sí, como servicios prestados, porque al personal eventual le es aplicable el régimen general de los funcionarios de carrera.",
+      "b": "Sí, siempre que las bases de la convocatoria lo prevean expresamente como mérito.",
+      "c": "Solo en la promoción interna, pero no en los procesos de acceso libre a la función pública.",
+      "d": "No, porque la condición de personal eventual no puede constituir mérito para el acceso a la función pública ni para la promoción interna."
+    },
+    "correcta": "d",
+    "explicacion": "El art. 12.4 TREBEP establece que la condición de personal eventual no podrá constituir mérito para el acceso a la Función Pública o para la promoción interna.",
+    "explicacion_opciones": {
+      "a": "El régimen general solo se le aplica en lo adecuado a su naturaleza (art. 12.5), y el art. 12.4 excluye expresamente que sea mérito.",
+      "b": "La prohibición es legal (art. 12.4 TREBEP) y no puede salvarla la convocatoria.",
+      "c": "El art. 12.4 TREBEP excluye que sea mérito tanto para el acceso como para la promoción interna."
+    },
+    "referencias": [
+      {
+        "norma": "trebep",
+        "articulo": "12",
+        "apartado": "4",
+        "version_boe": "20151031"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E16"
+      ]
+    },
+    "dificultad": 1,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-02",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-02",
+      "resultado": "verificada",
+      "motivo": "Resuelta de forma independiente desde el texto legal: coincide con la clave; distractores descartables; datos del caso coherentes.",
+      "texto_comprobado": "trebep art. 12.4 (versión 20151031)",
+      "nivel": "normal",
+      "huella": "71f2cbaab7159952"
+    }
+  },
+  {
+    "id": "GEN-dipucadiz_admin-E09-002",
+    "origen": "generada",
+    "caso": {
+      "id": "SUP-dipucadiz_admin-004",
+      "texto": "Por Decreto de la Alcaldía de 1 de febrero de 2027, el Ayuntamiento de Barbate nombra a doña Lucía Herrera Pazos funcionaria interina, por razones expresamente justificadas de necesidad y urgencia, para atender una acumulación de tareas en el Departamento de Rentas. Ese mismo año el Ayuntamiento convoca, por promoción interna, dos plazas de Administrativo (subgrupo C1). Quiere presentarse don Pedro Sánchez Ruiz, funcionario de carrera de la escala de Auxiliar Administrativo (subgrupo C2), que lleva cuatro años en servicio activo. Por su parte, don Alberto Ríos Vela, que trabaja desde 2023 como asesor del Alcalde, nombrado como personal eventual, pide que ese tiempo se le valore como mérito en los procesos selectivos del Ayuntamiento. Las bases adscriben el tribunal calificador a la Alcaldía. El viernes 14 de mayo de 2027 se notifica a don Pedro el acuerdo del tribunal que lo excluye del proceso selectivo por no acreditar la titulación exigida, y don Pedro quiere impugnarlo. El lunes 14 de junio de 2027 es día hábil."
+    },
+    "enunciado": "¿Qué recurso puede interponer don Pedro contra el acuerdo del tribunal que lo excluye, ante qué órgano y cuál es el último día para hacerlo?",
+    "opciones": {
+      "a": "Recurso potestativo de reposición ante el propio tribunal calificador, hasta el lunes 14 de junio de 2027.",
+      "b": "Recurso de alzada ante el Alcalde, órgano al que está adscrito el tribunal, hasta el lunes 14 de junio de 2027.",
+      "c": "Recurso de alzada ante el Alcalde, órgano al que está adscrito el tribunal, hasta el martes 15 de junio de 2027.",
+      "d": "Recurso de alzada ante el Pleno del Ayuntamiento, hasta el lunes 14 de junio de 2027."
+    },
+    "correcta": "b",
+    "explicacion": "El acuerdo de exclusión determina la imposibilidad de continuar el procedimiento, por lo que es recurrible (art. 112.1 de la Ley 39/2015). Los tribunales de selección se consideran dependientes del órgano al que estén adscritos y sus actos pueden recurrirse en alzada ante él (art. 121.1); las bases los adscriben a la Alcaldía. El plazo es de un mes si el acto es expreso (art. 122.1) y, en los plazos por meses, concluye el mismo día de la notificación en el mes de vencimiento (art. 30.4): notificado el viernes 14 de mayo, vence el lunes 14 de junio de 2027, día hábil.",
+    "explicacion_opciones": {
+      "a": "Los actos de los tribunales de selección no ponen fin a la vía administrativa: se recurren en alzada ante el órgano al que están adscritos (art. 121.1).",
+      "c": "El plazo de un mes concluye el mismo día de la notificación en el mes de vencimiento, el 14 de junio, no el 15 (art. 30.4).",
+      "d": "La alzada se interpone ante el órgano al que está adscrito el tribunal, que según las bases es la Alcaldía, no el Pleno (art. 121.1)."
+    },
+    "referencias": [
+      {
+        "norma": "ley39-2015",
+        "articulo": "121",
+        "apartado": "1",
+        "version_boe": "20151002"
+      },
+      {
+        "norma": "ley39-2015",
+        "articulo": "122",
+        "apartado": "1",
+        "version_boe": "20151002"
+      },
+      {
+        "norma": "ley39-2015",
+        "articulo": "30",
+        "apartado": "4",
+        "version_boe": "20151002"
+      }
+    ],
+    "temas": {
+      "dipucadiz_admin": [
+        "E09"
+      ]
+    },
+    "dificultad": 2,
+    "estado": "verificada",
+    "generacion": {
+      "agente": "redactor",
+      "modelo": "claude-opus-5-5",
+      "fecha": "2026-12-02",
+      "modo": "supuesto"
+    },
+    "verificacion": {
+      "fecha": "2026-12-02",
+      "resultado": "verificada",
+      "motivo": "Exclusión = acto de trámite cualificado (112.1); tribunal dependiente del órgano de adscripción (121.1); un mes (122.1); notificado vie 14/5, vence lun 14/6/2027 hábil (30.4). Única correcta (b).",
+      "texto_comprobado": "ley39-2015 art. 112.1, 121.1, 122.1, 30.4 (versión 20151002)",
+      "nivel": "normal",
+      "huella": "574dd89b834e1fa7"
+    }
+  }
+]

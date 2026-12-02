@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-02T11:34:17",
+  "generado": "2026-12-02T11:42:51",
   "particion": true,
   "articulos": {
     "ce:a100": {
@@ -2668,7 +2668,7 @@
   "normas": {
     "ce": 125,
     "ley50-1997": 5,
-    "lbrl": 90,
+    "lbrl": 91,
     "ley39-2015": 113,
     "ley40-2015": 54,
     "eaa": 30,
@@ -2677,10 +2677,10 @@
     "lopdgdd": 22,
     "ley12-2007-and": 8,
     "ley13-2007-and": 5,
-    "rof": 95,
+    "rof": 96,
     "trebep": 65,
     "rbel": 20,
-    "lcsp": 72,
+    "lcsp": 73,
     "ley1-2014-and": 13,
     "ley19-2013": 20,
     "ofimatica-libreoffice-calc": 22,

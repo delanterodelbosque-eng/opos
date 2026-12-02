@@ -1,0 +1,194 @@
+[
+ {
+  "id": "GEN-dipucadiz_admin-E06-001",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Cómputo recalculado: notificación jue 11/3; días hábiles 12,15,16,17,18,19,22,23,24 (9); 25-26 festivos; décimo día lun 29/3. Art. 68.1: diez días y desistimiento previa resolución. Única correcta (c).",
+   "texto_comprobado": "ley39-2015 art. 68.1 y 30.2-3 (versión 20151002)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E08-001",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Resuelta de forma independiente desde el texto legal: coincide con la clave; distractores descartables; datos del caso coherentes.",
+   "texto_comprobado": "ley39-2015 art. 22.1.a (versión 20151002)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E08-002",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Plazo supletorio 3 meses desde entrada en registro electrónico (21.3.b); silencio desestimatorio por transferir facultades sobre dominio público (24.1 pár. 2). Única correcta (d).",
+   "texto_comprobado": "ley39-2015 art. 21.3.b y 24.1 pár. 2 (versión 20151002)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E08-003",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Resuelta de forma independiente desde el texto legal: coincide con la clave; distractores descartables; datos del caso coherentes.",
+   "texto_comprobado": "ley39-2015 art. 24.3.b (versión 20151002)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E21-001",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Resolución del Alcalde pone fin a la vía administrativa (52.2.a LBRL); reposición potestativa ante el mismo órgano (123.1); un mes si expreso (124.1); notificada 20/9, vence 20/10/2027 (miércoles hábil, 30.4). Única correcta (a).",
+   "texto_comprobado": "lbrl art. 52 (20031217); ley39-2015 art. 123.1, 124.1, 30.4 (20151002)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E09-001",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Resuelta de forma independiente desde el texto legal: coincide con la clave; distractores descartables; datos del caso coherentes.",
+   "texto_comprobado": "ley39-2015 art. 124.2, 123.2, 24.1 pár. 3 (versión 20151002)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E13-021",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Resuelta de forma independiente desde el texto legal: coincide con la clave; distractores descartables; datos del caso coherentes.",
+   "texto_comprobado": "lbrl art. 46.2.a (versión 20200401)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E13-022",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Un tercio de 21 = 7; quórum durante toda la sesión; Presidente y Secretario siempre. Observación menor: el LBRL vigente dice «mínimo legal» y el ROF 90.1 «número legal»; con 21 concejales coinciden y el resultado es el mismo. La explicación atribuye «número legal» al LBRL (impreciso, no afecta a la clave).",
+   "texto_comprobado": "lbrl art. 46.2.c (20200401); rof art. 90.1 (19861222)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E21-002",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Resuelta de forma independiente desde el texto legal: coincide con la clave; distractores descartables; datos del caso coherentes.",
+   "texto_comprobado": "lbrl art. 76 (19850403); rof art. 96 (19861222); ley40-2015 art. 23.2.b (20151002)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E13-023",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Resuelta de forma independiente desde el texto legal: coincide con la clave; distractores descartables; datos del caso coherentes.",
+   "texto_comprobado": "lbrl art. 46.2.d (versión 20200401)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E13-024",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Resuelta de forma independiente desde el texto legal: coincide con la clave; distractores descartables; datos del caso coherentes.",
+   "texto_comprobado": "rof art. 206 (versión 19861222)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E21-003",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Resuelta de forma independiente desde el texto legal: coincide con la clave; distractores descartables; datos del caso coherentes.",
+   "texto_comprobado": "lbrl art. 52.1-2 (20031217); ley39-2015 art. 123.1 (20151002); ljca art. 46.1 (19980714)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E14-001",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Resuelta de forma independiente desde el texto legal: coincide con la clave; distractores descartables; datos del caso coherentes.",
+   "texto_comprobado": "lcsp art. 17, 16, 15 (versión 20171109)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E14-002",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "1,8 M€ < 10% de 250 M€ y < 6 M€; duración 2+1+1 = 4 años, no superior a cuatro: Presidente. Única correcta (c).",
+   "texto_comprobado": "lcsp DA 2.ª.1 (versión 20171109)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E14-003",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Preaviso 15/3/2029 vs fin 31/5/2029 > 2 meses; Administración al corriente (sin excepción del art. 198.6).",
+   "texto_comprobado": "lcsp art. 29.2 (versión 20221224)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E14-004",
+  "verificacion": {
+   "resultado": "rechazada",
+   "motivo": "Ambigua. El art. 29.4 LCSP fija 5 años como límite general, pero el caso configura el contrato con 2 años + 2 prórrogas de 1 año (máximo 4 años). Ante «¿cuál es la duración máxima que puede alcanzar ESTE contrato?» la opción a (cuatro años) es defendible con los hechos, aunque su motivación sea errónea, y la clave b (cinco) contradice el caso. Reformular preguntando por el límite legal general de los contratos de servicios de prestación sucesiva, o variar el caso (prórrogas hasta 5 años).",
+   "texto_comprobado": "lcsp art. 29.4 (versión 20221224)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E14-005",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Resuelta de forma independiente desde el texto legal: coincide con la clave; distractores descartables; datos del caso coherentes.",
+   "texto_comprobado": "lcsp DA 2.ª.7 (versión 20171109)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E21-004",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Resuelta de forma independiente desde el texto legal: coincide con la clave; distractores descartables; datos del caso coherentes.",
+   "texto_comprobado": "ley40-2015 art. 23.2.e y 24.1-5 (versión 20151002)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E16-001",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Resuelta de forma independiente desde el texto legal: coincide con la clave; distractores descartables; datos del caso coherentes.",
+   "texto_comprobado": "trebep art. 10.1.d (versión 20211229)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E16-002",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Resuelta de forma independiente desde el texto legal: coincide con la clave; distractores descartables; datos del caso coherentes.",
+   "texto_comprobado": "trebep art. 10.3.d y 10.2 (versión 20211229)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E16-003",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Resuelta de forma independiente desde el texto legal: coincide con la clave; distractores descartables; datos del caso coherentes.",
+   "texto_comprobado": "trebep art. 16.3 (versión 20151031)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E16-004",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Resuelta de forma independiente desde el texto legal: coincide con la clave; distractores descartables; datos del caso coherentes.",
+   "texto_comprobado": "trebep art. 18.2 (versión 20151031)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E16-005",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Resuelta de forma independiente desde el texto legal: coincide con la clave; distractores descartables; datos del caso coherentes.",
+   "texto_comprobado": "trebep art. 12.4 (versión 20151031)"
+  }
+ },
+ {
+  "id": "GEN-dipucadiz_admin-E09-002",
+  "verificacion": {
+   "resultado": "verificada",
+   "motivo": "Exclusión = acto de trámite cualificado (112.1); tribunal dependiente del órgano de adscripción (121.1); un mes (122.1); notificado vie 14/5, vence lun 14/6/2027 hábil (30.4). Única correcta (b).",
+   "texto_comprobado": "ley39-2015 art. 112.1, 121.1, 122.1, 30.4 (versión 20151002)"
+  }
+ }
+]

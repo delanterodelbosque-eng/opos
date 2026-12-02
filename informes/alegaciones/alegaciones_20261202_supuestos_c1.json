@@ -1,0 +1,123 @@
+{
+ "fecha": "2026-12-02",
+ "fuente": "datos/preguntas/generadas/dipucadiz_admin_supuestos.json",
+ "preguntas_atacadas": 23,
+ "alegaciones_fundadas": [],
+ "desestimadas": [
+  {
+   "id": "GEN-dipucadiz_admin-E06-001",
+   "decision": "resiste",
+   "motivo": "Cómputo 10 días hábiles desde 12/03 (art. 68.1, 30.2) con 25 y 26 festivos: vence lunes 29/03. Verificado día a día."
+  },
+  {
+   "id": "GEN-dipucadiz_admin-E08-001",
+   "decision": "resiste",
+   "motivo": "Art. 22.1.a: suspensión por el tiempo entre notificación y cumplimiento efectivo; c) contradice el texto."
+  },
+  {
+   "id": "GEN-dipucadiz_admin-E08-002",
+   "decision": "resiste",
+   "motivo": "Art. 21.3.b (3 meses, desde entrada en registro) y 24.1 par. 2 (dominio público, desestimatorio). Sin segunda opción."
+  },
+  {
+   "id": "GEN-dipucadiz_admin-E08-003",
+   "decision": "resiste",
+   "motivo": "Art. 24.3.b literal."
+  },
+  {
+   "id": "GEN-dipucadiz_admin-E21-001",
+   "decision": "resiste",
+   "motivo": "LBRL 52.2 (Alcalde agota vía); 124.1 un mes; 30.4 de fecha a fecha: 20/09 -> 20/10 (miércoles). Correcto."
+  },
+  {
+   "id": "GEN-dipucadiz_admin-E09-001",
+   "decision": "resiste",
+   "motivo": "Art. 124.2 un mes y silencio desestimatorio; la excepción del 24.1 párr.3 solo opera en alzada contra silencio."
+  },
+  {
+   "id": "GEN-dipucadiz_admin-E13-021",
+   "decision": "resiste",
+   "motivo": "LBRL 46.2.a: mensual en más de 20.000 hab."
+  },
+  {
+   "id": "GEN-dipucadiz_admin-E13-022",
+   "decision": "resiste",
+   "motivo": "LBRL 46.2.c: un tercio (21/3=7), durante toda la sesión, Presidente y Secretario."
+  },
+  {
+   "id": "GEN-dipucadiz_admin-E21-002",
+   "decision": "resiste",
+   "motivo": "LBRL 76 + ROF 96 (abandonar el salón) + Ley 40 art. 23.2.a/b."
+  },
+  {
+   "id": "GEN-dipucadiz_admin-E13-023",
+   "decision": "resiste",
+   "motivo": "LBRL 46.2.d: nueva votación y luego voto de calidad. La salida del concejal equivale a abstención y no altera el empate."
+  },
+  {
+   "id": "GEN-dipucadiz_admin-E13-024",
+   "decision": "resiste",
+   "motivo": "ROF 206 literal."
+  },
+  {
+   "id": "GEN-dipucadiz_admin-E21-003",
+   "decision": "resiste",
+   "motivo": "LBRL 52.2.a y LJCA 46.1: dos meses; vía agotada."
+  },
+  {
+   "id": "GEN-dipucadiz_admin-E14-001",
+   "decision": "resiste",
+   "motivo": "LCSP 17 servicios; sin riesgo operacional no es concesión (art. 15)."
+  },
+  {
+   "id": "GEN-dipucadiz_admin-E14-002",
+   "decision": "resiste",
+   "motivo": "LCSP DA2.1: 1,8 M < 10% de 250 M y < 6 M; 2+1+1 = 4 años, no superior a cuatro, prórrogas incluidas."
+  },
+  {
+   "id": "GEN-dipucadiz_admin-E14-003",
+   "decision": "resiste",
+   "motivo": "LCSP 29.2: obligatoria con preaviso de 2 meses (15/03 vs 31/05); excepción del art. 198.6 no aplica (al corriente de pago)."
+  },
+  {
+   "id": "GEN-dipucadiz_admin-E14-005",
+   "decision": "resiste",
+   "motivo": "LCSP DA2.7: el personal eventual en ningún caso; la excepción por falta de funcionarios es solo de interinos."
+  },
+  {
+   "id": "GEN-dipucadiz_admin-E21-004",
+   "decision": "resiste",
+   "motivo": "Ley 40 art. 24.3-5 literal; la causa 23.2.e se refiere a interesada directamente, no a quien recusa."
+  },
+  {
+   "id": "GEN-dipucadiz_admin-E16-001",
+   "decision": "resiste",
+   "motivo": "TREBEP 10.1.d: 9 meses en 18."
+  },
+  {
+   "id": "GEN-dipucadiz_admin-E16-002",
+   "decision": "resiste",
+   "motivo": "TREBEP 10.3.d, sin compensación."
+  },
+  {
+   "id": "GEN-dipucadiz_admin-E16-003",
+   "decision": "resiste",
+   "motivo": "TREBEP 16.3.c frente a 16.3.d (mismo subgrupo)."
+  },
+  {
+   "id": "GEN-dipucadiz_admin-E16-004",
+   "decision": "resiste",
+   "motivo": "TREBEP 18.2: dos años, requisitos de ingreso y pruebas."
+  },
+  {
+   "id": "GEN-dipucadiz_admin-E16-005",
+   "decision": "resiste",
+   "motivo": "TREBEP 12.4 literal."
+  },
+  {
+   "id": "GEN-dipucadiz_admin-E09-002",
+   "decision": "resiste",
+   "motivo": "Ley 39 art. 121.1 (tribunal dependiente del órgano de adscripción) y 122.1; 14/05 -> 14/06 lunes hábil."
+  }
+ ]
+}
