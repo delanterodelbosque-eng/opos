@@ -11,6 +11,11 @@ import { convocatoriaActiva } from "./oposicion.js";
 import { papelVista } from "./papel.js";
 import * as G from "./guardado.js";
 import * as MV from "./mundovista.js";
+import * as P from "./progresion.js";
+import * as D from "./dominio.js";
+import * as PV from "./progresovista.js";
+import { erroresSeguros } from "./sesion.js";
+import { bloquesDe } from "./rpg.js";
 
 const ctx = {
   estado: cargar(),
@@ -61,6 +66,25 @@ const ctx = {
     return nuevos;
   },
   LOGROS,
+  // Árbol del saber y métricas de progresión (se recalculan como mucho cada 30 s o cuando cambia el progreso)
+  _progreso: null,
+  progreso(forzar = false) {
+    const clave = [this.convId, this.estado.intentos.length, this.estado.xp.total, Object.keys(this.estado.fsrs).length].join("|");
+    const c = this._progreso;
+    if (!forzar && c && c.clave === clave && Date.now() - c.t < 30000) return c;
+    const arb = D.arbol({ conv: this.conv, convId: this.convId, items: this.datos.todos, estado: this.estado });
+    const m = P.metricas(this.estado, arb, { seguros: erroresSeguros(this.estado).size });
+    this._progreso = { clave, t: Date.now(), arb, m };
+    return this._progreso;
+  },
+  lugar(id, opciones = {}) { return P.estadoLugar(this.estado, id, this.progreso().m, opciones); },
+  obras(id, origen = null, opciones = {}) { PV.mostrarObras(this, id, origen, opciones); },
+  ejecutar(accion) { MV.ejecutar(this, accion); },
+  revisarAperturas() {
+    const nuevas = P.aperturasNuevas(this.estado, this.progreso().m, { bloques: bloquesDe(this.conv).map((b) => b.id) });
+    if (nuevas.length) this.guardar();
+    return nuevas;
+  },
 };
 
 async function cargarJSON(carpeta, archivo) {
@@ -87,7 +111,7 @@ async function cargarDatos() {
 
 const RUTAS = {
   inicio: MV.inicioMundo, estudiar: MV.gadirVista, lista: V.estudiar, ramas: V.ramasVista, misiones: V.misionesVista, liga: V.ligaVista,
-  stats: V.statsVista, ajustes: V.ajustesVista, sesion: J.sesionVista, resultado: J.resultadoVista,
+  stats: V.statsVista, ajustes: V.ajustesVista, partida: PV.partidaVista, sesion: J.sesionVista, resultado: J.resultadoVista,
   audio: audioVista, papel: papelVista, elegir: V.elegirVista, mazmorra: V.mazmorraVista, mapa: V.mapaVista, guardar: V.cofreVista, scriptorium: V.scriptoriumVista, inspector: V.inspectorVista, duelo: V.dueloVista, grimorio: V.grimorioVista, tribunal: V.tribunalVista, runas: V.runasVista, encargo: V.encargoVista,
 };
 
@@ -95,7 +119,12 @@ function render() {
   let [ruta, ...params] = (location.hash.replace(/^#\/?/, "") || "inicio").split("/");
   // Primera vez: elegir oposición (C1 o C2) antes de nada
   if (!ctx.estado.perfil.grupo && ruta !== "elegir") ruta = "elegir";
-  const vista = RUTAS[ruta] || MV.inicioMundo;
+  // Después: elegir modo de partida (Aventura o Libre), una sola vez
+  else if (ctx.estado.perfil.grupo && !ctx.estado.perfil.modoElegido && ruta !== "elegir" && ruta !== "partida") ruta = "partida";
+  let vista = RUTAS[ruta] || MV.inicioMundo;
+  // Lugares cerrados en modo Aventura: la dirección no se salta las obras
+  const lugarRuta = P.LUGAR_DE_RUTA[ruta];
+  if (lugarRuta && !ctx.lugar(lugarRuta).abierto) vista = (c) => PV.obrasVista(c, lugarRuta);
   const main = document.getElementById("vista");
   try {
     montar(main, vista(ctx, params));
@@ -111,6 +140,11 @@ function render() {
   for (const a of document.querySelectorAll("nav a")) a.classList.toggle("activa", a.getAttribute("href") === `#${enMenu}`);
   V.cabecera(ctx);
   window.scrollTo(0, 0);
+  // Ceremonia de apertura: solo fuera de las sesiones (al volver al mapa, a Gádir, al Atlas o al ver el resultado)
+  if (["inicio", "estudiar", "ramas", "resultado", "lista"].includes(ruta)) {
+    const nuevas = ctx.revisarAperturas();
+    if (nuevas.length) PV.ceremonia(ctx, nuevas);
+  }
 }
 
 // Tema claro/oscuro: «auto» sigue al sistema
@@ -166,6 +200,8 @@ async function iniciar() {
     .then((v) => { ctx.persistente = Boolean(v); })
     .catch(() => {});
   aplicarTema(ctx.estado.perfil.tema);
+  // Partidas anteriores a los modos de partida: siguen en Libre (no se les cierra nada) y ven la elección una vez
+  if (P.migrar(ctx.estado.perfil, ctx.estado.intentos.length > 0)) guardar(ctx.estado);
   // Archivo de guardado vinculado (ordenador): si el navegador conserva el permiso, el autoguardado sigue activo
   G.leerVinculo().then(async (v) => {
     if (!v) return;

@@ -835,3 +835,68 @@ body[data-ruta="lista"] { --acento: #0b7f8c; }
 .region-cab.ciudad .paisaje { height: 84px; }
 
 @media (prefers-reduced-motion: reduce) { .continuar:active, .lugar:active { transform: none; } }
+
+/* ---------- Progresión: modos de partida, lugares en obras, ceremonia y Árbol del saber */
+body[data-ruta="partida"] { --acento: #4361ee; }
+.partida { display: grid; gap: .9rem; }
+.tarjeta-partida {
+  display: grid; gap: .35rem; text-align: left; padding: 1.1rem 1.1rem 1.2rem; border-radius: var(--radio); cursor: pointer;
+  background: var(--superficie); color: var(--texto); border: 2px solid var(--borde); box-shadow: var(--relieve); font: inherit;
+}
+.tarjeta-partida strong { font-size: 1.35rem; }
+.tarjeta-partida small { color: var(--suave); }
+.tarjeta-partida.aventura { border-color: #0b7f8c; box-shadow: 0 4px 0 #0b7f8c; }
+.tarjeta-partida.libre { border-color: var(--primario); box-shadow: 0 4px 0 var(--primario); }
+.tarjeta-partida:active { transform: translateY(3px); box-shadow: 0 1px 0 var(--borde-fuerte); }
+.partida-icono { font-size: 2.2rem; line-height: 1; }
+
+/* En obras: mismo botón, sin color, con cartel; el estado no depende solo del color (texto y etiqueta) */
+.en-obras svg, .en-obras .icono-edificio { filter: grayscale(.85); opacity: .7; }
+.edificio.en-obras, .lugar.en-obras, .modo.en-obras { background: repeating-linear-gradient(135deg, var(--superficie) 0 12px, var(--fondo) 12px 24px); border-style: dashed; }
+.edificio.en-obras .edif-desc, .lugar.en-obras small { color: var(--texto); font-weight: 700; }
+.portal.en-obras { background: var(--superficie); color: var(--texto); border-style: dashed; border-color: var(--suave); box-shadow: none; }
+.obras-cab { display: flex; gap: .8rem; align-items: center; }
+.obras-cab svg { flex: none; filter: grayscale(.85); }
+.obras-requisitos { list-style: none; padding: 0; margin: .6rem 0; display: grid; gap: .55rem; }
+.obras-requisitos li.ok { color: var(--ok); }
+
+.ceremonia { text-align: center; }
+.ceremonia-edificio { display: flex; justify-content: center; margin: .2rem 0 .4rem; animation: alzarse .3s ease-out both; }
+.ceremonia-lista { list-style: none; padding: 0; margin: .4rem 0; }
+@keyframes alzarse { from { transform: translateY(14px) scale(.9); opacity: 0; } to { transform: none; opacity: 1; } }
+
+/* Árbol del saber (el Ficus de Gádir) */
+.arbol-cifras { display: grid; grid-template-columns: repeat(4, 1fr); gap: .4rem; margin: .5rem 0; text-align: center; }
+.arbol-cifras > div { background: var(--primario-claro); border-radius: 12px; padding: .45rem .2rem; display: grid; }
+.arbol-cifras strong { font-size: 1.15rem; }
+.arbol-cifras small { color: var(--suave); font-size: .72rem; line-height: 1.2; }
+.arbol-tiempo { justify-content: center; margin: .6rem 0 .2rem; }
+.arbol-tiempo .boton { min-height: 44px; padding-inline: .8rem; }
+.arbol-copa { position: relative; margin: .4rem 0; border-radius: 14px; overflow: hidden;
+  background: linear-gradient(to bottom, color-mix(in srgb, var(--ok-claro) 60%, var(--superficie)), var(--superficie) 70%, color-mix(in srgb, var(--oro-claro) 70%, var(--superficie))); }
+.arbol-svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.arbol-tronco { fill: #8a5a33; }
+.arbol-rama { fill: none; stroke: #8a5a33; stroke-linecap: round; }
+.arbol-grupo { position: absolute; width: 48%; padding: .3rem; border-radius: 14px; background: color-mix(in srgb, var(--superficie) 88%, transparent);
+  border: 2px solid var(--r-acento, var(--borde)); box-shadow: 0 3px 0 var(--r-acento, var(--borde-fuerte)); }
+.arbol-grupo.izq { left: 1%; } .arbol-grupo.der { right: 1%; }
+.arbol-grupo-cab { font-size: .72rem; font-weight: 800; color: var(--texto); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin-bottom: .2rem; }
+.arbol-hojas { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; }
+.hoja-arbol {
+  position: relative; min-height: 48px; border: 0; padding: 0; cursor: pointer; background: transparent; display: grid; place-items: center; font: inherit;
+}
+.hoja-forma { position: absolute; inset: 3px 6px 9px; border-radius: 0 70% 0 70%; background: #d6e6c4; border: 2px solid rgba(0, 0, 0, .15);
+  display: grid; place-items: start end; font-size: .6rem; line-height: 1; padding: 1px; transition: background .2s; }
+.hoja-arbol.h1 .hoja-forma { background: #d6e6c4; } .hoja-arbol.h2 .hoja-forma { background: #a8d18a; } .hoja-arbol.h3 .hoja-forma { background: #6fb85a; }
+.hoja-arbol.h4 .hoja-forma { background: #2f8f46; } .hoja-arbol.h5 .hoja-forma { background: #146b34; border-color: #e0b44a; }
+.hoja-arbol.yema .hoja-forma { inset: 10px 14px 14px; border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%; background: #e9dfc4; border-style: dashed; }
+.hoja-arbol.marchita .hoja-forma { background: #c9a25a; transform: rotate(18deg); }
+.hoja-codigo { position: relative; align-self: end; margin-bottom: 1px; padding: 0 .3rem; border-radius: 99px; font-size: .68rem; font-weight: 800;
+  background: var(--superficie); color: var(--texto); border: 1px solid var(--borde); }
+.hoja-arbol:focus-visible { outline: 3px solid var(--primario); outline-offset: 1px; border-radius: 10px; }
+.arbol-detalle { margin-top: .6rem; padding: .7rem; border-radius: 14px; border: 2px solid var(--borde); background: var(--superficie); }
+.arbol-detalle h3 { margin: 0 0 .3rem; font-size: 1rem; }
+.arbol-tabla { width: 100%; border-collapse: collapse; font-size: .82rem; margin-top: .4rem; }
+.arbol-tabla th, .arbol-tabla td { padding: .3rem .25rem; border-bottom: 1px solid var(--borde); text-align: right; }
+.arbol-tabla th:first-child, .arbol-tabla td:first-child { text-align: left; }
+@media (prefers-reduced-motion: reduce) { .ceremonia-edificio { animation: none; } .hoja-forma { transition: none; } .tarjeta-partida:active { transform: none; } }

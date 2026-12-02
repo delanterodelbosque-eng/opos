@@ -1,6 +1,6 @@
 // Vistas del mundo de Gádir: el mapa de regiones (inicio), la hoja de cada enclave y la ciudad de los modos.
 // La lógica (qué región, qué niebla, qué edificio) está en mundo.js; los dibujos, en paisaje.js.
-import { h, barra, pct } from "./ui.js";
+import { h, barra, pct, mostrarHoja, cerrarHoja } from "./ui.js";
 import { iniciarSesion, idsMazmorra } from "./juego.js";
 import { bloquesDe, xpHoy } from "./rpg.js";
 import { campana } from "./misiones.js";
@@ -13,6 +13,7 @@ import * as H from "./herramientas.js";
 import * as G from "./guardado.js";
 import * as V from "./vistas.js";
 import * as M from "./mundo.js";
+import * as P from "./progresion.js";
 import { paisaje, iconoEnclave, spriteMundo, spriteEdificios, iconoEdificio, caminoRegion } from "./paisaje.js";
 
 const reducido = () => globalThis.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
@@ -29,44 +30,19 @@ export function ejecutar(ctx, accion) {
   }
 }
 
+// Lugar en obras (modo Aventura): mismo botón, en gris, con el requisito en la etiqueta y la hoja de obras al tocarlo
+function obra(ctx, id, opciones = {}) {
+  const est = ctx.lugar ? ctx.lugar(id, opciones) : { abierto: true };
+  if (est.abierto) return null;
+  return { texto: P.textoRequisito(est.ev), corto: `🚧 En obras · ${est.ev.partes.filter((p) => !p.ok).map((p) => p.texto).join(" y ")}` };
+}
+
 function datosEdificios(ctx) {
   const ejercicios = (ctx.conv.ejercicios || []).map((e, i) => ({ ...e, i })).filter((e) => e.tipo === "test");
   return M.edificios({
     vencidos: vencidos(ctx.estado.fsrs).length, seguros: erroresSeguros(ctx.estado).size, ejercicios,
     hayCasos: ctx.datos.preguntas.some((p) => p.caso && p.temas?.[ctx.convId]?.length),
   });
-}
-
-// ---------- Hojas (panel inferior accesible: foco atrapado, Escape y retorno de foco)
-let hojaAbierta = null;
-function cerrarHoja(devolverFoco = true) {
-  if (!hojaAbierta) return;
-  const { fondo, origen, alTecla } = hojaAbierta;
-  document.removeEventListener("keydown", alTecla);
-  fondo.remove();
-  hojaAbierta = null;
-  if (devolverFoco && origen?.isConnected) origen.focus();
-}
-
-function mostrarHoja({ idTitulo, region, hijos, origen }) {
-  cerrarHoja(false);
-  const fondo = h("div.hoja-fondo", { onclick: (ev) => { if (ev.target === fondo) cerrarHoja(); } },
-    h("div.hoja", { role: "dialog", "aria-modal": "true", "aria-labelledby": idTitulo, "data-region": region },
-      h("div.hoja-asa", { "aria-hidden": "true" }), hijos));
-  const alTecla = (ev) => {
-    if (ev.key === "Escape") return cerrarHoja();
-    if (ev.key !== "Tab") return;
-    const f = [...fondo.querySelectorAll("button:not([disabled]), summary")];
-    if (!f.length) return;
-    const primero = f[0], ultimo = f[f.length - 1];
-    if (ev.shiftKey && document.activeElement === primero) { ev.preventDefault(); ultimo.focus(); }
-    else if (!ev.shiftKey && document.activeElement === ultimo) { ev.preventDefault(); primero.focus(); }
-  };
-  document.addEventListener("keydown", alTecla);
-  window.addEventListener("hashchange", () => cerrarHoja(false), { once: true });
-  document.body.append(fondo);
-  hojaAbierta = { fondo, origen, alTecla };
-  fondo.querySelector("button:not([disabled])")?.focus();
 }
 
 function abrirHoja(ctx, e, region, origen) {
@@ -131,6 +107,10 @@ function portalGuardian(ctx, r, izquierda) {
   const j = estadoJefe(ctx.estado, ctx.convId, bloque.id);
   const g = r.region.guardian;
   const nombre = `${g.nombre[0].toUpperCase()}${g.nombre.slice(1)}`;
+  const o = obra(ctx, "guardian", { bloque: bloque.id });
+  if (o) return h("button.portal.en-obras", { class: izquierda ? "izq" : "", "aria-disabled": "true", title: o.texto,
+    "aria-label": `Portal del guardián de ${bloque.nombre}, en obras. ${o.texto}`, onclick: (ev) => ctx.obras("guardian", ev.currentTarget, { bloque: bloque.id }) },
+  h("span.portal-icono", "🚧"), h("span.portal-texto", "Portal en obras"));
   return h("button.portal", {
     class: izquierda ? "izq" : "",
     title: j.derrotado ? "Jefe vencido: puedes repetirlo" : `Jefe del bloque con ${g.nombre}: mini-examen con la puntuación real`,
@@ -164,8 +144,13 @@ function plaza(ctx, edif, nVenc, regiones) {
   const sub = (x) => (x.id === "pozo" ? `Repaso · ${nVenc}` : x.modo);
   return h("section.region.plaza", { "data-region": "gadir", "aria-labelledby": "plaza-t" },
     h("div.region-cab.corta", paisaje("gadir"), h("h3.region-titulo", { id: "plaza-t" }, "🏙️ Gádir y el Campamento")),
-    h("div.rejilla-lugares", lista.map((x) => h("button.lugar", { class: x.id === "cofre" ? st.nivel : "", onclick: () => ejecutar(ctx, x.accion), title: x.desc, "aria-label": `${x.nombre}: ${x.modo}. ${x.desc}` },
-      iconoEdificio(x.forma, 40), h("strong", x.nombre), h("small", sub(x))))),
+    h("div.rejilla-lugares", lista.map((x) => {
+      const o = obra(ctx, x.id);
+      if (o) return h("button.lugar.en-obras", { "aria-disabled": "true", title: o.texto, "aria-label": `${x.nombre}: ${x.modo}, en obras. ${o.texto}`, onclick: (ev) => ctx.obras(x.id, ev.currentTarget) },
+        iconoEdificio(x.forma, 40), h("strong", x.nombre), h("small", "🚧 En obras"));
+      return h("button.lugar", { class: x.id === "cofre" ? st.nivel : "", onclick: () => ejecutar(ctx, x.accion), title: x.desc, "aria-label": `${x.nombre}: ${x.modo}. ${x.desc}` },
+        iconoEdificio(x.forma, 40), h("strong", x.nombre), h("small", sub(x)));
+    })),
     h("div.chips-region", { role: "group", "aria-label": "Viajar a una región" },
       regiones.map((r) => h("button.chip-region", { "aria-label": `Ir a ${r.region.nombre}`, title: r.region.nombre, onclick: () => irARegion(r.clave) }, r.region.icono))));
 }
@@ -228,9 +213,14 @@ export function gadirVista(ctx) {
       if (!lista.length) return null;
       return h("section.zona", { "data-zona": M.ZONAS.indexOf(zona), "aria-labelledby": `zona-${zona.replace(/\s/g, "")}` },
         h("h3", { id: `zona-${zona.replace(/\s/g, "")}` }, zona),
-        h("div.ciudad-rejilla", lista.map((x) => h("button.edificio", { "aria-label": `${x.nombre}: ${x.modo}. ${x.desc}`, onclick: () => ejecutar(ctx, x.accion) },
+        h("div.ciudad-rejilla", lista.map((x) => {
+          const o = obra(ctx, x.id);
+          return h("button.edificio", o
+            ? { class: "en-obras", "aria-disabled": "true", "aria-label": `${x.nombre}: ${x.modo}, en obras. ${o.texto}`, onclick: (ev) => ctx.obras(x.id, ev.currentTarget) }
+            : { "aria-label": `${x.nombre}: ${x.modo}. ${x.desc}`, onclick: () => ejecutar(ctx, x.accion) },
           iconoEdificio(x.forma),
-          h("span.edif-texto", h("small.edif-nombre", `${x.icono} ${x.nombre}`), h("strong.edif-modo", x.modo), h("small.edif-desc", x.desc))))));
+          h("span.edif-texto", h("small.edif-nombre", `${x.icono} ${x.nombre}`), h("strong.edif-modo", x.modo), h("small.edif-desc", o ? o.corto : x.desc)));
+        })));
     }),
     h("div.tarjeta.por-tema",
       h("h3", "Por tema"),

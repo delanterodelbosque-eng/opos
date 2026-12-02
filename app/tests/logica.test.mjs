@@ -22,6 +22,8 @@ import * as W from "../js/escritos.js";
 import * as H from "../js/herramientas.js";
 import * as G from "../js/guardado.js";
 import * as Mu from "../js/mundo.js";
+import * as Do from "../js/dominio.js";
+import * as Pr from "../js/progresion.js";
 
 const aqui = dirname(fileURLToPath(import.meta.url));
 const leer = (f) => JSON.parse(readFileSync(join(aqui, "..", "datos-demo", f), "utf8"));
@@ -597,4 +599,102 @@ test("Mundo: un solo camino serpenteante y continuo entre regiones, con tramos h
   const lug = Mu.lugares(Mu.edificios({ ejercicios: [{ i: 0, id: 1, preguntas: 50, minutos: 60 }] }));
   for (const x of ["gadir", "pozo", "campanario", "mosaico", "cofre", "tablon", "muralla", "atalaya"]) assert.ok(lug.some((l) => l.id === x), x);
   assert.ok(lug.some((l) => l.id.startsWith("coliseo")));
+});
+
+// ---------- Dominio real (árbol del saber) y modos de partida
+const contestar = (estado, id, ok, t, dudo = false) => {
+  estado.intentos.push({ id, t, ok, dudo, resp: ok ? "a" : "b" });
+  estado.fsrs[id] = F.repasar(estado.fsrs[id], F.notaDesde({ ok, dudo }), t);
+};
+const arbolDe = (estado, ahora = T0) => Do.arbol({ conv, convId, items: datos.todos, estado, ahora });
+const temaConPreguntas = () => {
+  const ids = Do.idsPorTema(datos.todos, convId);
+  const t = Object.keys(ids).find((k) => ids[k].length >= 2);
+  return { tema: t, ids: ids[t] };
+};
+
+test("Dominio: sin datos es el azar; un fallo baja y un acierto sube", () => {
+  const a0 = arbolDe(estadoInicial());
+  assert.ok(Math.abs(a0.global.dominio - a0.azar) < 1e-9);
+  assert.ok(a0.hojas.every((x) => x.yema && x.vistas === 0));
+  const { tema, ids } = temaConPreguntas();
+  const bien = estadoInicial(), mal = estadoInicial();
+  contestar(bien, ids[0], true, T0 - DIA);
+  contestar(mal, ids[0], false, T0 - DIA);
+  const db = arbolDe(bien).hojas.find((x) => x.codigo === tema), dm = arbolDe(mal).hojas.find((x) => x.codigo === tema);
+  assert.ok(db.dominio > a0.azar, "acertar sube del azar");
+  assert.ok(dm.dominio < db.dominio, "fallar deja el tema por debajo de acertar (el FSRS solo diría 100 % tras el fallo)");
+  assert.equal(db.vistas, 1);
+});
+
+test("Dominio: baja con el tiempo si no repasas y la solidez sube al repasar bien", () => {
+  const { tema, ids } = temaConPreguntas();
+  const e = estadoInicial();
+  contestar(e, ids[0], true, T0 - 3 * DIA);
+  contestar(e, ids[1], true, T0 - 3 * DIA);
+  const x = arbolDe(e).hojas.find((h) => h.codigo === tema);
+  assert.ok(x.proy[30] <= x.proy[7] + 1e-12 && x.proy[7] <= x.dominio + 1e-12, "monótono sin repasar");
+  assert.ok(x.proy[30] < x.dominio, "30 días sin repasar se nota");
+  const antes = x.solidez;
+  contestar(e, ids[0], true, T0); contestar(e, ids[1], true, T0);
+  const y = arbolDe(e).hojas.find((h) => h.codigo === tema);
+  assert.ok(y.solidez > antes, "repasar a tiempo sube la solidez");
+  assert.ok(y.dominio >= x.dominio - 1e-9);
+  assert.ok(y.examen <= y.dominio + 1e-9 || y.cobertura < 1, "con preguntas nuevas no se sabe más que con las vistas");
+});
+
+test("Dominio: pesos de examen suman 1 (planos sin oficiales) y el backtest replica el FSRS", () => {
+  const cods = M.temasDeConvocatoria(conv).map((t) => t.codigo);
+  const { pesos } = Do.pesosExamen(cods, datos.todos, convId);
+  assert.ok(Math.abs(Object.values(pesos).reduce((a, b) => a + b, 0) - 1) < 1e-9);
+  const planos = Do.pesosExamen(cods, datos.todos.map((p) => ({ ...p, origen: "generada" })), convId).pesos;
+  assert.ok(Object.values(planos).every((w) => Math.abs(w - 1 / cods.length) < 1e-9));
+  const { ids } = temaConPreguntas();
+  const e = estadoInicial();
+  contestar(e, ids[0], true, T0 - 10 * DIA); contestar(e, ids[0], false, T0 - 4 * DIA); contestar(e, ids[1], true, T0 - 2 * DIA);
+  const bt = Do.backtest({ intentos: e.intentos, items: datos.todos, convId, g: 0.25 });
+  assert.equal(bt.n, 3);
+  assert.ok(bt.brier >= 0 && bt.brier <= 1);
+  assert.deepEqual(bt.porTipo, { primera: 2, vencida: 1, adelantada: 0 });
+  assert.equal(Do.olvidoEn((d) => 0.9 - d / 100, 0.5), 41);   // el día 40 aún está en 0,5
+  assert.equal(Do.olvidoEn(() => 0.9, 0.5), null);
+});
+
+test("Partida: Aventura abre al saber más, Libre lo abre todo, lo abierto no se cierra", () => {
+  const e = estadoInicial();
+  assert.equal(Pr.migrar(e.perfil, false), true);
+  assert.equal(e.perfil.modoPartida, "aventura");
+  const viejo = estadoInicial(); Pr.migrar(viejo.perfil, true);
+  assert.equal(viejo.perfil.modoPartida, "libre", "quien ya tenía progreso no pierde nada");
+  let m = Pr.metricas(e, arbolDe(e));
+  for (const id of ["pozo", "escribania", "catalejo", "observatorio"]) assert.ok(Pr.estadoLugar(e, id, m).abierto, id);
+  for (const id of ["fragua", "torre", "coliseo-0", "campanario"]) assert.equal(Pr.estadoLugar(e, id, m).abierto, false, id);
+  assert.ok(Pr.estadoLugar(viejo, "campanario", m).abierto);
+  // Recta final: con el examen a menos de 45 días, todo abierto
+  e.perfil.fechaExamen = new Date(T0 + 20 * DIA).toISOString().slice(0, 10);
+  assert.ok(Pr.estadoLugar(e, "campanario", m, { ahora: T0 }).abierto);
+  e.perfil.fechaExamen = "";
+  // Hito: 5 falladas distintas y nivel 2 abren la Fragua (y solo una vez)
+  const ids = datos.preguntas.slice(0, 5).map((p) => p.id);
+  ids.forEach((id, i) => contestar(e, id, false, T0 - (10 - i) * 60000));
+  e.xp.total = 150;
+  m = Pr.metricas(e, arbolDe(e));
+  assert.equal(m.falladas, 5);
+  assert.equal(Pr.evaluar("fragua", m).cumplido, true);
+  const nuevas = Pr.aperturasNuevas(e, m, { ahora: T0 });
+  assert.ok(nuevas.includes("fragua"));
+  assert.deepEqual(Pr.aperturasNuevas(e, m, { ahora: T0 }), []);
+  e.xp.total = 0;   // aunque bajen las cifras, lo ganado sigue abierto
+  assert.ok(Pr.estadoLugar(e, "fragua", Pr.metricas(e, arbolDe(e))).abierto);
+  // Llave y guardián por bloque
+  Pr.abrirConLlave(e, "torre", T0);
+  assert.equal(Pr.estadoLugar(e, "torre", m).via, "llave");
+  const b = R.bloquesDe(conv)[0].id;
+  assert.equal(Pr.estadoLugar(e, "guardian", m, { bloque: b }).abierto, false);
+  assert.match(Pr.textoRequisito(Pr.evaluar("guardian", m, { bloque: b })), /del bloque visto/);
+  // Cambiar a Libre y volver: se conserva lo ganado
+  Pr.cambiarModo(e, "libre", m);
+  assert.ok(Pr.estadoLugar(e, "campanario", m).abierto);
+  Pr.cambiarModo(e, "aventura", m);
+  assert.ok(Pr.estadoLugar(e, "fragua", m).abierto && !Pr.estadoLugar(e, "campanario", m).abierto);
 });

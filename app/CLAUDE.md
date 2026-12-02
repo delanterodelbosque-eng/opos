@@ -12,6 +12,8 @@ Web estática: HTML + CSS + JavaScript (módulos ES) **sin dependencias ni build
 - Textos en español, tono cercano y concreto. Accesible: botones de verdad, contraste, foco visible.
 - **Aspecto**: guía visual en `DISENO.md` (tema «Aventura luminosa»: tokens, color por sección, componentes). Para rediseñar o pulir pantallas, el agente **disenador**. Colores siempre por variable.
 - **Guardar partida** (`guardado.js`, vista `#guardar`): toda función que cambie el progreso llama a `ctx.guardar()`, que además autoguarda en el archivo vinculado.
+- **Modos de partida** (`progresion.js`): en Aventura los lugares se abren al saber más. Un modo nuevo de estudio necesita su fila en `REQUISITOS` (o ninguna si es de nivel 1) y su entrada en `LUGAR_DE_MODO`/`LUGAR_DE_RUTA`: el gating central está en `iniciarSesion` y en `render()`. Lo abierto no se cierra nunca.
+- **Dominio** (`dominio.js`): «cuánto acertarías hoy» por tema, con el olvido FSRS; es solo lectura (árbol del Atlas y desbloqueos). La maestría de `maestria.js` sigue mandando en prioridades, liga y logros.
 - Datos: solo `datos/*.json` (los genera `scripts/construir_banco.py`) o `datos-demo/`. Si necesitas un campo nuevo en el banco, cámbialo en `construir_banco.py` y en `scripts/crear_demo.py`.
 - Si cambias `sw.js` o añades archivos, actualiza la lista de caché y sube `VERSION`.
 

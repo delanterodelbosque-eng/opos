@@ -104,3 +104,35 @@ export function duracion(ms) {
   if (m) return `${m} min${seg ? ` ${seg} s` : ""}`;
   return `${seg} s`;
 }
+
+// ---------- Hojas (panel inferior accesible: foco atrapado, Escape y retorno de foco)
+let hojaAbierta = null;
+export function cerrarHoja(devolverFoco = true) {
+  if (!hojaAbierta) return;
+  const { fondo, origen, alTecla } = hojaAbierta;
+  document.removeEventListener("keydown", alTecla);
+  fondo.remove();
+  hojaAbierta = null;
+  if (devolverFoco && origen?.isConnected) origen.focus();
+}
+
+export function mostrarHoja({ idTitulo, region, hijos, origen }) {
+  cerrarHoja(false);
+  const fondo = h("div.hoja-fondo", { onclick: (ev) => { if (ev.target === fondo) cerrarHoja(); } },
+    h("div.hoja", { role: "dialog", "aria-modal": "true", "aria-labelledby": idTitulo, "data-region": region },
+      h("div.hoja-asa", { "aria-hidden": "true" }), hijos));
+  const alTecla = (ev) => {
+    if (ev.key === "Escape") return cerrarHoja();
+    if (ev.key !== "Tab") return;
+    const f = [...fondo.querySelectorAll("button:not([disabled]), summary")];
+    if (!f.length) return;
+    const primero = f[0], ultimo = f[f.length - 1];
+    if (ev.shiftKey && document.activeElement === primero) { ev.preventDefault(); ultimo.focus(); }
+    else if (!ev.shiftKey && document.activeElement === ultimo) { ev.preventDefault(); primero.focus(); }
+  };
+  document.addEventListener("keydown", alTecla);
+  window.addEventListener("hashchange", () => cerrarHoja(false), { once: true });
+  document.body.append(fondo);
+  hojaAbierta = { fondo, origen, alTecla };
+  fondo.querySelector("button:not([disabled])")?.focus();
+}

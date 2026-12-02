@@ -86,3 +86,10 @@ Franja de bioma: solo en estudio por tema, bloque o mazmorra; nunca en simulacro
 - **Enclaves por bioma**: `<symbol>` de terreno por región (picos nevados, isla con palmera, trigal, compuertas, salinas y barca, árbol con lianas, cristales) y de edificio por maestría (estaca, tienda, casa, casa con bandera, torre, faro dorado). La niebla son bandas de bruma a ras de suelo con la silueta visible; sin explorar = gris.
 - **Gádir**: 16 siluetas propias (pozo con cubo, fragua con yunque y chispa, balanza, catalejo, espejos, torre con libro, escribanía con pluma, garita con lupa, mosaico, campanario con rayo, caracola, coliseo con arcos, maletín del caso, mesa de pergamino, observatorio, engranaje), en barrios con cartel y calle empedrada. Tablón y Muralla llevan escena de cabecera (plaza, almenas); su contenido sigue sobre fondo liso.
 - Contraste comprobado por el e2e (≥ 4,5:1 en etiquetas) en claro y oscuro; capturas `14b_inicio_oscuro` y `14c_gadir_oscuro`.
+
+## Progresión y Árbol del saber
+- **Elección de partida** (`#partida`, `.tarjeta-partida.aventura|.libre`): dos tarjetas grandes; se ve una vez tras elegir oposición y se cambia en Ajustes.
+- **En obras** (`.en-obras` en `.edificio`, `.lugar`, `.modo`, `.portal`): el mismo botón en gris con rayas diagonales, borde discontinuo y el cartel «🚧 En obras · requisito». Sin candados ni rojo. Es `aria-disabled`, no `disabled`: se puede pulsar y abre la hoja de obras (requisitos con barra, «Entrenar X», «Abrir ya (llave)»).
+- **Ceremonia** (`.ceremonia`): hoja con el edificio que se alza (0,3 s; estática con movimiento reducido). Nunca en mitad de una sesión.
+- **Árbol del saber** (Atlas, `.arbol`): tronco marrón, una copa por bloque con el borde del color de su región, una hoja (`button.hoja-arbol`, ≥ 44 px) por tema. Color de la hoja = dominio sobre el azar (`h1` pálido → `h5` verde intenso con borde dorado); `yema` = menos de 3 preguntas vistas; `marchita` (ocre, inclinada) = bajará más de 5 puntos en 7 días; 🌸 = solidez ≥ 21 días, 🌸🌸 ≥ 90. El código va en una pastilla sobre `--superficie` (contraste del texto garantizado). Botones «Hoy / +7 / +30 días» y tabla alternativa.
+

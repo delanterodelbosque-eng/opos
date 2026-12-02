@@ -106,6 +106,28 @@ async def recorrido(t: Prueba):
         await t.foto("00b_elegir_convocatoria")
         await t.pg.click("button.oposicion:has-text('44 plazas')")
         await t.pg.wait_for_timeout(300)
+    # Modo de partida: Aventura (se abre al saber más) o Libre (todo abierto); se elige una vez y se cambia en Ajustes
+    t.comprobar("¿Cómo quieres jugar?" in await t.texto(), "tras la oposición se elige el modo de partida")
+    await t.foto("00c_modo_partida")
+    await t.pg.click("button.tarjeta-partida.aventura")
+    await t.pg.wait_for_timeout(300)
+    t.comprobar(await t.pg.evaluate("__ctx.estado.perfil.modoPartida") == "aventura", "Aventura queda elegido")
+    await t.ir("estudiar")
+    abiertos = await t.pg.evaluate("[...document.querySelectorAll('.edificio:not(.en-obras) .edif-modo')].map(e => e.textContent)")
+    t.comprobar("Repaso espaciado" in abiertos and "Scriptorium" in abiertos and "Grimorio" not in abiertos,
+                "en Aventura el repaso y el Scriptorium están abiertos desde el nivel 1 y el Grimorio en obras")
+    await t.pg.click(".edificio.en-obras", force=True)  # aria-disabled: Playwright no lo da por «enabled», pero es un botón real
+    await t.pg.wait_for_timeout(300)
+    t.comprobar(await t.pg.query_selector("[role=dialog] .obras-requisitos") is not None, "tocar un lugar en obras enseña su requisito")
+    await t.foto("00d_en_obras")
+    await t.pg.keyboard.press("Escape")
+    await t.ir("grimorio")
+    t.comprobar("en obras" in await t.texto(), "entrar por la dirección a un lugar cerrado enseña las obras")
+    await t.ir("ajustes")
+    await t.pg.click("button.boton:has-text('🔓 Libre')")
+    await t.pg.wait_for_timeout(300)
+    t.comprobar(await t.pg.evaluate("__ctx.estado.perfil.modoPartida") == "libre", "en Ajustes se cambia a Libre (todo abierto)")
+    await t.ir("inicio")
     t.comprobar(await t.pg.evaluate("__ctx.estado.perfil.grupo") == "C2" and await t.pg.evaluate("__ctx.convId") == "dipucadiz_aux_44",
                 "elegir C2 y su convocatoria lleva al inicio con esa convocatoria")
     t.comprobar("C2" in await t.pg.inner_text(".barra-superior .marca"), "la cabecera muestra la oposición elegida")
@@ -330,6 +352,18 @@ async def recorrido(t: Prueba):
         await t.ir(ruta)
         t.comprobar("Algo ha fallado" not in await t.texto(), f"la pantalla {ruta} se pinta sin errores")
         await t.foto(f"{i:02d}_{ruta}")
+        if ruta == "ramas":
+            # Árbol del saber: una hoja (botón) por tema, con dominio y proyección en su nombre; el tiempo se puede adelantar
+            hojas = await t.pg.locator("button.hoja-arbol").count()
+            t.comprobar(hojas >= 10 and await t.pg.evaluate("[...document.querySelectorAll('button.hoja-arbol')].every(b => /Dominio/.test(b.getAttribute('aria-label')) && b.getBoundingClientRect().width >= 44 && b.getBoundingClientRect().height >= 44)"),
+                        "el árbol tiene una hoja por tema, con nombre accesible y 44 px")
+            await t.pg.click(".arbol-tiempo button:has-text('+30 días')")
+            await t.pg.wait_for_timeout(200)
+            t.comprobar(await t.pg.query_selector(".arbol-tiempo button[aria-pressed=true]:has-text('+30')") is not None, "el árbol se puede ver a +30 días sin repasar")
+            await t.pg.click("button.hoja-arbol")
+            t.comprobar(await t.pg.query_selector(".arbol-detalle") is not None, "tocar una hoja enseña su detalle (dominio, proyección, solidez)")
+            t.comprobar(await t.pg.evaluate("document.documentElement.scrollWidth <= document.documentElement.clientWidth"), "el árbol no hace scroll horizontal")
+            await t.foto("07b_arbol")
 
     await t.ir("estudiar")
     tarjetas = await t.pg.query_selector("button.edificio:has-text('Tarjetas')")

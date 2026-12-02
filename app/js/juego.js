@@ -12,6 +12,7 @@ import { guardarAhora } from "./vistas.js";
 import { bloquesDe } from "./rpg.js";
 import { hayFranja, lugarDeSesion } from "./mundo.js";
 import { franjaBioma } from "./paisaje.js";
+import { LUGAR_DE_MODO } from "./progresion.js";
 
 const DIFERIDOS = new Set(["simulacro", "reto", "jefe"]);
 
@@ -19,6 +20,9 @@ const DIFERIDOS = new Set(["simulacro", "reto", "jefe"]);
 export const idsMazmorra = (ctx, tema) => ctx.datos.preguntas.filter((p) => !p.caso && p.temas?.[ctx.convId]?.includes(tema)).map((p) => p.id);
 
 export function iniciarSesion(ctx, modo, opciones = {}) {
+  // Modo Aventura: los modos que aún están en obras enseñan su requisito en vez de empezar
+  const lugar = LUGAR_DE_MODO[modo];
+  if (lugar && ctx.lugar && !ctx.lugar(lugar, { bloque: opciones.bloque }).abierto) return ctx.obras(lugar, null, { bloque: opciones.bloque });
   let mazmorra = null;
   if (modo === "mazmorra") {
     // Todas las preguntas del tema (sin supuestos), en salas; se reanuda donde se dejó

@@ -16,6 +16,8 @@ import { progresoMazmorra, estadoJefe, registroMazmorras, PREGUNTAS_JEFE } from 
 import * as W from "./escritos.js";
 import * as H from "./herramientas.js";
 import { paisaje } from "./paisaje.js";
+import * as PV from "./progresovista.js";
+import * as P from "./progresion.js";
 const escena = (clave) => h("div.region-cab.escena", { "data-region": "gadir" }, paisaje(clave));
 
 // ---------- comunes
@@ -155,20 +157,20 @@ export function estudiar(ctx) {
       h("h3", "Modos"),
       h("div.lista-modos",
         modo("🧠", "Repaso espaciado", `${vencidos(ctx.estado.fsrs).length} pendientes hoy (FSRS)`, () => iniciarSesion(ctx, "repaso")),
-        modo("🔁", "Repaso de falladas", "Lo último que fallaste", () => iniciarSesion(ctx, "falladas")),
-        modo("🎯", "Errores seguros", `${erroresSeguros(ctx.estado).size} fallos que diste por buenos (sin marcar «Dudo»): los que más restan`, () => iniciarSesion(ctx, "seguros")),
+        modo("🔁", "Repaso de falladas", "Lo último que fallaste", () => iniciarSesion(ctx, "falladas"), ctx.lugar("fragua")),
+        modo("🎯", "Errores seguros", `${erroresSeguros(ctx.estado).size} fallos que diste por buenos (sin marcar «Dudo»): los que más restan`, () => iniciarSesion(ctx, "seguros"), ctx.lugar("balanza")),
         modo("🌫️", "Mapa con niebla", "Qué temas aún no has pisado", () => ctx.ir("#mapa")),
-        modo("⚔️", "Duelo de gemelos", "Plazos y órganos que se parecen tanto que el tribunal los usa de trampa", () => ctx.ir("#duelo")),
-        modo("📖", "Grimorio", "Todos los plazos, mayorías y órganos del temario, con su artículo", () => ctx.ir("#grimorio")),
+        modo("⚔️", "Duelo de gemelos", "Plazos y órganos que se parecen tanto que el tribunal los usa de trampa", () => ctx.ir("#duelo"), ctx.lugar("espejos")),
+        modo("📖", "Grimorio", "Todos los plazos, mayorías y órganos del temario, con su artículo", () => ctx.ir("#grimorio"), ctx.lugar("torre")),
         modo("📜", "Scriptorium", "Prueba escrita: runas, encargos por escrito y lectura ante el tribunal", () => ctx.ir("#scriptorium")),
-        modo("🔍", "Inspector", "Audita 20 preguntas contra el artículo: si ves un fallo, se revisa", () => ctx.ir("#inspector")),
-        modo("🧩", "Tarjetas de huecos", "Plazos, órganos y mayorías del texto literal", () => iniciarSesion(ctx, "tarjetas")),
-        modo("⚡", "Relámpago", "60 segundos, todo vale", () => iniciarSesion(ctx, "relampago")),
+        modo("🔍", "Inspector", "Audita 20 preguntas contra el artículo: si ves un fallo, se revisa", () => ctx.ir("#inspector"), ctx.lugar("garita")),
+        modo("🧩", "Tarjetas de huecos", "Plazos, órganos y mayorías del texto literal", () => iniciarSesion(ctx, "tarjetas"), ctx.lugar("mosaico")),
+        modo("⚡", "Relámpago", "60 segundos, todo vale", () => iniciarSesion(ctx, "relampago"), ctx.lugar("campanario")),
         ...ejercicios.map((e) => modo("📝", `Simulacro · ejercicio ${e.id}`, `${e.preguntas} preguntas · ${e.minutos} min · +${e.puntuacion?.acierto ?? "?"}/${e.puntuacion?.error ?? "?"}`,
-          () => iniciarSesion(ctx, "simulacro", { ejercicio: e.i, titulo: `Simulacro · ejercicio ${e.id}` }))),
-        hayCasos && modo("📂", "Supuesto práctico", "Casos con varias preguntas", () => iniciarSesion(ctx, "practico")),
-        modo("🎧", "Modo audio", "Te lee preguntas y respuestas: para caminar o conducir", () => ctx.ir("#audio")),
-        modo("🖨️", "Simulacro en papel", "Imprímelo, hazlo con boli y corrígelo aquí", () => ctx.ir("#papel")))),
+          () => iniciarSesion(ctx, "simulacro", { ejercicio: e.i, titulo: `Simulacro · ejercicio ${e.id}` }), ctx.lugar("coliseo"))),
+        hayCasos && modo("📂", "Supuesto práctico", "Casos con varias preguntas", () => iniciarSesion(ctx, "practico"), ctx.lugar("sala")),
+        modo("🎧", "Modo audio", "Te lee preguntas y respuestas: para caminar o conducir", () => ctx.ir("#audio"), ctx.lugar("caracola")),
+        modo("🖨️", "Simulacro en papel", "Imprímelo, hazlo con boli y corrígelo aquí", () => ctx.ir("#papel"), ctx.lugar("mesa")))),
     h("div.tarjeta",
       h("div.fila-entre", h("h3", "Por tema"),
         h("label.nota", "Preguntas ", h("select", { onchange: (e) => (n.valor = +e.target.value) },
@@ -288,7 +290,12 @@ function botonJefe(ctx, bloque, enSummary = false) {
   }, j.derrotado ? "⚔️ Jefe vencido" : "👹 Jefe");
 }
 
-function modo(icono, titulo, desc, fn) {
+function modo(icono, titulo, desc, fn, est = null) {
+  if (est && !est.abierto) {
+    const req = P.textoRequisito(est.ev);
+    return h("button.modo.en-obras", { "aria-disabled": "true", "aria-label": `${titulo}, en obras. ${req}`, onclick: fn },
+      h("span.icono-grande", "🚧"), h("span", h("strong", titulo), h("br"), h("small", `En obras · ${req}`)));
+  }
   return h("button.modo", { onclick: fn }, h("span.icono-grande", icono), h("span", h("strong", titulo), h("br"), h("small", desc)));
 }
 
@@ -320,7 +327,8 @@ export function ramasVista(ctx) {
   const { fuertes, debiles } = fuertesYDebiles(stats);
   const ests = (ctx.conv.ejercicios || []).map((e, i) => ({ e, est: notaEstimada(stats, ctx.conv, i) })).filter((x) => x.est);
   return h("div",
-    h("h2", "Tus ramas"),
+    h("h2", "🌳 Atlas · tu árbol del saber"),
+    PV.arbolTarjeta(ctx),
     tarjetaPersonaje(ctx, lista, true),
     tarjetaRegistroMazmorras(ctx),
     h("div.tarjeta.centro", radar(lista), h("p.nota", "Poder de cada rama (0-100): tu dominio de sus temas, ponderado por lo que valen en el examen.")),
@@ -511,6 +519,7 @@ export function ajustesVista(ctx) {
         [["auto", "Automática (como el sistema)"], ["claro", "Clara"], ["oscuro", "Oscura"]].map(([v, t]) => h("option", { value: v, selected: (p.tema || "auto") === v }, t)))),
       h("label.interruptor", h("input", { type: "checkbox", checked: p.franjaBioma !== false, onchange: (e) => cambiar("franjaBioma", e.target.checked) }),
         " Paisaje del mundo sobre las preguntas (franja fina decorativa; el enunciado y las opciones siguen sobre fondo liso)")),
+    PV.ajusteModo(ctx),
     h("div.tarjeta.formulario",
       h("h3", "🔔 Recordatorios"),
       Object.entries(TIPOS).map(([k, desc]) => h("label.interruptor", h("input", { type: "checkbox", checked: p.recordatorios[k] !== false,

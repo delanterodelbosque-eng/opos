@@ -131,6 +131,9 @@ Cada mejora: código + test de lógica + paso en `e2e.py` + `/probar-app` + revi
 - [x] F11.2 🤖 Ritmo por tema en la app (🐢 cuando vas más lento que el examen) usando los tiempos que ya se guardan
 - [x] F11.8 🤖 Inspector (auditas 20 preguntas contra el artículo; los fallos salen como reportes para `/importar-reportes`), Duelo de gemelos (pares de datos del BOE que se confunden), Grimorio (plazos, mayorías y órganos filtrables) y Cuenta atrás con fases hasta la fecha del examen
 - [x] F11.10 🤖 Rediseño «Aventura luminosa» (HUD, barra de habilidades, carteles por sección, botones con relieve; guía `app/DISENO.md` y agente **disenador**) y Cofre de la partida (guardar con un toque: compartir en móvil, archivo vinculado con autoguardado en ordenador, indicador en el HUD, punto de restauración)
+- [x] F11.11 🤖 Mundo de Gádir: el inicio es un mapa continuo (región por bloque, enclave por tema, niebla/edificio/farolillo) y Gádir reúne los modos como edificios (concepto `informes/mundo_mmorpg_concepto.md`)
+- [x] F11.12 🤖 Modos de partida Aventura/Libre (`progresion.js`: los modos se abren al saber más, con llave y recta final) y Árbol del saber en el Atlas (`dominio.js`: dominio de hoy con olvido FSRS, solidez, cobertura, proyección a +7/+30 días y backtest). Diseño: `informes/progresion_y_arbol.md`
+- [ ] F11.13 🤖 Siguientes ideas de `informes/progresion_y_arbol.md` §3: riego de la mañana (temas marchitos), calibración de confianza y blancos, crónica del árbol, sellos vivos; ajustar umbrales y sustituir la maestría por el dominio si el backtest lo respalda
 - [ ] F11.9 👤 Pasar el Inspector una vez al mes y traer el export con `/importar-reportes`: es la medida real de fiabilidad del banco
 - [ ] F11.3 🤖 Prueba de rendimiento con 5.000 preguntas sintéticas (carga < 2 s en un móvil medio; si no, partir también el banco por tema)
 - [ ] F11.4 🤖 Modo «examen real» en pantalla: sin feedback, orden fijo, solo hoja de respuestas al final (como el papel)
