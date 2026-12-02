@@ -38,8 +38,8 @@ export function avisosHoy(estado, { ahora = Date.now(), instalada = true, persis
   const sinCopia = !estado.ultimaCopia || ahora - estado.ultimaCopia > 7 * DIA;
   if (r.copia !== false && respondidas >= 50 && sinCopia) {
     const dias = estado.ultimaCopia ? diasEntre(estado.ultimaCopia, ahora) : null;
-    lista.push({ tipo: "copia", nivel: persistente ? "bajo" : "medio", accion: "ajustes",
-      texto: dias ? `💾 Hace ${dias} días de tu última copia del progreso. Haz una (Ajustes → Exportar).` : "💾 Aún no has hecho copia de tu progreso: si el navegador borra sus datos, lo pierdes. Ajustes → Exportar." });
+    lista.push({ tipo: "copia", nivel: persistente ? "medio" : "alto", accion: "guardar",
+      texto: dias ? `💾 Hace ${dias} días que no guardas la partida. Toca aquí: es un momento.` : "💾 Aún no has guardado la partida: si el navegador borra sus datos, la pierdes. Toca aquí para guardarla." });
   }
   if (!instalada && !persistente && respondidas >= 20) {
     lista.push({ tipo: "instalar", nivel: "medio", accion: "ajustes",

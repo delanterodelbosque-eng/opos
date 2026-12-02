@@ -130,6 +130,7 @@ Cada mejora: código + test de lógica + paso en `e2e.py` + `/probar-app` + revi
   - [ ] F11.1b 🤖 Sincronización del progreso entre dispositivos con fusión (ya existe `importar()`)
 - [x] F11.2 🤖 Ritmo por tema en la app (🐢 cuando vas más lento que el examen) usando los tiempos que ya se guardan
 - [x] F11.8 🤖 Inspector (auditas 20 preguntas contra el artículo; los fallos salen como reportes para `/importar-reportes`), Duelo de gemelos (pares de datos del BOE que se confunden), Grimorio (plazos, mayorías y órganos filtrables) y Cuenta atrás con fases hasta la fecha del examen
+- [x] F11.10 🤖 Rediseño «Aventura luminosa» (HUD, barra de habilidades, carteles por sección, botones con relieve; guía `app/DISENO.md` y agente **disenador**) y Cofre de la partida (guardar con un toque: compartir en móvil, archivo vinculado con autoguardado en ordenador, indicador en el HUD, punto de restauración)
 - [ ] F11.9 👤 Pasar el Inspector una vez al mes y traer el export con `/importar-reportes`: es la medida real de fiabilidad del banco
 - [ ] F11.3 🤖 Prueba de rendimiento con 5.000 preguntas sintéticas (carga < 2 s en un móvil medio; si no, partir también el banco por tema)
 - [ ] F11.4 🤖 Modo «examen real» en pantalla: sin feedback, orden fijo, solo hoja de respuestas al final (como el papel)

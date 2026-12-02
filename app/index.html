@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Oposiciones Cádiz · Estudio</title>
-  <meta name="theme-color" content="#1f4e8c">
+  <meta name="theme-color" content="#4f6bff">
   <meta name="description" content="Preguntas tipo test verificadas, repaso espaciado y RPG de estudio para oposiciones de Auxiliar y Administrativo en Cádiz.">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icono.svg" type="image/svg+xml">
@@ -13,7 +13,8 @@
 <body>
   <header class="barra-superior">
     <a href="#inicio" class="marca">📚 Oposiciones</a>
-    <span id="chip-nivel" class="chip"></span>
+    <span class="hud-nivel"><span id="chip-nivel" class="chip"></span><span class="hud-xp" aria-hidden="true"><span id="xp-cabecera"></span></span></span>
+    <a href="#guardar" id="boton-guardar" class="icono boton-guardar" aria-label="Guardar partida">💾</a>
     <a href="#stats" class="icono" aria-label="Estadísticas">📊</a>
     <a href="#ajustes" class="icono" aria-label="Ajustes">⚙️</a>
   </header>

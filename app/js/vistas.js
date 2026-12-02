@@ -6,7 +6,8 @@ import { ramas, personaje, rachaDias, bloquesDe, LOGROS, xpHoy } from "./rpg.js"
 import { campana, diarias, semanales, reclamar } from "./misiones.js";
 import { avisosHoy, pildoraDelDia, generarICS, TIPOS } from "./recordatorios.js";
 import { vencidos } from "./fsrs.js";
-import { sumarXP, exportar, importar, estadoInicial, validarPrivado } from "./estado.js";
+import { sumarXP, exportar, importar, estadoInicial, validarPrivado, guardar as guardarEstado } from "./estado.js";
+import * as G from "./guardado.js";
 import * as Liga from "./liga.js";
 import { DIA, inicioDia, hoyClave } from "./util.js";
 import { MODOS, TODAS, erroresSeguros, responder } from "./sesion.js";
@@ -23,6 +24,15 @@ export function cabecera(ctx) {
   const marca = document.querySelector(".barra-superior .marca");
   const g = GRUPOS[ctx.estado.perfil.grupo];
   if (marca) marca.textContent = g ? `📚 ${g.codigo === "C1" ? "Administrativo" : "Auxiliar"} ${g.codigo}` : "📚 Oposiciones";
+  const cofre = document.getElementById("boton-guardar");
+  if (cofre) {
+    const st = G.estadoGuardado(ctx.estado, { vinculado: ctx.vinculoActivo });
+    cofre.className = `icono boton-guardar ${st.nivel}`;
+    cofre.setAttribute("aria-label", `Guardar partida: ${G.TEXTO_NIVEL[st.nivel].texto}`);
+    cofre.title = G.TEXTO_NIVEL[st.nivel].texto;
+  }
+  const xp = document.getElementById("xp-cabecera");
+  if (xp) xp.style.width = `${Math.round(p.progreso * 100)}%`;
 }
 
 // ---------- Elegir oposición (primera pantalla; también desde Ajustes)
@@ -70,6 +80,7 @@ function accion(ctx, a) {
   if (a.startsWith("tema:")) return iniciarSesion(ctx, "tema", { temas: [a.slice(5)], titulo: `Tema ${a.slice(5)}` });
   if (a === "estudiar") return ctx.ir("#estudiar");
   if (a === "ajustes") return ctx.ir("#ajustes");
+  if (a === "guardar") return ctx.ir("#guardar");
   if (a === "simulacro") return iniciarSesion(ctx, "simulacro", { ejercicio: 0 });
   return iniciarSesion(ctx, a);
 }
@@ -102,7 +113,7 @@ export function inicio(ctx) {
       h("p", "Ponte un nombre para la liga, pon la fecha del examen cuando se publique."),
       h("button.boton", { onclick: () => ctx.ir("#ajustes") }, "Configurar")),
     tarjetaPersonaje(ctx, listaRamas),
-    h("div.avisos", avisosHoy(ctx.estado, { instalada: ctx.instalada, persistente: ctx.persistente }).filter((a) => a.tipo !== "diario").map((a) => h("button.aviso", { class: a.nivel, onclick: () => accion(ctx, a.accion) }, a.texto))),
+    h("div.avisos", avisosHoy(ctx.estado, { instalada: ctx.instalada, persistente: ctx.persistente }).filter((a) => a.tipo !== "diario" && a.tipo !== "examen").map((a) => h("button.aviso", { class: a.nivel, onclick: () => accion(ctx, a.accion) }, a.texto))),
     h("div.tarjeta",
       h("div.fila-entre", h("h3", "🎯 Objetivo de hoy"), h("span", `${hoy}/${objetivo} · ${xpHoy(ctx.estado)} XP`)),
       barra(hoy / objetivo, { clase: hoy >= objetivo ? "completa" : "" })),
@@ -528,6 +539,8 @@ export function ajustesVista(ctx) {
     bancoPrivado(ctx),
     h("div.tarjeta.formulario",
       h("h3", "💾 Tu progreso"),
+      h("button.boton.ancho", { onclick: () => ctx.ir("#guardar") }, "🧰 Abrir el cofre: guardar o cargar partida"),
+      h("p.nota", "Opciones avanzadas:"),
       h("div.acciones",
         h("button.boton", { onclick: () => { ctx.estado.ultimaCopia = Date.now(); ctx.guardar(); descargar(`progreso-${hoyClave()}.json`, JSON.stringify(exportar(ctx.estado), null, 1)); } }, "Exportar"),
         h("label.boton.secundario", "Importar", archivo)),
@@ -820,7 +833,7 @@ function tarjetaCuentaAtras(ctx, stats) {
   const plan = H.planExamen(fecha, Object.values(stats));
   if (!plan || plan.pasado) return null;
   return h("div.tarjeta.cuenta-atras",
-    h("div.fila-entre", h("h3", `⏳ ${plan.dias} día${plan.dias === 1 ? "" : "s"} para el examen`), h("span.insignia", plan.fase.nombre)),
+    h("div.fila-entre", h("h3", `⏳ ${plan.dias} día${plan.dias === 1 ? "" : "s"} para el examen`), h("span.insignia.fase", { class: plan.fase.id }, plan.fase.nombre)),
     h("p", plan.fase.consejo),
     plan.fase.id === "aprender" && plan.temasPorSemana != null && h("p.nota",
       `Te quedan ${plan.sinEmpezar} temas sin empezar y ${plan.aMedias} a medias: unos ${num(plan.temasPorSemana, 1)} temas nuevos por semana durante ${Math.round(plan.aprender / 7)} semanas. Luego, ${Math.round(plan.simulacros / 7)} semanas de simulacros y la última, solo repaso.`),
@@ -1110,4 +1123,112 @@ function tarjetaRitmo(ctx, stats) {
       : h("table.tabla", h("thead", h("tr", h("th", "Tema"), h("th", "s/pregunta"), h("th", ""))),
         h("tbody", filas.map(([t, x]) => h("tr", { class: x.lento ? "lento" : "" }, h("td", `${t}${stats[t] ? ` · ${stats[t].titulo.slice(0, 40)}` : ""}`),
           h("td", Math.round(x.segundos)), h("td", x.lento ? "🐢 lento" : "🐇"))))));
+}
+
+// ---------- Cofre: guardar y cargar la partida (que el progreso no se pierda nunca)
+function haceCuanto(t) {
+  if (!t) return "nunca";
+  const dias = Math.floor((Date.now() - t) / DIA);
+  const hora = new Date(t).toLocaleTimeString("es-ES", { hour: "2-digit", minute: "2-digit" });
+  return dias <= 0 ? `hoy a las ${hora}` : dias === 1 ? `ayer a las ${hora}` : `hace ${dias} días (${new Date(t).toLocaleDateString("es-ES")})`;
+}
+
+export async function guardarAhora(ctx, preferir = "auto") {
+  try {
+    const r = await G.guardarPartida(ctx.estado, { vinculo: ctx.vinculoActivo ? ctx.vinculo : null, preferir });
+    if (r === "cancelado") { toast("No se ha guardado: elige dónde guardarla (Drive, Archivos, correo…)", "aviso"); return false; }
+    ctx.estado.ultimaCopia = Date.now();
+    ctx.guardar();
+    cabecera(ctx);
+    toast(r === "archivo" ? "💾 Partida guardada en tu archivo" : r === "compartido" ? "💾 Partida guardada" : "💾 Partida descargada: guárdala en Drive, OneDrive o un pendrive", "exito");
+    return true;
+  } catch (e) {
+    toast(`No se ha podido guardar: ${e.message}`, "error");
+    return false;
+  }
+}
+
+export function cofreVista(ctx) {
+  const st = G.estadoGuardado(ctx.estado, { vinculado: ctx.vinculoActivo });
+  const tn = G.TEXTO_NIVEL[st.nivel];
+  const restaurar = G.leerPuntoRestauracion();
+  const repintar = () => ctx.ir("#guardar");
+  const cargarArchivo = h("input", { type: "file", accept: "application/json,.json", "aria-label": "Elegir archivo de partida", onchange: async (e) => {
+    const f = e.target.files?.[0];
+    e.target.value = "";
+    if (!f) return;
+    try {
+      const datos = JSON.parse(await f.text());
+      const r = G.resumenPartida(datos);
+      const ok = await confirmar(`¿Cargar esta partida? Guardada ${r.guardada ? r.guardada.toLocaleString("es-ES") : "sin fecha"}, con ${r.respuestas} respuestas y ${r.xp} XP${r.nombre ? ` (${r.nombre})` : ""}. Se fusiona con la que tienes: no pierdes nada.`, { si: "Cargar partida" });
+      if (!ok) return;
+      G.guardarPuntoRestauracion(ctx.estado);
+      importar(ctx.estado, datos);
+      ctx.guardar();
+      toast("📂 Partida cargada y fusionada", "exito");
+      ctx.ir("#inicio");
+    } catch (err) { toast(err.message || "Ese archivo no es una partida", "error"); }
+  } });
+
+  const autoguardado = G.puedeVincularArchivo() && h("div.tarjeta.cofre-auto",
+    h("h3", "🔗 Guardado automático (ordenador)"),
+    ctx.vinculoActivo
+      ? [h("p", "✅ Activo: cada vez que respondes, la partida se reescribe sola en tu archivo. No tienes que hacer nada."),
+        h("div.acciones", h("button.boton.secundario", { onclick: async () => {
+          if (!(await confirmar("¿Dejar de guardar automáticamente en el archivo? El archivo no se borra.", { si: "Desvincular" }))) return;
+          await G.desvincularArchivo(); ctx.vinculo = null; ctx.vinculoActivo = false; cabecera(ctx); repintar();
+        } }, "Desvincular"))]
+      : ctx.vinculo
+        ? [h("p", "⏸️ Pausado: por seguridad, el navegador pide permiso otra vez tras reiniciarse."),
+          h("button.boton", { onclick: async () => {
+            const p = await G.permisoVinculo(ctx.vinculo, true).catch(() => "denied");
+            ctx.vinculoActivo = p === "granted";
+            if (ctx.vinculoActivo) { ctx.autoguardar(true); toast("🔗 Guardado automático reactivado", "exito"); }
+            cabecera(ctx); repintar();
+          } }, "▶️ Reactivar el guardado automático")]
+        : [h("p", "Elige una vez un archivo (mejor dentro de tu carpeta de Google Drive, OneDrive o Dropbox) y la partida se guardará sola ahí después de cada respuesta: copia en la nube sin pensar en ello."),
+          h("button.boton", { onclick: async () => {
+            try {
+              ctx.vinculo = await G.vincularArchivo();
+              ctx.vinculoActivo = true;
+              ctx.autoguardar(true);
+              toast("🔗 Archivo vinculado: la partida se guardará sola", "exito");
+              repintar();
+            } catch (e) { if (e?.name !== "AbortError") toast(e.message, "error"); }
+          } }, "🔗 Elegir archivo de guardado")]);
+
+  return h("div.cofre",
+    h("h2", "🧰 Cofre de la partida"),
+    h("div.tarjeta.cofre-estado", { class: st.nivel },
+      h("div.cofre-icono", tn.icono),
+      h("div",
+        h("strong", tn.texto),
+        h("p.nota", `Guardada por última vez: ${haceCuanto(st.ultima)}.`),
+        st.pendientes > 0 && h("p.nota", `${st.pendientes} respuesta${st.pendientes === 1 ? "" : "s"} sin guardar.`))),
+    h("button.boton.gigante", { onclick: async () => { if (await guardarAhora(ctx)) repintar(); } },
+      h("span.icono-grande", "💾"), h("span", h("strong", "Guardar partida"), h("small",
+        ctx.vinculoActivo ? "en tu archivo vinculado" : G.puedeCompartirArchivos() ? "en Drive, Archivos, WhatsApp, correo…" : "descarga un archivo con todo tu progreso"))),
+    (ctx.vinculoActivo || G.puedeCompartirArchivos()) && h("div.acciones.centro-flex",
+      G.puedeCompartirArchivos() && h("button.mini", { onclick: () => guardarAhora(ctx, "compartir") }, "📤 Compartir una copia"),
+      h("button.mini", { onclick: () => guardarAhora(ctx, "descargar") }, "⬇️ Descargar una copia")),
+    autoguardado,
+    h("div.tarjeta",
+      h("h3", "📂 Cargar partida"),
+      h("p.nota", "Para seguir en otro móvil u ordenador, o recuperar tu progreso: elige el archivo que guardaste. Se fusiona con lo que haya aquí, sin duplicar."),
+      h("label.boton.secundario", "📂 Elegir archivo de partida", cargarArchivo),
+      restaurar && h("button.mini", { onclick: async () => {
+        if (!(await confirmar(`¿Volver a como estaba tu partida antes de la última carga (${new Date(restaurar.t).toLocaleString("es-ES")})?`, { si: "Deshacer la carga" }))) return;
+        guardarEstado(restaurar.estado);
+        G.borrarPuntoRestauracion();
+        location.reload();
+      } }, "↩️ Deshacer la última carga")),
+    h("details.tarjeta.cofre-ayuda",
+      h("summary", "❓ Dónde se guarda en cada dispositivo"),
+      h("p", h("strong", "Android: "), "«Guardar partida» abre el menú de compartir. Elige «Drive» (o «Guardar en Drive») y queda en tu Google Drive. Para recuperarla: «Cargar partida» → Drive."),
+      h("p", h("strong", "iPhone: "), "En el menú de compartir elige «Guardar en Archivos» → iCloud Drive. Para recuperarla: «Cargar partida» → Archivos."),
+      h("p", h("strong", "Ordenador: "), "Vincula un archivo y olvídate (se guarda solo). Si tu navegador no lo permite, se descarga un archivo: muévelo a Drive, OneDrive o un pendrive."),
+      h("p.nota", "La partida es tuya: no se envía a ningún servidor. Incluye tus respuestas, repasos, XP, misiones y escritos; no incluye el banco privado de academias.")),
+    h("p.nota.centro", ctx.persistente ? "🔒 Además, el navegador ha marcado tu progreso como permanente."
+      : ctx.instalada ? "📲 App instalada: el móvil protege mejor tu progreso."
+        : "📲 Consejo: instala la app en la pantalla de inicio; así el móvil no borra tus datos si pasas días sin abrirla."));
 }

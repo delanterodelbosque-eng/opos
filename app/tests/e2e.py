@@ -207,6 +207,18 @@ async def recorrido(t: Prueba):
     await t.pg.evaluate("__ctx.estado.perfil.fechaExamen = '2099-01-01'; __ctx.guardar()")
     await t.ir("inicio")
     t.comprobar("para el examen" in await t.texto(), "inicio muestra la cuenta atrás con su fase")
+    await t.foto("05g_inicio_aventura")
+
+    # Cofre: guardar partida con un toque (en escritorio sin archivo vinculado, descarga) y el punto del HUD
+    await t.ir("guardar")
+    t.comprobar("Cofre de la partida" in await t.texto(), "el cofre abre")
+    await t.foto("05h_cofre")
+    async with t.pg.expect_download() as descarga:
+        await t.pg.click("button.boton.gigante")
+    t.comprobar((await descarga.value).suggested_filename.startswith("partida-oposiciones-"), "guardar partida descarga el archivo")
+    await t.pg.wait_for_timeout(300)
+    t.comprobar(await t.pg.evaluate("__ctx.estado.ultimaCopia > 0"), "guardar partida marca la copia")
+    t.comprobar(await t.pg.evaluate("document.getElementById('boton-guardar').classList.contains('ok')"), "el cofre del HUD se pone en verde")
 
     await t.ir("inicio")
     simu = await t.pg.query_selector("button.accion:has-text('Simulacro')")

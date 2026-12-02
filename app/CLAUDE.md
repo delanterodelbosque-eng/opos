@@ -10,6 +10,8 @@ Web estática: HTML + CSS + JavaScript (módulos ES) **sin dependencias ni build
 - `localStorage` siempre con try/catch (`estado.js`). Progreso en `opos-cadiz-v1`; banco privado en `opos-cadiz-privado` (nunca se exporta ni entra en retos: `origen === "importada"`).
 - Si cambias la forma del estado, hazlo compatible: `fusionarDefecto()` rellena campos nuevos; no renombres campos existentes.
 - Textos en español, tono cercano y concreto. Accesible: botones de verdad, contraste, foco visible.
+- **Aspecto**: guía visual en `DISENO.md` (tema «Aventura luminosa»: tokens, color por sección, componentes). Para rediseñar o pulir pantallas, el agente **disenador**. Colores siempre por variable.
+- **Guardar partida** (`guardado.js`, vista `#guardar`): toda función que cambie el progreso llama a `ctx.guardar()`, que además autoguarda en el archivo vinculado.
 - Datos: solo `datos/*.json` (los genera `scripts/construir_banco.py`) o `datos-demo/`. Si necesitas un campo nuevo en el banco, cámbialo en `construir_banco.py` y en `scripts/crear_demo.py`.
 - Si cambias `sw.js` o añades archivos, actualiza la lista de caché y sube `VERSION`.
 

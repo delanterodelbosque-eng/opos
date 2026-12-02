@@ -20,6 +20,7 @@ import * as O from "../js/oposicion.js";
 import * as Mz from "../js/mazmorra.js";
 import * as W from "../js/escritos.js";
 import * as H from "../js/herramientas.js";
+import * as G from "../js/guardado.js";
 
 const aqui = dirname(fileURLToPath(import.meta.url));
 const leer = (f) => JSON.parse(readFileSync(join(aqui, "..", "datos-demo", f), "utf8"));
@@ -461,4 +462,30 @@ test("Scriptorium: encargos largos troceados y lectura ante el Tribunal", () => 
   assert.equal(r.ppm, 8);
   assert.equal(r.nivel.clase, "maestra");
   assert.equal(e.escritos.desarrollos.cv.E02.length, 1);
+});
+
+test("Guardar partida: estado del cofre, nombre del archivo, resumen y punto de restauración", () => {
+  const ahora = new Date("2026-12-02T10:00:00").getTime();
+  const e = estadoInicial();
+  assert.equal(G.estadoGuardado(e, { ahora }).nivel, "nuevo");
+  for (let i = 0; i < 25; i++) e.intentos.push({ id: `p${i}`, t: ahora - 1000, ok: true });
+  assert.equal(G.estadoGuardado(e, { ahora }).nivel, "urgente");            // 25 respuestas y nunca guardada
+  e.ultimaCopia = ahora - 500;
+  assert.deepEqual(G.estadoGuardado(e, { ahora }), { nivel: "ok", dias: 0, pendientes: 0, ultima: ahora - 500 });
+  e.ultimaCopia = ahora - 4 * DIA;
+  assert.equal(G.estadoGuardado(e, { ahora }).nivel, "pronto");
+  assert.equal(G.estadoGuardado(e, { ahora }).pendientes, 25);
+  e.ultimaCopia = ahora - 8 * DIA;
+  assert.equal(G.estadoGuardado(e, { ahora }).nivel, "urgente");
+  e.ultimaCopia = ahora;                                                       // archivo vinculado y al día
+  assert.equal(G.estadoGuardado(e, { ahora, vinculado: true }).nivel, "ok");
+  assert.equal(G.nombreArchivo(ahora), "partida-oposiciones-2026-12-02.json");
+  const datos = JSON.parse(G.contenidoPartida(e, ahora));
+  assert.deepEqual(G.resumenPartida(datos), { guardada: new Date(ahora), respuestas: 25, xp: 0, nombre: "", grupo: "" });
+  assert.throws(() => G.resumenPartida({ hola: 1 }));
+  const mem = { d: {}, getItem(k) { return this.d[k] ?? null; }, setItem(k, v) { this.d[k] = v; }, removeItem(k) { delete this.d[k]; } };
+  assert.ok(G.guardarPuntoRestauracion(e, mem));
+  assert.equal(G.leerPuntoRestauracion(mem).estado.intentos.length, 25);
+  G.borrarPuntoRestauracion(mem);
+  assert.equal(G.leerPuntoRestauracion(mem), null);
 });

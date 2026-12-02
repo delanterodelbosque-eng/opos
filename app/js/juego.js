@@ -7,6 +7,8 @@ import { sumarXP } from "./estado.js";
 import { abrirMazmorra, salaActual, progresoMazmorra, avanzarMazmorra, reiniciarMazmorra, registrarJefe } from "./mazmorra.js";
 import { codigoResultado, registrarResultado } from "./liga.js";
 import { botonEscuchar, textoPregunta, paraOir } from "./audio.js";
+import { estadoGuardado } from "./guardado.js";
+import { guardarAhora } from "./vistas.js";
 
 const DIFERIDOS = new Set(["simulacro", "reto", "jefe"]);
 
@@ -281,6 +283,15 @@ function terminar(ctx) {
 }
 
 // ---------- Resultado
+// Tras cada sesión, si la partida lleva días sin guardar, un botón directo (un toque)
+function avisoGuardar(ctx) {
+  const st = estadoGuardado(ctx.estado, { vinculado: ctx.vinculoActivo });
+  if (st.nivel === "ok" || st.nivel === "nuevo") return null;
+  return h("div.tarjeta.aviso-guardar", { class: st.nivel },
+    h("p", st.nivel === "urgente" ? "🔴 Llevas tiempo sin guardar la partida. Hazlo ahora: es un toque." : "🟡 Buen momento para guardar la partida."),
+    h("button.boton", { onclick: async (e) => { if (await guardarAhora(ctx)) e.target.closest(".aviso-guardar")?.remove(); } }, "💾 Guardar partida"));
+}
+
 export function resultadoVista(ctx) {
   const r = ctx.ultimoResultado;
   if (!r) return h("div.tarjeta", h("p", "Aún no hay resultados."), h("button.boton", { onclick: () => ctx.ir("#inicio") }, "Inicio"));
@@ -305,6 +316,7 @@ export function resultadoVista(ctx) {
         : h("div.nota-grande", `${aciertos}/${r.respuestas.length}`),
       h("div.cifras", h("span.ok", `✅ ${aciertos}`), h("span.ko", `❌ ${fallos}`), h("span", `⬜ ${blancos}`), h("span.xp", `⭐ +${r.xp} XP`)),
       r.logros?.length > 0 && h("p", r.logros.map((l) => `${l.icono} ${l.nombre}`).join(" · "))),
+    avisoGuardar(ctx),
     r.mazmorra && h("div.tarjeta.mazmorra-fin",
       r.mazmorra.acabada
         ? [h("h3", `🏆 ¡Mazmorra ${r.mazmorra.tema} limpiada!`), h("p", `Has recorrido las ${r.mazmorra.total} preguntas del tema con un ${pct(r.mazmorra.acierto || 0)} de aciertos.`),

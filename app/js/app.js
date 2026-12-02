@@ -9,13 +9,33 @@ import * as J from "./juego.js";
 import { audioVista } from "./audio.js";
 import { convocatoriaActiva } from "./oposicion.js";
 import { papelVista } from "./papel.js";
+import * as G from "./guardado.js";
 
 const ctx = {
   estado: cargar(),
   demo: false,
   sesion: null,
   ultimoResultado: null,
-  guardar() { guardar(this.estado); },
+  guardar() { guardar(this.estado); this.autoguardar(); },
+  // Ordenador con archivo vinculado: la partida se reescribe sola unos segundos después de cada cambio
+  vinculo: null, vinculoActivo: false, _temporizador: null,
+  autoguardar(inmediato = false) {
+    if (!this.vinculoActivo) return;
+    clearTimeout(this._temporizador);
+    const escribir = async () => {
+      try {
+        const texto = G.contenidoPartida(this.estado);
+        await G.escribirEnArchivo(this.vinculo, texto);
+        this.estado.ultimaCopia = Date.now();
+        guardar(this.estado);
+        V.cabecera(this);
+      } catch {
+        this.vinculoActivo = false;   // permiso caducado o archivo movido: el cofre pedirá reactivarlo
+        V.cabecera(this);
+      }
+    };
+    if (inmediato) escribir(); else this._temporizador = setTimeout(escribir, 4000);
+  },
   get convId() { return convocatoriaActiva(this.convs, this.estado.perfil.grupo, this.estado.perfil.convocatoria); },
   get conv() { return this.convs[this.convId]; },
   stats(ahora = Date.now()) {
@@ -67,7 +87,7 @@ async function cargarDatos() {
 const RUTAS = {
   inicio: V.inicio, estudiar: V.estudiar, ramas: V.ramasVista, misiones: V.misionesVista, liga: V.ligaVista,
   stats: V.statsVista, ajustes: V.ajustesVista, sesion: J.sesionVista, resultado: J.resultadoVista,
-  audio: audioVista, papel: papelVista, elegir: V.elegirVista, mazmorra: V.mazmorraVista, mapa: V.mapaVista, scriptorium: V.scriptoriumVista, inspector: V.inspectorVista, duelo: V.dueloVista, grimorio: V.grimorioVista, tribunal: V.tribunalVista, runas: V.runasVista, encargo: V.encargoVista,
+  audio: audioVista, papel: papelVista, elegir: V.elegirVista, mazmorra: V.mazmorraVista, mapa: V.mapaVista, guardar: V.cofreVista, scriptorium: V.scriptoriumVista, inspector: V.inspectorVista, duelo: V.dueloVista, grimorio: V.grimorioVista, tribunal: V.tribunalVista, runas: V.runasVista, encargo: V.encargoVista,
 };
 
 function render() {
@@ -84,6 +104,7 @@ function render() {
       h("button.boton", { onclick: () => ctx.ir("#inicio") }, "Volver al inicio")));
   }
   document.body.classList.toggle("eligiendo", ruta === "elegir");
+  document.body.dataset.ruta = RUTAS[ruta] ? ruta : "inicio";
   for (const a of document.querySelectorAll("nav a")) a.classList.toggle("activa", a.getAttribute("href") === `#${ruta}`);
   V.cabecera(ctx);
   window.scrollTo(0, 0);
@@ -142,6 +163,14 @@ async function iniciar() {
     .then((v) => { ctx.persistente = Boolean(v); })
     .catch(() => {});
   aplicarTema(ctx.estado.perfil.tema);
+  // Archivo de guardado vinculado (ordenador): si el navegador conserva el permiso, el autoguardado sigue activo
+  G.leerVinculo().then(async (v) => {
+    if (!v) return;
+    ctx.vinculo = v;
+    ctx.vinculoActivo = (await G.permisoVinculo(v).catch(() => "denied")) === "granted";
+    V.cabecera(ctx);
+  });
+  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") ctx.autoguardar(true); });
   window.addEventListener("hashchange", render);
   render();
   programarRecordatorio();
