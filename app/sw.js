@@ -1,7 +1,7 @@
 // Service worker: la app funciona sin conexión. Interfaz: caché primero; datos: red primero.
-const VERSION = "opos-v17";
+const VERSION = "opos-v18";
 const APP = ["./", "index.html", "css/app.css", "manifest.webmanifest", "icono.svg",
-  ...["app", "ui", "util", "fsrs", "puntuacion", "maestria", "rpg", "misiones", "liga", "recordatorios", "estado", "sesion", "articulos", "vistas", "juego", "audio", "papel", "oposicion", "mazmorra", "escritos", "herramientas", "guardado", "mundo", "paisaje", "mundovista", "dominio", "progresion", "progresovista", "consejos", "tutorial"].map((m) => `js/${m}.js`)];
+  ...["app", "ui", "util", "fsrs", "puntuacion", "maestria", "rpg", "misiones", "liga", "recordatorios", "estado", "sesion", "articulos", "vistas", "juego", "audio", "papel", "oposicion", "mazmorra", "escritos", "herramientas", "guardado", "mundo", "paisaje", "mundovista", "dominio", "progresion", "progresovista", "consejos", "tutorial", "clases"].map((m) => `js/${m}.js`)];
 
 self.addEventListener("install", (e) => e.waitUntil(caches.open(VERSION).then((c) => c.addAll(APP)).then(() => self.skipWaiting())));
 self.addEventListener("activate", (e) => e.waitUntil(caches.keys().then((ks) => Promise.all(ks.filter((k) => k !== VERSION).map((k) => caches.delete(k)))).then(() => self.clients.claim())));

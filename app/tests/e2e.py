@@ -381,6 +381,7 @@ async def recorrido(t: Prueba):
             t.comprobar(await t.pg.query_selector(".arbol-detalle") is not None, "tocar una hoja enseña su detalle (dominio, proyección, solidez)")
             t.comprobar(await t.pg.evaluate("document.documentElement.scrollWidth <= document.documentElement.clientWidth"), "el árbol no hace scroll horizontal")
             await t.foto("07b_arbol")
+            t.comprobar(await t.pg.query_selector(".clase-personaje h3") is not None, "el Atlas enseña tu clase de personaje con su porqué y su consejo")
 
     await t.ir("estudiar")
     tarjetas = await t.pg.query_selector("button.edificio:has-text('Tarjetas')")

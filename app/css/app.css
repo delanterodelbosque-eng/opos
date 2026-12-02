@@ -925,3 +925,17 @@ body[data-ruta="partida"] { --acento: #4361ee; }
 .tuto-paso span.activo { background: var(--primario); width: 20px; border-radius: 99px; }
 .tuto-botones { align-items: center; flex-wrap: wrap; }
 @media (prefers-reduced-motion: reduce) { .tuto-foco { animation: none; } }
+
+/* Clase de personaje */
+.clase-cab { display: flex; gap: .8rem; align-items: center; }
+.clase-icono { font-size: 2.6rem; width: 4rem; height: 4rem; display: grid; place-items: center; border-radius: 50%;
+  background: var(--oro-claro); border: 3px solid var(--oro-vivo); box-shadow: 0 3px 0 var(--oro); flex: none; }
+.clase-cab h3 { margin: 0; font-size: 1.3rem; }
+.clase-lema { margin: .1rem 0 0; color: var(--suave); font-style: italic; }
+.clase-consejo { background: var(--primario-claro); border-radius: 12px; padding: .55rem .7rem; }
+.clase-facetas { display: grid; gap: .3rem; margin: .5rem 0; }
+.clase-faceta summary { cursor: pointer; font-weight: 700; min-height: 44px; display: flex; align-items: center; }
+.clase-lista { padding-left: 1rem; font-size: .88rem; }
+.clase-lista li { margin: .3rem 0; }
+.clase-lista li.actual { font-weight: 700; color: var(--primario); }
+

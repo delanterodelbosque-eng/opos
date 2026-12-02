@@ -7,6 +7,7 @@ import * as P from "./progresion.js";
 import * as D from "./dominio.js";
 import * as M from "./mundo.js";
 import * as C from "./consejos.js";
+import * as K from "./clases.js";
 import { reclamar } from "./misiones.js";
 import { sumarXP } from "./estado.js";
 import { hoyClave } from "./util.js";
@@ -306,4 +307,27 @@ export function cronicaSvg(ctx, arb) {
       sv("text", { class: "cronica-txt", x: W - de, y: H - 6, "text-anchor": "end" }, fecha(ultimo.t))),
     h("details", h("summary", "Ver los datos"), h("table.arbol-tabla", h("thead", h("tr", h("th", "Semana"), h("th", "Dominio"), h("th", "Visto"))),
       h("tbody", puntos.map((p) => h("tr", h("td", fecha(p.t)), h("td", pct(p.dominio)), h("td", pct(p.cobertura))))))));
+}
+
+// ---------- Clase de personaje según cómo estudias
+export function claseDe(ctx) {
+  const ej = (ctx.conv.ejercicios || []).find((e) => e.tipo === "test") || ctx.conv.ejercicios?.[0];
+  return K.clase(ctx.estado, { ej, totalTemas: Object.keys(ctx.stats()).length });
+}
+
+export function tarjetaClase(ctx) {
+  const { principal: c, facetas } = claseDe(ctx);
+  return h("section.tarjeta.clase-personaje", { "aria-labelledby": "clase-t" },
+    h("div.clase-cab",
+      h("span.clase-icono", { "aria-hidden": "true" }, c.icono),
+      h("div", h("small.nota", "Tu clase"), h("h3", { id: "clase-t" }, c.nombre), h("p.clase-lema", c.lema))),
+    h("p", h("strong", "Por qué: "), c.porque),
+    h("p.clase-consejo", h("strong", "💡 Consejo: "), c.consejo),
+    facetas.length > 0 && h("div.clase-facetas",
+      h("small.nota", "También tienes algo de…"),
+      facetas.map((f) => h("details.clase-faceta", h("summary", `${f.icono} ${f.nombre}`), h("p.nota", f.porque), h("p.nota", `💡 ${f.consejo}`)))),
+    h("details", h("summary", "Todas las clases"),
+      h("ul.clase-lista", [...K.CLASES, K.VIAJERO, K.APRENDIZ].map((x) => h("li", { class: x.id === c.id ? "actual" : "" },
+        h("strong", `${x.icono} ${x.nombre}`), ` · ${x.requisito}`)))),
+    h("p.nota", `Se calcula con tus últimas ${K.VENTANA} respuestas: cambia cuando cambia tu forma de estudiar.`));
 }

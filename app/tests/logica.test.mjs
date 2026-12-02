@@ -25,6 +25,7 @@ import * as Mu from "../js/mundo.js";
 import * as Do from "../js/dominio.js";
 import * as Pr from "../js/progresion.js";
 import * as Co from "../js/consejos.js";
+import * as Cl from "../js/clases.js";
 import { pasos as pasosTutorial, debeMostrarse } from "../js/tutorial.js";
 
 const aqui = dirname(fileURLToPath(import.meta.url));
@@ -753,3 +754,27 @@ test("Tutorial: pasos con texto, adaptados al modo, y solo la primera vez", () =
   assert.equal(debeMostrarse({ grupo: "C2", modoElegido: false }), false, "primero se elige el modo de partida");
   assert.equal(debeMostrarse({ grupo: "C2", modoElegido: true, tutorialVisto: true }), false);
 });
+
+test("Clases: aprendiz al principio y la clase sale de cómo contestas", () => {
+  const ej = { puntuacion: { acierto: 0.2, error: -0.075 }, minutos: 60, preguntas: 50 };
+  const conIntentos = (lista) => ({ ...estadoInicial(), intentos: lista });
+  const mk = (n, f) => Array.from({ length: n }, (_, i) => ({ id: `q${i}`, t: T0 - (n - i) * 60000, ms: 30000, modo: "tema", temas: ["E01"], ...f(i) }));
+  assert.equal(Cl.clase(conIntentos(mk(10, () => ({ ok: true, dudo: false }))), { ej }).principal.id, "aprendiz");
+  // Contestón: nunca duda y falla el 40 % de lo que da por seguro
+  const b = Cl.clase(conIntentos(mk(60, (i) => ({ ok: i % 5 > 1, dudo: false }))), { ej, totalTemas: 40 });
+  assert.equal(b.principal.id, "berserker");
+  assert.match(b.principal.porque, /«Dudo» en el 0 %/);
+  assert.match(b.principal.consejo, /27 %/);
+  // Seguro y certero
+  assert.equal(Cl.clase(conIntentos(mk(60, (i) => ({ ok: i % 10 !== 0, dudo: false }))), { ej, totalTemas: 40 }).principal.id, "paladin");
+  // Duda mucho pero acierta las dudas
+  assert.equal(Cl.clase(conIntentos(mk(60, (i) => ({ ok: i % 2 === 0 ? i % 4 === 2 : i % 3 !== 0, dudo: i % 2 === 0 }))), { ej, totalTemas: 40 }).principal.id, "centinela");
+  // Falla mucho sin mejorar
+  assert.equal(Cl.clase(conIntentos(mk(60, (i) => ({ ok: i % 3 === 0, dudo: i % 2 === 0 }))), { ej, totalTemas: 40 }).principal.id, "herrero");
+  // Mejora clara entre la primera y la segunda mitad
+  assert.equal(Cl.clase(conIntentos(mk(60, (i) => ({ ok: i < 30 ? i % 3 === 0 : i % 4 !== 0, dudo: i % 2 === 0 }))), { ej, totalTemas: 40 }).principal.id, "fenix");
+  // Rápido y fallón
+  assert.equal(Cl.clase(conIntentos(mk(60, (i) => ({ ok: i % 2 === 0, dudo: i % 3 === 0, ms: 6000 }))), { ej, totalTemas: 40 }).principal.id, "picaro");
+  assert.ok(Cl.CLASES.every((c) => c.icono && c.nombre && c.requisito && typeof c.puntuacion === "function"));
+});
+
