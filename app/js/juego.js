@@ -9,6 +9,9 @@ import { codigoResultado, registrarResultado } from "./liga.js";
 import { botonEscuchar, textoPregunta, paraOir } from "./audio.js";
 import { estadoGuardado } from "./guardado.js";
 import { guardarAhora } from "./vistas.js";
+import { bloquesDe } from "./rpg.js";
+import { hayFranja, lugarDeSesion } from "./mundo.js";
+import { franjaBioma } from "./paisaje.js";
 
 const DIFERIDOS = new Set(["simulacro", "reto", "jefe"]);
 
@@ -39,7 +42,7 @@ export function iniciarSesion(ctx, modo, opciones = {}) {
   if (modo === "reto") limiteMs = Math.round((items.length / 50) * 60 * 60000);
   ctx.sesion = {
     modo, items, i: 0, respuestas: [], inicio: Date.now(), limiteMs, ejercicio: ej, ejIndice: opciones.ejercicio || 0,
-    reto: opciones.reto || null, titulo: opciones.titulo || MODOS[modo], mazmorra, bloque: opciones.bloque || null, dudo: false, feedback: null, tPregunta: Date.now(), xp: 0,
+    reto: opciones.reto || null, temas: opciones.temas || (opciones.tema ? [opciones.tema] : null), titulo: opciones.titulo || MODOS[modo], mazmorra, bloque: opciones.bloque || null, dudo: false, feedback: null, tPregunta: Date.now(), xp: 0,
   };
   ctx.ir("#sesion");
 }
@@ -215,7 +218,10 @@ function construir(ctx, pintar) {
     panelExplicacion(ctx, item, s.feedback.letra),
     h("button.boton.ancho", { onclick: () => siguiente(ctx, pintar) }, s.i < s.items.length - 1 ? "Siguiente →" : "Ver resultado"));
 
-  return [cabecera, progreso, pregunta, feedback, pie];
+  // Franja de paisaje del mundo (decorativa, arriba): solo en estudio por tema, bloque o mazmorra; nunca en simulacro, jefe ni relámpago
+  const lugar = hayFranja(s.modo, ctx.estado.perfil) ? lugarDeSesion(bloquesDe(ctx.conv), s.temas) : null;
+  const franja = lugar && franjaBioma(lugar.region, `${lugar.region.nombre} · ${lugar.tema}`, (s.i + (s.feedback ? 1 : 0)) / s.items.length, s.feedback ? (s.feedback.ok ? "ok" : "ko") : null);
+  return [cabecera, progreso, franja, pregunta, feedback, pie];
 }
 
 function siguiente(ctx, pintar) {

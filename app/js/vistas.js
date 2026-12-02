@@ -15,6 +15,8 @@ import { GRUPOS, resumenGrupos, convocatoriasDeGrupo } from "./oposicion.js";
 import { progresoMazmorra, estadoJefe, registroMazmorras, PREGUNTAS_JEFE } from "./mazmorra.js";
 import * as W from "./escritos.js";
 import * as H from "./herramientas.js";
+import { paisaje } from "./paisaje.js";
+const escena = (clave) => h("div.region-cab.escena", { "data-region": "gadir" }, paisaje(clave));
 
 // ---------- comunes
 export function cabecera(ctx) {
@@ -75,7 +77,7 @@ export function elegirVista(ctx, [grupoElegido]) {
     })));
 }
 
-function accion(ctx, a) {
+export function accion(ctx, a) {
   if (!a) return;
   if (a.startsWith("tema:")) return iniciarSesion(ctx, "tema", { temas: [a.slice(5)], titulo: `Tema ${a.slice(5)}` });
   if (a === "estudiar") return ctx.ir("#estudiar");
@@ -97,26 +99,14 @@ function tarjetaPersonaje(ctx, listaRamas, grande = false) {
     h("div.racha", { title: "Días seguidos estudiando" }, `🔥 ${rachaDias(ctx.estado.intentos)}`));
 }
 
-// ---------- Inicio
-export function inicio(ctx) {
-  const stats = ctx.stats();
+// ---------- Inicio: el mapa del mundo vive en mundovista.js; aquí queda «Tu día» (lo que antes llenaba el inicio)
+export function tuDia(ctx, stats) {
   const listaRamas = ramas(ctx.conv, stats);
   const est = notaEstimada(stats, ctx.conv, 0);
   const camp = campana(ctx.estado, stats, ctx.convId);
-  const hoy = ctx.estado.intentos.filter((i) => i.t >= inicioDia() && i.ok !== null).length;
-  const objetivo = ctx.estado.perfil.objetivoDiario || 30;
-  const nVenc = vencidos(ctx.estado.fsrs).length;
   const pildora = ctx.estado.perfil.recordatorios?.pildora !== false ? pildoraDelDia(ctx.articulos, ctx.tarjetas) : null;
-  return h("div",
-    ctx.demo && h("div.aviso-demo", "🧪 Modo demostración: 14 preguntas de ejemplo. Con tu banco real (/construir-banco) desaparece este aviso."),
-    !ctx.estado.perfil.nombre && h("div.tarjeta.bienvenida", h("h2", "¡Bienvenido/a, opositor/a!"),
-      h("p", "Ponte un nombre para la liga, pon la fecha del examen cuando se publique."),
-      h("button.boton", { onclick: () => ctx.ir("#ajustes") }, "Configurar")),
+  return [
     tarjetaPersonaje(ctx, listaRamas),
-    h("div.avisos", avisosHoy(ctx.estado, { instalada: ctx.instalada, persistente: ctx.persistente }).filter((a) => a.tipo !== "diario" && a.tipo !== "examen").map((a) => h("button.aviso", { class: a.nivel, onclick: () => accion(ctx, a.accion) }, a.texto))),
-    h("div.tarjeta",
-      h("div.fila-entre", h("h3", "🎯 Objetivo de hoy"), h("span", `${hoy}/${objetivo} · ${xpHoy(ctx.estado)} XP`)),
-      barra(hoy / objetivo, { clase: hoy >= objetivo ? "completa" : "" })),
     tarjetaCuentaAtras(ctx, stats),
     est && h("div.tarjeta.estimacion", { onclick: () => ctx.ir("#ramas") },
       h("h3", "🔮 Si te examinaras hoy (1er ejercicio)"),
@@ -131,20 +121,16 @@ export function inicio(ctx) {
       h("h3", `${camp.actual.tema} · ${camp.actual.titulo}`),
       camp.actual.objetivos.map((o) => h("div.objetivo", h("span", o.texto), barra(o.actual / o.meta), h("span.nota", `${o.actual}/${o.meta}`))),
       h("button.boton", { onclick: () => accion(ctx, `tema:${camp.actual.tema}`) }, "Continuar la campaña")),
-    h("div.rejilla-acciones",
-      h("button.accion", { onclick: () => iniciarSesion(ctx, "repaso") }, h("span.icono-grande", "🧠"), "Repaso", h("small", `${nVenc} pendientes`)),
-      h("button.accion", { onclick: () => iniciarSesion(ctx, "relampago") }, h("span.icono-grande", "⚡"), "Relámpago", h("small", "60 segundos")),
-      h("button.accion", { onclick: () => iniciarSesion(ctx, "tarjetas") }, h("span.icono-grande", "🧩"), "Tarjetas", h("small", "texto literal")),
-      h("button.accion", { onclick: () => iniciarSesion(ctx, "simulacro", { ejercicio: 0 }) }, h("span.icono-grande", "📝"), "Simulacro", h("small", "como el examen"))),
     pildora && h("div.tarjeta.pildora",
       h("h3", "💊 Píldora del día"),
       h("p.etiqueta", `${pildora.norma_nombre} · ${pildora.titulo}`),
       h("p", pildora.texto.length > 420 ? pildora.texto.slice(0, 420) + "…" : pildora.texto)),
-    tarjetaNovedades(ctx));
+    tarjetaNovedades(ctx),
+  ];
 }
 
 // Reformas recientes o a punto de entrar en vigor: suelen caer en el examen siguiente
-function tarjetaNovedades(ctx) {
+export function tarjetaNovedades(ctx) {
   const lista = (ctx.novedades || []).slice(0, 5);
   if (!lista.length) return null;
   const f = (d) => (d && d.length >= 8 ? `${d.slice(6, 8)}/${d.slice(4, 6)}/${d.slice(0, 4)}` : "");
@@ -163,7 +149,8 @@ export function estudiar(ctx) {
   const hayCasos = ctx.datos.preguntas.some((p) => p.caso && p.temas?.[ctx.convId]?.length);
   const ejercicios = (ctx.conv.ejercicios || []).map((e, i) => ({ ...e, i })).filter((e) => e.tipo === "test");
   return h("div",
-    h("h2", "Estudiar"),
+    h("h2", "📋 Estudiar en lista"),
+    h("button.boton.secundario.ancho", { onclick: () => ctx.ir("#estudiar") }, "🏙️ Volver a Gádir (los modos como edificios)"),
     h("div.tarjeta",
       h("h3", "Modos"),
       h("div.lista-modos",
@@ -378,6 +365,7 @@ export function misionesVista(ctx) {
       : m.accion && h("button.mini", { onclick: () => accion(ctx, m.accion) }, "Ir"));
   const capsReclamables = camp.capitulos.filter((c) => c.completado).map((c) => ({ ...c, completada: true, reclamada: Boolean(ctx.estado.misiones.reclamadas[c.id]) }));
   montar(cont,
+    escena("plaza"),
     h("h2", "Misiones"),
     h("div.tarjeta",
       h("h3", `⚔️ Campaña principal · ${camp.completados}/${camp.capitulos.length}`),
@@ -416,6 +404,7 @@ export function ligaVista(ctx) {
   const nReto = { v: 20 };
   const retos = Object.entries(ctx.estado.liga.retos || {});
   montar(cont,
+    escena("almenas"),
     h("h2", "Liga con amigos"),
     !ctx.estado.perfil.nombre && h("div.aviso.medio", "Ponte un nombre en Ajustes para que tus amigos te reconozcan."),
     h("div.tarjeta",
@@ -519,7 +508,9 @@ export function ajustesVista(ctx) {
       h("label", "Fecha del examen", h("input", { type: "date", value: p.fechaExamen, onchange: (e) => cambiar("fechaExamen", e.target.value) })),
       h("label", "Objetivo diario de preguntas", h("input", { type: "number", min: 5, max: 300, value: p.objetivoDiario, onchange: (e) => cambiar("objetivoDiario", +e.target.value || 30) })),
       h("label", "Apariencia", h("select", { onchange: (e) => { cambiar("tema", e.target.value); ctx.aplicarTema?.(e.target.value); } },
-        [["auto", "Automática (como el sistema)"], ["claro", "Clara"], ["oscuro", "Oscura"]].map(([v, t]) => h("option", { value: v, selected: (p.tema || "auto") === v }, t))))),
+        [["auto", "Automática (como el sistema)"], ["claro", "Clara"], ["oscuro", "Oscura"]].map(([v, t]) => h("option", { value: v, selected: (p.tema || "auto") === v }, t)))),
+      h("label.interruptor", h("input", { type: "checkbox", checked: p.franjaBioma !== false, onchange: (e) => cambiar("franjaBioma", e.target.checked) }),
+        " Paisaje del mundo sobre las preguntas (franja fina decorativa; el enunciado y las opciones siguen sobre fondo liso)")),
     h("div.tarjeta.formulario",
       h("h3", "🔔 Recordatorios"),
       Object.entries(TIPOS).map(([k, desc]) => h("label.interruptor", h("input", { type: "checkbox", checked: p.recordatorios[k] !== false,
@@ -823,7 +814,7 @@ export function encargoVista(ctx, [idCodificado] = []) {
 }
 
 // ---------- Cuenta atrás (tarjeta de inicio)
-function tarjetaCuentaAtras(ctx, stats) {
+export function tarjetaCuentaAtras(ctx, stats) {
   const fecha = ctx.estado.perfil.fechaExamen;
   if (!fecha) {
     return h("div.tarjeta.cuenta-atras", h("h3", "⏳ Cuenta atrás"),

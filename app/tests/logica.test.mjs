@@ -21,6 +21,7 @@ import * as Mz from "../js/mazmorra.js";
 import * as W from "../js/escritos.js";
 import * as H from "../js/herramientas.js";
 import * as G from "../js/guardado.js";
+import * as Mu from "../js/mundo.js";
 
 const aqui = dirname(fileURLToPath(import.meta.url));
 const leer = (f) => JSON.parse(readFileSync(join(aqui, "..", "datos-demo", f), "utf8"));
@@ -488,4 +489,112 @@ test("Guardar partida: estado del cofre, nombre del archivo, resumen y punto de 
   assert.equal(G.leerPuntoRestauracion(mem).estado.intentos.length, 25);
   G.borrarPuntoRestauracion(mem);
   assert.equal(G.leerPuntoRestauracion(mem), null);
+});
+
+// ---------- Gádir: el mundo
+const convsReales = (() => { try { return JSON.parse(readFileSync(join(aqui, "..", "datos", "convocatorias.json"), "utf8")).convocatorias; } catch { return null; } })();
+const statsVacias = (c, id) => M.estadisticasTemas({ conv: c, convId: id, items: datos.todos, estado: estadoInicial(), ahora: T0 });
+
+test("Mundo: cada bloque conocido tiene su región y los desconocidos se reparten por posición", () => {
+  assert.equal(Mu.regionDeBloque("procedimiento").clave, "rio");
+  assert.equal(Mu.regionDeBloque("empleo", 3).clave, "selva");
+  assert.equal(Mu.regionDeBloque("loquesea", 1).clave, "archipielago");
+  assert.equal(Mu.regionDeBloque("otro", 8).clave, "archipielago"); // da la vuelta a las 7 regiones
+  assert.equal(Mu.tipoDeTema("Contratos del Sector Público").clave, "recurso");
+  assert.equal(Mu.tipoDeTema("La Constitución Española de 1978").clave, "norma");
+  assert.equal(Mu.tipoDeTema("Tema sin pistas", Mu.REGIONES.rio).clave, "proceso"); // por defecto, el de la región
+  assert.equal(Mu.hashCodigo("E04"), Mu.hashCodigo("E04"));
+});
+
+test("Mundo: disposición con los bloques de la C2 (demo), sin tocar el progreso", () => {
+  const st = statsVacias(conv, convId);
+  const d = Mu.disposicion(R.bloquesDe(conv), st);
+  assert.equal(d.regiones.length, 7);
+  assert.deepEqual(d.regiones.map((r) => r.clave), ["cordillera", "archipielago", "valle", "selva", "rio", "puerto", "cuevas"]); // el orden es el del temario
+  const codigos = d.regiones.flatMap((r) => r.enclaves.map((e) => e.codigo));
+  assert.equal(new Set(codigos).size, codigos.length);                 // ningún tema repetido
+  assert.equal(codigos.length, Object.keys(st).length);                // y ninguno perdido
+  const e = d.regiones[0].enclaves[0];
+  assert.deepEqual([e.fila, e.col], [0, 0]);
+  assert.ok(e.dy >= -6 && e.dy <= 6);
+  assert.equal(e.estado.niebla, "inexplorado");
+  assert.equal(e.estado.luz.clase, "sin");
+  assert.equal(e.estado.etapa, 0);
+});
+
+test("Mundo: disposición con los bloques de la C1 general de Cádiz y de la Diputación (si están construidos)", { skip: !convsReales }, () => {
+  for (const id of ["c1_general_cadiz", "dipucadiz_aux_44"]) {
+    const c = convsReales[id];
+    const d = Mu.disposicion(R.bloquesDe(c), M.estadisticasTemas({ conv: c, convId: id, items: [], estado: estadoInicial(), ahora: T0 }));
+    assert.equal(d.regiones.length, 7, id);
+    assert.equal(d.regiones.find((r) => r.clave === "rio").bloqueId, "procedimiento");
+    assert.equal(d.enclaves, M.temasDeConvocatoria(c).length, id);
+  }
+});
+
+test("Mundo: un tema sin bloque va a los Claros del Camino y una convocatoria sin bloques también tiene mundo", () => {
+  const st = statsVacias(conv, convId);
+  const parcial = R.bloquesDe(conv).slice(0, 2);
+  const d = Mu.disposicion(parcial, st);
+  const claro = d.regiones.find((r) => r.clave === "claro");
+  assert.ok(claro && claro.bloqueId === null && claro.enclaves.length > 0);
+  assert.equal(d.enclaves, Object.keys(st).length);
+  assert.equal(Mu.regionDeTema(parcial, claro.enclaves[0].codigo), null);
+  const sinBloques = { ...conv, bloques: undefined };
+  const d2 = Mu.disposicion(R.bloquesDe(sinBloques), st);
+  assert.equal(d2.regiones.length, 2);                                  // comunes y específicas
+  assert.notEqual(d2.regiones[0].clave, d2.regiones[1].clave);
+});
+
+test("Mundo: niebla = cobertura, edificio = maestría, farolillo = retención", () => {
+  const estado = estadoInicial();
+  const p = datos.preguntas.filter((x) => x.temas[convId].includes("E03"));
+  for (let i = 0; i < 20; i++) S.responder(estado, p[i % p.length], { letra: p[i % p.length].correcta, modo: "tema", convId, ahora: T0 + i * 1000 });
+  const st = M.estadisticasTemas({ conv, convId, items: datos.todos, estado, ahora: T0 + 60000 });
+  const v = Mu.estadoVisual(st.E03);
+  assert.notEqual(v.niebla, "inexplorado");
+  assert.ok(v.etapa >= 1 && v.nivel === `n${v.etapa}`);
+  assert.equal(v.luz.clase, "encendida");                               // acabas de repasarlo
+  assert.ok(Mu.estadoVisual({ ...st.E03, vistos: 3, total: 3, ret: 0.5 }).luz.clase === "tenue");
+  assert.ok(Mu.estadoVisual({ ...st.E03, ret: 0.1 }).luz.clase === "apagada");
+  assert.ok([44, 52, 60].includes(v.tam));
+  assert.equal(Mu.estadoVisual({ ...st.E03, peso: 3 }).tam, 60);
+  const e = Mu.disposicion(R.bloquesDe(conv), st).regiones.flatMap((r) => r.enclaves).find((x) => x.codigo === "E03");
+  const etiqueta = Mu.etiquetaEnclave(e, "Río de las Esclusas");
+  assert.ok(etiqueta.startsWith("E03,") && etiqueta.includes("Niebla") && etiqueta.includes("Farolillo") && etiqueta.includes("Río de las Esclusas"));
+});
+
+test("Mundo: Gádir ofrece todos los modos de estudio de siempre y la franja respeta los exámenes", () => {
+  const ejercicios = conv.ejercicios.map((e, i) => ({ ...e, i })).filter((e) => e.tipo === "test");
+  const acciones = Mu.edificios({ ejercicios, hayCasos: true }).map((x) => x.accion);
+  for (const a of ["sesion:repaso", "sesion:falladas", "sesion:seguros", "ir:#mapa", "ir:#duelo", "ir:#grimorio", "ir:#scriptorium", "ir:#inspector",
+    "sesion:tarjetas", "sesion:relampago", "sesion:practico", "ir:#audio", "ir:#papel", "simulacro:0"]) assert.ok(acciones.includes(a), a);
+  assert.ok(!Mu.edificios({ ejercicios }).some((x) => x.accion === "sesion:practico"));   // sin casos no hay Sala del Caso
+  assert.ok(Mu.edificios({ ejercicios }).every((x) => x.modo && x.nombre && Mu.ZONAS.includes(x.zona)));
+  assert.ok(Mu.hayFranja("tema") && Mu.hayFranja("mazmorra") && Mu.hayFranja("bloque"));
+  for (const m of ["simulacro", "jefe", "relampago", "reto", "practico"]) assert.ok(!Mu.hayFranja(m), m);
+  assert.ok(!Mu.hayFranja("tema", { franjaBioma: false }));
+  assert.equal(Mu.destinoContinuar({ vencidos: 3, tema: "E01" }).tipo, "repaso");
+  assert.equal(Mu.destinoContinuar({ tema: "E01" }).tema, "E01");
+  assert.equal(Mu.destinoContinuar({ sinPisar: ["C02"] }).tema, "C02");
+});
+
+test("Mundo: un solo camino serpenteante y continuo entre regiones, con tramos hechos y pendientes", () => {
+  const st = statsVacias(conv, convId);
+  const d = Mu.disposicion(R.bloquesDe(conv), st);
+  const r0 = d.regiones[0];
+  assert.equal(r0.enclaves[0].colV, 0);
+  const grande = d.regiones.find((r) => r.enclaves.length > 4);
+  assert.equal(grande.enclaves[4].colV, 3);                              // la segunda fila va de derecha a izquierda (serpenteo)
+  const a = Mu.trazarCamino(r0.enclaves, { entradaX: null });
+  assert.equal(a.tramos.length, r0.enclaves.length);                     // n-1 entre enclaves + la salida
+  assert.ok(a.tramos.every((t) => /^M[\d. -]+ C/.test(t.d) && !t.hecho));
+  const b = Mu.trazarCamino(d.regiones[1].enclaves, { entradaX: a.salidaX });
+  assert.ok(b.tramos[0].d.startsWith(`M${a.salidaX} 0 `));              // la entrada de una región continúa donde salió la anterior
+  const hecho = r0.enclaves.map((e, i) => (i === 1 ? { ...e, vistos: 3 } : e));
+  assert.deepEqual(Mu.trazarCamino(hecho).tramos.map((t) => t.hecho).slice(0, 2), [true, false]);
+  assert.equal(Mu.trazarCamino([]).tramos.length, 0);
+  const lug = Mu.lugares(Mu.edificios({ ejercicios: [{ i: 0, id: 1, preguntas: 50, minutos: 60 }] }));
+  for (const x of ["gadir", "pozo", "campanario", "mosaico", "cofre", "tablon", "muralla", "atalaya"]) assert.ok(lug.some((l) => l.id === x), x);
+  assert.ok(lug.some((l) => l.id.startsWith("coliseo")));
 });

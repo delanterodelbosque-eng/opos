@@ -74,6 +74,26 @@ class Prueba:
             await self.pg.wait_for_timeout(300)
 
 
+JS_CONTRASTE = """() => {
+  const parse = c => { const m = c.match(/rgba?\\(([^)]+)\\)/); if (!m) return null; const p = m[1].split(/[ ,\\/]+/).map(Number); return {r: p[0], g: p[1], b: p[2], a: p[3] ?? 1}; };
+  const lum = ({r, g, b}) => { const f = v => { v /= 255; return v <= .03928 ? v / 12.92 : Math.pow((v + .055) / 1.055, 2.4); }; return .2126 * f(r) + .7152 * f(g) + .0722 * f(b); };
+  const sels = ['.region-titulo', '.region-sub', '.enc-chip', '.portal', '.lugar strong', '.lugar small', '.edif-modo', '.edif-nombre', '.edif-desc', '.zona > h3', '.hoy-info', '.franja-lugar'];
+  const malos = [];
+  for (const sel of sels) for (const el of document.querySelectorAll(sel)) {
+    const fg = parse(getComputedStyle(el).color); let bg = null, n = el;
+    while (n) { const c = parse(getComputedStyle(n).backgroundColor); if (c && c.a > .95) { bg = c; break; } n = n.parentElement; }
+    if (!fg || !bg) continue;
+    const a = lum(fg), b = lum(bg), r = (Math.max(a, b) + .05) / (Math.min(a, b) + .05);
+    if (r < 4.5) malos.push(sel + ' ' + r.toFixed(2));
+  }
+  return [...new Set(malos)];
+}"""
+
+
+async def contrastes(t: Prueba) -> list:
+    return await t.pg.evaluate(JS_CONTRASTE)
+
+
 async def recorrido(t: Prueba):
     await t.ir("inicio")
     t.comprobar("¿Qué oposición preparas?" in await t.texto(), "la primera vez pide elegir oposición (C1/C2)")
@@ -91,6 +111,72 @@ async def recorrido(t: Prueba):
     t.comprobar("C2" in await t.pg.inner_text(".barra-superior .marca"), "la cabecera muestra la oposición elegida")
     t.comprobar("Cargando" not in await t.texto(), "la app arranca y carga el banco")
     await t.foto("01_inicio")
+    malos = await contrastes(t)
+    t.comprobar(not malos, f"contraste de los textos del mundo >= 4,5:1 en claro {malos[:3]}")
+
+    # Mundo: el inicio es el mapa de regiones; cada tema es un enclave (botón real con nombre accesible)
+    regiones = await t.pg.query_selector_all("section.region[data-region]:not(.plaza)")
+    enclaves = await t.pg.query_selector_all("button.enclave")
+    t.comprobar(len(regiones) == 7 and len(enclaves) >= 10, "el inicio es el mapa del mundo: 7 regiones con un enclave por tema")
+    t.comprobar(await t.pg.evaluate("[...document.querySelectorAll('button.enclave')].every(b => /Niebla/.test(b.getAttribute('aria-label') || '') && b.getAttribute('aria-label').startsWith(b.querySelector('.enc-chip').textContent.trim()))"),
+                "cada enclave tiene nombre accesible con tema, niebla y estado")
+    t.comprobar(await t.pg.evaluate("[...document.querySelectorAll('button.enclave, .chip-region, .lugar, .portal, .continuar, .hoy-info')].every(b => { const r = b.getBoundingClientRect(); return r.width >= 44 && r.height >= 44; })"),
+                "enclaves, chips, lugares, portales y la pieza Hoy miden al menos 44 px")
+    t.comprobar(await t.pg.evaluate("document.querySelector('button.lugar:nth-child(2)').getBoundingClientRect().bottom") < 780,
+                "a 390x844 se ve ya el principio del mundo (Continuar y el Campamento) sin bajar")
+    await t.pg.set_viewport_size({"width": 360, "height": 740})
+    t.comprobar(await t.pg.evaluate("document.documentElement.scrollWidth <= document.documentElement.clientWidth"), "el mapa no desborda a 360 px")
+    await t.pg.set_viewport_size({"width": 390, "height": 844})
+    t.comprobar(await t.pg.evaluate("document.documentElement.scrollWidth <= document.documentElement.clientWidth"), "el mapa no hace scroll horizontal")
+    t.comprobar(await t.pg.evaluate("[...document.querySelectorAll('main svg')].every(s => s.getAttribute('aria-hidden') === 'true' || s.closest('[aria-hidden=true]'))"), "los SVG del mundo son decorativos (aria-hidden)")
+    t.comprobar(await t.pg.evaluate("document.querySelectorAll('main svg *').length") < 1000, "el mapa es ligero (pocos nodos SVG)")
+    t.comprobar(await t.pg.query_selector("button.lugar:has-text('Pozo')") is not None and await t.pg.query_selector("button.continuar") is not None,
+                "el inicio mantiene Continuar y los lugares del Campamento (repaso, relámpago, tarjetas, simulacro)")
+    t.comprobar(await t.pg.locator("button.lugar").count() >= 8 and await t.pg.query_selector("button.lugar:has-text('Tablón')") is not None
+                and await t.pg.query_selector("button.lugar:has-text('Muralla')") is not None and await t.pg.query_selector("button.lugar:has-text('Cofre')") is not None,
+                "Gádir, Tablón, Muralla, Atlas y Cofre son lugares pulsables del mapa")
+    t.comprobar(await t.pg.evaluate("document.querySelectorAll('.camino-pendiente, .camino-hecho').length") >= 7, "un camino curvo recorre el mapa")
+    await t.pg.click("button.hoy-info")
+    await t.pg.wait_for_timeout(200)
+    t.comprobar(await t.pg.query_selector(".hoja h3:has-text('Tu día')") is not None, "la pieza Hoy abre la hoja «Tu día»")
+    await t.pg.keyboard.press("Escape")
+    await t.pg.click("button.lugar:has-text('Tablón')")
+    await t.pg.wait_for_timeout(300)
+    t.comprobar((await t.pg.evaluate("location.hash")) == "#misiones", "el Tablón del mapa lleva a las misiones")
+    await t.ir("inicio")
+    await t.pg.click(".chip-region[aria-label*='Río']")
+    await t.pg.wait_for_timeout(500)
+    t.comprobar(await t.pg.evaluate("document.querySelector('section.region[data-region=rio]').getBoundingClientRect().top < 400"), "los chips llevan a su región")
+    # Hoja del enclave: estudiar el tema a 2 toques (enclave -> acción), con franja de bioma en la sesión
+    await t.pg.click("button.enclave:not(.inexplorado) >> nth=0") if await t.pg.query_selector("button.enclave:not(.inexplorado)") else await t.pg.click("button.enclave >> nth=0")
+    await t.pg.wait_for_timeout(250)
+    t.comprobar(await t.pg.query_selector(".hoja[role=dialog] h3") is not None and await t.pg.query_selector(".hoja button:has-text('Estudiar el tema')") is not None,
+                "pulsar un enclave abre su hoja con las acciones del tema")
+    await t.foto("01b_hoja_enclave")
+    await t.pg.keyboard.press("Escape")
+    t.comprobar(await t.pg.query_selector(".hoja") is None, "Escape cierra la hoja")
+    await t.pg.click("button.enclave:has-text('E03')") if await t.pg.query_selector("button.enclave:has-text('E03')") else await t.pg.click("button.enclave >> nth=-1")
+    await t.pg.click(".hoja button:has-text('Estudiar el tema')")
+    await t.pg.wait_for_timeout(300)
+    t.comprobar((await t.pg.evaluate("location.hash")) == "#sesion" and await t.pg.evaluate("document.querySelector('.franja-bioma')?.getAttribute('aria-hidden')") == "true",
+                "la sesión por tema lleva su franja de bioma decorativa")
+    t.comprobar(await t.pg.evaluate("!document.querySelector('.franja-bioma').closest('.tarjeta.pregunta') && !document.querySelector('.tarjeta.pregunta .franja-bioma')"),
+                "la franja queda fuera de la tarjeta de la pregunta")
+    await t.foto("01c_sesion_franja")
+    await t.pg.click("button[aria-label='Salir']")
+    await t.pg.wait_for_timeout(200)
+    await t.aceptar_modal()
+
+    # Gádir: los modos como edificios, cada uno con su nombre de siempre; la lista sigue disponible
+    await t.ir("estudiar")
+    t.comprobar(await t.pg.locator("button.edificio").count() >= 10, "Gádir muestra los modos como edificios")
+    t.comprobar("Duelo de gemelos" in await t.texto() and "Grimorio" in await t.texto() and "Scriptorium" in await t.texto(), "cada edificio conserva el nombre de siempre del modo")
+    t.comprobar(await t.pg.evaluate("document.documentElement.scrollWidth <= document.documentElement.clientWidth"), "Gádir no hace scroll horizontal")
+    await t.foto("01d_gadir")
+    await t.pg.click("button:has-text('Ver todo en lista')")
+    await t.pg.wait_for_timeout(300)
+    t.comprobar(await t.pg.query_selector("button.boton-tema") is not None and "Mazmorra" in await t.texto(), "la lista de modos y temas sigue disponible")
+    await t.foto("01e_lista")
 
     await t.ir("ajustes")
     await t.pg.fill("input[maxlength='24']", "Prueba E2E")
@@ -108,7 +194,7 @@ async def recorrido(t: Prueba):
     t.comprobar(await t.pg.evaluate("__ctx.datos.preguntas.length") == antes + 1, "el banco privado se carga desde Ajustes")
     await t.foto("02_ajustes")
 
-    await t.ir("estudiar")
+    await t.ir("lista")
     await t.foto("03_estudiar")
     tema = await t.pg.query_selector("button.boton-tema")
     t.comprobar(tema is not None, "hay temas para estudiar")
@@ -135,11 +221,13 @@ async def recorrido(t: Prueba):
         await t.foto("05_resultado")
 
     # Mazmorra: tema completo por salas; el progreso se guarda y se retoma
-    await t.ir("estudiar")
+    await t.ir("lista")
     mz = await t.pg.query_selector("button.mini.mazmorra")
     t.comprobar(mz is not None, "cada tema ofrece su mazmorra")
     if mz:
         await mz.click()
+        await t.pg.wait_for_timeout(300)
+        await t.pg.click("button.boton:has-text('Entrar')")   # la mazmorra tiene pantalla de entrada
         await t.pg.wait_for_timeout(300)
         t.comprobar("Sala 1/" in await t.texto(), "la mazmorra empieza en la sala 1")
         for _ in range(12):
@@ -161,7 +249,7 @@ async def recorrido(t: Prueba):
     t.comprobar(await t.pg.query_selector("button.casilla:not(.inexplorado)") is not None, "lo practicado despeja la niebla")
     await t.foto("05c_mapa_niebla")
     await t.ir("estudiar")
-    t.comprobar("Errores seguros" in await t.texto(), "estudiar ofrece el modo de errores seguros")
+    t.comprobar("Errores seguros" in await t.texto(), "Gádir ofrece el modo de errores seguros")
 
     # Scriptorium (prueba escrita): runa de un tema escrita de memoria y corregida contra su esqueleto
     await t.ir("scriptorium")
@@ -221,11 +309,12 @@ async def recorrido(t: Prueba):
     t.comprobar(await t.pg.evaluate("document.getElementById('boton-guardar').classList.contains('ok')"), "el cofre del HUD se pone en verde")
 
     await t.ir("inicio")
-    simu = await t.pg.query_selector("button.accion:has-text('Simulacro')")
-    t.comprobar(simu is not None, "inicio ofrece simulacro")
+    simu = await t.pg.query_selector("button.lugar:has-text('Coliseo')")
+    t.comprobar(simu is not None, "el Campamento del inicio ofrece el simulacro (Coliseo)")
     if simu:
         await simu.click()
         await t.pg.wait_for_timeout(300)
+        t.comprobar(await t.pg.query_selector(".franja-bioma") is None, "el simulacro no lleva franja de paisaje (condiciones de examen)")
         for i in range(120):
             if not await t.responder(i % 3):
                 break
@@ -243,7 +332,7 @@ async def recorrido(t: Prueba):
         await t.foto(f"{i:02d}_{ruta}")
 
     await t.ir("estudiar")
-    tarjetas = await t.pg.query_selector("button.modo:has-text('Tarjetas')")
+    tarjetas = await t.pg.query_selector("button.edificio:has-text('Tarjetas')")
     if tarjetas:
         await tarjetas.click()
         await t.pg.wait_for_timeout(300)
@@ -275,6 +364,12 @@ async def recorrido(t: Prueba):
     await t.pg.select_option("select:has(option[value='oscuro'])", "oscuro")
     t.comprobar(await t.pg.evaluate("document.documentElement.dataset.tema") == "oscuro", "el tema oscuro se aplica")
     await t.foto("14_ajustes_oscuro")
+    for ruta, nombre in (("inicio", "14b_inicio_oscuro"), ("estudiar", "14c_gadir_oscuro")):
+        await t.ir(ruta)
+        await t.foto(nombre)
+        malos = await contrastes(t)
+        t.comprobar(not malos, f"contraste de los textos del mundo >= 4,5:1 en oscuro ({ruta}) {malos[:3]}")
+    await t.ir("ajustes")
     await t.pg.select_option("select:has(option[value='oscuro'])", "auto")
 
     estado = await t.pg.evaluate("({xp: __ctx.estado.xp.total, intentos: __ctx.estado.intentos.length})")

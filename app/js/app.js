@@ -10,6 +10,7 @@ import { audioVista } from "./audio.js";
 import { convocatoriaActiva } from "./oposicion.js";
 import { papelVista } from "./papel.js";
 import * as G from "./guardado.js";
+import * as MV from "./mundovista.js";
 
 const ctx = {
   estado: cargar(),
@@ -85,7 +86,7 @@ async function cargarDatos() {
 }
 
 const RUTAS = {
-  inicio: V.inicio, estudiar: V.estudiar, ramas: V.ramasVista, misiones: V.misionesVista, liga: V.ligaVista,
+  inicio: MV.inicioMundo, estudiar: MV.gadirVista, lista: V.estudiar, ramas: V.ramasVista, misiones: V.misionesVista, liga: V.ligaVista,
   stats: V.statsVista, ajustes: V.ajustesVista, sesion: J.sesionVista, resultado: J.resultadoVista,
   audio: audioVista, papel: papelVista, elegir: V.elegirVista, mazmorra: V.mazmorraVista, mapa: V.mapaVista, guardar: V.cofreVista, scriptorium: V.scriptoriumVista, inspector: V.inspectorVista, duelo: V.dueloVista, grimorio: V.grimorioVista, tribunal: V.tribunalVista, runas: V.runasVista, encargo: V.encargoVista,
 };
@@ -94,7 +95,7 @@ function render() {
   let [ruta, ...params] = (location.hash.replace(/^#\/?/, "") || "inicio").split("/");
   // Primera vez: elegir oposición (C1 o C2) antes de nada
   if (!ctx.estado.perfil.grupo && ruta !== "elegir") ruta = "elegir";
-  const vista = RUTAS[ruta] || V.inicio;
+  const vista = RUTAS[ruta] || MV.inicioMundo;
   const main = document.getElementById("vista");
   try {
     montar(main, vista(ctx, params));
@@ -105,7 +106,9 @@ function render() {
   }
   document.body.classList.toggle("eligiendo", ruta === "elegir");
   document.body.dataset.ruta = RUTAS[ruta] ? ruta : "inicio";
-  for (const a of document.querySelectorAll("nav a")) a.classList.toggle("activa", a.getAttribute("href") === `#${ruta}`);
+  // «lista» y «mapa» (niebla) cuelgan de Gádir en el menú
+  const enMenu = ruta === "lista" || ruta === "mapa" ? "estudiar" : ruta;
+  for (const a of document.querySelectorAll("nav a")) a.classList.toggle("activa", a.getAttribute("href") === `#${enMenu}`);
   V.cabecera(ctx);
   window.scrollTo(0, 0);
 }

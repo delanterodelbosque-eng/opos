@@ -24,6 +24,16 @@ export function h(selector, attrs, ...hijos) {
   return el;
 }
 
+// Igual que h() pero para SVG (createElementNS). Los atributos se ponen tal cual: sv("rect", { x: 1, class: "pz-sil" })
+const NS_SVG = "http://www.w3.org/2000/svg";
+export function sv(tag, attrs, ...hijos) {
+  if (attrs == null || typeof attrs !== "object" || attrs instanceof Node || Array.isArray(attrs)) { hijos.unshift(attrs); attrs = {}; }
+  const el = document.createElementNS(NS_SVG, tag);
+  for (const [k, v] of Object.entries(attrs)) if (v != null && v !== false) el.setAttribute(k, v === true ? "" : v);
+  for (const c of hijos.flat(Infinity)) if (c != null && c !== false) el.append(c instanceof Node ? c : document.createTextNode(String(c)));
+  return el;
+}
+
 function anadir(el, hijos) {
   for (const c of hijos.flat(Infinity)) {
     if (c == null || c === false) continue;

@@ -46,3 +46,43 @@ Todos admiten texto blanco (≥ 4,5:1). Una sección nueva = una línea en la ca
 5. Ley y enunciados sobre fondo liso. El artículo literal va en serif (`.articulo-texto`).
 6. Sin imágenes ni fuentes externas (la app funciona sin conexión): emoji, CSS y SVG en línea.
 7. Si cambias CSS o JS, sube `VERSION` en `sw.js`.
+
+## El mundo de Gádir
+Estudiar es recorrer un reino: el mapa es la navegación y el paisaje es tu progreso. No cambia qué se pregunta ni cómo se puntúa.
+Lógica pura en `js/mundo.js` (con test), dibujos SVG en `js/paisaje.js`, vistas en `js/mundovista.js`, estilos en la capa «Gádir» del final de `css/app.css`.
+
+### Rutas y menú
+`#inicio` = Mundo (mapa) · `#estudiar` = Gádir (modos como edificios) · `#lista` = la lista de modos y temas de siempre · `#ramas` = Atlas · `#misiones` = Tablón · `#liga` = Muralla. Cada hueco del menú lleva `aria-label` con nombre del mundo + función.
+
+### Regiones (un bloque = una región; clave de bloque conocida o, si no, por posición)
+| Región | Bloque | Bioma | `--r-acento` |
+|---|---|---|---|
+| Cordillera de los Cimientos | constitucional | montaña | `#3f5a99` |
+| Archipiélago de los Niveles | territorial | islas y faros | `#0b7f8c` |
+| Valle de la Convivencia | ciudadania | pradera | `#2f7d32` |
+| Río de las Esclusas | procedimiento | río | `#1d5fbf` |
+| Puerto de las Salinas | gestion_local | puerto y salinas | `#b0491f` |
+| Selva del Escalafón | empleo | jungla | `#1b6b3f` |
+| Cuevas de Cristal | documentacion | cristales | `#7c3aed` |
+Además: Claros del Camino (temas sin bloque), Campamento y Gádir (neutras). Todos los acentos admiten texto blanco ≥ 4,5:1. Cada `[data-region]` define `--r-cielo/suelo/sil/tierra/luz/acento`; el oscuro solo cambia las paletas `--<región>-*`.
+
+### Qué significa lo que ves (enclave = tema)
+- **Niebla** (nubes sobre el enclave) = preguntas vistas: sin explorar, niebla, bruma, despejado.
+- **Edificio** = maestría n0-n5: estaca, tienda, casa, casa con bandera, torre, faro dorado. Más flores cuanto más nivel.
+- **Farolillo** (esquina) = retención: encendido, tenue, apagado, ninguno si no hay nada visto.
+- **Tamaño** 44-60 px = peso del tema en el examen. **Adorno** emoji = tipo de lugar por palabras del título (pico, casa consistorial, esclusa, almacén, árbol, cristal).
+- Región con todos los temas a nivel 3 o más: borde dorado y «región dominada». Portal del guardián = Jefe del bloque.
+- Nada depende solo del color: forma, nube y texto en el `aria-label`.
+
+### Componentes
+`.mundo` (inicio) · `.tarjeta.hoy` (Continuar, objetivo, Luna de la Prueba = cuenta atrás, avisos) · `.chips-region` (sticky, 44 px) · `.region` + `.region-cab` + `.enclaves` + `button.enclave` · `.portal` · `.rejilla-objetos` / `.objeto` (Campamento: Pozo, Campanario, Mosaico, Coliseo) · `.hoja` (panel inferior con foco atrapado, Escape y retorno de foco) · `.edificio` (Gádir, símbolos `<use>`) · `.franja-bioma` (sesión).
+Franja de bioma: solo en estudio por tema, bloque o mazmorra; nunca en simulacro, jefe, relámpago, Scriptorium ni Tribunal. Decorativa (`aria-hidden`), fuera de la tarjeta de pregunta, sin animación. Se apaga en Ajustes (`perfil.franjaBioma`, ausente = activa).
+
+### Segunda pasada: el mapa continuo
+- **El inicio es un solo mapa vertical**, no una pila de tarjetas. Arriba, la pieza flotante «Hoy» (sticky): botón Continuar (pozo con repasos pendientes, si no campaña, si no primer tema sin pisar) con la cuenta atrás («Luna de la Prueba»), y un botón 🎯 que abre la hoja «Tu día» (objetivo, avisos, campaña, estimación, píldora, novedades, enlace a la lista).
+- **Plaza de entrada** (Gádir y el Campamento): lugares pulsables Gádir, Pozo, Campanario, Mosaico, Coliseo, Cofre, Tablón, Muralla y Atlas, cada uno con su silueta y su nombre de siempre debajo. Siguen en la barra inferior y el 💾 sigue en el HUD.
+- **Regiones fundidas**: sin borde ni tarjeta; el fondo baja desde el color de la región anterior (`--prev`) con horizonte del bioma y textura de puntos. El nombre es un estandarte. El guardián (Jefe del bloque) es una pastilla compacta junto al último enclave.
+- **Un solo camino** (`mundo.trazarCamino`): curvas de Bézier que serpentean (filas alternas de izquierda a derecha y al revés, `colV`), continuas entre regiones; tramo recorrido = dorado y sólido, pendiente = a puntos. El orden de foco sigue el camino.
+- **Enclaves por bioma**: `<symbol>` de terreno por región (picos nevados, isla con palmera, trigal, compuertas, salinas y barca, árbol con lianas, cristales) y de edificio por maestría (estaca, tienda, casa, casa con bandera, torre, faro dorado). La niebla son bandas de bruma a ras de suelo con la silueta visible; sin explorar = gris.
+- **Gádir**: 16 siluetas propias (pozo con cubo, fragua con yunque y chispa, balanza, catalejo, espejos, torre con libro, escribanía con pluma, garita con lupa, mosaico, campanario con rayo, caracola, coliseo con arcos, maletín del caso, mesa de pergamino, observatorio, engranaje), en barrios con cartel y calle empedrada. Tablón y Muralla llevan escena de cabecera (plaza, almenas); su contenido sigue sobre fondo liso.
+- Contraste comprobado por el e2e (≥ 4,5:1 en etiquetas) en claro y oscuro; capturas `14b_inicio_oscuro` y `14c_gadir_oscuro`.
