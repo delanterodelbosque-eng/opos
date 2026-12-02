@@ -112,6 +112,23 @@ async def recorrido(t: Prueba):
     await t.pg.click("button.tarjeta-partida.aventura")
     await t.pg.wait_for_timeout(300)
     t.comprobar(await t.pg.evaluate("__ctx.estado.perfil.modoPartida") == "aventura", "Aventura queda elegido")
+    # Tutorial de la primera vez: pasos sobre el mapa señalando cada pieza; se recorre entero
+    await t.pg.wait_for_timeout(700)
+    t.comprobar("Bienvenido/a a Gádir" in (await t.pg.inner_text("[role=dialog]") if await t.pg.query_selector("[role=dialog]") else ""), "la primera vez arranca el tutorial")
+    await t.foto("00e_tutorial")
+    pasos_vistos = 1
+    for _ in range(12):
+        siguiente = await t.pg.query_selector("[role=dialog] button:has-text('Siguiente')")
+        if not siguiente:
+            break
+        await siguiente.click()
+        await t.pg.wait_for_timeout(150)
+        pasos_vistos += 1
+        if pasos_vistos == 3:
+            t.comprobar(await t.pg.query_selector(".tuto-foco") is not None, "el tutorial señala la pieza de la que habla")
+    await t.pg.click("[role=dialog] button:has-text('Empezar')")
+    t.comprobar(pasos_vistos >= 6 and await t.pg.query_selector("[role=dialog]") is None and await t.pg.evaluate("__ctx.estado.perfil.tutorialVisto") is True,
+                "el tutorial se recorre entero y no vuelve a salir")
     await t.ir("estudiar")
     abiertos = await t.pg.evaluate("[...document.querySelectorAll('.edificio:not(.en-obras) .edif-modo')].map(e => e.textContent)")
     t.comprobar("Repaso espaciado" in abiertos and "Scriptorium" in abiertos and "Grimorio" not in abiertos,

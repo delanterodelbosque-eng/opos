@@ -14,6 +14,7 @@ import * as MV from "./mundovista.js";
 import * as P from "./progresion.js";
 import * as D from "./dominio.js";
 import * as PV from "./progresovista.js";
+import * as T from "./tutorial.js";
 import { erroresSeguros } from "./sesion.js";
 import { bloquesDe } from "./rpg.js";
 
@@ -141,6 +142,8 @@ function render() {
   V.cabecera(ctx);
   window.scrollTo(0, 0);
   // Ceremonia de apertura: solo fuera de las sesiones (al volver al mapa, a Gádir, al Atlas o al ver el resultado)
+  // Tutorial de la primera vez (sobre el mapa); mientras, sin ceremonias
+  if (ruta === "inicio" && T.debeMostrarse(ctx.estado.perfil)) { setTimeout(() => T.iniciarTutorial(ctx), 250); return; }
   if (["inicio", "estudiar", "ramas", "resultado", "lista"].includes(ruta)) {
     const nuevas = ctx.revisarAperturas();
     if (nuevas.length) PV.ceremonia(ctx, nuevas);

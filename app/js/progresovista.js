@@ -6,6 +6,10 @@ import { bloquesDe } from "./rpg.js";
 import * as P from "./progresion.js";
 import * as D from "./dominio.js";
 import * as M from "./mundo.js";
+import * as C from "./consejos.js";
+import { reclamar } from "./misiones.js";
+import { sumarXP } from "./estado.js";
+import { hoyClave } from "./util.js";
 import { iconoEdificio, spriteEdificios } from "./paisaje.js";
 
 const bloquesIds = (ctx) => bloquesDe(ctx.conv).map((b) => b.id);
@@ -127,6 +131,7 @@ export function ajusteModo(ctx) {
       toast(m === "libre" ? "Modo Libre: todo abierto" : `Modo Aventura${nuevas.length ? `: se te reconocen ${nuevas.length} lugares` : ""}`, "exito");
       ctx.ir("#ajustes");
     } }, m === "aventura" ? "🗺️ Aventura" : "🔓 Libre"))),
+    h("button.enlace-boton", { onclick: () => { ctx.estado.perfil.tutorialVisto = false; ctx.guardar(); ctx.ir("#inicio"); } }, "🎓 Ver otra vez el tutorial"),
     h("p.nota", modo === "libre" ? "Todo abierto. Si pasas a Aventura se te reconoce lo que ya sabes." :
       `Los modos se abren al saber más (${abiertos} lugar${abiertos === 1 ? "" : "es"} ganado${abiertos === 1 ? "" : "s"}). Temas, bloques, Scriptorium y repaso están siempre abiertos.${recta ? " Recta final (≤ 45 días para el examen): todo abierto." : ""}`));
 }
@@ -224,10 +229,81 @@ export function arbolTarjeta(ctx) {
       h("div", h("strong", pct(gl.cobertura)), h("small", "visto"))),
     h("p.nota", "Cada hoja es un tema: su color es cuánto acertarías hoy (baja con los días si no repasas y sube al repasar). 🌸 = aguanta más de 3 semanas; 🌸🌸 = más de 3 meses. Las hojas ocres se están marchitando. Pesa más lo que más cae en los exámenes oficiales."),
     gl.ganancia > 0.005 && h("button.aviso", { onclick: () => iniciarSesion(ctx, "repaso") }, `🪣 Si limpias el Pozo hoy, tu árbol sube ${pct(gl.ganancia)}`),
+    tarjetaRiego(ctx, { compacta: true }),
     cont, detalle,
+    cronicaSvg(ctx, arb),
     bt && bt.altos.n >= 20 && h("p.nota", `🎯 Fiabilidad: cuando el árbol te daba ≥ 70 % de acierto, acertaste el ${pct(bt.altos.acierto)} (${bt.altos.n} respuestas).`),
     h("details", h("summary", "Ver como tabla"),
       h("table.arbol-tabla", h("thead", h("tr", ["Tema", "Hoy", "+7 d", "+30 d", "Solidez", "Visto"].map((t) => h("th", t)))),
         h("tbody", arb.hojas.map((x) => h("tr", h("td", h("button.enlace-boton", { onclick: () => elegir(x) }, x.codigo)), h("td", pct(x.dominio)), h("td", pct(x.proy[7])), h("td", pct(x.proy[30])),
           h("td", solidezTxt(x)), h("td", pct(x.cobertura))))))));
+}
+
+// ---------- Riego de la mañana: rescatar los temas que se marchitan
+export const XP_RIEGO = 40;
+export function tarjetaRiego(ctx, { compacta = false } = {}) {
+  const { arb } = ctx.progreso();
+  const antes = JSON.stringify(ctx.estado.riego?.[ctx.convId] || null);
+  const r = C.riego(ctx.estado, arb, ctx.convId, ctx.datos.todos);
+  C.fijarRiego(ctx.estado, ctx.convId, r);
+  if (JSON.stringify(ctx.estado.riego?.[ctx.convId] || null) !== antes) ctx.guardar();
+  const regar = () => { cerrarHoja(false); iniciarSesion(ctx, "tema", { temas: r.temas, n: C.RIEGO_PREGUNTAS, titulo: "🌱 Riego de la mañana" }); };
+  if (compacta) return r.hay && !r.completo ? h("button.aviso", { onclick: regar }, `🌱 Riego de la mañana: ${r.temas.join(", ")} se marchitan (${r.hechas}/${C.RIEGO_PREGUNTAS})`) : null;
+  const m = { id: `riego:${ctx.convId}:${hoyClave()}`, completada: r.completo, recompensa: XP_RIEGO };
+  const cobrada = Boolean(ctx.estado.misiones?.reclamadas?.[m.id]);
+  const nombre = (c) => { const t = arb.hojas.find((x) => x.codigo === c)?.titulo || ""; return `${c} (${t.length > 40 ? `${t.slice(0, 40)}…` : t})`; };
+  return h("div.tarjeta.riego",
+    h("h3", "🌱 Riego de la mañana"),
+    !r.hay ? h("p.nota", "Ningún tema se te marchita esta semana: tu árbol está bien regado. Mantén el Pozo al día.")
+      : [h("p", `Se te están marchitando ${r.temas.map(nombre).join(", ")}: si no los repasas, bajarán en los próximos 7 días.`),
+        barra(r.hechas / C.RIEGO_PREGUNTAS, { clase: r.completo ? "completa" : "", etiqueta: `Riego: ${r.hechas} de ${C.RIEGO_PREGUNTAS} preguntas` }),
+        r.completo
+          ? (cobrada ? h("p.nota", "✔ Regado hoy. Recompensa cobrada.") : h("button.mini.dorado", { onclick: (ev) => {
+            const xp = reclamar(ctx.estado, m);
+            if (xp) { sumarXP(ctx.estado, xp, `mision:${m.id}`); ctx.guardar(); toast(`🌱 Árbol regado: +${xp} XP`, "exito"); ev.currentTarget.replaceWith(h("p.nota", "✔ Regado hoy. Recompensa cobrada.")); }
+          } }, `Cobrar +${XP_RIEGO} XP`))
+          : h("button.boton", { onclick: regar }, `🌱 Regar (${C.RIEGO_PREGUNTAS - r.hechas} preguntas)`)]);
+}
+
+// ---------- Calibración de la confianza: ¿contestar o dejar en blanco cuando dudas?
+export function tarjetaCalibracion(ctx) {
+  const ej = (ctx.conv.ejercicios || []).find((e) => e.tipo === "test") || ctx.conv.ejercicios?.[0];
+  const c = C.calibracion(ctx.estado.intentos, ej, { opciones: ej?.opciones || 4 });
+  const fila = (nombre, g) => h("div.fila-entre", h("span", nombre), h("strong", g.n ? `${pct(g.acierto)} (${g.aciertos}/${g.n})` : "—"));
+  return h("div.tarjeta.calibracion",
+    h("h3", "🎯 ¿Contestar o dejar en blanco?"),
+    h("p.nota", `Con la puntuación de tu examen (${ej?.puntuacion?.acierto ?? 1} por acierto, ${ej?.puntuacion?.error ?? 0} por fallo) contestar compensa si tienes más de un ${pct(c.umbral)} de acertar.`),
+    fila("Cuando estás seguro", c.seguras), fila("Cuando marcas «Dudo»", c.dudosas),
+    c.dudosas.n > 0 && barra(c.dudosas.acierto, { clase: c.veredicto === "contesta" ? "completa" : "", etiqueta: `Acierto cuando dudas: ${pct(c.dudosas.acierto)} frente al ${pct(c.umbral)} necesario` }),
+    h("p", { class: `veredicto ${c.veredicto}` }, c.texto),
+    c.exceso && h("p.nota", c.textoExceso),
+    h("p.nota", c.azarCompensa ? `Ojo: con esta puntuación incluso contestar al azar (${pct(c.azar)}) compensa.` :
+      `A ciegas (${pct(c.azar)}) no compensa${c.descartarCompensa ? `; si descartas una opción (${pct(c.descartando1)}), sí` : ""}. Datos de los últimos 90 días.`));
+}
+
+// ---------- Crónica del árbol: el dominio global semana a semana (una serie, una línea)
+export function cronicaSvg(ctx, arb) {
+  const puntos = C.cronica({ conv: ctx.conv, convId: ctx.convId, items: ctx.datos.todos, intentos: ctx.estado.intentos });
+  if (puntos.length < 2) return h("p.nota", "📈 La crónica de tu árbol aparecerá cuando lleves al menos dos semanas estudiando.");
+  const W = 320, H = 120, iz = 34, de = 10, ar = 12, ab = 22;
+  const ys = puntos.map((p) => p.dominio);
+  const lo = Math.min(arb.azar, ...ys), hi = Math.max(lo + 0.1, ...ys);
+  const x = (i) => iz + (i * (W - iz - de)) / (puntos.length - 1);
+  const y = (v) => ar + (1 - (v - lo) / (hi - lo)) * (H - ar - ab);
+  const fecha = (t) => new Date(t).toLocaleDateString("es-ES", { day: "numeric", month: "short" });
+  const ultimo = puntos.at(-1), primero = puntos[0];
+  const resumen = `Tu dominio global ha pasado del ${pct(primero.dominio)} (${fecha(primero.t)}) al ${pct(ultimo.dominio)} (${fecha(ultimo.t)}).`;
+  return h("div.cronica",
+    h("h4", "📈 Crónica del árbol"),
+    h("p.nota", resumen),
+    sv("svg", { viewBox: `0 0 ${W} ${H}`, width: "100%", role: "img", "aria-label": `${resumen} Una medida por semana.` },
+      sv("line", { class: "cronica-eje", x1: iz, x2: W - de, y1: y(arb.azar), y2: y(arb.azar) }),
+      sv("text", { class: "cronica-txt", x: iz - 4, y: y(arb.azar) + 4, "text-anchor": "end" }, "azar"),
+      sv("text", { class: "cronica-txt", x: iz - 4, y: y(hi) + 4, "text-anchor": "end" }, pct(hi)),
+      sv("polyline", { class: "cronica-linea", points: puntos.map((p, i) => `${x(i)},${y(p.dominio)}`).join(" ") }),
+      puntos.map((p, i) => sv("circle", { class: "cronica-punto", cx: x(i), cy: y(p.dominio), r: 4 }, sv("title", `Semana del ${fecha(p.t)}: ${pct(p.dominio)} de dominio, ${pct(p.cobertura)} visto`))),
+      sv("text", { class: "cronica-txt", x: iz, y: H - 6 }, fecha(primero.t)),
+      sv("text", { class: "cronica-txt", x: W - de, y: H - 6, "text-anchor": "end" }, fecha(ultimo.t))),
+    h("details", h("summary", "Ver los datos"), h("table.arbol-tabla", h("thead", h("tr", h("th", "Semana"), h("th", "Dominio"), h("th", "Visto"))),
+      h("tbody", puntos.map((p) => h("tr", h("td", fecha(p.t)), h("td", pct(p.dominio)), h("td", pct(p.cobertura))))))));
 }

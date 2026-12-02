@@ -14,6 +14,8 @@ import * as G from "./guardado.js";
 import * as V from "./vistas.js";
 import * as M from "./mundo.js";
 import * as P from "./progresion.js";
+import * as C from "./consejos.js";
+import * as PV from "./progresovista.js";
 import { paisaje, iconoEnclave, spriteMundo, spriteEdificios, iconoEdificio, caminoRegion } from "./paisaje.js";
 
 const reducido = () => globalThis.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
@@ -82,6 +84,7 @@ function abrirTuDia(ctx, stats, origen, resumen) {
     !ctx.estado.perfil.nombre && h("button.aviso", { onclick: () => { cerrarHoja(false); ctx.ir("#ajustes"); } }, "👋 ¡Bienvenido/a! Ponte un nombre y la fecha del examen en Ajustes"),
     avisos.length > 0 && h("div.avisos", avisos.map((a) => h("button.aviso", { class: a.nivel, onclick: () => { cerrarHoja(false); V.accion(ctx, a.accion); } }, a.texto))),
     camp.actual && h("button.boton.secundario", { onclick: () => { cerrarHoja(false); V.accion(ctx, `tema:${camp.actual.tema}`); } }, `⚔️ Campaña: ${camp.actual.tema} · ${camp.actual.titulo}`.slice(0, 80)),
+    PV.tarjetaRiego(ctx, { compacta: true }),
     h("div.hoja-tarjetas", V.tuDia(ctx, stats)),
     h("div.hoja-acciones",
       h("button.boton.secundario", { onclick: () => { cerrarHoja(false); ctx.ir("#lista"); } }, "📋 Ver todos los temas en lista (sin mapa)"),
@@ -106,6 +109,11 @@ function portalGuardian(ctx, r, izquierda) {
   if (!conPreg) return null;
   const j = estadoJefe(ctx.estado, ctx.convId, bloque.id);
   const g = r.region.guardian;
+  const sello = C.selloVivo(j.derrotado, ctx.progreso().arb.ramas.find((x) => x.id === bloque.id));
+  if (sello.estado === "empanado") return h("button.portal.empanado", { class: izquierda ? "izq" : "",
+    "aria-label": `Sello del guardián empañado: se te marchitan ${sello.temas.join(", ")}. Pulirlo con 10 preguntas de esos temas`,
+    onclick: () => iniciarSesion(ctx, "tema", { temas: sello.temas, n: 10, titulo: `🌫️ Pulir el sello · ${bloque.nombre}` }) },
+  h("span.portal-icono", g.icono), h("span.portal-texto", "🌫️ Sello empañado"));
   const nombre = `${g.nombre[0].toUpperCase()}${g.nombre.slice(1)}`;
   const o = obra(ctx, "guardian", { bloque: bloque.id });
   if (o) return h("button.portal.en-obras", { class: izquierda ? "izq" : "", "aria-disabled": "true", title: o.texto,

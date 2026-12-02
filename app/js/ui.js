@@ -109,16 +109,17 @@ export function duracion(ms) {
 let hojaAbierta = null;
 export function cerrarHoja(devolverFoco = true) {
   if (!hojaAbierta) return;
-  const { fondo, origen, alTecla } = hojaAbierta;
+  const { fondo, origen, alTecla, alCerrar } = hojaAbierta;
   document.removeEventListener("keydown", alTecla);
   fondo.remove();
   hojaAbierta = null;
+  alCerrar?.();
   if (devolverFoco && origen?.isConnected) origen.focus();
 }
 
-export function mostrarHoja({ idTitulo, region, hijos, origen }) {
+export function mostrarHoja({ idTitulo, region, hijos, origen, clase = "", alCerrar = null }) {
   cerrarHoja(false);
-  const fondo = h("div.hoja-fondo", { onclick: (ev) => { if (ev.target === fondo) cerrarHoja(); } },
+  const fondo = h("div.hoja-fondo", { class: clase, onclick: (ev) => { if (ev.target === fondo) cerrarHoja(); } },
     h("div.hoja", { role: "dialog", "aria-modal": "true", "aria-labelledby": idTitulo, "data-region": region },
       h("div.hoja-asa", { "aria-hidden": "true" }), hijos));
   const alTecla = (ev) => {
@@ -133,6 +134,6 @@ export function mostrarHoja({ idTitulo, region, hijos, origen }) {
   document.addEventListener("keydown", alTecla);
   window.addEventListener("hashchange", () => cerrarHoja(false), { once: true });
   document.body.append(fondo);
-  hojaAbierta = { fondo, origen, alTecla };
+  hojaAbierta = { fondo, origen, alTecla, alCerrar };
   fondo.querySelector("button:not([disabled])")?.focus();
 }

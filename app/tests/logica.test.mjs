@@ -24,6 +24,8 @@ import * as G from "../js/guardado.js";
 import * as Mu from "../js/mundo.js";
 import * as Do from "../js/dominio.js";
 import * as Pr from "../js/progresion.js";
+import * as Co from "../js/consejos.js";
+import { pasos as pasosTutorial, debeMostrarse } from "../js/tutorial.js";
 
 const aqui = dirname(fileURLToPath(import.meta.url));
 const leer = (f) => JSON.parse(readFileSync(join(aqui, "..", "datos-demo", f), "utf8"));
@@ -697,4 +699,57 @@ test("Partida: Aventura abre al saber más, Libre lo abre todo, lo abierto no se
   assert.ok(Pr.estadoLugar(e, "campanario", m).abierto);
   Pr.cambiarModo(e, "aventura", m);
   assert.ok(Pr.estadoLugar(e, "fragua", m).abierto && !Pr.estadoLugar(e, "campanario", m).abierto);
+});
+
+test("Consejos: umbral de contestar, calibración de las dudas y exceso de confianza", () => {
+  assert.ok(Math.abs(Co.umbralContestar({ puntuacion: { acierto: 0.2, error: -0.075 } }) - 0.075 / 0.275) < 1e-9);
+  assert.equal(Co.umbralContestar({ puntuacion: { acierto: 1, error: 0 } }), 0);
+  const [a, b] = Co.wilson(8, 10);
+  assert.ok(a > 0.4 && a < 0.8 && b > 0.9 && b <= 1);
+  const ej = { puntuacion: { acierto: 0.2, error: -0.075 } };
+  const mk = (n, ok, dudo) => Array.from({ length: n }, (_, i) => ({ id: `x${dudo}${ok}${i}`, t: T0 - i * 60000, ok, dudo }));
+  assert.equal(Co.calibracion(mk(5, true, true), ej, { ahora: T0 }).veredicto, "pocos");
+  assert.equal(Co.calibracion([...mk(16, true, true), ...mk(4, false, true)], ej, { ahora: T0 }).veredicto, "contesta");
+  assert.equal(Co.calibracion([...mk(2, true, true), ...mk(28, false, true)], ej, { ahora: T0 }).veredicto, "blanco");
+  const c = Co.calibracion([...mk(12, true, false), ...mk(10, false, false)], ej, { ahora: T0 });
+  assert.equal(c.exceso, true, "acertar poco sin marcar «Dudo» es exceso de confianza");
+  assert.equal(c.azarCompensa, false);        // al azar (25 %) no llega al 27 %
+  assert.equal(c.descartarCompensa, true);    // descartando una opción (33 %) sí
+});
+
+test("Consejos: riego de los temas marchitos, crónica semanal y sello vivo", () => {
+  const { tema, ids } = temaConPreguntas();
+  const e = estadoInicial();
+  contestar(e, ids[0], true, T0 - 2 * DIA);
+  contestar(e, ids[1], true, T0 - 2 * DIA);
+  const arb = arbolDe(e);
+  const mar = Co.marchitas(arb);
+  assert.ok(mar.some((x) => x.codigo === tema), "un tema recién aprendido se marchita si no se repasa");
+  const r = Co.riego(e, arb, convId, datos.todos, T0);
+  assert.ok(r.hay && r.temas.includes(tema) && !r.completo);
+  Co.fijarRiego(e, convId, r);
+  assert.deepEqual(Co.riego(e, arbolDe(estadoInicial()), convId, datos.todos, T0).temas, r.temas, "los temas del riego no cambian a mitad del día");
+  const vacia = Co.cronica({ conv, convId, items: datos.todos, intentos: [], ahora: T0 });
+  assert.deepEqual(vacia, []);
+  const e2 = estadoInicial();
+  contestar(e2, ids[0], true, T0 - 20 * DIA); contestar(e2, ids[1], true, T0 - 3 * DIA);
+  const cr = Co.cronica({ conv, convId, items: datos.todos, intentos: e2.intentos, ahora: T0, semanas: 4 });
+  assert.equal(cr.length, 3, "desde la semana de la primera respuesta");
+  assert.ok(cr.every((p) => p.dominio > 0 && p.cobertura > 0));
+  assert.ok(cr[2].cobertura > cr[0].cobertura);
+  const rama = arb.ramas.find((x) => x.temas.some((t) => t.codigo === tema));
+  assert.equal(Co.selloVivo(false, rama).estado, "sin");
+  assert.equal(Co.selloVivo(true, rama).estado, "empanado");
+  assert.equal(Co.selloVivo(true, { temas: [] }).estado, "brillante");
+});
+
+test("Tutorial: pasos con texto, adaptados al modo, y solo la primera vez", () => {
+  const av = pasosTutorial("aventura"), li = pasosTutorial("libre");
+  assert.equal(av.length, li.length);
+  assert.ok(av.length >= 6 && av.length <= 9, "breve");
+  assert.ok(av.every((p) => p.titulo && p.texto && p.icono));
+  assert.ok(/en obras/.test(av.find((p) => /ciudad/.test(p.titulo)).texto) && !/en obras/.test(li.find((p) => /ciudad/.test(p.titulo)).texto));
+  assert.equal(debeMostrarse({ grupo: "C2", modoElegido: true }), true);
+  assert.equal(debeMostrarse({ grupo: "C2", modoElegido: false }), false, "primero se elige el modo de partida");
+  assert.equal(debeMostrarse({ grupo: "C2", modoElegido: true, tutorialVisto: true }), false);
 });

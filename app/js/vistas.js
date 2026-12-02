@@ -18,6 +18,7 @@ import * as H from "./herramientas.js";
 import { paisaje } from "./paisaje.js";
 import * as PV from "./progresovista.js";
 import * as P from "./progresion.js";
+import * as C from "./consejos.js";
 const escena = (clave) => h("div.region-cab.escena", { "data-region": "gadir" }, paisaje(clave));
 
 // ---------- comunes
@@ -280,6 +281,12 @@ function tarjetaRegistroMazmorras(ctx) {
         h("td", h("button.enlace-boton", { onclick: () => ctx.ir(`#mazmorra/${v.tema}`) }, v.tema)), h("td", `${v.vuelta}${v.mejor ? " 🥇" : ""}`), h("td", duracion(v.ms)), h("td", pct(v.acierto)))))));
 }
 
+// Sello vivo: un jefe vencido cuyo bloque tiene temas que se marchitan
+function selloEmpanado(ctx, bloqueId) {
+  const rama = ctx.progreso?.().arb.ramas.find((r) => r.id === bloqueId);
+  return C.selloVivo(true, rama).estado === "empanado";
+}
+
 function botonJefe(ctx, bloque, enSummary = false) {
   const j = estadoJefe(ctx.estado, ctx.convId, bloque.id);
   const conPreg = ctx.datos.preguntas.some((p) => !p.caso && p.temas?.[ctx.convId]?.some((t) => bloque.temas.includes(t)));
@@ -287,7 +294,7 @@ function botonJefe(ctx, bloque, enSummary = false) {
   return h("button.mini.jefe", {
     title: j.derrotado ? `Jefe derrotado · mejor nota ${num(j.mejor, 2)}` : "Mini-examen del bloque con la puntuación real",
     onclick: (e) => { if (enSummary) e.preventDefault(); iniciarSesion(ctx, "jefe", { temas: bloque.temas, n: PREGUNTAS_JEFE, bloque: bloque.id, ejercicio: 0, titulo: `👹 Jefe · ${bloque.nombre}` }); },
-  }, j.derrotado ? "⚔️ Jefe vencido" : "👹 Jefe");
+  }, j.derrotado ? (selloEmpanado(ctx, bloque.id) ? "🌫️ Sello empañado" : "⚔️ Jefe vencido") : "👹 Jefe");
 }
 
 function modo(icono, titulo, desc, fn, est = null) {
@@ -388,6 +395,7 @@ export function misionesVista(ctx) {
         capsReclamables.find((x) => x.id === c.id && !x.reclamada) && h("button.mini.dorado", { onclick: () => cobrar(capsReclamables.find((x) => x.id === c.id)) }, `Cobrar +${c.recompensa} XP`))));
         return [lista(visibles), h("details", h("summary.nota", `Ver los ${camp.capitulos.length} capítulos`), lista(camp.capitulos))];
       })()),
+    PV.tarjetaRiego(ctx),
     h("div.tarjeta", h("h3", "☀️ Misiones del día"), dia.map(fila)),
     h("div.tarjeta", h("h3", "📅 Misiones de la semana"), sem.map(fila)),
     h("div.tarjeta", h("h3", `🏆 Logros · ${Object.keys(ctx.estado.logros).length}/${LOGROS.length}`),
@@ -484,6 +492,7 @@ export function statsVista(ctx) {
       h("div", h("strong", ms.length ? `${Math.round(ms.reduce((a, b) => a + b, 0) / ms.length / 1000)} s` : "—"), h("small", "por pregunta")),
       h("div", h("strong", ctx.estado.xp.total), h("small", "XP total"))),
     h("div.tarjeta", h("h3", "Actividad (12 semanas)"), h("div.mapa-calor", celdas)),
+    PV.tarjetaCalibracion(ctx),
     simus.length > 0 && h("div.tarjeta", h("h3", "Simulacros"),
       simus.slice(-10).reverse().map((s) => h("div.fila-entre", h("span", new Date(s.t).toLocaleDateString("es-ES")),
         h("span", `Ej. ${s.ejercicio + 1}`), h("strong", { class: s.aprobado ? "aprobado" : "suspenso" }, num(s.nota, 2)), h("span.nota", `${s.aciertos}✅ ${s.fallos}❌ ${s.blancos}⬜`)))),
