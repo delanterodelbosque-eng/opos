@@ -180,6 +180,34 @@ async def recorrido(t: Prueba):
         t.comprobar(await t.pg.evaluate("Object.keys(__ctx.estado.escritos?.runas?.[__ctx.convId] || {}).length") == 1,
                     "la runa queda grabada con su repaso espaciado")
 
+    # Inspector: una pregunta con su artículo; «tiene un fallo» deja un reporte
+    await t.ir("inspector")
+    if await t.pg.query_selector("button.boton:has-text('Tiene un fallo')"):
+        antes = await t.pg.evaluate("__ctx.estado.reportes.length")
+        await t.pg.click("button.boton:has-text('Tiene un fallo')")
+        await t.pg.fill(".inspector textarea", "prueba e2e")
+        await t.pg.click("button.boton:has-text('Enviar como fallo')")
+        await t.pg.wait_for_timeout(200)
+        t.comprobar(await t.pg.evaluate("__ctx.estado.reportes.length") == antes + 1, "el inspector convierte un fallo en reporte")
+        await t.foto("05e_inspector")
+
+    # Grimorio y duelo de gemelos (solo con tarjetas reales)
+    await t.ir("grimorio")
+    t.comprobar("Grimorio" in await t.texto(), "el grimorio abre")
+    await t.ir("duelo")
+    if await t.pg.query_selector("button.boton:has-text('Al duelo')"):
+        await t.foto("05f_duelo")
+        await t.pg.click("button.boton:has-text('Al duelo')")
+        await t.pg.wait_for_timeout(200)
+        await t.pg.click("button.opcion-duelo >> nth=0")
+        await t.pg.wait_for_timeout(200)
+        t.comprobar("Duelo" in await t.texto() and ("certero" in await t.texto() or "gemelo" in await t.texto()), "el duelo corrige la respuesta")
+
+    # Cuenta atrás en inicio con fecha de examen
+    await t.pg.evaluate("__ctx.estado.perfil.fechaExamen = '2099-01-01'; __ctx.guardar()")
+    await t.ir("inicio")
+    t.comprobar("para el examen" in await t.texto(), "inicio muestra la cuenta atrás con su fase")
+
     await t.ir("inicio")
     simu = await t.pg.query_selector("button.accion:has-text('Simulacro')")
     t.comprobar(simu is not None, "inicio ofrece simulacro")

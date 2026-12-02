@@ -1,6 +1,6 @@
 // Vistas: inicio, estudiar, ramas (RPG), misiones, liga, estadísticas y ajustes.
 import { h, montar, barra, toast, copiar, descargar, num, pct, confirmar, duracion } from "./ui.js";
-import { iniciarSesion, idsMazmorra } from "./juego.js";
+import { iniciarSesion, idsMazmorra, panelArticulo } from "./juego.js";
 import { prioridades, fuertesYDebiles, notaEstimada, temasDeConvocatoria, niebla } from "./maestria.js";
 import { ramas, personaje, rachaDias, bloquesDe, LOGROS, xpHoy } from "./rpg.js";
 import { campana, diarias, semanales, reclamar } from "./misiones.js";
@@ -9,10 +9,11 @@ import { vencidos } from "./fsrs.js";
 import { sumarXP, exportar, importar, estadoInicial, validarPrivado } from "./estado.js";
 import * as Liga from "./liga.js";
 import { DIA, inicioDia, hoyClave } from "./util.js";
-import { MODOS, TODAS, erroresSeguros } from "./sesion.js";
+import { MODOS, TODAS, erroresSeguros, responder } from "./sesion.js";
 import { GRUPOS, resumenGrupos, convocatoriasDeGrupo } from "./oposicion.js";
 import { progresoMazmorra, estadoJefe, registroMazmorras, PREGUNTAS_JEFE } from "./mazmorra.js";
 import * as W from "./escritos.js";
+import * as H from "./herramientas.js";
 
 // ---------- comunes
 export function cabecera(ctx) {
@@ -105,6 +106,7 @@ export function inicio(ctx) {
     h("div.tarjeta",
       h("div.fila-entre", h("h3", "🎯 Objetivo de hoy"), h("span", `${hoy}/${objetivo} · ${xpHoy(ctx.estado)} XP`)),
       barra(hoy / objetivo, { clase: hoy >= objetivo ? "completa" : "" })),
+    tarjetaCuentaAtras(ctx, stats),
     est && h("div.tarjeta.estimacion", { onclick: () => ctx.ir("#ramas") },
       h("h3", "🔮 Si te examinaras hoy (1er ejercicio)"),
       est.fiabilidad < 0.25
@@ -158,7 +160,10 @@ export function estudiar(ctx) {
         modo("🔁", "Repaso de falladas", "Lo último que fallaste", () => iniciarSesion(ctx, "falladas")),
         modo("🎯", "Errores seguros", `${erroresSeguros(ctx.estado).size} fallos que diste por buenos (sin marcar «Dudo»): los que más restan`, () => iniciarSesion(ctx, "seguros")),
         modo("🌫️", "Mapa con niebla", "Qué temas aún no has pisado", () => ctx.ir("#mapa")),
-        modo("📜", "Scriptorium", "Prueba escrita: runas del tema y encargos por escrito", () => ctx.ir("#scriptorium")),
+        modo("⚔️", "Duelo de gemelos", "Plazos y órganos que se parecen tanto que el tribunal los usa de trampa", () => ctx.ir("#duelo")),
+        modo("📖", "Grimorio", "Todos los plazos, mayorías y órganos del temario, con su artículo", () => ctx.ir("#grimorio")),
+        modo("📜", "Scriptorium", "Prueba escrita: runas, encargos por escrito y lectura ante el tribunal", () => ctx.ir("#scriptorium")),
+        modo("🔍", "Inspector", "Audita 20 preguntas contra el artículo: si ves un fallo, se revisa", () => ctx.ir("#inspector")),
         modo("🧩", "Tarjetas de huecos", "Plazos, órganos y mayorías del texto literal", () => iniciarSesion(ctx, "tarjetas")),
         modo("⚡", "Relámpago", "60 segundos, todo vale", () => iniciarSesion(ctx, "relampago")),
         ...ejercicios.map((e) => modo("📝", `Simulacro · ejercicio ${e.id}`, `${e.preguntas} preguntas · ${e.minutos} min · +${e.puntuacion?.acierto ?? "?"}/${e.puntuacion?.error ?? "?"}`,
@@ -474,6 +479,7 @@ export function statsVista(ctx) {
     simus.length > 0 && h("div.tarjeta", h("h3", "Simulacros"),
       simus.slice(-10).reverse().map((s) => h("div.fila-entre", h("span", new Date(s.t).toLocaleDateString("es-ES")),
         h("span", `Ej. ${s.ejercicio + 1}`), h("strong", { class: s.aprobado ? "aprobado" : "suspenso" }, num(s.nota, 2)), h("span.nota", `${s.aciertos}✅ ${s.fallos}❌ ${s.blancos}⬜`)))),
+    tarjetaRitmo(ctx, stats),
     h("div.tarjeta", h("h3", "Por tema"),
       h("table.tabla", h("thead", h("tr", h("th", "Tema"), h("th", "Resp."), h("th", "Acierto"), h("th", "Maestría"), h("th", "Nivel"))),
         h("tbody", Object.values(stats).map((s) => h("tr", h("td", s.codigo), h("td", s.n), h("td", s.n ? pct(s.accRec) : "—"),
@@ -628,9 +634,14 @@ export function scriptoriumVista(ctx) {
           const s = W.mejorSello(ctx.estado, ctx.convId, c.id);
           return h("button.encargo", { onclick: () => ctx.ir(`#encargo/${encodeURIComponent(c.id)}`) },
             h("span.sello", s ? s.icono : "📄"),
-            h("span.encargo-texto", h("strong", `Encargo · ${c.temas.join(", ")}`), h("br"), h("small", recortar(c.texto, 110))),
+            h("span.encargo-texto", h("strong", `Encargo · ${c.temas.join(", ")}${c.parte ? ` · parte ${c.parte.n}/${c.parte.de}` : ""}`), h("br"), h("small", recortar(c.texto, 110))),
             h("small.nota", `${c.cuestiones.length} cuestiones`));
-        }))));
+        })),
+      h("p.nota", "Los supuestos oficiales largos se trocean en encargos de 4 a 6 cuestiones.")),
+    Object.keys(esq).length > 0 && h("div.tarjeta",
+      h("h3", "🎙️ Lectura ante el Tribunal"),
+      h("p", `Sorteo de 4 temas, eliges uno, lo desarrollas por escrito (${W.minutosDesarrollo(ctx.conv)} min) y lo lees en voz alta cronometrado.`),
+      h("button.boton", { onclick: () => ctx.ir("#tribunal") }, "🎲 Sacar las bolas")));
 }
 
 export function runasVista(ctx, [tema] = []) {
@@ -724,7 +735,7 @@ export function encargoVista(ctx, [idCodificado] = []) {
   const plan = h("textarea.pergamino.plan", { rows: 3, "aria-label": "Plan de batalla",
     placeholder: "Un minuto: ¿qué cuestiones jurídicas ves en el caso? (opcional, pero ayuda)" });
   montar(cont,
-    h("div.fila-entre", h("h2", "🛡️ Encargo del Gremio"), relojDeArena(W.MINUTOS_ENCARGO, () => toast("⏳ Se acabó el tiempo: termina la frase y entrega"))),
+    h("div.fila-entre", h("h2", `🛡️ Encargo del Gremio${caso.parte ? ` · ${caso.parte.n}/${caso.parte.de}` : ""}`), relojDeArena(W.MINUTOS_ENCARGO, () => toast("⏳ Se acabó el tiempo: termina la frase y entrega"))),
     h("div.tarjeta", h("h3", "📂 El caso"), h("p", caso.texto)),
     h("div.tarjeta", h("h3", "🗺️ Plan de batalla"), plan),
     caso.cuestiones.map((q, i) => h("div.tarjeta", h("p.enunciado", `${i + 1}. ${q.enunciado}`), cajas[i])),
@@ -796,4 +807,307 @@ export function encargoVista(ctx, [idCodificado] = []) {
     window.scrollTo(0, 0);
   }
   return cont;
+}
+
+// ---------- Cuenta atrás (tarjeta de inicio)
+function tarjetaCuentaAtras(ctx, stats) {
+  const fecha = ctx.estado.perfil.fechaExamen;
+  if (!fecha) {
+    return h("div.tarjeta.cuenta-atras", h("h3", "⏳ Cuenta atrás"),
+      h("p.nota", "Aún no hay fecha de examen. Pon una fecha objetivo en Ajustes (aunque sea estimada) y te reparto lo que queda: temas por semana, cuándo empiezan los simulacros y cuándo parar de ver cosas nuevas."),
+      h("button.boton.secundario", { onclick: () => ctx.ir("#ajustes") }, "Poner fecha"));
+  }
+  const plan = H.planExamen(fecha, Object.values(stats));
+  if (!plan || plan.pasado) return null;
+  return h("div.tarjeta.cuenta-atras",
+    h("div.fila-entre", h("h3", `⏳ ${plan.dias} día${plan.dias === 1 ? "" : "s"} para el examen`), h("span.insignia", plan.fase.nombre)),
+    h("p", plan.fase.consejo),
+    plan.fase.id === "aprender" && plan.temasPorSemana != null && h("p.nota",
+      `Te quedan ${plan.sinEmpezar} temas sin empezar y ${plan.aMedias} a medias: unos ${num(plan.temasPorSemana, 1)} temas nuevos por semana durante ${Math.round(plan.aprender / 7)} semanas. Luego, ${Math.round(plan.simulacros / 7)} semanas de simulacros y la última, solo repaso.`),
+    plan.apretado && h("p.aviso", `Vas justo: aún hay ${plan.sinEmpezar} temas sin empezar. Prioriza los que más caen (Ramas → prioridades) y no abras temas nuevos la última semana.`));
+}
+
+// ---------- Inspector: tú auditas preguntas contra el artículo literal
+export function inspectorVista(ctx) {
+  const cont = h("div.inspector");
+  const lote = H.seleccionarInspeccion(ctx.datos.preguntas, ctx.estado, ctx.convId);
+  const res = { bien: 0, fallo: 0, duda: 0 };
+  let i = 0;
+  const cabecera = () => {
+    const r = H.resumenInspeccion(ctx.estado);
+    return h("p.nota", `Llevas ${r.revisadas} preguntas inspeccionadas en total${r.tasa != null ? ` · ${r.fallos} con fallo (${pct(r.tasa)})` : ""}.`);
+  };
+  const pintar = () => {
+    if (i >= lote.length) return fin();
+    const q = lote[i];
+    const motivo = h("textarea", { rows: 2, "aria-label": "Qué está mal", placeholder: "Qué está mal (p. ej. «el artículo dice diez días, no quince»)" });
+    const cajaFallo = h("div.oculto", motivo,
+      h("button.boton.peligro", { onclick: () => decidir("fallo", motivo.value.trim()) }, "Enviar como fallo"));
+    montar(cont,
+      h("div.fila-entre", h("h2", "🔍 Inspector"), h("span.nota", `${i + 1}/${lote.length}`)),
+      i === 0 && cabecera(),
+      h("div.tarjeta",
+        h("p.enunciado", q.enunciado),
+        q.caso && h("details", h("summary", "Ver el caso"), h("p", q.caso.texto)),
+        h("ol.opciones-inspector", Object.entries(q.opciones || {}).map(([l, t]) => h("li", { class: l === q.correcta ? "correcta" : "" },
+          h("strong", `${l.toUpperCase()}) `), t, l === q.correcta ? " ✅" : ""))),
+        q.explicacion && h("p.nota", `Explicación: ${q.explicacion}`),
+        h("p.nota", "Referencia: ", (q.referencias || []).map((r) => `${r.norma} art. ${r.articulo}${r.apartado ? `.${r.apartado}` : ""}`).join(" · "))),
+      ...(q.bloques || []).map((clave) => panelArticulo(ctx, clave, q, false)),
+      h("div.tarjeta",
+        h("p", "¿La respuesta marcada es la que dice el artículo, y es la única defendible?"),
+        h("div.acciones",
+          h("button.boton", { onclick: () => decidir("bien") }, "✅ Correcta"),
+          h("button.boton.secundario", { onclick: () => { cajaFallo.classList.remove("oculto"); motivo.focus(); } }, "❌ Tiene un fallo"),
+          h("button.boton.secundario", { onclick: () => decidir("duda") }, "🤔 No lo sé")),
+        cajaFallo));
+    window.scrollTo(0, 0);
+  };
+  const decidir = (v, motivo = "") => {
+    H.registrarInspeccion(ctx.estado, lote[i].id, v, motivo);
+    ctx.guardar();
+    res[v]++;
+    i++;
+    pintar();
+  };
+  const fin = () => {
+    const juzgadas = res.bien + res.fallo;
+    montar(cont, h("h2", "🔍 Inspección terminada"),
+      h("div.tarjeta.cifras-grandes",
+        h("div", h("strong", res.bien), h("small", "correctas")), h("div", h("strong", res.fallo), h("small", "con fallo")),
+        h("div", h("strong", res.duda), h("small", "sin decidir"))),
+      h("div.tarjeta",
+        h("p", juzgadas === 0 ? "No has juzgado ninguna." : res.fallo === 0 ? "Ningún fallo en esta muestra: buena señal."
+          : res.fallo <= 1 ? "Un fallo en la muestra: normal, pero conviene revisarlo." : "Varios fallos: avísame para revisar esos temas a fondo."),
+        res.fallo > 0 && h("p.nota", "Los fallos quedan como reportes. Exporta tu progreso en Ajustes y pásalo al proyecto con /importar-reportes: esas preguntas pasan a «revisar» y se vuelven a verificar."),
+        cabecera()),
+      h("div.acciones",
+        h("button.boton", { onclick: () => ctx.ir("#inspector") }, "Otra muestra"),
+        h("button.boton.secundario", { onclick: () => ctx.ir("#estudiar") }, "Volver")));
+  };
+  if (!lote.length) montar(cont, h("h2", "🔍 Inspector"), h("p", "Ya has inspeccionado todas las preguntas con artículo de esta convocatoria. ¡Gracias!"));
+  else pintar();
+  return cont;
+}
+
+// ---------- Duelo de gemelos: datos del texto literal que se confunden entre sí
+let cacheGemelos = { clave: null, pares: [] };
+function paresGemelos(ctx) {
+  const clave = `${ctx.convId}|${ctx.tarjetas?.length || 0}`;
+  if (cacheGemelos.clave !== clave) cacheGemelos = { clave, pares: H.gemelos(ctx.tarjetas || [], ctx.convId) };
+  return cacheGemelos.pares;
+}
+
+const fraseCompleta = (t) => String(t.frase).replace(/_{3,}/, "\u0000").split("\u0000");
+
+function fraseResaltada(t) {
+  const [antes, despues = ""] = fraseCompleta(t);
+  return h("p", antes, h("mark", t.respuesta), despues);
+}
+
+const nombreNorma = (ctx, norma, bloque) => String(ctx.nombresNorma?.[norma] || ctx.articulos?.[bloque]?.norma_nombre || norma).split(",")[0];
+const citaTarjeta = (ctx, t) => `${nombreNorma(ctx, t.norma, t.bloques?.[0])} · ${t.articulo}`;
+
+export function dueloVista(ctx) {
+  const cont = h("div.duelo");
+  const todos = paresGemelos(ctx);
+  if (!todos.length) return h("div.tarjeta", h("h2", "⚔️ Duelo de gemelos"), h("p", "No hay pares de gemelos para esta convocatoria."));
+  const pares = H.paresDelDia(todos, ctx.estado, 4);
+  montar(cont,
+    h("h2", "⚔️ Duelo de gemelos"),
+    h("p.nota", `Datos del texto literal que se parecen tanto que el tribunal los usa de trampa. Hay ${todos.length} parejas en tu temario; hoy te tocan ${pares.length}. Primero míralas juntas; luego, el duelo.`),
+    pares.map((p) => h("div.tarjeta.par-gemelos",
+      h("div.gemelo", h("small.nota", citaTarjeta(ctx, p.a)), fraseResaltada(p.a)),
+      h("div.versus", "VS"),
+      h("div.gemelo", h("small.nota", citaTarjeta(ctx, p.b)), fraseResaltada(p.b)))),
+    h("div.acciones", h("button.boton.ancho", { onclick: () => duelo(H.preguntasDuelo(pares)) }, "⚔️ ¡Al duelo!")));
+
+  function duelo(preguntas) {
+    let i = 0, aciertos = 0, xp = 0;
+    const siguiente = () => {
+      if (i >= preguntas.length) return final();
+      const q = preguntas[i];
+      const [antes, despues = ""] = fraseCompleta(q);
+      const resultado = h("div");
+      const botones = Object.entries(q.opciones).map(([l, t]) => h("button.boton.opcion-duelo", { onclick: () => elegir(l) }, t));
+      const elegir = (l) => {
+        const r = responder(ctx.estado, { ...q, dificultad: 1 }, { letra: l, convId: ctx.convId, modo: "duelo" });
+        ctx.guardar();
+        if (r.ok) aciertos++;
+        xp += r.xp;
+        botones.forEach((b) => { b.disabled = true; });
+        montar(resultado, h("p", { class: r.ok ? "bien" : "mal" }, r.ok ? "✅ ¡Golpe certero!" : `❌ Era «${q.respuesta}»: ese otro dato es de su gemelo.`),
+          h("p.nota", citaTarjeta(ctx, q)),
+          h("button.boton", { onclick: () => { i++; siguiente(); } }, i + 1 < preguntas.length ? "Siguiente" : "Ver resultado"));
+      };
+      montar(cont, h("div.fila-entre", h("h2", "⚔️ Duelo"), h("span.nota", `${i + 1}/${preguntas.length}`)),
+        h("div.tarjeta", h("p.enunciado", antes, h("strong", " _____ "), despues), h("div.acciones", botones), resultado));
+    };
+    const final = () => {
+      ctx.comprobarLogros?.();
+      cabecera(ctx);
+      montar(cont, h("div.tarjeta.centro", h("h2", aciertos === preguntas.length ? "🏆 ¡Duelo ganado!" : "⚔️ Duelo terminado"),
+        h("p", `${aciertos} de ${preguntas.length} · ⭐ +${xp} XP`),
+        h("p.nota", "Las parejas que falles volverán primero en el próximo duelo.")),
+      h("div.acciones", h("button.boton", { onclick: () => ctx.ir("#duelo") }, "Otro duelo"),
+        h("button.boton.secundario", { onclick: () => ctx.ir("#estudiar") }, "Volver")));
+    };
+    siguiente();
+  }
+  return cont;
+}
+
+// ---------- Grimorio: todos los plazos, mayorías y órganos, filtrables
+export function grimorioVista(ctx) {
+  const filtro = { tema: "", tipo: "plazo", texto: "" };
+  const lista = h("div");
+  const MAX = 150;
+  const pintar = () => {
+    const filas = H.grimorio(ctx.tarjetas || [], ctx.convId, filtro);
+    const porNorma = new Map();
+    for (const f of filas.slice(0, MAX)) {
+      const nombre = nombreNorma(ctx, f.norma, f.bloques[0]);
+      if (!porNorma.has(nombre)) porNorma.set(nombre, []);
+      porNorma.get(nombre).push(f);
+    }
+    montar(lista,
+      h("p.nota", filas.length > MAX ? `Mostrando ${MAX} de ${filas.length}: afina con el tema o el texto.` : `${filas.length} dato${filas.length === 1 ? "" : "s"}.`),
+      [...porNorma].map(([nombre, fs]) => h("div.tarjeta.grimorio-norma", h("h3", nombre),
+        fs.map((f) => {
+          const fila = h("div.fila-grimorio",
+            h("button.dato", { onclick: () => {
+              const abierto = fila.querySelector(".articulo");
+              if (abierto) abierto.remove(); else fila.append(panelArticulo(ctx, f.bloques[0], { respuesta: f.respuesta, enunciado: f.frase }, false));
+            }, "aria-label": `${f.respuesta}: ver el artículo` },
+            h("strong.respuesta-dato", f.respuesta), h("span.cita", f.articulo.replace("Artículo", "art.")), h("span.frase-dato", f.frase)));
+          return fila;
+        }))));
+  };
+  const temas = temasDeConvocatoria(ctx.conv);
+  pintar();
+  return h("div.grimorio",
+    h("h2", "📖 Grimorio"),
+    h("p.nota", "Los datos duros del texto literal de tu temario: plazos, mayorías, porcentajes y órganos. Toca uno para ver su artículo. Ideal para la última semana."),
+    h("div.tarjeta.filtros",
+      h("label", "Tipo ", h("select", { onchange: (e) => { filtro.tipo = e.target.value; pintar(); } },
+        h("option", { value: "" }, "Todos"), Object.entries(H.TIPOS_GRIMORIO).map(([k, v]) => h("option", { value: k, selected: k === filtro.tipo }, v)))),
+      h("label", "Tema ", h("select", { onchange: (e) => { filtro.tema = e.target.value; pintar(); } },
+        h("option", { value: "" }, "Todos"), temas.map((t) => h("option", { value: t.codigo }, `${t.codigo} · ${t.titulo.slice(0, 50)}`)))),
+      h("label", "Buscar ", h("input", { type: "search", placeholder: "recurso, Pleno, alzada…", oninput: (e) => { filtro.texto = e.target.value; pintar(); } }))),
+    lista);
+}
+
+// ---------- Lectura ante el Tribunal: desarrollo de un tema completo, escrito y leído en voz alta
+function cronometro() {
+  const inicio = Date.now();
+  const el = h("span.reloj-arena", { role: "timer" }, "⏱️ 0:00");
+  const id = setInterval(() => {
+    if (!el.isConnected && Date.now() - inicio > 2000) return clearInterval(id);
+    const s = Math.floor((Date.now() - inicio) / 1000);
+    el.textContent = `⏱️ ${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
+  }, 500);
+  return { el, ms: () => Date.now() - inicio, parar: () => clearInterval(id) };
+}
+
+export function tribunalVista(ctx, [tema] = []) {
+  const esqs = ctx.esqueletos?.[ctx.convId] || {};
+  const codigos = Object.keys(esqs);
+  if (!codigos.length) return h("div.tarjeta", h("p", "Aún no hay esqueletos de temas para esta convocatoria."));
+  const minutos = W.minutosDesarrollo(ctx.conv);
+  if (!tema) {
+    const bolas = [...codigos].sort(() => Math.random() - 0.5).slice(0, 4).sort();
+    return h("div.scriptorium",
+      h("h2", "🎙️ Lectura ante el Tribunal"),
+      h("p.nota", `Como en el examen: salen 4 temas al azar y eliges uno. Lo desarrollas por escrito (${minutos} min) y luego lo lees en voz alta, cronometrado, como en la lectura pública. Al final se compara con el esqueleto del tema.`),
+      h("div.tarjeta", h("h3", "🎲 Bolas del sorteo"),
+        bolas.map((c) => h("button.encargo", { onclick: () => ctx.ir(`#tribunal/${c}`) },
+          h("span.sello", "🎱"), h("span.encargo-texto", h("strong", c), h("br"), h("small", esqs[c].titulo))))),
+      h("div.acciones", h("button.boton.secundario", { onclick: () => ctx.ir("#tribunal") }, "🎲 Otro sorteo"),
+        h("button.boton.secundario", { onclick: () => ctx.ir("#scriptorium") }, "Volver al Scriptorium")));
+  }
+  const esq = esqs[tema];
+  if (!esq) return h("div.tarjeta", h("p", "Ese tema no tiene esqueleto."));
+  const cont = h("div.scriptorium");
+  const inicio = Date.now();
+  let msEscritura = 0, msLectura = 0;
+  const contador = h("span.nota", "0 palabras");
+  const caja = h("textarea.pergamino.desarrollo", { rows: 18, "aria-label": "Desarrollo del tema",
+    placeholder: "Introducción (qué es y dónde se regula) → apartados del tema en orden, citando norma y artículo → conclusión.",
+    oninput: () => { contador.textContent = `${W.palabras(caja.value)} palabras`; } });
+  montar(cont,
+    h("div.fila-entre", h("h2", `🎙️ Tema ${tema}`), relojDeArena(minutos, () => toast("⏳ Se acabó el tiempo de escritura: cierra y pasa a leer"))),
+    h("div.tarjeta", h("p.enunciado", esq.titulo), caja, h("div.fila-entre", contador,
+      h("button.boton", { onclick: lectura }, "✒️ Terminar de escribir"))));
+  setTimeout(() => caja.focus(), 50);
+
+  function lectura() {
+    msEscritura = Date.now() - inicio;
+    const zona = h("div.acciones", h("button.boton", { onclick: () => {
+      const r = cronometro();
+      montar(zona, r.el, h("button.boton", { onclick: () => { msLectura = r.ms(); r.parar(); revision(); } }, "⏹️ Terminé de leer"));
+    } }, "▶️ Empezar a leer"), h("button.boton.secundario", { onclick: revision }, "Saltar la lectura"));
+    montar(cont, h("h2", "🎙️ Lectura pública"),
+      h("p.nota", "Ponte de pie si puedes y lee en voz alta, despacio y sin añadir nada que no hayas escrito: el tribunal solo puntúa lo que está en el papel."),
+      h("div.tarjeta", h("pre.pergamino-escrito", caja.value.trim() || "(en blanco)")), zona);
+    window.scrollTo(0, 0);
+  }
+
+  function revision() {
+    const res = W.evaluarRunas(caja.value, esq);
+    const marcador = h("div");
+    const pintar = () => {
+      const c = W.coberturaDe(res);
+      const n = W.nivelRuna(c);
+      montar(marcador, h("div.runa-grande", { class: n.clase }, h("span", n.icono), h("strong", pct(c)), h("small", n.nombre)), barra(c));
+    };
+    const fila = (item, etiqueta, detalle) => {
+      const b = h("button.marca", { class: item.ok ? "encendida" : "apagada", "aria-pressed": String(item.ok) },
+        h("span.icono-marca", item.ok ? "✨" : "○"), h("span", etiqueta), detalle && h("small", detalle));
+      b.addEventListener("click", () => {
+        item.ok = !item.ok;
+        b.className = `marca ${item.ok ? "encendida" : "apagada"}`;
+        b.setAttribute("aria-pressed", String(item.ok));
+        b.querySelector(".icono-marca").textContent = item.ok ? "✨" : "○";
+        pintar();
+      });
+      return b;
+    };
+    pintar();
+    montar(cont, h("h2", "⚖️ Deliberación del Tribunal"), marcador,
+      h("p.nota", "Comparado con el esqueleto del tema. Corrige las marcas si lo trataste con otras palabras."),
+      h("div.tarjeta", h("h3", "📑 Apartados"), res.epigrafes.map((e) => fila(e, e.texto))),
+      res.calientes.length > 0 && h("div.tarjeta", h("h3", "🔥 Artículos que más caen"), res.calientes.map((c) => fila(c, `${c.nombre}, ${c.etiqueta}`))),
+      res.datos.length > 0 && h("div.tarjeta", h("h3", "🎯 Datos duros"), res.datos.map((d) => fila(d, d.respuesta, d.nombre))),
+      h("div.acciones", h("button.boton", { onclick: () => {
+        const r = W.registrarDesarrollo(ctx.estado, ctx.convId, tema, { res, texto: caja.value, msEscritura, msLectura });
+        ctx.guardar();
+        const agujeros = [...res.epigrafes.filter((e) => !e.ok).map((e) => e.texto), ...res.calientes.filter((c) => !c.ok).map((c) => `${c.nombre} ${c.etiqueta}`)];
+        montar(cont, h("div.tarjeta.centro",
+          h("div.runa-grande", { class: r.nivel.clase }, h("span", r.nivel.icono), h("strong", pct(r.cobertura)), h("small", r.nivel.nombre)),
+          h("p", `⭐ +${r.xp} XP`),
+          h("p.nota", `${r.palabras} palabras en ${duracion(msEscritura)}${r.ppm ? ` · lectura de ${duracion(msLectura)} (${r.ppm} palabras/min)` : ""}.`),
+          r.ppm && r.ppm > 160 && h("p.aviso", "Has leído deprisa: en la lectura pública, más despacio se entiende mejor (y el tribunal toma notas).")),
+        agujeros.length > 0 && h("div.tarjeta", h("h3", `🕳️ Lo que faltó (${agujeros.length})`), h("ul", agujeros.slice(0, 15).map((a) => h("li", a)))),
+        h("div.acciones", h("button.boton", { onclick: () => ctx.ir("#tribunal") }, "🎲 Otro sorteo"),
+          h("button.boton.secundario", { onclick: () => ctx.ir("#scriptorium") }, "Volver al Scriptorium")));
+        ctx.comprobarLogros?.();
+        cabecera(ctx);
+      } }, "📜 Grabar el desarrollo")));
+    window.scrollTo(0, 0);
+  }
+  return cont;
+}
+
+// ---------- Ritmo por tema (tabla en Estadísticas)
+function tarjetaRitmo(ctx, stats) {
+  const r = H.ritmoPorTema(ctx.estado, ctx.conv, ctx.convId);
+  const filas = Object.entries(r).sort((a, b) => b[1].segundos - a[1].segundos);
+  const objetivo = H.ritmoExamen(ctx.conv);
+  return h("div.tarjeta", h("h3", "🐢 Ritmo por tema"),
+    h("p.nota", objetivo ? `En el examen tienes ${Math.round(objetivo)} s por pregunta. Mediana de tus últimas respuestas de cada tema (con al menos ${H.MIN_RITMO}).`
+      : "Tu convocatoria no fija tiempo por pregunta."),
+    filas.length === 0 ? h("p.nota", "Aún no hay respuestas suficientes por tema.")
+      : h("table.tabla", h("thead", h("tr", h("th", "Tema"), h("th", "s/pregunta"), h("th", ""))),
+        h("tbody", filas.map(([t, x]) => h("tr", { class: x.lento ? "lento" : "" }, h("td", `${t}${stats[t] ? ` · ${stats[t].titulo.slice(0, 40)}` : ""}`),
+          h("td", Math.round(x.segundos)), h("td", x.lento ? "🐢 lento" : "🐇"))))));
 }

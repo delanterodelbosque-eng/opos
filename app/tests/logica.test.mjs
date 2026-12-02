@@ -19,6 +19,7 @@ import { DIA } from "../js/util.js";
 import * as O from "../js/oposicion.js";
 import * as Mz from "../js/mazmorra.js";
 import * as W from "../js/escritos.js";
+import * as H from "../js/herramientas.js";
 
 const aqui = dirname(fileURLToPath(import.meta.url));
 const leer = (f) => JSON.parse(readFileSync(join(aqui, "..", "datos-demo", f), "utf8"));
@@ -365,4 +366,99 @@ test("Scriptorium: encargos escritos, rúbrica y calibración «Ojo de halcón»
   assert.equal(cal.n, 2);
   assert.ok(cal.sesgo > 0.2);
   assert.equal(W.mejorSello(e, "cv", "C1").clase, "plata");
+});
+
+test("Inspector: muestra sin repetir y los fallos salen como reportes", () => {
+  const e = estadoInicial();
+  const ps = ["a", "b", "c", "d"].map((id) => ({ id, tipo: "pregunta", bloques: ["ce:a1"], temas: { cv: ["T1"] } }));
+  ps.push({ id: "priv", tipo: "pregunta", origen: "importada", bloques: ["ce:a1"], temas: { cv: ["T1"] } });
+  ps.push({ id: "sinart", tipo: "pregunta", bloques: [], temas: { cv: ["T1"] } });
+  assert.deepEqual(H.candidatasInspeccion(ps, e, "cv").map((p) => p.id), ["a", "b", "c", "d"]);
+  H.registrarInspeccion(e, "a", "bien", "", Date.UTC(2026, 11, 2));
+  H.registrarInspeccion(e, "b", "fallo", "la c también vale", Date.UTC(2026, 11, 2));
+  H.registrarInspeccion(e, "c", "duda");
+  assert.equal(H.seleccionarInspeccion(ps, e, "cv", 20).length, 1);
+  assert.deepEqual(e.reportes, [{ id: "b", motivo: "Inspector: la c también vale", fecha: "2026-12-02" }]);
+  assert.deepEqual(H.resumenInspeccion(e), { revisadas: 3, fallos: 1, dudas: 1, tasa: 0.5 });
+});
+
+test("Duelo de gemelos: empareja datos que se confunden, no la misma frase con otro hueco", () => {
+  const t = (id, frase, respuesta, bloque, tipo = "plazo") => ({ id, tipo, norma: "ley39-2015", bloque, articulo: `Artículo ${bloque.slice(1)}`,
+    frase, respuesta, temas: { cv: ["T1"] }, bloques: [`ley39-2015:${bloque}`] });
+  const ts = [
+    t("r1", "El plazo para interponer el recurso de alzada será de _____ si el acto fuera expreso.", "un mes", "a122"),
+    t("r2", "El plazo para la interposición del recurso de reposición será de _____ si el acto fuera expreso.", "dos meses", "a124"),
+    t("x1", "El órgano _____ resolverá la solicitud presentada por el interesado conforme a derecho.", "competente", "a21", "organo"),
+    t("x2", "El órgano competente resolverá la _____ presentada por el interesado conforme a derecho.", "solicitud", "a21", "organo"),
+    t("u1", "La contratación de servicios cuya duración exceda de _____ requiere acuerdo del Pleno de la Corporación.", "1 año", "a70"),
+    t("u2", "La contratación de servicios cuya duración excedan de _____ requiere acuerdo del Pleno de la Entidad.", "un año", "a50"),
+    t("otro", "Los ciudadanos tienen derecho a ser asistidos en el uso de medios electrónicos en _____.", "todo caso", "a13"),
+  ];
+  const pares = H.gemelos(ts, "cv");
+  assert.deepEqual(pares.map((p) => p.id), ["r1~r2"]);
+  const qs = H.preguntasDuelo(pares, () => 0.1);
+  assert.equal(qs.length, 2);
+  for (const q of qs) {
+    assert.deepEqual(Object.values(q.opciones).sort(), ["dos meses", "un mes"]);
+    assert.equal(q.opciones[q.correcta], q.respuesta);
+  }
+  const e = estadoInicial();
+  e.intentos.push({ id: "r2", ok: false, t: 1 });
+  assert.equal(H.paresDelDia([...pares, { id: "z", a: { id: "z1" }, b: { id: "z2" } }], e, 1)[0].id, "r1~r2");
+});
+
+test("Grimorio, ritmo por tema y cuenta atrás", () => {
+  const ts = [
+    { id: "1", tipo: "plazo", norma: "ley39-2015", bloque: "a30", articulo: "Artículo 30", frase: "Plazo de _____.", respuesta: "diez días", temas: { cv: ["T1"] } },
+    { id: "2", tipo: "plazo", norma: "ley39-2015", bloque: "a30", articulo: "Artículo 30", frase: "Plazo de _____.", respuesta: "diez días", temas: { cv: ["T1"] } },
+    { id: "3", tipo: "plazo", norma: "ley39-2015", bloque: "a124", articulo: "Artículo 124", frase: "Reposición: _____.", respuesta: "un mes", temas: { cv: ["T2"] } },
+    { id: "4", tipo: "plazo", norma: "ley39-2015", bloque: "a8", articulo: "Artículo 8", frase: "Otro _____.", respuesta: "dos días", temas: { cv: ["T1"] } },
+    { id: "5", tipo: "mayoria", norma: "lbrl", bloque: "a47", articulo: "Artículo 47", frase: "Mayoría _____.", respuesta: "absoluta", temas: { otra: ["T1"] } },
+  ];
+  assert.deepEqual(H.grimorio(ts, "cv").map((x) => x.id), ["4", "1", "3"]);    // sin duplicados, por artículo
+  assert.deepEqual(H.grimorio(ts, "cv", { tema: "T2" }).map((x) => x.id), ["3"]);
+  assert.deepEqual(H.grimorio(ts, "cv", { texto: "REPOSICION" }).map((x) => x.id), ["3"]);
+  assert.equal(H.grimorio(ts, "cv")[0].frase, "Otro [dos días].");
+
+  const conv = { ejercicios: [{ tipo: "test", preguntas: 100, minutos: 120 }] };
+  assert.equal(H.ritmoExamen(conv), 72);
+  const e = estadoInicial();
+  for (let i = 0; i < 6; i++) e.intentos.push({ id: `p${i}`, ok: true, ms: 90000, temas: ["T1"], t: i });
+  for (let i = 0; i < 6; i++) e.intentos.push({ id: `q${i}`, ok: true, ms: 40000, temas: ["T2"], t: i });
+  e.intentos.push({ id: "z", ok: true, ms: 3600000, temas: ["T2"], t: 9 });   // app olvidada abierta: no cuenta
+  const r = H.ritmoPorTema(e, conv, "cv");
+  assert.equal(r.T1.lento, true);
+  assert.equal(r.T2.lento, false);
+  assert.equal(r.T2.n, 6);
+
+  const ahora = new Date("2026-12-02T10:00:00").getTime();
+  const temas = [{ total: 10, vistos: 0 }, { total: 10, vistos: 2 }, { total: 10, vistos: 9 }];
+  const lejos = H.planExamen("2027-06-01", temas, ahora);
+  assert.equal(lejos.fase.id, "aprender");
+  assert.equal(lejos.sinEmpezar, 1);
+  assert.equal(lejos.aMedias, 1);
+  assert.ok(lejos.temasPorSemana > 0 && lejos.simulacros === 42);
+  assert.equal(H.planExamen("2026-12-20", temas, ahora).fase.id, "simulacros");
+  assert.equal(H.planExamen("2026-12-20", temas, ahora).apretado, true);
+  assert.equal(H.planExamen("2026-12-05", temas, ahora).fase.id, "final");
+  assert.equal(H.planExamen("2026-11-01", temas, ahora).pasado, true);
+  assert.equal(H.planExamen("", temas, ahora), null);
+});
+
+test("Scriptorium: encargos largos troceados y lectura ante el Tribunal", () => {
+  const caso = { id: "LARGO", texto: "Caso" };
+  const ps = Array.from({ length: 20 }, (_, i) => ({ id: `q${i}`, caso, temas: { cv: ["E05"] }, opciones: { a: "x" }, correcta: "a" }));
+  const casos = W.casosEscritos(ps, "cv");
+  assert.deepEqual(casos.map((c) => c.cuestiones.length), [5, 5, 5, 5]);
+  assert.deepEqual(casos.map((c) => c.id), ["LARGO#1", "LARGO#2", "LARGO#3", "LARGO#4"]);
+  assert.deepEqual(casos[3].parte, { n: 4, de: 4 });
+  assert.equal(W.minutosDesarrollo({ ejercicios: [{ tipo: "desarrollo", minutos: 120, descripcion: "Desarrollo de dos temas elegidos" }] }), 60);
+  assert.equal(W.minutosDesarrollo({ ejercicios: [{ tipo: "test" }] }), 60);
+  assert.equal(W.palabras("El acto administrativo, art. 34."), 5);
+  const e = estadoInicial();
+  const res = { epigrafes: [{ ok: true }, { ok: true }], calientes: [], datos: [] };
+  const r = W.registrarDesarrollo(e, "cv", "E02", { res, texto: "uno dos tres cuatro", msEscritura: 1000, msLectura: 30000 }, 5);
+  assert.equal(r.ppm, 8);
+  assert.equal(r.nivel.clase, "maestra");
+  assert.equal(e.escritos.desarrollos.cv.E02.length, 1);
 });

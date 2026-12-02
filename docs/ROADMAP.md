@@ -111,7 +111,7 @@ Orden: el que diga `/calidad` (los específicos valen doble en la Diputación). 
 - [ ] F9.4 🤖 Si hay **ortografía**: modo de la app con palabras y reglas de la RAE (fuente local) y dictado por audio
 - [ ] F9.5 🤖 Si hay **psicotécnicos**: generador determinista (series, analogías, cálculo) en la app, sin modelos
 - [x] F9.6 🤖 **Scriptorium** (prueba escrita, MVP): «Runas del tema» (esqueleto de memoria contra Anexo I + artículos que más caen + datos del BOE, con FSRS) y «Encargos del Gremio» (supuesto por escrito, rúbrica antes del veredicto, calibración «Ojo de halcón»). Datos: `scripts/generar_esqueletos.py` → `/construir-banco`. Ideas: `informes/ideas_prueba_escrita.md`
-- [ ] F9.7 🤖 Scriptorium, siguiente paso: encargos de 3-6 cuestiones redactados para escribir (los supuestos oficiales tipo test traen 20+), y desarrollo de tema completo con lectura en voz alta cronometrada (Jerez lee en público)
+- [x] F9.7 🤖 Scriptorium: supuestos oficiales largos troceados en encargos de 4-6 cuestiones, supuestos C1 cortos redactados para escribir (`SUP-dipucadiz_admin-*`) y «Lectura ante el Tribunal» (sorteo de 4 temas, desarrollo cronometrado, lectura en voz alta y comparación con el esqueleto)
 - [ ] F9.8 👤 Cuando salga una convocatoria C1 (prioridad Chiclana): darla de alta con `/nueva-convocatoria` en lugar de `c1_general_cadiz` (modelo de estudio que hereda de la Diputación)
 
 ## Fase 10 · Más convocatorias 🤖
@@ -128,7 +128,9 @@ Cada mejora: código + test de lógica + paso en `e2e.py` + `/probar-app` + revi
 - [ ] F11.1 👤 Decidir si quieres **liga y sincronización automáticas** (base de datos gratuita tipo Supabase: más cómodo, pero tus datos salen de tu móvil). Si sí:
   - [ ] F11.1a 🤖 Inicio de sesión con enlace mágico, tabla de XP semanal y de retos (`js/liga.js` mantiene la interfaz)
   - [ ] F11.1b 🤖 Sincronización del progreso entre dispositivos con fusión (ya existe `importar()`)
-- [ ] F11.2 🤖 Ritmo por tema en la app (🐢 cuando vas más lento que el examen) usando los tiempos que ya se guardan
+- [x] F11.2 🤖 Ritmo por tema en la app (🐢 cuando vas más lento que el examen) usando los tiempos que ya se guardan
+- [x] F11.8 🤖 Inspector (auditas 20 preguntas contra el artículo; los fallos salen como reportes para `/importar-reportes`), Duelo de gemelos (pares de datos del BOE que se confunden), Grimorio (plazos, mayorías y órganos filtrables) y Cuenta atrás con fases hasta la fecha del examen
+- [ ] F11.9 👤 Pasar el Inspector una vez al mes y traer el export con `/importar-reportes`: es la medida real de fiabilidad del banco
 - [ ] F11.3 🤖 Prueba de rendimiento con 5.000 preguntas sintéticas (carga < 2 s en un móvil medio; si no, partir también el banco por tema)
 - [ ] F11.4 🤖 Modo «examen real» en pantalla: sin feedback, orden fijo, solo hoja de respuestas al final (como el papel)
 - [ ] F11.5 🤖 Avisos con la app cerrada (Web Push con un servidor mínimo) — solo si el .ics no basta

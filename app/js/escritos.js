@@ -13,12 +13,14 @@ const VACIAS = new Set(("para por como sobre entre desde hasta ante bajo cada to
   "especial referencia breve concepto conceptos clases clase general generales principales principal tipos tipo " +
   "regimen juridico juridica normas norma ambito aplicacion caracteristicas").split(" "));
 
-const NUMEROS = { uno: 1, una: 1, dos: 2, tres: 3, cuatro: 4, cinco: 5, seis: 6, siete: 7, ocho: 8, nueve: 9, diez: 10,
+const NUMEROS = { un: 1, uno: 1, una: 1, dos: 2, tres: 3, cuatro: 4, cinco: 5, seis: 6, siete: 7, ocho: 8, nueve: 9, diez: 10,
   once: 11, doce: 12, trece: 13, catorce: 14, quince: 15, dieciseis: 16, diecisiete: 17, dieciocho: 18, diecinueve: 19,
   veinte: 20, treinta: 30, cuarenta: 40, cincuenta: 50, sesenta: 60, noventa: 90, cien: 100 };
 
 export const MINUTOS_RUNA = 4;
 export const MINUTOS_ENCARGO = 20;
+export const MAX_CUESTIONES = 8;
+export const TAM_TRAMO = 6;
 export const RUBRICA = [
   { id: "cuestiones", nombre: "Identifiqué las cuestiones", niveles: ["Se me escaparon varias", "Vi las principales", "Vi todas"] },
   { id: "norma", nombre: "Cité la norma y el artículo", niveles: ["Sin citas o erróneas", "Alguna cita correcta", "Norma y artículo en cada una"] },
@@ -143,7 +145,21 @@ export function casosEscritos(preguntas, convId) {
     for (const t of p.temas[convId]) c.temas.add(t);
     casos.set(p.caso.id, c);
   }
-  return [...casos.values()].filter((c) => c.cuestiones.length >= 3).map((c) => ({ ...c, temas: [...c.temas].sort() }));
+  const res = [];
+  for (const c of casos.values()) {
+    if (c.cuestiones.length < 3) continue;
+    const base = { ...c, temas: [...c.temas].sort() };
+    // Los supuestos oficiales tipo test traen 20+ cuestiones: para escribir se trocean en encargos de 4-6
+    const partes = c.cuestiones.length > MAX_CUESTIONES ? Math.ceil(c.cuestiones.length / TAM_TRAMO) : 1;
+    if (partes === 1) { res.push({ ...base, parte: null }); continue; }
+    const tam = Math.ceil(c.cuestiones.length / partes);
+    for (let k = 0; k < partes; k++) {
+      const cuestiones = c.cuestiones.slice(k * tam, (k + 1) * tam);
+      const temas = [...new Set(cuestiones.flatMap((q) => q.temas[convId]))].sort();
+      if (cuestiones.length) res.push({ ...base, id: `${c.id}#${k + 1}`, cuestiones, temas, parte: { n: k + 1, de: partes } });
+    }
+  }
+  return res;
 }
 
 export function evaluarEncargo(respuestas, caso) {
@@ -208,3 +224,27 @@ export const mejorSello = (estado, convId, casoId) => {
   const l = estado.escritos?.encargos?.[convId]?.[casoId] || [];
   return l.length ? sello(Math.max(...l.map((x) => x.auto))) : null;
 };
+
+// ---------- Lectura ante el Tribunal (desarrollo de un tema completo, escrito y leído en voz alta)
+// Minutos por tema: los del ejercicio de desarrollo repartidos entre los temas que se escriben
+export function minutosDesarrollo(conv) {
+  const e = (conv?.ejercicios || []).find((x) => x.tipo === "desarrollo");
+  if (!e?.minutos) return 60;
+  const m = String(e.descripcion || "").match(/\b(dos|tres|cuatro|[2-4])\s+temas\b/i);
+  const n = m ? ({ dos: 2, tres: 3, cuatro: 4 }[m[1].toLowerCase()] || Number(m[1])) : 1;
+  return Math.round(e.minutos / n);
+}
+
+export const palabras = (t) => (String(t || "").match(/[A-Za-zÁÉÍÓÚÜÑáéíóúüñ0-9]+/g) || []).length;
+
+export function registrarDesarrollo(estado, convId, tema, { res, texto, msEscritura = 0, msLectura = 0 }, ahora = Date.now()) {
+  const caja = cajon(estado, "desarrollos", convId);
+  const lista = (caja[tema] ||= []);
+  const cobertura = coberturaDe(res);
+  const n = palabras(texto);
+  const ppm = msLectura > 0 ? Math.round(n / (msLectura / 60000)) : null;
+  lista.push({ t: ahora, cobertura, palabras: n, msEscritura, msLectura, ppm });
+  if (lista.length > 10) lista.splice(0, lista.length - 10);
+  const xp = sumarXP(estado, 40 + Math.round(80 * cobertura), "tribunal", ahora);
+  return { cobertura, nivel: nivelRuna(cobertura), palabras: n, ppm, xp };
+}

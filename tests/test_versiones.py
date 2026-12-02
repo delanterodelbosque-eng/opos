@@ -68,5 +68,6 @@ def test_articulos_particionados(proy):
     proy.mod("construir_banco").construir(salida, particionar=True)
     indice = json.loads((salida / "articulos.json").read_text(encoding="utf-8"))
     assert indice["particion"] and indice["normas"] == {"ley39-2015": 1}
+    assert indice["nombres"]["ley39-2015"].startswith("Ley 39/2015")   # nombre de la norma sin cargar sus artículos
     parte = json.loads((salida / "articulos" / "ley39-2015.json").read_text(encoding="utf-8"))
     assert "ley39-2015:a30" in parte["articulos"]

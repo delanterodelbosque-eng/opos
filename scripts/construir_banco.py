@@ -47,8 +47,10 @@ def escribir_articulos(salida: Path, articulos: dict, ahora: str, particionar: b
         particionar = len(json.dumps(articulos, ensure_ascii=False).encode()) > LIMITE_ARTICULOS
     for viejo in carpeta.glob("*.json") if carpeta.exists() else []:
         viejo.unlink()
+    # Nombre de cada norma para la app (grimorio, duelo) sin tener que cargar sus artículos
+    nombres = {a["norma"]: a.get("norma_nombre", a["norma"]) for a in articulos.values()}
     if not particionar:
-        guardar_json(salida / "articulos.json", {"generado": ahora, "articulos": articulos})
+        guardar_json(salida / "articulos.json", {"generado": ahora, "articulos": articulos, "nombres": nombres})
         return
     por_norma = defaultdict(dict)
     for clave, art in articulos.items():
@@ -59,7 +61,7 @@ def escribir_articulos(salida: Path, articulos: dict, ahora: str, particionar: b
     resumen = {k: articulos[k] for k in sorted(destacados or set()) if k in articulos}
     resumen = dict(list(resumen.items())[:300])
     guardar_json(salida / "articulos.json", {"generado": ahora, "particion": True, "articulos": resumen,
-                                             "normas": {n: len(a) for n, a in por_norma.items()}})
+                                             "normas": {n: len(a) for n, a in por_norma.items()}, "nombres": nombres})
 
 
 def construir(salida: Path, particionar: bool | None = None) -> dict:

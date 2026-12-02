@@ -67,7 +67,7 @@ async function cargarDatos() {
 const RUTAS = {
   inicio: V.inicio, estudiar: V.estudiar, ramas: V.ramasVista, misiones: V.misionesVista, liga: V.ligaVista,
   stats: V.statsVista, ajustes: V.ajustesVista, sesion: J.sesionVista, resultado: J.resultadoVista,
-  audio: audioVista, papel: papelVista, elegir: V.elegirVista, mazmorra: V.mazmorraVista, mapa: V.mapaVista, scriptorium: V.scriptoriumVista, runas: V.runasVista, encargo: V.encargoVista,
+  audio: audioVista, papel: papelVista, elegir: V.elegirVista, mazmorra: V.mazmorraVista, mapa: V.mapaVista, scriptorium: V.scriptoriumVista, inspector: V.inspectorVista, duelo: V.dueloVista, grimorio: V.grimorioVista, tribunal: V.tribunalVista, runas: V.runasVista, encargo: V.encargoVista,
 };
 
 function render() {
@@ -117,6 +117,7 @@ async function iniciar() {
     ctx.banco = d.banco;
     ctx.convs = d.convs.convocatorias;
     ctx.articulos = d.articulos.articulos || {};
+    ctx.nombresNorma = d.articulos.nombres || {};
     if (d.articulos.particion) {
       const cargadas = {};
       ctx.cargarNorma = (norma) => (cargadas[norma] ||= cargarJSON(d.carpeta, `articulos/${norma}.json`)
